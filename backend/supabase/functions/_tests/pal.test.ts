@@ -111,7 +111,7 @@ Deno.test('PAL-ANON: nhãn nguyên văn không bị khớp lại khi con tên "T
 interface Scn {
   state?: string; remaining?: number; tokensToday?: number; tokensCap?: number; sysToday?: number; sysBudget?: number;
   env?: Record<string, string | undefined>; replay?: any; history?: any[]; reply?: string; usage?: { input_tokens: number; output_tokens: number };
-  convChild?: string | null; maxQ?: number;
+  convChild?: string | null; maxQ?: number; tier?: string;
 }
 function fakeEnv(s: Scn) {
   const calls: Array<{ fn: string; args: any }> = [];
@@ -122,7 +122,7 @@ function fakeEnv(s: Scn) {
     async rpc(fn, args) {
       calls.push({ fn, args });
       if (fn === 'pal_prepare') {
-        return { state: s.state ?? 'OK', tier: 'TRIAL', limit: 20, used: 1, remaining: s.remaining ?? 19,
+        return { state: s.state ?? 'OK', tier: s.tier ?? 'TRIAL', limit: 20, used: 1, remaining: s.remaining ?? 19,
           tokens_today: s.tokensToday ?? 0, tokens_cap: s.tokensCap ?? 60000, system_tokens_today: s.sysToday ?? 0, system_budget: s.sysBudget ?? 2000000,
           max_output_tokens: 1024, max_question_chars: s.maxQ ?? 2000, replay: s.replay ?? null,
           children: [{ id: NA, call_name: 'bé Na', age_years: 7, grade: 2 }, { id: BIN, call_name: 'bé Bin', age_years: 3, grade: null }],
@@ -274,4 +274,20 @@ Deno.test('PAL-PROMPT: system prompt không chứa tên, có các luật cốt l
     assert(p.includes(s), `thiếu: ${s}`);
   }
   assert(p.includes('7 tuổi, lớp 2') && p.includes('3 tuổi'));
+});
+
+Deno.test('PAL-TIER: gói FREE có câu cấm lịch theo giờ và gợi ý dùng thử; TRIAL, PREMIUM và gói không rõ thì không', async () => {
+  const MARK = 'KHÔNG tạo lịch cụ thể theo giờ';
+  const kid = [{ label: '[con 1]', age_years: 7, grade: 2 }];
+  const base = { title: 'chị', firstTurn: false, flags: [] as any[], focus: null, children: kid };
+  assert(buildSystemPrompt({ ...base, tier: 'FREE' }).includes(MARK));
+  assert(buildSystemPrompt({ ...base, tier: 'FREE' }).includes('dùng thử'));
+  for (const t of ['TRIAL', 'PREMIUM', null, undefined]) assert(!buildSystemPrompt({ ...base, tier: t }).includes(MARK), String(t));
+  // qua handler: gói lấy từ pal_prepare
+  const f = fakeEnv({ tier: 'FREE' });
+  await run(body('gợi ý cho con chơi gì cuối tuần'), f.deps);
+  assert(JSON.parse(f.fetches[0].body).system.includes(MARK));
+  const g = fakeEnv({ tier: 'PREMIUM' });
+  await run(body('gợi ý cho con chơi gì cuối tuần'), g.deps);
+  assert(!JSON.parse(g.fetches[0].body).system.includes(MARK));
 });

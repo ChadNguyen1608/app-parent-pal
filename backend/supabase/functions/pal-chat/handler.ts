@@ -94,7 +94,7 @@ export async function run(body: any, deps0: Deps) {
   const convChild: string | null = recChild;
   const focus = convChild ? children.findIndex((c) => c.id === convChild) : -1;
   const system = buildSystemPrompt({
-    title, firstTurn: history.length === 0, flags: safety.flags, focus: focus >= 0 ? focus : null,
+    title, tier: typeof prep.tier === 'string' ? prep.tier : null, firstTurn: history.length === 0, flags: safety.flags, focus: focus >= 0 ? focus : null,
     children: children.map((c, i) => ({ label: `[con ${i + 1}]`, age_years: c.age_years, grade: c.grade })),
   });
   const msgs: LlmMessage[] = history.map((m) => ({ role: m.role, content: anon.anonymize(m.content) }));

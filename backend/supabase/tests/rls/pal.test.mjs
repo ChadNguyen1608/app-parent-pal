@@ -125,18 +125,23 @@ describe('PAL-FLAG: cờ bật/tắt', { skip }, () => {
 });
 
 describe('PAL-Q: hạn mức lượt hỏi mỗi ngày theo gói', { skip }, () => {
-  it('PAL-Q-01: gói mặc định TRIAL (hàm nối gói là TODO), giới hạn 20; đếm theo hộ trong ngày giờ VN', () => {
+  // Seed: cả hai hộ PREMIUM. TIER đặt gói trực tiếp (quản trị, trong giao dịch thử); không có dòng = FREE.
+  const TIER = (tier, o = {}) => tier === 'NONE' ? `delete from app.household_plans where household_id = '${HH1}';`
+    : tier === 'TRIAL'
+      ? `update app.household_plans set tier = 'TRIAL', trial_started_at = now() - interval '3 days', trial_ends_at = ${o.ends || `now() + interval '4 days'`} where household_id = '${HH1}';`
+      : `update app.household_plans set tier = '${tier}' where household_id = '${HH1}';`;
+  it('PAL-Q-01: gói của hộ lấy từ app.household_plans (seed PREMIUM, giới hạn 100); đếm theo hộ trong ngày giờ VN', () => {
     const r = J(run(QL, quota()));
     const seeded = Number(admin(`select count(*) from app.pal_messages where household_id = '${HH1}' and role = 'user' and counted and created_at >= private.vn_day_start()`).rows[0]);
     assert.ok(seeded <= 2);   // seed: chị Hoa 1 + anh Minh 1 (cùng hộ), 5 phút trước; 0 nếu vừa qua nửa đêm giờ VN
-    assert.deepEqual([r.state, r.tier, r.limit, r.used, r.remaining], ['OK', 'TRIAL', 20, seeded, 20 - seeded]);
+    assert.deepEqual([r.state, r.tier, r.limit, r.used, r.remaining], ['OK', 'PREMIUM', 100, seeded, 100 - seeded]);
     assert.equal(J(run(HK, quota())).used, 0);
     const old = `insert into app.pal_messages(conversation_id, household_id, member_id, child_id, seq, role, content, counted, created_at)
       values ('${CONV_HOA}', '${HH1}', '00000000-0000-4000-8000-000000000201', '${NA}', 3, 'user', 'cũ', true, now() - interval '2 days');`;
     assert.equal(J(run(QL, quota(), { setup: old })).used, seeded, 'tin của hôm kia không tính vào hôm nay');
   });
   it('PAL-Q-02: hết lượt thì lượt tính phí bị RATE_LIMITED, lượt an toàn (không tính) vẫn ghi được; lượt gọi AI làm giảm remaining', () => {
-    const lim = PRM('pal_questions_per_day_trial', SEEDED + 2);
+    const lim = PRM('pal_questions_per_day_premium', SEEDED + 2);
     const r = many([{ key: K(1) }, { key: K(2), counted: true, conv: null }, { key: K(3), counted: false, flags: ['EMERGENCY_DANGER_LIFE'], tin: null, tout: null, model: null }], lim);
     const res = run(QL, `select ${rec({ key: K(1) }, 0).call}::text; select ${rec({ key: K(2) }, 1).call}::text; ${quota()}`, { setup: r.setup });
     assert.ok(res.ok, res.err);
@@ -152,11 +157,31 @@ describe('PAL-Q: hạn mức lượt hỏi mỗi ngày theo gói', { skip }, () 
     assert.ok(safe.ok, safe.err);
     assert.equal(J(safe, 2).state, 'QUOTA');
   });
-  it('PAL-Q-03: gói FREE/PREMIUM đọc từ private.params (mỗi gói một giới hạn)', () => {
-    assert.equal(J(run(QL, quota(), { setup: PRM('pal_questions_per_day_trial', 7) })).limit, 7);
-    const swap = `create or replace function private.household_tier(p_household uuid) returns text language sql stable as $$ select 'FREE'::text $$;`;
-    assert.deepEqual([J(run(QL, quota(), { setup: swap })).tier, J(run(QL, quota(), { setup: swap })).limit], ['FREE', 5]);
-    assert.equal(J(run(QL, quota(), { setup: swap.replace('FREE', 'PREMIUM') })).limit, 100);
+  it('PAL-Q-03: giới hạn theo gói hiệu lực: FREE 5, TRIAL 20, PREMIUM 100; không có dòng gói = FREE; TRIAL hết hạn = FREE; đổi tham số thì đổi giới hạn', () => {
+    const lim = (setup) => { const r = J(run(QL, quota(), { setup })); return [r.tier, r.limit]; };
+    assert.deepEqual(lim(TIER('FREE')), ['FREE', 5]);
+    assert.deepEqual(lim(TIER('TRIAL')), ['TRIAL', 20]);
+    assert.deepEqual(lim(TIER('PREMIUM')), ['PREMIUM', 100]);
+    assert.deepEqual(lim(TIER('NONE')), ['FREE', 5], 'hộ chưa có dòng gói là FREE');
+    assert.deepEqual(lim(TIER('TRIAL', { ends: `now() - interval '1 hour'` })), ['FREE', 5], 'TRIAL hết hạn tính FREE');
+    assert.equal(J(run(QL, quota(), { setup: TIER('TRIAL') + PRM('pal_questions_per_day_trial', 7) })).limit, 7);
+    assert.equal(J(run(QL, quota(), { setup: TIER('FREE') + PRM('pal_questions_per_day_free', 3) })).limit, 3);
+  });
+  it('PAL-Q-04: gói FREE hết 5 lượt thì QUOTA (hạ gói giữa chừng cũng tính theo gói mới); hạn mức đếm theo hộ; pal_prepare báo gói cho Edge Function', () => {
+    const lim = TIER('FREE') + PRM('pal_questions_per_day_free', SEEDED + 1);
+    const one = rec({ key: K(1) }, 0);
+    const res = run(QL, `select ${one.call}::text; ${quota()}`, { setup: lim + one.setup });
+    assert.equal(J(res, 0).remaining, 0);
+    assert.equal(J(res, 1).state, 'QUOTA');
+    assert.equal(J(run(QL, `select app.pal_prepare()::text`, { setup: TIER('FREE') })).tier, 'FREE');
+    assert.equal(J(run(QL, `select app.pal_prepare()::text`, { setup: TIER('TRIAL') })).tier, 'TRIAL');
+  });
+  it('PAL-Q-05: my_plan trả pal_questions_left thật, trùng pal_quota().remaining ở mọi gói', () => {
+    for (const t of ['FREE', 'TRIAL', 'PREMIUM']) {
+      const res = run(QL, `select app.my_plan()::text; ${quota()}`, { setup: TIER(t) });
+      assert.equal(J(res, 0).pal_questions_left, J(res, 1).remaining, t);
+      assert.equal(J(res, 0).tier, t);
+    }
   });
 });
 
@@ -223,7 +248,7 @@ describe('PAL-REC: ghi một lượt hỏi-đáp', { skip }, () => {
       from app.pal_messages m where m.idempotency_key = '${K(1)}' or (m.seq = 2 and m.conversation_id = (select conversation_id from app.pal_messages where idempotency_key = '${K(1)}')) order by m.seq`, { setup: r.setup });
     assert.ok(res.ok, res.err);
     const out = J(res);
-    assert.deepEqual([out.ok, out.replay, out.remaining], [true, false, 20 - SEEDED - 1]);
+    assert.deepEqual([out.ok, out.replay, out.remaining], [true, false, 100 - SEEDED - 1]);
     assert.deepEqual(res.rows.slice(1), ['1:user:true:PARENT_DISTRESS:100', '2:assistant:false:PARENT_DISTRESS:-']);
     const asNl = run(QL, `select ${r.call}::text; reset role; select set_config('request.jwt.claims', '{"sub":"${NL.sub}","role":"authenticated"}', true) as _c \\gset
       set local role authenticated; select count(*) from app.pal_messages where idempotency_key = '${K(1)}'`, { setup: r.setup });

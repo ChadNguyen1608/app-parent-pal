@@ -9,8 +9,8 @@
 --     (khóa `pal_record_key`: Vault ở CSDL, PAL_RECORD_KEY ở Edge Function), cùng cách với schedule_commit_apply.
 --  3. app.pal_quota() cho app (trạng thái + lượt còn lại), app.pal_prepare() cho Edge Function (trạng thái + tên trong hộ để ẩn danh,
 --     tuổi/lớp của con, lịch sử hội thoại), app.pal_record_turn() ghi một lượt hỏi-đáp.
---  4. private.household_tier(): CHỖ NỐI với bảng gói app.household_plans (agent khác làm). TODO: bảng chưa có trên main, nên coi MỌI hộ là TRIAL.
---  5. purge_household / purge_child xóa thêm các bảng Pal và bảng theo dõi token (chép nguyên từ T3.2, thêm lệnh xóa).
+--  4. private.household_tier(): đọc gói hiệu lực từ private.plan_tier (app.household_plans, D-68/D-72): FREE, TRIAL (còn hạn), PREMIUM; TRIAL hết hạn tính FREE.
+--  5. purge_household / purge_child xóa thêm các bảng Pal và bảng theo dõi token (chép từ T3.2 rồi thêm lệnh xóa Pal; purge_household giữ cả lệnh xóa app.household_plans của D-68; KHÔNG xóa private.trial_claims, bằng chứng chống lạm dụng dùng thử D-72).
 --  6. THEO DÕI TOKEN (yêu cầu chủ sản phẩm 19/11/2026): private.ai_usage (mỗi lần gọi AI: token vào/ra từ `usage` của API, model, hộ, người,
 --     chi phí ước tính theo giá trong private.params), private.ops_alerts (cảnh báo, KHÔNG chứa nội dung hội thoại), private.pal_locks (hộ bị khóa).
 --     Giới hạn cứng (kiểm TRƯỚC khi gọi, cộng dồn SAU): max_tokens mỗi câu trả lời, độ dài câu hỏi, số câu mỗi phút mỗi người, trần token/ngày mỗi hộ,
@@ -38,12 +38,12 @@ insert into private.params (key, value_int, status, note) values
   ('ai_price_in_usd_x100_per_mtok', 0, 'CHUA_CHOT', 'Giá token VÀO, đơn vị USD x 100 cho mỗi triệu token (ví dụ 300 = 3 USD). CHỦ SẢN PHẨM ĐIỀN theo bảng giá của nhà cung cấp mô hình; 0 = chưa điền, chi phí ước tính hiện 0'),
   ('ai_price_out_usd_x100_per_mtok', 0, 'CHUA_CHOT', 'Giá token RA, cùng đơn vị. CHỦ SẢN PHẨM ĐIỀN; 0 = chưa điền');
 
--- ============================================================ nối với gói (TODO)
--- TODO(D-69, gói FREE/TRIAL/PREMIUM): agent khác làm bảng app.household_plans. Khi bảng có trên main, thay thân hàm này bằng đọc tier
--- của hộ (và giữ nguyên chữ ký). Hiện chưa có bảng nên MỌI hộ là TRIAL.
+-- ============================================================ nối với gói (D-68, D-72)
+-- Gói hiệu lực của hộ: private.plan_tier (bảng app.household_plans; không có dòng = FREE; TRIAL hết hạn tính FREE).
+-- Giữ tên household_tier để các hàm Pal không đổi.
 create function private.household_tier(p_household uuid) returns text
 language sql stable security definer set search_path = '' as $$
-  select 'TRIAL'::text
+  select private.plan_tier(p_household)
 $$;
 revoke all on function private.household_tier(uuid) from public, anon, authenticated;
 
@@ -595,6 +595,8 @@ begin
   get diagnostics v_n = row_count; v_counts := v_counts || jsonb_build_object('app.child_health_notes', v_n);
   delete from app.child_alerts t where t.child_id in (select c.id from app.children c where c.household_id = p_household);
   get diagnostics v_n = row_count; v_counts := v_counts || jsonb_build_object('app.child_alerts', v_n);
+  delete from app.household_plans t where t.household_id = p_household;
+  get diagnostics v_n = row_count; v_counts := v_counts || jsonb_build_object('app.household_plans', v_n);
   delete from app.pal_messages t where t.household_id = p_household;
   get diagnostics v_n = row_count; v_counts := v_counts || jsonb_build_object('app.pal_messages', v_n);
   delete from app.pal_conversations t where t.household_id = p_household;

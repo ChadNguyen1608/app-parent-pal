@@ -95,6 +95,28 @@ test('ApiError đi qua nguyên vẹn', () => {
   assert.equal(toApiError(orig), orig);
 });
 
+test('PLAN_REQUIRED (D-68): mã máy chủ, lời tiếng Việt của máy chủ, HTTP 402 / PT402, ok=false', () => {
+  const a = toApiError({ message: 'PLAN_REQUIRED', details: 'D-68.premium', hint: 'Chỉ gói Premium mới ghép và đồng bộ lịch sang máy của con.', code: 'PT402' });
+  assert.equal(a.code, 'PLAN_REQUIRED');
+  assert.equal(a.rule, 'D-68.premium');
+  assert.equal(a.userMessage, 'Chỉ gói Premium mới ghép và đồng bộ lịch sang máy của con.');
+  assert.equal(toApiError({ message: 'PLAN_REQUIRED', hint: 'plan required' }).userMessage, FALLBACK_MESSAGES.PLAN_REQUIRED, 'hint không có dấu thì dùng câu dự phòng');
+  assert.equal(toApiError({ code: 'PT402', message: 'x' }).code, 'PLAN_REQUIRED');
+  assert.equal(toApiError({ status: 402, message: 'x' }).code, 'PLAN_REQUIRED');
+  assert.equal(apiErrorFromFailure({ ok: false, error: { code: 'PLAN_REQUIRED', rule: 'D-68.free', message_vi: 'Cần gói dùng thử hoặc Premium.' } }, 0).code, 'PLAN_REQUIRED');
+});
+
+test('TRIAL_USED (409, D-72): lấy lời tiếng Việt của máy chủ; thiếu lời thì dùng câu dự phòng, không lộ mã', () => {
+  const e = toApiError({ message: 'TRIAL_USED', details: 'D-72.claim', hint: 'Máy này hoặc email này đã dùng thử rồi.', code: 'PT409' });
+  assert.equal(e.code, 'TRIAL_USED');
+  assert.equal(e.rule, 'D-72.claim');
+  assert.equal(e.userMessage, 'Máy này hoặc email này đã dùng thử rồi.');
+  const f = toApiError({ message: 'TRIAL_USED', details: 'D-72.household', code: 'PT409' });
+  assert.equal(f.code, 'TRIAL_USED');
+  assert.match(f.userMessage, /đã dùng thử/);
+  assert.ok(!/TRIAL_USED|D-72/.test(f.userMessage));
+});
+
 test('PAL_LOCKED: mã của Edge Function pal-chat được nhận ra và có lời dự phòng', () => {
   const e = apiErrorFromFailure({ error: { code: 'PAL_LOCKED', rule: 'PAL-LOCKED', message_vi: 'Pal đang tạm dừng.' } }, 0);
   assert.equal(e.code, 'PAL_LOCKED');
