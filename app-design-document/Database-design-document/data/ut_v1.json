@@ -1,0 +1,1085 @@
+{
+ "bang": "Ưu tiên kỹ năng",
+ "phien_ban": "v1.1",
+ "ngay": "2026-11-29",
+ "nhom": {
+  "A": "Nền tự lo cho bản thân",
+  "B": "Ưu tiên rèn luyện",
+  "C": "Rèn khi có nhu cầu",
+  "D": "Phẩm chất nền (Đức)",
+  "N": "Ngoài bảng ưu tiên, có quy tắc riêng"
+ },
+ "muc": {
+  "bat_buoc": "Bắt buộc theo tuổi",
+  "B-cao": "Ưu tiên cao",
+  "B-tiep": "Ưu tiên tiếp theo",
+  "khi_can": "Khi có nhu cầu",
+  "nen": "Đi kèm mọi đợt",
+  "quy_tac_rieng": "Theo quy tắc riêng"
+ },
+ "ut": [
+  {
+   "ma_UT": "UT-A01",
+   "nhom": "A",
+   "ten": "Tự phục vụ, vệ sinh cá nhân",
+   "yeu_to": [
+    "DS-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "bat_buoc",
+    "TH": "bat_buoc",
+    "THCS": "bat_buoc",
+    "THPT": "bat_buoc"
+   },
+   "dot_giao_trinh": {
+    "MN": "Lịch hình buổi sáng (giáo trình MN)",
+    "TH": "—",
+    "THCS": "—",
+    "THPT": "THPT-12.S"
+   },
+   "du_lieu_co": "Bản đồ kiến thức nhóm 5; mốc CDC 6–8 tuổi; HD05-15, HD05-16",
+   "tieu_chi_dat": "Mốc theo tuổi",
+   "cach_ren": "Hằng ngày, trong nếp sinh hoạt (khối lịch cố định)",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-A02",
+   "nhom": "A",
+   "ten": "Việc nhà theo tuổi",
+   "yeu_to": [
+    "DS-04"
+   ],
+   "yeu_to_kem": [
+    "DUC-02"
+   ],
+   "muc_theo_cap": {
+    "MN": "bat_buoc",
+    "TH": "bat_buoc",
+    "THCS": "bat_buoc",
+    "THPT": "bat_buoc"
+   },
+   "dot_giao_trinh": {
+    "MN": "—",
+    "TH": "—",
+    "THCS": "THCS-B5",
+    "THPT": "THPT-12.S"
+   },
+   "du_lieu_co": "AAP việc nhà theo tuổi (KT-2027); HD05-01, HD05-22; BL-0092",
+   "tieu_chi_dat": "Mốc theo tuổi",
+   "cach_ren": "Hằng ngày, trong nếp sinh hoạt (khối lịch cố định)",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-A03",
+   "nhom": "A",
+   "ten": "Tự giữ nếp ngủ, ăn, vận động, màn hình",
+   "yeu_to": [
+    "THAN-02",
+    "THAN-03",
+    "DS-08"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "bat_buoc",
+    "TH": "bat_buoc",
+    "THCS": "bat_buoc",
+    "THPT": "bat_buoc"
+   },
+   "dot_giao_trinh": {
+    "MN": "—",
+    "TH": "—",
+    "THCS": "THCS-L9-4",
+    "THPT": "—"
+   },
+   "du_lieu_co": "Sàn giờ ngủ C1, tắt màn hình C6; HD05-24",
+   "tieu_chi_dat": "Mốc theo tuổi; quy tắc lịch C1, C6",
+   "cach_ren": "Hằng ngày, trong nếp sinh hoạt (khối lịch cố định)",
+   "ghi_chu": "DS-08 (cân bằng số) thêm vào để đủ 40 yếu tố; chủ sản phẩm duyệt 29/11",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-A04",
+   "nhom": "A",
+   "ten": "An toàn bản thân, an toàn trên mạng",
+   "yeu_to": [
+    "THAN-05",
+    "DS-07"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "bat_buoc",
+    "TH": "bat_buoc",
+    "THCS": "bat_buoc",
+    "THPT": "bat_buoc"
+   },
+   "dot_giao_trinh": {
+    "MN": "Đợt an toàn MN",
+    "TH": "TH-0",
+    "THCS": "THCS-0",
+    "THPT": "THPT-0"
+   },
+   "du_lieu_co": "HD05-20, HD01-06; CC-44, CC-45; quy tắc AT-",
+   "tieu_chi_dat": "1, 3, 4",
+   "cach_ren": "Đợt mở đầu mỗi năm học + nhắc theo tình huống",
+   "ghi_chu": "DS-07 (an toàn thông tin) thêm vào để đủ 40 yếu tố; chủ sản phẩm duyệt 29/11",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-A05",
+   "nhom": "A",
+   "ten": "Quản lý tiền của mình",
+   "yeu_to": [
+    "DS-05"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "bat_buoc",
+    "THCS": "bat_buoc",
+    "THPT": "bat_buoc"
+   },
+   "dot_giao_trinh": {
+    "MN": "—",
+    "TH": "—",
+    "THCS": "THCS-B4",
+    "THPT": "THPT-12.S"
+   },
+   "du_lieu_co": "Nội dung 6–11 tuổi mục 10; CFPB (NG-669); HD05-03",
+   "tieu_chi_dat": "Mốc theo tuổi",
+   "cach_ren": "Hằng tuần (tiền tiêu vặt)",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B01",
+   "nhom": "B",
+   "ten": "Tự học",
+   "yeu_to": [
+    "TD-07"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-cao",
+    "TH": "B-cao",
+    "THCS": "B-cao",
+    "THPT": "B-cao"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-B1",
+    "THCS": "THCS-B1",
+    "THPT": "THPT-10.2"
+   },
+   "du_lieu_co": "BL ở mọi cấp",
+   "tieu_chi_dat": "1, 3, 4",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B02",
+   "nhom": "B",
+   "ten": "Tư duy phản biện",
+   "yeu_to": [
+    "TD-03"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-cao",
+    "TH": "B-cao",
+    "THCS": "B-cao",
+    "THPT": "B-cao"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-B4",
+    "THCS": "THCS-A4",
+    "THPT": "THPT-10.3, 11.07, 11.13"
+   },
+   "du_lieu_co": "BL-0141, BL-0143, BL-0144",
+   "tieu_chi_dat": "1, 3, 4",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B03",
+   "nhom": "B",
+   "ten": "Đặt mục tiêu, lập kế hoạch, kiên trì",
+   "yeu_to": [
+    "TQ-02",
+    "TQ-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-cao",
+    "TH": "B-cao",
+    "THCS": "B-cao",
+    "THPT": "B-cao"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-B1",
+    "THCS": "THCS-B1",
+    "THPT": "THPT-10.2, 11.10"
+   },
+   "du_lieu_co": "BL; chưa có HĐ Gốc",
+   "tieu_chi_dat": "1, 2, 4",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B04",
+   "nhom": "B",
+   "ten": "Quản lý thời gian, tự kiềm chế",
+   "yeu_to": [
+    "TQ-03",
+    "TQ-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-cao",
+    "TH": "B-cao",
+    "THCS": "B-cao",
+    "THPT": "B-cao"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-A1",
+    "THCS": "THCS-A1, L9-3",
+    "THPT": "THPT-10.1, 11.04"
+   },
+   "du_lieu_co": "BL; MH-22 Nếp sinh hoạt",
+   "tieu_chi_dat": "1, 2, 3",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B05",
+   "nhom": "B",
+   "ten": "Quản lý cảm xúc, ứng phó căng thẳng",
+   "yeu_to": [
+    "TAM-02",
+    "TAM-03",
+    "TAM-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-cao",
+    "TH": "B-cao",
+    "THCS": "B-cao",
+    "THPT": "B-cao"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-A2, B3",
+    "THCS": "THCS-A3, L9-3",
+    "THPT": "THPT-11.02, 11.03, 12.1"
+   },
+   "du_lieu_co": "BL; MH-23 Huấn luyện cảm xúc",
+   "tieu_chi_dat": "1, 2, 3",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B06",
+   "nhom": "B",
+   "ten": "Giao tiếp, lắng nghe",
+   "yeu_to": [
+    "GT-02",
+    "GT-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-tiep",
+    "TH": "B-tiep",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-A3, B2",
+    "THCS": "THCS-A4",
+    "THPT": "THPT-10.4, 11.05"
+   },
+   "du_lieu_co": "BL; GT-01 chưa có HĐ",
+   "tieu_chi_dat": "1, 2, 3, 4",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B07",
+   "nhom": "B",
+   "ten": "Giải quyết vấn đề, sáng tạo",
+   "yeu_to": [
+    "TD-06",
+    "TD-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-tiep",
+    "TH": "B-tiep",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-A5",
+    "THCS": "THCS-B4",
+    "THPT": "THPT-11.10, 11.11"
+   },
+   "du_lieu_co": "BL ở mọi cấp",
+   "tieu_chi_dat": "1, 3",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B08",
+   "nhom": "B",
+   "ten": "Làm việc nhóm",
+   "yeu_to": [
+    "GT-03"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-tiep",
+    "TH": "B-tiep",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-A4",
+    "THCS": "THCS-A5",
+    "THPT": "THPT-11.08"
+   },
+   "du_lieu_co": "BL ở mọi cấp",
+   "tieu_chi_dat": "1, 2, 3, 4",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B09",
+   "nhom": "B",
+   "ten": "Thích nghi",
+   "yeu_to": [
+    "DS-03"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-tiep",
+    "TH": "B-tiep",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-B3, L5H",
+    "THCS": "THCS-A1, L9-H",
+    "THPT": "THPT-10.1"
+   },
+   "du_lieu_co": "BL; chưa có HĐ Gốc",
+   "tieu_chi_dat": "1, 3, 4",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B10",
+   "nhom": "B",
+   "ten": "Ra quyết định, tự khẳng định",
+   "yeu_to": [
+    "DS-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-tiep",
+    "TH": "B-tiep",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-B4",
+    "THCS": "THCS-A2",
+    "THPT": "THPT-10.3"
+   },
+   "du_lieu_co": "BL; chưa có HĐ Gốc",
+   "tieu_chi_dat": "1, 2",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-C01",
+   "nhom": "C",
+   "ten": "Đàm phán, giải quyết xung đột",
+   "yeu_to": [
+    "GT-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "khi_can",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-N1",
+    "THCS": "THCS-B2",
+    "THPT": "THPT-10.4"
+   },
+   "du_lieu_co": "BL",
+   "tieu_chi_dat": "1",
+   "cach_ren": "TH: khi có xung đột lặp lại hoặc bố mẹ, con yêu cầu. Từ THCS: như nhóm B",
+   "ghi_chu": "Từ THCS là Ưu tiên tiếp theo vì đã có đợt cố định (duyệt 29/11). Giữ mã C, không đánh số lại",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-C02",
+   "nhom": "C",
+   "ten": "Dẫn dắt",
+   "yeu_to": [
+    "GT-05"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "khi_can",
+    "THCS": "B-tiep",
+    "THPT": "B-tiep"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-N2",
+    "THCS": "THCS-B5",
+    "THPT": "THPT-10.5"
+   },
+   "du_lieu_co": "BL",
+   "tieu_chi_dat": "1",
+   "cach_ren": "TH: khi con nhận vai trò (lớp trưởng, trưởng nhóm). Từ THCS: như nhóm B",
+   "ghi_chu": "Như UT-C01 (duyệt 29/11)",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-C03",
+   "nhom": "C",
+   "ten": "Công nghệ, AI",
+   "yeu_to": [
+    "DS-06"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "khi_can",
+    "THCS": "khi_can",
+    "THPT": "khi_can"
+   },
+   "dot_giao_trinh": {
+    "THCS": "THCS-A4"
+   },
+   "du_lieu_co": "CC-17, CC-18; NĐ 147/2024",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Khi con bắt đầu dùng thiết bị riêng, AI",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-C04",
+   "nhom": "C",
+   "ten": "Quản lý dự án, nguồn lực",
+   "yeu_to": [
+    "DS-02"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "khi_can",
+    "THCS": "khi_can",
+    "THPT": "khi_can"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "BL",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Khi con làm dự án dài (KHKT, sự kiện)",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-C05",
+   "nhom": "C",
+   "ten": "Tư duy hệ thống, logic",
+   "yeu_to": [
+    "TD-05"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "khi_can",
+    "THCS": "khi_can",
+    "THPT": "khi_can"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "BL",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua vòng trải nghiệm (lập trình, cờ, robot) hoặc khi con chọn hướng đó",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-C06",
+   "nhom": "C",
+   "ten": "Cảm thụ thẩm mỹ, nghệ thuật",
+   "yeu_to": [
+    "TD-08"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "khi_can",
+    "TH": "khi_can",
+    "THCS": "khi_can",
+    "THPT": "khi_can"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "BL; HĐ nhóm nghệ thuật",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua sở thích hoặc vòng trải nghiệm",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-D01",
+   "nhom": "D",
+   "ten": "Trung thực, chính trực",
+   "yeu_to": [
+    "DUC-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "nen",
+    "TH": "nen",
+    "THCS": "nen",
+    "THPT": "nen"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Đi kèm TH-B4, THCS-A4",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua nếp gia đình và đi kèm các đợt",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-D02",
+   "nhom": "D",
+   "ten": "Trách nhiệm",
+   "yeu_to": [
+    "DUC-02"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "nen",
+    "TH": "nen",
+    "THCS": "nen",
+    "THPT": "nen"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Đi kèm TH-A4, THCS-B5, THPT-11.13",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua việc nhà (UT-A02) và các đợt",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-D03",
+   "nhom": "D",
+   "ten": "Thấu cảm",
+   "yeu_to": [
+    "DUC-03"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "nen",
+    "TH": "nen",
+    "THCS": "nen",
+    "THPT": "nen"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Đi kèm TH-A3, THCS-B3, THPT-11.06",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua nếp gia đình và đi kèm các đợt",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-D04",
+   "nhom": "D",
+   "ten": "Tôn trọng, công bằng",
+   "yeu_to": [
+    "DUC-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "nen",
+    "TH": "nen",
+    "THCS": "nen",
+    "THPT": "nen"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Đi kèm TH-B5, THCS-B3, THPT-11.07",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua nếp gia đình và đi kèm các đợt",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-D05",
+   "nhom": "D",
+   "ten": "Mục đích sống, cống hiến",
+   "yeu_to": [
+    "DUC-05"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "nen",
+    "THPT": "nen"
+   },
+   "dot_giao_trinh": {
+    "THPT": "THPT-12.x"
+   },
+   "du_lieu_co": "Nội dung 15–18 tuổi",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Từ THPT, qua hướng nghiệp và dự án cộng đồng",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-N01",
+   "nhom": "N",
+   "ten": "Dinh dưỡng",
+   "yeu_to": [
+    "THAN-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "quy_tac_rieng",
+    "THPT": "quy_tac_rieng"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Quy tắc sức khỏe, BMI",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Theo spec-can-doi-va-bmi; chỉ thông tin đã kiểm chứng, gợi ý gặp bác sĩ",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-N02",
+   "nhom": "N",
+   "ten": "Thần kinh, giác quan",
+   "yeu_to": [
+    "THAN-04"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "quy_tac_rieng",
+    "THPT": "quy_tac_rieng"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "HĐ vận động (Nhánh)",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Đi kèm vận động; không chẩn đoán",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-N03",
+   "nhom": "N",
+   "ten": "Gắn bó, an toàn tâm lý",
+   "yeu_to": [
+    "TAM-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "quy_tac_rieng",
+    "THPT": "quy_tac_rieng"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Phía bố mẹ",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Là việc của bố mẹ (thời gian riêng, phản hồi ấm áp), không phải kỹ năng con rèn",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-N04",
+   "nhom": "N",
+   "ten": "Bình an, biết ơn, niềm vui",
+   "yeu_to": [
+    "TAM-05"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "quy_tac_rieng",
+    "THPT": "quy_tac_rieng"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "HĐ nghỉ, chơi tự do",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua thời gian trống và nghi thức gia đình",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-N05",
+   "nhom": "N",
+   "ten": "Tò mò",
+   "yeu_to": [
+    "TD-01"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "quy_tac_rieng",
+    "THPT": "quy_tac_rieng"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Vòng trải nghiệm (khám phá ~10%)",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Qua phần khám phá của luật cân đối",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-N06",
+   "nhom": "N",
+   "ten": "Ngôn ngữ, đọc hiểu",
+   "yeu_to": [
+    "TD-02"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "quy_tac_rieng",
+    "TH": "quy_tac_rieng",
+    "THCS": "quy_tac_rieng",
+    "THPT": "quy_tac_rieng"
+   },
+   "dot_giao_trinh": {},
+   "du_lieu_co": "Chương trình GDPT 2018; CDE-01",
+   "tieu_chi_dat": "—",
+   "cach_ren": "Theo chương trình học; mức cao hơn khi chuyên đề bật",
+   "ghi_chu": "",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 1
+  }
+ ],
+ "utn": [
+  {
+   "ma_UTN": "UTN-001",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-01",
+   "ma_UT": "UT-B01",
+   "nang_len": "B-cao",
+   "tu_cap": "TH",
+   "ly_do": "Đọc trước, thảo luận sau"
+  },
+  {
+   "ma_UTN": "UTN-002",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-02",
+   "ma_UT": "UT-D01",
+   "nang_len": "nen",
+   "tu_cap": "THCS",
+   "ly_do": "Liêm chính học thuật: thêm mục tiêu trích nguồn"
+  },
+  {
+   "ma_UTN": "UTN-003",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-02",
+   "ma_UT": "UT-C03",
+   "nang_len": "B-tiep",
+   "tu_cap": "THCS",
+   "ly_do": "Quy định AI và đạo văn"
+  },
+  {
+   "ma_UTN": "UTN-004",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-03",
+   "ma_UT": "UT-B02",
+   "nang_len": "B-cao",
+   "tu_cap": "TH",
+   "ly_do": "Phản biện, tranh biện"
+  },
+  {
+   "ma_UTN": "UTN-005",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-04",
+   "ma_UT": "UT-B08",
+   "nang_len": "B-cao",
+   "tu_cap": "THCS",
+   "ly_do": "Dự án nhóm, thuyết trình"
+  },
+  {
+   "ma_UTN": "UTN-006",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-04",
+   "ma_UT": "UT-C02",
+   "nang_len": "B-cao",
+   "tu_cap": "THPT",
+   "ly_do": "Vai trò khởi xướng, dẫn dắt từ lớp 10 (CM-04)"
+  },
+  {
+   "ma_UTN": "UTN-007",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-05",
+   "ma_UT": "UT-A01",
+   "nang_len": "bat_buoc",
+   "tu_cap": "THCS",
+   "ly_do": "Mốc tự lập sớm hơn: 2 tuần xa nhà trước khi đi"
+  },
+  {
+   "ma_UTN": "UTN-008",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-05",
+   "ma_UT": "UT-A05",
+   "nang_len": "bat_buoc",
+   "tu_cap": "THCS",
+   "ly_do": "Tài khoản, ngân sách sống xa nhà"
+  },
+  {
+   "ma_UTN": "UTN-009",
+   "chuyen_de": "CDE-01",
+   "nguon": "YC-06",
+   "ma_UT": "UT-B09",
+   "nang_len": "B-cao",
+   "tu_cap": "TH",
+   "ly_do": "Sống xa nhà ngắn ngày, sốc văn hóa"
+  }
+ ],
+ "quy_tac": [
+  {
+   "ma": "UT-R01",
+   "noi_dung": "Thứ tự xác định mức cuối: hệ thống (bảng UT) → chuyên đề nếu đang kích hoạt (UTN) → gia đình (hồ sơ định hướng, Bảng 06). Lớp sau ghi đè lớp trước."
+  },
+  {
+   "ma": "UT-R02",
+   "noi_dung": "Nhóm A chỉ được nâng (sớm hơn, mốc cao hơn), không lớp nào được hạ hay bỏ."
+  },
+  {
+   "ma": "UT-R03",
+   "noi_dung": "Mỗi học kỳ có ít nhất một đợt nhóm B. Chọn đợt có yếu tố \"Ưu tiên cao\" chưa đạt trước, rồi đến \"Ưu tiên tiếp theo\"."
+  },
+  {
+   "ma": "UT-R04",
+   "noi_dung": "Nhóm A rèn trong nếp hằng ngày, không tính vào tỷ lệ sở thích/bù/khám phá của luật Q (giống phần nền)."
+  },
+  {
+   "ma": "UT-R05",
+   "noi_dung": "Nhóm C chỉ vào kế hoạch khi bố mẹ hoặc con nêu nhu cầu, có tình huống cụ thể, hoặc chuyên đề nâng mức."
+  },
+  {
+   "ma": "UT-R06",
+   "noi_dung": "Nhóm D không xếp hạng, không đặt đợt riêng; Pal nêu nó đi kèm trong đợt hoặc việc nhà có liên quan."
+  },
+  {
+   "ma": "UT-R07",
+   "noi_dung": "Bảng mục tiêu luồng 3 hiện đủ các dòng nhóm A, B và các dòng C đã là Ưu tiên tiếp theo ở cấp sau; các dòng C, D còn lại hiện gọn; nhóm N không hiện, trừ UT-N06 Ngôn ngữ (tiếng Anh) vì là mục tiêu đo được bố mẹ hay hỏi (duyệt 29/11)."
+  },
+  {
+   "ma": "UT-R08",
+   "noi_dung": "Kiểm độ phủ bắt buộc: mỗi yếu tố trong 40 yếu tố của Bảng 1 phải có ít nhất một dòng UT, và mọi dòng của nó cùng một nhóm. Thiếu, hoặc một yếu tố nằm ở hai nhóm, thì không xuất bản bảng."
+  },
+  {
+   "ma": "UT-R09",
+   "noi_dung": "Đổi ưu tiên: không sửa dòng cũ. Đặt trang_thai=\"het_hieu_luc\", thêm phiên bản mới cùng mã UT với hieu_luc_tu mới. Không đánh số lại."
+  },
+  {
+   "ma": "UT-R10",
+   "noi_dung": "Lớp gia đình lưu trong hồ sơ của con: mã UT, mức mới, lý do, từ học kỳ nào đến học kỳ nào. Hết hạn thì tự về mức hệ thống."
+  }
+ ],
+ "lo_hong": [
+  {
+   "ma_UT": "UT-A01",
+   "yeu_to": "DS-04",
+   "ten": "Tự lập sinh hoạt",
+   "so_BL": 0,
+   "so_HD_goc": 5,
+   "viec_can_lam": "Soạn chuỗi bài luyện \"tự lo cho bản thân\" theo cấp (TH, THCS chưa có đợt riêng)"
+  },
+  {
+   "ma_UT": "UT-B03",
+   "yeu_to": "TQ-02",
+   "ten": "Thiết lập mục tiêu & Lập kế hoạch",
+   "so_BL": 5,
+   "so_HD_goc": 0,
+   "viec_can_lam": "Thêm hoặc gắn một HĐ có yếu tố này là Gốc"
+  },
+  {
+   "ma_UT": "UT-B03",
+   "yeu_to": "TQ-04",
+   "ten": "Kiên trì & Hoàn tất mục tiêu",
+   "so_BL": 4,
+   "so_HD_goc": 0,
+   "viec_can_lam": "Thêm hoặc gắn một HĐ có yếu tố này là Gốc"
+  },
+  {
+   "ma_UT": "UT-B06",
+   "yeu_to": "GT-01",
+   "ten": "Lắng nghe thấu cảm",
+   "so_BL": 8,
+   "so_HD_goc": 0,
+   "viec_can_lam": "Thêm hoặc gắn một HĐ có yếu tố này là Gốc"
+  },
+  {
+   "ma_UT": "UT-B09",
+   "yeu_to": "DS-03",
+   "ten": "Thích nghi & Linh hoạt",
+   "so_BL": 7,
+   "so_HD_goc": 0,
+   "viec_can_lam": "Thêm hoặc gắn một HĐ có yếu tố này là Gốc"
+  },
+  {
+   "ma_UT": "UT-B10",
+   "yeu_to": "DS-01",
+   "ten": "Ra quyết định",
+   "so_BL": 4,
+   "so_HD_goc": 0,
+   "viec_can_lam": "Thêm hoặc gắn một HĐ có yếu tố này là Gốc"
+  }
+ ]
+}
