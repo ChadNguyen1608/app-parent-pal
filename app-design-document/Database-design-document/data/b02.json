@@ -1,0 +1,1275 @@
+{
+ "ban": "v2 sau phản biện",
+ "moi_truong": [
+  {
+   "ma": "MT-01",
+   "lop": "Vật lý & không gian sống",
+   "thanh_phan": "Nhà, góc học, phòng ngủ, ánh sáng, tiếng ồn, thiết bị, an toàn trong nhà, thiên nhiên gần nhà",
+   "chu_the": [
+    "CT-01",
+    "CT-06"
+   ]
+  },
+  {
+   "ma": "MT-02",
+   "lop": "Gia đình",
+   "thanh_phan": "Cha mẹ, ông bà, anh chị em, người trông; nhịp sinh hoạt, cách giao tiếp, kỷ luật, sức khỏe tinh thần người lớn",
+   "chu_the": [
+    "CT-01",
+    "CT-03",
+    "CT-04",
+    "CT-06"
+   ]
+  },
+  {
+   "ma": "MT-03",
+   "lop": "Học đường & bạn bè",
+   "thanh_phan": "Thầy cô, bạn, văn hóa lớp, lịch học thêm, câu lạc bộ",
+   "chu_the": [
+    "CT-02",
+    "CT-05",
+    "CT-07",
+    "CT-08",
+    "CT-09"
+   ]
+  },
+  {
+   "ma": "MT-04",
+   "lop": "Không gian số",
+   "thanh_phan": "Thiết bị, nội dung, thuật toán, game, mạng xã hội, AI",
+   "chu_the": [
+    "CT-01",
+    "CT-05"
+   ]
+  },
+  {
+   "ma": "MT-05",
+   "lop": "Kết nối giữa các môi trường",
+   "thanh_phan": "Gia đình – trường – người trông phối hợp hay mâu thuẫn; quy tắc ở các nơi có khớp nhau không",
+   "chu_the": [
+    "CT-01",
+    "CT-02",
+    "CT-03",
+    "CT-06",
+    "CT-09"
+   ]
+  },
+  {
+   "ma": "MT-06",
+   "lop": "Biến cố & chuyển tiếp",
+   "thanh_phan": "Có em bé, chuyển nhà, chuyển trường, chuyển cấp, bố mẹ đi làm xa, ly thân, mất người thân",
+   "chu_the": [
+    "CT-01",
+    "CT-03"
+   ]
+  }
+ ],
+ "diem_kiem_tra": [
+  {
+   "ma": "MT01-1",
+   "mt": "MT-01",
+   "diem": "Góc học tập: chỗ ngồi, ánh sáng, đồ gây xao nhãng",
+   "yeu_to": [
+    "TAM-03",
+    "TQ-01",
+    "THAN-04"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Học trên giường, sofa, thiếu sáng hoặc ngay cạnh TV đang bật.",
+   "co_the_tot_hon": "Có bàn riêng nhưng mặt bàn bừa, nhiều đồ chơi trong tầm mắt.",
+   "dang_tot": "Bàn ghế vừa chiều cao, đủ sáng, mặt bàn chỉ có đồ của môn đang học.",
+   "goi_y": "Chuyển bàn ra chỗ yên tĩnh; trước giờ học cùng con dọn mặt bàn, chỉ để đồ của môn đang học.",
+   "hoat_dong": [
+    "HD05-01"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [
+    "MH-03"
+   ],
+   "can_nguon": "",
+   "nguon": [],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-2",
+   "mt": "MT-01",
+   "diem": "Thiết bị điện tử trong phòng ngủ",
+   "yeu_to": [
+    "THAN-02",
+    "DS-08"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Có TV trong phòng ngủ, hoặc con dùng điện thoại, máy tính bảng trên giường.",
+   "co_the_tot_hon": "Sạc điện thoại trong phòng ngủ, vẫn có thông báo ban đêm.",
+   "dang_tot": "Phòng ngủ tối, yên tĩnh; thiết bị để ở trạm sạc ngoài phòng.",
+   "goi_y": "Đặt trạm sạc chung ngoài phòng ngủ; tắt màn hình một khoảng trước giờ ngủ (gợi ý của Parent-Pal: khoảng 1 giờ).",
+   "hoat_dong": [
+    "HD05-07",
+    "HD05-24"
+   ],
+   "dung_cu": [
+    "CC-10"
+   ],
+   "phuong_phap": [
+    "MH-22"
+   ],
+   "can_nguon": "AAP khuyên không để thiết bị trong phòng ngủ và tắt màn hình trước ngủ, không nêu số phút; \"1 giờ\" là gợi ý của Parent-Pal.",
+   "nguon": [
+    "N2",
+    "N1"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-3",
+   "mt": "MT-01",
+   "diem": "Đồ dùng sinh hoạt vừa tầm với của con",
+   "yeu_to": [
+    "DS-04",
+    "TQ-01"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Móc áo, giá giày, sách vở, bát đũa để quá cao, con phải nhờ người lớn.",
+   "co_the_tot_hon": "Một phần vừa tầm nhưng không có chỗ cất cố định.",
+   "dang_tot": "Giá giày, móc áo, kệ sách, bình nước ngang tầm con theo tuổi; có chỗ cất cố định.",
+   "goi_y": "Gắn móc thấp, hạ ngăn đồ cá nhân, dán nhãn bằng hình.",
+   "hoat_dong": [
+    "HD05-15",
+    "HD05-01"
+   ],
+   "dung_cu": [
+    "CC-42"
+   ],
+   "phuong_phap": [
+    "MH-03"
+   ],
+   "can_nguon": "",
+   "nguon": [],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-4",
+   "mt": "MT-01",
+   "diem": "Sách trong tầm tay và chỗ vận động trong nhà",
+   "yeu_to": [
+    "TD-02",
+    "THAN-03"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Sách cất kín trong tủ cao; trong nhà không có góc nào để vận động.",
+   "co_the_tot_hon": "Có sách nhưng để lẫn lộn; ít chỗ vận động.",
+   "dang_tot": "Kệ sách mở ở phòng khách; có góc nhỏ với dây nhảy, thảm tập.",
+   "goi_y": "Đặt giỏ sách chọn lọc ngang tầm mắt con ở phòng khách; dọn một góc 2–3 m² để vận động.",
+   "hoat_dong": [
+    "HD02-01",
+    "HD01-16",
+    "HD01-01"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "nguon": [
+    "N3"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-5",
+   "mt": "MT-01",
+   "diem": "An toàn trong nhà: nước và điện",
+   "yeu_to": [
+    "THAN-05"
+   ],
+   "an_toan": true,
+   "can_uu_tien": "Xô chậu, bể nước để trẻ nhỏ tới được; ổ điện thấp không che, dây điện lộ.",
+   "co_the_tot_hon": "Đã xử lý một phần.",
+   "dang_tot": "Đã rà theo danh sách an toàn cho tuổi của con.",
+   "goi_y": "Úp xô chậu khi không dùng, đậy bể nước; che ổ điện thấp, gom dây điện.",
+   "hoat_dong": [
+    "HD06-04"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "can_nguon": "Cần nguồn chính thức (danh sách an toàn trong nhà theo tuổi).",
+   "ma_AT": "AT-15 (đề xuất); AT-09 khi có triệu chứng cấp",
+   "nguon": [],
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-6",
+   "mt": "MT-01",
+   "diem": "An toàn trong nhà: thuốc, hóa chất, pin cúc áo, nam châm nhỏ",
+   "yeu_to": [
+    "THAN-05"
+   ],
+   "an_toan": true,
+   "ma_AT": "AT-15 (đề xuất); nuốt nhầm, khó thở → AT-09 (115)",
+   "can_uu_tien": "Thuốc, chất tẩy rửa, pin nhỏ để trong tầm tay hoặc đựng trong chai nước uống.",
+   "co_the_tot_hon": "Có chỗ cất cao nhưng chưa dùng đều.",
+   "dang_tot": "Luôn cất cao hoặc trong hộp có khóa, để nguyên bao bì gốc.",
+   "goi_y": "Chọn một chỗ cất cao hoặc có khóa cho thuốc và hóa chất; không đựng hóa chất trong chai nước. Nghi con nuốt nhầm: gọi 115.",
+   "hoat_dong": [
+    "HD06-04"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "nguon": [],
+   "can_nguon": "Cần nguồn chính thức (WHO, Bộ Y tế).",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-7",
+   "mt": "MT-01",
+   "diem": "An toàn trong nhà: ban công, cửa sổ, cầu thang",
+   "yeu_to": [
+    "THAN-05"
+   ],
+   "an_toan": true,
+   "ma_AT": "AT-15 (đề xuất)",
+   "can_uu_tien": "Ban công, cửa sổ thấp không có lưới hay chặn; ghế, bàn kê sát cửa sổ.",
+   "co_the_tot_hon": "Có chắn nhưng con trèo được.",
+   "dang_tot": "Chắn chắc; không kê đồ con trèo được gần cửa sổ, ban công.",
+   "goi_y": "Gắn lưới hoặc chốt cửa sổ; dời ghế, bàn khỏi sát cửa sổ và ban công; chặn đầu cầu thang với trẻ nhỏ.",
+   "hoat_dong": [],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "nguon": [],
+   "can_nguon": "Cần nguồn mới (nguồn tìm được là AAP 2001).",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT01-8",
+   "mt": "MT-01",
+   "diem": "Đi lại: ngồi xe máy, đạp xe, qua đường",
+   "yeu_to": [
+    "THAN-05"
+   ],
+   "an_toan": true,
+   "ma_AT": "AT-09 khi có tai nạn",
+   "can_uu_tien": "Con ngồi xe máy không đội mũ bảo hiểm hoặc mũ không vừa; ngồi trước người lái.",
+   "co_the_tot_hon": "Có mũ nhưng lúc đội lúc không, quai chưa cài.",
+   "dang_tot": "Luôn đội mũ vừa cỡ đầu, cài quai; con biết quy tắc qua đường theo tuổi.",
+   "goi_y": "Mua mũ đúng cỡ đầu con, để ở chỗ dễ lấy cạnh cửa; cài quai trước khi lên xe.",
+   "hoat_dong": [
+    "HD01-12"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "nguon": [],
+   "can_nguon": "Cần đối chiếu quy định giao thông hiện hành về mũ bảo hiểm cho trẻ.",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT02-1",
+   "mt": "MT-02",
+   "diem": "Nhịp và không khí bữa ăn",
+   "yeu_to": [
+    "THAN-01",
+    "TAM-01",
+    "GT-01"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Ăn lệch giờ, bật TV, YouTube khi ăn, hoặc mỗi người một điện thoại.",
+   "co_the_tot_hon": "Ăn cùng nhau nhưng hay thúc ép, trách mắng.",
+   "dang_tot": "Ăn cùng giờ, không màn hình, trò chuyện vui vẻ; mời nếm, không ép.",
+   "goi_y": "Bữa tối cả nhà không điện thoại; nếu lịch lệch nhau thì ăn chung ít nhất vài bữa mỗi tuần. Con đếm màu rau quả trong mâm; mời nếm, không ép, không dùng đồ ăn làm thưởng hay phạt.",
+   "hoat_dong": [
+    "HD05-18",
+    "HD05-07"
+   ],
+   "dung_cu": [
+    "CC-10",
+    "CC-01"
+   ],
+   "phuong_phap": [
+    "MH-22"
+   ],
+   "can_nguon": "",
+   "nguon": [
+    "N6"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT02-2",
+   "mt": "MT-02",
+   "diem": "Người lớn nhất quán về quy tắc",
+   "yeu_to": [
+    "DUC-02",
+    "TQ-01",
+    "TAM-01"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Bố phạt mẹ bênh, hoặc ông bà phá quy tắc của bố mẹ trước mặt con.",
+   "co_the_tot_hon": "Thống nhất luật cơ bản nhưng lúc chặt lúc lỏng.",
+   "dang_tot": "Người lớn thống nhất vài luật cốt lõi và cùng một cách xử lý khi con không làm theo.",
+   "goi_y": "Người lớn họp riêng, thống nhất 3 luật cốt lõi; không tranh cãi về cách dạy con trước mặt con.",
+   "hoat_dong": [
+    "HD05-12"
+   ],
+   "dung_cu": [
+    "CC-09",
+    "CC-49"
+   ],
+   "phuong_phap": [
+    "MH-15"
+   ],
+   "can_nguon": "Số luật (3–5) là khuyến nghị thực hành.",
+   "nguon": [
+    "N4"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT02-3",
+   "mt": "MT-02",
+   "diem": "An toàn tâm lý khi con mắc lỗi",
+   "yeu_to": [
+    "TAM-01",
+    "TAM-04",
+    "DUC-01"
+   ],
+   "an_toan": true,
+   "can_uu_tien": "Quát mắng, đe dọa, đánh đòn, hoặc so sánh con với trẻ khác khi con sai.",
+   "co_the_tot_hon": "Hay cằn nhằn, thở dài thất vọng, hoặc làm hộ vì sốt ruột.",
+   "dang_tot": "Bình tĩnh lắng nghe, coi lỗi là dịp học, cùng con tìm cách sửa.",
+   "goi_y": "Dùng quy trình 5 bước khi con giận và hệ quả tự nhiên; khi bố mẹ quá mệt, tạm dừng rồi quay lại nói.",
+   "hoat_dong": [
+    "HD05-10"
+   ],
+   "dung_cu": [
+    "CC-46",
+    "CC-09",
+    "CC-48"
+   ],
+   "phuong_phap": [
+    "MH-23",
+    "MH-15"
+   ],
+   "can_nguon": "",
+   "nguon": [
+    "N4"
+   ],
+   "ma_AT": "AT-04 khi có đòn roi gây thương tích; AT-03 khi con kể bị xâm hại",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT02-4",
+   "mt": "MT-02",
+   "diem": "Sức lực của người lớn chăm con",
+   "yeu_to": [
+    "TAM-01"
+   ],
+   "an_toan": true,
+   "can_uu_tien": "Người chăm con chính mệt rã rời nhiều tuần, khó ngủ, khó giữ bình tĩnh với con.",
+   "co_the_tot_hon": "Hay mệt, ít thời gian cho mình.",
+   "dang_tot": "Có người chia việc, có thời gian nghỉ, biết tìm hỗ trợ khi cần.",
+   "goi_y": "Chia việc giữa người lớn, nhờ người thân đỡ một buổi; nếu buồn chán, lo âu kéo dài thì gặp bác sĩ hoặc chuyên gia tâm lý.",
+   "hoat_dong": [],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "can_nguon": "WHO 2020 chỉ khuyến nghị hỗ trợ sức khỏe tâm thần của mẹ; áp cho người chăm sóc khác là gợi ý của Parent-Pal.",
+   "nguon": [
+    "N5"
+   ],
+   "ma_AT": "AT-16 (đề xuất)",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT02-5",
+   "mt": "MT-02",
+   "diem": "Con ở nhà một mình hoặc tự đi học",
+   "yeu_to": [
+    "THAN-05",
+    "DS-04"
+   ],
+   "an_toan": true,
+   "ma_AT": "AT-08 khi mất liên lạc",
+   "can_uu_tien": "Con tự ở nhà hoặc tự đi học nhưng chưa được dặn cách xử lý.",
+   "co_the_tot_hon": "Đã dặn nhưng chưa thử.",
+   "dang_tot": "Con biết gọi ai, mở cửa cho ai, đã thử ở nhà một mình thời gian ngắn.",
+   "goi_y": "Bố mẹ quyết khi nào con sẵn sàng; thử 15 phút trước rồi tăng dần; dán số điện thoại bố mẹ và 111, 113, 115 cạnh cửa.",
+   "hoat_dong": [
+    "HD05-06"
+   ],
+   "dung_cu": [
+    "CC-44"
+   ],
+   "phuong_phap": [
+    "MH-11"
+   ],
+   "nguon": [
+    "N7"
+   ],
+   "can_nguon": "AAP không nêu tuổi cố định; chưa có quy định tuổi của Việt Nam.",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT03-1",
+   "mt": "MT-03",
+   "diem": "Văn hóa lớp học và cách thầy cô phản hồi",
+   "yeu_to": [
+    "TAM-01",
+    "TD-01",
+    "TD-03"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Con sợ phát biểu vì sợ bị chê cười, bị phạt; chủ yếu chép bài mẫu.",
+   "co_the_tot_hon": "Thầy cô nhiệt tình nhưng lớp đông, ít trao đổi riêng.",
+   "dang_tot": "Con được hỏi, được sai, được tôn trọng nhịp riêng.",
+   "goi_y": "Trao đổi định kỳ với giáo viên chủ nhiệm về tính khí con; ở nhà cho con đặt câu hỏi và tranh luận nhẹ.",
+   "hoat_dong": [
+    "HD02-01",
+    "HD05-12"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [
+    "MH-08"
+   ],
+   "can_nguon": "",
+   "nguon": [],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT03-2",
+   "mt": "MT-03",
+   "diem": "Nhóm bạn chơi cùng",
+   "yeu_to": [
+    "GT-03",
+    "GT-04",
+    "DUC-04"
+   ],
+   "an_toan": true,
+   "can_uu_tien": "Con bị cô lập, bị bắt nạt, hoặc bị nhóm bạn rủ làm điều không nên.",
+   "co_the_tot_hon": "Ít bạn thân, chủ yếu chơi qua game trực tuyến.",
+   "dang_tot": "Có nhóm bạn cùng sở thích lành mạnh (thể thao, đọc sách, câu lạc bộ).",
+   "goi_y": "Cho con tham gia 1–2 câu lạc bộ ngoài giờ; nếu có dấu hiệu bắt nạt, làm theo quy trình an toàn và báo nhà trường.",
+   "hoat_dong": [
+    "HD01-04",
+    "HD06-03"
+   ],
+   "dung_cu": [
+    "CC-45",
+    "CC-44"
+   ],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "ma_AT": "AT-05 (bắt nạt); AT-12 nếu con gây hại bạn lặp lại",
+   "ghi_chu": "Chỉ chuyển sang lớp an toàn khi bố mẹ kể dấu hiệu cụ thể; không gắn nhãn bạn của con.",
+   "nguon": []
+  },
+  {
+   "ma": "MT03-3",
+   "mt": "MT-03",
+   "diem": "Tải lịch học (học thêm, gia sư, lớp năng khiếu) và thời gian trống",
+   "yeu_to": [
+    "THAN-02",
+    "TAM-05",
+    "TD-04"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Học thêm kín lịch đến tối muộn, ngủ dưới chuẩn theo tuổi, không có giờ chơi tự do.",
+   "co_the_tot_hon": "Lịch khá dày nhưng vẫn đủ ngủ.",
+   "dang_tot": "Cân bằng học, vận động (trung bình 60 phút mỗi ngày trong tuần), ngủ đủ theo tuổi và có khoảng trống tự do.",
+   "goi_y": "Giảm học thêm nếu lịch làm con ngủ dưới chuẩn theo tuổi (THAN-02) hoặc kiệt sức; dùng quy tắc lập lịch và cân đối trụ cột.",
+   "hoat_dong": [],
+   "dung_cu": [],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "nguon": [
+    "N1",
+    "N3"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT04-1",
+   "mt": "MT-04",
+   "diem": "Nội dung và cách kiểm soát thiết bị",
+   "yeu_to": [
+    "DS-07",
+    "TAM-03",
+    "DS-08"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Con tự xem video ngắn theo đề xuất của thuật toán, một mình trong phòng đóng cửa.",
+   "co_the_tot_hon": "Có cài kiểm soát nhưng video ngắn không giới hạn.",
+   "dang_tot": "Dùng thiết bị ở không gian chung, nội dung đã lọc theo tuổi, có giờ giới hạn.",
+   "goi_y": "Cài chế độ kiểm soát của cha mẹ (ví dụ Family Link, YouTube Kids); chuyển máy ra phòng khách.",
+   "hoat_dong": [
+    "HD05-07"
+   ],
+   "dung_cu": [
+    "CC-10"
+   ],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "nguon": [
+    "N2"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT04-2",
+   "mt": "MT-04",
+   "diem": "Quy tắc dùng AI và trung thực khi học",
+   "yeu_to": [
+    "DUC-01",
+    "TD-03",
+    "DS-06"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Dùng AI làm hộ cả bài rồi chép nguyên văn.",
+   "co_the_tot_hon": "Dùng AI tra cứu nhưng tin tuyệt đối, không kiểm chứng.",
+   "dang_tot": "Dùng AI để gợi ý và phản biện, kiểm chứng lại qua nguồn khác.",
+   "goi_y": "Thống nhất giao thức dùng AI 3 bước và cách kiểm chứng SIFT.",
+   "hoat_dong": [
+    "HD04-08"
+   ],
+   "dung_cu": [
+    "CC-18",
+    "CC-17"
+   ],
+   "phuong_phap": [],
+   "can_nguon": "UNICEF viết cho nhà làm chính sách; lời khuyên cho cha mẹ là gợi ý của Parent-Pal.",
+   "nguon": [
+    "N10"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT04-3",
+   "mt": "MT-04",
+   "diem": "Ứng xử trên mạng và an toàn dữ liệu cá nhân",
+   "yeu_to": [
+    "DUC-03",
+    "DS-07"
+   ],
+   "an_toan": true,
+   "can_uu_tien": "Dùng tài khoản ẩn danh công kích người khác; chia sẻ công khai thông tin cá nhân; người lạ xin ảnh.",
+   "co_the_tot_hon": "Chưa biết bảo mật 2 lớp, dễ bấm link lạ.",
+   "dang_tot": "Tôn trọng người khác trên mạng, bảo mật tài khoản, biết từ chối và kể lại.",
+   "goi_y": "Diễn tập an toàn mạng và lập thỏa thuận dùng mạng của gia đình.",
+   "hoat_dong": [
+    "HD04-09"
+   ],
+   "dung_cu": [
+    "CC-45",
+    "CC-49"
+   ],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "ma_AT": "AT-06 (người lạ trên mạng)",
+   "nguon": [
+    "N10"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT05-1",
+   "mt": "MT-05",
+   "diem": "Gia đình và nhà trường trao đổi hai chiều",
+   "yeu_to": [
+    "TAM-01",
+    "TQ-01"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Chỉ nghe từ trường khi con có chuyện; quy tắc ở nhà và ở trường trái ngược.",
+   "co_the_tot_hon": "Có nhóm lớp nhưng chỉ nhận thông báo.",
+   "dang_tot": "Bố mẹ biết lịch, yêu cầu của lớp; có kênh trao đổi riêng khi cần.",
+   "goi_y": "Hẹn giáo viên chủ nhiệm đầu kỳ; dùng chung cách nhắc việc ở nhà với cách lớp đang làm.",
+   "hoat_dong": [],
+   "dung_cu": [
+    "CC-42"
+   ],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "nguon": [],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT05-2",
+   "mt": "MT-05",
+   "diem": "Bố mẹ quyết, người trông cùng giữ",
+   "yeu_to": [
+    "TQ-01",
+    "DS-04"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Mỗi người trông một kiểu, con không biết theo quy tắc nào.",
+   "co_the_tot_hon": "Thống nhất một phần.",
+   "dang_tot": "Có danh sách ngắn những việc con tự làm và quy tắc màn hình mà mọi người cùng giữ.",
+   "goi_y": "Bố mẹ chọn vài việc con tự làm và giờ màn hình, viết ra, nhờ ông bà hoặc người trông cùng giữ; cảm ơn trước khi nhờ.",
+   "hoat_dong": [
+    "HD05-15"
+   ],
+   "dung_cu": [
+    "CC-42"
+   ],
+   "phuong_phap": [],
+   "can_nguon": "",
+   "nguon": [],
+   "ma_AT": "",
+   "ghi_chu": ""
+  },
+  {
+   "ma": "MT06-1",
+   "mt": "MT-06",
+   "diem": "Có biến cố hoặc chuyển tiếp trong gia đình",
+   "yeu_to": [
+    "TAM-01",
+    "TAM-04",
+    "DS-03"
+   ],
+   "an_toan": false,
+   "can_uu_tien": "Con không được báo trước, không được giải thích; nề nếp bị đảo lộn kéo dài.",
+   "co_the_tot_hon": "Đã báo cho con nhưng nề nếp còn xáo trộn.",
+   "dang_tot": "Con được báo trước theo cách hợp tuổi, được hỏi, nề nếp chính được giữ.",
+   "goi_y": "Báo trước, giải thích ngắn theo tuổi; giữ vài nếp cố định (bữa tối, đi ngủ); để ý dấu hiệu con khó thích nghi kéo dài.",
+   "hoat_dong": [
+    "HD05-24",
+    "HD05-10"
+   ],
+   "dung_cu": [],
+   "phuong_phap": [
+    "MH-22",
+    "MH-23"
+   ],
+   "can_nguon": "Chi tiết theo từng biến cố làm ở phần tình huống.",
+   "nguon": [
+    "N9"
+   ],
+   "ma_AT": "",
+   "ghi_chu": ""
+  }
+ ],
+ "chu_the": [
+  {
+   "ma": "CT-01",
+   "ten": "Cha mẹ",
+   "lop": [
+    "MT-01",
+    "MT-02",
+    "MT-04",
+    "MT-05",
+    "MT-06"
+   ],
+   "vai_tro": "Nền an toàn tâm lý và làm gương: giữ nhịp sinh hoạt, kết nối, đặt giới hạn, chọn hoạt động.",
+   "nguyen_tac": [
+    "Kết nối cảm xúc trước, sửa hành vi sau.",
+    "Làm gương trực tiếp: muốn con đọc sách thì bố mẹ cầm sách.",
+    "Khen nỗ lực và cách làm, không chỉ khen thông minh hay điểm số."
+   ],
+   "loi": [
+    "Cầm điện thoại khi đang chơi hoặc nói chuyện với con.",
+    "Làm hộ con việc nhà, bài học vì sốt ruột.",
+    "Dán nhãn tiêu cực (\"con lười\", \"con nhút nhát\")."
+   ],
+   "cau": [
+    [
+     "Sao con hậu đậu làm đổ nước thế!",
+     "Nước đổ rồi, con lấy khăn lau cùng mẹ nhé."
+    ],
+    [
+     "Con mẹ thông minh nhất lớp!",
+     "Mẹ thấy tuần này con kiên trì luyện mỗi tối."
+    ]
+   ],
+   "phuong_phap": [
+    "MH-14",
+    "MH-15",
+    "MH-23",
+    "MH-11"
+   ],
+   "dung_cu": [
+    "CC-19",
+    "CC-30",
+    "CC-46"
+   ],
+   "hoat_dong": [
+    "HD05-11",
+    "HD05-10",
+    "HD05-18"
+   ],
+   "ky_nang_nguoi_lon": [
+    "TAM-03",
+    "GT-01"
+   ]
+  },
+  {
+   "ma": "CT-02",
+   "ten": "Giáo viên",
+   "lop": [
+    "MT-03",
+    "MT-05"
+   ],
+   "vai_tro": "Thiết kế trải nghiệm học, quan sát không phán xét, điều chỉnh độ khó; phối hợp với gia đình.",
+   "nguyen_tac": [
+    "Tôn trọng nhịp phát triển và tính khí riêng của từng trẻ.",
+    "Đặt câu hỏi gợi mở thay vì đưa đáp án.",
+    "Cho phép sai để học."
+   ],
+   "loi": [
+    "So sánh công khai học sinh trước lớp.",
+    "Dùng bảng xếp hạng thi đua với trẻ đang sợ sai.",
+    "Ép học khi trẻ đang quá tải."
+   ],
+   "cau": [
+    [
+     "Bài dễ thế này mà cũng sai à?",
+     "Cách này chưa ra kết quả đúng, con thử kiểm tra lại từ bước nào nhé?"
+    ]
+   ],
+   "phuong_phap": [
+    "MH-01",
+    "MH-08",
+    "MH-10",
+    "MH-11"
+   ],
+   "dung_cu": [],
+   "hoat_dong": [],
+   "ky_nang_nguoi_lon": [],
+   "ghi_chu": "Pal không nói với giáo viên. Pal giúp cha mẹ trao đổi với giáo viên (câu mẫu, nội dung cần hỏi)."
+  },
+  {
+   "ma": "CT-03",
+   "ten": "Ông bà",
+   "lop": [
+    "MT-02",
+    "MT-05",
+    "MT-06"
+   ],
+   "vai_tro": "Gắn kết thế hệ, kể chuyện gia đình và văn hóa, hỗ trợ chăm sóc hằng ngày.",
+   "nguyen_tac": [
+    "Thống nhất với cha mẹ về giới hạn an toàn và quy tắc cốt lõi.",
+    "Kể chuyện gia đình, truyền thống để con hiểu gốc gác và biết ơn."
+   ],
+   "loi": [
+    "Bênh cháu khi bố mẹ đang để con chịu hệ quả tự nhiên.",
+    "Đút ăn, mặc đồ, làm hộ mọi việc khiến cháu mất tự lập.",
+    "Cho xem điện thoại, TV để dỗ ăn."
+   ],
+   "cau": [
+    [
+     "Ông bà đừng chiều cháu nữa, hư hết rồi!",
+     "Con biết ông bà thương cháu. Cháu đang tập tự xúc ăn để vào lớp 1 tự tin hơn, ông bà cùng cổ vũ cháu tự làm nhé!"
+    ]
+   ],
+   "cau_cho": "Câu mẫu để cha mẹ nói với ông bà.",
+   "phuong_phap": [
+    "MH-13",
+    "MH-22"
+   ],
+   "dung_cu": [
+    "CC-29"
+   ],
+   "hoat_dong": [
+    "HD02-27",
+    "HD01-03",
+    "HD05-18",
+    "HD05-10"
+   ],
+   "ky_nang_nguoi_lon": []
+  },
+  {
+   "ma": "CT-04",
+   "ten": "Anh chị em",
+   "lop": [
+    "MT-02"
+   ],
+   "vai_tro": "Bạn chơi hằng ngày; nơi con tập chia sẻ, đợi lượt, thương lượng và giải quyết xung đột.",
+   "nguyen_tac": [
+    "Xung đột nhỏ là dịp tập giao tiếp và thương lượng.",
+    "Tôn trọng đồ dùng và không gian riêng của mỗi con.",
+    "Không so sánh các con với nhau."
+   ],
+   "loi": [
+    "Bố mẹ luôn làm quan tòa phân xử thắng – thua.",
+    "Bắt anh chị luôn phải nhường em vô điều kiện.",
+    "So sánh \"sao không được như anh\"."
+   ],
+   "cau": [
+    [
+     "Con là anh phải nhường em chứ!",
+     "Hai con đều muốn chơi món này. Mẹ tin hai con tự bàn được cách chia lượt trong 2 phút."
+    ]
+   ],
+   "cau_cho": "Câu mẫu của cha mẹ khi hai con tranh giành.",
+   "phuong_phap": [
+    "MH-11"
+   ],
+   "dung_cu": [
+    "CC-47"
+   ],
+   "hoat_dong": [
+    "HD02-12",
+    "HD06-11"
+   ],
+   "ky_nang_nguoi_lon": []
+  },
+  {
+   "ma": "CT-05",
+   "ten": "Bạn bè",
+   "lop": [
+    "MT-03",
+    "MT-04"
+   ],
+   "vai_tro": "Nơi con thuộc về một nhóm, tập hợp tác, chịu áp lực đồng trang lứa và tự khẳng định.",
+   "nguyen_tac": [
+    "Biết bạn của con là ai, không tra hỏi.",
+    "Tạo dịp gặp bạn ngoài đời (câu lạc bộ, rủ bạn về nhà)."
+   ],
+   "loi": [
+    "Cấm chơi với bạn mà không giải thích.",
+    "Chê bạn của con trước mặt con."
+   ],
+   "cau": [
+    [
+     "Không được chơi với đứa đó nữa!",
+     "Mẹ thấy lo khi bạn ấy rủ con trốn học. Con nghĩ sao về chuyện đó?"
+    ]
+   ],
+   "cau_cho": "Câu mẫu của cha mẹ.",
+   "phuong_phap": [
+    "MH-12"
+   ],
+   "dung_cu": [
+    "CC-45",
+    "CC-44"
+   ],
+   "hoat_dong": [
+    "HD01-04",
+    "HD06-03"
+   ],
+   "ky_nang_nguoi_lon": []
+  },
+  {
+   "ma": "CT-06",
+   "ten": "Người giúp việc, người trông trẻ",
+   "lop": [
+    "MT-01",
+    "MT-02",
+    "MT-05"
+   ],
+   "vai_tro": "Chăm sóc hằng ngày khi bố mẹ đi làm; giữ nếp sinh hoạt theo thống nhất.",
+   "nguyen_tac": [
+    "Có danh sách ngắn những việc con tự làm và quy tắc màn hình.",
+    "Biết hoạt động nào con được tự chơi và khu vực an toàn."
+   ],
+   "loi": [
+    "Cho xem màn hình để giữ trẻ yên.",
+    "Làm hộ mọi việc."
+   ],
+   "cau": [
+    [
+     "Chị cứ cho cháu xem điện thoại cho đỡ quấy.",
+     "Chiều nay cháu chơi xếp hình hoặc vẽ ở góc phòng khách nhé chị; điện thoại chỉ sau 5 giờ, 20 phút."
+    ]
+   ],
+   "cau_cho": "Câu mẫu để cha mẹ dặn người trông.",
+   "phuong_phap": [
+    "MH-22"
+   ],
+   "dung_cu": [
+    "CC-42"
+   ],
+   "hoat_dong": [],
+   "ky_nang_nguoi_lon": [],
+   "ghi_chu": "Gắn với chế độ trông \"nguoi_trong\" của quy tắc R."
+  },
+  {
+   "ma": "CT-07",
+   "ten": "Huấn luyện viên, người hướng dẫn câu lạc bộ",
+   "lop": [
+    "MT-03"
+   ],
+   "vai_tro": "Dạy kỹ năng chuyên môn (thể thao, nghệ thuật, STEM); giữ an toàn kỹ thuật.",
+   "nguyen_tac": [
+    "Có chuyên môn và cách dạy hợp tuổi.",
+    "Ưu tiên kỹ thuật và an toàn hơn thành tích."
+   ],
+   "loi": [
+    "Ép tập quá tải, tập khi đau.",
+    "Chê bai, la mắng trẻ trước nhóm."
+   ],
+   "cau": [],
+   "phuong_phap": [
+    "MH-11",
+    "MH-07"
+   ],
+   "dung_cu": [],
+   "hoat_dong": [
+    "HD01-20",
+    "HD01-14"
+   ],
+   "ky_nang_nguoi_lon": [],
+   "ghi_chu": "Pal gợi ý những điều cha mẹ nên hỏi khi chọn câu lạc bộ (bảng Câu lạc bộ)."
+  },
+  {
+   "ma": "CT-08",
+   "ten": "Gia sư, người dạy thêm",
+   "lop": [
+    "MT-03"
+   ],
+   "vai_tro": "Dạy thêm kiến thức theo nhu cầu; giúp con theo kịp, không làm bài hộ.",
+   "nguyen_tac": [
+    "Dạy cách làm, không làm hộ bài.",
+    "Báo bố mẹ điều con còn vướng, không chỉ báo điểm."
+   ],
+   "loi": [
+    "Làm bài hộ để kịp nộp.",
+    "Dạy trước chương trình quá xa.",
+    "Kéo dài buổi học vào giờ ngủ."
+   ],
+   "cau": [
+    [
+     "Thầy cứ cho cháu làm thật nhiều đề.",
+     "Thầy giúp cháu hiểu chỗ hay sai, buổi học kết thúc trước 8 giờ tối nhé."
+    ]
+   ],
+   "cau_cho": "Câu mẫu để cha mẹ trao đổi với gia sư.",
+   "phuong_phap": [
+    "MH-20",
+    "MH-11"
+   ],
+   "dung_cu": [
+    "CC-51"
+   ],
+   "hoat_dong": [
+    "HD02-14"
+   ],
+   "ky_nang_nguoi_lon": [],
+   "ghi_chu": "Gắn với điểm kiểm tra tải lịch học MT03-3."
+  },
+  {
+   "ma": "CT-09",
+   "ten": "Phụ huynh khác, nhóm Zalo lớp",
+   "lop": [
+    "MT-03",
+    "MT-05"
+   ],
+   "vai_tro": "Nguồn thông tin của lớp và áp lực so sánh (điện thoại, học thêm, quà, đi chơi).",
+   "nguyen_tac": [
+    "Lấy thông tin, không lấy áp lực.",
+    "Thống nhất với vài phụ huynh về điện thoại, sinh nhật, đi chơi thì dễ giữ hơn."
+   ],
+   "loi": [
+    "So sánh con với con nhà khác.",
+    "Mua theo vì \"cả lớp đều có\".",
+    "Đăng ảnh, thông tin của trẻ khác."
+   ],
+   "cau": [
+    [
+     "Cả lớp có điện thoại rồi, mua cho con thôi.",
+     "Mình hỏi thử vài phụ huynh khác, nếu nhiều nhà cùng chờ đến lớp 6 thì con cũng dễ chịu hơn."
+    ]
+   ],
+   "cau_cho": "Câu mẫu của cha mẹ (tự nói với mình hoặc với phụ huynh khác).",
+   "phuong_phap": [],
+   "dung_cu": [
+    "CC-49"
+   ],
+   "hoat_dong": [],
+   "ky_nang_nguoi_lon": [],
+   "ghi_chu": "Pal không đọc nhóm Zalo; chỉ dùng những gì bố mẹ kể."
+  }
+ ],
+ "tham_so": [
+  {
+   "nhom": "Không gian trong nhà",
+   "ma": "KG_NHA",
+   "gia_tri": "Rất chật (dưới 3 m² trống); nhà còn lại: không khóa",
+   "khoa": "Hoạt động cần nhiều chỗ trong nhà (space ≥ 3 m²).",
+   "uu_tien": "Hoạt động ở nhà cần ít chỗ (space ≤ 2).",
+   "so_khoa": 4,
+   "so_uu": 77,
+   "vi_du_khoa": [
+    "Board game chiến thuật (Catan, Splendor…)",
+    "Chơi nhạc cụ cá nhân (piano, guitar, ukulele, sáo)",
+    "Múa, nhảy & chuyển động biểu cảm",
+    "Lắp ráp mô hình & kết cấu cơ học (Lego, gỗ, giấy cứng)"
+   ],
+   "hanh_dong": "khóa"
+  },
+  {
+   "nhom": "Sân, công viên gần nhà",
+   "ma": "KG_NGOAI",
+   "gia_tri": "Không có",
+   "khoa": "Hoạt động chỉ làm được ngoài trời (không có cách làm trong nhà, cơ sở chuyên). Không khóa việc gắn vào sinh hoạt (đi bộ sau bữa tối quanh nhà).",
+   "uu_tien": "Hoạt động trong nhà và nơi công cộng gần nhà.",
+   "so_khoa": 4,
+   "so_uu": 84,
+   "vi_du_khoa": [
+    "Chạy bộ sức bền",
+    "Đạp xe sức bền",
+    "Đi bộ giác quan ở công viên, vườn, khu rừng có quản lý",
+    "Cắm trại thực địa & kỹ năng hướng đạo"
+   ],
+   "hanh_dong": "khóa"
+  },
+  {
+   "nhom": "Sân, công viên gần nhà",
+   "ma": "KG_NGOAI",
+   "gia_tri": "Có",
+   "khoa": "Không khóa.",
+   "uu_tien": "Thêm điểm cho hoạt động ngoài trời.",
+   "so_khoa": 0,
+   "so_uu": 25,
+   "vi_du_khoa": [],
+   "hanh_dong": "khóa"
+  },
+  {
+   "nhom": "Thời gian của bố mẹ",
+   "ma": "TG_BOME",
+   "gia_tri": "Rất bận (10–15 phút mỗi ngày)",
+   "khoa": "Dời sang cuối tuần (không bỏ): hoạt động cần người lớn chơi cùng hoặc kèm sát, buổi trên 15 phút. Không dời việc gắn vào sinh hoạt sẵn có (bữa cơm, đi bộ sau bữa tối).",
+   "uu_tien": "Hoạt động người lớn làm cùng 10–15 phút (giờ chơi con dẫn, trò chuyện cuối ngày) và hoạt động con tự chơi.",
+   "so_khoa": 13,
+   "so_uu": 57,
+   "vi_du_khoa": [
+    "Đạp xe sức bền",
+    "Thí nghiệm khoa học & quan sát tự nhiên",
+    "Mộc mini & sửa đồ đơn giản (không dùng điện)",
+    "Lập trình không máy tính (unplugged coding)",
+    "Học tập & sáng tạo cùng AI có kiểm chứng",
+    "Diễn tập an toàn mạng & quản lý dấu chân số"
+   ],
+   "hanh_dong": "dời sang cuối tuần"
+  },
+  {
+   "nhom": "Thời gian của bố mẹ",
+   "ma": "TG_BOME",
+   "gia_tri": "Linh hoạt (30 phút trở lên, có cuối tuần)",
+   "khoa": "Không khóa.",
+   "uu_tien": "Hoạt động làm cùng con (bếp, đi chợ, dã ngoại).",
+   "so_khoa": 0,
+   "so_uu": 26,
+   "vi_du_khoa": [],
+   "hanh_dong": "khóa"
+  },
+  {
+   "nhom": "Ngân sách",
+   "ma": "NS",
+   "gia_tri": "Gần như 0 đồng (dùng đồ có sẵn)",
+   "khoa": "Khóa: chi phí mức 3. Mức 2: hạ ưu tiên, Pal gợi ý cách làm rẻ (sân công cộng, mượn đồ, lớp miễn phí dịp hè).",
+   "uu_tien": "Hoạt động mức chi phí 0.",
+   "so_khoa": 2,
+   "so_uu": 38,
+   "vi_du_khoa": [
+    "Tập sức mạnh & phòng gym cho thiếu niên",
+    "Parkour cơ bản (lớp có huấn luyện viên)"
+   ],
+   "hanh_dong": "khóa mức 3, hạ ưu tiên mức 2"
+  },
+  {
+   "nhom": "Ngân sách",
+   "ma": "NS",
+   "gia_tri": "Vừa phải",
+   "khoa": "Hạ ưu tiên chi phí mức 3; Pal hỏi lại nếu bố mẹ muốn.",
+   "uu_tien": "—",
+   "so_khoa": 2,
+   "so_uu": 0,
+   "vi_du_khoa": [
+    "Tập sức mạnh & phòng gym cho thiếu niên",
+    "Parkour cơ bản (lớp có huấn luyện viên)"
+   ],
+   "hanh_dong": "hạ ưu tiên"
+  },
+  {
+   "nhom": "Người trông con (bố mẹ chọn, Pal chỉ hỏi để biết)",
+   "ma": "NGUOI_TRONG",
+   "gia_tri": "Bố mẹ / Ông bà, người giúp việc / Con tự ở nhà / CLB hè bán trú",
+   "khoa": "Theo quy tắc R (spec lập lịch): tự ở nhà chỉ còn hoạt động không cần người chơi cùng và ở trong nhà; có người trông thì ưu tiên tự chơi, trong nhà trừ khi có khu an toàn.",
+   "uu_tien": "Có ông bà: thêm hoạt động gắn kết thế hệ và gửi kèm câu mẫu CT-03. Có người giúp việc: gửi kèm danh sách dặn dò CT-06.",
+   "so_khoa": null,
+   "so_uu": null,
+   "vi_du_khoa": [],
+   "hanh_dong": "khóa"
+  },
+  {
+   "nhom": "Ngoại lệ",
+   "ma": "AN_TOAN",
+   "gia_tri": "Kỹ năng an toàn: Bơi lội & kỹ năng sinh tồn dưới nước; Sơ cứu & ứng phó khẩn cấp",
+   "khoa": "Không bao giờ khóa theo không gian, thời gian hay ngân sách.",
+   "uu_tien": "Pal gợi ý cách làm gần nhà hoặc rẻ (hồ bơi công cộng, lớp bơi hè, lớp sơ cứu của hội Chữ thập đỏ).",
+   "hanh_dong": "",
+   "so_khoa": null,
+   "so_uu": null,
+   "vi_du_khoa": []
+  }
+ ],
+ "tinh_khi_chuyen_sang_tinh_huong": [
+  [
+   "Hiếu động, năng lượng cao",
+   "SIT-01"
+  ],
+  [
+   "Cầu toàn, sợ sai, dễ nản",
+   "SIT-07"
+  ],
+  [
+   "Hướng nội, nhút nhát",
+   "SIT-03"
+  ]
+ ],
+ "nguon": {
+  "N1": "AASM/AAP 2016 – giờ ngủ theo tuổi",
+  "N2": "AAP 2024 – kế hoạch dùng màn hình gia đình",
+  "N3": "WHO 2020 – vận động thể lực",
+  "N4": "WHO 2021 – bạo lực với trẻ em",
+  "N5": "WHO 2020 – cải thiện phát triển trẻ thơ",
+  "N6": "Raising Children Network 2023 – trẻ kén ăn",
+  "N7": "AAP 2023 – trẻ ở nhà một mình",
+  "N9": "Raising Children Network 2023 – chuẩn bị cho con khi có em bé",
+  "N10": "UNICEF 2021 – hướng dẫn chính sách AI cho trẻ em"
+ },
+ "phan_bien_khong_ap": [
+  [
+   "Luật so sánh nhiều địa điểm sai (HD01-01, HD01-02)",
+   "Không áp: luật chỉ khóa khi mọi địa điểm đều bị loại; HD01-01, HD01-02 không bị khóa."
+  ],
+  [
+   "Quy tắc tự ở nhà không lọc tuổi",
+   "Không áp: bộ gợi ý lọc tuổi trước khi áp quy tắc R."
+  ],
+  [
+   "Bơi bị khóa theo không gian",
+   "Đúng một phần: bơi không bị khóa theo không gian, nhưng bị khóa theo thời gian và ngân sách. Đã sửa bằng ngoại lệ kỹ năng an toàn."
+  ],
+  [
+   "N8 (báo PLO, chỉ có trang chủ), N11 (AAP 2001)",
+   "Không dùng làm nguồn; giữ \"cần nguồn\"."
+  ],
+  [
+   "Đặt điểm xe máy vào lớp Không gian số",
+   "Chuyển sang lớp Vật lý (MT01-8)."
+  ]
+ ],
+ "thieu_space": [
+  "HD01-03",
+  "HD01-05",
+  "HD01-07",
+  "HD01-11",
+  "HD02-05",
+  "HD02-07",
+  "HD02-08",
+  "HD03-02",
+  "HD03-04",
+  "HD03-08",
+  "HD04-02",
+  "HD04-04",
+  "HD04-05",
+  "HD04-06",
+  "HD04-07",
+  "HD04-08",
+  "HD04-09",
+  "HD05-01",
+  "HD05-02",
+  "HD05-03",
+  "HD05-05",
+  "HD05-07",
+  "HD05-08",
+  "HD06-02",
+  "HD06-04",
+  "HD06-05",
+  "HD06-06",
+  "HD06-08"
+ ],
+ "sua_ma": [
+  [
+   "02C Không gian",
+   "HD01-09 (Đạp xe)",
+   "HD01-12 Đạp xe sức bền",
+   "HD01-09 là Yoga, giãn cơ"
+  ],
+  [
+   "02C Không gian",
+   "HD03-04 (Origami)",
+   "HD03-06 Gấp giấy origami…",
+   "HD03-04 là Nhiếp ảnh"
+  ],
+  [
+   "02C Không gian",
+   "HD04-08 (Lập trình không máy tính)",
+   "HD04-05 Lập trình không máy tính",
+   "HD04-08 là Học cùng AI"
+  ],
+  [
+   "02C Ngân sách",
+   "HD04-03 (Robotics)",
+   "HD04-02 Mạch điện & robotics",
+   "HD04-03 là May vá"
+  ],
+  [
+   "02C Tính khí",
+   "HD03-03 (Nặn đất sét)",
+   "HD03-05 Nặn đất sét, làm gốm",
+   "HD03-03 là Vẽ tự do"
+  ],
+  [
+   "02C Tính khí",
+   "HD03-06 (Vẽ tự do)",
+   "HD03-03 Vẽ tự do, màu nước",
+   "HD03-06 là Origami"
+  ],
+  [
+   "02C Tính khí",
+   "HD06-07 (Chăm vật nuôi)",
+   "HD06-06 Chăm sóc vật nuôi",
+   "HD06-07 là Thiện nguyện"
+  ],
+  [
+   "02C Không gian",
+   "HD06-01 (Tắm rừng)",
+   "HD06-01 Đi bộ giác quan ở nơi có quản lý",
+   "Đã đổi tên ở v5"
+  ],
+  [
+   "02A MT02-1, 02C",
+   "HD05-18 (Đĩa nhiều màu, trò chơi)",
+   "HD05-18 Bữa cơm gia đình",
+   "Đã đổi tên; bỏ trò chơi hóa bữa ăn"
+  ],
+  [
+   "02A MT02-3",
+   "\"Kịch bản đồng hành 5 bước\"",
+   "CC-46 Quy trình 5 bước khi con giận",
+   "Thêm mã dụng cụ"
+  ],
+  [
+   "02B CT-03",
+   "HD01-03 trong cột Công cụ/Phương pháp",
+   "Cột Hoạt động riêng",
+   "Tách 3 cột: phương pháp, dụng cụ, hoạt động"
+  ],
+  [
+   "02C Thời gian",
+   "BL-0010 (Dừng lại và thở)",
+   "Bỏ khỏi luật ưu tiên",
+   "Bài luyện đi kèm hoạt động, không gợi ý riêng"
+  ],
+  [
+   "Mã chủ thể",
+   "CT-04 Anh chị em & bạn bè",
+   "CT-04 Anh chị em; CT-05 Bạn bè",
+   "Hai nhóm khác nhau về quan hệ và rủi ro"
+  ],
+  [
+   "Mã chủ thể",
+   "(chưa có)",
+   "CT-06 Người giúp việc, người trông; CT-07 Huấn luyện viên",
+   "Cần cho quy tắc R và bảng CLB"
+  ]
+ ]
+}

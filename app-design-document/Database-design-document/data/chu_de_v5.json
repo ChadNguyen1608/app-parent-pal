@@ -1,0 +1,234 @@
+[
+ {
+  "code": "CD-TOAN",
+  "ten": "Toán",
+  "yeu_to": [
+   "TD-05",
+   "TD-06",
+   "TQ-04"
+  ],
+  "phuong_phap": [
+   "MH-16",
+   "MH-17",
+   "MH-18"
+  ],
+  "hoat_dong": [
+   "HD02-03",
+   "HD02-04",
+   "HD02-10",
+   "HD05-03",
+   "HD05-04",
+   "HD05-05",
+   "HD02-14",
+   "HD02-19",
+   "HD05-21",
+   "HD05-23",
+   "HD02-25"
+  ]
+ },
+ {
+  "code": "CD-TV",
+  "ten": "Tiếng Việt",
+  "yeu_to": [
+   "TD-02",
+   "GT-02"
+  ],
+  "phuong_phap": [
+   "MH-19",
+   "MH-21"
+  ],
+  "hoat_dong": [
+   "HD02-01",
+   "HD02-02",
+   "HD02-06",
+   "HD02-07",
+   "HD03-07",
+   "HD02-14",
+   "HD02-16",
+   "HD02-17",
+   "HD02-23",
+   "HD02-24"
+  ]
+ },
+ {
+  "code": "CD-NN",
+  "ten": "Ngoại ngữ",
+  "yeu_to": [
+   "TD-02",
+   "GT-02"
+  ],
+  "phuong_phap": [
+   "MH-19",
+   "MH-21",
+   "MH-20"
+  ],
+  "hoat_dong": [
+   "HD02-14",
+   "HD02-22",
+   "HD02-26"
+  ]
+ },
+ {
+  "code": "CD-KH",
+  "ten": "Khoa học (Tự nhiên và Xã hội, Khoa học tự nhiên)",
+  "yeu_to": [
+   "TD-01",
+   "TD-03",
+   "TD-06"
+  ],
+  "phuong_phap": [
+   "MH-09",
+   "MH-12"
+  ],
+  "hoat_dong": [
+   "HD02-05",
+   "HD04-01",
+   "HD04-02",
+   "HD05-04",
+   "HD06-02",
+   "HD06-05",
+   "HD06-08",
+   "HD05-19"
+  ]
+ },
+ {
+  "code": "CD-LSDL",
+  "ten": "Lịch sử và Địa lý",
+  "yeu_to": [
+   "TD-01",
+   "DUC-04"
+  ],
+  "phuong_phap": [
+   "MH-12",
+   "MH-08"
+  ],
+  "hoat_dong": [
+   "HD02-20",
+   "HD02-21",
+   "HD02-27"
+  ]
+ },
+ {
+  "code": "CD-TIN",
+  "ten": "Tin học và Công nghệ",
+  "yeu_to": [
+   "DS-06",
+   "DS-07",
+   "TD-05"
+  ],
+  "phuong_phap": [
+   "MH-09"
+  ],
+  "hoat_dong": [
+   "HD04-02",
+   "HD04-03",
+   "HD04-04",
+   "HD04-05",
+   "HD04-06",
+   "HD04-07",
+   "HD04-08",
+   "HD04-09"
+  ]
+ },
+ {
+  "code": "CD-NT",
+  "ten": "Nghệ thuật (Âm nhạc, Mỹ thuật)",
+  "yeu_to": [
+   "TD-08",
+   "TD-04"
+  ],
+  "phuong_phap": [
+   "MH-05",
+   "MH-13"
+  ],
+  "hoat_dong": [
+   "HD03-01",
+   "HD03-02",
+   "HD03-03",
+   "HD03-04",
+   "HD03-05",
+   "HD03-06",
+   "HD03-07",
+   "HD03-08",
+   "HD03-09",
+   "HD04-07",
+   "HD03-10"
+  ]
+ },
+ {
+  "code": "CD-GDTC",
+  "ten": "Giáo dục thể chất",
+  "yeu_to": [
+   "THAN-03",
+   "THAN-04"
+  ],
+  "phuong_phap": [
+   "MH-11",
+   "MH-07"
+  ],
+  "hoat_dong": [
+   "HD01-01",
+   "HD01-02",
+   "HD01-03",
+   "HD01-04",
+   "HD01-10",
+   "HD01-05",
+   "HD01-11",
+   "HD01-06",
+   "HD01-07",
+   "HD01-08",
+   "HD01-12",
+   "HD01-09",
+   "HD01-13",
+   "HD01-14",
+   "HD01-18",
+   "HD01-19",
+   "HD01-20"
+  ]
+ },
+ {
+  "code": "CD-GDCD",
+  "ten": "Đạo đức, Giáo dục công dân",
+  "yeu_to": [
+   "DUC-01",
+   "DUC-02",
+   "DUC-04"
+  ],
+  "phuong_phap": [
+   "MH-08",
+   "MH-12"
+  ],
+  "hoat_dong": [
+   "HD02-06",
+   "HD02-07",
+   "HD04-09",
+   "HD06-05",
+   "HD06-07",
+   "HD06-08",
+   "HD05-12",
+   "HD05-13",
+   "HD06-10",
+   "HD06-13"
+  ]
+ },
+ {
+  "code": "CD-HDTN",
+  "ten": "Hoạt động trải nghiệm, hướng nghiệp",
+  "yeu_to": [
+   "DUC-05",
+   "DS-01",
+   "DS-02"
+  ],
+  "phuong_phap": [
+   "MH-12",
+   "MH-01"
+  ],
+  "hoat_dong": [
+   "HD05-05",
+   "HD06-03",
+   "HD06-07",
+   "HD06-09",
+   "HD06-12"
+  ]
+ }
+]

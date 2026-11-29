@@ -1,0 +1,2985 @@
+[
+ {
+  "bl": "BL-0001",
+  "ten": "Gọi tên cảm xúc bằng thẻ hình",
+  "cap": "MN",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "10 phút, khoảng 2–3 lần mỗi tuần.",
+  "muc_tieu": "trẻ gọi được tên một số cảm xúc cơ bản (vui, buồn, giận, sợ) và chọn đúng cảm xúc đang có.",
+  "boi_canh": "HD02-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-41"
+  ],
+  "cong_cu_moi": [
+   "CC-41"
+  ]
+ },
+ {
+  "bl": "BL-0002",
+  "ten": "Kể chuyện với nhân vật có cảm xúc",
+  "cap": "MN",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "10–15 phút, mỗi lần đọc truyện.",
+  "muc_tieu": "trẻ nhận ra cảm xúc ở người khác rồi liên hệ với cảm xúc của mình.",
+  "boi_canh": "HD02-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-29"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0003",
+  "ten": "Nhật ký ba câu cảm xúc",
+  "cap": "TH",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "5–7 phút mỗi tối.",
+  "muc_tieu": "trẻ gọi được tên cảm xúc, nhận ra cảm xúc qua cơ thể, và kể lại việc đã gây ra cảm xúc đó.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-29"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0004",
+  "ten": "Bản đồ \"con giỏi làm gì, con đang học gì\"",
+  "cap": "TH",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "15 phút, một lần mỗi tuần.",
+  "muc_tieu": "trẻ kể được điểm mạnh và việc đang học của mình bằng ví dụ cụ thể.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0005",
+  "ten": "Nhật ký chuỗi sự việc, suy nghĩ, cảm xúc, phản ứng",
+  "cap": "THCS",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "5–10 phút, khi có tình huống.",
+  "muc_tieu": "thiếu niên tự quan sát chuỗi \"sự việc – suy nghĩ – cảm xúc – phản ứng\" để nhận ra cách mình phản ứng.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0006",
+  "ten": "Phản tư ngắn sau bài kiểm tra",
+  "cap": "THCS",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "5 phút, sau mỗi bài kiểm tra.",
+  "muc_tieu": "thiếu niên nhận ra mình hiểu rõ phần nào và chưa rõ phần nào.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-51"
+  ],
+  "cong_cu_moi": [
+   "CC-51"
+  ]
+ },
+ {
+  "bl": "BL-0007",
+  "ten": "Bản đồ giá trị và mục tiêu cá nhân",
+  "cap": "THPT",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "30 phút ban đầu, sau đó 15 phút mỗi hai tháng.",
+  "muc_tieu": "thiếu niên xác định điều quan trọng với mình và đối chiếu với cách dùng thời gian hiện tại.",
+  "boi_canh": "HD06-09",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-31"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0008",
+  "ten": "Hỏi về nhu cầu trước khi khuyên",
+  "cap": "THPT",
+  "ky_nang": "Tự nhận thức",
+  "goc": "TAM-02 Tự nhận thức nội tâm",
+  "thoi_luong": "10–15 phút, khi có cơ hội.",
+  "muc_tieu": "thiếu niên nói được điều mình đang cần (lắng nghe, lời khuyên, hay giúp đỡ cụ thể).",
+  "boi_canh": "SIT-26",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-19"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0009",
+  "ten": "Đồng hành khi con giận (5 bước của CDC)",
+  "cap": "MN",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "2–5 phút, mỗi lần có cảm xúc.",
+  "muc_tieu": "trẻ nhận được sự đồng cảm trước, sau đó học cách chọn hành vi phù hợp.",
+  "boi_canh": "SIT-22",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-46"
+  ],
+  "cong_cu_moi": [
+   "CC-46"
+  ],
+  "ten_moi": "Con bình tĩnh lại khi giận, có bố mẹ đồng hành (mầm non)"
+ },
+ {
+  "bl": "BL-0010",
+  "ten": "Trò chơi dừng lại và thở",
+  "cap": "MN",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "5–10 phút.",
+  "muc_tieu": "trẻ dừng hành động khi nghe tín hiệu, và nhận ra cơ thể đang thở nhanh hay chậm.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0011",
+  "ten": "Thang cảm xúc bằng hình vẽ",
+  "cap": "TH",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "15 phút để vẽ, sau đó 1 phút mỗi lần sử dụng.",
+  "muc_tieu": "trẻ gọi tên mức cảm xúc (nhẹ, vừa, mạnh) và chọn một việc làm dịu phù hợp với mỗi mức.",
+  "boi_canh": "SIT-22",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-41",
+   "CC-07"
+  ],
+  "cong_cu_moi": [
+   "CC-41"
+  ]
+ },
+ {
+  "bl": "BL-0012",
+  "ten": "Kế hoạch \"khi con giận thì làm gì\"",
+  "cap": "TH",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "15 phút ban đầu, sau đó nhắc lại khi cần.",
+  "muc_tieu": "cả nhà cùng chọn ba cách làm dịu, để trẻ có sẵn lựa chọn khi có cảm xúc mạnh.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-52"
+  ],
+  "cong_cu_moi": [
+   "CC-52"
+  ],
+  "ten_moi": "Con tự lập kế hoạch khi giận (tiểu học)"
+ },
+ {
+  "bl": "BL-0013",
+  "ten": "Đổi cách hiểu một việc",
+  "cap": "THCS",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "thiếu niên thử nhìn một việc theo hai cách khác nhau, để thấy cảm xúc có thể thay đổi khi cách hiểu thay đổi.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0014",
+  "ten": "Thỏa thuận tín hiệu \"con cần nghỉ 10 phút\"",
+  "cap": "THCS",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "10 phút mỗi lần, thiết lập một lần.",
+  "muc_tieu": "thiếu niên có cách tạm dừng khi cảm xúc đang nóng, không rời khỏi cuộc trò chuyện hẳn.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-48"
+  ],
+  "cong_cu_moi": [
+   "CC-48"
+  ]
+ },
+ {
+  "bl": "BL-0015",
+  "ten": "Ba lựa chọn khi nổi giận (ghi trên điện thoại)",
+  "cap": "THPT",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "15 phút ban đầu, 2 phút mỗi tuần để ghi.",
+  "muc_tieu": "thiếu niên tự nhận ra tình huống kích hoạt cảm xúc và có ba lựa chọn đã viết sẵn.",
+  "boi_canh": "SIT-27",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-52"
+  ],
+  "cong_cu_moi": [
+   "CC-52"
+  ]
+ },
+ {
+  "bl": "BL-0016",
+  "ten": "Tin nhắn nháp và thời gian chờ",
+  "cap": "THPT",
+  "ky_nang": "Quản lý cảm xúc",
+  "goc": "TAM-03 Điều tiết & Quản lý cảm xúc",
+  "thoi_luong": "10 phút mỗi lần.",
+  "muc_tieu": "khi nhận tin nhắn hay bình luận gây bực, thiếu niên chờ trước khi trả lời.",
+  "boi_canh": "SIT-28",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-48"
+  ],
+  "cong_cu_moi": [
+   "CC-48"
+  ],
+  "luu_y": "Nếu xung đột có đe dọa, bắt nạt trên mạng: lưu bằng chứng, báo người lớn, không trả đũa."
+ },
+ {
+  "bl": "BL-0017",
+  "ten": "Bong bóng thở",
+  "cap": "MN",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "3–5 phút.",
+  "muc_tieu": "trẻ có một cách thở chậm để làm dịu cơ thể khi căng.",
+  "boi_canh": "HD01-17",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0018",
+  "ten": "Khám bệnh cho thú bông",
+  "cap": "MN",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ kể lại điều mình lo bằng cách đóng vai.",
+  "boi_canh": "HD03-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-14",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0019",
+  "ten": "Ba điều khó nhất hôm nay",
+  "cap": "TH",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "10 phút mỗi bữa.",
+  "muc_tieu": "trẻ kể được điều làm mình căng nhất trong ngày và nghe được cách người lớn xử lý.",
+  "boi_canh": "HD05-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-13",
+  "cong_cu": [
+   "CC-29"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0020",
+  "ten": "Quét cơ thể một phút",
+  "cap": "TH",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "1–3 phút.",
+  "muc_tieu": "trẻ nhận ra cảm giác căng ở các phần cơ thể và thả lỏng.",
+  "boi_canh": "HD01-17",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-13",
+  "cong_cu": [
+   "CC-04"
+  ],
+  "cong_cu_moi": [],
+  "ten_moi": "Con nhận ra cơ thể căng thẳng (tiểu học)"
+ },
+ {
+  "bl": "BL-0021",
+  "ten": "Lịch thư giãn và vận động",
+  "cap": "THCS",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "30–45 phút mỗi buổi.",
+  "muc_tieu": "thiếu niên có lịch vận động cố định để giảm căng thẳng.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-43",
+   "CC-05"
+  ],
+  "cong_cu_moi": [
+   "CC-43"
+  ]
+ },
+ {
+  "bl": "BL-0022",
+  "ten": "Lắng nghe trước, không khuyên ngay",
+  "cap": "THCS",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "thiếu niên cảm thấy được lắng nghe khi căng thẳng, và tự nói được điều mình cần.",
+  "boi_canh": "SIT-26",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-19"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0023",
+  "ten": "Chia việc thành bước nhỏ khi quá tải",
+  "cap": "THPT",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "25 phút mỗi bước.",
+  "muc_tieu": "thiếu niên giảm cảm giác quá tải bằng cách chia nhỏ việc và chọn bước đầu tiên.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-07",
+  "cong_cu": [
+   "CC-12"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0024",
+  "ten": "Chọn cách thư giãn của riêng mình",
+  "cap": "THPT",
+  "ky_nang": "Ứng phó căng thẳng và phục hồi",
+  "goc": "TAM-04 Khả năng phục hồi tâm lý",
+  "thoi_luong": "15–30 phút mỗi lần, hai tuần thử nghiệm.",
+  "muc_tieu": "thiếu niên tự chọn một hoạt động thư giãn phù hợp và thử đều đặn.",
+  "boi_canh": "HD01-17",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-13",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0025",
+  "ten": "Đèn đỏ, đèn xanh (dừng và đi)",
+  "cap": "MN",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "5–10 phút.",
+  "muc_tieu": "trẻ dừng ngay khi nghe tín hiệu dừng, và đi tiếp khi có tín hiệu đi.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0026",
+  "ten": "Phân loại đổi luật",
+  "cap": "MN",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ thay đổi quy tắc phân loại và giữ được quy tắc mới.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0027",
+  "ten": "Cờ và bài có luật",
+  "cap": "TH",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "15–20 phút mỗi ván.",
+  "muc_tieu": "trẻ chờ đến lượt, giữ luật và nghĩ trước khi đi.",
+  "boi_canh": "HD02-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0028",
+  "ten": "Đội nhà và thẻ dừng lại 30 giây",
+  "cap": "TH",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "5 phút mỗi ngày.",
+  "muc_tieu": "cả nhà thực hành một hành vi tự kiềm chế nhỏ, theo cách không chấm điểm cá nhân.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0029",
+  "ten": "Khoảng 25 phút không điện thoại",
+  "cap": "THCS",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "25 phút mỗi khối, 2–3 khối mỗi buổi.",
+  "muc_tieu": "thiếu niên làm một việc trong 25 phút mà không bị ngắt.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-07",
+  "cong_cu": [
+   "CC-11",
+   "CC-10"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0030",
+  "ten": "Cờ vây hoặc giải đố logic cùng cha mẹ",
+  "cap": "THCS",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "thiếu niên luyện lập kế hoạch nhiều bước và giữ chú ý lâu.",
+  "boi_canh": "HD02-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-07",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0031",
+  "ten": "Ghi chú tự giám sát theo mốc thời gian",
+  "cap": "THPT",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "30 phút mỗi buổi, lặp trong 2 tuần.",
+  "muc_tieu": "thiếu niên nhận ra lúc nào mình mất tập trung và điều gì gây ra.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-04",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0032",
+  "ten": "Trò chơi chiến thuật có giới hạn thời gian",
+  "cap": "THPT",
+  "ky_nang": "Tự kiềm chế và tập trung",
+  "goc": "TQ-01 Kỷ luật bản thân",
+  "thoi_luong": "30 phút, có giới hạn.",
+  "muc_tieu": "thiếu niên chơi trò chiến thuật trong thời gian đã định, rồi nói lại kế hoạch đã dùng.",
+  "boi_canh": "HD02-04",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0033",
+  "ten": "Vẽ kế hoạch trước khi chơi",
+  "cap": "MN",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-04 Kiên trì & Hoàn tất mục tiêu",
+  "thoi_luong": "10 phút vẽ, 20 phút chơi.",
+  "muc_tieu": "trẻ nghĩ trước về việc sẽ làm và giữ kế hoạch trong lúc chơi.",
+  "boi_canh": "HD05-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0034",
+  "ten": "Thử lại bằng cách khác",
+  "cap": "MN",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-04 Kiên trì & Hoàn tất mục tiêu",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "khi trẻ làm chưa được, trẻ thử cách khác thay vì bỏ cuộc. Lời khen tập trung vào nỗ lực và cách làm.",
+  "boi_canh": "SIT-16",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0035",
+  "ten": "Mục tiêu tuần với các bước nhỏ",
+  "cap": "TH",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-02 Thiết lập mục tiêu & Lập kế hoạch",
+  "thoi_luong": "5 phút mỗi ngày, 15 phút mỗi cuối tuần.",
+  "muc_tieu": "trẻ chọn một mục tiêu tuần, chia thành bước nhỏ, và theo dõi tiến độ.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-43"
+  ],
+  "cong_cu_moi": [
+   "CC-43"
+  ]
+ },
+ {
+  "bl": "BL-0036",
+  "ten": "Thang thử thách tăng dần",
+  "cap": "TH",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-04 Kiên trì & Hoàn tất mục tiêu",
+  "thoi_luong": "10–15 phút, 3 lần mỗi tuần.",
+  "muc_tieu": "trẻ luyện một kỹ năng với độ khó tăng dần, để quen với việc làm khó hơn một chút.",
+  "boi_canh": "HD01-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-07",
+  "cong_cu": [
+   "CC-33"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0037",
+  "ten": "Mục tiêu học kỳ và câu hỏi \"có trong kế hoạch không?\"",
+  "cap": "THCS",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-02 Thiết lập mục tiêu & Lập kế hoạch",
+  "thoi_luong": "30 phút lập, 5 phút mỗi tuần.",
+  "muc_tieu": "thiếu niên đặt một mục tiêu học kỳ, chia thành bước, và kiểm tra thường xuyên.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-43"
+  ],
+  "cong_cu_moi": [
+   "CC-43"
+  ]
+ },
+ {
+  "bl": "BL-0038",
+  "ten": "WOOP: ước muốn, kết quả, trở ngại, kế hoạch",
+  "cap": "THCS",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-02 Thiết lập mục tiêu & Lập kế hoạch",
+  "thoi_luong": "15 phút, một lần mỗi mục tiêu.",
+  "muc_tieu": "thiếu niên nêu mong muốn, hình dung kết quả, nhận diện trở ngại và đặt kế hoạch \"nếu... thì...\".",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-40"
+  ],
+  "cong_cu_moi": [
+   "CC-40"
+  ],
+  "ten_moi": "Con biến ước muốn thành kế hoạch (THCS)"
+ },
+ {
+  "bl": "BL-0039",
+  "ten": "Mục tiêu do thiếu niên tự chọn và kiểm tra cuối tuần",
+  "cap": "THPT",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-02 Thiết lập mục tiêu & Lập kế hoạch",
+  "thoi_luong": "15 phút mỗi cuối tuần.",
+  "muc_tieu": "thiếu niên tự chọn mục tiêu có ý nghĩa, chia thành bước, và xem lại mỗi tuần.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-40"
+  ],
+  "cong_cu_moi": [
+   "CC-40"
+  ]
+ },
+ {
+  "bl": "BL-0040",
+  "ten": "Phản tư sau thất bại theo hướng tăng trưởng",
+  "cap": "THPT",
+  "ky_nang": "Kiên trì và đặt mục tiêu",
+  "goc": "TQ-04 Kiên trì & Hoàn tất mục tiêu",
+  "thoi_luong": "10–15 phút, sau mỗi thất bại đáng kể.",
+  "muc_tieu": "sau một thất bại, thiếu niên xem nguyên nhân có thể thay đổi và chọn bước tiếp theo.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-51"
+  ],
+  "cong_cu_moi": [
+   "CC-51"
+  ]
+ },
+ {
+  "bl": "BL-0041",
+  "ten": "Dọn đồ trước khi hết bài hát",
+  "cap": "MN",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "2–3 phút mỗi lần.",
+  "muc_tieu": "trẻ làm việc nhà ngắn trong một khoảng thời gian rõ ràng.",
+  "boi_canh": "HD05-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-03",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0042",
+  "ten": "Lịch hình bằng tranh buổi sáng",
+  "cap": "MN",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "5 phút mỗi sáng.",
+  "muc_tieu": "trẻ biết trình tự các việc trong buổi sáng qua hình.",
+  "boi_canh": "HD05-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-03",
+  "cong_cu": [
+   "CC-42"
+  ],
+  "cong_cu_moi": [
+   "CC-42"
+  ]
+ },
+ {
+  "bl": "BL-0043",
+  "ten": "Thời gian biểu tuần bằng biểu tượng",
+  "cap": "TH",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "15 phút mỗi cuối tuần để lập, 1 phút mỗi tối để đánh dấu.",
+  "muc_tieu": "trẻ thấy trước các việc trong tuần và chọn khoảng thời gian cho từng việc.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-42"
+  ],
+  "cong_cu_moi": [
+   "CC-42"
+  ]
+ },
+ {
+  "bl": "BL-0044",
+  "ten": "Việc nào làm trước?",
+  "cap": "TH",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ sắp thứ tự hai hoặc ba việc nhà theo mức khẩn và thời gian.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-42"
+  ],
+  "cong_cu_moi": [
+   "CC-42"
+  ]
+ },
+ {
+  "bl": "BL-0045",
+  "ten": "Lịch ôn ngắn và cách quãng",
+  "cap": "THCS",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "20–30 phút mỗi buổi.",
+  "muc_tieu": "thiếu niên chia việc ôn bài thành các buổi ngắn trong tuần, thay vì dồn một lần.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-36"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0046",
+  "ten": "Dự án nhỏ có mốc thời gian",
+  "cap": "THCS",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "1–2 tuần, mỗi ngày 20 phút.",
+  "muc_tieu": "thiếu niên hoàn thành một dự án nhỏ (làm poster, sưu tầm, viết bài ngắn) bằng cách chia thành mốc.",
+  "boi_canh": "HD02-09",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0047",
+  "ten": "Lịch tuần có khung cố định và khoảng linh hoạt",
+  "cap": "THPT",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "30 phút lập đầu tiên, 10 phút mỗi cuối tuần.",
+  "muc_tieu": "thiếu niên có khung học tập ổn định trong tuần và chừa thời gian linh hoạt.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-12"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0048",
+  "ten": "Nhật ký \"đã làm được gì\" cuối ngày",
+  "cap": "THPT",
+  "ky_nang": "Quản lý thời gian",
+  "goc": "TQ-03 Quản lý thời gian",
+  "thoi_luong": "5 phút mỗi tối.",
+  "muc_tieu": "thiếu niên ghi lại việc đã làm và việc chuyển sang ngày sau, để tự điều chỉnh thời gian.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0049",
+  "ten": "Hỏi lại truyện đã đọc",
+  "cap": "MN",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "5 phút sau mỗi lần đọc.",
+  "muc_tieu": "trẻ nhớ lại chi tiết trong truyện vừa đọc, bằng cách trả lời câu hỏi.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-28"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0050",
+  "ten": "Thẻ hình ôn ngắn mỗi ngày",
+  "cap": "MN",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "3 phút mỗi ngày.",
+  "muc_tieu": "trẻ nhớ tên con vật, chữ cái hoặc số qua việc ôn lặp lại ngắn mỗi ngày.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-21",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0051",
+  "ten": "Thẻ hỏi-đáp tự kiểm tra",
+  "cap": "TH",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "trẻ tự kiểm tra kiến thức bằng cách trả lời câu hỏi trước khi xem đáp án.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-35"
+  ],
+  "cong_cu_moi": [],
+  "ten_moi": "Con tự kiểm tra bài đã học (tiểu học)"
+ },
+ {
+  "bl": "BL-0052",
+  "ten": "Dự đoán, kiểm tra, sửa",
+  "cap": "TH",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "trẻ dự đoán kết quả trước khi làm, kiểm tra, rồi nói điều đã thay đổi trong suy nghĩ.",
+  "boi_canh": "HD02-05",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-09",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0053",
+  "ten": "Tự đặt câu hỏi kiểm tra trước khi ôn",
+  "cap": "THCS",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "thiếu niên tự tạo câu hỏi từ bài đọc, rồi tự trả lời không nhìn tài liệu.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-35"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0054",
+  "ten": "Ba dòng phản tư sau bài kiểm tra",
+  "cap": "THCS",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "5–10 phút sau mỗi bài.",
+  "muc_tieu": "thiếu niên nhận ra kiến thức nào vững, kiến thức nào cần ôn, và kế hoạch tiếp theo.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-51"
+  ],
+  "cong_cu_moi": [
+   "CC-51"
+  ],
+  "trung_voi": "BL-0006",
+  "trang_thai": "bo_trung_lap"
+ },
+ {
+  "bl": "BL-0055",
+  "ten": "Học nhóm nhỏ: giải thích cho nhau",
+  "cap": "THPT",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "thiếu niên tự học bằng cách giải thích kiến thức cho bạn hoặc người thân, và nhận góp ý về cách học.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-13"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0056",
+  "ten": "Tự tạo đề và lịch ôn cách quãng",
+  "cap": "THPT",
+  "ky_nang": "Tự học",
+  "goc": "TD-07 Kỹ năng tự học",
+  "thoi_luong": "30 phút để soạn, 20 phút mỗi buổi kiểm tra.",
+  "muc_tieu": "thiếu niên tự tạo đề kiểm tra cho môn học, rồi lập lịch ôn cách quãng cho các phần còn yếu.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-20",
+  "cong_cu": [
+   "CC-36",
+   "CC-35"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0057",
+  "ten": "Phân loại đổi luật, lần nữa",
+  "cap": "MN",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ đổi quy tắc phân loại khi được yêu cầu và nói được quy tắc mới.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": [],
+  "trung_voi": "BL-0026",
+  "trang_thai": "bo_trung_lap"
+ },
+ {
+  "bl": "BL-0058",
+  "ten": "Kịch bản đổi giữa chừng",
+  "cap": "MN",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "trẻ đổi kịch bản đóng vai khi có tình huống mới, và thích nghi với vai khác.",
+  "boi_canh": "HD03-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-14",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0059",
+  "ten": "Simon Says đổi luật",
+  "cap": "TH",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "5–10 phút.",
+  "muc_tieu": "trẻ đổi hành động nhanh khi luật đổi.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0060",
+  "ten": "Ngày đổi kế hoạch",
+  "cap": "TH",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "trẻ thích nghi khi kế hoạch trong ngày thay đổi.",
+  "boi_canh": "HD05-23",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0061",
+  "ten": "Ba cách hiểu một hành vi",
+  "cap": "THCS",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "thiếu niên nghĩ ra nhiều cách giải thích cho một hành vi, không chỉ một.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0062",
+  "ten": "Đổi chiến thuật khi luật đổi",
+  "cap": "THCS",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "thiếu niên đổi chiến thuật khi luật chơi hoặc điều kiện thay đổi.",
+  "boi_canh": "HD02-04",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0063",
+  "ten": "Nhật ký về một thay đổi lớn",
+  "cap": "THPT",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "15 phút mỗi tuần, trong một tháng.",
+  "muc_tieu": "thiếu niên viết về một thay đổi lớn trong đời (chuyển trường, đổi bạn, đổi kế hoạch) và tìm cách thích nghi.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0064",
+  "ten": "Thử phương pháp học khác trong hai tuần",
+  "cap": "THPT",
+  "ky_nang": "Thích ứng và linh hoạt",
+  "goc": "DS-03 Thích nghi & Linh hoạt",
+  "thoi_luong": "10 phút mỗi buổi, hai tuần.",
+  "muc_tieu": "thiếu niên thử một cách học khác với cách quen, và tự đánh giá cách nào hợp với mình.",
+  "boi_canh": "HD02-14",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0065",
+  "ten": "Nói chuyện đều đặn sau bữa tối",
+  "cap": "MN",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "5–10 phút, mỗi ngày.",
+  "muc_tieu": "Con quen kể chuyện trong ngày và nói được câu có đủ ý.",
+  "boi_canh": "HD05-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-13",
+  "cong_cu": [
+   "CC-29"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0066",
+  "ten": "Đọc truyện đối thoại",
+  "cap": "MN",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "Con nói nhiều hơn về nội dung truyện, dùng từ mới.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-28"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0067",
+  "ten": "Thuyết trình hai phút trước gia đình",
+  "cap": "TH",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Con nói rõ một chủ đề có mở đầu, nội dung và kết thúc.",
+  "boi_canh": "HD02-16",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0068",
+  "ten": "Viết thư cho người thân ở xa",
+  "cap": "TH",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Con viết hoặc vẽ để kể một chuyện cho người khác hiểu, có lý do và câu hỏi.",
+  "boi_canh": "HD02-17",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-13",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0069",
+  "ten": "Nhật ký trao đổi hai chiều",
+  "cap": "THCS",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "10–15 phút, mỗi lần.",
+  "muc_tieu": "Con viết rõ suy nghĩ và cảm xúc. Cha mẹ phản hồi bằng câu hỏi mở.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0070",
+  "ten": "Podcast ba phút",
+  "cap": "THCS",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "30–40 phút cho cả dự án.",
+  "muc_tieu": "Con có cấu trúc khi nói: mở đầu, hai ý, kết thúc. Con biết tự nhận ra chỗ chưa rõ.",
+  "boi_canh": "HD02-16",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0071",
+  "ten": "Họp gia đình 15 phút có lượt nói",
+  "cap": "THPT",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "15–20 phút.",
+  "muc_tieu": "Thiếu niên nêu nhu cầu rõ ràng, nghe người khác, cùng chọn một phương án.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0072",
+  "ten": "Tin nhắn đề nghị với thầy cô hoặc người lớn",
+  "cap": "THPT",
+  "ky_nang": "Giao tiếp",
+  "goc": "GT-02 Giao tiếp & Diễn đạt",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Con viết đề nghị rõ việc gì, vì sao và đề xuất gì, với giọng điệu bình tĩnh.",
+  "boi_canh": "SIT-34",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0073",
+  "ten": "Hỏi lại cho con kể tiếp",
+  "cap": "MN",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "3–5 phút, lặp lại trong ngày.",
+  "muc_tieu": "Con nhận ra người lớn đang nghe, và tự kể tiếp.",
+  "boi_canh": "HD05-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-19"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0074",
+  "ten": "Nghe truyện, gọi tên cảm xúc",
+  "cap": "MN",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Con nghe và gọi tên cảm xúc của nhân vật.",
+  "boi_canh": "HD02-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-29"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0075",
+  "ten": "Nghe ba phút không ngắt lời",
+  "cap": "TH",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Trẻ kể hết ý mà không bị ngắt; người nghe chưa vội đưa lời khuyên.",
+  "boi_canh": "HD05-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-19"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0076",
+  "ten": "Đi bộ về nhà, kể một chuyện",
+  "cap": "TH",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "Trẻ kể chuyện khi không bị nhìn thẳng vào mặt. Người lớn nghe mà không cần đánh giá.",
+  "boi_canh": "HD01-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-13",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0077",
+  "ten": "Tóm tắt lại trước khi trả lời",
+  "cap": "THCS",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "Thiếu niên thấy người nghe đã hiểu đúng ý mình.",
+  "boi_canh": "SIT-26",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-19"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0078",
+  "ten": "Bữa cơm không điện thoại trong một tuần",
+  "cap": "THCS",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "Một bữa ăn, lặp lại mỗi tuần.",
+  "muc_tieu": "Thiếu niên và người lớn có thời gian nghe nhau không bị gián đoạn.",
+  "boi_canh": "HD05-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-22",
+  "cong_cu": [
+   "CC-10"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0079",
+  "ten": "Đảo vai: con hỏi, bố mẹ kể",
+  "cap": "THPT",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "Thiếu niên luyện đặt câu hỏi mở và lắng nghe câu trả lời đầy đủ.",
+  "boi_canh": "HD05-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0080",
+  "ten": "Nhật ký lắng nghe một tuần",
+  "cap": "THPT",
+  "ky_nang": "Lắng nghe",
+  "goc": "GT-01 Lắng nghe thấu cảm",
+  "thoi_luong": "5 phút mỗi tối, 15 phút cuối tuần.",
+  "muc_tieu": "Người lớn nhận ra mình đã hiểu con đúng hay sai.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0081",
+  "ten": "Gương mặt cảm xúc",
+  "cap": "MN (3–4 tuổi)",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "5–10 phút.",
+  "muc_tieu": "Trẻ nhận ra cảm xúc qua nét mặt và giọng nói.",
+  "boi_canh": "HD03-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-14",
+  "cong_cu": [
+   "CC-41"
+  ],
+  "cong_cu_moi": [
+   "CC-41"
+  ],
+  "luu_y": "Trẻ 3–4 tuổi: chỉ làm mặt vui, buồn, giận theo người lớn; không yêu cầu diễn cảnh."
+ },
+ {
+  "bl": "BL-0082",
+  "ten": "Gấu bông bị buồn",
+  "cap": "MN (5–6 tuổi)",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Trẻ nhìn một tình huống từ góc nhìn của bạn khác.",
+  "boi_canh": "HD03-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-14",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0083",
+  "ten": "Đọc truyện và dừng lại hỏi \"Bạn ấy đang nghĩ gì?\"",
+  "cap": "TH",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "Trẻ suy nghĩ về góc nhìn và cảm xúc của nhân vật.",
+  "boi_canh": "HD02-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-29"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0084",
+  "ten": "Việc tử tế cho người bị bỏ quên",
+  "cap": "TH",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Trẻ nhận ra người xung quanh có nhu cầu khác nhau và làm điều tử tế có chủ đích.",
+  "boi_canh": "HD06-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0085",
+  "ten": "Tranh luận tình huống đạo đức",
+  "cap": "THCS",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "Thiếu niên cân nhắc lợi ích của bạn bè và của bản thân.",
+  "boi_canh": "HD02-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0086",
+  "ten": "Nhật ký đổi vai",
+  "cap": "THCS",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "15–20 phút mỗi lần.",
+  "muc_tieu": "Thiếu niên viết lại một chuyện từ góc nhìn của người khác.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0087",
+  "ten": "Ba góc nhìn từ một tin tức",
+  "cap": "THPT",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "Thiếu niên nhìn một tin tức từ nhiều người liên quan.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-21"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0088",
+  "ten": "Dự án tình nguyện và nhật ký phản tư",
+  "cap": "THPT",
+  "ky_nang": "Thấu cảm",
+  "goc": "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội",
+  "thoi_luong": "2–4 giờ cho buổi đầu, sau đó hằng tháng.",
+  "muc_tieu": "Thiếu niên làm việc cho người khác và viết lại điều mình học được về nhu cầu của người khác.",
+  "boi_canh": "HD06-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0089",
+  "ten": "Ghép tranh chung",
+  "cap": "MN (4–6 tuổi)",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Trẻ chờ lượt, đưa mảnh ghép cho bạn và cùng hoàn thành một bức tranh.",
+  "boi_canh": "HD02-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0090",
+  "ten": "Cất đồ chơi cùng nhau",
+  "cap": "MN (5–6 tuổi)",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "5–10 phút, mỗi ngày.",
+  "muc_tieu": "Trẻ làm một phần việc chung và nói được việc mình làm.",
+  "boi_canh": "HD05-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-03",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0091",
+  "ten": "Nấu bữa phụ cùng nhau",
+  "cap": "TH",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "30–40 phút.",
+  "muc_tieu": "Trẻ phối hợp với người lớn hoặc anh chị em để làm một món đơn giản.",
+  "boi_canh": "HD05-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0092",
+  "ten": "Đội việc nhà có vai trò",
+  "cap": "TH",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "30 phút, lặp lại mỗi tuần.",
+  "muc_tieu": "Mỗi người có một phần việc riêng, kết quả chung cần cả nhóm.",
+  "boi_canh": "HD05-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-03",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0093",
+  "ten": "Dự án chuyến đi nhỏ có ba vai",
+  "cap": "THCS",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "2–3 tuần chuẩn bị, một ngày thực hiện.",
+  "muc_tieu": "Thiếu niên chia vai, theo dõi tiến độ và chịu trách nhiệm phần việc của mình.",
+  "boi_canh": "HD05-23",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0094",
+  "ten": "Đội tiếp sức và luật chơi chung",
+  "cap": "THCS",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "30–40 phút.",
+  "muc_tieu": "Thiếu niên hiểu thành tích của đội phụ thuộc vào mọi người, và học cách động viên đồng đội.",
+  "boi_canh": "HD01-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0095",
+  "ten": "Dự án nhóm ba người làm video ngắn",
+  "cap": "THPT",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "1–2 tuần.",
+  "muc_tieu": "Thiếu niên lập kế hoạch nhóm, chia việc, và tự đánh giá đóng góp.",
+  "boi_canh": "HD04-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0096",
+  "ten": "Họp gia đình phân việc và xem lại",
+  "cap": "THPT",
+  "ky_nang": "Làm việc nhóm và hợp tác",
+  "goc": "GT-03 Hợp tác & Làm việc nhóm",
+  "thoi_luong": "10–15 phút mỗi tuần.",
+  "muc_tieu": "Thiếu niên tham gia phân việc, đề xuất thay đổi, và xem lại kết quả.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0097",
+  "ten": "Đổi đồ chơi: \"Con đổi gì lấy gì?\"",
+  "cap": "MN (3–4 tuổi)",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "5–10 phút.",
+  "muc_tieu": "Trẻ đề nghị đổi, nhận phản hồi, và thỏa thuận bằng lời.",
+  "boi_canh": "HD05-21",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": [],
+  "luu_y": "Trẻ 3–4 tuổi: chỉ tập đợi lượt và nói \"con muốn…\"; đổi đồ có điều kiện để từ 5 tuổi."
+ },
+ {
+  "bl": "BL-0098",
+  "ten": "Chọn một trong hai",
+  "cap": "MN (5–6 tuổi)",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "Vài giây mỗi lần, lặp lại trong ngày.",
+  "muc_tieu": "Trẻ cảm thấy có quyền chọn trong khuôn khổ và học cách nêu lựa chọn.",
+  "boi_canh": "SIT-29",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-15",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0099",
+  "ten": "Thương lượng giờ chơi điện tử",
+  "cap": "TH",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "Trẻ nói được điều mình muốn và nghe được điều người lớn lo, rồi cùng tìm thỏa thuận.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-15",
+  "cong_cu": [
+   "CC-49"
+  ],
+  "cong_cu_moi": [
+   "CC-49"
+  ]
+ },
+ {
+  "bl": "BL-0100",
+  "ten": "Chợ đồ chơi: mua bán và đổi lấy điều kiện",
+  "cap": "TH",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "15–20 phút.",
+  "muc_tieu": "Trẻ nhận ra người khác có lợi ích khác mình và thử tìm điều cả hai cùng được.",
+  "boi_canh": "HD05-21",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [
+   "CC-49"
+  ],
+  "cong_cu_moi": [
+   "CC-49"
+  ]
+ },
+ {
+  "bl": "BL-0101",
+  "ten": "Bàn tròn thương lượng với đóng vai",
+  "cap": "THCS",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "Thiếu niên xác định lợi ích của mình và của bên kia, rồi tìm phương án có lợi cho cả hai.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0102",
+  "ten": "Thỏa thuận có điều kiện bằng văn bản",
+  "cap": "THCS",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "Thiếu niên viết rõ điều kiện, thời hạn và cách xem lại thỏa thuận.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-15",
+  "cong_cu": [
+   "CC-49"
+  ],
+  "cong_cu_moi": [
+   "CC-49"
+  ]
+ },
+ {
+  "bl": "BL-0103",
+  "ten": "Chuẩn bị trước khi thương lượng",
+  "cap": "THPT",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Thiếu niên biết mình muốn gì, điều gì không đổi, và điều gì có thể linh hoạt trước khi nói chuyện với người lớn.",
+  "boi_canh": "SIT-33",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0104",
+  "ten": "Tìm lợi ích chung khi hai bên đều muốn",
+  "cap": "THPT",
+  "ky_nang": "Đàm phán và thuyết phục",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "Thiếu niên tìm phương án làm tốt cho cả hai bên thay vì một bên thắng.",
+  "boi_canh": "SIT-33",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0105",
+  "ten": "\"Con cảm thấy ... vì ...\"",
+  "cap": "MN (3–4 tuổi)",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "5 phút mỗi lần xảy ra tranh chấp.",
+  "muc_tieu": "Trẻ dùng lời để nói điều mình muốn khi tranh đồ chơi, thay vì giật hoặc đánh.",
+  "boi_canh": "SIT-30",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [],
+  "cong_cu_moi": [],
+  "luu_y": "Trẻ 3–4 tuổi: câu một vế (\"Con buồn\", \"Con muốn…\"); câu \"Con cảm thấy… vì…\" để từ 5–6 tuổi."
+ },
+ {
+  "bl": "BL-0106",
+  "ten": "Tìm cách khác khi cùng muốn một món",
+  "cap": "MN (5–6 tuổi)",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Trẻ tự tìm cách chia sẻ hoặc chuyển sang món khác.",
+  "boi_canh": "SIT-30",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-47"
+  ],
+  "cong_cu_moi": [
+   "CC-47"
+  ]
+ },
+ {
+  "bl": "BL-0107",
+  "ten": "Hòa giải bốn bước cho anh chị em",
+  "cap": "TH",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "15–20 phút.",
+  "muc_tieu": "Anh chị em tự nói và tự tìm cách, người lớn chỉ hướng dẫn quy trình.",
+  "boi_canh": "SIT-30",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-47"
+  ],
+  "cong_cu_moi": [
+   "CC-47"
+  ],
+  "ten_moi": "Anh chị em tự hòa giải có người lớn dẫn (tiểu học)"
+ },
+ {
+  "bl": "BL-0108",
+  "ten": "Vẽ chuyện của em và của bạn",
+  "cap": "TH",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Mỗi trẻ thể hiện cảm xúc và góc nhìn của mình, rồi nhìn lại góc nhìn của người kia.",
+  "boi_canh": "SIT-30",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-05",
+  "cong_cu": [
+   "CC-47"
+  ],
+  "cong_cu_moi": [
+   "CC-47"
+  ]
+ },
+ {
+  "bl": "BL-0109",
+  "ten": "Hòa giải bạn bè có người lớn dẫn",
+  "cap": "THCS",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "30–40 phút.",
+  "muc_tieu": "Hai thiếu niên kể lại chuyện, lắng nghe nhau, rồi tìm thỏa thuận có người trung gian.",
+  "boi_canh": "SIT-31",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-47"
+  ],
+  "cong_cu_moi": [
+   "CC-47"
+  ]
+ },
+ {
+  "bl": "BL-0110",
+  "ten": "Nhật ký \"quay lại sau 24 giờ\"",
+  "cap": "THCS",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "10 phút viết, 15 phút nói chuyện.",
+  "muc_tieu": "Thiếu niên biết tạm dừng khi giận và quay lại nói chuyện khi bình tĩnh hơn.",
+  "boi_canh": "SIT-31",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-48"
+  ],
+  "cong_cu_moi": [
+   "CC-48"
+  ]
+ },
+ {
+  "bl": "BL-0111",
+  "ten": "Thống nhất quy tắc dùng chung",
+  "cap": "THPT",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "Các thành viên cùng thống nhất quy tắc dùng chung không gian hoặc thiết bị.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-15",
+  "cong_cu": [
+   "CC-49"
+  ],
+  "cong_cu_moi": [
+   "CC-49"
+  ]
+ },
+ {
+  "bl": "BL-0112",
+  "ten": "Đi bộ để nói chuyện khi đang giận",
+  "cap": "THPT",
+  "ky_nang": "Giải quyết xung đột",
+  "goc": "GT-04 Đàm phán & Giải quyết xung đột",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "Hai người tạm nghỉ khi căng thẳng, rồi nói chuyện trong không khí bình tĩnh hơn.",
+  "boi_canh": "SIT-31",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-23",
+  "cong_cu": [
+   "CC-48"
+  ],
+  "cong_cu_moi": [
+   "CC-48"
+  ],
+  "luu_y": "Đi gần nhà, báo người lớn, không đi một mình ban đêm. Nếu con giận kéo dài, tự làm đau mình hoặc người khác, cần tìm hỗ trợ chuyên môn."
+ },
+ {
+  "bl": "BL-0113",
+  "ten": "Nói \"không\" với cái ôm (rối tay)",
+  "cap": "MN (5–6 tuổi)",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "5–10 phút.",
+  "muc_tieu": "Trẻ biết nói \"không\" hoặc chọn một lời chào khác khi không muốn ôm hôn.",
+  "boi_canh": "HD05-20",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-45"
+  ],
+  "cong_cu_moi": [
+   "CC-45"
+  ],
+  "trung_voi": "BL-0114",
+  "trang_thai": "bo_trung_lap"
+ },
+ {
+  "bl": "BL-0114",
+  "ten": "Quy tắc \"Nói – Đi – Kể\"",
+  "cap": "MN (3–6 tuổi)",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "5 phút, lặp lại.",
+  "muc_tieu": "Trẻ nhớ ba bước đơn giản khi cảm thấy không an toàn: nói \"Không\", đi về chỗ an toàn, kể cho người lớn tin cậy.",
+  "boi_canh": "HD05-20",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-45"
+  ],
+  "cong_cu_moi": [
+   "CC-45"
+  ],
+  "ten_moi": "Con biết từ chối, rời đi và kể lại (mầm non)"
+ },
+ {
+  "bl": "BL-0115",
+  "ten": "Chạm nào ổn, chạm nào không ổn",
+  "cap": "TH",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "10 phút, lặp lại thường xuyên.",
+  "muc_tieu": "Trẻ phân biệt được chạm an toàn và chạm không an toàn, và biết kể cho người lớn tin cậy.",
+  "boi_canh": "HD05-20",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-08"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0116",
+  "ten": "Bản đồ người lớn tin cậy",
+  "cap": "TH",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "15–20 phút.",
+  "muc_tieu": "Trẻ nhận ra những người lớn mình có thể kể chuyện khi cần.",
+  "boi_canh": "HD05-20",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-44"
+  ],
+  "cong_cu_moi": [
+   "CC-44"
+  ],
+  "ten_moi": "Con biết tìm người lớn tin cậy (tiểu học)"
+ },
+ {
+  "bl": "BL-0117",
+  "ten": "Đóng vai từ chối bạn rủ rê",
+  "cap": "THCS",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "15–20 phút.",
+  "muc_tieu": "Thiếu niên từ chối rõ ràng khi bạn rủ làm việc không muốn hoặc không an toàn, rồi rời đi nếu cần.",
+  "boi_canh": "SIT-32",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": true,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-45"
+  ],
+  "cong_cu_moi": [
+   "CC-45"
+  ]
+ },
+ {
+  "bl": "BL-0118",
+  "ten": "Nhờ giúp đỡ đúng lúc",
+  "cap": "THCS",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "10 phút chuẩn bị, một lần thực hiện trong tuần.",
+  "muc_tieu": "Thiếu niên quen nói rõ điều mình cần giúp, thay vì im lặng hoặc chịu một mình.",
+  "boi_canh": "HD05-20",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-44"
+  ],
+  "cong_cu_moi": [
+   "CC-44"
+  ]
+ },
+ {
+  "bl": "BL-0119",
+  "ten": "Tình huống mạng xã hội: người lạ và yêu cầu gửi ảnh",
+  "cap": "THPT",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "DS-07 An toàn thông tin & Văn hóa số",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Thiếu niên nhận ra dấu hiệu đáng ngờ và biết từ chối, rồi báo người tin cậy.",
+  "boi_canh": "HD04-09",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-45"
+  ],
+  "cong_cu_moi": [
+   "CC-45"
+  ]
+ },
+ {
+  "bl": "BL-0120",
+  "ten": "Kế hoạch \"Ai tôi tìm khi cần giúp\"",
+  "cap": "THPT",
+  "ky_nang": "Tự khẳng định và nói \"không\"",
+  "goc": "THAN-05 Sinh tồn & Bảo vệ cơ thể",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "Thiếu niên có danh sách người và dịch vụ hỗ trợ khi gặp khó khăn.",
+  "boi_canh": "HD05-20",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-44"
+  ],
+  "cong_cu_moi": [
+   "CC-44"
+  ]
+ },
+ {
+  "bl": "BL-0121",
+  "ten": "Đọc truyện về các gia đình khác nhau",
+  "cap": "MN (4–6 tuổi)",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "Trẻ nhận ra gia đình và con người khác nhau về hình dáng, ngôn ngữ, món ăn, cách làm việc, và điều đó đều bình thường.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-28"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0122",
+  "ten": "Ai giống con, ai khác con?",
+  "cap": "MN (3–6 tuổi)",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "Trẻ nhận ra điểm giống và khác giữa mình với người khác, dùng lời lẽ tôn trọng.",
+  "boi_canh": "HD02-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0123",
+  "ten": "Chào bạn mới trong đội",
+  "cap": "TH",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "Trẻ biết chào đón người mới và giúp họ hòa vào nhóm.",
+  "boi_canh": "SIT-35",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0124",
+  "ten": "Bức tranh nhiều màu",
+  "cap": "TH",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "Trẻ vẽ cộng đồng có nhiều người khác nhau, và nói được điểm khác biệt và điểm chung.",
+  "boi_canh": "HD03-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-05",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0125",
+  "ten": "Nấu món của một cộng đồng khác",
+  "cap": "THCS",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "1–2 giờ.",
+  "muc_tieu": "Thiếu niên tìm hiểu một cộng đồng khác qua món ăn và tiếp xúc với người của cộng đồng đó.",
+  "boi_canh": "HD05-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0126",
+  "ten": "Ai bị gán nhãn trong tin hoặc video?",
+  "cap": "THCS",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "Thiếu niên nhận ra định kiến trong tin và video, rồi nói được cách phản hồi.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-21"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0127",
+  "ten": "Phỏng vấn một người khác biệt với mình",
+  "cap": "THPT",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "1–2 tuần.",
+  "muc_tieu": "Thiếu niên lắng nghe câu chuyện của người có hoàn cảnh khác và viết lại điều học được.",
+  "boi_canh": "HD06-13",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0128",
+  "ten": "Đọc hồi ký và viết phản hồi",
+  "cap": "THPT",
+  "ky_nang": "Tôn trọng khác biệt",
+  "goc": "DUC-04 Tôn trọng & Công bằng",
+  "thoi_luong": "1 tuần đọc, 30 phút thảo luận.",
+  "muc_tieu": "Thiếu niên đọc về trải nghiệm của người khác biệt với mình và viết lại góc nhìn.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-28"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0129",
+  "ten": "Xây cầu cho xe đi qua",
+  "cap": "MN",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "15–20 phút.",
+  "muc_tieu": "trẻ thử nhiều cách, nhận ra khi một cách không đạt và thử cách khác.",
+  "boi_canh": "HD04-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-09",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0130",
+  "ten": "Truyện \"Và sau đó thì sao?\"",
+  "cap": "MN",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "10 phút, vài buổi tối trong tuần.",
+  "muc_tieu": "trẻ tập nghĩ đến bước tiếp theo và các cách khác nhau cho một nhân vật.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-28"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0131",
+  "ten": "Họp nhỏ giải quyết một việc cả nhà",
+  "cap": "TH",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "trẻ dùng quy trình nhiều bước để xử lý một vấn đề thật trong nhà.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0132",
+  "ten": "Đóng vai giải quyết tình huống bạn bè",
+  "cap": "TH",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "trẻ nhìn một tình huống từ hai phía và nghĩ ra cách giúp cả hai bên đều ổn.",
+  "boi_canh": "HD03-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0133",
+  "ten": "Lập kế hoạch cuối tuần trong ngân sách",
+  "cap": "THCS",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "DS-05 Quản lý tài chính cá nhân",
+  "thoi_luong": "45–60 phút.",
+  "muc_tieu": "thiếu niên dùng quy trình nhiều bước để lập kế hoạch có ràng buộc tài chính.",
+  "boi_canh": "HD05-23",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [
+   "CC-24"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0134",
+  "ten": "Thí nghiệm: viên đá tan nhanh hay chậm",
+  "cap": "THCS",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "thiếu niên thiết kế một phép thử, chỉ đổi một yếu tố tại một thời điểm, và sửa dự đoán theo kết quả.",
+  "boi_canh": "HD02-05",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-09",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0135",
+  "ten": "Tự xử lý một vấn đề cá nhân bằng 6 bước và nhật ký",
+  "cap": "THPT",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "30 phút cho bước 1 đến 5, cộng hai tuần theo dõi.",
+  "muc_tieu": "thiếu niên tự áp dụng quy trình giải quyết vấn đề vào một việc đời thường.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-32"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0136",
+  "ten": "Gỡ lỗi một thiết bị",
+  "cap": "THPT",
+  "ky_nang": "Giải quyết vấn đề",
+  "goc": "TD-06 Phân tích & Giải quyết vấn đề",
+  "thoi_luong": "30–45 phút.",
+  "muc_tieu": "thiếu niên thử từng giả thuyết theo thứ tự và ghi lại kết quả.",
+  "boi_canh": "HD04-04",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0137",
+  "ten": "Nhìn – Nghĩ – Thắc mắc",
+  "cap": "MN",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ tách mô tả khỏi suy đoán, và nêu câu hỏi.",
+  "boi_canh": "HD02-05",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-50"
+  ],
+  "cong_cu_moi": [
+   "CC-50"
+  ]
+ },
+ {
+  "bl": "BL-0138",
+  "ten": "Ai làm ra? Vì sao làm ra?",
+  "cap": "MN",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ nhận ra mục đích của người tạo ra một thông điệp.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-50"
+  ],
+  "cong_cu_moi": [
+   "CC-50"
+  ]
+ },
+ {
+  "bl": "BL-0139",
+  "ten": "Thám tử quảng cáo",
+  "cap": "TH",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "trẻ phân biệt thông tin với quảng cáo và hỏi về mục đích.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0140",
+  "ten": "Đúng – Sai – Chưa đủ bằng chứng",
+  "cap": "TH",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "trẻ nói được \"chưa đủ bằng chứng\" và đổi ý khi có lý do.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0141",
+  "ten": "Đọc ngang: kiểm tra một tin trước khi tin",
+  "cap": "THCS",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "thiếu niên rời khỏi trang đang đọc để kiểm tra nguồn ở nơi khác.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0142",
+  "ten": "Bảng kiểm bốn câu hỏi cho một bài báo",
+  "cap": "THCS",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "thiếu niên dùng một bảng kiểm để đánh giá nguồn.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0143",
+  "ten": "Kiểm tra một con số qua ba nguồn",
+  "cap": "THPT",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "45 phút.",
+  "muc_tieu": "thiếu niên truy nguồn gốc một con số và phân biệt nguồn gốc với bài sao chép.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0144",
+  "ten": "Phân tích lập luận của một quảng cáo thuyết phục",
+  "cap": "THPT",
+  "ky_nang": "Tư duy phản biện",
+  "goc": "TD-03 Tư duy phản biện",
+  "thoi_luong": "30–40 phút.",
+  "muc_tieu": "thiếu niên tách luận điểm, bằng chứng và điều bị bỏ qua trong một thông điệp thuyết phục.",
+  "boi_canh": "HD02-06",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0145",
+  "ten": "Hộp đồ vật bí mật",
+  "cap": "MN",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "trẻ dùng cùng một đồ vật theo nhiều cách.",
+  "boi_canh": "HD02-18",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0146",
+  "ten": "Vẽ con vật từ vết mực",
+  "cap": "MN",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "trẻ nhìn một hình ngẫu nhiên và đặt ý nghĩa cho nó.",
+  "boi_canh": "HD03-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-05",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0147",
+  "ten": "Kể chuyện nối tiếp và viết lại kết thúc",
+  "cap": "TH",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "trẻ đưa ra kết thúc mới cho một câu chuyện quen.",
+  "boi_canh": "HD03-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-05",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0148",
+  "ten": "Robot từ hộp các-tông",
+  "cap": "TH",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "60 phút, có thể chia hai buổi.",
+  "muc_tieu": "trẻ thiết kế một vật có chức năng từ vật liệu tái chế.",
+  "boi_canh": "HD04-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-09",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0149",
+  "ten": "Viết kịch bản và quay video ngắn",
+  "cap": "THCS",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "2 buổi.",
+  "muc_tieu": "thiếu niên viết một kịch bản ngắn và tự sửa sau khi xem lại.",
+  "boi_canh": "HD04-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0150",
+  "ten": "Mười cách dùng một vật",
+  "cap": "THCS",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "thiếu niên tạo nhiều ý tưởng mà chưa phê phán, sau đó chọn một ý và làm mẫu.",
+  "boi_canh": "HD02-18",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [
+   "CC-16"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0151",
+  "ten": "Thiết kế bảng nhắc việc cho cả nhà",
+  "cap": "THPT",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "2–3 buổi.",
+  "muc_tieu": "thiếu niên thiết kế một giải pháp thật, thử, và sửa.",
+  "boi_canh": "HD05-22",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [
+   "CC-22"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0152",
+  "ten": "Poster hoặc infographic bằng công cụ đồ họa",
+  "cap": "THPT",
+  "ky_nang": "Sáng tạo",
+  "goc": "TD-04 Tư duy sáng tạo",
+  "thoi_luong": "60–90 phút.",
+  "muc_tieu": "thiếu niên thiết kế một thông điệp cho người xem, và nhận phản hồi để sửa.",
+  "boi_canh": "HD04-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0153",
+  "ten": "Chọn một trong hai",
+  "cap": "MN",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-01 Ra quyết định",
+  "thoi_luong": "khoảng 5 phút mỗi lần, lặp lại trong ngày.",
+  "muc_tieu": "trẻ tập đưa ra lựa chọn trong một phạm vi an toàn.",
+  "boi_canh": "SIT-29",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": false,
+  "mh": "MH-15",
+  "cong_cu": [],
+  "cong_cu_moi": [],
+  "trung_voi": "BL-0098",
+  "trang_thai": "bo_trung_lap"
+ },
+ {
+  "bl": "BL-0154",
+  "ten": "Đèn xanh – đèn đỏ",
+  "cap": "MN",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-01 Ra quyết định",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ dừng và suy nghĩ trước khi làm theo tín hiệu.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": [],
+  "trung_voi": "BL-0025",
+  "trang_thai": "bo_trung_lap"
+ },
+ {
+  "bl": "BL-0155",
+  "ten": "Đọc truyện và hỏi: \"Nhân vật có chọn đúng không?\"",
+  "cap": "TH",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-01 Ra quyết định",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "trẻ đánh giá lựa chọn của nhân vật bằng lý do và hệ quả.",
+  "boi_canh": "HD02-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-21",
+  "cong_cu": [
+   "CC-28"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0156",
+  "ten": "Tiền tiêu vặt: chọn hai món trong 20.000 đồng",
+  "cap": "TH",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-05 Quản lý tài chính cá nhân",
+  "thoi_luong": "15 phút, cộng một tuần theo dõi.",
+  "muc_tieu": "trẻ chọn trong một ngân sách, nêu được lý do và nhìn hệ quả.",
+  "boi_canh": "HD05-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-24"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0157",
+  "ten": "Họp gia đình: quyết định cuối tuần",
+  "cap": "THCS",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-01 Ra quyết định",
+  "thoi_luong": "20–30 phút.",
+  "muc_tieu": "thiếu niên đưa ra ý kiến có lý do và cùng quyết định.",
+  "boi_canh": "HD05-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-08",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0158",
+  "ten": "Nhật ký quyết định và kết quả",
+  "cap": "THCS",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-01 Ra quyết định",
+  "thoi_luong": "10 phút mỗi tuần.",
+  "muc_tieu": "thiếu niên ghi lại quyết định, rồi quay lại đánh giá xem nó có giúp không.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-23"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0159",
+  "ten": "Đóng vai: bạn rủ đi chơi khi sắp có bài kiểm tra",
+  "cap": "THPT",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "DS-01 Ra quyết định",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "thiếu niên nêu quyết định trong một câu, và nêu được hệ quả ngắn hạn và dài hạn.",
+  "boi_canh": "HD03-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [
+   "CC-23"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0160",
+  "ten": "Lập kế hoạch hai tuần cho một mục tiêu cá nhân",
+  "cap": "THPT",
+  "ky_nang": "Ra quyết định có trách nhiệm",
+  "goc": "TQ-02 Thiết lập mục tiêu & Lập kế hoạch",
+  "thoi_luong": "30 phút, cộng hai tuần theo dõi.",
+  "muc_tieu": "thiếu niên đặt mục tiêu cụ thể, chia thành bước và tự điều chỉnh.",
+  "boi_canh": "HD05-08",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-40"
+  ],
+  "cong_cu_moi": [
+   "CC-40"
+  ]
+ },
+ {
+  "bl": "BL-0161",
+  "ten": "Con làm người dẫn việc dọn đồ chơi",
+  "cap": "MN",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "10–15 phút.",
+  "muc_tieu": "trẻ đưa ra chỉ dẫn rõ cho người khác và nhận phản hồi.",
+  "boi_canh": "HD05-01",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0162",
+  "ten": "Simon nói",
+  "cap": "MN",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "10 phút.",
+  "muc_tieu": "trẻ đưa lệnh rõ và kiên nhẫn chờ người khác làm theo.",
+  "boi_canh": "HD02-15",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-06",
+  "cong_cu": [],
+  "cong_cu_moi": [],
+  "trung_voi": "BL-0059",
+  "trang_thai": "bo_trung_lap"
+ },
+ {
+  "bl": "BL-0163",
+  "ten": "Làm bạn đồng hành cho em nhỏ hơn",
+  "cap": "TH",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "20 phút mỗi buổi.",
+  "muc_tieu": "trẻ dạy một kỹ năng đơn giản cho em nhỏ hơn và điều chỉnh cách giải thích.",
+  "boi_canh": "HD06-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0164",
+  "ten": "Dự án nhóm nhỏ: dọn và trang trí góc chung của khu phố",
+  "cap": "TH",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "1–2 buổi.",
+  "muc_tieu": "trẻ đề xuất việc, phân việc và lắng nghe bạn trong nhóm.",
+  "boi_canh": "HD06-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0165",
+  "ten": "Điều phối nhóm trong dự án trường",
+  "cap": "THCS",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "một dự án hoặc một học kỳ.",
+  "muc_tieu": "thiếu niên nhận vai điều phối, phân việc và hỏi ý kiến của cả nhóm.",
+  "boi_canh": "SIT-05",
+  "loai_boi_canh": "tinh_huong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [
+   "CC-22"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0166",
+  "ten": "Làm huấn luyện viên phụ cho em trong đội thể thao",
+  "cap": "THCS",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "một buổi tập và chuẩn bị.",
+  "muc_tieu": "thiếu niên chuẩn bị và dẫn một buổi tập nhỏ.",
+  "boi_canh": "HD06-11",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0167",
+  "ten": "Dẫn một hoạt động cộng đồng nhỏ",
+  "cap": "THPT",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "1–2 tháng.",
+  "muc_tieu": "thiếu niên lập kế hoạch, điều hành và tổng kết một hoạt động cho người khác.",
+  "boi_canh": "HD06-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0168",
+  "ten": "Viết và đánh giá vai trò của mình sau một dự án",
+  "cap": "THPT",
+  "ky_nang": "Lãnh đạo",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "thiếu niên nhận ra cả điểm mạnh và điều cần học về vai trò dẫn dắt.",
+  "boi_canh": "HD02-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0169",
+  "ten": "Trao bữa tối một lần mỗi tuần",
+  "cap": "THCS",
+  "ky_nang": "Giao việc và ủy quyền",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "hai tuần.",
+  "muc_tieu": "thiếu niên lập kế hoạch, mua nguyên liệu (nếu được phép) và nấu một bữa ăn.",
+  "boi_canh": "HD05-02",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0170",
+  "ten": "Giao một dự án nhỏ cho con",
+  "cap": "THCS",
+  "ky_nang": "Giao việc và ủy quyền",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "hai tuần.",
+  "muc_tieu": "thiếu niên tự chia nhỏ việc, quyết định cách làm và báo cáo lại.",
+  "boi_canh": "HD05-22",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [
+   "CC-22"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0171",
+  "ten": "Quản lý ngân sách sinh hoạt cuối tuần",
+  "cap": "THPT",
+  "ky_nang": "Giao việc và ủy quyền",
+  "goc": "DS-05 Quản lý tài chính cá nhân",
+  "thoi_luong": "hai tuần, cộng 20 phút đánh giá.",
+  "muc_tieu": "thiếu niên lập kế hoạch chi tiêu trong một ngân sách và tự đánh giá.",
+  "boi_canh": "HD05-03",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-04",
+  "cong_cu": [
+   "CC-24"
+  ],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0172",
+  "ten": "Đặt câu hỏi trước khi nhận việc",
+  "cap": "THPT",
+  "ky_nang": "Giao việc và ủy quyền",
+  "goc": "GT-05 Dẫn dắt",
+  "thoi_luong": "20 phút.",
+  "muc_tieu": "thiếu niên hỏi đủ thông tin trước khi nhận việc, và nêu được rủi ro.",
+  "boi_canh": "HD05-22",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0173",
+  "ten": "Giúp cô hàng xóm tưới cây",
+  "cap": "MN",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "15 phút.",
+  "muc_tieu": "trẻ chủ động làm một việc nhỏ giúp người khác và nhận ra cảm xúc của họ.",
+  "boi_canh": "HD06-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0174",
+  "ten": "Quyên góp đồ chơi cũ",
+  "cap": "MN",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "30 phút.",
+  "muc_tieu": "trẻ chọn đồ chơi đã dùng để tặng người khác và nói về cảm nhận khi cho đi.",
+  "boi_canh": "HD06-10",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-11",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0175",
+  "ten": "Dọn khu vực công cộng cùng gia đình",
+  "cap": "TH",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "60 phút.",
+  "muc_tieu": "trẻ tham gia dọn một khu vực chung và nhận ra kết quả của việc làm.",
+  "boi_canh": "HD06-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0176",
+  "ten": "Tình nguyện một buổi ở thư viện hoặc điểm đọc sách",
+  "cap": "TH",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "1–2 giờ mỗi tuần, hoặc một buổi.",
+  "muc_tieu": "trẻ nhận một việc nhỏ và hoàn thành đúng hẹn.",
+  "boi_canh": "HD06-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0177",
+  "ten": "Tình nguyện định kỳ",
+  "cap": "THCS",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "2 giờ mỗi tuần.",
+  "muc_tieu": "thiếu niên tham gia đều đặn vào một tổ chức cộng đồng.",
+  "boi_canh": "HD06-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0178",
+  "ten": "Khảo sát nhu cầu trong khu phố và viết đề xuất",
+  "cap": "THCS",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "2–3 buổi.",
+  "muc_tieu": "thiếu niên tham gia vào quá trình ra quyết định bằng cách nêu nhu cầu của người dân.",
+  "boi_canh": "HD06-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0179",
+  "ten": "Tham gia câu lạc bộ hoặc nhóm tình nguyện của trường",
+  "cap": "THPT",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "một học kỳ.",
+  "muc_tieu": "thiếu niên tham gia đều đặn, tự đặt mục tiêu đóng góp và nhận trách nhiệm.",
+  "boi_canh": "HD06-07",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": false,
+  "mh": "MH-12",
+  "cong_cu": [],
+  "cong_cu_moi": []
+ },
+ {
+  "bl": "BL-0180",
+  "ten": "Chiến dịch trực tuyến hợp pháp: kiến nghị về một điểm trong khu phố",
+  "cap": "THPT",
+  "ky_nang": "Tham gia và đóng góp",
+  "goc": "DUC-05 Mục đích sống & Cống hiến (Ikigai)",
+  "thoi_luong": "1–2 tuần.",
+  "muc_tieu": "thiếu niên kiểm chứng thông tin trước khi đăng, soạn kiến nghị và gửi đúng kênh.",
+  "boi_canh": "HD06-12",
+  "loai_boi_canh": "hoat_dong",
+  "boi_canh_moi": true,
+  "mh": "MH-01",
+  "cong_cu": [
+   "CC-17"
+  ],
+  "cong_cu_moi": []
+ }
+]

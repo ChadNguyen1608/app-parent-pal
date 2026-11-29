@@ -1,0 +1,750 @@
+{
+ "chuyen_de": {
+  "ma": "CDE-01",
+  "ten": "Du học",
+  "cau_hoi": [
+   "Có nên cho con du học không, đi lúc nào?",
+   "Du học tự túc, học bổng hay học tại chỗ?",
+   "Cần chuẩn bị gì từ bây giờ?",
+   "Nên học trường quốc tế hay trường công lập?",
+   "Nước nào hợp với nhà mình?"
+  ],
+  "tuoi": "6–25 tuổi (chuẩn bị nền từ tiểu học; quyết định từ lớp 9)",
+  "luong": "Luồng 3 (lộ trình dài hạn); phần hồ sơ, visa → LH-07 thủ tục",
+  "nhom_ban_do": [
+   "15 Định hướng nghề nghiệp",
+   "17 Bước chuyển",
+   "8 Môi trường giáo dục",
+   "14 Kỹ năng sống"
+  ],
+  "yeu_to": [
+   "TD-02",
+   "TD-03",
+   "TD-07",
+   "GT-02",
+   "GT-03",
+   "DS-03",
+   "DS-04",
+   "DS-05",
+   "DUC-01",
+   "TAM-04",
+   "TQ-02"
+  ],
+  "nguon": [
+   "NG-663"
+  ],
+  "trang_thai": "nhap",
+  "han_ra_soat": "6/2027 (dữ kiện chính sách: mỗi 6 tháng)",
+  "kich_hoat": {
+   "tu_khoa": [
+    "du học",
+    "học ở nước ngoài",
+    "IELTS",
+    "TOEFL",
+    "SAT",
+    "học bổng nước ngoài",
+    "trường quốc tế",
+    "chương trình quốc tế",
+    "IB",
+    "A-level",
+    "AP",
+    "du học nghề",
+    "du học tại chỗ",
+    "visa du học"
+   ],
+   "dieu_kien": "Bố mẹ nhắc trực tiếp, hoặc hồ sơ định hướng đã ghi chuyên đề từ lượt trước",
+   "khong_kich_hoat": "Pal không tự gợi ý, không đưa nút chọn có tên chuyên đề"
+  }
+ },
+ "lua_chon": [
+  {
+   "ma": "LC-01",
+   "loai": "Phương án",
+   "ten": "Du học tự túc",
+   "ban_chat": "Gia đình tự chi trả học phí, sinh hoạt phí, bảo hiểm, vé máy bay",
+   "uu": "Đầu vào linh hoạt; tự chọn ngành, nước; không ràng buộc sau tốt nghiệp",
+   "nhuoc": "Chi phí cao (nhất là Mỹ, Anh, Úc); phải chứng minh tài chính khi xin visa",
+   "hop_voi": "Gia đình có ngân sách dài hạn ổn định",
+   "dieu_kien": "Đạt chuẩn tối thiểu của trường: học lực, tiếng Anh",
+   "du_kien_co_han": [
+    "PL-604"
+   ]
+  },
+  {
+   "ma": "LC-02",
+   "loai": "Phương án",
+   "ten": "Học bổng bán phần (10–70% học phí)",
+   "ban_chat": "Trường xét tự động hoặc qua bài luận",
+   "uu": "Giảm chi phí; phổ biến ở Mỹ, châu Âu",
+   "nhuoc": "Vẫn cần ngân sách phần còn lại",
+   "hop_voi": "Học lực tốt, có chứng chỉ",
+   "dieu_kien": "GPA, IELTS/TOEFL, SAT (Mỹ)",
+   "du_kien_co_han": []
+  },
+  {
+   "ma": "LC-03",
+   "loai": "Phương án",
+   "ten": "Học bổng toàn phần",
+   "ban_chat": "Chính phủ, tổ chức lớn tài trợ (ví dụ Fulbright, Erasmus Mundus, Chevening, MEXT)",
+   "uu": "Gần như không tốn chi phí",
+   "nhuoc": "Cạnh tranh rất cao; nhiều học bổng chỉ dành cho bậc sau đại học",
+   "hop_voi": "Hồ sơ xuất sắc: học thuật, nghiên cứu, đóng góp cộng đồng",
+   "dieu_kien": "Thường đòi kinh nghiệm làm việc (bậc sau ĐH)",
+   "du_kien_co_han": [
+    "CK: điều kiện từng học bổng"
+   ]
+  },
+  {
+   "ma": "LC-04",
+   "loai": "Phương án",
+   "ten": "Trao đổi học sinh, sinh viên",
+   "ban_chat": "Học 1 học kỳ hoặc 1 năm ở trường đối tác",
+   "uu": "Bước thử an toàn trước khi học dài hạn",
+   "nhuoc": "Tự lo ăn ở; số suất có hạn",
+   "hop_voi": "Muốn thử trước khi quyết",
+   "dieu_kien": "Trường đang học có chương trình trao đổi",
+   "du_kien_co_han": []
+  },
+  {
+   "ma": "LC-05",
+   "loai": "Phương án",
+   "ten": "Du học nghề (vừa học vừa làm)",
+   "ban_chat": "Học lý thuyết ở trường nghề, thực hành có lương ở doanh nghiệp (ví dụ hệ Ausbildung ở Đức)",
+   "uu": "Ít hoặc không học phí; có thu nhập khi học",
+   "nhuoc": "Cần ngôn ngữ bản địa; mức lương, chính sách ở lại thay đổi theo năm",
+   "hop_voi": "Định hướng nghề kỹ thuật, điều dưỡng; chịu học ngôn ngữ thứ hai",
+   "dieu_kien": "Tiếng Đức hoặc ngôn ngữ bản địa",
+   "du_kien_co_han": [
+    "CK: mức lương thực tập 900–1.300 EUR/tháng"
+   ]
+  },
+  {
+   "ma": "LC-06",
+   "loai": "Phương án",
+   "ten": "Du học tại chỗ (4+0, 1+3, 2+2, 3+1)",
+   "ban_chat": "Học chương trình của đại học nước ngoài ngay tại Việt Nam, có thể chuyển tiếp ra nước ngoài",
+   "uu": "Chi phí thấp hơn du học toàn phần; quen dần cách học trước khi đi",
+   "nhuoc": "Hệ 4+0 ít trải nghiệm sống tự lập ở nước ngoài; phải kiểm tra kiểm định chương trình liên kết",
+   "hop_voi": "Muốn bằng nước ngoài với ngân sách vừa phải, hoặc muốn đi muộn hơn",
+   "dieu_kien": "Tiếng Anh theo yêu cầu chương trình",
+   "du_kien_co_han": [
+    "CK: mức tiết kiệm 50–70%"
+   ]
+  },
+  {
+   "ma": "LC-07",
+   "loai": "Mốc tuổi đi",
+   "ten": "Đi từ cấp 3 (15–17 tuổi)",
+   "ban_chat": "Học THPT ở nước ngoài",
+   "uu": "Hòa nhập ngôn ngữ, văn hóa tự nhiên; quen cách học phương Tây sớm",
+   "nhuoc": "Chi phí trường tư, nội trú; **dưới 18 tuổi phải có người giám hộ hợp pháp**; con xa gia đình sớm",
+   "hop_voi": "Con đã tự lập tốt, thích nghi tốt",
+   "dieu_kien": "DS-04, DS-03, TAM-04 đạt mốc lớp 9",
+   "du_kien_co_han": []
+  },
+  {
+   "ma": "LC-08",
+   "loai": "Mốc tuổi đi",
+   "ten": "Đi đại học (18–22 tuổi)",
+   "ban_chat": "Học cử nhân ở nước ngoài",
+   "uu": "Mốc phổ biến nhất; con đủ trưởng thành để tự lập; nhiều học bổng của trường",
+   "nhuoc": "Cần chuẩn bị hồ sơ từ lớp 10–11; với bằng THPT Việt Nam, nhiều trường Anh yêu cầu thêm năm dự bị",
+   "hop_voi": "Đa số gia đình",
+   "dieu_kien": "IELTS thường 6.0–6.5; A-level/IB vào thẳng",
+   "du_kien_co_han": [
+    "PL-601"
+   ]
+  },
+  {
+   "ma": "LC-09",
+   "loai": "Mốc tuổi đi",
+   "ten": "Đi sau đại học (22–25+ tuổi)",
+   "ban_chat": "Thạc sĩ, tiến sĩ",
+   "uu": "Thời gian ngắn (thạc sĩ 1–2 năm); dễ có học bổng chính phủ nếu đã đi làm",
+   "nhuoc": "Cần định hướng nghiên cứu, nghề rõ; thư giới thiệu chuyên môn",
+   "hop_voi": "Muốn học ĐH trong nước trước",
+   "dieu_kien": "Kinh nghiệm làm việc, GMAT/GRE nếu ngành yêu cầu",
+   "du_kien_co_han": []
+  },
+  {
+   "ma": "LC-10",
+   "loai": "Mô hình trường",
+   "ten": "Học chương trình quốc tế ở Việt Nam (IB, A-level, AP, song bằng)",
+   "ban_chat": "Trường quốc tế, trường tư dạy chương trình quốc tế",
+   "uu": "Bằng được công nhận, vào thẳng năm nhất nhiều nước; có cố vấn đại học; ngoại khóa có sẵn; quen viết luận, trích dẫn sớm",
+   "nhuoc": "Hổng kiến thức chương trình Việt Nam nếu đổi hướng thi trong nước; học phí phổ thông rất cao, ảnh hưởng ngân sách đại học; cạnh tranh nội bộ cao; có thể giảm gắn kết văn hóa bản địa",
+   "hop_voi": "Đã khá chắc hướng du học, ngân sách đủ cho cả phổ thông và đại học",
+   "dieu_kien": "Quyết định thật ở mốc lớp 9 (chọn chương trình cấp 3)",
+   "du_kien_co_han": [
+    "CK: học phí vài trăm triệu đến gần 1 tỷ đồng/năm"
+   ]
+  },
+  {
+   "ma": "LC-11",
+   "loai": "Điểm đến",
+   "ten": "Úc, Canada",
+   "ban_chat": "Đại học chất lượng cao; an toàn; cộng đồng người Việt lớn",
+   "uu": "Được làm thêm trong kỳ học; có quyền ở lại làm việc sau tốt nghiệp",
+   "nhuoc": "Chính sách visa, ở lại, định cư đã siết lại mấy năm gần đây; cần tra bản mới nhất",
+   "hop_voi": "Muốn gắn học với việc làm sau tốt nghiệp",
+   "dieu_kien": "",
+   "du_kien_co_han": [
+    "CK: thời hạn ở lại 2–4 năm, chính sách định cư"
+   ]
+  },
+  {
+   "ma": "LC-12",
+   "loai": "Điểm đến",
+   "ten": "Vương quốc Anh",
+   "ban_chat": "Bằng danh giá; cử nhân 3 năm, thạc sĩ 1 năm",
+   "uu": "Thời gian học ngắn, tiết kiệm sinh hoạt phí",
+   "nhuoc": "Visa ở lại tìm việc sau tốt nghiệp (Graduate Route): **từ 1/1/2027 rút từ 2 năm xuống 18 tháng** với cử nhân, thạc sĩ",
+   "hop_voi": "Muốn sớm đi làm",
+   "dieu_kien": "Năm dự bị nếu học THPT Việt Nam",
+   "du_kien_co_han": [
+    "PL-605"
+   ]
+  },
+  {
+   "ma": "LC-13",
+   "loai": "Điểm đến",
+   "ten": "Đức",
+   "ban_chat": "Đa số đại học công lập miễn học phí; có hệ du học nghề",
+   "uu": "Tối ưu chi phí; nhiều chương trình kỹ thuật",
+   "nhuoc": "Cần tài khoản phong tỏa khi xin visa; nên học tiếng Đức",
+   "hop_voi": "Gia đình muốn tối ưu chi phí; định hướng kỹ thuật, điều dưỡng",
+   "dieu_kien": "Tiếng Đức hoặc tiếng Anh tùy chương trình",
+   "du_kien_co_han": [
+    "CK: 18 tháng tìm việc sau tốt nghiệp; định cư"
+   ]
+  },
+  {
+   "ma": "LC-14",
+   "loai": "Điểm đến",
+   "ten": "Hà Lan, Phần Lan, Pháp",
+   "ban_chat": "Học phí thấp hơn Mỹ, Anh; nhiều chương trình tiếng Anh",
+   "uu": "Ngân sách tầm trung; có học bổng chính phủ",
+   "nhuoc": "Chính sách khác nhau theo nước",
+   "hop_voi": "Muốn môi trường châu Âu, ngân sách vừa",
+   "dieu_kien": "",
+   "du_kien_co_han": [
+    "CK: visa tìm việc 1–2 năm"
+   ]
+  },
+  {
+   "ma": "LC-15",
+   "loai": "Điểm đến",
+   "ten": "Singapore",
+   "ban_chat": "Gần Việt Nam; an toàn; nhiều trường liên kết cấp bằng Anh, Úc",
+   "uu": "Gần nhà, dễ đi lại",
+   "nhuoc": "Hạn chế làm thêm với sinh viên trường tư",
+   "hop_voi": "Muốn môi trường tiếng Anh nhưng gần nhà",
+   "dieu_kien": "",
+   "du_kien_co_han": [
+    "CK: quy định làm thêm"
+   ]
+  },
+  {
+   "ma": "LC-16",
+   "loai": "Điểm đến",
+   "ten": "Hàn Quốc, Nhật Bản",
+   "ban_chat": "Văn hóa gần; chi phí ban đầu vừa; nhiều học bổng",
+   "uu": "Có việc làm thêm hợp pháp",
+   "nhuoc": "Cần học ngôn ngữ bản địa",
+   "hop_voi": "Thích văn hóa Đông Á, chịu học thêm ngôn ngữ",
+   "dieu_kien": "Tiếng Hàn, tiếng Nhật",
+   "du_kien_co_han": [
+    "CK: quy định làm thêm, việc làm sau tốt nghiệp"
+   ]
+  }
+ ],
+ "moc": [
+  {
+   "ma": "CM-01",
+   "chang": "Tiểu học (lớp 1–5)",
+   "viec": "Nền chung, chưa chọn hướng: tiếng Anh qua người thật; đọc; tự lập; vòng trải nghiệm rộng 6 nhóm",
+   "muc_tieu": [
+    [
+     "Trí",
+     "Tiếng Anh A2 khi hết lớp 5 (mức du học) hoặc Bậc 1 (chương trình)",
+     "đo được"
+    ],
+    [
+     "Đời sống",
+     "Tự giặt đồ cơ bản, tự soạn đồ đi trại 3 ngày; quản tiền tiêu vặt theo tháng",
+     "đo được"
+    ],
+    [
+     "Tâm",
+     "Gọi tên cảm xúc, có 2–3 cách tự làm dịu",
+     "quan sát"
+    ]
+   ],
+   "hoat_dong": [
+    "HD02-22",
+    "HD02-26",
+    "HD02-01",
+    "HD02-09",
+    "HD05-03",
+    "CLB-13"
+   ],
+   "quyet_dinh": "—"
+  },
+  {
+   "ma": "CM-02",
+   "chang": "Lớp 6–7",
+   "viec": "Vẫn rộng. Tiếng Anh 4 kỹ năng qua đọc sách, nghe; bắt đầu tranh biện và dự án tự chọn; tập đọc trước khi học",
+   "muc_tieu": [
+    [
+     "Trí",
+     "Tiếng Anh A2–B1; đọc xong một cuốn sách tiếng Anh dễ mỗi tháng",
+     "đo được"
+    ],
+    [
+     "Tự chủ",
+     "Tự lập kế hoạch tuần, tự học không cần nhắc",
+     "đo được"
+    ],
+    [
+     "Xã hội",
+     "Tranh luận lịch sự, nghe ý trái chiều",
+     "quan sát"
+    ]
+   ],
+   "hoat_dong": [
+    "HD02-07",
+    "HD02-09",
+    "HD02-31",
+    "HD02-16",
+    "HD05-08"
+   ],
+   "quyet_dinh": "Chọn trường cấp 2 (lớp 6)"
+  },
+  {
+   "ma": "CM-03",
+   "chang": "Lớp 8–9 (cẩm nang 3.1)",
+   "viec": "Xây nền: ngoại ngữ tự nhiên đều 4 kỹ năng (đọc sách, nghe tin, tranh biện), không học mẹo thi; khám phá bản thân qua nhiều câu lạc bộ; thói quen tự học: tìm thông tin, đọc tài liệu dài, quản lý thời gian",
+   "muc_tieu": [
+    [
+     "Trí",
+     "Tiếng Anh B1 khi hết lớp 9 (mức du học)",
+     "đo được"
+    ],
+    [
+     "Tự chủ",
+     "Tự quản lịch học, ôn theo kế hoạch",
+     "đo được"
+    ],
+    [
+     "Đức",
+     "Một hoạt động cộng đồng mỗi năm",
+     "quan sát"
+    ]
+   ],
+   "hoat_dong": [
+    "HD02-07",
+    "HD02-31",
+    "HD02-28",
+    "HD06-07",
+    "BL-0141",
+    "BL-0085"
+   ],
+   "quyet_dinh": "**Mốc quyết định thật:** chương trình cấp 3 (THPT Việt Nam, trung học nghề, IB/A-level/AP). Con cùng chọn"
+  },
+  {
+   "ma": "CM-04",
+   "chang": "Lớp 10–11 (cẩm nang 3.2)",
+   "viec": "Tăng tốc: giữ học lực ổn định cả 3 năm THPT; thi chứng chỉ; **chuyển từ rộng sang sâu**: 2–3 dự án, nghiên cứu, cuộc thi gắn với ngành dự định, vai trò khởi xướng, có tác động đo được",
+   "muc_tieu": [
+    [
+     "Trí",
+     "IELTS 6.5–7.5+ hoặc TOEFL iBT cuối lớp 10 – đầu lớp 11; SAT/ACT năm lớp 11 nếu nộp Mỹ",
+     "đo được"
+    ],
+    [
+     "Trí",
+     "Điểm trung bình Giỏi; từ 8.5/10 nếu nhắm học bổng cao",
+     "đo được"
+    ],
+    [
+     "Xã hội",
+     "Dẫn dắt một dự án nhóm đến cùng",
+     "quan sát"
+    ]
+   ],
+   "hoat_dong": [
+    "HD02-30",
+    "HD02-29",
+    "HD06-12",
+    "BL-0143",
+    "BL-0168",
+    "HD02-28"
+   ],
+   "quyet_dinh": "Chọn nhóm ngành dự định; chọn nước"
+  },
+  {
+   "ma": "CM-05",
+   "chang": "Cuối lớp 11 – HK1 lớp 12 (cẩm nang 3.3)",
+   "viec": "Đóng gói hồ sơ: câu chuyện cá nhân cho bài luận; nhờ 2–3 giáo viên viết thư giới thiệu; danh sách 6–10 trường chia 3 nhóm (mơ ước, vừa sức, an toàn)",
+   "muc_tieu": [
+    [
+     "Xã hội",
+     "Viết xong bài luận cá nhân, có người góp ý",
+     "đo được"
+    ],
+    [
+     "Tự chủ",
+     "Tự theo dõi hạn nộp hồ sơ",
+     "đo được"
+    ]
+   ],
+   "hoat_dong": [
+    "HD02-29",
+    "BL-0168"
+   ],
+   "quyet_dinh": "Chốt danh sách trường"
+  },
+  {
+   "ma": "CM-06",
+   "chang": "Lớp 12 → nhập học",
+   "viec": "5 giai đoạn hồ sơ và visa (Bảng 05: PL-601 đến PL-605)",
+   "muc_tieu": [
+    [
+     "Đời sống",
+     "Tự lo ăn, giặt, đi lại 2 tuần; tự quản tài khoản ngân hàng, ngân sách sống xa nhà",
+     "đo được"
+    ],
+    [
+     "Tâm",
+     "Biết khi nào cần trợ giúp và tìm ở đâu",
+     "quan sát"
+    ]
+   ],
+   "hoat_dong": [
+    "HD05-03",
+    "CLB-13"
+   ],
+   "quyet_dinh": "Chọn trường trong các thư mời; học bổng"
+  },
+  {
+   "ma": "CM-07",
+   "chang": "Đại học năm 2–3 (nếu đi sau đại học)",
+   "viec": "Nghiên cứu khoa học sinh viên, thực tập đúng ngành; GMAT/GRE nếu ngành yêu cầu; 1–2 năm đi làm nếu nhắm học bổng chính phủ",
+   "muc_tieu": [
+    [
+     "Trí",
+     "Có ít nhất một sản phẩm nghiên cứu hoặc thực tập",
+     "đo được"
+    ]
+   ],
+   "hoat_dong": [],
+   "quyet_dinh": "Ngành, nước, học bổng"
+  }
+ ],
+ "khoang_cach_hoc": [
+  {
+   "ma": "YC-01",
+   "ten": "Đọc trước, thảo luận sau",
+   "khac_biet": "Trước giờ học phải tự đọc nhiều tài liệu; trên lớp dùng để phân tích, hỏi, tranh luận",
+   "yeu_to": [
+    "TD-07",
+    "TD-02",
+    "GT-02"
+   ],
+   "ren_som": "Lớp 4–5: đọc trước một bài rồi kể lại. THCS: đọc tài liệu dài, tóm tắt. THPT: đọc tài liệu tiếng Anh trước khi học",
+   "hoat_dong": [
+    "HD02-09",
+    "HD02-14",
+    "HD02-31",
+    "MH-02",
+    "BL-0128"
+   ]
+  },
+  {
+   "ma": "YC-02",
+   "ten": "Viết luận học thuật, liêm chính học thuật",
+   "khac_biet": "Nhiều môn chấm qua bài luận 1.500–5.000 từ; mọi ý, số liệu phải trích nguồn; đạo văn có thể bị đình chỉ, đuổi học",
+   "yeu_to": [
+    "TD-03",
+    "DUC-01",
+    "DS-07",
+    "DS-06"
+   ],
+   "ren_som": "Tiểu học: nói \"con đọc ở đâu\". THCS: kiểm tra một tin qua nhiều nguồn, ghi nguồn. THPT: bài luận có trích dẫn; dùng AI để gợi ý, không chép",
+   "hoat_dong": [
+    "HD02-02",
+    "HD02-29",
+    "BL-0141",
+    "BL-0143",
+    "CC-17",
+    "CC-18"
+   ]
+  },
+  {
+   "ma": "YC-03",
+   "ten": "Tư duy phản biện",
+   "khac_biet": "Không có một đáp án duy nhất; được khuyến khích chất vấn, bảo vệ quan điểm",
+   "yeu_to": [
+    "TD-03",
+    "GT-02"
+   ],
+   "ren_som": "Từ tiểu học: hỏi \"vì sao con nghĩ vậy?\". THCS: câu lạc bộ tranh biện. THPT: phân tích lập luận",
+   "hoat_dong": [
+    "HD02-07",
+    "BL-0085",
+    "BL-0144",
+    "HD02-28"
+   ]
+  },
+  {
+   "ma": "YC-04",
+   "ten": "Làm việc nhóm thực chất, thuyết trình",
+   "khac_biet": "Dự án nhóm chiếm nhiều điểm; tự điều phối, góp ý nhau, thuyết trình",
+   "yeu_to": [
+    "GT-03",
+    "GT-02",
+    "GT-05"
+   ],
+   "ren_som": "Tiểu học: thuyết trình gia đình. THCS: dự án nhóm. THPT: dẫn dắt một dự án",
+   "hoat_dong": [
+    "HD02-16",
+    "HD06-12",
+    "BL-0168",
+    "HD02-28"
+   ]
+  },
+  {
+   "ma": "YC-05",
+   "ten": "Tự lập khi sống xa nhà",
+   "khac_biet": "Tự lo ăn ở, tiền, sức khỏe; trẻ dưới 18 tuổi cần người giám hộ",
+   "yeu_to": [
+    "DS-04",
+    "DS-05",
+    "THAN-02"
+   ],
+   "ren_som": "Theo mục tiêu Đời sống của luồng 3; trại nội trú ngắn ngày từ hè lớp 5",
+   "hoat_dong": [
+    "HD05-03",
+    "HD05-04",
+    "CLB-13"
+   ]
+  },
+  {
+   "ma": "YC-06",
+   "ten": "Thích nghi văn hóa, sốc văn hóa",
+   "khac_biet": "Năm đầu dễ sốc văn hóa học thuật và đời sống",
+   "yeu_to": [
+    "DS-03",
+    "TAM-04",
+    "DUC-04"
+   ],
+   "ren_som": "Trải nghiệm môi trường mới ngắn ngày; THPT: phỏng vấn người khác biệt; cân nhắc trao đổi 1 học kỳ trước khi đi dài",
+   "hoat_dong": [
+    "CLB-13",
+    "HD06-13",
+    "BL-0127"
+   ]
+  }
+ ],
+ "bang05": [
+  {
+   "ma": "PL-601",
+   "ten": "Giai đoạn 1: chốt danh sách trường, thi chứng chỉ",
+   "thoi_diem": "Trước nhập học 12–18 tháng",
+   "noi_dung": "IELTS/TOEFL, SAT/ACT hoặc GMAT/GRE; 6–10 trường chia 3 nhóm",
+   "pham_vi": "Chung",
+   "nguon": "NG-663",
+   "valid_from": "2026-11",
+   "review_due": "2027-05",
+   "trang_thai": "chưa đọc văn bản gốc"
+  },
+  {
+   "ma": "PL-602",
+   "ten": "Giai đoạn 2: hoàn thiện, nộp hồ sơ",
+   "thoi_diem": "Trước 8–12 tháng",
+   "noi_dung": "Học bạ 3 năm (dịch công chứng), bằng hoặc giấy chứng nhận tốt nghiệp tạm thời, điểm chứng chỉ gửi từ tổ chức thi; bài luận cá nhân, 2–3 thư giới thiệu, CV hoạt động, portfolio (ngành nghệ thuật, thiết kế, kiến trúc)",
+   "pham_vi": "Chung",
+   "nguon": "NG-663",
+   "valid_from": "2026-11",
+   "review_due": "2027-05",
+   "trang_thai": "chưa đọc văn bản gốc"
+  },
+  {
+   "ma": "PL-603",
+   "ten": "Giai đoạn 3: nhận thư mời, đặt cọc",
+   "thoi_diem": "Trước 4–6 tháng",
+   "noi_dung": "Xác nhận nhập học, đặt cọc để trường cấp giấy tờ xin visa (I-20 Mỹ, CAS Anh, CoE Úc)",
+   "pham_vi": "Theo nước",
+   "nguon": "NG-663",
+   "valid_from": "2026-11",
+   "review_due": "2027-05",
+   "trang_thai": "chưa đọc văn bản gốc"
+  },
+  {
+   "ma": "PL-604",
+   "ten": "Giai đoạn 4: chứng minh tài chính, xin visa",
+   "thoi_diem": "Trước 3–5 tháng",
+   "noi_dung": "Hộ chiếu còn hạn trên 6 tháng; giấy tờ nhân thân; sổ tiết kiệm thường đủ ít nhất 1 năm học phí và sinh hoạt phí; giấy tờ thu nhập người bảo trợ; Đức: tài khoản phong tỏa; Mỹ phỏng vấn trực tiếp; nhiều nước xét online, lấy sinh trắc học, khám sức khỏe",
+   "pham_vi": "Theo nước",
+   "nguon": "NG-663",
+   "valid_from": "2026-11",
+   "review_due": "2027-05",
+   "trang_thai": "chưa đọc văn bản gốc"
+  },
+  {
+   "ma": "PL-605",
+   "ten": "Visa ở lại sau tốt nghiệp ở Anh (Graduate Route)",
+   "thoi_diem": "Nộp từ 1/1/2027",
+   "noi_dung": "Cử nhân, thạc sĩ: 18 tháng (trước đó 2 năm); tiến sĩ: 3 năm. Tính theo ngày nộp đơn visa",
+   "pham_vi": "Vương quốc Anh",
+   "nguon": "NG-672",
+   "valid_from": "2026-11",
+   "review_due": "2027-05",
+   "trang_thai": "chưa đọc văn bản gốc"
+  }
+ ],
+ "can_kiem": [
+  [
+   "Graduate Route Anh \"2 năm\"",
+   "Đã lỗi thời: từ 1/1/2027 còn 18 tháng (NG-672). Đã sửa ở LC-12, PL-605",
+   "đã xử lý"
+  ],
+  [
+   "Úc, Canada: ở lại làm việc 2–4 năm, \"định cư rộng mở\"",
+   "Hai nước đã siết chính sách du học sinh mấy năm gần đây; cần tra quy định hiện hành",
+   "chờ kiểm"
+  ],
+  [
+   "Đức: ở lại 18 tháng tìm việc; lương du học nghề 900–1.300 EUR/tháng; miễn học phí",
+   "Cần nguồn chính thức (DAAD, cổng thông tin Make it in Germany)",
+   "chờ kiểm"
+  ],
+  [
+   "Hà Lan, Phần Lan, Pháp: visa tìm việc 1–2 năm",
+   "Khác nhau theo nước, cần tra từng nước",
+   "chờ kiểm"
+  ],
+  [
+   "Singapore: hạn chế làm thêm với sinh viên trường tư",
+   "Cần nguồn của cơ quan quản lý lao động Singapore",
+   "chờ kiểm"
+  ],
+  [
+   "Học phí trường quốc tế ở Việt Nam: vài trăm triệu đến gần 1 tỷ đồng/năm",
+   "Giá tra trên mạng, gắn \"chưa kiểm chứng\"; Pal chỉ nói khoảng, không nêu trường",
+   "chờ kiểm"
+  ],
+  [
+   "Du học tại chỗ tiết kiệm 50–70%",
+   "Cần nguồn; phụ thuộc chương trình",
+   "chờ kiểm"
+  ],
+  [
+   "Học bổng: \"nguồn rất dồi dào\", điểm 8.5/10 cho học bổng cao",
+   "Kinh nghiệm thực tế, không phải quy định; Pal nói là \"thường gặp theo kinh nghiệm tư vấn\"",
+   "ghi nhãn"
+  ],
+  [
+   "Tên trường cụ thể (RMIT, BUV, Fulbright) và học bổng (Chevening, MEXT…)",
+   "Chỉ là ví dụ dữ kiện; Pal không nhận xét, không xếp hạng",
+   "ghi nhãn"
+  ]
+ ],
+ "quy_tac_pal": [
+  "Pal trình bày các lựa chọn theo điều kiện gia đình (ngân sách, mức tự lập của con, ngôn ngữ, mong muốn), không khuyên chọn nước, trường hay phương án.",
+  "Mọi con số về tiền, visa, làm thêm, ở lại, định cư là dữ kiện có thời hạn (Bảng 05): chỉ nói kèm nguồn và ngày tra; quá hạn rà soát thì tra lại và gắn \"chưa kiểm chứng\".",
+  "Không hứa định cư, không nói \"dễ định cư\".",
+  "Không hỏi thu nhập. Khi nói về chứng minh tài chính, chỉ nêu yêu cầu chung của nước đó.",
+  "Đi từ cấp 3 (dưới 18 tuổi): luôn nhắc yêu cầu người giám hộ và mức tự lập con cần có.",
+  "Trước lớp 10: giữ vòng trải nghiệm rộng (luồng 3, L3-06). Từ lớp 10 mới chuyển sang 2–3 hoạt động chiều sâu gắn ngành dự định.",
+  "Tên trường, tên học bổng là ví dụ, không nhận xét chất lượng, không xếp hạng (KT-0950)."
+ ],
+ "hoat_dong_de_xuat": [
+  [
+   "HD02-28",
+   "Mô phỏng Liên Hợp Quốc (MUN), hội nghị học sinh",
+   "13–18",
+   "TD-03 · GT-02, GT-05, DUC-04"
+  ],
+  [
+   "HD02-29",
+   "Viết bài luận có trích nguồn",
+   "12–18",
+   "TD-03 · TD-02, DUC-01"
+  ],
+  [
+   "HD02-30",
+   "Nghiên cứu khoa học học sinh (KHKT)",
+   "13–18",
+   "TD-01 · TD-05, TD-06, TQ-04"
+  ],
+  [
+   "HD02-31",
+   "Đọc sách, tài liệu dài bằng tiếng Anh và tóm tắt",
+   "11–18",
+   "TD-02 · TD-07"
+  ]
+ ],
+ "nguon": [
+  [
+   "NG-663",
+   "Cẩm nang du học quốc tế toàn diện v4 (tài liệu chủ sản phẩm cung cấp, 29/11/2026)",
+   "nội bộ",
+   ""
+  ],
+  [
+   "NG-664",
+   "University of Manchester: Vietnam entry requirements",
+   "trường ĐH Anh",
+   "https://Manchester.ac.uk/study/international/country-specific-information/vietnam/entry-requirements/"
+  ],
+  [
+   "NG-665",
+   "University of Hertfordshire: Vietnam (IELTS 6.0, năm dự bị)",
+   "trường ĐH Anh",
+   "https://herts.ac.uk/international/guidance-for-your-region/south-east-and-east-asia/vietnam"
+  ],
+  [
+   "NG-666",
+   "Loughborough University: undergraduate English requirements (IELTS 6.5)",
+   "trường ĐH Anh",
+   "https://lboro.ac.uk/study/apply/english-language-requirements/undergraduate/"
+  ],
+  [
+   "NG-667",
+   "Cambridge English: Pre A1 Starters, A1 Movers, A2 Flyers (CEFR, 6–12 tuổi)",
+   "tổ chức khảo thí",
+   "https://www.cambridgeenglish.org/ro/Images/573455-leaflet-he.pdf"
+  ],
+  [
+   "NG-668",
+   "Chương trình GDPT 2018 môn Tiếng Anh (Thông tư 32/2018): mục tiêu Bậc 3 khi hết THPT",
+   "văn bản VN (bản sao)",
+   "https://cdn.lawnet.vn/uploads/giao-duc/LDK/CT-TA.doc"
+  ],
+  [
+   "NG-669",
+   "CFPB Money as You Grow: 6–12 tuổi, 13–21 tuổi",
+   "cơ quan Mỹ",
+   "https://consumerfinance.gov/money-as-you-grow/middle-childhood"
+  ],
+  [
+   "NG-670",
+   "Children's Wisconsin: việc nhà theo tuổi",
+   "bệnh viện nhi Mỹ",
+   "https://childrenswi.org/at-every-turn/stories/how-to-assign-age-appropriate-chores-to-children"
+  ],
+  [
+   "NG-671",
+   "UCL/Education and Employers: Drawing the Future (2018)",
+   "nghiên cứu",
+   "https://www.ucl.ac.uk/news/2018/jan/childrens-career-aspirations-limited-gender-stereotypes-and-background"
+  ],
+  [
+   "NG-672",
+   "Queen’s University Belfast / Salford: Graduate Route 18 tháng từ 1/1/2027",
+   "trường ĐH Anh",
+   "https://www.salford.ac.uk/askus/immigration-and-visas/changes-to-graduate-visas-from-1-january-2027"
+  ]
+ ]
+}
