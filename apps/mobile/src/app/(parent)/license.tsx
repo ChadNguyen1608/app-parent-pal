@@ -6,6 +6,7 @@ import { PLAN_RULES, childLicenseLine, coolingDown, cooldownLine, planLines, poo
 import { useApp } from '@/state/app';
 import { Btn, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // Màn license của FamilySpace (D-77, V1.0 mục 3): gói, các con với license, cấp từ Pool, chuyển giữa các con, thu hồi về Pool.
 // Cooldown 7 ngày mỗi license (LIC-03): chưa đủ thì nút bị khóa và ghi ngày được chuyển lại; máy chủ vẫn kiểm lại. Câu chữ tạm: xem src/data/plan.ts.
@@ -27,8 +28,8 @@ export default function License() {
   if (!plan) {
     return (
       <Screen>
-        <H1>License của gia đình</H1>
-        <P muted>Chưa đọc được thông tin gói. Bạn thử lại sau nhé.</P>
+        <H1>{t('license.tieu_de.license_cua_gia_dinh')}</H1>
+        <P muted>{t('license.cau.chua_doc_duoc_goi')}</P>
       </Screen>
     );
   }
@@ -36,21 +37,21 @@ export default function License() {
   const pool = poolLicenses(plan);
   return (
     <Screen>
-      <H1>License của gia đình</H1>
+      <H1>{t('license.tieu_de.license_cua_gia_dinh')}</H1>
       <View style={s.card} accessibilityRole="summary">
-        <Text style={s.name}>{`Gói: ${tierLabel(plan)}`}</Text>
+        <Text style={s.name}>{t('pa03.chu.goi', { tierLabel: tierLabel(plan) })}</Text>
         {planLines(plan).map((line) => (
           <P key={line} muted>
             {line}
           </P>
         ))}
         {plan.tier === 'FREE' && plan.trialAvailable ? (
-          <Btn label={`Dùng thử ${plan.trialDays} ngày`} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/can-goi', params: { rule: PLAN_RULES.capChild } })} />
+          <Btn label={t('pa03.nut.dung_thu_ngay', { trialDays: plan.trialDays })} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/can-goi', params: { rule: PLAN_RULES.capChild } })} />
         ) : null}
-        <P muted>{`License chưa cấp cho con: ${pool.length}`}</P>
+        <P muted>{t('license.cau.chua_cap_cho_con', { count: pool.length })}</P>
       </View>
       {plan.children.map((c) => {
-        const name = names.get(c.childId) ?? 'Con';
+        const name = names.get(c.childId) ?? t('license.cau.con');
         const cool = cooldownLine(c.cooldownUntil);
         const blocked = c.licenseId !== null && coolingDown(c.cooldownUntil);
         const others = plan.children.filter((o) => o.childId !== c.childId && !o.licenseActive);
@@ -62,18 +63,18 @@ export default function License() {
             {c.licenseActive && c.licenseId
               ? [
                   ...others.map((o) => (
-                    <Btn key={o.childId} label={`Chuyển license sang ${names.get(o.childId) ?? 'con khác'}`} kind="secondary" disabled={blocked || act.busy} onPress={() => run(() => api.licenseAssign(c.licenseId as string, o.childId))} />
+                    <Btn key={o.childId} label={t('license.nut.chuyen_sang', { name: names.get(o.childId) ?? t('license.cau.con_khac') })} kind="secondary" disabled={blocked || act.busy} onPress={() => run(() => api.licenseAssign(c.licenseId as string, o.childId))} />
                   )),
-                  <Btn key="release" label="Trả license về kho" kind="secondary" disabled={act.busy} onPress={() => run(() => api.licenseRelease(c.licenseId as string))} />,
+                  <Btn key="release" label={t('license.nut.tra_ve_kho')} kind="secondary" disabled={act.busy} onPress={() => run(() => api.licenseRelease(c.licenseId as string))} />,
                 ]
               : pool.map((l) => (
-                  <Btn key={l.id} label={`Cấp license cho ${name}`} kind="secondary" disabled={act.busy} onPress={() => run(() => api.licenseAssign(l.id, c.childId))} />
+                  <Btn key={l.id} label={t('license.nut.cap_cho', { name })} kind="secondary" disabled={act.busy} onPress={() => run(() => api.licenseAssign(l.id, c.childId))} />
                 ))}
           </View>
         );
       })}
       {act.error ? <Notice>{act.error}</Notice> : null}
-      <Btn label="Quay lại" kind="secondary" onPress={() => (router.canGoBack() ? router.back() : router.replace('/(parent)/(tabs)/gia-dinh'))} />
+      <Btn label={t('license.nut.quay_lai')} kind="secondary" onPress={() => (router.canGoBack() ? router.back() : router.replace('/(parent)/(tabs)/gia-dinh'))} />
     </Screen>
   );
 }

@@ -351,7 +351,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async mySpace(): Promise<SpaceInfo> {
       const o = await rpcOk('my_space', undefined);
       // Phản hồi lạ thì từ chối chứ không đoán gói (không bao giờ mặc định thành SUBSCRIBED).
-      const bad = () => toApiError(new Error('my_space: phản hồi sai hợp đồng'));
+      const bad = () => toApiError(new Error(t('loi.hop_dong.my_space_phan_hoi_sai_hop_dong')));
       const tier = o.tier === 'FREE' || o.tier === 'TRIAL' || o.tier === 'SUBSCRIBED' ? (o.tier as PlanTier) : null;
       const cap = asObj(o.capacity);
       const capacity: SpaceCapacity = { childMax: asInt(cap.child_max) ?? -1, guardianMax: asInt(cap.guardian_max) ?? -1, childUsed: asInt(cap.child_used) ?? -1, guardianUsed: asInt(cap.guardian_used) ?? -1 };

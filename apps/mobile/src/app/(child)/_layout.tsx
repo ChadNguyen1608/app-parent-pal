@@ -5,7 +5,7 @@ import { Center, P } from '@/ui/kit';
 import { APP_VARIANT } from '@/variant';
 import { t } from '@/content/cau-chu';
 
-// Cổng theo giai đoạn ghép và gói (D-72: hộ không PREMIUM thì máy con ở CA-18 Tạm dừng).
+// D-79: mọi gói đều dùng được máy con; chỉ tạm dừng khi cả nhà tạm dừng.
 // Cổng theo giai đoạn ghép. Chưa ghép: chỉ CA-01, CA-02 (không thấy chương trình của phụ huynh).
 // D-75: không có nút "Con cần giúp đỡ"; mọi vấn đề của con đi qua bố mẹ ("Báo bố mẹ ngay").
 export default function ChildLayout() {
