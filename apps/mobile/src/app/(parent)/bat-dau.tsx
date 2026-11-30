@@ -8,6 +8,7 @@ import { useApp } from '@/state/app';
 import { deletionLine } from '@/ui/deletion-status';
 import { Btn, Choice, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // Lần đầu sau khi đăng nhập: tạo hộ (family_create) rồi hồ sơ con tối thiểu (PA-04 rút gọn).
 // D-73: không còn màn đồng ý (PA-02). Máy chủ (child_create) tự ghi đồng ý lõi và hai mục riêng (sức khỏe, con báo bố mẹ) mặc định
@@ -26,7 +27,7 @@ export default function BatDau() {
   const kid = useAction();
 
   async function createFamily() {
-    const bad = checkCallName(myName, 'cách bạn muốn được gọi');
+    const bad = checkCallName(myName, t('pa04.cau.cach_ban_muon_duoc_goi'));
     setErrors({ myName: bad });
     if (bad) return;
     await fam.run(async () => {
@@ -45,11 +46,11 @@ export default function BatDau() {
     const g = parseGrade(gradeText);
     const a = ageText.trim() === '' ? null : /^\d{1,2}$/.test(ageText.trim()) ? Number(ageText.trim()) : NaN;
     const e: Record<string, string | null> = {
-      childName: checkCallName(childName, 'tên gọi của con'),
+      childName: checkCallName(childName, t('pa04.cau.ten_goi_cua_con')),
       grade: g.error,
-      age: a !== null && (Number.isNaN(a) || a > 18) ? 'Tuổi là một số từ 0 đến 18.' : null,
-      either: g.grade === null && a === null && !g.error ? 'Bạn nhập lớp hoặc tuổi của con nhé.' : null,
-      device: hasDevice === null ? 'Bạn chọn một đáp án nhé.' : null,
+      age: a !== null && (Number.isNaN(a) || a > 18) ? t('pa04.age.tuoi_la_mot_so_tu') : null,
+      either: g.grade === null && a === null && !g.error ? t('pa04.either.ban_nhap_lop_hoac_tuoi') : null,
+      device: hasDevice === null ? t('pa04.device.ban_chon_mot_dap_an') : null,
     };
     setErrors(e);
     if (Object.values(e).some(Boolean) || !householdId || hasDevice === null) return;
@@ -70,11 +71,11 @@ export default function BatDau() {
   if (!householdId) {
     return (
       <Screen>
-        <H1>Mình gọi bạn là gì?</H1>
-        <P>Một cách gọi ngắn là đủ, ví dụ "chị Lan". Bạn không cần nhập họ tên đầy đủ.</P>
-        <Field label="Cách gọi bạn" value={myName} onChangeText={setMyName} autoCapitalize="words" error={errors.myName} />
+        <H1>{t('pa04.tieu_de.minh_goi_ban_la_gi')}</H1>
+        <P>{t('pa04.doan.mot_cach_goi_ngan_la')}</P>
+        <Field label={t('pa04.nhan.cach_goi_ban')} value={myName} onChangeText={setMyName} autoCapitalize="words" error={errors.myName} />
         {fam.error ? <Notice>{fam.error}</Notice> : null}
-        <Btn label="Tiếp tục" onPress={createFamily} busy={fam.busy} />
+        <Btn label={t('pa04.nut.tiep_tuc')} onPress={createFamily} busy={fam.busy} />
       </Screen>
     );
   }
@@ -86,28 +87,28 @@ export default function BatDau() {
           {deletionLine(d)}
         </Notice>
       ))}
-      <H1>Thêm con</H1>
-      <P>Chỉ cần vài thông tin để bắt đầu. Bạn dùng tên gọi ở nhà, không cần họ tên đầy đủ.</P>
-      <Field label="Tên gọi của con" value={childName} onChangeText={setChildName} autoCapitalize="words" error={errors.childName} />
+      <H1>{t('pa04.tieu_de.them_con')}</H1>
+      <P>{t('pa04.doan.chi_can_vai_thong_tin')}</P>
+      <Field label={t('pa04.nhan.ten_goi_cua_con')} value={childName} onChangeText={setChildName} autoCapitalize="words" error={errors.childName} />
       <Field
-        label="Lớp"
-        hint="Số từ 1 đến 9. Con chưa đi học thì để trống và nhập tuổi."
+        label={t('pa04.nhan.lop')}
+        hint={t('pa04.huong_dan.so_tu_1_den_9')}
         value={gradeText}
         onChangeText={setGradeText}
         keyboardType="number-pad"
         maxLength={1}
         error={errors.grade}
       />
-      <Field label="Tuổi (không bắt buộc nếu đã nhập lớp)" value={ageText} onChangeText={setAgeText} keyboardType="number-pad" maxLength={2} error={errors.age ?? errors.either} />
+      <Field label={t('pa04.nhan.tuoi_khong_bat_buoc_neu')} value={ageText} onChangeText={setAgeText} keyboardType="number-pad" maxLength={2} error={errors.age ?? errors.either} />
       <View style={{ gap: 8 }}>
-        <P>Con có điện thoại riêng không?</P>
-        <Choice label="Có" selected={hasDevice === true} onPress={() => setHasDevice(true)} />
-        <Choice label="Không" selected={hasDevice === false} onPress={() => setHasDevice(false)} />
+        <P>{t('pa04.doan.con_co_dien_thoai_rieng')}</P>
+        <Choice label={t('pa04.lua_chon.co')} selected={hasDevice === true} onPress={() => setHasDevice(true)} />
+        <Choice label={t('pa04.lua_chon.khong')} selected={hasDevice === false} onPress={() => setHasDevice(false)} />
         {errors.device ? <P muted>{errors.device}</P> : null}
-        <P muted>Chưa có máy riêng thì bạn vẫn lập lịch được, chỉ chưa ghép máy với con.</P>
+        <P muted>{t('pa04.doan.chua_co_may_rieng_thi')}</P>
       </View>
       {kid.error ? <Notice>{kid.error}</Notice> : null}
-      <Btn label="Lưu" onPress={createChild} busy={kid.busy} />
+      <Btn label={t('pa04.nut.luu')} onPress={createChild} busy={kid.busy} />
     </Screen>
   );
 }

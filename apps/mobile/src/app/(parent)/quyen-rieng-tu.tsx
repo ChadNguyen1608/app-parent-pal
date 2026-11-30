@@ -2,6 +2,7 @@ import { useRouter } from 'expo-router';
 import { GHI_CHU_TUYEN_BO, TUYEN_BO_QUYEN_RIENG_TU } from '@/content/dieu-khoan';
 import { DieuKhoanBox } from '@/ui/DieuKhoanBox';
 import { Btn, H1, Note, P, Screen } from '@/ui/kit';
+import { t } from '@/content/cau-chu';
 
 // PA-32 Quyền riêng tư (D-73; D-76: vẫn để xem lại sau khi đã đồng ý ở màn thỏa thuận lúc đăng ký): tuyên bố áp chung cho mọi con (không chia theo con), nút "Đồng ý", rồi khung cuộn "Điều khoản sử dụng".
 // Không còn công tắc đồng ý ở đây: đồng ý lõi và hai mục riêng đã ghi mặc định khi tạo con; công tắc và xóa dữ liệu nằm ở Cài đặt dữ liệu.
@@ -11,10 +12,10 @@ export default function QuyenRieng() {
   const router = useRouter();
   return (
     <Screen>
-      <H1>Quyền riêng tư</H1>
+      <H1>{t('pa32.tieu_de.quyen_rieng_tu')}</H1>
       <P>{TUYEN_BO_QUYEN_RIENG_TU}</P>
       <Note>{GHI_CHU_TUYEN_BO}</Note>
-      <Btn label="Đồng ý" onPress={() => router.back()} />
+      <Btn label={t('pa32.nut.dong_y')} onPress={() => router.back()} />
       <DieuKhoanBox />
     </Screen>
   );

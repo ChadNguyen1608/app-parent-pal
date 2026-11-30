@@ -1,16 +1,19 @@
 // Chọn lọc từ mobile/src/pal/types.ts (D-50): chỉ Block, Plan và kiểu đi kèm.
 // Sau này chuyển sang packages/domain khi T0.3/T0.4 chốt kiểu chung.
+
+import { t } from '../content/cau-chu.ts';
+
 export const DAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'] as const;
 export type Day = (typeof DAYS)[number];
 
 export const DAY_NAME: Record<Day, string> = {
-  T2: 'Thứ Hai',
-  T3: 'Thứ Ba',
-  T4: 'Thứ Tư',
-  T5: 'Thứ Năm',
-  T6: 'Thứ Sáu',
-  T7: 'Thứ Bảy',
-  CN: 'Chủ Nhật',
+  T2: t('ngay.t2'),
+  T3: t('ngay.t3'),
+  T4: t('ngay.t4'),
+  T5: t('ngay.t5'),
+  T6: t('ngay.t6'),
+  T7: t('ngay.t7'),
+  CN: t('ngay.cn'),
 };
 
 export type Tai = 'cao' | 'vua' | 'thap' | 'phuc_hoi';

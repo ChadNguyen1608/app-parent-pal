@@ -7,12 +7,13 @@ import type { Child } from '@/data/types';
 import { useApp } from '@/state/app';
 import { Btn, H1, P, Screen } from '@/ui/kit';
 import { LabLink } from '@/ui/LabLink';
+import { t } from '@/content/cau-chu';
 
 function pairText(c: Child): string {
-  if (!c.hasDevice) return 'Chưa có máy riêng';
-  if (c.pairState === 'PAIRED') return 'Đã ghép máy';
-  if (c.pairState === 'PENDING') return 'Đang chờ máy của con xác nhận';
-  return 'Chưa ghép máy';
+  if (!c.hasDevice) return t('pa03.cau.chua_co_may_rieng');
+  if (c.pairState === 'PAIRED') return t('pa03.cau.da_ghep_may');
+  if (c.pairState === 'PENDING') return t('pa03.cau.dang_cho_may_cua_con');
+  return t('pa03.cau.chua_ghep_may');
 }
 
 // PA-03 rút gọn: thẻ từng con + lối vào PA-06 (sức khỏe của con), PA-13 (ghép máy), PA-14 (PIN), PA-15 (báo của con), PA-32 (quyền riêng tư), Cài đặt dữ liệu (D-73), PA-33, PA-35, PA-38.
@@ -36,10 +37,10 @@ export default function GiaDinh() {
   const lockRule = (c: Child): string | null => (plan === null ? null : pairLockRule(plan, c.pairState === 'PENDING'));
   return (
     <Screen>
-      <H1>Gia đình</H1>
+      <H1>{t('pa03.tieu_de.gia_dinh')}</H1>
       {plan ? (
         <View style={s.card} accessibilityRole="summary">
-          <Text style={s.name}>{`Gói: ${tierLabel(plan)}`}</Text>
+          <Text style={s.name}>{t('pa03.chu.goi', { tierLabel: tierLabel(plan) })}</Text>
           {planLines(plan).map((line) => (
             <P key={line} muted>
               {line}
@@ -47,7 +48,7 @@ export default function GiaDinh() {
           ))}
           <P muted>{deviceKeysLine(plan)}</P>
           {plan.tier === 'FREE' && plan.trialAvailable ? (
-            <Btn label={`Dùng thử ${plan.trialDays} ngày`} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/can-goi', params: { rule: PLAN_RULES.free } })} />
+            <Btn label={t('pa03.nut.dung_thu_ngay', { trialDays: plan.trialDays })} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/can-goi', params: { rule: PLAN_RULES.free } })} />
           ) : null}
         </View>
       ) : null}
@@ -55,32 +56,32 @@ export default function GiaDinh() {
         <View key={c.id} style={s.card}>
           <Text style={s.name}>{c.callName}</Text>
           <P muted>
-            {c.grade ? `Lớp ${c.grade}` : c.ageYears !== null ? `${c.ageYears} tuổi` : ''}
+            {c.grade ? t('pa03.doan.lop', { grade: c.grade }) : c.ageYears !== null ? t('pa03.doan.tuoi', { ageYears: c.ageYears }) : ''}
             {' · '}
             {pairText(c)}
           </P>
           {childPlanLine(plan, c.id) ? <P muted>{childPlanLine(plan, c.id)}</P> : null}
-          <Btn label={`Sức khỏe của ${c.callName}`} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/suc-khoe', params: { childId: c.id } })} />
+          <Btn label={t('pa03.nut.suc_khoe_cua', { callName: c.callName })} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/suc-khoe', params: { childId: c.id } })} />
           {c.hasDevice && c.pairState !== 'PAIRED' ? (
             lockRule(c) !== null ? (
               <Btn
-                label={lockRule(c) === PLAN_RULES.keys ? 'Ghép máy của con (hết khóa)' : 'Ghép máy của con (cần gói)'}
+                label={lockRule(c) === PLAN_RULES.keys ? t('pa03.nut.ghep_may_cua_con_het') : t('pa03.nut.ghep_may_cua_con_can')}
                 kind="secondary"
                 onPress={() => router.push({ pathname: '/(parent)/can-goi', params: { rule: lockRule(c) ?? PLAN_RULES.premium } })}
               />
             ) : (
-              <Btn label="Ghép máy của con" kind="secondary" onPress={() => router.push({ pathname: '/(parent)/ghep-may', params: { childId: c.id } })} />
+              <Btn label={t('pa03.nut.ghep_may_cua_con')} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/ghep-may', params: { childId: c.id } })} />
             )
           ) : null}
         </View>
       ))}
-      {alertsOn ? <Btn label={unseen > 0 ? `Thông báo của con (${unseen} chưa xem)` : 'Thông báo của con'} kind="secondary" onPress={() => router.push('/(parent)/thong-bao')} /> : null}
-      <Btn label="Cài đặt dữ liệu" kind="secondary" onPress={() => router.push('/(parent)/cai-dat-du-lieu')} />
-      <Btn label="Quyền riêng tư và điều khoản" kind="secondary" onPress={() => router.push('/(parent)/quyen-rieng-tu')} />
-      <Btn label="Dữ liệu của gia đình" kind="secondary" onPress={() => router.push('/(parent)/du-lieu')} />
-      <Btn label="Xóa tài khoản và dữ liệu" kind="secondary" onPress={() => router.push('/(parent)/xoa')} />
-      <Btn label="Đặt hoặc đổi mã PIN" kind="secondary" onPress={() => router.push('/(parent)/dat-pin')} />
-      <Btn label="Phiên đăng nhập" kind="secondary" onPress={() => router.push('/(parent)/phien')} />
+      {alertsOn ? <Btn label={unseen > 0 ? t('pa03.nut.thong_bao_cua_con_chua', { unseen }) : t('pa03.nut.thong_bao_cua_con')} kind="secondary" onPress={() => router.push('/(parent)/thong-bao')} /> : null}
+      <Btn label={t('pa03.nut.cai_dat_du_lieu')} kind="secondary" onPress={() => router.push('/(parent)/cai-dat-du-lieu')} />
+      <Btn label={t('pa03.nut.quyen_rieng_tu_va_dieu')} kind="secondary" onPress={() => router.push('/(parent)/quyen-rieng-tu')} />
+      <Btn label={t('pa03.nut.du_lieu_cua_gia_dinh')} kind="secondary" onPress={() => router.push('/(parent)/du-lieu')} />
+      <Btn label={t('pa03.nut.xoa_tai_khoan_va_du')} kind="secondary" onPress={() => router.push('/(parent)/xoa')} />
+      <Btn label={t('pa03.nut.dat_hoac_doi_ma_pin')} kind="secondary" onPress={() => router.push('/(parent)/dat-pin')} />
+      <Btn label={t('pa03.nut.phien_dang_nhap')} kind="secondary" onPress={() => router.push('/(parent)/phien')} />
       <LabLink />
     </Screen>
   );

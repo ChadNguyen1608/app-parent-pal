@@ -9,6 +9,7 @@ import { useApp } from '@/state/app';
 import { Btn, Choice, H1, Note, Notice, P, Screen, SwitchRow } from '@/ui/kit';
 import { OPTIONAL_LABELS, shortName } from '@/ui/purpose-labels';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // Cài đặt dữ liệu (D-73), vào từ tab Gia đình. Thay phần công tắc và "Rút toàn bộ" của PA-32 cũ.
 // Ba công tắc cho từng con: lưu sức khỏe (MD-SUCKHOE), cho con báo bố mẹ ngay (MD-CONBAO), trò chuyện AI trên máy con (ai_chat_enabled).
@@ -69,7 +70,7 @@ export default function CaiDatDuLieu() {
     const info = overview?.purposes.find((p) => p.code === code);
     const off = info ? !info.collectEnabled : false;
     const on = isOn(code);
-    const desc = off ? 'Chưa mở ở bản thử' : on ? (effective.has(code) ? l.desc : 'Bật, nhưng chưa dùng được. (tạm)') : `Đang tắt. ${l.desc}`;
+    const desc = off ? t('cdl.desc.chua_mo_o_ban_thu') : on ? (effective.has(code) ? l.desc : t('cdl.desc.bat_nhung_chua_dung_duoc')) : t('cdl.desc.dang_tat', { desc: l.desc });
     return (
       <SwitchRow
         key={code}
@@ -84,7 +85,7 @@ export default function CaiDatDuLieu() {
 
   return (
     <Screen>
-      <H1>Cài đặt dữ liệu</H1>
+      <H1>{t('cdl.tieu_de.cai_dat_du_lieu')}</H1>
       {kids.length > 1 ? (
         <View style={{ gap: 8 }}>
           {kids.map((c) => (
@@ -102,15 +103,15 @@ export default function CaiDatDuLieu() {
           ))}
         </View>
       ) : (
-        <P muted>Hồ sơ của {kids[0].callName}</P>
+        <P muted>{t('cdl.doan.ho_so_cua', { callName: kids[0].callName })}</P>
       )}
       {loadError ? <Notice>{loadError}</Notice> : null}
       <View>
         {consentRow(PURPOSE_SUCKHOE)}
         {consentRow(PURPOSE_CONBAO)}
         <SwitchRow
-          label="Trò chuyện AI trên máy con"
-          desc="Chuẩn bị cho bản sau, hiện chưa có tính năng này. Mặc định tắt. (tạm)"
+          label={t('cdl.nhan.tro_chuyen_ai_tren_may')}
+          desc={t('cdl.mo_ta.chuan_bi_cho_ban_sau')}
           value={settings?.aiChatEnabled === true}
           disabled={!settings || !isPrimary || act.busy}
           onValueChange={(v) => void setAiChat(v)}
@@ -119,19 +120,19 @@ export default function CaiDatDuLieu() {
       {confirmOff && OPTIONAL_PURPOSES.includes(confirmOff) ? (
         <View style={{ gap: 8 }}>
           <Notice kind="info">
-            {`Tắt "${shortName(confirmOff)}": dữ liệu cũ của mục này được ẩn ngay, sẽ không hiện lại khi bạn bật lại, và được xếp hàng xóa. Bạn tắt chứ? (tạm)`}
+            {t('cdl.thong_bao.tat_du_lieu_cu_cua', { shortName: shortName(confirmOff) })}
           </Notice>
-          <Btn label="Tắt" kind="danger" onPress={() => void setConsent(confirmOff, 'RUT')} busy={act.busy} />
-          <Btn label="Giữ nguyên" kind="secondary" onPress={() => setConfirmOff(null)} />
+          <Btn label={t('cdl.nut.tat')} kind="danger" onPress={() => void setConsent(confirmOff, 'RUT')} busy={act.busy} />
+          <Btn label={t('cdl.nut.giu_nguyen')} kind="secondary" onPress={() => setConfirmOff(null)} />
         </View>
       ) : null}
       {act.error ? <Notice>{act.error}</Notice> : null}
-      {!isPrimary ? <Note>Chỉ người quản lý chính đổi được các mục này. (tạm)</Note> : null}
+      {!isPrimary ? <Note>{t('cdl.ghi_chu.chi_nguoi_quan_ly_chinh')}</Note> : null}
       {isPrimary ? (
         <View style={{ gap: 8 }}>
-          <P muted>Xóa dữ liệu (có hai bước xác nhận):</P>
-          <Btn label={`Xóa dữ liệu của ${childName}`} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/xoa', params: { scope: 'RUT', childId: cid } })} />
-          <Btn label="Xóa dữ liệu của cả gia đình" kind="secondary" onPress={() => router.push({ pathname: '/(parent)/xoa', params: { scope: 'GIA_DINH' } })} />
+          <P muted>{t('cdl.doan.xoa_du_lieu_co_hai')}</P>
+          <Btn label={t('cdl.nut.xoa_du_lieu_cua', { childName })} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/xoa', params: { scope: 'RUT', childId: cid } })} />
+          <Btn label={t('cdl.nut.xoa_du_lieu_cua_ca')} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/xoa', params: { scope: 'GIA_DINH' } })} />
         </View>
       ) : null}
     </Screen>

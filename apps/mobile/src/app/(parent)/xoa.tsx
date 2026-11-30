@@ -7,6 +7,7 @@ import { useApp } from '@/state/app';
 import { Btn, Choice, Field, H1, Note, Notice, P, Screen } from '@/ui/kit';
 import { shortName } from '@/ui/purpose-labels';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 type Target = { kind: 'RUT'; childId: string } | { kind: 'GIA_DINH' } | { kind: 'NGUOI_LON_ROI' };
 type Stage =
@@ -14,7 +15,7 @@ type Stage =
   | { name: 'hoi'; token: string | null; consequences: WithdrawConsequences | null }
   | { name: 'xong'; acceptedAt: string | null; replay: boolean };
 
-const norm = (t: string) => t.trim().normalize('NFC').toLocaleUpperCase('vi-VN');
+const norm = (s: string) => s.trim().normalize('NFC').toLocaleUpperCase('vi-VN');
 
 // PA-35 Xóa tài khoản và dữ liệu + PA-36 Xác nhận lần hai (cùng một route, hai giai đoạn).
 // Phần PA-35 lấy nguyên từ wireframe (gõ XÓA, "Xác nhận lần 1"). PA-36 chưa vẽ: câu chữ "tạm".
@@ -27,10 +28,10 @@ export default function Xoa() {
   const isPrimary = home?.role === 'PRIMARY';
   const options: { key: string; label: string; target: Target }[] = isPrimary
     ? [
-        ...kids.map((c) => ({ key: `r-${c.id}`, label: `Rút đồng ý và xóa dữ liệu của ${c.callName}`, target: { kind: 'RUT', childId: c.id } as Target })),
-        { key: 'gd', label: 'Xóa gia đình và tài khoản', target: { kind: 'GIA_DINH' } },
+        ...kids.map((c) => ({ key: `r-${c.id}`, label: t('pa35.nhan.rut_dong_y_va_xoa', { callName: c.callName }), target: { kind: 'RUT', childId: c.id } as Target })),
+        { key: 'gd', label: t('pa35.nhan.xoa_gia_dinh_va_tai'), target: { kind: 'GIA_DINH' } },
       ]
-    : [{ key: 'roi', label: 'Rời gia đình', target: { kind: 'NGUOI_LON_ROI' } }];
+    : [{ key: 'roi', label: t('pa35.nhan.roi_gia_dinh'), target: { kind: 'NGUOI_LON_ROI' } }];
   const initial = scope === 'RUT' && childId ? `r-${childId}` : scope === 'GIA_DINH' && isPrimary ? 'gd' : options.length === 1 ? options[0].key : null;
   const [picked, setPicked] = useState<string | null>(initial);
   const [typed, setTyped] = useState('');
@@ -41,25 +42,25 @@ export default function Xoa() {
   const childName = target?.kind === 'RUT' ? kids.find((c) => c.id === target.childId)?.callName : kids.length === 1 ? kids[0].callName : 'con';
 
   async function first() {
-    if (!target) return setTypedError('Bạn chọn một việc nhé. (tạm)');
-    if (norm(typed) !== 'XÓA') return setTypedError('Bạn gõ XÓA để xác nhận. (tạm)');
+    if (!target) return setTypedError(t('pa35.cau.ban_chon_mot_viec_nhe'));
+    if (norm(typed) !== norm(t('pa35.tu_khoa_xoa'))) return setTypedError(t('pa35.cau.ban_go_xoa_de_xac'));
     setTypedError(null);
     if (target.kind !== 'RUT') return setStage({ name: 'hoi', token: null, consequences: null });
-    const t = target;
+    const tg = target;
     await act.run(async () => {
-      const r = await api.withdrawAllStart(t.childId);
+      const r = await api.withdrawAllStart(tg.childId);
       setStage({ name: 'hoi', token: r.confirmToken, consequences: r.consequences });
     });
   }
 
   async function second() {
     if (!target || stage.name !== 'hoi') return;
-    const t = target;
+    const tg = target;
     const token = stage.token;
     const ok = await act.run(async () => {
       let r: WithdrawStep2 | DeletionResult;
-      if (t.kind === 'RUT') r = await api.withdrawAllConfirm(t.childId, token ?? '');
-      else r = await api.deletionRequest(t.kind);
+      if (tg.kind === 'RUT') r = await api.withdrawAllConfirm(tg.childId, token ?? '');
+      else r = await api.deletionRequest(tg.kind);
       setStage({ name: 'xong', acceptedAt: r.acceptedAt, replay: r.replay });
     });
     // Mã hết hạn hoặc sai: máy chủ buộc hỏi lại từ đầu. Lời lỗi vẫn hiện trong màn.
@@ -75,12 +76,10 @@ export default function Xoa() {
     const day = stage.acceptedAt ? new Date(stage.acceptedAt).toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' }) : '';
     return (
       <Screen>
-        <H1>Đã nhận yêu cầu</H1>
-        <P>
-          Mình đã nhận yêu cầu{day ? ` ngày ${day}` : ''}. Dữ liệu đã được ẩn ngay. Mình chưa xóa hẳn: thời hạn xóa hẳn chưa chốt. (tạm)
-        </P>
-        {stage.replay ? <Note>Yêu cầu này đã được gửi trước đó, mình giữ ngày nhận lần đầu. (tạm)</Note> : null}
-        <Btn label={target?.kind === 'RUT' ? 'Xong' : 'Đăng xuất'} onPress={finish} />
+        <H1>{t('pa35.tieu_de.da_nhan_yeu_cau')}</H1>
+        <P>{t('pa35.doan.minh_da_nhan_yeu_cau', { day: day ? t('pa35.doan.ngay', { day }) : '' })}</P>
+        {stage.replay ? <Note>{t('pa35.ghi_chu.yeu_cau_nay_da_duoc')}</Note> : null}
+        <Btn label={target?.kind === 'RUT' ? t('pa35.nut.xong') : t('pa35.nut.dang_xuat')} onPress={finish} />
       </Screen>
     );
   }
@@ -89,34 +88,34 @@ export default function Xoa() {
     const c = stage.consequences;
     return (
       <Screen>
-        <H1>Xác nhận lần hai</H1>
-        <P>Bạn sắp gửi yêu cầu này. Mình nhắc lại những gì sẽ xảy ra: (tạm)</P>
+        <H1>{t('pa35.tieu_de.xac_nhan_lan_hai')}</H1>
+        <P>{t('pa35.doan.ban_sap_gui_yeu_cau')}</P>
         {c ? (
           <View style={{ gap: 6 }}>
-            {c.purposesWithdrawn.length > 0 ? <P>• Rút đồng ý: {c.purposesWithdrawn.map(shortName).join(', ')}</P> : null}
-            {c.childHidden ? <P>• Ẩn hồ sơ của {childName}</P> : null}
-            {c.deviceUnlinked ? <P>• Ngắt kết nối máy của {childName}</P> : null}
-            {c.deletionRequest ? <P>• Tạo yêu cầu xóa dữ liệu</P> : null}
-            {!c.hardDeletedNow ? <P>• Dữ liệu chưa bị xóa hẳn ngay; thời hạn xóa hẳn chưa chốt</P> : null}
-            {!c.canReconsent ? <P>• Hồ sơ này không đồng ý lại được</P> : null}
+            {c.purposesWithdrawn.length > 0 ? <P>{t('pa35.doan.rut_dong_y', { purposesWithdrawn: c.purposesWithdrawn.map(shortName).join(', ') })}</P> : null}
+            {c.childHidden ? <P>{t('pa35.doan.an_ho_so_cua', { childName: childName ?? 'con' })}</P> : null}
+            {c.deviceUnlinked ? <P>{t('pa35.doan.ngat_ket_noi_may_cua', { childName: childName ?? 'con' })}</P> : null}
+            {c.deletionRequest ? <P>{t('pa35.doan.tao_yeu_cau_xoa_du')}</P> : null}
+            {!c.hardDeletedNow ? <P>{t('pa35.doan.du_lieu_chua_bi_xoa')}</P> : null}
+            {!c.canReconsent ? <P>{t('pa35.doan.ho_so_nay_khong_dong')}</P> : null}
           </View>
         ) : (
           <View style={{ gap: 6 }}>
-            <P>• Ngừng thu mọi dữ liệu</P>
-            <P>• Ẩn ngay dữ liệu, rồi xóa hẳn theo thời hạn (chờ luật sư)</P>
-            {target?.kind === 'GIA_DINH' ? <P>• Ngắt kết nối máy của con</P> : null}
+            <P>{t('pa35.doan.ngung_thu_moi_du_lieu')}</P>
+            <P>{t('pa35.doan.an_ngay_du_lieu_roi')}</P>
+            {target?.kind === 'GIA_DINH' ? <P>{t('pa35.doan.ngat_ket_noi_may_cua_2')}</P> : null}
           </View>
         )}
         {act.error ? <Notice>{act.error}</Notice> : null}
-        <Btn label="Xác nhận lần 2" kind="danger" onPress={second} busy={act.busy} />
-        <Btn label="Quay lại" kind="secondary" onPress={() => setStage({ name: 'chon' })} disabled={act.busy} />
+        <Btn label={t('pa35.nut.xac_nhan_lan_2')} kind="danger" onPress={second} busy={act.busy} />
+        <Btn label={t('pa35.nut.quay_lai')} kind="secondary" onPress={() => setStage({ name: 'chon' })} disabled={act.busy} />
       </Screen>
     );
   }
 
   return (
     <Screen>
-      <H1>Xóa tài khoản</H1>
+      <H1>{t('pa35.tieu_de.xoa_tai_khoan')}</H1>
       {options.length > 1 || kids.length > 1 ? (
         <View style={{ gap: 8 }}>
           {options.map((o) => (
@@ -125,15 +124,15 @@ export default function Xoa() {
         </View>
       ) : null}
       <View style={{ gap: 6 }}>
-        <P>Xóa tài khoản sẽ:</P>
-        <P>• Ngừng thu mọi dữ liệu</P>
-        <P>• Ngắt kết nối máy của {childName}</P>
-        <P>• Ẩn ngay dữ liệu, rồi xóa hẳn theo thời hạn (chờ luật sư)</P>
+        <P>{t('pa35.doan.xoa_tai_khoan_se')}</P>
+        <P>{t('pa35.doan.ngung_thu_moi_du_lieu_2')}</P>
+        <P>{t('pa35.doan.ngat_ket_noi_may_cua_3', { childName: childName ?? 'con' })}</P>
+        <P>{t('pa35.doan.an_ngay_du_lieu_roi_2')}</P>
       </View>
-      <Field label="Gõ XÓA để xác nhận" placeholder="XÓA" value={typed} onChangeText={(t) => { setTyped(t); setTypedError(null); }} autoCapitalize="characters" error={typedError} />
+      <Field label={t('pa35.nhan.go_xoa_de_xac_nhan')} placeholder={t('pa35.tu_khoa_xoa')} value={typed} onChangeText={(t) => { setTyped(t); setTypedError(null); }} autoCapitalize="characters" error={typedError} />
       {act.error ? <Notice>{act.error}</Notice> : null}
-      <Btn label="Xác nhận lần 1" kind="danger" onPress={first} busy={act.busy} />
-      <Note>Sẽ hỏi xác nhận lần 2 trước khi tạo yêu cầu xóa.</Note>
+      <Btn label={t('pa35.nut.xac_nhan_lan_1')} kind="danger" onPress={first} busy={act.busy} />
+      <Note>{t('pa35.ghi_chu.se_hoi_xac_nhan_lan')}</Note>
     </Screen>
   );
 }

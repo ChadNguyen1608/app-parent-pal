@@ -4,6 +4,7 @@ import { useCallback, useState } from 'react';
 import { useApp } from '@/state/app';
 import { Btn } from '@/ui/kit';
 import { Placeholder } from '@/ui/Placeholder';
+import { t } from '@/content/cau-chu';
 
 export default function Screen() {
   const router = useRouter();
@@ -19,8 +20,8 @@ export default function Screen() {
     }, [api]),
   );
   return (
-    <Placeholder title="Lên kế hoạch" note="Giữ chỗ (PA-05, PA-07, PA-09...). Chưa có nội dung.">
-      {palOn ? <Btn label="Trò chuyện với Pal" onPress={() => router.push('/(parent)/pal')} /> : null}
+    <Placeholder title={t('pa05.tieu_de.len_ke_hoach')} note={t('pa05.ghi_chu.giu_cho_pa_05_pa')}>
+      {palOn ? <Btn label={t('pa05.nut.tro_chuyen_voi_pal')} onPress={() => router.push('/(parent)/pal')} /> : null}
     </Placeholder>
   );
 }

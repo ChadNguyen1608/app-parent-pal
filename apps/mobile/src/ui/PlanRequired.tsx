@@ -4,6 +4,7 @@ import { PLAN_CONTACT_NOTE, PLAN_RULES, planRequiredCopy } from '../data/plan';
 import { useApp } from '../state/app';
 import { Btn, H1, Notice, P, Screen } from './kit';
 import { useAction } from './useAction';
+import { t } from '@/content/cau-chu';
 
 export function PlanRequiredView({ rule, onBack }: { rule?: string | null; onBack: () => void }) {
   const { api, plan, refreshPlan } = useApp();
@@ -22,10 +23,10 @@ export function PlanRequiredView({ rule, onBack }: { rule?: string | null; onBac
     <Screen>
       <H1>{copy.title}</H1>
       <P>{copy.body}</P>
-      {offer ? <Btn label={`Dùng thử ${plan?.trialDays} ngày`} onPress={start} busy={act.busy} /> : null}
+      {offer ? <Btn label={t('goi_can.nut.dung_thu_ngay', { trialDays: plan?.trialDays })} onPress={start} busy={act.busy} /> : null}
       {act.error ? <Notice>{act.error}</Notice> : null}
       <Notice kind="info">{PLAN_CONTACT_NOTE}</Notice>
-      <Btn label="Quay lại" kind="secondary" onPress={onBack} />
+      <Btn label={t('goi_can.nut.quay_lai')} kind="secondary" onPress={onBack} />
     </Screen>
   );
 }

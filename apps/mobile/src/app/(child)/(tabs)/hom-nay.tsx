@@ -5,6 +5,7 @@ import { PURPOSE_CONBAO } from '@/data/consent';
 import { useApp } from '@/state/app';
 import { Btn } from '@/ui/kit';
 import { Placeholder } from '@/ui/Placeholder';
+import { t } from '@/content/cau-chu';
 
 // CA-04 (giữ chỗ) + lối vào CA-21 "Báo bố mẹ ngay". Nút CHỈ hiện khi MD-CONBAO đang hiệu lực (bố mẹ đã bật bằng đồng ý riêng, D-67).
 // Không đọc được mục đích hiệu lực thì không hiện nút (không hứa điều chưa chắc).
@@ -27,8 +28,8 @@ export default function Screen() {
     }, [api, childId]),
   );
   return (
-    <Placeholder title="Hôm nay" note="Giữ chỗ (CA-04). Chưa có nội dung.">
-      {canAlert ? <Btn big kind="secondary" label="Báo bố mẹ ngay" onPress={() => router.push('/(child)/bao-bo-me')} /> : null}
+    <Placeholder title={t('ca04.tieu_de.hom_nay')} note={t('ca04.ghi_chu.giu_cho_ca_04_chua')}>
+      {canAlert ? <Btn big kind="secondary" label={t('ca04.nut.bao_bo_me_ngay')} onPress={() => router.push('/(child)/bao-bo-me')} /> : null}
     </Placeholder>
   );
 }
