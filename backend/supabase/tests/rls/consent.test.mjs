@@ -584,13 +584,15 @@ describe('CON-SET: ai_chat_enabled - chỗ lưu cài đặt cho chặng 2 (D-64)
 // ================================================================ CON-FAM: my_family_state cho máy con
 describe('CON-FAM: app.my_family_state - máy con biết hộ có đóng băng không (D-41, D-64)', { skip }, () => {
   const st = `select app.my_family_state()`;
-  it('CON-FAM-01: hộ đang hoạt động -> {state, frozen=false, plan_active}; đúng ba khóa ngoài ok (không lộ gì khác; D-72)', () => {
+  it('CON-FAM-01: hộ đang hoạt động -> {state, frozen=false, child_tier, can_*}; không lộ gì khác (D-77, D-79)', () => {
     const r = run(DEV_NA, st);
     const o = J(r);
     assert.equal(o.state, 'HOAT_DONG');
     assert.equal(o.frozen, false);
-    assert.equal(o.plan_active, true);   // seed: hộ PREMIUM
-    assert.deepEqual(Object.keys(o).sort(), ['frozen', 'ok', 'plan_active', 'state']);
+    assert.equal(o.child_tier, 'SUBSCRIBED');   // seed: bé Na có Child License MANUAL còn hạn
+    assert.deepEqual([o.can_view_schedule, o.can_checkin, o.can_alert, o.can_mark_done, o.can_report, o.can_reminders, o.can_ai],
+      [true, true, true, true, true, true, true]);
+    assert.deepEqual(Object.keys(o).sort(), ['can_ai', 'can_alert', 'can_checkin', 'can_mark_done', 'can_reminders', 'can_report', 'can_view_schedule', 'child_tier', 'frozen', 'ok', 'state'].sort());
   });
   it('CON-FAM-02: đóng băng -> frozen=true (máy con vẫn ghép); hộ CHO_XOA -> frozen=true', () => {
     const f = J(run(DEV_NA, st, { setup: FREEZE }));

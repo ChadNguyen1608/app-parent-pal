@@ -6,15 +6,15 @@ const shot = (page: Page, name: string) => expect(page).toHaveScreenshot(`${name
 const PIN_FIELD = /PIN \(6 số\)/;
 
 /** Chào -> mã -> Đồng ý -> Tiếp tục -> Con hiểu rồi, dừng ở tab Hôm nay. */
-async function ghepXong(page: Page, plan: 'PREMIUM' | 'TRIAL' | 'FREE' = 'PREMIUM') {
-  // D-72, D-74: máy con chỉ hoạt động khi hộ đang dùng thử hoặc Premium (có khóa ghép máy); FREE thì tạm dừng. Các luồng thường chọn PREMIUM.
+async function ghepXong(page: Page, plan: 'SUBSCRIBED' | 'TRIAL' | 'FREE' = 'SUBSCRIBED') {
+  // D-77, D-79: máy con hoạt động ở mọi gói (Free vẫn xem lịch, hỏi thăm, báo bố mẹ).
   await page.goto(`/?plan=${plan}`);
   await page.getByRole('button', { name: 'Lấy mã' }).click();
   await expect(page.getByRole('heading', { name: 'Mã của con' })).toBeVisible();
   await page.getByRole('button', { name: 'Đồng ý' }).click({ timeout: 20_000 });
   await page.getByRole('button', { name: 'Tiếp tục' }).click();
   await page.getByRole('button', { name: 'Con hiểu rồi' }).click();
-  if (plan !== 'FREE') await expect(page.getByRole('heading', { name: 'Hôm nay' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Hôm nay' })).toBeVisible();
 }
 
 async function vaoNhapPin(page: Page) {
@@ -141,15 +141,15 @@ test('D-75: máy con không có nút "Con cần giúp đỡ" (chưa ghép và đ
   await expect(page.getByText('Con cần giúp đỡ')).toHaveCount(0);
 });
 
-test('hộ không còn gói (FREE): máy con ở màn Tạm dừng, không thấy lịch, không có nút Con cần giúp đỡ (D-72, D-74, D-75)', async ({ page }) => {
+test('hộ gói miễn phí (D-79): máy con KHÔNG bị tạm dừng, vẫn thấy lịch và nút Báo bố mẹ ngay; không có nút Con cần giúp đỡ (D-75)', async ({ page }) => {
   await ghepXong(page, 'FREE');
-  await expect(page.getByRole('heading', { name: 'Tạm dừng' }).last()).toBeVisible();
-  await expect(page.getByText(/Tạm dừng, chờ bố mẹ cập nhật/)).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Hôm nay' })).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: 'Hôm nay' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Tạm dừng' })).toHaveCount(0);
+  await expect(page.getByText(/Tạm dừng, chờ bố mẹ cập nhật/)).toHaveCount(0);
   await expect(page.getByRole('link', { name: 'Con cần giúp đỡ' })).toHaveCount(0);
 });
 
-test('hộ đang dùng thử (mock mặc định TRIAL, 1 khóa): máy con hoạt động bình thường, thấy lịch (D-74)', async ({ page }) => {
+test('hộ đang dùng thử (mock mặc định TRIAL): máy con hoạt động bình thường, thấy lịch', async ({ page }) => {
   await ghepXong(page, 'TRIAL');
   await expect(page.getByRole('heading', { name: 'Hôm nay' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Tạm dừng' })).toHaveCount(0);

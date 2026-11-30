@@ -3,11 +3,11 @@ import { createMockApi, MOCK_PAIR_CODE } from '../src/data/mock';
 import type { Api, Home, PlanTier } from '../src/data/types';
 
 /**
- * Mặc định PREMIUM: ghép máy cần khóa ghép (D-68, D-74), nên các test ghép máy dùng PREMIUM; test gói truyền plan khác.
+ * Mặc định SUBSCRIBED (D-77: ghép máy không còn phụ thuộc gói); test gói truyền plan khác.
  * Mặc định defaultConsent=false: con chưa có đồng ý nào, test tự ghi (như trước D-73). Truyền true để giống máy chủ sau D-73 (đã có ba đồng ý).
  */
 export async function parentWithChild(opts: { plan?: PlanTier; defaultConsent?: boolean } = {}): Promise<{ api: Api; home: Home }> {
-  const api = createMockApi({ latencyMs: 0, termsAccepted: true, plan: opts.plan ?? 'PREMIUM', defaultConsent: opts.defaultConsent ?? false });
+  const api = createMockApi({ latencyMs: 0, termsAccepted: true, plan: opts.plan ?? 'SUBSCRIBED', defaultConsent: opts.defaultConsent ?? false });
   await api.auth.sendEmailOtp('test.gia@example.com');
   await api.auth.verifyEmailOtp('test.gia@example.com', '123456');
   const { householdId } = await api.familyCreate('chị Lan');

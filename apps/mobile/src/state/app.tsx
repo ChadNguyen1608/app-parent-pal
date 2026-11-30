@@ -8,7 +8,7 @@ import { getApi } from '../data';
 import { parseAuthLink } from '../data/auth-link';
 import { errorMessage } from '../data/errors';
 import { uuidv4 } from '../data/uuid';
-import type { Api, Binding, Home, PlanInfo, SessionInfo, TermsStatus } from '../data/types';
+import type { Api, Binding, ChildAccess, Home, SessionInfo, SpaceInfo, TermsStatus } from '../data/types';
 import { APP_VARIANT } from '../variant';
 import { t } from '@/content/cau-chu';
 
@@ -33,8 +33,8 @@ type Ctx = {
   /** D-76: bấm "Đồng ý" ở màn thỏa thuận: ghi lên máy chủ rồi mở cổng. Lỗi thì ném ra để màn báo. */
   acceptTerms: () => Promise<void>;
   refreshTerms: () => Promise<void>;
-  /** Gói dịch vụ của hộ (D-68); null khi chưa nạp được (màn không đoán, để máy chủ quyết). */
-  plan: PlanInfo | null;
+  /** FamilySpace của hộ (gói, sức chứa, license; D-77); null khi chưa nạp được (màn không đoán, để máy chủ quyết). */
+  plan: SpaceInfo | null;
   refreshPlan: () => Promise<void>;
   signOut: () => Promise<void>;
   /** Lỗi khi hoàn tất đăng nhập từ link trong thư (D-59), hiện ở PA-01. */
@@ -43,8 +43,8 @@ type Ctx = {
   // máy con
   childStage: ChildStage;
   childId: string | null;
-  /** Gói của hộ còn hoạt động với máy con (hộ PREMIUM, D-72). false: hiện màn tạm dừng CA-18. Mặc định true tới khi máy chủ báo khác. */
-  childPlanActive: boolean;
+  /** Quyền của máy con theo Child License (D-79). null tới khi máy chủ báo. Free vẫn xem lịch, hỏi thăm, báo bố mẹ; đánh dấu Xong, báo cáo, nhắc, AI cần license. */
+  childAccess: ChildAccess | null;
   /** binding_epoch của liên kết hiện hành (nhận từ pair_accept); unlink_device phải gửi kèm. */
   bindingEpoch: number | null;
   onPaired: (b: Binding) => void;
@@ -83,13 +83,13 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
   const [booted, setBooted] = useState(false);
   const [home, setHome] = useState<Home>(null);
   const [homeLoaded, setHomeLoaded] = useState(false);
-  const [plan, setPlan] = useState<PlanInfo | null>(null);
+  const [plan, setPlan] = useState<SpaceInfo | null>(null);
   const [terms, setTerms] = useState<TermsStatus | null>(null);
   const [termsLoaded, setTermsLoaded] = useState(false);
   const [childId, setChildId] = useState<string | null>(null);
   const [bindingEpoch, setBindingEpoch] = useState<number | null>(null);
   const [childStage, setChildStage] = useState<ChildStage>('loading');
-  const [childPlanActive, setChildPlanActive] = useState(true);
+  const [childAccess, setChildAccess] = useState<ChildAccess | null>(null);
   const [disconnected, setDisconnected] = useState(false);
   const [frozenFamily, setFrozenFamily] = useState(false);
   const [pauseSeen, setPauseSeen] = useState(false);
@@ -148,7 +148,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
   }, [api]);
 
   const refreshPlan = useCallback(async () => {
-    setPlan(await api.myPlan());
+    setPlan(await api.mySpace());
   }, [api]);
 
   // Phụ huynh: có phiên (không ẩn danh) thì nạp hộ và báo "đang hoạt động".
@@ -199,7 +199,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
     };
   }, [api, parentSession?.userId]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Có hộ thì nạp gói dịch vụ (D-68). Lỗi thì để null: màn không chặn theo đoán, máy chủ vẫn là nơi quyết định.
+  // Có hộ thì nạp FamilySpace (D-77). Lỗi thì để null: màn không chặn theo đoán, máy chủ vẫn là nơi quyết định.
   const hasHome = Boolean(home);
   useEffect(() => {
     if (!parentSession || !hasHome) {
@@ -208,7 +208,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
     }
     let alive = true;
     api
-      .myPlan()
+      .mySpace()
       .then((p) => alive && setPlan(p))
       .catch(() => alive && setPlan(null));
     return () => {
@@ -275,7 +275,8 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
         .then((st) => {
           if (!alive) return;
           setFrozenFamily(st.frozen);
-          setChildPlanActive(st.planActive);
+          const { frozen: _f, ...access } = st;
+          setChildAccess(access);
           if (!st.frozen) setPauseSeen(false);
         })
         .catch(() => undefined); // không đọc được thì giữ trạng thái cũ, không chặn
@@ -337,7 +338,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
       clearLinkError: () => setLinkError(null),
       childStage,
       childId,
-      childPlanActive,
+      childAccess,
       bindingEpoch,
       onPaired: (b) => {
         setChildId(b.childId);
@@ -384,7 +385,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
         setChildStage('unpaired');
       },
     }),
-    [api, session, parentStage, home, refreshHome, terms, refreshTerms, plan, refreshPlan, linkError, childStage, childId, childPlanActive, bindingEpoch, disconnected, frozenFamily, pauseSeen],
+    [api, session, parentStage, home, refreshHome, terms, refreshTerms, plan, refreshPlan, linkError, childStage, childId, childAccess, bindingEpoch, disconnected, frozenFamily, pauseSeen],
   );
 
   return <AppCtx.Provider value={value}>{children}</AppCtx.Provider>;

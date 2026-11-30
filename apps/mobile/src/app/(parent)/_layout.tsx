@@ -44,6 +44,7 @@ export default function ParentLayout() {
         <Stack.Screen name="xoa" options={{ title: t('pa35.tieu_de_man') }} />
         <Stack.Screen name="ghep-may" options={{ title: t('pa13.tieu_de_man') }} />
         <Stack.Screen name="can-goi" options={{ title: t('cangoi.tieu_de_man') }} />
+        <Stack.Screen name="license" options={{ title: t('license.tieu_de_man') }} />
         <Stack.Screen name="dat-pin" options={{ title: t('pa14.tieu_de_man') }} />
         <Stack.Screen name="phien" options={{ title: t('pa38.tieu_de_man') }} />
         <Stack.Screen name="pal" options={{ title: t('pa22.tieu_de_man') }} />

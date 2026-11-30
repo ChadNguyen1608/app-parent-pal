@@ -260,7 +260,7 @@ describe('FN-PAIR: mã ghép và xác nhận hai bên (T1.5; BR-FAM-030..039; AC
     assert.equal(J(lan).ok, true);
   });
 
-  it('FN-PAIR-07 / AC-FAM-12 / FR01-T08: máy đã ghép ở hộ A, hộ B nhập mã - từ chối chung; mã đúng bị đếm và khóa sau N lần; con đã có liên kết bị từ chối', () => {
+  it('FN-PAIR-07 / AC-FAM-12 / FR01-T08: máy đã ghép ở hộ A, hộ B nhập mã - từ chối chung; mã đúng bị đếm và khóa sau N lần; con đủ 2 máy thì máy thứ ba bị DEVICE_LIMIT (DEV-01)', () => {
     const inject = `${injectCode(U.DEV_NA)} update app.children set has_device=true where id='${SU}';`;
     const r = run(HK, `select app.pair_confirm('${SU}', '123456', '${PIN}');
       ${adm(`select attempts || ':' || state from private.pairing_codes where code_hmac = ${hmac('123456')}; select count(*) from app.device_bindings where device_user_id = '${U.DEV_NA}'`)}`,
@@ -274,7 +274,11 @@ describe('FN-PAIR: mã ghép và xác nhận hai bên (T1.5; BR-FAM-030..039; AC
     assert.equal(five.rows[5], '5:HET_HAN');
     // hộ B không chọn được con của hộ A; hộ A không ghép lại con đang có liên kết (kể cả có mã)
     NOT_FOUND(run(HK, `select app.pair_confirm('${NA}', '123456', '${PIN}')`, { setup: injectCode(U.DEV_NEW) }));
-    VALIDATION(run(QL, `select app.pair_confirm('${NA}', '123456')`, { setup: injectCode(U.DEV_NEW) }), 'BR-FAM-032');
+    // DEV-01: Na đã có 1 máy thì ghép được máy thứ hai (cần PIN lần đầu); đủ 2 máy thì máy thứ ba bị DEVICE_LIMIT
+    VALIDATION(run(QL, `select app.pair_confirm('${NA}', '123456')`, { setup: injectCode(U.DEV_NEW) }), 'FR-01');
+    const two = `insert into auth.users(id) values ('00000000-0000-4000-8000-0000000000f4');
+      insert into app.device_bindings(child_id,device_user_id,epoch,state,paired_by_member_id,paired_at) values ('${NA}','00000000-0000-4000-8000-0000000000f4',2,'HIEU_LUC','${MEM_HOA}',now());`;
+    rejected(run(QL, `select app.pair_confirm('${NA}', '123456', '${PIN}')`, { setup: injectCode(U.DEV_NEW) + two }), 'DEVICE_LIMIT', 'PT409', 'DEV-01');
   });
 
   it('FN-PAIR-08 / AC-FAM-16 / FR01-T05 / FR01-T06: sau khi hộ A hủy, cùng hộ ghép lại bình thường (epoch mới); hộ B chỉ được CHO_XAC_MINH, không quyền gì', () => {

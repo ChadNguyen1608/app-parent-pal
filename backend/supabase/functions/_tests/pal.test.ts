@@ -276,18 +276,20 @@ Deno.test('PAL-PROMPT: system prompt không chứa tên, có các luật cốt l
   assert(p.includes('7 tuổi, lớp 2') && p.includes('3 tuổi'));
 });
 
-Deno.test('PAL-TIER: gói FREE có câu cấm lịch theo giờ và gợi ý dùng thử; TRIAL, PREMIUM và gói không rõ thì không', async () => {
+Deno.test('PAL-TIER (D-77): prompt không đổi theo gói; gói FREE không còn bị cấm lập lịch theo giờ và không bị gợi ý dùng thử', async () => {
   const MARK = 'KHÔNG tạo lịch cụ thể theo giờ';
   const kid = [{ label: '[con 1]', age_years: 7, grade: 2 }];
   const base = { title: 'chị', firstTurn: false, flags: [] as any[], focus: null, children: kid };
-  assert(buildSystemPrompt({ ...base, tier: 'FREE' }).includes(MARK));
-  assert(buildSystemPrompt({ ...base, tier: 'FREE' }).includes('dùng thử'));
-  for (const t of ['TRIAL', 'PREMIUM', null, undefined]) assert(!buildSystemPrompt({ ...base, tier: t }).includes(MARK), String(t));
-  // qua handler: gói lấy từ pal_prepare
-  const f = fakeEnv({ tier: 'FREE' });
-  await run(body('gợi ý cho con chơi gì cuối tuần'), f.deps);
-  assert(JSON.parse(f.fetches[0].body).system.includes(MARK));
-  const g = fakeEnv({ tier: 'PREMIUM' });
-  await run(body('gợi ý cho con chơi gì cuối tuần'), g.deps);
-  assert(!JSON.parse(g.fetches[0].body).system.includes(MARK));
+  const ref = buildSystemPrompt({ ...base, tier: null });
+  for (const t of ['FREE', 'TRIAL', 'SUBSCRIBED', null, undefined]) {
+    const sp = buildSystemPrompt({ ...base, tier: t });
+    assert(!sp.includes(MARK) && !sp.includes('GÓI MIỄN PHÍ'), String(t));
+    assertEquals(sp, ref);
+  }
+  // qua handler: gói lấy từ pal_prepare nhưng prompt không đổi
+  for (const tier of ['FREE', 'SUBSCRIBED']) {
+    const f = fakeEnv({ tier });
+    await run(body('gợi ý cho con chơi gì cuối tuần'), f.deps);
+    assert(!JSON.parse(f.fetches[0].body).system.includes(MARK), tier);
+  }
 });

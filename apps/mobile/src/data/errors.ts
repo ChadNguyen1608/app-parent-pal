@@ -1,7 +1,7 @@
 // Ánh xạ lỗi PostgREST / Supabase Auth / mạng sang thông báo tiếng Việt.
 // Hợp đồng lỗi của backend (backend/supabase/README.md, "Hai kiểu trả lỗi"):
 //  1. Lỗi raise (app.fail): message = mã (FORBIDDEN, FROZEN, VALIDATION, NOT_FOUND, UNAUTHENTICATED, CONFLICT_REV,
-//     RATE_LIMITED, FEATURE_OFF, BLOCKED_H4, PLAN_REQUIRED (402, D-68), TRIAL_USED (409, D-72), DEVICE_KEY_LIMIT (402, D-74), TERMS_REQUIRED (428, D-76), ...), hint = lời tiếng Việt, detail = quy tắc.
+//     RATE_LIMITED, FEATURE_OFF, BLOCKED_H4, PLAN_REQUIRED (402, vượt sức chứa FamilySpace, D-77), TRIAL_USED (409, D-78), DEVICE_LIMIT (409, DEV-01), TERMS_REQUIRED (428, D-76), ...), hint = lời tiếng Việt, detail = quy tắc.
 //  2. Thất bại cần đếm (pair_confirm mã sai, unlink_device PIN sai, pair_accept quá hạn): HTTP 200 với
 //     {"ok": false, "error": {code, rule, message_vi, attempts_left?, locked_until?}}. `apiErrorFromFailure` đổi sang ApiError.
 
@@ -10,7 +10,7 @@ import { t } from '../content/cau-chu.ts';
 export type ApiErrorCode =
   | 'UNAUTHENTICATED'
   | 'PLAN_REQUIRED'
-  | 'DEVICE_KEY_LIMIT'
+  | 'DEVICE_LIMIT'
   | 'TRIAL_USED'
   | 'TERMS_REQUIRED'
   | 'FORBIDDEN'
@@ -57,7 +57,7 @@ export class ApiError extends Error {
 export const FALLBACK_MESSAGES: Record<ApiErrorCode, string> = {
   UNAUTHENTICATED: t('loi.unauthenticated'),
   PLAN_REQUIRED: t('loi.plan_required'),
-  DEVICE_KEY_LIMIT: t('loi.device_key_limit'),
+  DEVICE_LIMIT: t('loi.device_limit'),
   TRIAL_USED: t('loi.trial_used'),
   TERMS_REQUIRED: t('loi.terms_required'),
   FORBIDDEN: t('loi.forbidden'),
@@ -78,7 +78,7 @@ export const FALLBACK_MESSAGES: Record<ApiErrorCode, string> = {
 };
 
 const SERVER_CODES: ReadonlySet<string> = new Set([
-  'UNAUTHENTICATED', 'PLAN_REQUIRED', 'TRIAL_USED', 'DEVICE_KEY_LIMIT', 'TERMS_REQUIRED', 'FORBIDDEN', 'FROZEN', 'VALIDATION', 'NOT_FOUND', 'FEATURE_OFF', 'BLOCKED_H4', 'CONFLICT_REV', 'LOCKED', 'PAL_LOCKED', 'RATE_LIMITED',
+  'UNAUTHENTICATED', 'PLAN_REQUIRED', 'TRIAL_USED', 'DEVICE_LIMIT', 'TERMS_REQUIRED', 'FORBIDDEN', 'FROZEN', 'VALIDATION', 'NOT_FOUND', 'FEATURE_OFF', 'BLOCKED_H4', 'CONFLICT_REV', 'LOCKED', 'PAL_LOCKED', 'RATE_LIMITED',
 ]);
 
 const AUTH_CODES: Record<string, ApiErrorCode> = {
@@ -123,12 +123,12 @@ export function toApiError(err: unknown): ApiError {
 
   // Thiếu quyền EXECUTE / RLS của Postgres (anon gọi hàm không cho phép).
   if (authCode === '42501') return new ApiError('FORBIDDEN', FALLBACK_MESSAGES.FORBIDDEN, rule);
-  // PostgREST: errcode PT402 (PLAN_REQUIRED D-68, DEVICE_KEY_LIMIT D-74) thành HTTP 402 khi message không mang mã: coi là PLAN_REQUIRED.
+  // PostgREST: errcode PT402 (PLAN_REQUIRED, D-77) thành HTTP 402 khi message không mang mã: coi là PLAN_REQUIRED.
   if (authCode === 'PT402') return new ApiError('PLAN_REQUIRED', FALLBACK_MESSAGES.PLAN_REQUIRED, rule);
   // PostgREST: errcode PT428 (TERMS_REQUIRED, D-76) khi message không mang mã.
   if (authCode === 'PT428') return new ApiError('TERMS_REQUIRED', FALLBACK_MESSAGES.TERMS_REQUIRED, rule);
   // PostgREST: errcode PT429 thành HTTP 429 (RATE_LIMITED) khi message không mang mã.
-  // PT409 dùng chung cho CONFLICT_REV, LOCKED, TRIAL_USED: chỉ coi là TRIAL_USED khi message mang mã (nhánh trên); ở đây không đoán.
+  // PT409 dùng chung cho CONFLICT_REV, LOCKED, TRIAL_USED, DEVICE_LIMIT: chỉ phân biệt được khi message mang mã (nhánh trên); ở đây không đoán.
   if (authCode === 'PT429') return new ApiError('RATE_LIMITED', FALLBACK_MESSAGES.RATE_LIMITED, rule);
 
   // Lỗi mạng (fetch của React Native: TypeError "Network request failed").

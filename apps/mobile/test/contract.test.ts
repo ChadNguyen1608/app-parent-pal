@@ -140,9 +140,11 @@ async function driveApi(): Promise<Call[]> {
     pair_decline: { ok: true, declined: true },
     unlink_device: { ok: true, unlinked: true, replay: false, epoch: 3 },
     pal_quota: { state: 'OK', tier: 'TRIAL', limit: 20, used: 1, remaining: 19 },
-    my_plan: { ok: true, tier: 'TRIAL', expired: false, plans_max: 1, edits_max: 3, children: [{ child_id: 'c', plans_used: 0, edits_used: 0, edits_left: 3 }], pal_questions_left: 20, trial_ends_at: null, trial_available: false, trial_days: 7, device_keys: 1, device_keys_used: 0 },
-    trial_start: { ok: true, tier: 'TRIAL', trial_ends_at: 'x' },
-    my_family_state: { ok: true, state: 'HOAT_DONG', frozen: false, plan_active: true },
+    my_space: { ok: true, tier: 'TRIAL', expired: false, owner_expires_at: 'x', capacity: { child_max: 3, guardian_max: 2, child_used: 1, guardian_used: 0 }, device_max_child: 2, cooldown_days: 7, licenses: [{ id: 'l', kind: 'CHILD', source: 'TRIAL', starts_at: 'x', expires_at: 'x', child_id: 'c', cooldown_until: null }], children: [{ child_id: 'c', tier: 'SUBSCRIBED', license_id: 'l', license_source: 'TRIAL', license_expires_at: 'x', license_active: true, cooldown_until: null }], pal_questions_left: 20, trial_available: false, trial_days: 10 },
+    trial_start: { ok: true, tier: 'TRIAL', trial_ends_at: 'x', child_id: 'c' },
+    license_assign: { ok: true, replay: false, license_id: 'l', child_id: 'c', action: 'ASSIGN', from_child_id: null, cooldown_until: 'x' },
+    license_release: { ok: true, replay: false, license_id: 'l' },
+    my_family_state: { ok: true, state: 'HOAT_DONG', frozen: false, child_tier: 'SUBSCRIBED', can_view_schedule: true, can_checkin: true, can_alert: true, can_mark_done: true, can_report: true, can_reminders: true, can_ai: true },
     consent_record: { ok: true, changed: true, replay: false, effective: true },
     child_consent_record: { ok: true, changed: true, replay: false, consented_at: 'x', policy_version_id: 'p' },
     child_alert_send: { ok: true, replay: false, id: 'a', kind: 'KHONG_KHOE', created_at: 'x' },
@@ -205,8 +207,11 @@ async function driveApi(): Promise<Call[]> {
   await api.palSend({ message: 'xin chào', conversationId: 'v', childId: 'c', idempotencyKey: 'k' });
   await api.palSend({ message: 'xin chào', idempotencyKey: 'k' });
   await api.palHistory();
-  await api.myPlan();
+  await api.mySpace();
   await api.trialStart();
+  await api.trialStart('c');
+  await api.licenseAssign('l', 'c');
+  await api.licenseRelease('l');
   await api.myFamilyState();
   await api.consentRecord({ childId: 'c', purposeCode: 'MD-SUCKHOE', event: 'DONG_Y', idempotencyKey: 'k', forSelf: false });
   await api.consentRecord({ childId: 'c', purposeCode: 'MD-CONBAO', event: 'RUT' });
@@ -239,7 +244,7 @@ async function driveApi(): Promise<Call[]> {
 }
 
 test('migration có đủ hàm RPC và phân tích được', () => {
-  for (const f of ['terms_status', 'terms_accept', 'family_create', 'touch_active', 'child_create', 'pair_code_create', 'pair_confirm', 'pair_pending', 'pair_accept', 'pair_decline', 'pin_set', 'unlink_device', 'my_plan', 'trial_start', 'my_family_state', 'pal_quota']) {
+  for (const f of ['terms_status', 'terms_accept', 'family_create', 'touch_active', 'child_create', 'pair_code_create', 'pair_confirm', 'pair_pending', 'pair_accept', 'pair_decline', 'pin_set', 'unlink_device', 'my_space', 'trial_start', 'license_assign', 'license_release', 'my_family_state', 'pal_quota']) {
     assert.ok(fns.has(f), `migration thiếu app.${f}`);
   }
   assert.deepEqual(fns.get('pair_confirm')!.params, [
@@ -247,7 +252,7 @@ test('migration có đủ hàm RPC và phân tích được', () => {
     { name: 'p_code', hasDefault: false },
     { name: 'p_pin', hasDefault: true },
   ]);
-  assert.deepEqual(fns.get('unlink_device')!.params.map((p) => p.name), ['p_child', 'p_pin', 'p_binding_epoch']);
+  assert.deepEqual(fns.get('unlink_device')!.params.map((p) => p.name), ['p_child', 'p_pin', 'p_binding_epoch', 'p_binding']);
 });
 
 test('mỗi lời gọi RPC của api.ts: hàm tồn tại, tham số có thật, đủ tham số bắt buộc, được cấp EXECUTE cho authenticated', async () => {
@@ -288,13 +293,16 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     pair_decline: ['ok'],
     unlink_device: ['ok'],
     pal_quota: ['state', 'tier', 'limit', 'used', 'remaining'],
-    my_plan: ['ok', 'tier', 'expired', 'plans_max', 'edits_max', 'children', 'child_id', 'plans_used', 'edits_used', 'edits_left', 'pal_questions_left', 'trial_ends_at', 'trial_available', 'trial_days', 'device_keys', 'device_keys_used'],
-    trial_start: ['ok', 'trial_ends_at'],
-    my_family_state: ['ok', 'frozen', 'plan_active'],
+    my_space: ['ok', 'tier', 'expired', 'owner_expires_at', 'capacity', 'child_max', 'guardian_max', 'child_used', 'guardian_used', 'device_max_child', 'cooldown_days', 'licenses', 'children', 'child_id', 'license_id', 'license_source', 'license_expires_at', 'license_active', 'cooldown_until', 'starts_at', 'expires_at', 'pal_questions_left', 'trial_available', 'trial_days'],
+    trial_start: ['ok', 'trial_ends_at', 'child_id'],
+    license_assign: ['ok', 'replay', 'action', 'cooldown_until'],
+    license_release: ['ok', 'replay'],
+    my_family_state: ['ok', 'frozen', 'child_tier', 'can_view_schedule', 'can_checkin', 'can_alert', 'can_mark_done', 'can_report', 'can_reminders', 'can_ai'],
   };
   for (const [fn, fields] of Object.entries(reads)) {
     let body = fns.get(fn)!.body;
     if (fn === 'child_create') body += fns.get('child_json')?.body ?? '';
+    if (fn === 'my_space') body += sql.match(/function private\.capacity[\s\S]*?\$\$;/)?.[0] ?? '';
     if (fn === 'pair_confirm') body += sql.match(/function private\.pair_fail[\s\S]*?\$\$;/)?.[0] ?? '';
     for (const f of fields) assert.match(body, new RegExp(`'${f}'`), `app.${fn} không trả trường '${f}'`);
   }
@@ -335,15 +343,14 @@ test('unlink_device: máy con phải gửi epoch, epoch sai là CONFLICT_REV', (
   assert.match(body, /app\.fail\('CONFLICT_REV'/);
 });
 
-test('PLAN_REQUIRED (D-68): app.fail trả PT402; my_plan không tham số; pair_confirm/pair_accept kiểm khóa ghép máy (D-74); profile_save/commit gọi kiểm gói với đúng mã quy tắc', () => {
+test('D-77: PLAN_REQUIRED là PT402; my_space không tham số; child_create kiểm sức chứa; lịch không còn kiểm gói; mã quy tắc app dựa vào do máy chủ phát', () => {
   assert.match(sql, /when 'PLAN_REQUIRED'\s+then 'PT402'/);
-  assert.deepEqual(fns.get('my_plan')!.params, []);
-  assert.match(fns.get('pair_confirm')!.body, /device_key_require/);
-  assert.match(fns.get('pair_accept')!.body, /device_key_require/);
-  assert.doesNotMatch(fns.get('profile_save')!.body, /plan_check_schedule/, 'D-72: lưu hồ sơ không xét gói (FREE nhập được)');
-  assert.match(fns.get('schedule_commit_apply')!.body, /plan_check_schedule/);
-  assert.match(fns.get('schedule_plan_check')!.body, /plan_check_schedule/);
-  // Mã quy tắc mà plan.ts nhận diện phải do máy chủ thật sự phát ra (private.plan_*).
+  assert.deepEqual(fns.get('my_space')!.params, []);
+  assert.match(fns.get('child_create')!.body, /app\.fail\('PLAN_REQUIRED',\s*'FS-CAP\.child'/);
+  for (const f of ['profile_save', 'schedule_commit_apply', 'schedule_plan_check']) assert.doesNotMatch(fns.get(f)!.body, /plan_check_schedule|plan_tier/, `D-77: ${f} không xét gói`);
+  assert.match(fns.get('license_assign')!.body, /app\.fail\('RATE_LIMITED',\s*'LIC-03'/);
+  assert.deepEqual(fns.get('license_assign')!.params.map((p) => p.name), ['p_license', 'p_child']);
+  assert.deepEqual(fns.get('license_release')!.params.map((p) => p.name), ['p_license']);
   for (const rule of Object.values(PLAN_RULES)) assert.ok(sql.includes(`'${rule}'`), `migration không phát quy tắc ${rule}`);
 });
 
@@ -357,26 +364,22 @@ test('D-76: terms_accept nhận p_version; app.fail trả PT428 cho TERMS_REQUIR
   assert.match(fns.get('terms_status')!.body, /is_anonymous_caller/);
 });
 
-test('D-72: trial_start nhận đúng một băm 64 hex; TRIAL_USED là PT409; máy chủ phát đúng các quy tắc app dựa vào; my_family_state có plan_active', () => {
-  assert.deepEqual(fns.get('trial_start')!.params, [{ name: 'p_device_hash', hasDefault: false }]);
+test('D-78: trial_start nhận một băm 64 hex và p_child tùy chọn; TRIAL_USED là PT409; máy chủ phát đúng quy tắc app dựa vào; my_family_state có quyền theo Child License', () => {
+  assert.deepEqual(fns.get('trial_start')!.params, [{ name: 'p_device_hash', hasDefault: false }, { name: 'p_child', hasDefault: true }]);
   assert.match(fns.get('trial_start')!.body, /\^\[0-9a-f\]\{64\}\$/);
   assert.match(sql, /when 'TRIAL_USED'\s+then 'PT409'/);
-  assert.match(fns.get('trial_start')!.body, /'TRIAL_USED',\s*'D-72\.claim'/);
-  assert.match(fns.get('trial_start')!.body, /'TRIAL_USED',\s*'D-72\.household'/);
+  assert.match(fns.get('trial_start')!.body, /'TRIAL_USED',\s*'D-78\.claim'/);
+  assert.match(fns.get('trial_start')!.body, /'TRIAL_USED',\s*'D-78\.household'/);
   assert.deepEqual(fns.get('schedule_plan_check')!.params, [{ name: 'p_profile', hasDefault: false }]);
-  assert.match(fns.get('my_family_state')!.body, /'plan_active'/);
-  assert.ok(granted.has('trial_start') && granted.has('schedule_plan_check') && granted.has('my_family_state'));
+  for (const f of ['trial_start', 'schedule_plan_check', 'my_family_state', 'my_space', 'license_assign', 'license_release']) assert.ok(granted.has(f), `thiếu EXECUTE cho ${f}`);
+  assert.ok(!granted.has('license_grant') && !granted.has('license_set_expiry'), 'hàm cấp license của chủ sản phẩm không cấp cho người dùng');
 });
 
-test('D-74: DEVICE_KEY_LIMIT là PT402 (HTTP 402) với quy tắc app dựa vào; my_family_state tính plan_active theo từng máy; plan_set có p_device_keys', () => {
-  assert.match(sql, /when 'DEVICE_KEY_LIMIT'\s+then 'PT402'/);
-  const dk = sql.match(/function private\.device_key_require[\s\S]*?\nend \$\$;/)?.[0] ?? '';
-  assert.match(dk, /app\.fail\('DEVICE_KEY_LIMIT',\s*'D-74\.keys'/);
-  assert.match(dk, /app\.fail\('PLAN_REQUIRED',\s*'D-68\.premium'/);
-  assert.match(fns.get('my_family_state')!.body, /binding_in_plan/);
-  assert.deepEqual(fns.get('plan_set')!.params.map((p) => p.name), ['p_household', 'p_tier', 'p_trial_ends_at', 'p_note', 'p_set_by', 'p_device_keys']);
-  assert.match(fns.get('schedule_commit_apply')!.body, /binding_in_plan/);
-  for (const rule of Object.values(PLAN_RULES)) assert.ok(sql.includes(`'${rule}'`), `migration không phát quy tắc ${rule}`);
+test('DEV-01: DEVICE_LIMIT là PT409 với quy tắc app dựa vào; pair_confirm và pair_accept kiểm giới hạn máy; ghép máy không còn kiểm gói', () => {
+  assert.match(sql, /when 'DEVICE_LIMIT'\s+then 'PT409'/);
+  assert.match(fns.get('pair_confirm')!.body, /app\.fail\('DEVICE_LIMIT',\s*'DEV-01'/);
+  assert.match(fns.get('pair_accept')!.body, /app\.fail\('DEVICE_LIMIT',\s*'DEV-01'/);
+  for (const f of ['pair_confirm', 'pair_accept']) assert.doesNotMatch(fns.get(f)!.body, /device_key_require|plan_tier/, `${f} không xét gói`);
 });
 
 test('migration có hàm đồng ý, rút toàn bộ, mở lại, xóa, xuất với đúng tham số', () => {

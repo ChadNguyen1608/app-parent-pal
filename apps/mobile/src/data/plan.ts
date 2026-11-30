@@ -1,94 +1,99 @@
-// Gói dịch vụ (D-68): câu chữ hiển thị và quy tắc "được làm gì". Hàm thuần, test được bằng node.
+// Gói và license của FamilySpace (D-77 đến D-81, FamilySpace V1.0): câu chữ hiển thị và quy tắc "được làm gì". Hàm thuần, test được bằng node.
 // CÂU CHỮ TẠM, chờ chủ sản phẩm duyệt (liệt kê trong báo cáo). Chưa có thanh toán thật: đổi gói do chủ sản phẩm đặt ở máy chủ.
-import type { PlanInfo, PlanTier } from './types.ts';
+import type { LicenseInfo, PlanTier, SpaceChild, SpaceInfo } from './types.ts';
 import { t } from '../content/cau-chu.ts';
 
-/** Mã quy tắc máy chủ gắn vào lỗi PLAN_REQUIRED (backend/supabase/migrations: …d68_goi_dich_vu.sql, …d72_goi_chi_tiet.sql). */
+/** Mã quy tắc máy chủ gắn vào lỗi (backend/supabase/migrations: …d77_familyspace_license.sql). */
 export const PLAN_RULES = {
-  free: 'D-68.free',
-  trialEdit: 'D-68.trial_edit',
-  premium: 'D-68.premium',
-  /** D-74: hết khóa ghép máy (lỗi DEVICE_KEY_LIMIT). */
-  keys: 'D-74.keys',
+  /** PLAN_REQUIRED: thêm con vượt sức chứa của gói. */
+  capChild: 'FS-CAP.child',
+  /** RATE_LIMITED: license vừa được cấp hoặc chuyển, chưa đủ cooldown (LIC-03). */
+  cooldown: 'LIC-03',
+  /** TRIAL_USED: hộ đã từng có Owner License nên không dùng thử nữa. */
+  trialHousehold: 'D-78.household',
+  /** DEVICE_LIMIT: con đã ghép đủ số máy (DEV-01). */
+  deviceLimit: 'DEV-01',
 } as const;
 
-export const TIER_LABEL: Record<PlanTier, string> = { FREE: t('goi.free'), TRIAL: t('goi.trial'), PREMIUM: 'Premium' };
+export const TIER_LABEL: Record<PlanTier, string> = { FREE: t('goi.free'), TRIAL: t('goi.trial'), SUBSCRIBED: t('goi.subscribed') };
 
-/** Gói hiệu lực: TRIAL quá hạn đã được máy chủ trả thành FREE (expired = true). */
-export function tierLabel(plan: PlanInfo): string {
-  return plan.expired ? t('goi.cau.dung_thu_da_het_han') : TIER_LABEL[plan.tier];
+/** Ngày giờ theo giờ Việt Nam, dạng dd/mm/yyyy. Cố định múi giờ để kết quả không đổi theo máy. */
+export function formatDateVn(iso: string | null | undefined): string {
+  if (!iso) return '';
+  const ms = Date.parse(iso);
+  if (Number.isNaN(ms)) return '';
+  const d = new Date(ms + 7 * 3_600_000);
+  const p = (n: number) => String(n).padStart(2, '0');
+  return `${p(d.getUTCDate())}/${p(d.getUTCMonth() + 1)}/${d.getUTCFullYear()}`;
 }
 
-/**
- * Ghép máy con theo KHÓA ở máy bố mẹ (D-74): 1 khóa = ghép 1 máy con. FREE 0 khóa, dùng thử 1, Premium theo số chủ sản phẩm đặt.
- * Trả mã quy tắc để giải thích khi bị khóa, hoặc null khi ghép được. pending: con này đang có yêu cầu chờ (không tính, vì ghép lại sẽ thay yêu cầu cũ).
- */
-export function pairLockRule(plan: PlanInfo | null | undefined, pending = false): string | null {
-  if (!plan) return PLAN_RULES.premium;
-  if (plan.tier === 'FREE') return PLAN_RULES.premium;
-  return plan.deviceKeysUsed - (pending ? 1 : 0) >= plan.deviceKeys ? PLAN_RULES.keys : null;
+/** Gói hiệu lực: Owner License hết hạn đã được máy chủ trả thành FREE (expired = true). */
+export function tierLabel(space: SpaceInfo): string {
+  return space.expired ? t('goi.cau.mien_phi_goi_het_han') : TIER_LABEL[space.tier];
 }
 
-export function canPair(plan: PlanInfo | null | undefined, pending = false): boolean {
-  return pairLockRule(plan, pending) === null;
+/** Còn thêm con được không (sức chứa Child của gói). Hộ đã vượt ngưỡng Free khi hết hạn thì không thêm được (SUB-01). Chưa biết gói thì cho thử: máy chủ vẫn chặn. */
+export function canAddChild(space: SpaceInfo | null | undefined): boolean {
+  if (!space) return true;
+  return space.capacity.childUsed < space.capacity.childMax;
 }
 
-/** Dòng "Khóa ghép máy: đã dùng X/Y" trong tab Gia đình (D-74). */
-export function deviceKeysLine(plan: PlanInfo): string {
-  return t('goi.cau.khoa_ghep_may_da_dung', { deviceKeysUsed: plan.deviceKeysUsed, deviceKeys: plan.deviceKeys });
-}
-
-/** Các dòng mô tả gói trong tab Gia đình. Số kế hoạch và lượt sửa là MỖI CON (D-72). */
-export function planLines(plan: PlanInfo): string[] {
-  if (plan.tier === 'PREMIUM') return [t('goi.cau.tao_va_chinh_sua_ke'), t('goi.cau.ghep_may_cua_con_va')];
-  if (plan.tier === 'TRIAL') {
-    return [
-      t('goi.cau.moi_con_tao_duoc_ke', { plansMax: plan.plansMax ?? 1, editsMax: plan.editsMax ?? 0 }),
-      t('goi.cau.ghep_duoc_may_cua_con'),
-    ];
+/** Các dòng mô tả gói trong tab Gia đình. */
+export function planLines(space: SpaceInfo): string[] {
+  const c = space.capacity;
+  const lines = [t('goi.cau.suc_chua', { childUsed: c.childUsed, childMax: c.childMax, guardianUsed: c.guardianUsed, guardianMax: c.guardianMax })];
+  if (space.tier === 'FREE') {
+    lines.push(space.expired ? t('goi.cau.goi_het_han_van_giu') : t('goi.cau.lich_co_ban'));
+  } else {
+    lines.push(t('goi.cau.goi_con_han_den', { date: formatDateVn(space.ownerExpiresAt) }));
   }
-  return [
-    plan.expired ? t('goi.cau.goi_dung_thu_da_het') : t('goi.cau.nhap_thong_tin_con_va'),
-    t('goi.cau.can_goi_dung_thu_hoac'),
-  ];
+  return lines;
 }
 
-/** Dòng mức dùng của một con (chỉ gói TRIAL). */
-export function childPlanLine(plan: PlanInfo | null | undefined, childId: string): string | null {
-  if (!plan || plan.tier !== 'TRIAL') return null;
-  const u = plan.children.find((c) => c.childId === childId);
-  if (!u) return null;
-  if (u.plansUsed === 0) return t('goi.cau.chua_tao_ke_hoach_tao');
-  return t('goi.cau.da_tao_ke_hoach_con', { editsLeft: u.editsLeft ?? 0 });
+/** Một license còn hạn có chuyển được ngay không (đã qua cooldown), tính theo giờ máy khách. Máy chủ vẫn kiểm lại. */
+export function coolingDown(cooldownUntil: string | null | undefined, now: number = Date.now()): boolean {
+  if (!cooldownUntil) return false;
+  const ms = Date.parse(cooldownUntil);
+  return !Number.isNaN(ms) && ms > now;
+}
+
+/** Dòng cooldown ("Chuyển lại được sau 07/12/2026"), hoặc null khi chuyển được ngay. */
+export function cooldownLine(cooldownUntil: string | null | undefined, now: number = Date.now()): string | null {
+  return coolingDown(cooldownUntil, now) ? t('goi.cau.chuyen_lai_duoc_sau', { date: formatDateVn(cooldownUntil) }) : null;
+}
+
+/** Dòng license của một con trong màn license và tab Gia đình. */
+export function childLicenseLine(child: SpaceChild | undefined | null): string {
+  if (!child || !child.licenseActive) return t('goi.cau.chua_co_license');
+  const src = child.licenseSource === 'TRIAL' ? t('goi.cau.nguon_dung_thu') : t('goi.cau.nguon_tra_phi');
+  return t('goi.cau.co_license', { source: src, date: formatDateVn(child.licenseExpiresAt) });
+}
+
+/** Tên hiển thị của một license trong danh sách. */
+export function licenseLabel(l: LicenseInfo): string {
+  const src = l.source === 'TRIAL' ? t('goi.cau.nguon_dung_thu') : l.source === 'PAID' ? t('goi.cau.nguon_tra_phi') : t('goi.cau.nguon_cap_tay');
+  return t('goi.cau.license_nhan', { kind: l.kind === 'OWNER' ? t('goi.cau.license_cua_owner') : t('goi.cau.license_cho_con'), source: src, date: formatDateVn(l.expiresAt) });
+}
+
+/** Các license cho con chưa cấp cho ai (trong Pool). */
+export function poolLicenses(space: SpaceInfo): LicenseInfo[] {
+  return space.licenses.filter((l) => l.kind === 'CHILD' && l.childId === null);
 }
 
 export type PlanCopy = { title: string; body: string };
 
 /** Màn "Cần gói": tiêu đề và lời giải thích theo quy tắc máy chủ báo. trialDays: số ngày dùng thử nếu hộ còn dùng thử được. */
 export function planRequiredCopy(rule: string | null | undefined, trialDays?: number | null): PlanCopy {
+  const trial = trialDays && trialDays > 0 ? t('goi.cau.ban_co_the_dung_thu', { trialDays }) : '';
   switch (rule) {
-    case PLAN_RULES.premium:
-      return {
-        title: t('goi.tieu_de.ghep_may_can_goi_dung'),
-        body: t('goi.noi_dung.ghep_may_cua_con_va', { trialHint: trialDays && trialDays > 0 ? t('goi.cau.ban_co_the_dung_thu', { trialDays }) : '' }),
-      };
-    case PLAN_RULES.keys:
-      return { title: t('goi.tieu_de.da_dung_het_khoa_ghep'), body: t('goi.noi_dung.moi_khoa_ghep_duoc_mot') };
-    case PLAN_RULES.trialEdit:
-      return { title: t('goi.tieu_de.da_dung_het_luot_chinh'), body: t('goi.noi_dung.goi_dung_thu_cho_chinh') };
-    default: {
-      const days = trialDays && trialDays > 0 ? t('goi.days.ban_co_the_dung_thu', { trialDays }) : '';
-      return {
-        title: t('goi.tieu_de.can_goi_dung_thu_hoac'),
-        body: t('goi.noi_dung.goi_mien_phi_cho_ban', { days }),
-      };
-    }
+    case PLAN_RULES.capChild:
+      return { title: t('goi.tieu_de.da_du_so_con'), body: t('goi.noi_dung.da_du_so_con', { trial }) };
+    case PLAN_RULES.deviceLimit:
+      return { title: t('goi.tieu_de.da_ghep_du_may'), body: t('goi.noi_dung.da_ghep_du_may') };
+    default:
+      return { title: t('goi.tieu_de.can_goi_tra_phi'), body: t('goi.noi_dung.can_goi_tra_phi', { trial }) };
   }
 }
 
 /** Dòng chung cuối màn "Cần gói" (chưa có thanh toán trong app). */
 export const PLAN_CONTACT_NOTE = t('goi.plan_contact_note');
-
-/** Máy con khi gói không còn hoạt động (hết dùng thử, hạ gói, hoặc máy vượt số khóa ghép máy; CA-18 với câu khác, D-72, D-74). */
-export const CHILD_PAUSED_TITLE = t('goi.child_paused_title');
-export const CHILD_PAUSED_BODY = t('goi.child_paused_body');

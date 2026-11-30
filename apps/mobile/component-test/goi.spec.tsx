@@ -1,13 +1,13 @@
-// D-68, D-72: gói dịch vụ trong app phụ huynh (và máy con tạm dừng): tab Gia đình hiện gói và khóa nút ghép máy; màn ghép máy giải thích khi chưa PREMIUM;
-// máy chủ báo PLAN_REQUIRED thì hiện màn "Cần gói" thay vì lỗi đỏ.
+// D-77, D-78: FamilySpace trong app phụ huynh: tab Gia đình hiện gói, sức chứa và license của từng con; nút dùng thử 10 ngày; màn license (cấp, chuyển, thu hồi, cooldown);
+// màn "Cần gói"; ghép máy không còn phụ thuộc gói, chỉ giải thích khi máy chủ báo DEVICE_LIMIT.
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 
 import GhepMay from '../src/app/(parent)/ghep-may';
 import GiaDinh from '../src/app/(parent)/(tabs)/gia-dinh';
 import CanGoi from '../src/app/(parent)/can-goi';
-import TamDung from '../src/app/(child)/tam-dung';
+import License from '../src/app/(parent)/license';
 import { MOCK_PAIR_CODE, createMockApi } from '../src/data/mock';
-import type { PlanTier } from '../src/data/types';
+import type { Home, PlanTier } from '../src/data/types';
 import { parentWithChild } from './helpers';
 
 const mockUseApp = jest.fn();
@@ -23,8 +23,8 @@ jest.mock('expo-router', () => ({
 
 async function setup(plan: PlanTier, withPlanInContext: boolean) {
   const { api, home } = await parentWithChild({ plan });
-  const myPlan = withPlanInContext ? await api.myPlan() : null;
-  mockUseApp.mockReturnValue({ api, home, refreshHome: async () => undefined, plan: myPlan, refreshPlan: async () => undefined });
+  const space = withPlanInContext ? await api.mySpace() : null;
+  mockUseApp.mockReturnValue({ api, home, refreshHome: async () => undefined, plan: space, refreshPlan: async () => undefined });
   return { api, home };
 }
 
@@ -34,39 +34,28 @@ beforeEach(() => {
   mockParams = {};
 });
 
-describe('Tab Gia đình theo gói (D-68, D-74)', () => {
-  it('TRIAL còn khóa: hiện gói, số lượt và "Khóa ghép máy: đã dùng 0/1"; nút ghép máy mở bình thường (dùng thử ghép được 1 máy)', async () => {
+describe('Tab Gia đình theo gói (D-77)', () => {
+  it('TRIAL: hiện gói, sức chứa, license của con (chưa có) và lối vào quản lý license; nút ghép máy mở bình thường', async () => {
     const { home } = await setup('TRIAL', true);
     await render(<GiaDinh />);
     expect(screen.getByText('Gói: Dùng thử')).toBeTruthy();
-    expect(screen.getByText('Mỗi con tạo được 1 kế hoạch và chỉnh sửa 3 lần.')).toBeTruthy();
-    expect(screen.getByText('Chưa tạo kế hoạch (tạo được 1 kế hoạch).')).toBeTruthy();   // mức dùng của TỪNG CON (D-72)
-    expect(screen.getByText('Khóa ghép máy: đã dùng 0/1')).toBeTruthy();
+    expect(screen.getByText('Con: 1/3. Người lớn theo dõi: 0/2.')).toBeTruthy();
+    expect(screen.getByText('Chưa có license (quyền miễn phí).')).toBeTruthy();
+    await fireEvent.press(screen.getByText('Quản lý license'));
+    expect(mockPush).toHaveBeenCalledWith('/(parent)/license');
     await fireEvent.press(screen.getByText('Ghép máy của con'));
     expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/ghep-may', params: { childId: home!.children[0].id } });
   });
 
-  it('hết khóa (đã ghép 1 máy với gói dùng thử): hiện "đã dùng 1/1"; con đã ghép khác bị khóa, bấm vào đi tới lời giải thích hết khóa', async () => {
-    const { api, home } = await setup('TRIAL', false);
-    await api.pairConfirm(home!.children[0].id, MOCK_PAIR_CODE, '482915');
-    await api.childCreate({ householdId: home!.householdId, callName: 'Na', grade: 5, hasDevice: true });
-    const home2 = await api.getHome();
-    mockUseApp.mockReturnValue({ api, home: home2, refreshHome: async () => undefined, plan: await api.myPlan(), refreshPlan: async () => undefined });
-    await render(<GiaDinh />);
-    expect(screen.getByText('Khóa ghép máy: đã dùng 1/1')).toBeTruthy();
-    await fireEvent.press(screen.getByText('Ghép máy của con (hết khóa)'));
-    expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/can-goi', params: { rule: 'D-74.keys' } });
-  });
-
-  it('FREE: nói rõ chưa tạo được kế hoạch, 0 khóa và ghép máy cần gói', async () => {
+  it('FREE: nói rõ lập được bảng lịch cơ bản; ghép máy không bị khóa theo gói; có nút Dùng thử 10 ngày dẫn tới màn "Cần gói"', async () => {
     await setup('FREE', true);
     await render(<GiaDinh />);
     expect(screen.getByText('Gói: Miễn phí')).toBeTruthy();
-    expect(screen.getByText('Nhập thông tin con và hỏi Pal được; chưa xem trước và tạo lịch được.')).toBeTruthy();
-    expect(screen.getByText('Khóa ghép máy: đã dùng 0/0')).toBeTruthy();
-    expect(screen.getByText('Ghép máy của con (cần gói)')).toBeTruthy();
-    await fireEvent.press(screen.getByText('Dùng thử 7 ngày'));      // lối vào dùng thử (D-72)
-    expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/can-goi', params: { rule: 'D-68.free' } });
+    expect(screen.getByText('Bạn lập, chỉnh tay và đồng bộ một bảng lịch cơ bản cho con.')).toBeTruthy();
+    expect(screen.getByText('Ghép máy của con')).toBeTruthy();
+    expect(screen.queryByText(/cần gói/)).toBeNull();
+    await fireEvent.press(screen.getByText('Dùng thử 10 ngày'));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/can-goi', params: { rule: 'FS-CAP.child' } });
   });
 
   it('không có nút Dùng thử khi gói không phải FREE hoặc hộ đã dùng thử', async () => {
@@ -74,21 +63,13 @@ describe('Tab Gia đình theo gói (D-68, D-74)', () => {
     const view = await render(<GiaDinh />);
     expect(screen.queryByText(/^Dùng thử \d+ ngày$/)).toBeNull();
     view.unmount();
-    await setup('PREMIUM', true);
+    await setup('SUBSCRIBED', true);
     await render(<GiaDinh />);
+    expect(screen.getByText('Gói: Trả phí')).toBeTruthy();
     expect(screen.queryByText(/^Dùng thử \d+ ngày$/)).toBeNull();
   });
 
-  it('PREMIUM: nút ghép máy bình thường, đi tới màn ghép máy', async () => {
-    const { home } = await setup('PREMIUM', true);
-    await render(<GiaDinh />);
-    expect(screen.getByText('Gói: Premium')).toBeTruthy();
-    expect(screen.getByText('Khóa ghép máy: đã dùng 0/1')).toBeTruthy();
-    await fireEvent.press(screen.getByText('Ghép máy của con'));
-    expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/ghep-may', params: { childId: home!.children[0].id } });
-  });
-
-  it('chưa nạp được gói (null): không đoán, không khóa nút, không hiện thẻ gói', async () => {
+  it('chưa nạp được gói (null): không đoán, không hiện thẻ gói, vẫn ghép máy được', async () => {
     await setup('TRIAL', false);
     await render(<GiaDinh />);
     expect(screen.queryByText(/^Gói:/)).toBeNull();
@@ -96,67 +77,85 @@ describe('Tab Gia đình theo gói (D-68, D-74)', () => {
   });
 });
 
-describe('Màn ghép máy và màn "Cần gói" (D-68, D-74)', () => {
-  it('app đã biết gói FREE: màn ghép máy hiện lời giải thích, không có ô nhập mã', async () => {
-    await setup('FREE', true);
-    await render(<GhepMay />);
-    expect(screen.getByText('Ghép máy cần gói dùng thử hoặc Premium')).toBeTruthy();
-    expect(screen.queryByLabelText(/Mã trên máy con/)).toBeNull();
-    await fireEvent.press(screen.getByText('Quay lại'));
-    expect(mockBack).toHaveBeenCalled();
+describe('Màn license (D-77, LIC-02, LIC-03)', () => {
+  async function twoKids() {
+    const { api, home } = await parentWithChild({ plan: 'SUBSCRIBED' });
+    await api.childCreate({ householdId: home!.householdId, callName: 'Na', grade: 5, hasDevice: false });
+    return api;
+  }
+  async function show(api: Awaited<ReturnType<typeof twoKids>>) {
+    const live = { current: await api.mySpace() };
+    const refreshPlan = jest.fn(async () => { live.current = await api.mySpace(); });
+    mockUseApp.mockImplementation(() => ({ api, home: homeOf, plan: live.current, refreshPlan }));
+    return { live, refreshPlan };
+  }
+  let homeOf: Home = null;
+
+  it('cấp license từ kho cho con, rồi chuyển sang con kia bị cooldown: nút chuyển khóa và ghi ngày được chuyển lại', async () => {
+    const api = await twoKids();
+    homeOf = await api.getHome();
+    const { refreshPlan } = await show(api);
+    const view = await render(<License />);
+    expect(screen.getByText('License chưa cấp cho con: 3')).toBeTruthy();
+    await fireEvent.press(screen.getAllByText('Cấp license cho Bin')[0]);
+    await waitFor(() => expect(refreshPlan).toHaveBeenCalled());
+    view.unmount();
+    await show(api);
+    await render(<License />);
+    expect(await screen.findByText(/^Có license trả phí, hết hạn/)).toBeTruthy();
+    expect(screen.getByText(/^Chuyển lại được sau \d\d\/\d\d\/\d{4}\.$/)).toBeTruthy();
+    const move = screen.getByText('Chuyển license sang Na');
+    expect(move.props.accessibilityState?.disabled ?? move.parent?.props.accessibilityState?.disabled).toBeTruthy();
+    expect(screen.getByText('License chưa cấp cho con: 2')).toBeTruthy();
   });
 
-  it('app đã biết gói TRIAL còn khóa: màn ghép máy mở ô nhập mã (dùng thử ghép được 1 máy)', async () => {
-    await setup('TRIAL', true);
-    await render(<GhepMay />);
-    expect(screen.getByLabelText(/Mã trên máy con/)).toBeTruthy();
-    expect(screen.queryByText('Ghép máy cần gói dùng thử hoặc Premium')).toBeNull();
-  });
-
-  it('app đã biết hết khóa: màn ghép máy giải thích hết khóa và cách xử lý, không có ô nhập mã', async () => {
-    const { api, home } = await setup('TRIAL', false);
-    await api.pairConfirm(home!.children[0].id, MOCK_PAIR_CODE, '482915');
-    await api.childCreate({ householdId: home!.householdId, callName: 'Na', grade: 5, hasDevice: true });
-    mockUseApp.mockReturnValue({ api, home: await api.getHome(), refreshHome: async () => undefined, plan: await api.myPlan(), refreshPlan: async () => undefined });
-    mockParams = { childId: (await api.getHome())!.children[1].id };
-    await render(<GhepMay />);
-    expect(screen.getByText('Đã dùng hết khóa ghép máy')).toBeTruthy();
-    expect(screen.getByText(/hủy liên kết một máy đang ghép/)).toBeTruthy();
-    expect(screen.queryByLabelText(/Mã trên máy con/)).toBeNull();
-  });
-
-  it('app chưa biết gói: nhập mã, máy chủ báo hết khóa (DEVICE_KEY_LIMIT) thì chuyển sang màn giải thích (không hiện lỗi đỏ, không đòi PIN)', async () => {
-    const { api, home } = await setup('TRIAL', false);
-    await api.pairConfirm(home!.children[0].id, MOCK_PAIR_CODE, '482915');
-    await api.childCreate({ householdId: home!.householdId, callName: 'Na', grade: 5, hasDevice: true });
-    const h2 = await api.getHome();
-    mockUseApp.mockReturnValue({ api, home: h2, refreshHome: async () => undefined, plan: null, refreshPlan: async () => undefined });
-    mockParams = { childId: h2!.children[1].id };
-    await render(<GhepMay />);
-    await fireEvent.changeText(screen.getByLabelText(/Mã trên máy con/), '123456');
-    await fireEvent.press(screen.getByText('Ghép máy'));
-    await waitFor(() => expect(screen.getByText('Đã dùng hết khóa ghép máy')).toBeTruthy());
-    expect(screen.queryByText(/Đặt PIN/)).toBeNull();
+  it('trả license về kho: con về quyền miễn phí; lỗi từ máy chủ hiện bằng lời tiếng Việt, không popup', async () => {
+    const api = await twoKids();
+    homeOf = await api.getHome();
+    const sp = await api.mySpace();
+    const lic = sp.licenses.find((l) => l.kind === 'CHILD')!;
+    await api.licenseAssign(lic.id, sp.children[0].childId);
+    const { refreshPlan } = await show(api);
+    await render(<License />);
+    await fireEvent.press(screen.getByText('Trả license về kho'));
+    await waitFor(() => expect(refreshPlan).toHaveBeenCalled());
+    expect((await api.mySpace()).children[0].tier).toBe('FREE');
     expect(screen.queryByRole('alert')).toBeNull();
   });
 
-  it('app chưa biết gói FREE: nhập mã, máy chủ báo PLAN_REQUIRED thì chuyển sang màn "Cần gói" (không hiện lỗi đỏ, không đòi PIN)', async () => {
-    await setup('FREE', false);
+  it('chưa nạp được gói: báo thử lại sau, không có nút nào', async () => {
+    mockUseApp.mockReturnValue({ api: {}, home: null, plan: null, refreshPlan: async () => undefined });
+    await render(<License />);
+    expect(screen.getByText(/Chưa đọc được thông tin gói/)).toBeTruthy();
+    expect(screen.queryByRole('button')).toBeNull();
+  });
+});
+
+describe('Màn ghép máy và màn "Cần gói"', () => {
+  it('gói FREE vẫn thấy ô nhập mã ghép máy (D-77: ghép máy không phụ thuộc gói)', async () => {
+    await setup('FREE', true);
+    await render(<GhepMay />);
+    expect(screen.getByLabelText(/Mã trên máy con/)).toBeTruthy();
+  });
+
+  it('máy chủ báo DEVICE_LIMIT (con đã đủ máy) thì chuyển sang màn giải thích (không lỗi đỏ, không đòi PIN, không mời dùng thử)', async () => {
+    const { api, home } = await setup('SUBSCRIBED', false);
+    jest.spyOn(api, 'pairConfirm').mockRejectedValue(Object.assign(new Error('DEVICE_LIMIT'), { message: 'DEVICE_LIMIT', details: 'DEV-01', hint: 'Con này đã ghép đủ 2 máy.' }));
+    mockParams = { childId: home!.children[0].id };
     await render(<GhepMay />);
     await fireEvent.changeText(screen.getByLabelText(/Mã trên máy con/), '123456');
     await fireEvent.press(screen.getByText('Ghép máy'));
-    await waitFor(() => expect(screen.getByText('Ghép máy cần gói dùng thử hoặc Premium')).toBeTruthy());
+    await waitFor(() => expect(screen.getByText('Con đã ghép đủ máy')).toBeTruthy());
+    expect(screen.getByText(/tối đa 2 máy/)).toBeTruthy();
     expect(screen.queryByText(/Đặt PIN/)).toBeNull();
     expect(screen.queryByRole('alert')).toBeNull();
   });
 
   it.each([
-    ['D-68.trial_edit', 'Đã dùng hết lượt chỉnh sửa'],
-    ['D-74.keys', 'Đã dùng hết khóa ghép máy'],
-    ['D-68.premium', 'Ghép máy cần gói dùng thử hoặc Premium'],
-    ['D-68.free', 'Cần gói dùng thử hoặc Premium'],
-    ['ma-la', 'Cần gói dùng thử hoặc Premium'],
-    [undefined, 'Cần gói dùng thử hoặc Premium'],
+    ['FS-CAP.child', 'Gia đình đã đủ số con của gói'],
+    ['DEV-01', 'Con đã ghép đủ máy'],
+    ['ma-la', 'Cần gói trả phí'],
+    [undefined, 'Cần gói trả phí'],
   ])('màn can-goi với quy tắc %s: tiêu đề "%s", có lời về thanh toán', async (rule, title) => {
     mockParams = rule ? { rule } : {};
     mockUseApp.mockReturnValue({ api: {}, plan: null, refreshPlan: async () => undefined });
@@ -166,20 +165,21 @@ describe('Màn ghép máy và màn "Cần gói" (D-68, D-74)', () => {
   });
 });
 
-describe('Dùng thử trên màn "Cần gói" (D-72)', () => {
-  it('FREE chưa dùng thử: có nút "Dùng thử 7 ngày"; bấm thì gọi trialStart, nạp lại gói rồi quay lại; không hiện lỗi', async () => {
+describe('Dùng thử trên màn "Cần gói" (D-78)', () => {
+  it('FREE chưa dùng thử: có nút "Dùng thử 10 ngày"; bấm thì gọi trialStart, nạp lại gói rồi quay lại; không hiện lỗi', async () => {
     const { api } = await setup('FREE', true);
     const spy = jest.spyOn(api, 'trialStart');
     const refreshPlan = jest.fn(async () => undefined);
-    mockUseApp.mockReturnValue({ api, plan: await api.myPlan(), refreshPlan });
+    mockParams = { rule: 'FS-CAP.child' };
+    mockUseApp.mockReturnValue({ api, plan: await api.mySpace(), refreshPlan });
     await render(<CanGoi />);
-    expect(screen.getByText(/nhập thông tin con và hỏi Pal, nhưng chưa xem trước và tạo lịch/)).toBeTruthy();
-    await fireEvent.press(screen.getByText('Dùng thử 7 ngày'));
+    expect(screen.getByText(/được thêm tối đa 3 con và cấp license cho 1 con/)).toBeTruthy();
+    await fireEvent.press(screen.getByText('Dùng thử 10 ngày'));
     await waitFor(() => expect(mockBack).toHaveBeenCalled());
     expect(spy).toHaveBeenCalledTimes(1);
     expect(refreshPlan).toHaveBeenCalledTimes(1);
     expect(screen.queryByRole('alert')).toBeNull();
-    expect((await api.myPlan()).tier).toBe('TRIAL');
+    expect((await api.mySpace()).tier).toBe('TRIAL');
   });
 
   it('máy hoặc email đã dùng thử (TRIAL_USED): hiện lời tiếng Việt của máy chủ, không quay lại, không đổi gói', async () => {
@@ -187,33 +187,21 @@ describe('Dùng thử trên màn "Cần gói" (D-72)', () => {
     await api.auth.sendEmailOtp('test.gia@example.com');
     await api.auth.verifyEmailOtp('test.gia@example.com', '123456');
     await api.familyCreate('chị Lan');
-    mockUseApp.mockReturnValue({ api, plan: await api.myPlan(), refreshPlan: async () => undefined });
+    mockUseApp.mockReturnValue({ api, plan: await api.mySpace(), refreshPlan: async () => undefined });
     await render(<CanGoi />);
-    await fireEvent.press(screen.getByText('Dùng thử 7 ngày'));
+    await fireEvent.press(screen.getByText('Dùng thử 10 ngày'));
     await waitFor(() => expect(screen.getByText('Máy này hoặc email này đã dùng thử rồi.')).toBeTruthy());
     expect(mockBack).not.toHaveBeenCalled();
-    expect((await api.myPlan()).tier).toBe('FREE');
+    expect((await api.mySpace()).tier).toBe('FREE');
   });
 
-  it('FREE chưa dùng thử bị chặn ghép máy: lời giải thích có mời dùng thử và nói ghép được 1 máy (D-74)', async () => {
+  it('không mời dùng thử khi: lý do là hết số máy, gói không phải FREE, hộ đã dùng thử, hoặc chưa biết gói', async () => {
     const free = createMockApi({ latencyMs: 0, termsAccepted: true, plan: 'FREE' });
     await free.auth.sendEmailOtp('a@b.vn');
     await free.auth.verifyEmailOtp('a@b.vn', '123456');
-    mockParams = { rule: 'D-68.premium' };
-    mockUseApp.mockReturnValue({ api: free, plan: await free.myPlan(), refreshPlan: async () => undefined });
-    await render(<CanGoi />);
-    expect(screen.getByText(/dùng thử 7 ngày, ghép được 1 máy/)).toBeTruthy();
-    expect(screen.getByText('Dùng thử 7 ngày')).toBeTruthy();
-  });
-
-  it('không mời dùng thử khi: lý do là hết khóa hay hết lượt sửa, gói không phải FREE, hộ đã dùng thử, hoặc chưa biết gói', async () => {
-    const free = createMockApi({ latencyMs: 0, termsAccepted: true, plan: 'FREE' });
-    await free.auth.sendEmailOtp('a@b.vn');
-    await free.auth.verifyEmailOtp('a@b.vn', '123456');
-    const freePlan = await free.myPlan();
+    const freePlan = await free.mySpace();
     const cases: Array<[Record<string, string>, unknown]> = [
-      [{ rule: 'D-74.keys' }, freePlan],
-      [{ rule: 'D-68.trial_edit' }, freePlan],
+      [{ rule: 'DEV-01' }, freePlan],
       [{}, { ...freePlan, tier: 'TRIAL', trialAvailable: false }],
       [{}, { ...freePlan, trialAvailable: false }],
       [{}, null],
@@ -225,15 +213,5 @@ describe('Dùng thử trên màn "Cần gói" (D-72)', () => {
       expect(screen.queryByText(/^Dùng thử \d+ ngày$/)).toBeNull();
       view.unmount();
     }
-  });
-});
-
-describe('Máy con tạm dừng khi gói không còn hoạt động (D-72, D-74, CA-18)', () => {
-  it('màn tạm dừng nói chờ bố mẹ cập nhật, không có lịch hay nút làm việc khác', async () => {
-    mockUseApp.mockReturnValue({ childPlanActive: false, dismissPause: jest.fn() });
-    await render(<TamDung />);
-    expect(await screen.findByText('Tạm dừng')).toBeTruthy();
-    expect(screen.getByText(/Tạm dừng, chờ bố mẹ cập nhật/)).toBeTruthy();
-    expect(screen.queryByRole('button')).toBeNull();
   });
 });

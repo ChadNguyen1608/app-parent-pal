@@ -2,7 +2,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 
 import { PlanRequiredView } from '@/ui/PlanRequired';
 
-// Màn "Cần gói dùng thử / Premium" (D-68). rule: mã quy tắc máy chủ báo (D-68.free, D-68.trial_plan, D-68.trial_edit, D-68.premium).
+// Màn "Cần gói" (D-77). rule: mã quy tắc máy chủ báo (FS-CAP.child, DEV-01).
 export default function CanGoi() {
   const router = useRouter();
   const { rule } = useLocalSearchParams<{ rule?: string }>();

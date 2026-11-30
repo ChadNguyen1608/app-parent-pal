@@ -5,9 +5,11 @@
 //  - Mã OTP đúng luôn là 123456. Link thư giả lập: <scheme>://auth-callback?code=mock-link.
 //  - Parent App: mã ghép đúng luôn là 123456. Lần ghép đầu phải kèm PIN (như pair_confirm thật); mã sai thì ném NOT_FOUND
 //    (thật: ok=false) và 5 lần sai liên tiếp thì RATE_LIMITED.
-//  - Gói dịch vụ (D-68, D-72, D-74): mặc định TRIAL (mỗi con 1 kế hoạch, sửa 3 lần, 1 khóa ghép máy). Chọn bằng MockOptions.plan, hoặc ?plan=FREE|TRIAL|PREMIUM
-//    trên URL bản web. Ghép máy theo khóa: FREE 0, TRIAL 1, PREMIUM MockOptions.deviceKeys (mặc định 1); hết khóa thì pairConfirm trả DEVICE_KEY_LIMIT, FREE trả PLAN_REQUIRED như máy chủ thật.
-//    trialStart: FREE chưa dùng thử -> TRIAL; MockOptions.trialClaimed (?trial=used) giả lập máy/email đã dùng thử -> TRIAL_USED. Gói FREE chưa dùng thử có trialAvailable.
+//  - FamilySpace (D-77 đến D-81): mặc định gói TRIAL (Owner License dùng thử + một Child License trong Pool, 10 ngày). Chọn bằng MockOptions.plan, hoặc
+//    ?plan=FREE|TRIAL|SUBSCRIBED trên URL bản web. Sức chứa: FREE 1 con, còn lại 3 con (thêm con vượt thì PLAN_REQUIRED, rule FS-CAP.child).
+//    SUBSCRIBED có Owner License cấp tay và 3 Child License trong Pool; Owner tự cấp/chuyển bằng licenseAssign (cooldown 7 ngày, RATE_LIMITED LIC-03).
+//    trialStart: FREE chưa từng có license -> TRIAL (2 license, 10 ngày); MockOptions.trialClaimed (?trial=used) giả lập máy/email đã dùng thử -> TRIAL_USED.
+//    Ghép máy không còn phụ thuộc gói (D-77). Máy con: quyền theo Child License của con đã ghép (myFamilyState).
 //  - Child App: pair_pending trả pending=false `acceptAfter` lần đầu, rồi pending=true ("Kết nối với chị Lan?", giả vờ bố mẹ
 //    vừa nhập mã); pair_accept chỉ đúng khi đang pending. PIN hủy kết nối: PIN đã đặt, mặc định MOCK_DEFAULT_PIN (482915; 123456 bị máy chủ từ chối vì dễ đoán).
 //  - Đồng ý (D-64, T2.1..T2.3): một mục lõi MD-LICH và hai mục riêng MD-SUCKHOE, MD-CONBAO. Phản chiếu consent_record, consent_withdraw_all
@@ -18,6 +20,7 @@
 //    riêng nên với `demoAlert` thì khi bố mẹ bật MD-CONBAO, mock tạo sẵn một báo mẫu để thử màn của bố mẹ.
 import { effectiveCodes, PURPOSE_CONBAO, PURPOSE_LICH, PURPOSE_SUCKHOE } from './consent.ts';
 import { apiErrorFromFailure, toApiError } from './errors.ts';
+import { formatDateVn } from './plan.ts';
 import type {
   Api,
   AlertKind,
@@ -42,11 +45,11 @@ import type {
   PalQuota,
   PalReply,
   PalState,
-  PlanInfo,
   PlanTier,
   Purpose,
   PurposeStatus,
   SessionInfo,
+  SpaceInfo,
 } from './types.ts';
 import { checkPin } from './validate.ts';
 
@@ -59,8 +62,8 @@ export const MOCK_MAX_PIN_TRIES = 5;
 export const MOCK_MAX_CODE_FAILS = 5;
 export const MOCK_LOCK_MINUTES = 15;
 export const MOCK_ADULT_NAME = 'chị Lan';
-/** Pal giả lập: lượt hỏi/ngày theo gói như máy chủ (FREE 5, TRIAL 20, PREMIUM 100; số CHUA_CHOT). Câu có "muốn chết" bị lớp an toàn chặn và không tính lượt. */
-export const MOCK_PAL_LIMITS: Record<PlanTier, number> = { FREE: 5, TRIAL: 20, PREMIUM: 100 };
+/** Pal giả lập: lượt hỏi/ngày theo gói như máy chủ (D-81: FREE 10, TRIAL 20, SUBSCRIBED 30). Câu có "muốn chết" bị lớp an toàn chặn và không tính lượt. */
+export const MOCK_PAL_LIMITS: Record<PlanTier, number> = { FREE: 10, TRIAL: 20, SUBSCRIBED: 30 };
 export const MOCK_PAL_LIMIT = MOCK_PAL_LIMITS.TRIAL;
 export const MOCK_PAL_REPLIES = [
   'Mình nghe chị. Nghe như hôm nay là một ngày dài. Chị kể thêm cho mình chuyện xảy ra lúc nào nhé?',
@@ -83,22 +86,21 @@ export const MOCK_PURPOSES: Purpose[] = [
 export const MOCK_CHILD_DEFAULT_CONSENT = ['MD-LICH', 'MD-CONBAO'];
 
 export const MOCK_DEFAULT_PLAN: PlanTier = 'TRIAL';
-export const MOCK_TRIAL_PLANS_MAX = 1;
-export const MOCK_TRIAL_EDITS_MAX = 3;
-export const MOCK_TRIAL_DAYS = 7;
-export const MOCK_TRIAL_DEVICE_KEYS = 1;
+export const MOCK_TRIAL_DAYS = 10;
+/** LIC-03: số ngày cooldown giữa hai lần cấp/chuyển một license. */
+export const MOCK_LICENSE_COOLDOWN_DAYS = 7;
+export const MOCK_CAPACITY = { FREE: { child: 1, guardian: 1 }, PAID: { child: 3, guardian: 2 } } as const;
+export const MOCK_DEVICE_MAX_CHILD = 2;
 /** D-76: phiên bản Điều khoản hiện hành của bản giả lập (như private.terms_version của máy chủ). */
 export const MOCK_TERMS_VERSION = '2026-11-28-nhap';
 
 export function isPlanTier(v: unknown): v is PlanTier {
-  return v === 'FREE' || v === 'TRIAL' || v === 'PREMIUM';
+  return v === 'FREE' || v === 'TRIAL' || v === 'SUBSCRIBED';
 }
 
 export type MockOptions = {
-  /** Gói dịch vụ của hộ giả lập (mặc định TRIAL). */
+  /** Gói của hộ giả lập (mặc định TRIAL). */
   plan?: PlanTier;
-  /** Số khóa ghép máy của gói PREMIUM (mặc định 1, như máy chủ). TRIAL luôn 1, FREE 0. */
-  deviceKeys?: number;
   /** Giả lập hộ đóng băng: getHome báo DONG_BANG, mọi hàm ghi trả FROZEN cho tới khi household_reopen. */
   frozen?: boolean;
   /** D-76: người lớn đã đồng ý bản Điều khoản hiện hành từ đầu (mặc định false: phải gọi termsAccept trước familyCreate, như máy chủ). */
@@ -142,10 +144,21 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   const latency = opts.latencyMs ?? 250;
   const acceptAfter = opts.acceptAfter ?? 1;
   let plan: PlanTier = opts.plan ?? MOCK_DEFAULT_PLAN;
-  let trialUsed = plan !== 'FREE'; // đã từng TRIAL hoặc PREMIUM
+  let trialUsed = plan !== 'FREE'; // đã từng có Owner License
   let trialEndsAt: string | null = null; // chỉ có khi dùng thử bắt đầu bằng trialStart
-  /** D-74: khóa ghép máy theo gói. */
-  const keys = (): number => (plan === 'TRIAL' ? MOCK_TRIAL_DEVICE_KEYS : plan === 'PREMIUM' ? (opts.deviceKeys ?? 1) : 0);
+  type MockLicense = { id: string; kind: 'OWNER' | 'CHILD'; source: 'TRIAL' | 'PAID' | 'MANUAL'; childId: string | null; expiresAt: number; lastMovedAt: number | null };
+  const licenses: MockLicense[] = [];
+  const addLicense = (kind: 'OWNER' | 'CHILD', source: MockLicense['source'], days: number, childId: string | null = null) => {
+    licenses.push({ id: `lic-${licenses.length + 1}`, kind, source, childId, expiresAt: now() + days * 86_400_000, lastMovedAt: childId ? now() : null });
+  };
+  if (plan === 'TRIAL') {
+    addLicense('OWNER', 'TRIAL', MOCK_TRIAL_DAYS);
+    addLicense('CHILD', 'TRIAL', MOCK_TRIAL_DAYS);
+    trialEndsAt = new Date(now() + MOCK_TRIAL_DAYS * 86_400_000).toISOString();
+  } else if (plan === 'SUBSCRIBED') {
+    addLicense('OWNER', 'MANUAL', 365);
+    for (let i = 0; i < 3; i++) addLicense('CHILD', 'MANUAL', 365);
+  }
 
   let termsVersion = MOCK_TERMS_VERSION;
   let termsOk = opts.termsAccepted === true;
@@ -197,8 +210,27 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
     if (hhState === 'DONG_BANG') fail('FROZEN', 'BR-FAM-FROZEN', 'Gia đình đang tạm dừng app.');
   };
   const visible = () => children.filter((c) => !hidden.has(c.id));
-  /** Khóa đã dùng: máy đang ghép + yêu cầu đang chờ máy con xác nhận (trừ con đang ghép lại: yêu cầu chờ cũ của chính con đó bị thay). */
-  const keysUsed = (exceptChild?: string): number => visible().filter((c) => c.id !== exceptChild && (c.pairState === 'PENDING' || c.pairState === 'PAIRED')).length;
+  const activeLic = (l: MockLicense) => l.expiresAt > now();
+  const ownerLics = () => licenses.filter((l) => l.kind === 'OWNER' && activeLic(l));
+  /** Gói hiệu lực (D-77): Owner License trả phí/cấp tay còn hạn = SUBSCRIBED; chỉ dùng thử còn hạn = TRIAL; còn lại FREE. */
+  const tierNow = (): PlanTier => (ownerLics().some((l) => l.source !== 'TRIAL') ? 'SUBSCRIBED' : ownerLics().length > 0 ? 'TRIAL' : 'FREE');
+  const licOf = (childId: string): MockLicense | undefined => licenses.find((l) => l.kind === 'CHILD' && l.childId === childId);
+  const childTierOf = (childId: string): 'FREE' | 'SUBSCRIBED' => {
+    const l = licOf(childId);
+    return l && activeLic(l) && !hidden.has(childId) ? 'SUBSCRIBED' : 'FREE';
+  };
+  const cooldownUntil = (l: MockLicense): number | null => {
+    if (l.kind !== 'CHILD' || l.lastMovedAt === null) return null;
+    const t = l.lastMovedAt + MOCK_LICENSE_COOLDOWN_DAYS * 86_400_000;
+    return t > now() ? t : null;
+  };
+  const iso = (t: number | null) => (t === null ? null : new Date(t).toISOString());
+  /** Remove Child: ẩn con và trả license về Pool, giữ mốc cooldown (V1.0 LIC-03). */
+  const hideChild = (childId: string) => {
+    hidden.add(childId);
+    const l = licOf(childId);
+    if (l) l.childId = null;
+  };
   const visibleChild = (childId: string): Child => {
     const c = visible().find((x) => x.id === childId);
     if (!c) fail('NOT_FOUND', 'CHILD', 'Không tìm thấy hồ sơ con.');
@@ -228,10 +260,10 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   const palStatus = (): PalQuota => {
     if (!household) return { state: 'NO_HOUSEHOLD', tier: null, limit: null, used: null, remaining: null };
     const forced = opts.palState ?? 'OK';
-    const limit = MOCK_PAL_LIMITS[plan];
+    const limit = MOCK_PAL_LIMITS[tierNow()];
     const remaining = Math.max(0, limit - palUsed);
     const state: PalState = forced !== 'OK' ? forced : remaining === 0 ? 'QUOTA' : 'OK';
-    return { state, tier: plan, limit, used: palUsed, remaining };
+    return { state, tier: tierNow(), limit, used: palUsed, remaining };
   };
 
   const api: MockApi = {
@@ -355,6 +387,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       if (grade !== null && (grade < 1 || grade > 9)) fail('VALIDATION', 'BR-001', 'Lớp từ 1 đến 9.');
       if (age !== null && (age < 0 || age > 18)) fail('VALIDATION', 'BR-001', 'Tuổi từ 0 đến 18.');
       if (grade === null && age === null) fail('VALIDATION', 'BR-001', 'Cần lớp hoặc tuổi của con.');
+      const capMax = tierNow() === 'FREE' ? MOCK_CAPACITY.FREE.child : MOCK_CAPACITY.PAID.child;
+      if (visible().length >= capMax) fail('PLAN_REQUIRED', 'FS-CAP.child', `Gói hiện tại của gia đình có tối đa ${capMax} con.`);
       const childId = id('child');
       children.push({ id: childId, callName: name, grade, ageYears: age, hasDevice: input.hasDevice, pairState: 'NONE', coreConsent: opts.defaultConsent !== false, healthConsent: opts.defaultConsent !== false, alertConsent: opts.defaultConsent !== false });
       if (input.idempotencyKey) seenKeys.set(input.idempotencyKey, childId);
@@ -365,47 +399,88 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       return { childId };
     },
 
-    async myPlan(): Promise<PlanInfo> {
+    async mySpace(): Promise<SpaceInfo> {
       needLogin();
       await pause();
-      const left = plan === 'PREMIUM' ? null : plan === 'TRIAL' ? MOCK_TRIAL_EDITS_MAX : 0;
+      const tier = tierNow();
+      const paid = tier !== 'FREE';
+      const cap = paid ? MOCK_CAPACITY.PAID : MOCK_CAPACITY.FREE;
+      const live = licenses.filter((l) => activeLic(l));
       return {
-        tier: plan,
-        expired: false,
-        plansMax: plan === 'PREMIUM' ? null : plan === 'TRIAL' ? MOCK_TRIAL_PLANS_MAX : 0,
-        editsMax: plan === 'PREMIUM' ? null : plan === 'TRIAL' ? MOCK_TRIAL_EDITS_MAX : 0,
-        children: children.map((c) => ({ childId: c.id, plansUsed: 0, editsUsed: 0, editsLeft: left })),
+        tier,
+        expired: tier === 'FREE' && licenses.length > 0,
+        ownerExpiresAt: iso(ownerLics().reduce<number | null>((m, l) => (m === null || l.expiresAt > m ? l.expiresAt : m), null)),
+        capacity: { childMax: cap.child, guardianMax: cap.guardian, childUsed: visible().length, guardianUsed: 0 },
+        deviceMaxChild: MOCK_DEVICE_MAX_CHILD,
+        cooldownDays: MOCK_LICENSE_COOLDOWN_DAYS,
+        licenses: live.map((l) => ({ id: l.id, kind: l.kind, source: l.source, childId: l.childId, startsAt: null, expiresAt: new Date(l.expiresAt).toISOString(), cooldownUntil: iso(cooldownUntil(l)) })),
+        children: visible().map((c) => {
+          const l = licOf(c.id);
+          return { childId: c.id, tier: childTierOf(c.id), licenseId: l?.id ?? null, licenseSource: l?.source ?? null, licenseActive: l ? activeLic(l) : false, licenseExpiresAt: l ? new Date(l.expiresAt).toISOString() : null, cooldownUntil: l ? iso(cooldownUntil(l)) : null };
+        }),
         palQuestionsLeft: palStatus().remaining,
-        trialEndsAt: plan === 'TRIAL' ? trialEndsAt : null,
-        trialAvailable: plan === 'FREE' && !trialUsed,
+        trialAvailable: tier === 'FREE' && !trialUsed,
         trialDays: MOCK_TRIAL_DAYS,
-        deviceKeys: keys(),
-        deviceKeysUsed: keysUsed(),
       };
     },
 
-    async trialStart() {
+    async trialStart(childId) {
       writable();
       await pause();
-      if (plan !== 'FREE' || trialUsed || opts.trialClaimed) fail('TRIAL_USED', 'D-72.claim', 'Máy này hoặc email này đã dùng thử rồi.');
-      plan = 'TRIAL';
+      if (licenses.length > 0 || trialUsed) fail('TRIAL_USED', 'D-78.household', 'Gia đình này đã dùng thử hoặc đã có gói.');
+      if (opts.trialClaimed) fail('TRIAL_USED', 'D-78.claim', 'Máy này hoặc email này đã dùng thử rồi.');
+      const target = childId ? visibleChild(childId).id : (visible()[0]?.id ?? null);
+      addLicense('OWNER', 'TRIAL', MOCK_TRIAL_DAYS);
+      addLicense('CHILD', 'TRIAL', MOCK_TRIAL_DAYS, target);
       trialUsed = true;
+      plan = 'TRIAL';
       trialEndsAt = new Date(now() + MOCK_TRIAL_DAYS * 86_400_000).toISOString();
-      return { trialEndsAt };
+      return { trialEndsAt, childId: target };
+    },
+
+    async licenseAssign(licenseId, childId) {
+      writable();
+      primaryOnly('Chỉ người quản lý chính cấp được license.');
+      await pause();
+      visibleChild(childId);
+      const l = licenses.find((x) => x.id === licenseId && x.kind === 'CHILD');
+      if (!l) fail('NOT_FOUND', 'LIC', 'Không tìm thấy license.');
+      if (!activeLic(l)) fail('VALIDATION', 'LIC-EXP', 'License này đã hết hạn hoặc chưa có hiệu lực.');
+      if (l.childId === childId) return { action: null, replay: true, cooldownUntil: iso(cooldownUntil(l)) };
+      const other = licOf(childId);
+      if (other && other.id !== l.id) fail('VALIDATION', 'LIC-02', 'Con này đã có license. Hãy thu hồi hoặc chuyển license đó trước.');
+      const until = cooldownUntil(l);
+      if (until !== null) fail('RATE_LIMITED', 'LIC-03', `License này vừa được cấp hoặc chuyển. Chuyển lại được sau ${formatDateVn(new Date(until).toISOString())}.`);
+      const action = l.childId === null ? 'ASSIGN' : 'TRANSFER';
+      l.childId = childId;
+      l.lastMovedAt = now();
+      return { action, replay: false, cooldownUntil: iso(cooldownUntil(l)) };
+    },
+
+    async licenseRelease(licenseId) {
+      writable();
+      primaryOnly('Chỉ người quản lý chính thu hồi được license.');
+      await pause();
+      const l = licenses.find((x) => x.id === licenseId);
+      if (!l) fail('NOT_FOUND', 'LIC', 'Không tìm thấy license.');
+      if (l.kind !== 'CHILD') fail('VALIDATION', 'LIC', 'Chỉ thu hồi Child License.');
+      if (l.childId === null) return { replay: true };
+      l.childId = null; // giữ lastMovedAt: không đặt lại cooldown
+      return { replay: false };
     },
 
     async myFamilyState(): Promise<MyFamilyState> {
       needLogin();
       await pause();
-      return { frozen: hhState === 'DONG_BANG', planActive: keys() > 0 };
+      const cid = pairedChildId ?? visible()[0]?.id ?? null;
+      const sub = cid !== null && childTierOf(cid) === 'SUBSCRIBED';
+      return { frozen: hhState === 'DONG_BANG', childTier: sub ? 'SUBSCRIBED' : 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: sub, canReport: sub, canReminders: sub, canAi: sub };
     },
 
     async pairConfirm(childId, code, pinIn): Promise<PairConfirmResult> {
       writable();
       await pause();
       const child = visibleChild(childId);
-      if (plan === 'FREE') fail('PLAN_REQUIRED', 'D-68.premium', 'Cần gói dùng thử hoặc Premium để ghép máy của con.');
-      if (keysUsed(childId) >= keys()) fail('DEVICE_KEY_LIMIT', 'D-74.keys', `Gói hiện tại ghép được tối đa ${keys()} máy của con và đã dùng hết khóa ghép máy. Hãy hủy liên kết một máy hoặc nâng cấp gói để ghép thêm.`);
       if (codeFails >= MOCK_MAX_CODE_FAILS) fail('RATE_LIMITED', 'BR-FAM-031', 'Đã thử quá nhiều lần. Hãy thử lại sau ít phút.');
       if (!child.hasDevice) fail('VALIDATION', 'BR-FAM-037', 'Con chưa có máy riêng. Chưa ghép được.');
       if (pin === null && pinIn === undefined) fail('VALIDATION', 'FR-01', 'Cần đặt Parent PIN khi ghép lần đầu.');
@@ -545,7 +620,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       withdrawTokens.delete(childId);
       const m = states(childId);
       for (const [c, v] of m) if (v.state === 'DANG_BAT') m.set(c, { state: 'DA_RUT', activeSince: null });
-      hidden.add(childId);
+      hideChild(childId);
       const d: OpenDeletion = { id: id('del'), scope: 'HO_SO_CON', childId, acceptedAt: new Date(now()).toISOString(), state: 'CHO_QUYET_HAN' };
       deletions.push(d);
       return { replay: false, deletionRequestId: d.id, acceptedAt: d.acceptedAt, state: d.state, hardDeleted: false };
@@ -588,9 +663,9 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       if (hhState !== 'HOAT_DONG' && hhState !== 'DONG_BANG') fail('FROZEN', 'BR-FAM-054', 'Gia đình đang tạm dừng, chưa thay đổi được.'); // đóng băng vẫn gửi được (D-64)
       const rec: OpenDeletion = { id: id('del'), scope, childId: scope === 'HO_SO_CON' ? (childId ?? null) : null, acceptedAt: new Date(now()).toISOString(), state: 'CHO_QUYET_HAN' };
       deletions.push(rec);
-      if (scope === 'HO_SO_CON' && childId) hidden.add(childId);
+      if (scope === 'HO_SO_CON' && childId) hideChild(childId);
       if (scope === 'GIA_DINH') {
-        for (const c of children) hidden.add(c.id);
+        for (const c of children) hideChild(c.id);
         hhState = 'CHO_XOA';
       }
       if (scope === 'NGUOI_LON_ROI') household = null;
