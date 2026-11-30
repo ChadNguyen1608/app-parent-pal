@@ -1,4 +1,4 @@
--- expect: LIC-MOVE-04,LIC-TIER-02
+-- expect: LIC-MOVE-04
 -- Lỗi: Remove Child không trả license về Pool: license vẫn gắn với con đã ẩn.
 do $m$
 declare d text; n text;

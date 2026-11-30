@@ -153,6 +153,7 @@ describe('LIC-TIER: gói hiệu lực của hộ và của con', { skip }, () =>
     assert.equal(v(tierOf(HH1), NO_LIC(HH1)), 'FREE');
     assert.equal(v(tierOf(HH1), OWNER_TRIAL(HH1)), 'TRIAL');
     assert.equal(v(tierOf(HH1), OWNER_EXPIRED(HH1)), 'FREE');
+    assert.equal(v(tierOf(HH1), `${OWNER_EXPIRED(HH1)} ${OWNER_TRIAL(HH1)}`), 'FREE', 'TRIAL đã hết hạn = FREE');
     assert.equal(v(tierOf(HH1), `update app.licenses set source = 'PAID' where id = '${L_OWN1}';`), 'SUBSCRIBED');
     assert.equal(v(tierOf(HH1), `update app.licenses set starts_at = now() + interval '1 day', expires_at = now() + interval '2 days' where id = '${L_OWN1}';`), 'FREE');
     // TRIAL hết hạn nhưng còn Owner License trả phí: SUBSCRIBED
@@ -167,6 +168,8 @@ describe('LIC-TIER: gói hiệu lực của hộ và của con', { skip }, () =>
     assert.equal(v(childTier(NA), CHILD_EXPIRED(L_NA)), 'FREE');
     assert.equal(v(childTier(NA), `update app.licenses set child_id = null where id = '${L_NA}';`), 'FREE');
     assert.equal(v(childTier(NA), `update app.children set hidden_at = now(), hidden_reason = 'XOA' where id = '${NA}';`), 'FREE');
+    // lớp phòng thủ thứ hai: dù trigger không trả license về kho, con đã ẩn vẫn không được tính là Subscribed
+    assert.equal(v(childTier(NA), `alter table app.children disable trigger user; update app.children set hidden_at = now(), hidden_reason = 'XOA' where id = '${NA}'; alter table app.children enable trigger user;`), 'FREE');
     assert.equal(v(`select count(*) from app.children where id = '${NA}'`, CHILD_EXPIRED(L_NA)), '1', 'hết hạn không xóa hồ sơ con');
     assert.equal(v(childTier(NA), OWNER_EXPIRED(HH1)), 'SUBSCRIBED', 'SUB-01: Child License còn hạn vẫn hoạt động khi Owner hết hạn');
   });

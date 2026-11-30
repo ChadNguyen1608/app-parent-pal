@@ -522,6 +522,9 @@ describe('FR01-T: hủy liên kết, PIN, epoch (T1.6; FR-01; AC-FAM-13..15; c�
     // đường vòng: máy con đặt lại PIN; người lớn khác hủy; người ngoài hủy; claim giả
     FORBIDDEN(run(DEV_NA, `select app.pin_set('${PIN2}')`), 'FR-01');
     FORBIDDEN(run(NL, unlink(NL), { setup: PIN_NA }));
+    // người lớn khác chỉ định thẳng máy (p_binding) cũng không hủy được
+    FORBIDDEN(run(NL, `select app.unlink_device('${NA}', '${PIN}', null, '${BIND_NA}');`, { setup: PIN_NA }));
+    assert.equal(run(QL, stateNa).rows[0], 'HIEU_LUC:1');
     NOT_FOUND(run(HK, unlink(HK), { setup: PIN_NA }));
     FORBIDDEN(run({ ...QL, claims: { is_anonymous: true } }, unlink(QL), { setup: PIN_NA }));
     NOT_FOUND(run(DEV_NEW, unlink(DEV_NEW), { setup: PIN_NA }));
