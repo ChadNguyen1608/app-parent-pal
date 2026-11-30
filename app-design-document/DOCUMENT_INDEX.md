@@ -47,6 +47,7 @@ Nguồn nhập bước 1–2 là các bản Markdown xuất đã lưu trên máy
 ## 12–15. Kiến trúc, Tech Spec, kế hoạch dev
 
 - [12.1 Kiến trúc hệ thống nấc 1](12_System_Architecture/Architecture_12_1_System_Architecture.md) — nháp AI; 4 lựa chọn chờ chủ sản phẩm (D-46a/b/c, LQ-08).
+- [12.2 Spec kết nối Pal Agent v0.1](12_System_Architecture/Spec_Ket_Noi_Pal_Agent_v0.1.md) — nháp AI 30/11/2026: `pal-chat` giữ vai cổng, backend agent riêng lo prompt, kho kiến thức, 3 luồng tư vấn; hợp đồng HTTP (HMAC), ẩn danh, an toàn, token, mock, nghiệm thu; 15 câu hỏi Q-PA chờ chủ sản phẩm.
 - [13.1 Tech Spec nấc 1](13_Tech_Spec/Tech_Spec_13_1_MVP_Step1.md) — mô hình dữ liệu, RLS, API, test.
 - [15.1 Kế hoạch dev nấc 1](15_Dev_Planning/Dev_Plan_15_1_MVP_Step1.md) — đợt 0–6, cổng G-1..G-11, việc của chủ sản phẩm OW-01..10.
 
