@@ -8,18 +8,19 @@ import type { HealthKind, HealthNote, MemberRole } from '@/data/types';
 import { useApp } from '@/state/app';
 import { Btn, Choice, Field, H1, Note, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // PA-06 (phần sức khỏe) Sức khỏe của con, trong hồ sơ con (D-66). Nấc 1 chỉ LƯU và HIỂN THỊ, chưa dùng để lập lịch hay cho Pal.
 // D-73: không còn bước hỏi đồng ý ở đây (MD-SUCKHOE ghi mặc định khi tạo con). Nếu phụ huynh đã tắt ở Cài đặt dữ liệu thì màn chỉ chỉ đường tới đó. Mỗi ghi chú hiện nguồn: ai khai, vai trò, ngày, ghi chú nguồn.
 // Tắt (ẩn khỏi mọi nơi dùng) và xóa luôn làm được. Máy con không bao giờ thấy màn này. Wireframe chưa vẽ: câu chữ "tạm".
-const KIND_LABEL: Record<HealthKind, string> = { DI_UNG: 'Dị ứng', THUOC: 'Thuốc', KHAC: 'Khác' };
+const KIND_LABEL: Record<HealthKind, string> = { DI_UNG: t('pa06.di_ung'), THUOC: t('pa06.thuoc'), KHAC: t('pa06.khac') };
 const KINDS: HealthKind[] = ['DI_UNG', 'THUOC', 'KHAC'];
-const ROLE_LABEL: Record<MemberRole, string> = { PRIMARY: 'người quản lý chính', SUPPORTER: 'người lớn hỗ trợ', OBSERVER: 'người lớn theo dõi' };
+const ROLE_LABEL: Record<MemberRole, string> = { PRIMARY: t('pa06.primary'), SUPPORTER: t('pa06.supporter'), OBSERVER: t('pa06.observer') };
 
 function sourceLine(n: HealthNote): string {
   const [y, m, d] = n.declaredAt.split('-');
   const day = y && m && d ? `${d}/${m}/${y}` : n.declaredAt;
-  return `${n.declaredByName ?? 'Một người lớn'} (${ROLE_LABEL[n.declaredByRole]}) khai, ${day}`;
+  return `${n.declaredByName ?? t('pa06.cau.mot_nguoi_lon')} (${ROLE_LABEL[n.declaredByRole]}) khai, ${day}`;
 }
 
 type Form = { id: string | null; kind: HealthKind; content: string; sourceNote: string };
@@ -59,8 +60,8 @@ export default function SucKhoe() {
 
   async function save() {
     if (!form) return;
-    if (form.content.trim() === '') return setFormError('Bạn nhập nội dung ghi chú nhé. (tạm)');
-    if (form.content.trim().length > 500) return setFormError('Nội dung tối đa 500 ký tự. (tạm)');
+    if (form.content.trim() === '') return setFormError(t('pa06.cau.ban_nhap_noi_dung_ghi'));
+    if (form.content.trim().length > 500) return setFormError(t('pa06.cau.noi_dung_toi_da_500'));
     setFormError(null);
     const f = form;
     const ok = await act.run(async () => {
@@ -91,14 +92,14 @@ export default function SucKhoe() {
   if (allowed === false || (allowed === null && !loadError)) {
     return (
       <Screen>
-        <H1>Sức khỏe của {child.callName}</H1>
+        <H1>{t('pa06.tieu_de.suc_khoe_cua', { callName: child.callName })}</H1>
         {allowed === null ? (
-          <P muted>Đang mở...</P>
+          <P muted>{t('pa06.doan.dang_mo')}</P>
         ) : (
           <>
-            <P>Bạn đang tắt việc lưu thông tin sức khỏe của {child.callName}, nên danh sách ghi chú đang ẩn. (tạm)</P>
-            <Note>Bật lại ở Cài đặt dữ liệu để thêm ghi chú mới. Ghi chú cũ đã ẩn khi tắt thì không hiện lại. (tạm)</Note>
-            <Btn label="Mở cài đặt dữ liệu" onPress={() => router.push('/(parent)/cai-dat-du-lieu')} />
+            <P>{t('pa06.doan.ban_dang_tat_viec_luu', { callName: child.callName })}</P>
+            <Note>{t('pa06.ghi_chu.bat_lai_o_cai_dat')}</Note>
+            <Btn label={t('pa06.nut.mo_cai_dat_du_lieu')} onPress={() => router.push('/(parent)/cai-dat-du-lieu')} />
           </>
         )}
       </Screen>
@@ -108,57 +109,57 @@ export default function SucKhoe() {
   if (form) {
     return (
       <Screen>
-        <H1>{form.id ? 'Sửa ghi chú' : 'Thêm ghi chú'}</H1>
+        <H1>{form.id ? t('pa06.tieu_de.sua_ghi_chu') : t('pa06.tieu_de.them_ghi_chu')}</H1>
         <View style={{ gap: 8 }}>
-          <P>Loại</P>
+          <P>{t('pa06.doan.loai')}</P>
           {KINDS.map((k) => (
             <Choice key={k} label={KIND_LABEL[k]} selected={form.kind === k} onPress={() => setForm({ ...form, kind: k })} />
           ))}
         </View>
-        <Field label="Nội dung" value={form.content} onChangeText={(t) => setForm({ ...form, content: t })} multiline maxLength={500} />
-        <Field label="Nguồn (không bắt buộc)" hint='Ví dụ "theo giấy khám". Người khai và ngày khai được ghi tự động.' value={form.sourceNote} onChangeText={(t) => setForm({ ...form, sourceNote: t })} maxLength={200} />
+        <Field label={t('pa06.nhan.noi_dung')} value={form.content} onChangeText={(t) => setForm({ ...form, content: t })} multiline maxLength={500} />
+        <Field label={t('pa06.nhan.nguon_khong_bat_buoc')} hint={t('pa06.huong_dan.vi_du_theo_giay_kham')} value={form.sourceNote} onChangeText={(t) => setForm({ ...form, sourceNote: t })} maxLength={200} />
         {formError ? <Notice>{formError}</Notice> : null}
         {act.error ? <Notice>{act.error}</Notice> : null}
-        <Btn label="Lưu" onPress={save} busy={act.busy} />
-        <Btn label="Hủy" kind="secondary" onPress={() => { setForm(null); setFormError(null); }} disabled={act.busy} />
+        <Btn label={t('pa06.nut.luu')} onPress={save} busy={act.busy} />
+        <Btn label={t('pa06.nut.huy')} kind="secondary" onPress={() => { setForm(null); setFormError(null); }} disabled={act.busy} />
       </Screen>
     );
   }
 
   return (
     <Screen>
-      <H1>Sức khỏe của {child.callName}</H1>
-      <Note>Chỉ bố mẹ được phép thấy. Máy của con không thấy. Mình chỉ lưu và hiển thị, chưa dùng để lập lịch. (tạm)</Note>
+      <H1>{t('pa06.tieu_de.suc_khoe_cua_2', { callName: child.callName })}</H1>
+      <Note>{t('pa06.ghi_chu.chi_bo_me_duoc_phep')}</Note>
       {loadError ? <Notice>{loadError}</Notice> : null}
       {act.error ? <Notice>{act.error}</Notice> : null}
-      {notes.length === 0 && !loadError ? <P muted>Chưa có ghi chú nào.</P> : null}
+      {notes.length === 0 && !loadError ? <P muted>{t('pa06.doan.chua_co_ghi_chu_nao')}</P> : null}
       {notes.map((n) => (
         <View key={n.id} style={{ borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 6, opacity: n.active ? 1 : 0.7 }}>
           <Text style={{ fontSize: 16, fontWeight: '700' }}>
             {KIND_LABEL[n.kind]}
-            {n.active ? '' : ' · đang tắt'}
+            {n.active ? '' : t('pa06.chu.dang_tat')}
           </Text>
           <P>{n.content}</P>
           <P muted>{sourceLine(n)}</P>
-          {n.sourceNote ? <P muted>Nguồn: {n.sourceNote}</P> : null}
+          {n.sourceNote ? <P muted>{t('pa06.doan.nguon', { sourceNote: n.sourceNote })}</P> : null}
           {isPrimary ? (
             confirmDelete === n.id ? (
               <View style={{ gap: 8 }}>
-                <Notice kind="info">Xóa ghi chú này? Không khôi phục được. (tạm)</Notice>
-                <Btn label="Xóa" kind="danger" onPress={() => void remove(n)} busy={act.busy} />
-                <Btn label="Giữ lại" kind="secondary" onPress={() => setConfirmDelete(null)} />
+                <Notice kind="info">{t('pa06.thong_bao.xoa_ghi_chu_nay_khong')}</Notice>
+                <Btn label={t('pa06.nut.xoa')} kind="danger" onPress={() => void remove(n)} busy={act.busy} />
+                <Btn label={t('pa06.nut.giu_lai')} kind="secondary" onPress={() => setConfirmDelete(null)} />
               </View>
             ) : (
               <View style={{ gap: 8 }}>
-                <Btn label={n.active ? 'Tắt' : 'Bật lại'} kind="secondary" onPress={() => void toggle(n)} disabled={act.busy} />
-                <Btn label="Sửa" kind="secondary" onPress={() => setForm({ id: n.id, kind: n.kind, content: n.content, sourceNote: n.sourceNote ?? '' })} disabled={act.busy} />
-                <Btn label="Xóa" kind="secondary" onPress={() => setConfirmDelete(n.id)} disabled={act.busy} />
+                <Btn label={n.active ? t('pa06.nut.tat') : t('pa06.nut.bat_lai')} kind="secondary" onPress={() => void toggle(n)} disabled={act.busy} />
+                <Btn label={t('pa06.nut.sua')} kind="secondary" onPress={() => setForm({ id: n.id, kind: n.kind, content: n.content, sourceNote: n.sourceNote ?? '' })} disabled={act.busy} />
+                <Btn label={t('pa06.nut.xoa_2')} kind="secondary" onPress={() => setConfirmDelete(n.id)} disabled={act.busy} />
               </View>
             )
           ) : null}
         </View>
       ))}
-      {isPrimary ? <Btn label="Thêm ghi chú" onPress={() => setForm({ id: null, kind: 'DI_UNG', content: '', sourceNote: '' })} disabled={act.busy} /> : <Note>Chỉ người quản lý chính thêm hoặc sửa được. (tạm)</Note>}
+      {isPrimary ? <Btn label={t('pa06.nut.them_ghi_chu')} onPress={() => setForm({ id: null, kind: 'DI_UNG', content: '', sourceNote: '' })} disabled={act.busy} /> : <Note>{t('pa06.ghi_chu.chi_nguoi_quan_ly_chinh')}</Note>}
     </Screen>
   );
 }

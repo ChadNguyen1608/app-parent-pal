@@ -1,7 +1,8 @@
 import { Placeholder } from '@/ui/Placeholder';
+import { t } from '@/content/cau-chu';
 
 export default function Screen() {
   return (
-    <Placeholder title="Tuần của con" note="Giữ chỗ (CA-13). Chưa có nội dung."></Placeholder>
+    <Placeholder title={t('ca13.tieu_de.tuan_cua_con')} note={t('ca13.ghi_chu.giu_cho_ca_13_chua')}></Placeholder>
   );
 }

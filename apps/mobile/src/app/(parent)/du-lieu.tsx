@@ -4,6 +4,7 @@ import { Text, View } from 'react-native';
 import { useApp } from '@/state/app';
 import { deletionLine } from '@/ui/deletion-status';
 import { Btn, H1, Note, P, Screen } from '@/ui/kit';
+import { t } from '@/content/cau-chu';
 
 function Row({ label, value }: { label: string; value: string }) {
   return (
@@ -22,26 +23,26 @@ export default function DuLieu() {
   const kids = home?.children ?? [];
   return (
     <Screen>
-      <H1>Dữ liệu của gia đình</H1>
+      <H1>{t('pa33.tieu_de.du_lieu_cua_gia_dinh')}</H1>
       {kids.map((c) => (
         <View key={c.id}>
-          <Row label={`Hồ sơ của ${c.callName}`} value="Chưa có ở bản này" />
-          <Row label="Thời khóa biểu và hoạt động" value="Chưa có ở bản này" />
-          <Row label={'Nhật ký "Xong"'} value="Chưa có ở bản này" />
-          <Row label="Mong muốn con đã gửi" value="Chưa có ở bản này" />
+          <Row label={t('pa33.nhan.ho_so_cua', { callName: c.callName })} value={t('pa33.value.chua_co_o_ban_nay')} />
+          <Row label={t('pa33.nhan.thoi_khoa_bieu_va_hoat')} value={t('pa33.value.chua_co_o_ban_nay_2')} />
+          <Row label={t('pa33.nhan.nhat_ky_xong')} value={t('pa33.value.chua_co_o_ban_nay_3')} />
+          <Row label={t('pa33.nhan.mong_muon_con_da_gui')} value={t('pa33.value.chua_co_o_ban_nay_4')} />
         </View>
       ))}
-      <Row label="Cài đặt dữ liệu" value="Mở ›" />
-      <Btn label="Mở cài đặt dữ liệu" kind="secondary" onPress={() => router.push('/(parent)/cai-dat-du-lieu')} />
-      <Note>Lựa chọn hỏi thăm từng ngày là của con: bố mẹ không xem và không xuất được.</Note>
-      <Note>"Xóa" lúc này là ẩn ngay. Thời hạn xóa hẳn chờ ý kiến luật sư; app không hứa "đã xóa hết" khi chưa xóa hẳn.</Note>
+      <Row label={t('pa33.nhan.cai_dat_du_lieu')} value={t('pa33.value.mo')} />
+      <Btn label={t('pa33.nut.mo_cai_dat_du_lieu')} kind="secondary" onPress={() => router.push('/(parent)/cai-dat-du-lieu')} />
+      <Note>{t('pa33.ghi_chu.lua_chon_hoi_tham_tung')}</Note>
+      <Note>{t('pa33.ghi_chu.xoa_luc_nay_la_an')}</Note>
       {(home?.openDeletions ?? []).map((d) => (
         <P key={d.id} muted>
           {deletionLine(d, kids.find((c) => c.id === d.childId)?.callName)}
         </P>
       ))}
-      <Btn label="Yêu cầu xuất dữ liệu" kind="secondary" onPress={() => router.push('/(parent)/xuat-du-lieu')} />
-      <Btn label="Xóa tài khoản và dữ liệu" kind="secondary" onPress={() => router.push('/(parent)/xoa')} />
+      <Btn label={t('pa33.nut.yeu_cau_xuat_du_lieu')} kind="secondary" onPress={() => router.push('/(parent)/xuat-du-lieu')} />
+      <Btn label={t('pa33.nut.xoa_tai_khoan_va_du')} kind="secondary" onPress={() => router.push('/(parent)/xoa')} />
     </Screen>
   );
 }

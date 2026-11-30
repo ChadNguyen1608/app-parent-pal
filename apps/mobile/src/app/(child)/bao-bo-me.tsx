@@ -8,6 +8,7 @@ import { useApp } from '@/state/app';
 import { ALERT_KINDS, CHILD_QUESTION } from '@/ui/alert-text';
 import { Btn, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // CA-21 Báo bố mẹ ngay (D-58, D-67). Con chọn MỘT câu hỏi có sẵn, rồi bấm "Đồng ý" ở màn xác nhận thì mới gửi. KHÔNG có ô gõ chữ.
 // Nút vào màn này chỉ hiện khi MD-CONBAO hiệu lực; máy chủ kiểm lần cuối (FORBIDDEN nếu bố mẹ vừa tắt: lời lỗi hiện trong màn).
@@ -40,10 +41,10 @@ export default function BaoBoMe() {
   if (sent) {
     return (
       <Screen big>
-        <H1>Báo bố mẹ ngay</H1>
-        <Notice kind="info">Đã gửi. Bố mẹ sẽ trả lời con.</Notice>
-        <P big>Lịch hôm nay không tự đổi. Bố mẹ sẽ quyết định.</P>
-        <Btn big label="Xong" onPress={() => router.back()} />
+        <H1>{t('ca21.tieu_de.bao_bo_me_ngay')}</H1>
+        <Notice kind="info">{t('ca21.thong_bao.da_gui_bo_me_se')}</Notice>
+        <P big>{t('ca21.doan.lich_hom_nay_khong_tu')}</P>
+        <Btn big label={t('ca21.nut.xong')} onPress={() => router.back()} />
       </Screen>
     );
   }
@@ -52,18 +53,18 @@ export default function BaoBoMe() {
     return (
       <Screen big>
         <H1>{CHILD_QUESTION[kind]}</H1>
-        <P big>Con bấm Đồng ý thì bố mẹ nhận được thông báo ngay. (tạm)</P>
+        <P big>{t('ca21.doan.con_bam_dong_y_thi')}</P>
         {act.error ? <Notice>{act.error}</Notice> : null}
-        <Btn big label="Đồng ý" onPress={send} busy={act.busy} />
-        <Btn big kind="secondary" label="Không" onPress={() => { setKind(null); act.setError(null); }} disabled={act.busy} />
+        <Btn big label={t('ca21.nut.dong_y')} onPress={send} busy={act.busy} />
+        <Btn big kind="secondary" label={t('ca21.nut.khong')} onPress={() => { setKind(null); act.setError(null); }} disabled={act.busy} />
       </Screen>
     );
   }
 
   return (
     <Screen big>
-      <H1>Báo bố mẹ ngay</H1>
-      <P big>Bố mẹ sẽ nhận được thông báo ngay.</P>
+      <H1>{t('ca21.tieu_de.bao_bo_me_ngay_2')}</H1>
+      <P big>{t('ca21.doan.bo_me_se_nhan_duoc')}</P>
       {ALERT_KINDS.map((k) => (
         <Btn key={k} big kind="secondary" label={CHILD_QUESTION[k]} onPress={() => setKind(k)} />
       ))}

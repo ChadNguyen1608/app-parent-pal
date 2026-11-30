@@ -3,6 +3,7 @@ import { Redirect, Stack } from 'expo-router';
 import { useApp } from '@/state/app';
 import { Center, P } from '@/ui/kit';
 import { APP_VARIANT } from '@/variant';
+import { t } from '@/content/cau-chu';
 
 // Cổng theo trạng thái: chưa đăng nhập chỉ thấy PA-01; chưa đồng ý Điều khoản (D-76) chỉ thấy màn thỏa thuận; chưa có hộ/con chỉ thấy bước bắt đầu (đồng ý ghi mặc định lúc tạo con, D-73); xong mới vào khung chính.
 export default function ParentLayout() {
@@ -11,41 +12,41 @@ export default function ParentLayout() {
   if (parentStage === 'loading') {
     return (
       <Center>
-        <P muted>Đang mở...</P>
+        <P muted>{t('pa_layout.doan.dang_mo')}</P>
       </Center>
     );
   }
   return (
     <Stack>
       <Stack.Protected guard={parentStage === 'out'}>
-        <Stack.Screen name="dang-nhap" options={{ title: 'Đăng nhập', headerShown: false }} />
+        <Stack.Screen name="dang-nhap" options={{ title: t('pa01.tieu_de_man'), headerShown: false }} />
       </Stack.Protected>
       <Stack.Protected guard={parentStage === 'needTerms'}>
-        <Stack.Screen name="thoa-thuan" options={{ title: 'Thỏa thuận sử dụng', headerBackVisible: false }} />
+        <Stack.Screen name="thoa-thuan" options={{ title: t('thoa_thuan.tieu_de_man'), headerBackVisible: false }} />
       </Stack.Protected>
       <Stack.Protected guard={parentStage === 'needHome'}>
-        <Stack.Screen name="bat-dau" options={{ title: 'Bắt đầu' }} />
+        <Stack.Screen name="bat-dau" options={{ title: t('pa04.tieu_de_man') }} />
       </Stack.Protected>
       <Stack.Protected guard={parentStage === 'frozen'}>
-        <Stack.Screen name="tam-khoa" options={{ title: 'Tài khoản tạm khóa', headerBackVisible: false }} />
+        <Stack.Screen name="tam-khoa" options={{ title: t('pa39.tieu_de_man'), headerBackVisible: false }} />
       </Stack.Protected>
       <Stack.Protected guard={parentStage === 'closing'}>
-        <Stack.Screen name="dang-xoa" options={{ title: 'Yêu cầu xóa', headerBackVisible: false }} />
+        <Stack.Screen name="dang-xoa" options={{ title: t('dangxoa.tieu_de_man'), headerBackVisible: false }} />
       </Stack.Protected>
       <Stack.Protected guard={parentStage === 'ready'}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="quyen-rieng-tu" options={{ title: 'Quyền riêng tư' }} />
-        <Stack.Screen name="cai-dat-du-lieu" options={{ title: 'Cài đặt dữ liệu' }} />
-        <Stack.Screen name="suc-khoe" options={{ title: 'Sức khỏe của con' }} />
-        <Stack.Screen name="thong-bao" options={{ title: 'Thông báo của con' }} />
-        <Stack.Screen name="du-lieu" options={{ title: 'Dữ liệu của gia đình' }} />
-        <Stack.Screen name="xuat-du-lieu" options={{ title: 'Xuất dữ liệu' }} />
-        <Stack.Screen name="xoa" options={{ title: 'Xóa tài khoản' }} />
-        <Stack.Screen name="ghep-may" options={{ title: 'Ghép máy của con' }} />
-        <Stack.Screen name="can-goi" options={{ title: 'Cần gói dịch vụ' }} />
-        <Stack.Screen name="dat-pin" options={{ title: 'Mã PIN của bố mẹ' }} />
-        <Stack.Screen name="phien" options={{ title: 'Phiên đăng nhập' }} />
-        <Stack.Screen name="pal" options={{ title: 'Trò chuyện với Pal' }} />
+        <Stack.Screen name="quyen-rieng-tu" options={{ title: t('pa32.tieu_de_man') }} />
+        <Stack.Screen name="cai-dat-du-lieu" options={{ title: t('cdl.tieu_de_man') }} />
+        <Stack.Screen name="suc-khoe" options={{ title: t('pa06.tieu_de_man') }} />
+        <Stack.Screen name="thong-bao" options={{ title: t('pa15.tieu_de_man') }} />
+        <Stack.Screen name="du-lieu" options={{ title: t('pa33.tieu_de_man') }} />
+        <Stack.Screen name="xuat-du-lieu" options={{ title: t('pa34.tieu_de_man') }} />
+        <Stack.Screen name="xoa" options={{ title: t('pa35.tieu_de_man') }} />
+        <Stack.Screen name="ghep-may" options={{ title: t('pa13.tieu_de_man') }} />
+        <Stack.Screen name="can-goi" options={{ title: t('cangoi.tieu_de_man') }} />
+        <Stack.Screen name="dat-pin" options={{ title: t('pa14.tieu_de_man') }} />
+        <Stack.Screen name="phien" options={{ title: t('pa38.tieu_de_man') }} />
+        <Stack.Screen name="pal" options={{ title: t('pa22.tieu_de_man') }} />
       </Stack.Protected>
     </Stack>
   );

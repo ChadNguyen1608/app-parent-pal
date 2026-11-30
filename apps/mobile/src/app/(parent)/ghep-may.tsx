@@ -10,6 +10,7 @@ import { useApp } from '@/state/app';
 import { Btn, Choice, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { PlanRequiredView } from '@/ui/PlanRequired';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 const isPinRequired = (e: ApiError | null) => e?.code === 'VALIDATION' && e.rule === PIN_REQUIRED_RULE && e.userMessage.startsWith(PIN_REQUIRED_HINT);
 const isPinExists = (e: ApiError | null) => e?.code === 'VALIDATION' && e.rule === PIN_REQUIRED_RULE && e.userMessage.startsWith(PIN_EXISTS_HINT);
@@ -34,7 +35,7 @@ export default function GhepMay() {
   const act = useAction();
 
   async function submit() {
-    const bad = !childId ? 'Bạn chọn con cần ghép máy nhé.' : checkPairCode(code);
+    const bad = !childId ? t('pa13.bad.ban_chon_con_can_ghep') : checkPairCode(code);
     setFieldError(bad);
     const badPin = needPin ? checkPin(pin, again) : null;
     setPinError(badPin);
@@ -73,16 +74,16 @@ export default function GhepMay() {
   if (result) {
     return (
       <Screen>
-        <H1>Đã nhập mã đúng</H1>
+        <H1>{t('pa13.tieu_de.da_nhap_ma_dung')}</H1>
         {result.state === 'CHO_XAC_NHAN_MAY_CON' ? (
           <>
-            <P>Máy của con sẽ hỏi "Kết nối với bạn?". Con chạm "Đồng ý" trên máy là xong. Nếu con chạm "Không" thì chưa kết nối.</P>
-            {result.pinSet ? <P>Mã PIN của bố mẹ đã được lưu. Mình không hiện lại mã PIN, bạn nhớ giúp mình nhé.</P> : null}
+            <P>{t('pa13.doan.may_cua_con_se_hoi')}</P>
+            {result.pinSet ? <P>{t('pa13.doan.ma_pin_cua_bo_me')}</P> : null}
           </>
         ) : (
-          <Notice kind="info">Máy này từng ghép với gia đình khác nên cần xác minh thêm, chưa kết nối ngay. Mình chưa cho máy này xem gì cho tới khi xác minh xong.</Notice>
+          <Notice kind="info">{t('pa13.thong_bao.may_nay_tung_ghep_voi')}</Notice>
         )}
-        <Btn label="Xong" onPress={() => router.replace('/(parent)/(tabs)/gia-dinh')} />
+        <Btn label={t('pa13.nut.xong')} onPress={() => router.replace('/(parent)/(tabs)/gia-dinh')} />
       </Screen>
     );
   }
@@ -90,24 +91,24 @@ export default function GhepMay() {
   if (options.length === 0) {
     return (
       <Screen>
-        <H1>Ghép máy của con</H1>
-        <P>Chưa có con nào cần ghép máy. Chỉ ghép được khi hồ sơ con ghi "có điện thoại riêng".</P>
-        <Btn label="Quay lại" kind="secondary" onPress={() => router.back()} />
+        <H1>{t('pa13.tieu_de.ghep_may_cua_con')}</H1>
+        <P>{t('pa13.doan.chua_co_con_nao_can')}</P>
+        <Btn label={t('pa13.nut.quay_lai')} kind="secondary" onPress={() => router.back()} />
       </Screen>
     );
   }
 
   return (
     <Screen>
-      <H1>Ghép máy của con</H1>
-      <P>Mở app Parent-Pal Con trên máy của con để lấy mã, rồi nhập mã vào đây.</P>
+      <H1>{t('pa13.tieu_de.ghep_may_cua_con_2')}</H1>
+      <P>{t('pa13.doan.mo_app_parent_pal_con')}</P>
       <View style={{ gap: 8 }}>
         {options.map((c) => (
           <Choice key={c.id} label={c.callName} selected={childId === c.id} onPress={() => setChildId(c.id)} />
         ))}
       </View>
       <Field
-        label={`Mã trên máy con (${PAIR_CODE_LENGTH} số)`}
+        label={t('pa13.nhan.ma_tren_may_con_so', { pairCodeLength: PAIR_CODE_LENGTH })}
         value={code}
         onChangeText={(t) => {
           setCode(t.replace(/\D/g, '').slice(0, PAIR_CODE_LENGTH));
@@ -119,13 +120,13 @@ export default function GhepMay() {
       />
       {needPin ? (
         <>
-          <Notice kind="info">Đây là lần ghép đầu của bạn, nên cần đặt mã PIN. PIN giúp con không tự hủy kết nối máy, bạn không chia sẻ cho con.</Notice>
-          <Field label={`Đặt PIN (${PIN_LENGTH} số)`} value={pin} onChangeText={(t) => { setPin(t.replace(/\D/g, '').slice(0, PIN_LENGTH)); setPinError(null); }} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} />
-          <Field label="Nhập lại PIN" value={again} onChangeText={(t) => { setAgain(t.replace(/\D/g, '').slice(0, PIN_LENGTH)); setPinError(null); }} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} error={pinError} />
+          <Notice kind="info">{t('pa13.thong_bao.day_la_lan_ghep_dau')}</Notice>
+          <Field label={t('pa13.nhan.dat_pin_so', { pinLength: PIN_LENGTH })} value={pin} onChangeText={(t) => { setPin(t.replace(/\D/g, '').slice(0, PIN_LENGTH)); setPinError(null); }} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} />
+          <Field label={t('pa13.nhan.nhap_lai_pin')} value={again} onChangeText={(t) => { setAgain(t.replace(/\D/g, '').slice(0, PIN_LENGTH)); setPinError(null); }} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} error={pinError} />
         </>
       ) : null}
       {act.error && !isPinRequired(failure) ? <Notice>{act.error}</Notice> : null}
-      <Btn label="Ghép máy" onPress={submit} busy={act.busy} />
+      <Btn label={t('pa13.nut.ghep_may')} onPress={submit} busy={act.busy} />
     </Screen>
   );
 }

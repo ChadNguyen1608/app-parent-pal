@@ -4,6 +4,7 @@ import { useApp } from '@/state/app';
 import { MatKetNoi } from '@/ui/MatKetNoi';
 import { Btn, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // CA-01 Chào / chưa ghép. Máy từng ghép mà nay mất liên kết thì hiện CA-17 ở cùng route. Lời ngắn, một ý một câu. "Lấy mã" đăng nhập ẩn danh (máy này chưa có tài khoản).
 export default function Chao() {
@@ -22,11 +23,11 @@ export default function Chao() {
   if (disconnected) return <MatKetNoi onNewCode={getCode} busy={act.busy} />; // CA-17
   return (
     <Screen big>
-      <H1>Chào con</H1>
-      <P big>Máy này chưa kết nối với gia đình.</P>
-      <P big>Con lấy một mã, rồi đưa mã cho bố mẹ nhé.</P>
+      <H1>{t('ca01.tieu_de.chao_con')}</H1>
+      <P big>{t('ca01.doan.may_nay_chua_ket_noi')}</P>
+      <P big>{t('ca01.doan.con_lay_mot_ma_roi')}</P>
       {act.error ? <Notice>{act.error}</Notice> : null}
-      <Btn big label="Lấy mã" onPress={getCode} busy={act.busy} />
+      <Btn big label={t('ca01.nut.lay_ma')} onPress={getCode} busy={act.busy} />
     </Screen>
   );
 }

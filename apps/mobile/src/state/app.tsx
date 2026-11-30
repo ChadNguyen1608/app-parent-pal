@@ -10,6 +10,7 @@ import { errorMessage } from '../data/errors';
 import { uuidv4 } from '../data/uuid';
 import type { Api, Binding, Home, PlanInfo, SessionInfo, TermsStatus } from '../data/types';
 import { APP_VARIANT } from '../variant';
+import { t } from '@/content/cau-chu';
 
 /**
  * Phụ huynh: loading → out (PA-01) → needTerms (thỏa thuận Điều khoản, D-76) → needHome (tạo hộ, thêm con; đồng ý ghi mặc định, D-73) → ready.
@@ -67,7 +68,7 @@ const WAS_PAIRED_KEY = 'pp.child.was_paired';
 
 export function useApp(): Ctx {
   const c = useContext(AppCtx);
-  if (!c) throw new Error('useApp ngoài AppProvider');
+  if (!c) throw new Error(t('app.cau.useapp_ngoai_appprovider'));
   return c;
 }
 
@@ -108,7 +109,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
       handledUrl.current = url; // mã trong link chỉ dùng được một lần
       setLinkError(null);
       api.auth.completeFromLink(link).catch((e) => {
-        if (alive) setLinkError(`Liên kết đăng nhập không dùng được. ${errorMessage(e)} Bạn xin liên kết hoặc mã mới nhé.`);
+        if (alive) setLinkError(t('app.cau.lien_ket_dang_nhap_khong', { errorMessage: errorMessage(e) }));
       });
     };
     void Linking.getInitialURL().then(handle);

@@ -5,6 +5,7 @@ import * as Application from 'expo-application';
 import { AppState, Platform } from 'react-native';
 
 import { BACKEND, SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL, type BackendKind } from '../config';
+import { t } from '../content/cau-chu';
 import { createSupabaseApi } from './api';
 import { FAKE_DEVICE_ID } from './device-hash';
 import { createMockApi, isPlanTier } from './mock';
@@ -50,7 +51,7 @@ export function getApi(): Api | null {
     const getDeviceId = async () => {
       if (Platform.OS !== 'android') return FAKE_DEVICE_ID;
       const id = Application.getAndroidId();
-      if (!id) throw new Error('Không đọc được mã máy'); // không dùng mã chung: mọi máy sẽ trùng và chặn nhau
+      if (!id) throw new Error(t('chung.khong_doc_duoc_ma_may')); // không dùng mã chung: mọi máy sẽ trùng và chặn nhau
       return id;
     };
     instance = createSupabaseApi(client, () => Date.now(), getDeviceId);

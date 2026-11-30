@@ -7,6 +7,7 @@ import { OTP_LENGTH, checkEmail, checkOtp } from '@/data/validate';
 import { useApp } from '@/state/app';
 import { Btn, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // PA-01 Đăng ký / Đăng nhập (D-49): email nhận mã 6 số, không mật khẩu. Người mới và người cũ dùng cùng một luồng.
 export default function DangNhap() {
@@ -27,7 +28,7 @@ export default function DangNhap() {
     const ok = await send.run(() => api.auth.sendEmailOtp(email, Linking.createURL(AUTH_CALLBACK_PATH)));
     if (ok) {
       setToken('');
-      setSentNote(`Mình đã gửi mã ${OTP_LENGTH} số tới ${email.trim()}. Thư có thể có mã hoặc có liên kết: có mã thì nhập mã dưới đây, có liên kết thì bấm vào liên kết trên máy này. Nếu chưa thấy, bạn xem cả mục thư rác.`);
+      setSentNote(t('pa01.cau.minh_da_gui_ma_so', { otpLength: OTP_LENGTH, email: email.trim() }));
       setStep('otp');
     }
   }
@@ -44,14 +45,14 @@ export default function DangNhap() {
 
   return (
     <Screen>
-      <H1>Chào bạn</H1>
+      <H1>{t('pa01.tieu_de.chao_ban')}</H1>
       {linkError ? <Notice>{linkError}</Notice> : null}
       {step === 'email' ? (
         <>
-          <P>Parent-Pal giúp bố mẹ sắp lịch sinh hoạt cho con. Bạn đăng ký hoặc đăng nhập bằng email, không cần mật khẩu.</P>
+          <P>{t('pa01.doan.parent_pal_giup_bo_me')}</P>
           <Field
-            label="Email của bạn"
-            hint="Mình sẽ gửi một mã số tới email này."
+            label={t('pa01.nhan.email_cua_ban')}
+            hint={t('pa01.huong_dan.minh_se_gui_mot_ma')}
             value={email}
             onChangeText={(t) => {
               setEmail(t);
@@ -64,13 +65,13 @@ export default function DangNhap() {
             error={fieldError}
           />
           {send.error ? <Notice>{send.error}</Notice> : null}
-          <Btn label="Gửi mã cho mình" onPress={sendCode} busy={send.busy} />
+          <Btn label={t('pa01.nut.gui_ma_cho_minh')} onPress={sendCode} busy={send.busy} />
         </>
       ) : (
         <>
           {sentNote ? <Notice kind="info">{sentNote}</Notice> : null}
           <Field
-            label={`Mã ${OTP_LENGTH} số`}
+            label={t('pa01.nhan.ma_so', { otpLength: OTP_LENGTH })}
             value={token}
             onChangeText={(t) => {
               setToken(t.replace(/\D/g, '').slice(0, OTP_LENGTH));
@@ -83,11 +84,11 @@ export default function DangNhap() {
             error={fieldError}
           />
           {verify.error ? <Notice>{verify.error}</Notice> : null}
-          <Btn label="Xác nhận" onPress={checkCode} busy={verify.busy} />
+          <Btn label={t('pa01.nut.xac_nhan')} onPress={checkCode} busy={verify.busy} />
           <View style={{ gap: 10 }}>
-            <Btn label="Gửi lại mã" kind="secondary" onPress={sendCode} busy={send.busy} />
+            <Btn label={t('pa01.nut.gui_lai_ma')} kind="secondary" onPress={sendCode} busy={send.busy} />
             <Btn
-              label="Đổi email"
+              label={t('pa01.nut.doi_email')}
               kind="secondary"
               onPress={() => {
                 setStep('email');

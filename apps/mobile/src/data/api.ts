@@ -4,6 +4,7 @@
 import type { Session, SupabaseClient } from '@supabase/supabase-js';
 
 import { effectiveCodes, PURPOSE_CONBAO, PURPOSE_LICH, PURPOSE_SUCKHOE } from './consent.ts';
+import { t } from '../content/cau-chu.ts';
 import { ApiError, FALLBACK_MESSAGES, apiErrorFromFailure, toApiError } from './errors.ts';
 import { deviceHash } from './device-hash.ts';
 import type {
@@ -171,7 +172,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     const o = asObj(raw);
     const id = asStr(o.id);
     const childId = asStr(o.child_id);
-    if (!id || !childId) throw toApiError(new Error('ghi chú sức khỏe: thiếu id hoặc child_id'));
+    if (!id || !childId) throw toApiError(new Error(t('loi.hop_dong.ghi_chu_suc_khoe_thieu_id_hoac_child')));
     const by = asStr(o.declared_by_member_id);
     const role = String(o.declared_by_role ?? '');
     return {
@@ -305,7 +306,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async termsStatus() {
       const o = asObj(await rpc('terms_status', undefined));
       const currentVersion = asStr(o.current_version);
-      if (!currentVersion) throw toApiError(new Error('terms_status: thiếu current_version'));
+      if (!currentVersion) throw toApiError(new Error(t('loi.hop_dong.terms_status_thieu_current_version')));
       return { currentVersion, accepted: o.accepted === true };
     },
 
@@ -317,7 +318,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async familyCreate(callName) {
       const o = asObj(await rpc('family_create', { p_call_name: callName.trim() }));
       const householdId = asStr(o.household_id);
-      if (!householdId) throw toApiError(new Error('family_create: thiếu household_id'));
+      if (!householdId) throw toApiError(new Error(t('loi.hop_dong.family_create_thieu_household_id')));
       return { householdId, replay: o.replay === true };
     },
 
@@ -341,7 +342,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
         }),
       );
       const childId = asStr(o.child_id);
-      if (!childId) throw toApiError(new Error('child_create: thiếu child_id'));
+      if (!childId) throw toApiError(new Error(t('loi.hop_dong.child_create_thieu_child_id')));
       return { childId };
     },
 
@@ -351,13 +352,13 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       const tier = o.tier === 'FREE' || o.tier === 'TRIAL' || o.tier === 'PREMIUM' ? (o.tier as PlanTier) : null;
       const deviceKeys = asInt(o.device_keys);
       const deviceKeysUsed = asInt(o.device_keys_used);
-      if (!tier || !Array.isArray(o.children) || deviceKeys === null || deviceKeysUsed === null) throw toApiError(new Error('my_plan: phản hồi sai hợp đồng'));
+      if (!tier || !Array.isArray(o.children) || deviceKeys === null || deviceKeysUsed === null) throw toApiError(new Error(t('loi.hop_dong.my_plan_phan_hoi_sai_hop_dong')));
       const children: PlanChildUsage[] = o.children.map((raw) => {
         const k = asObj(raw);
         const childId = asStr(k.child_id);
         const plansUsed = asInt(k.plans_used);
         const editsUsed = asInt(k.edits_used);
-        if (!childId || plansUsed === null || editsUsed === null) throw toApiError(new Error('my_plan: phản hồi sai hợp đồng'));
+        if (!childId || plansUsed === null || editsUsed === null) throw toApiError(new Error(t('loi.hop_dong.my_plan_phan_hoi_sai_hop_dong_2')));
         return { childId, plansUsed, editsUsed, editsLeft: asInt(k.edits_left) };
       });
       return {
@@ -391,7 +392,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       // p_pin chỉ gửi khi có (lần ghép đầu); gửi null cũng được nhưng bỏ hẳn khóa cho rõ.
       const o = await rpcOk('pair_confirm', { p_child: childId, p_code: code.trim(), ...(pin !== undefined ? { p_pin: pin } : {}) });
       const state = o.state === 'CHO_XAC_MINH' ? 'CHO_XAC_MINH' : o.state === 'CHO_XAC_NHAN_MAY_CON' ? 'CHO_XAC_NHAN_MAY_CON' : null;
-      if (!state) throw toApiError(new Error('pair_confirm: state lạ'));
+      if (!state) throw toApiError(new Error(t('loi.hop_dong.pair_confirm_state_la')));
       return { state: state as PairConfirmState, epoch: asInt(o.epoch) ?? 0, pinSet: o.pin_set === true };
     },
 
@@ -429,7 +430,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async withdrawAllStart(childId) {
       const o = await rpcOk('consent_withdraw_all', { p_child: childId });
       const token = asStr(o.confirm_token);
-      if (o.step !== 1 || !token) throw toApiError(new Error('consent_withdraw_all: thiếu confirm_token ở bước 1'));
+      if (o.step !== 1 || !token) throw toApiError(new Error(t('loi.hop_dong.consent_withdraw_all_thieu_confirm_token_o_buoc')));
       const c = asObj(o.consequences);
       return {
         confirmToken: token,
@@ -447,7 +448,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
 
     async withdrawAllConfirm(childId, confirmToken) {
       const o = await rpcOk('consent_withdraw_all', { p_child: childId, p_confirm_token: confirmToken });
-      if (o.step !== 2) throw toApiError(new Error('consent_withdraw_all: bước 2 trả sai bước'));
+      if (o.step !== 2) throw toApiError(new Error(t('loi.hop_dong.consent_withdraw_all_buoc_2_tra_sai_buoc')));
       return {
         replay: o.replay === true,
         deletionRequestId: asStr(o.deletion_request_id),
@@ -500,7 +501,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
         ...(bindingEpoch !== undefined ? { p_binding_epoch: bindingEpoch } : {}),
       });
       const id = asStr(o.id);
-      if (!id) throw toApiError(new Error('child_alert_send: thiếu id'));
+      if (!id) throw toApiError(new Error(t('loi.hop_dong.child_alert_send_thieu_id')));
       return { id, replay: o.replay === true, createdAt: asStr(o.created_at) };
     },
 
@@ -558,21 +559,21 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async pairCodeCreate(): Promise<PairCode> {
       const o = asObj(await rpc('pair_code_create', undefined));
       const code = asStr(o.code);
-      if (!code) throw toApiError(new Error('pair_code_create: thiếu code'));
+      if (!code) throw toApiError(new Error(t('loi.hop_dong.pair_code_create_thieu_code')));
       return { code, expiresAt: asStr(o.expires_at) };
     },
 
     async pairPending() {
       const o = asObj(await rpc('pair_pending', undefined));
       if (o.pending !== true) return { pending: false as const };
-      return { pending: true as const, adultCallName: asStr(o.adult_call_name) ?? 'bố mẹ', expiresAt: asStr(o.expires_at) };
+      return { pending: true as const, adultCallName: asStr(o.adult_call_name) ?? t('ca02.nguoi_lon_mac_dinh'), expiresAt: asStr(o.expires_at) };
     },
 
     async pairAccept(): Promise<Binding> {
       const o = await rpcOk('pair_accept', undefined);
       const childId = asStr(o.child_id);
       const epoch = asInt(o.epoch);
-      if (!childId || epoch === null) throw toApiError(new Error('pair_accept: thiếu child_id hoặc epoch'));
+      if (!childId || epoch === null) throw toApiError(new Error(t('loi.hop_dong.pair_accept_thieu_child_id_hoac_epoch')));
       return { childId, epoch };
     },
 

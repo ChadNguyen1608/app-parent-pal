@@ -6,6 +6,7 @@ import type { PairCode } from '@/data/types';
 import { errorMessage } from '@/data/errors';
 import { useApp } from '@/state/app';
 import { Btn, COLORS, H1, Notice, P, Screen } from '@/ui/kit';
+import { t } from '@/content/cau-chu';
 
 const POLL_MS = 4000;
 
@@ -56,10 +57,10 @@ export default function MaGhep() {
           setAsking({ adultCallName: r.adultCallName });
         } else if (askingRef.current) {
           // Yêu cầu đang hỏi đã biến mất (hết hạn hoặc bố mẹ thay yêu cầu): lấy mã mới.
-          setNote('Yêu cầu kết nối đã hết hạn. Con lấy mã mới nhé.');
+          setNote(t('ca02.cau.yeu_cau_ket_noi_da'));
           void newCode();
         } else if (manual) {
-          setNote('Bố mẹ chưa nhập mã. Con chờ thêm một chút nhé.');
+          setNote(t('ca02.cau.bo_me_chua_nhap_ma'));
         }
       } catch (e) {
         if (alive.current && manual) setError(errorMessage(e));
@@ -94,7 +95,7 @@ export default function MaGhep() {
     try {
       await api.pairDecline();
       if (alive.current) {
-        setNote('Con đã chọn không kết nối. Cần ghép lại thì lấy mã mới nhé.');
+        setNote(t('ca02.cau.con_da_chon_khong_ket'));
         void newCode();
       }
     } catch (e) {
@@ -125,30 +126,30 @@ export default function MaGhep() {
   if (asking) {
     return (
       <Screen big>
-        <H1>{`Kết nối với ${asking.adultCallName}?`}</H1>
-        <P big>{`${asking.adultCallName} vừa nhập mã của con. Con đồng ý thì máy này sẽ kết nối với gia đình.`}</P>
+        <H1>{t('ca02.tieu_de.ket_noi_voi', { adultCallName: asking.adultCallName })}</H1>
+        <P big>{t('ca02.doan.vua_nhap_ma_cua_con', { adultCallName: asking.adultCallName })}</P>
         {error ? <Notice>{error}</Notice> : null}
-        <Btn big label="Đồng ý" onPress={() => void accept()} busy={answering} />
-        <Btn big kind="secondary" label="Không" onPress={() => void decline()} disabled={answering} />
+        <Btn big label={t('ca02.nut.dong_y')} onPress={() => void accept()} busy={answering} />
+        <Btn big kind="secondary" label={t('ca02.nut.khong')} onPress={() => void decline()} disabled={answering} />
       </Screen>
     );
   }
 
   return (
     <Screen big>
-      <H1>Mã của con</H1>
-      <P big>Đưa mã này cho bố mẹ nhập trong app của bố mẹ.</P>
-      <View style={s.codeBox} accessibilityLabel={code ? `Mã ghép ${code.code.split('').join(' ')}` : 'Đang lấy mã'}>
+      <H1>{t('ca02.tieu_de.ma_cua_con')}</H1>
+      <P big>{t('ca02.doan.dua_ma_nay_cho_bo')}</P>
+      <View style={s.codeBox} accessibilityLabel={code ? t('ca02.nhan_doc.ma_ghep', { code: code.code.split('').join(' ') }) : t('ca02.nhan_doc.dang_lay_ma')}>
         <Text style={s.code} selectable={false}>
           {code && !expired ? code.code.split('').join(' ') : '· · · · · ·'}
         </Text>
       </View>
-      {expired ? <Notice>Mã hết hạn rồi. Con bấm "Lấy mã mới" nhé.</Notice> : null}
+      {expired ? <Notice>{t('ca02.thong_bao.ma_het_han_roi_con')}</Notice> : null}
       {note ? <Notice kind="info">{note}</Notice> : null}
       {error ? <Notice>{error}</Notice> : null}
-      <Btn big label="Bố mẹ đã nhập" onPress={() => void check(true)} busy={checking} disabled={!code || expired} />
-      <Btn big kind="secondary" label="Lấy mã mới" onPress={() => void newCode()} />
-      <Btn kind="secondary" label="Quay lại" onPress={() => router.back()} />
+      <Btn big label={t('ca02.nut.bo_me_da_nhap')} onPress={() => void check(true)} busy={checking} disabled={!code || expired} />
+      <Btn big kind="secondary" label={t('ca02.nut.lay_ma_moi')} onPress={() => void newCode()} />
+      <Btn kind="secondary" label={t('ca02.nut.quay_lai')} onPress={() => router.back()} />
     </Screen>
   );
 }

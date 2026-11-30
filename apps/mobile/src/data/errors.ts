@@ -5,6 +5,8 @@
 //  2. Thất bại cần đếm (pair_confirm mã sai, unlink_device PIN sai, pair_accept quá hạn): HTTP 200 với
 //     {"ok": false, "error": {code, rule, message_vi, attempts_left?, locked_until?}}. `apiErrorFromFailure` đổi sang ApiError.
 
+import { t } from '../content/cau-chu.ts';
+
 export type ApiErrorCode =
   | 'UNAUTHENTICATED'
   | 'PLAN_REQUIRED'
@@ -53,26 +55,26 @@ export class ApiError extends Error {
 }
 
 export const FALLBACK_MESSAGES: Record<ApiErrorCode, string> = {
-  UNAUTHENTICATED: 'Bạn cần đăng nhập lại.',
-  PLAN_REQUIRED: 'Cần gói dùng thử hoặc Premium để làm việc này.',
-  DEVICE_KEY_LIMIT: 'Gói hiện tại đã dùng hết khóa ghép máy của con. Hãy hủy liên kết một máy hoặc nâng cấp gói để ghép thêm.',
-  TRIAL_USED: 'Máy này, email này hoặc gia đình này đã dùng thử rồi, nên không dùng thử lại được. Bạn có thể nâng cấp Premium.',
-  TERMS_REQUIRED: 'Bạn cần đồng ý Điều khoản sử dụng trước khi tạo gia đình.',
-  FORBIDDEN: 'Bạn chưa có quyền làm việc này.',
-  FROZEN: 'Gia đình đang tạm dừng app, chưa làm được việc này.',
-  VALIDATION: 'Thông tin chưa hợp lệ. Bạn kiểm tra lại giúp mình nhé.',
-  NOT_FOUND: 'Không tìm thấy thông tin này.',
-  FEATURE_OFF: 'Mục này chưa mở ở bản thử.',
-  BLOCKED_H4: 'Việc này chưa mở ở bản thử, mình chưa làm được.',
-  CONFLICT_REV: 'Dữ liệu vừa có thay đổi. Bạn thử lại nhé.',
-  LOCKED: 'Dữ liệu đang bị khóa. Bạn thử lại sau nhé.',
-  PAL_LOCKED: 'Pal đang tạm dừng. Mình sẽ báo khi Pal trò chuyện lại được nhé.',
-  OTP_INVALID: 'Mã không đúng hoặc đã hết hạn. Bạn kiểm tra lại hoặc xin mã mới.',
-  RATE_LIMITED: 'Bạn thử quá nhiều lần. Chờ một lúc rồi thử lại nhé.',
-  EMAIL_INVALID: 'Email này chưa đúng. Bạn kiểm tra lại giúp mình nhé.',
-  AUTH_DISABLED: 'Cách đăng nhập này chưa được bật. Báo người phụ trách app giúp mình nhé.',
-  NETWORK: 'Chưa kết nối được mạng. Bạn kiểm tra mạng rồi thử lại.',
-  UNKNOWN: 'Có lỗi xảy ra. Bạn thử lại sau nhé.',
+  UNAUTHENTICATED: t('loi.unauthenticated'),
+  PLAN_REQUIRED: t('loi.plan_required'),
+  DEVICE_KEY_LIMIT: t('loi.device_key_limit'),
+  TRIAL_USED: t('loi.trial_used'),
+  TERMS_REQUIRED: t('loi.terms_required'),
+  FORBIDDEN: t('loi.forbidden'),
+  FROZEN: t('loi.frozen'),
+  VALIDATION: t('loi.validation'),
+  NOT_FOUND: t('loi.not_found'),
+  FEATURE_OFF: t('loi.feature_off'),
+  BLOCKED_H4: t('loi.blocked_h4'),
+  CONFLICT_REV: t('loi.conflict_rev'),
+  LOCKED: t('loi.locked'),
+  PAL_LOCKED: t('loi.pal_locked'),
+  OTP_INVALID: t('loi.otp_invalid'),
+  RATE_LIMITED: t('loi.rate_limited'),
+  EMAIL_INVALID: t('loi.email_invalid'),
+  AUTH_DISABLED: t('loi.auth_disabled'),
+  NETWORK: t('loi.network'),
+  UNKNOWN: t('loi.unknown'),
 };
 
 const SERVER_CODES: ReadonlySet<string> = new Set([
@@ -158,12 +160,12 @@ export function errorMessage(err: unknown): string {
 
 /** "15 phút", "1 giờ 30 phút", "ít giây". Làm tròn lên theo phút để không hẹn sớm hơn thực tế. */
 export function formatWait(ms: number): string {
-  if (!(ms > 0)) return 'ít giây';
+  if (!(ms > 0)) return t('loi.cau.it_giay');
   const totalMin = Math.ceil(ms / 60_000);
-  if (totalMin < 60) return `${totalMin} phút`;
+  if (totalMin < 60) return t('loi.cau.phut', { totalMin });
   const h = Math.floor(totalMin / 60);
   const m = totalMin % 60;
-  return m === 0 ? `${h} giờ` : `${h} giờ ${m} phút`;
+  return m === 0 ? t('loi.cau.gio', { h }) : t('loi.cau.gio_phut', { h, m });
 }
 
 /**
@@ -173,13 +175,13 @@ export function formatWait(ms: number): string {
 export function pinWrongMessage(attemptsLeft: number | null, lockedUntil: string | null, nowMs: number): string {
   if (lockedUntil) {
     const wait = Date.parse(lockedUntil) - nowMs;
-    return `PIN chưa đúng. Bạn đã nhập sai nhiều lần nên mình tạm khóa việc này. Bạn thử lại sau khoảng ${formatWait(wait)} nhé.`;
+    return t('loi.cau.pin_chua_dung_ban_da', { formatWait: formatWait(wait) });
   }
   if (attemptsLeft !== null && attemptsLeft <= 1) {
-    return 'PIN chưa đúng. Bạn còn 1 lần thử, sai nữa mình sẽ tạm khóa việc này.';
+    return t('loi.cau.pin_chua_dung_ban_con');
   }
-  if (attemptsLeft !== null) return `PIN chưa đúng. Bạn còn ${attemptsLeft} lần thử.`;
-  return 'PIN chưa đúng. Bạn thử lại nhé.';
+  if (attemptsLeft !== null) return t('loi.cau.pin_chua_dung_ban_con_2', { attemptsLeft });
+  return t('loi.cau.pin_chua_dung_ban_thu');
 }
 
 /**

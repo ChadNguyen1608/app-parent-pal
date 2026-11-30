@@ -6,8 +6,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { clearEvents, listEvents, type LabEvent } from './db';
 import { startNotificationLogging } from './notification-log';
 import { REMINDER_DELAY_S, resetLabData, setupNotifications, testPush, testReminder } from './tests';
+import { t } from '@/content/cau-chu';
 
-const KIND_NAMES: Record<string, string> = { nhac: 'Nhắc giờ', day: 'Đẩy' };
+const KIND_NAMES: Record<string, string> = { nhac: t('lab.nhac.nhac_gio'), day: t('lab.day.day') };
 
 function fmtTime(ms: number) {
   const d = new Date(ms);
@@ -18,7 +19,7 @@ function fmtTime(ms: number) {
 function fmtDelta(ms: number | null) {
   if (ms === null) return '';
   const s = ms / 1000;
-  return `${s >= 0 ? '+' : '-'}${Math.abs(s).toFixed(1)} giây`;
+  return t('lab.cau.giay', { dau: s >= 0 ? '+' : '-', so: Math.abs(s).toFixed(1) });
 }
 
 export function LabScreen() {
@@ -39,7 +40,7 @@ export function LabScreen() {
     try {
       setMessage(await fn());
     } catch (e) {
-      setMessage(`Lỗi: ${e instanceof Error ? e.message : String(e)}`);
+      setMessage(t('lab.cau.loi', { loi: e instanceof Error ? e.message : String(e) }));
     } finally {
       setBusy(false);
       refresh();
@@ -47,16 +48,16 @@ export function LabScreen() {
   };
 
   const buttons = [
-    { title: '1. Nhắc giờ', hint: `Hẹn thông báo sau ${REMINDER_DELAY_S} giây`, onPress: () => run(testReminder) },
-    { title: '2. Thông báo đẩy', hint: 'Tự gửi đẩy về máy này (cần Firebase)', onPress: () => run(testPush) },
-    { title: 'Xóa dữ liệu để test lại', hint: 'Xóa nhật ký và nhắc đã hẹn', onPress: () => run(resetLabData) },
+    { title: t('lab.tieu_de.1_nhac_gio'), hint: t('lab.hint.hen_thong_bao_sau_giay', { reminderDelayS: REMINDER_DELAY_S }), onPress: () => run(testReminder) },
+    { title: t('lab.tieu_de.2_thong_bao_day'), hint: t('lab.hint.tu_gui_day_ve_may'), onPress: () => run(testPush) },
+    { title: t('lab.tieu_de.xoa_du_lieu_de_test'), hint: t('lab.hint.xoa_nhat_ky_va_nhac'), onPress: () => run(resetLabData) },
   ];
 
   return (
     <SafeAreaView style={styles.root}>
       <ScrollView contentContainerStyle={styles.content}>
-        <Text style={styles.title}>Đo nhắc giờ</Text>
-        <Text style={styles.sub}>Chỉ có ở bản nội bộ. Kết quả ghi ở nhật ký bên dưới.</Text>
+        <Text style={styles.title}>{t('lab.chu.do_nhac_gio')}</Text>
+        <Text style={styles.sub}>{t('lab.chu.chi_co_o_ban_noi')}</Text>
         {buttons.map((b) => (
           <Pressable key={b.title} disabled={busy} onPress={b.onPress} style={({ pressed }) => [styles.btn, (pressed || busy) && styles.pressed]}>
             <Text style={styles.btnTitle}>{b.title}</Text>
@@ -65,12 +66,12 @@ export function LabScreen() {
         ))}
         {message !== '' && <Text style={styles.message}>{message}</Text>}
         <View style={styles.logHeader}>
-          <Text style={styles.logTitle}>Nhật ký sự kiện</Text>
+          <Text style={styles.logTitle}>{t('lab.chu.nhat_ky_su_kien')}</Text>
           <Pressable onPress={() => { clearEvents(); refresh(); }}>
-            <Text style={styles.clear}>Xóa nhật ký</Text>
+            <Text style={styles.clear}>{t('lab.chu.xoa_nhat_ky')}</Text>
           </Pressable>
         </View>
-        {events.length === 0 && <Text style={styles.empty}>Chưa có sự kiện.</Text>}
+        {events.length === 0 && <Text style={styles.empty}>{t('lab.chu.chua_co_su_kien')}</Text>}
         {events.map((e) => (
           <View key={e.id} style={styles.event}>
             <Text style={styles.eventHead}>
@@ -79,9 +80,7 @@ export function LabScreen() {
             </Text>
             <Text style={styles.eventBody}>{e.label}</Text>
             {e.scheduledAt !== null && (
-              <Text style={styles.eventMeta}>
-                Hẹn {fmtTime(e.scheduledAt)} · thật {fmtTime(e.actualAt)} · lệch {fmtDelta(e.deltaMs)}
-              </Text>
+              <Text style={styles.eventMeta}>{t('lab.chu.hen_that_lech', { fmtTime: fmtTime(e.scheduledAt), fmtTime2: fmtTime(e.actualAt), fmtDelta: fmtDelta(e.deltaMs) })}</Text>
             )}
           </View>
         ))}

@@ -4,6 +4,7 @@ import { PIN_LENGTH, checkPin } from '@/data/validate';
 import { useApp } from '@/state/app';
 import { Btn, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
+import { t } from '@/content/cau-chu';
 
 // CA-12 Nhập Parent PIN để hủy kết nối. Máy chủ kiểm PIN, đếm lần sai và khóa; lời hiện ngay trong màn (không popup):
 // "còn N lần thử" hoặc "tạm khóa, thử lại sau X phút". Máy con gửi kèm binding_epoch; epoch cũ (CONFLICT_REV) thì đọc lại liên kết.
@@ -23,7 +24,7 @@ export default function NhapPin() {
       // Chưa biết epoch (hiếm): đọc lại liên kết trước, không gửi thiếu epoch.
       const ok = await act.run(async () => {
         if (!(await refreshBinding())) return;
-        setReloaded('Mình vừa tải lại thông tin kết nối. Con nhập PIN lại nhé.');
+        setReloaded(t('ca12.cau.minh_vua_tai_lai_thong'));
       });
       if (!ok) setPin('');
       return;
@@ -40,7 +41,7 @@ export default function NhapPin() {
   async function reload() {
     await act.run(async () => {
       const still = await refreshBinding();
-      if (still) setReloaded('Mình đã tải lại thông tin kết nối. Con nhập PIN lại nhé.');
+      if (still) setReloaded(t('ca12.cau.minh_da_tai_lai_thong'));
     });
   }
 
@@ -48,13 +49,13 @@ export default function NhapPin() {
 
   return (
     <Screen big>
-      <H1>Cần bố mẹ nhập PIN</H1>
-      <P big>Chỉ bố mẹ hủy được kết nối. Nhờ bố mẹ nhập PIN.</P>
-      <Field label={`PIN (${PIN_LENGTH} số)`} value={pin} onChangeText={(t) => { setPin(t.replace(/\D/g, '').slice(0, PIN_LENGTH)); setFieldError(null); }} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} error={fieldError} />
+      <H1>{t('ca12.tieu_de.can_bo_me_nhap_pin')}</H1>
+      <P big>{t('ca12.doan.chi_bo_me_huy_duoc')}</P>
+      <Field label={t('ca12.nhan.pin_so', { pinLength: PIN_LENGTH })} value={pin} onChangeText={(t) => { setPin(t.replace(/\D/g, '').slice(0, PIN_LENGTH)); setFieldError(null); }} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} error={fieldError} />
       {act.error ? <Notice>{act.error}</Notice> : null}
       {reloaded ? <Notice kind="info">{reloaded}</Notice> : null}
-      {conflict ? <Btn big kind="secondary" label="Tải lại thông tin kết nối" onPress={() => void reload()} busy={act.busy} /> : null}
-      <Btn big kind="danger" label="Hủy kết nối" onPress={submit} busy={act.busy} />
+      {conflict ? <Btn big kind="secondary" label={t('ca12.nut.tai_lai_thong_tin_ket')} onPress={() => void reload()} busy={act.busy} /> : null}
+      <Btn big kind="danger" label={t('ca12.nut.huy_ket_noi')} onPress={submit} busy={act.busy} />
     </Screen>
   );
 }

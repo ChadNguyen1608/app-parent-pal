@@ -29,6 +29,34 @@ APP_VARIANT=child  npx expo config --json
 
 Không chạy được bằng Expo Go (có module native). Chạy thử trên máy cần development build; xem phần dưới.
 
+## Câu chữ
+
+Mọi chữ tiếng Việt người dùng thấy nằm trong **một bảng**: `src/content/cau-chu.ts` (`CAU_CHU`). Mã gọi `t('khóa', { biến })`; không viết chữ thẳng trong màn hình hay thành phần giao diện.
+
+Mỗi câu có: `vi` (câu hiển thị, `{ten}` là chỗ điền biến), `man` (mã màn: PA-32, CA-21...; `PA:tên-route` là màn chưa có mã, `CHUNG` là dùng nhiều màn, `LAB` là màn đo nội bộ), `trang_thai`, `ghi_chu`. Khóa đặt theo `<màn>.<vị trí>.<ý chính>`, ví dụ `pa32.nut.dong_y`, `ca21.cau.khong_khoe`.
+
+| trang_thai | Nghĩa |
+|---|---|
+| `tam` | Chưa duyệt (trước đây ghi "(tạm)" trong câu). Người dùng không thấy chữ "(tạm)" nữa |
+| `wireframe` | Nguyên văn wireframe đã duyệt |
+| `da_duyet` | Chủ sản phẩm đã duyệt; chỉ script nhập CSV đặt giá trị này |
+
+**Sửa một vài câu:** sửa thẳng `vi` trong `cau-chu.ts` (mỗi câu một dòng, chuỗi viết kiểu JSON, giữ nguyên các `{biến}`), rồi chạy kiểm.
+
+**Sửa hàng loạt qua bảng tính (quy trình duyệt):**
+
+```bash
+cd apps/mobile
+node scripts/cau-chu-csv.mjs --export cau-chu.csv   # cột: key, man, trang_thai, cau_hien_tai, cau_sua, ghi_chu
+# Chủ sản phẩm mở bằng Excel/Google Sheets, điền cột cau_sua cho câu muốn đổi
+# HOẶC điền cau_sua = đúng câu hiện tại để duyệt nguyên văn. Để trống = không đụng tới.
+node scripts/cau-chu-csv.mjs --import cau-chu.csv   # ghi đè vi, đổi trang_thai thành da_duyet
+```
+
+Script nhập từ chối (và không ghi gì) nếu có khóa lạ hoặc câu sửa khác tập `{biến}` của câu cũ (thêm `--force` nếu cố ý). Sau khi nhập: `git diff` xem lại, chạy `npx tsc --noEmit` và `npm test`; nếu câu hiển thị đổi thì ảnh chuẩn Playwright đổi theo (cập nhật bằng nhãn PR `cap-nhat-anh-chuan`).
+
+**Chống tái phát:** `test/cau-chu.test.ts` quét `src/app`, `src/ui`, `src/data`, `src/state`, `src/types`, `src/lab` và báo lỗi nếu còn chuỗi có chữ Việt có dấu, chữ trần trong JSX hoặc thuộc tính hiển thị (`label`, `title`...) nằm ngoài bảng. Ngoại lệ (có lý do) nằm ở `EXCEPT_FILES` trong test đó: `data/mock.ts` (lời máy chủ giả lập), `lab/tests.ts` và `lab/notification-log.ts` (nhật ký đo nội bộ). Chữ mới thì thêm vào bảng, không thêm ngoại lệ. Nội dung Điều khoản (`dieu_khoan.*`) cũng nằm trong bảng; `src/content/dieu-khoan.ts` chỉ giữ cấu trúc (số mục, thứ tự).
+
 ## Đo nhắc giờ (`src/lab`)
 
 Rút gọn từ `mobile/src/lab` (D-50): nút hẹn nhắc sau 60 giây, nút thông báo đẩy, nhật ký SQLite ghi giờ hẹn, giờ thật, độ lệch, % pin. Đã bỏ vùng GPS, ghi âm, chụp ảnh. Màn mở ở route `/lab`, có đường vào ở tab "Gia đình" (parent) và "Của con" (child). Chỉ bật khi `extra.labEnabled` (hiện cả hai biến thể đều bật vì chỉ có bản nội bộ; tắt ở bản gia đình thật bằng cờ `lab` trong `app.config.ts`).
