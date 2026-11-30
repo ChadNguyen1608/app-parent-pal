@@ -1,8 +1,8 @@
 # Bảng 2: Môi trường & Chủ thể (v2, 27/11)
 
 Bảng này được tổ chức lại từ bản nháp của người dùng, sau đó đã áp một vòng phản biện độc lập (agent Sonnet: 21 mục phản biện, 11 nguồn tìm được, trong đó 9 nguồn dùng được).
-- File duyệt: `excel/cau-truc-bang-02-moi-truong-chu-the.xlsx`
-- Dữ liệu: `data/b02.json`
+- File duyệt: `human-review-table/cau-truc-bang-02-moi-truong-chu-the.xlsx`
+- Dữ liệu: `ai-data-gen/b02.json`
 - Mã sinh bảng: `build_b02.py` (chưa đưa vào repo)
 
 Nguyên tắc: Bảng 2 mô tả điều kiện và con người quanh trẻ, không mô tả đặc điểm của trẻ.

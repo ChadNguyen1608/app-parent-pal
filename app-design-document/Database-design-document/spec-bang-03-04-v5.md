@@ -3,10 +3,10 @@
 Trạng thái: bản nháp tốt nhất sau phản biện độc lập (67 mục). Đã áp dụng quyết định của người duyệt ngày 27/11.
 
 File duyệt (tách từ `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo):
-- `excel/cau-truc-bang-03-hoat-dong.xlsx`: Hoạt động, Chủ đề môn học, Tình huống làm bối cảnh.
-- `excel/cau-truc-bang-04-phuong-phap.xlsx`: Phương pháp, Dụng cụ – Kỹ thuật, Bài luyện.
+- `human-review-table/cau-truc-bang-03-hoat-dong.xlsx`: Hoạt động, Chủ đề môn học, Tình huống làm bối cảnh.
+- `human-review-table/cau-truc-bang-04-phuong-phap.xlsx`: Phương pháp, Dụng cụ – Kỹ thuật, Bài luyện.
 
-Dữ liệu: `data/activities_v5.json`, `data/methods_v5.json`, `data/tools_v5.json`, `data/bl_v5.json`, `data/chu_de_v5.json`, `data/sit_tam_v5.json`.
+Dữ liệu: `ai-data-gen/activities_v5.json`, `ai-data-gen/methods_v5.json`, `ai-data-gen/tools_v5.json`, `ai-data-gen/bl_v5.json`, `ai-data-gen/chu_de_v5.json`, `ai-data-gen/sit_tam_v5.json`.
 
 ## 1. Khái niệm
 | Lớp | Câu hỏi | Ví dụ |
