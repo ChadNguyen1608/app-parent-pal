@@ -40,6 +40,10 @@ Nguồn nhập bước 1–2 là các bản Markdown xuất đã lưu trên máy
 
 - Canvas "Parent-Pal nấc 1 – Wireframe và prototype" trên claude.ai (riêng tư của chủ sản phẩm): 39 màn, bấm thử được. Luồng đã duyệt (D-47).
 
+## Thiết kế cơ sở dữ liệu cho Pal
+
+- [Mục lục thiết kế dữ liệu](Database-design-document/README.md) — nháp AI 29/11/2026, cấu trúc đã duyệt: Bảng 1 Con người, Bảng 2 Môi trường & Chủ thể, Bảng 3 Hoạt động, Bảng 4 Phương pháp, bảng ưu tiên kỹ năng (UT), chuyên đề (CDE-01 Du học), quy tắc trả lời theo 3 luồng.
+
 ## 12–15. Kiến trúc, Tech Spec, kế hoạch dev
 
 - [12.1 Kiến trúc hệ thống nấc 1](12_System_Architecture/Architecture_12_1_System_Architecture.md) — nháp AI; 4 lựa chọn chờ chủ sản phẩm (D-46a/b/c, LQ-08).

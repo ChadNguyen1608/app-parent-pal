@@ -1,0 +1,202 @@
+[
+ {
+  "code": "THAN-01",
+  "name": "Dinh dưỡng & Chuyển hóa",
+  "core": "NM-01 Thể chất & Sinh học (Thân)"
+ },
+ {
+  "code": "THAN-02",
+  "name": "Giấc ngủ & Nhịp sinh học",
+  "core": "NM-01 Thể chất & Sinh học (Thân)"
+ },
+ {
+  "code": "THAN-03",
+  "name": "Vận động & Năng lực thể chất",
+  "core": "NM-01 Thể chất & Sinh học (Thân)"
+ },
+ {
+  "code": "THAN-04",
+  "name": "Hệ thần kinh & Giác quan",
+  "core": "NM-01 Thể chất & Sinh học (Thân)"
+ },
+ {
+  "code": "THAN-05",
+  "name": "Sinh tồn & Bảo vệ cơ thể",
+  "core": "NM-01 Thể chất & Sinh học (Thân)"
+ },
+ {
+  "code": "TAM-01",
+  "name": "Sự gắn bó & An toàn tâm lý",
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+ },
+ {
+  "code": "TAM-02",
+  "name": "Tự nhận thức nội tâm",
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+ },
+ {
+  "code": "TAM-03",
+  "name": "Điều tiết & Quản lý cảm xúc",
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+ },
+ {
+  "code": "TAM-04",
+  "name": "Khả năng phục hồi tâm lý",
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+ },
+ {
+  "code": "TAM-05",
+  "name": "Sự bình an, Lòng biết ơn & Niềm vui sống",
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+ },
+ {
+  "code": "DUC-01",
+  "name": "Trung thực & Chính trực",
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+ },
+ {
+  "code": "DUC-02",
+  "name": "Trách nhiệm & Nghĩa vụ",
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+ },
+ {
+  "code": "DUC-03",
+  "name": "Lòng trắc ẩn & Thấu cảm xã hội",
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+ },
+ {
+  "code": "DUC-04",
+  "name": "Tôn trọng & Công bằng",
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+ },
+ {
+  "code": "DUC-05",
+  "name": "Mục đích sống & Cống hiến (Ikigai)",
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+ },
+ {
+  "code": "TQ-01",
+  "name": "Kỷ luật bản thân",
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+ },
+ {
+  "code": "TQ-02",
+  "name": "Thiết lập mục tiêu & Lập kế hoạch",
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+ },
+ {
+  "code": "TQ-03",
+  "name": "Quản lý thời gian",
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+ },
+ {
+  "code": "TQ-04",
+  "name": "Kiên trì & Hoàn tất mục tiêu",
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+ },
+ {
+  "code": "TD-01",
+  "name": "Tò mò",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-02",
+  "name": "Ngôn ngữ & Đọc hiểu",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-03",
+  "name": "Tư duy phản biện",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-04",
+  "name": "Tư duy sáng tạo",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-05",
+  "name": "Tư duy hệ thống & Logic",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-06",
+  "name": "Phân tích & Giải quyết vấn đề",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-07",
+  "name": "Kỹ năng tự học",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "TD-08",
+  "name": "Cảm thụ thẩm mỹ & nghệ thuật",
+  "core": "TT-02 Tư duy & Học tập (Trí)"
+ },
+ {
+  "code": "GT-01",
+  "name": "Lắng nghe thấu cảm",
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+ },
+ {
+  "code": "GT-02",
+  "name": "Giao tiếp & Diễn đạt",
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+ },
+ {
+  "code": "GT-03",
+  "name": "Hợp tác & Làm việc nhóm",
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+ },
+ {
+  "code": "GT-04",
+  "name": "Đàm phán & Giải quyết xung đột",
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+ },
+ {
+  "code": "GT-05",
+  "name": "Dẫn dắt",
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+ },
+ {
+  "code": "DS-01",
+  "name": "Ra quyết định",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-02",
+  "name": "Quản lý dự án & Nguồn lực",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-03",
+  "name": "Thích nghi & Linh hoạt",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-04",
+  "name": "Tự lập sinh hoạt",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-05",
+  "name": "Quản lý tài chính cá nhân",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-06",
+  "name": "Sử dụng công nghệ & AI",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-07",
+  "name": "An toàn thông tin & Văn hóa số",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ },
+ {
+  "code": "DS-08",
+  "name": "Cân bằng số (Digital Wellbeing)",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+ }
+]

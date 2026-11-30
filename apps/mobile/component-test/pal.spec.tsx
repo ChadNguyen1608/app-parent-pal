@@ -13,7 +13,7 @@ jest.mock('expo-router', () => {
 });
 
 async function setup(opts: Parameters<typeof createMockApi>[0] = {}, mutate?: (api: Api) => void) {
-  const api = createMockApi({ latencyMs: 0, ...opts });
+  const api = createMockApi({ latencyMs: 0, termsAccepted: true, ...opts });
   await api.auth.sendEmailOtp('test.gia@example.com');
   await api.auth.verifyEmailOtp('test.gia@example.com', '123456');
   await api.familyCreate('chị Lan');

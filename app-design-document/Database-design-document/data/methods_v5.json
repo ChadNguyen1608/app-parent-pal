@@ -1,0 +1,273 @@
+[
+ {
+  "code": "MH-01",
+  "name": "Học qua dự án (Project-Based Learning)",
+  "phil": "TL-01, TL-05",
+  "mech": "Câu hỏi mở, vấn đề thực tế → lập kế hoạch nhóm → làm sản phẩm hữu hình → báo cáo, phản biện.",
+  "nguon": [],
+  "bang_chung": "chưa ghi nguồn trong Bảng 04",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-02",
+  "name": "Lớp học đảo ngược (Flipped Classroom)",
+  "phil": "TL-04, TL-01",
+  "mech": "Ở nhà tự xem video, đọc tài liệu nền → trên lớp dành thời gian làm bài khó, thảo luận, giải đáp.",
+  "nguon": [],
+  "bang_chung": "chưa ghi nguồn trong Bảng 04. Cơ chế của lớp học; ít dùng ở gia đình",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-03",
+  "name": "Montessori",
+  "phil": "TL-01, TL-02",
+  "mech": "Môi trường chuẩn bị sẵn (giáo cụ vừa tầm tay) + chu kỳ làm việc tự chọn + giáo cụ tự kiểm soát lỗi.",
+  "nguon": [
+   "NG-119",
+   "NG-121",
+   "NG-122",
+   "NG-124"
+  ],
+  "bang_chung": "có thử nghiệm xổ số và RCT quốc gia; phân tích gộp 2023",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-04",
+  "name": "Chu trình HighScope (Lập kế hoạch – Làm – Nhìn lại)",
+  "phil": "TL-01, TL-04",
+  "mech": "Trẻ tự lập kế hoạch → làm hoạt động tự chọn → kể lại và đánh giá kết quả cùng người lớn.",
+  "nguon": [
+   "NG-131"
+  ],
+  "bang_chung": "Perry Preschool (123 trẻ, nhóm phát triển có lợi ích liên quan). Perry Preschool chỉ là bằng chứng ở mầm non; dùng cho trẻ lớn là cách làm chung \"lập kế hoạch – làm – nhìn lại\", không suy ra lợi ích dài hạn",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-05",
+  "name": "Reggio Emilia",
+  "phil": "TL-02, TL-01",
+  "mech": "Coi trọng \"100 ngôn ngữ của trẻ\" (nghệ thuật, ánh sáng, thiên nhiên); giáo viên ghi chép quá trình tư duy của trẻ.",
+  "nguon": [
+   "NG-129"
+  ],
+  "bang_chung": "chỉ có mô tả của tổ chức phương pháp",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-06",
+  "name": "Trò chơi hóa (Gamification)",
+  "phil": "TL-03, TL-05",
+  "mech": "Biến một việc vốn không phải trò chơi (dọn đồ, tập thói quen, luyện tập) thành thử thách có lượt, cấp độ, đếm giờ. Động lực nằm ở thử thách và niềm vui; không dùng phần thưởng vật chất kéo dài, không dùng đồ ăn làm thưởng.",
+  "nguon": [],
+  "bang_chung": "chưa ghi nguồn trong Bảng 04",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-07",
+  "name": "Học vi mô (Micro-learning)",
+  "phil": "TL-03, TL-04",
+  "mech": "Chia kiến thức, kỹ năng thành chặng ngắn 10–15 phút, mỗi chặng 1 mục tiêu, có phản hồi ngay.",
+  "nguon": [],
+  "bang_chung": "chưa ghi nguồn trong Bảng 04",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-08",
+  "name": "Đối thoại Socratic",
+  "phil": "TL-04, TL-02",
+  "mech": "Người dẫn không đưa đáp án mà dùng chuỗi câu hỏi gợi mở, phản biện để người học tự thấy lỗ hổng tư duy.",
+  "nguon": [],
+  "bang_chung": "chưa ghi nguồn trong Bảng 04",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-09",
+  "name": "STEM / STEAM",
+  "phil": "TL-01, TL-04",
+  "mech": "Tích hợp khoa học, công nghệ, kỹ thuật, nghệ thuật, toán qua quy trình thiết kế: Hỏi → Tưởng tượng → Chế tạo → Cải tiến.",
+  "nguon": [
+   "NG-157",
+   "NG-158",
+   "NG-160"
+  ],
+  "bang_chung": "tổng quan; hiệu quả ở tuổi đi học",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-10",
+  "name": "Dạy học theo trạm (Station Rotation)",
+  "phil": "TL-04, TL-01",
+  "mech": "Chia thành vài trạm nhỏ trong nhà hoặc ngoài sân, con lần lượt qua từng trạm (bản gia đình của dạy học theo trạm).",
+  "nguon": [],
+  "bang_chung": "chưa ghi nguồn trong Bảng 04",
+  "chuyen_tu": null,
+  "moi": false
+ },
+ {
+  "code": "MH-11",
+  "name": "Làm mẫu – cùng làm – tự làm (chuyển giao dần)",
+  "phil": "TL-04, TL-03",
+  "mech": "Người lớn làm mẫu → làm cùng con → con tự làm khi đã an toàn và thành thạo. Chỉ chuyển sang bước tự làm khi con làm đúng ít nhất 3 lần liền có người lớn bên cạnh và nói lại được quy tắc an toàn [MĐ]. Việc có rủi ro (dao, bếp, nước, điện, đường phố) luôn có quy tắc an toàn riêng ở cột an toàn.",
+  "nguon": [],
+  "bang_chung": "khuyến nghị thực hành (chuyển giao dần trách nhiệm); chưa có nguồn trong kho",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-12",
+  "name": "Học qua trải nghiệm và phản tư (chu trình Kolb)",
+  "phil": "TL-01, TL-02",
+  "mech": "Trải nghiệm thật → nói lại điều đã thấy, đã cảm thấy → rút ra bài học → thử lại theo cách mới. Với trẻ mầm non chỉ hỏi 1–2 câu ngắn (\"con thích gì nhất?\").",
+  "nguon": [],
+  "bang_chung": "chưa có nguồn trong kho",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-13",
+  "name": "Nhịp sinh hoạt và kể chuyện (Steiner/Waldorf)",
+  "phil": "TL-02",
+  "mech": "Nuôi dưỡng qua kể chuyện giàu hình ảnh, thủ công, âm nhạc và nghệ thuật tự nhiên trong nhịp ngày, tuần đều đặn.",
+  "nguon": [
+   "NG-130"
+  ],
+  "bang_chung": "NG-130 chỉ nói về việc học đọc muộn hơn vẫn bắt kịp; chưa có nguồn về cả phương pháp. Chỉ dùng cho hoạt động kể chuyện, thủ công, nghệ thuật; thói quen gia đình dùng MH-22",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-14",
+  "name": "Giờ chơi con dẫn (child-directed play)",
+  "phil": "TL-02",
+  "mech": "Con chọn trò và dẫn; người lớn làm theo, mô tả và khen cụ thể; không hỏi dồn, không chỉ bảo.",
+  "nguon": [
+   "NG-216"
+  ],
+  "bang_chung": "thành phần của liệu pháp PCIT (lâm sàng); dùng ở gia đình là suy rộng",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-15",
+  "name": "Kỷ luật tích cực và hệ quả tự nhiên",
+  "phil": "TL-02, TL-03",
+  "mech": "Thống nhất luật trước; khi con chưa làm theo thì dùng hệ quả tự nhiên hoặc hợp lý, không phạt, không đe dọa.",
+  "nguon": [
+   "NG-218",
+   "NG-219"
+  ],
+  "bang_chung": "một nghiên cứu không ngẫu nhiên, cha mẹ tự báo cáo",
+  "chuyen_tu": "CC-09",
+  "moi": true
+ },
+ {
+  "code": "MH-16",
+  "name": "Tính nhẩm bằng bàn tính (Soroban)",
+  "phil": "TL-04, TL-03",
+  "mech": "Luyện thao tác trên bàn tính rồi chuyển sang hình dung bàn tính trong đầu để tính nhẩm; luyện ngắn, đều, tăng dần.",
+  "nguon": [
+   "NG-177"
+  ],
+  "bang_chung": "một thử nghiệm ngẫu nhiên ở 1 trường (Ấn Độ), cần lặp lại",
+  "chuyen_tu": "CC-26",
+  "moi": true
+ },
+ {
+  "code": "MH-17",
+  "name": "Kumon (học theo phiếu, tăng dần từng bước nhỏ)",
+  "phil": "TL-03, TL-04",
+  "mech": "Mỗi ngày làm phiếu ngắn vừa sức, chỉ lên mức khi làm đúng và vững; tự sửa lỗi. Không chạy theo tốc độ.",
+  "nguon": [
+   "NG-174",
+   "NG-175",
+   "NG-176"
+  ],
+  "bang_chung": "chưa có đánh giá độc lập đạt chuẩn; một thử nghiệm ở Bangladesh",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-18",
+  "name": "Toán trực quan Cụ thể – Hình ảnh – Trừu tượng (CPA, kiểu Singapore)",
+  "phil": "TL-01, TL-04",
+  "mech": "Học một khái niệm toán qua đồ vật thật → hình vẽ, sơ đồ → ký hiệu số.",
+  "nguon": [
+   "NG-178",
+   "NG-179"
+  ],
+  "bang_chung": "thử nghiệm ngẫu nhiên cụm ở trường (Anh), hiệu quả nhỏ",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-19",
+  "name": "Dạy đọc theo âm (phonics tiếng Anh; âm – vần tiếng Việt)",
+  "phil": "TL-04",
+  "mech": "Dạy mối liên hệ chữ – âm có hệ thống, ghép âm thành tiếng, đọc từ dễ đến khó.",
+  "nguon": [
+   "NG-180",
+   "NG-181"
+  ],
+  "bang_chung": "bằng chứng mạnh cho tiếng Anh ở 5–7 tuổi; chưa có nguồn cho tiếng Việt",
+  "chuyen_tu": "CC-27, CC-37",
+  "moi": true
+ },
+ {
+  "code": "MH-20",
+  "name": "Học bằng tự kiểm tra và ôn ngắt quãng",
+  "phil": "TL-04",
+  "mech": "Tự hỏi – tự trả lời thay vì đọc lại; ôn lại sau khoảng cách tăng dần.",
+  "nguon": [
+   "NG-529"
+  ],
+  "bang_chung": "tổng quan Dunlosky 2013 (đọc qua trang tin)",
+  "chuyen_tu": "CC-35, CC-36",
+  "moi": true
+ },
+ {
+  "code": "MH-21",
+  "name": "Đọc sách đối thoại (dialogic reading)",
+  "phil": "TL-01, TL-02",
+  "mech": "Người lớn hỏi, khen, mở rộng câu trả lời và hỏi lại trong lúc đọc; con dần thành người kể.",
+  "nguon": [
+   "NG-536",
+   "NG-602"
+  ],
+  "bang_chung": "phân tích gộp (chương luận án), hướng dẫn thực hành",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-22",
+  "name": "Nếp sinh hoạt cố định (routine)",
+  "phil": "TL-03, TL-02",
+  "mech": "Cùng giờ, cùng trình tự mỗi ngày hoặc mỗi tuần; có tín hiệu bắt đầu, kết thúc; trẻ nhỏ dùng bảng hình. Không gắn với một trường phái giáo dục.",
+  "nguon": [
+   "NG-608"
+  ],
+  "bang_chung": "hướng dẫn thực hành cho cha mẹ (Raising Children Network)",
+  "chuyen_tu": null,
+  "moi": true
+ },
+ {
+  "code": "MH-23",
+  "name": "Huấn luyện cảm xúc (emotion coaching)",
+  "phil": "TL-02",
+  "mech": "Nhận ra cảm xúc của con → gọi tên → lắng nghe, công nhận → đặt giới hạn cho hành vi → cùng con tìm cách giải quyết.",
+  "nguon": [
+   "NG-515"
+  ],
+  "bang_chung": "hướng dẫn của CDC cho cha mẹ trẻ 2–4 tuổi; dùng cho trẻ lớn là suy rộng",
+  "chuyen_tu": null,
+  "moi": true
+ }
+]
