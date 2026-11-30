@@ -67,7 +67,7 @@ export default function License() {
                   )),
                   <Btn key="release" label={t('license.nut.tra_ve_kho')} kind="secondary" disabled={act.busy} onPress={() => run(() => api.licenseRelease(c.licenseId as string))} />,
                 ]
-              : pool.map((l) => (
+              : pool.slice(0, 1).map((l) => ( // một nút cho mỗi con, dùng license đầu tiên trong kho
                   <Btn key={l.id} label={t('license.nut.cap_cho', { name })} kind="secondary" disabled={act.busy} onPress={() => run(() => api.licenseAssign(l.id, c.childId))} />
                 ))}
           </View>
