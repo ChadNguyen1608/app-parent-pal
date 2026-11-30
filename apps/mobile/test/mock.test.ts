@@ -200,6 +200,68 @@ test('onChange báo khi đăng nhập và đăng xuất', async () => {
   assert.deepEqual(seen, ['mock-child-device', null]);
 });
 
+async function palApi(opts: Parameters<typeof createMockApi>[0] = {}) {
+  const api = createMockApi({ ...fast, ...opts });
+  await api.auth.sendEmailOtp('a@b.vn');
+  await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
+  return api;
+}
+
+test('Pal giả lập: chưa có hộ thì NO_HOUSEHOLD; có hộ thì còn đủ lượt và trừ dần', async () => {
+  const api = await palApi();
+  assert.equal((await api.palQuota()).state, 'NO_HOUSEHOLD');
+  await api.familyCreate('chị Lan');
+  const q = await api.palQuota();
+  assert.deepEqual([q.state, q.limit, q.remaining], ['OK', 20, 20]);
+  const r = await api.palSend({ message: 'Con em hay quấy', idempotencyKey: 'k1' });
+  assert.equal(r.blocked, false);
+  assert.equal(r.remaining, 19);
+  // gửi lặp cùng khóa: câu cũ, không trừ thêm
+  const again = await api.palSend({ message: 'Con em hay quấy', idempotencyKey: 'k1' });
+  assert.deepEqual(again, r);
+  assert.equal((await api.palQuota()).remaining, 19);
+  const h = await api.palHistory();
+  assert.equal(h.messages.length, 2);
+  assert.equal(h.conversationId, r.conversationId);
+});
+
+test('Pal giả lập: lượt hỏi theo gói (FREE 5, TRIAL 20, PREMIUM 100) và my_plan trả đúng số còn lại', async () => {
+  for (const [plan, limit] of [['FREE', 5], ['TRIAL', 20], ['PREMIUM', 100]] as const) {
+    const api = await palApi({ plan });
+    await api.familyCreate('chị Lan');
+    const q = await api.palQuota();
+    assert.deepEqual([q.state, q.tier, q.limit, q.remaining], ['OK', plan, limit, limit]);
+    await api.palSend({ message: 'Con em hay quấy', idempotencyKey: 'kp' });
+    assert.equal((await api.myPlan()).palQuestionsLeft, limit - 1);
+  }
+  const free = await palApi({ plan: 'FREE', palUsed: 5 });
+  await free.familyCreate('chị Lan');
+  assert.equal((await free.palQuota()).state, 'QUOTA');
+  assert.equal((await free.myPlan()).palQuestionsLeft, 0);
+});
+
+test('Pal giả lập: câu nguy cấp bị lớp an toàn chặn, có số khẩn cấp, không tính lượt', async () => {
+  const api = await palApi();
+  await api.familyCreate('chị Lan');
+  const r = await api.palSend({ message: 'Em muốn chết', idempotencyKey: 'k2' });
+  assert.equal(r.blocked, true);
+  assert.match(r.reply, /115/);
+  assert.equal(r.remaining, 20);
+});
+
+test('Pal giả lập: hết lượt thì RATE_LIMITED, bị khóa thì PAL_LOCKED, tắt cờ thì FEATURE_OFF', async () => {
+  const out = await palApi({ palUsed: 20 });
+  await out.familyCreate('chị Lan');
+  assert.equal((await out.palQuota()).state, 'QUOTA');
+  await rejects(out.palSend({ message: 'xin chào', idempotencyKey: 'k3' }), 'RATE_LIMITED');
+  const locked = await palApi({ palState: 'LOCKED' });
+  await locked.familyCreate('chị Lan');
+  await rejects(locked.palSend({ message: 'xin chào', idempotencyKey: 'k4' }), 'PAL_LOCKED');
+  const off = await palApi({ palState: 'OFF' });
+  await off.familyCreate('chị Lan');
+  await rejects(off.palSend({ message: 'xin chào', idempotencyKey: 'k5' }), 'FEATURE_OFF');
+});
+
 test('gói dịch vụ (D-68, D-74): mặc định TRIAL; my_plan theo gói và khóa; FREE không ghép được (PLAN_REQUIRED trước PIN và mã); TRIAL và PREMIUM ghép theo khóa', async () => {
   const mk = async (plan?: 'FREE' | 'TRIAL' | 'PREMIUM') => {
     const api = createMockApi({ ...fast, ...(plan ? { plan } : {}) });
@@ -212,17 +274,17 @@ test('gói dịch vụ (D-68, D-74): mặc định TRIAL; my_plan theo gói và 
   const def = await mk();
   assert.deepEqual(await def.api.myPlan(), {
     tier: 'TRIAL', expired: false, plansMax: 1, editsMax: 3, children: [{ childId: def.childId, plansUsed: 0, editsUsed: 0, editsLeft: 3 }],
-    palQuestionsLeft: null, trialEndsAt: null, trialAvailable: false, trialDays: 7, deviceKeys: 1, deviceKeysUsed: 0,
+    palQuestionsLeft: 20, trialEndsAt: null, trialAvailable: false, trialDays: 7, deviceKeys: 1, deviceKeysUsed: 0,
   });
   const free = await mk('FREE');
   assert.deepEqual(await free.api.myPlan(), {
     tier: 'FREE', expired: false, plansMax: 0, editsMax: 0, children: [{ childId: free.childId, plansUsed: 0, editsUsed: 0, editsLeft: 0 }],
-    palQuestionsLeft: null, trialEndsAt: null, trialAvailable: true, trialDays: 7, deviceKeys: 0, deviceKeysUsed: 0,
+    palQuestionsLeft: 5, trialEndsAt: null, trialAvailable: true, trialDays: 7, deviceKeys: 0, deviceKeysUsed: 0,
   });
   const prem = await mk('PREMIUM');
   assert.deepEqual(await prem.api.myPlan(), {
     tier: 'PREMIUM', expired: false, plansMax: null, editsMax: null, children: [{ childId: prem.childId, plansUsed: 0, editsUsed: 0, editsLeft: null }],
-    palQuestionsLeft: null, trialEndsAt: null, trialAvailable: false, trialDays: 7, deviceKeys: 1, deviceKeysUsed: 0,
+    palQuestionsLeft: 100, trialEndsAt: null, trialAvailable: false, trialDays: 7, deviceKeys: 1, deviceKeysUsed: 0,
   });
 
   for (const { api, childId } of [free]) {

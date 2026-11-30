@@ -127,3 +127,10 @@ test('TRIAL_USED (409, D-72): lấy lời tiếng Việt của máy chủ; thi�
   assert.match(f.userMessage, /đã dùng thử/);
   assert.ok(!/TRIAL_USED|D-72/.test(f.userMessage));
 });
+
+test('PAL_LOCKED: mã của Edge Function pal-chat được nhận ra và có lời dự phòng', () => {
+  const e = apiErrorFromFailure({ error: { code: 'PAL_LOCKED', rule: 'PAL-LOCKED', message_vi: 'Pal đang tạm dừng.' } }, 0);
+  assert.equal(e.code, 'PAL_LOCKED');
+  assert.match(e.userMessage, /Pal đang tạm dừng/);
+  assert.equal(toApiError({ message: 'PAL_LOCKED' }).code, 'PAL_LOCKED');
+});

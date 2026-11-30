@@ -13,6 +13,8 @@ import { PIN_EXISTS_HINT, PIN_REQUIRED_HINT, PIN_REQUIRED_RULE } from '../src/da
 const here = dirname(fileURLToPath(import.meta.url));
 const MIGRATIONS = join(here, '../../../backend/supabase/migrations');
 const API_TS = join(here, '../src/data/api.ts');
+const PAL_HANDLER = join(here, '../../../backend/supabase/functions/pal-chat/handler.ts');
+const EDGE_API = join(here, '../../../backend/supabase/functions/_shared/api.ts');
 
 type Param = { name: string; hasDefault: boolean };
 type Fn = { params: Param[]; body: string };
@@ -84,6 +86,7 @@ const sql = stripComments(loadSql());
 const fns = parseFunctions(sql);
 const granted = grantedToAuthenticated(sql);
 
+let paInvokes: { name: string; body: Record<string, unknown> }[] = [];
 type Call = { fn: string; args: Record<string, unknown> | undefined };
 type Read = { table: string; columns: string[] };
 
@@ -136,7 +139,8 @@ async function driveApi(): Promise<Call[]> {
     pair_accept: { ok: true, replay: false, binding_id: 'b', child_id: 'c', epoch: 2 },
     pair_decline: { ok: true, declined: true },
     unlink_device: { ok: true, unlinked: true, replay: false, epoch: 3 },
-    my_plan: { ok: true, tier: 'TRIAL', expired: false, plans_max: 1, edits_max: 3, children: [{ child_id: 'c', plans_used: 0, edits_used: 0, edits_left: 3 }], pal_questions_left: null, trial_ends_at: null, trial_available: false, trial_days: 7, device_keys: 1, device_keys_used: 0 },
+    pal_quota: { state: 'OK', tier: 'TRIAL', limit: 20, used: 1, remaining: 19 },
+    my_plan: { ok: true, tier: 'TRIAL', expired: false, plans_max: 1, edits_max: 3, children: [{ child_id: 'c', plans_used: 0, edits_used: 0, edits_left: 3 }], pal_questions_left: 20, trial_ends_at: null, trial_available: false, trial_days: 7, device_keys: 1, device_keys_used: 0 },
     trial_start: { ok: true, tier: 'TRIAL', trial_ends_at: 'x' },
     my_family_state: { ok: true, state: 'HOAT_DONG', frozen: false, plan_active: true },
     consent_record: { ok: true, changed: true, replay: false, effective: true },
@@ -157,13 +161,21 @@ async function driveApi(): Promise<Call[]> {
   const query = (table: string, columns: string) => {
     reads.push({ table, columns: columns.split(',').map((c) => c.trim()) });
     const q: Record<string, unknown> = {};
-    for (const f of ['eq', 'neq', 'in', 'is', 'order']) q[f] = () => q;
+    for (const f of ['eq', 'neq', 'in', 'is', 'order', 'limit']) q[f] = () => q;
     const row = table === 'members' ? { household_id: 'h', call_name: 'x', role: 'PRIMARY' } : null;
     q.maybeSingle = async () => ({ data: row, error: null });
     q.then = (ok: (v: unknown) => unknown) => ok({ data: [], error: null });
     return q;
   };
+  const invokes: { name: string; body: Record<string, unknown> }[] = [];
+  paInvokes = invokes;
   const client = {
+    functions: {
+      async invoke(name: string, opts: { body: Record<string, unknown> }) {
+        invokes.push({ name, body: opts.body });
+        return { data: { conversation_id: 'v', reply: 'ok', blocked: false, flags: [], remaining: 18, state: 'OK' }, error: null };
+      },
+    },
     schema: () => ({
       async rpc(fn: string, args?: Record<string, unknown>) {
         calls.push({ fn, args });
@@ -189,6 +201,10 @@ async function driveApi(): Promise<Call[]> {
   await api.pairDecline();
   await api.unlinkDevice('c', '246801', 2);
   await api.unlinkDevice('c', '246801');
+  await api.palQuota();
+  await api.palSend({ message: 'xin chào', conversationId: 'v', childId: 'c', idempotencyKey: 'k' });
+  await api.palSend({ message: 'xin chào', idempotencyKey: 'k' });
+  await api.palHistory();
   await api.myPlan();
   await api.trialStart();
   await api.myFamilyState();
@@ -223,7 +239,7 @@ async function driveApi(): Promise<Call[]> {
 }
 
 test('migration có đủ hàm RPC và phân tích được', () => {
-  for (const f of ['terms_status', 'terms_accept', 'family_create', 'touch_active', 'child_create', 'pair_code_create', 'pair_confirm', 'pair_pending', 'pair_accept', 'pair_decline', 'pin_set', 'unlink_device', 'my_plan', 'trial_start', 'my_family_state']) {
+  for (const f of ['terms_status', 'terms_accept', 'family_create', 'touch_active', 'child_create', 'pair_code_create', 'pair_confirm', 'pair_pending', 'pair_accept', 'pair_decline', 'pin_set', 'unlink_device', 'my_plan', 'trial_start', 'my_family_state', 'pal_quota']) {
     assert.ok(fns.has(f), `migration thiếu app.${f}`);
   }
   assert.deepEqual(fns.get('pair_confirm')!.params, [
@@ -271,6 +287,7 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     pair_accept: ['ok', 'child_id', 'epoch'],
     pair_decline: ['ok'],
     unlink_device: ['ok'],
+    pal_quota: ['state', 'tier', 'limit', 'used', 'remaining'],
     my_plan: ['ok', 'tier', 'expired', 'plans_max', 'edits_max', 'children', 'child_id', 'plans_used', 'edits_used', 'edits_left', 'pal_questions_left', 'trial_ends_at', 'trial_available', 'trial_days', 'device_keys', 'device_keys_used'],
     trial_start: ['ok', 'trial_ends_at'],
     my_family_state: ['ok', 'frozen', 'plan_active'],
@@ -445,4 +462,33 @@ test('chuỗi trạng thái client dùng có trong check của migration', () =>
   for (const v of ['HOAT_DONG', 'DONG_BANG', 'CHO_XOA', 'DA_XOA', 'PRIMARY', 'SUPPORTER', 'OBSERVER', 'HO_SO_CON', 'GIA_DINH', 'NGUOI_LON_ROI', 'CHUA_HOI', 'DANG_BAT', 'DA_RUT', 'MD-CONBAO', 'MD-LICH', 'MD-SUCKHOE', 'KHONG_KHOE', 'DON_SOM', 'GOI_BO_ME', 'DI_UNG', 'THUOC', 'KHAC']) {
     assert.ok(sql.includes(`'${v}'`), `migration không có '${v}'`);
   }
+});
+
+test('Pal: client gọi Edge Function pal-chat với đúng trường mà handler đọc, và đọc đúng trường handler trả', async () => {
+  await driveApi();
+  assert.ok(paInvokes.length >= 2);
+  const handler = readFileSync(PAL_HANDLER, 'utf8');
+  const read = new Set([...handler.matchAll(/\bbody\.(\w+)/g)].map((m) => m[1]));
+  for (const inv of paInvokes) {
+    assert.equal(inv.name, 'pal-chat');
+    for (const k of Object.keys(inv.body)) assert.ok(read.has(k), `client gửi trường '${k}' mà handler pal-chat không đọc`);
+  }
+  for (const need of ['message', 'idempotency_key', 'conversation_id', 'child_id']) assert.ok(read.has(need), `handler không đọc '${need}'`);
+  // Trường trả về mà api.ts đọc: handler (hoặc lõi dùng chung) phải có.
+  for (const f of ['conversation_id', 'reply', 'blocked', 'flags', 'remaining', 'state']) {
+    assert.match(handler, new RegExp(`\\b${f}\\b`), `handler pal-chat không trả '${f}'`);
+  }
+});
+
+test('Pal: mã lỗi PAL_LOCKED và các cột pal_messages mà client đọc có thật ở backend', () => {
+  assert.match(readFileSync(EDGE_API, 'utf8'), /PAL_LOCKED:\s*423/);
+  const src = readFileSync(API_TS, 'utf8');
+  const cols = src.match(/from\('pal_messages'\)\s*\.select\('([^']+)'\)/)?.[1] ?? '';
+  assert.ok(cols, 'không thấy truy vấn pal_messages trong api.ts');
+  const table = sql.match(/create table app\.pal_messages \(([\s\S]*?)\n\);/i)?.[1] ?? '';
+  assert.ok(table, 'migration không có app.pal_messages');
+  for (const c of cols.split(',').map((x) => x.trim())) assert.match(table, new RegExp(`\\b${c}\\b`), `pal_messages thiếu cột ${c}`);
+  assert.match(sql, /create table app\.pal_conversations/i);
+  // Bảng Pal không có quyền ghi trực tiếp cho người dùng: client chỉ đọc.
+  assert.doesNotMatch(src, /from\('pal_(messages|conversations)'\)\s*\.(insert|update|delete|upsert)/);
 });

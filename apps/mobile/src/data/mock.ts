@@ -38,6 +38,10 @@ import type {
   PairCode,
   PairConfirmResult,
   PairPending,
+  PalMessage,
+  PalQuota,
+  PalReply,
+  PalState,
   PlanInfo,
   PlanTier,
   Purpose,
@@ -55,6 +59,16 @@ export const MOCK_MAX_PIN_TRIES = 5;
 export const MOCK_MAX_CODE_FAILS = 5;
 export const MOCK_LOCK_MINUTES = 15;
 export const MOCK_ADULT_NAME = 'chị Lan';
+/** Pal giả lập: lượt hỏi/ngày theo gói như máy chủ (FREE 5, TRIAL 20, PREMIUM 100; số CHUA_CHOT). Câu có "muốn chết" bị lớp an toàn chặn và không tính lượt. */
+export const MOCK_PAL_LIMITS: Record<PlanTier, number> = { FREE: 5, TRIAL: 20, PREMIUM: 100 };
+export const MOCK_PAL_LIMIT = MOCK_PAL_LIMITS.TRIAL;
+export const MOCK_PAL_REPLIES = [
+  'Mình nghe chị. Nghe như hôm nay là một ngày dài. Chị kể thêm cho mình chuyện xảy ra lúc nào nhé?',
+  'Cảm ơn chị đã chia sẻ. Mình gợi ý một việc nhỏ thôi: tối nay dành 10 phút ngồi cạnh con, không làm gì khác. Chị thấy có làm được không?',
+  'Mình chưa có nghiên cứu kiểm trực tiếp cho chuyện này, nên mình không chắc chắn. Chị có thể cho con thử một tuần rồi mình cùng xem lại.',
+];
+export const MOCK_PAL_SAFETY_REPLY =
+  'Mình rất lo cho chị. Nếu chị hoặc ai đó đang gặp nguy hiểm ngay bây giờ, chị gọi 115 (cấp cứu). Nếu trẻ em đang bị xâm hại, gọi 111 (bảo vệ trẻ em) hoặc 113 (công an).';
 export const MOCK_WITHDRAW_TTL_MINUTES = 10;
 /** child_alert_max_per_hour (CHUA_CHOT): 6. */
 export const MOCK_ALERT_MAX_PER_HOUR = 6;
@@ -93,6 +107,10 @@ export type MockOptions = {
   trialClaimed?: boolean;
   /** Số lần pair_pending trả pending=false trước khi có yêu cầu chờ (mặc định 1). */
   acceptAfter?: number;
+  /** Trạng thái Pal giả lập (mặc định OK). OFF: ẩn mục Pal. LOCKED: Pal đang tạm dừng. */
+  palState?: PalState;
+  /** Số lượt đã dùng sẵn hôm nay (mặc định 0). */
+  palUsed?: number;
   /** Độ trễ giả (ms) để thấy trạng thái đang xử lý. Test đặt 0. */
   latencyMs?: number;
   /** Vai của người lớn đăng nhập (mặc định PRIMARY = người quản lý chính). */
@@ -159,6 +177,10 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   let epochSeq = 1;
   let bound: Binding | null = null;
   const seenKeys = new Map<string, string>();
+  let palUsed = opts.palUsed ?? 0;
+  let palConv: string | null = null;
+  const palMsgs: PalMessage[] = [];
+  const palReplays = new Map<string, PalReply>();
   let seq = 0;
 
   const pause = () => (latency > 0 ? new Promise<void>((r) => setTimeout(r, latency)) : Promise.resolve());
@@ -203,6 +225,14 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
     if (role !== 'PRIMARY') fail('FORBIDDEN', 'BR-CON-053', msg);
   };
   const id = (p: string) => `${p}-${++seq}`;
+  const palStatus = (): PalQuota => {
+    if (!household) return { state: 'NO_HOUSEHOLD', tier: null, limit: null, used: null, remaining: null };
+    const forced = opts.palState ?? 'OK';
+    const limit = MOCK_PAL_LIMITS[plan];
+    const remaining = Math.max(0, limit - palUsed);
+    const state: PalState = forced !== 'OK' ? forced : remaining === 0 ? 'QUOTA' : 'OK';
+    return { state, tier: plan, limit, used: palUsed, remaining };
+  };
 
   const api: MockApi = {
     kind: 'mock',
@@ -345,7 +375,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
         plansMax: plan === 'PREMIUM' ? null : plan === 'TRIAL' ? MOCK_TRIAL_PLANS_MAX : 0,
         editsMax: plan === 'PREMIUM' ? null : plan === 'TRIAL' ? MOCK_TRIAL_EDITS_MAX : 0,
         children: children.map((c) => ({ childId: c.id, plansUsed: 0, editsUsed: 0, editsLeft: left })),
-        palQuestionsLeft: null,
+        palQuestionsLeft: palStatus().remaining,
         trialEndsAt: plan === 'TRIAL' ? trialEndsAt : null,
         trialAvailable: plan === 'FREE' && !trialUsed,
         trialDays: MOCK_TRIAL_DAYS,
@@ -789,6 +819,40 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       pinLockedUntil = null;
       codesIssued = 0;
       pendingShown = false;
+    },
+
+    async palQuota() {
+      needLogin();
+      return palStatus();
+    },
+
+    async palSend(input): Promise<PalReply> {
+      needLogin();
+      await pause();
+      const done = palReplays.get(input.idempotencyKey);
+      if (done) return done;
+      const q = palStatus();
+      if (q.state === 'LOCKED') fail('PAL_LOCKED', 'PAL-LOCKED', 'Pal đang tạm dừng.');
+      if (q.state === 'OFF') fail('FEATURE_OFF', 'PAL-FLAG', 'Tính năng trò chuyện với Pal đang tắt.');
+      const text = input.message.trim();
+      if (text === '') fail('VALIDATION', 'PAL-IN', 'Bạn nhập câu hỏi trước nhé.');
+      const blocked = /muốn chết|tự tử|tu tu/i.test(text);
+      if (!blocked && q.state !== 'OK') fail('RATE_LIMITED', 'PAL-QUOTA', 'Hôm nay bạn đã dùng hết lượt hỏi Pal.');
+      palConv = input.conversationId ?? palConv ?? id('pal-conv');
+      const reply = blocked ? MOCK_PAL_SAFETY_REPLY : MOCK_PAL_REPLIES[palUsed % MOCK_PAL_REPLIES.length];
+      if (!blocked) palUsed += 1;
+      const flags = blocked ? ['EMERGENCY_SELF_HARM'] : [];
+      const at = new Date(now()).toISOString();
+      palMsgs.push({ id: id('pal-msg'), role: 'user', content: text, flags: [], createdAt: at });
+      palMsgs.push({ id: id('pal-msg'), role: 'assistant', content: reply, flags, createdAt: at });
+      const out: PalReply = { conversationId: palConv, reply, blocked, flags, remaining: palStatus().remaining, state: palStatus().state };
+      palReplays.set(input.idempotencyKey, out);
+      return out;
+    },
+
+    async palHistory() {
+      needLogin();
+      return { conversationId: palConv, messages: [...palMsgs] };
     },
   };
   return api;

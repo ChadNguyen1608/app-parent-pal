@@ -160,17 +160,19 @@ describe('PLAN-AUD: audit plan.changed (chỉ gói cũ và gói mới)', { skip 
 });
 
 describe('PLAN-MY: app.my_plan (người lớn trong hộ, theo con)', { skip }, () => {
+  // Lượt hỏi Pal đã dùng hôm nay của HH1 (seed có tối đa 2 tin của chị Hoa và anh Minh); pal_questions_left = hạn mức theo gói - số này (D-69 x D-72).
+  const PAL_USED = () => Number(admin(`select count(*) from app.pal_messages where household_id = '${HH1}' and role = 'user' and counted and created_at >= private.vn_day_start()`).rows[0]);
   const my = (who, setup = '') => J(run(who, `select app.my_plan()`, { setup }));
   const kid = (p, id) => p.children.find((c) => c.child_id === id);
   it('PLAN-MY-01: FREE: không được tạo, không lượt sửa; số kế hoạch đã dùng của từng con vẫn hiện; hộ từng PREMIUM thì không còn trial_available', () => {
     const p = my(QL, TIER(HH1, 'FREE'));
-    assert.deepEqual(p, { ok: true, tier: 'FREE', expired: false, plans_max: 0, edits_max: 0, pal_questions_left: null, trial_ends_at: null, trial_available: false, trial_days: 7,
+    assert.deepEqual(p, { ok: true, tier: 'FREE', expired: false, plans_max: 0, edits_max: 0, pal_questions_left: 5 - PAL_USED(), trial_ends_at: null, trial_available: false, trial_days: 7,
       device_keys: 0, device_keys_used: 1,
       children: [{ child_id: NA, plans_used: 1, edits_used: 0, edits_left: 0 }, { child_id: BIN, plans_used: 0, edits_used: 0, edits_left: 0 }] });
   });
   it('PLAN-MY-02: TRIAL: mỗi con 1 kế hoạch, còn 3 lượt sửa; trừ dần theo phiên bản mới CỦA CON ĐÓ; không âm', () => {
     let p = my(QL, TIER(HH1, 'TRIAL'));
-    assert.equal(p.tier, 'TRIAL'); assert.equal(p.plans_max, 1); assert.equal(p.edits_max, 3);
+    assert.equal(p.tier, 'TRIAL'); assert.equal(p.plans_max, 1); assert.equal(p.edits_max, 3); assert.equal(p.pal_questions_left, 20 - PAL_USED());
     assert.deepEqual(kid(p, NA), { child_id: NA, plans_used: 1, edits_used: 0, edits_left: 3 });
     assert.deepEqual(kid(p, BIN), { child_id: BIN, plans_used: 0, edits_used: 0, edits_left: 3 });
     p = my(QL, TIER(HH1, 'TRIAL') + NA_EDITS(2));
@@ -184,11 +186,12 @@ describe('PLAN-MY: app.my_plan (người lớn trong hộ, theo con)', { skip },
   });
   it('PLAN-MY-03: PREMIUM không giới hạn (null); TRIAL quá hạn coi như FREE và báo expired', () => {
     const p = my(QL);
-    assert.equal(p.tier, 'PREMIUM'); assert.equal(p.plans_max, null); assert.equal(p.edits_max, null); assert.equal(p.pal_questions_left, null);
+    assert.equal(p.tier, 'PREMIUM'); assert.equal(p.plans_max, null); assert.equal(p.edits_max, null); assert.equal(p.pal_questions_left, 100 - PAL_USED());
     assert.equal(kid(p, NA).edits_left, null);
     const e = my(QL, TIER(HH1, 'TRIAL', EXPIRED));
     assert.equal(e.tier, 'FREE'); assert.equal(e.expired, true); assert.equal(kid(e, NA).edits_left, 0); assert.equal(e.trial_ends_at, null);
     assert.equal(e.trial_available, false);
+    assert.equal(e.pal_questions_left, 5 - PAL_USED(), 'TRIAL hết hạn tính hạn mức FREE');
   });
   it('PLAN-MY-04: ai gọi được: mọi người lớn trong hộ (cả NL); người hộ khác thấy gói hộ mình; máy con, người chưa có hộ, anon bị từ chối', () => {
     assert.equal(my(NL).tier, 'PREMIUM');
