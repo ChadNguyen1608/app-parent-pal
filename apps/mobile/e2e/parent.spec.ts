@@ -255,13 +255,13 @@ test('dùng thử: máy hoặc email đã dùng thử -> lời từ chối tiế
 test('license (gói trả phí): cấp license từ kho cho con, nút chuyển/ trả về kho hiện; trả về kho thì con về quyền miễn phí', async ({ page }) => {
   await giaDinhVoiGoi(page, 'SUBSCRIBED');
   await expect(page.getByText('Gói: Trả phí')).toBeVisible();
-  await page.getByRole('button', { name: 'Quản lý license' }).click();
+  await page.getByRole('button', { name: 'Quản lý license' }).filter({ visible: true }).click();
   await expect(page.getByText('License chưa cấp cho con: 3')).toBeVisible();
-  await page.getByRole('button', { name: 'Cấp license cho Bin' }).click();
+  await page.getByRole('button', { name: 'Cấp license cho Bin' }).filter({ visible: true }).click();
   await expect(page.getByText(/^Có license trả phí, hết hạn/)).toBeVisible();
   await expect(page.getByText(/^Chuyển lại được sau \d\d\/\d\d\/\d{4}\.$/)).toBeVisible();
   await expect(page.getByText('License chưa cấp cho con: 2')).toBeVisible();
-  await page.getByRole('button', { name: 'Trả license về kho' }).click();
+  await page.getByRole('button', { name: 'Trả license về kho' }).filter({ visible: true }).click();
   await expect(page.getByText('Chưa có license (quyền miễn phí).')).toBeVisible();
   await expect(page.getByText('License chưa cấp cho con: 3')).toBeVisible();
 });
