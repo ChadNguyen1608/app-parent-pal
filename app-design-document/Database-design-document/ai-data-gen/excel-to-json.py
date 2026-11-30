@@ -1,0 +1,716 @@
+#!/usr/bin/env python3
+"""Chuyển các bảng Excel duyệt (../human-review-table/) thành dữ liệu JSON cho AI (thư mục này).
+
+Cách dùng (chạy từ bất kỳ đâu):
+    python3 excel-to-json.py            # chỉ kiểm tra: in các thay đổi, không ghi file
+    python3 excel-to-json.py --write    # ghi các thay đổi vào file JSON
+    python3 excel-to-json.py --excel <thư mục>   # đọc Excel ở thư mục khác (để thử)
+
+Nguyên tắc:
+- Excel là bản chuẩn cho các cột người duyệt sửa. JSON giữ thêm các trường kỹ thuật không có trong Excel
+  (thời lượng, chi phí, chỗ cần, tải...). Script chỉ cập nhật trường tương ứng với cột Excel, giữ nguyên trường khác.
+- Bản ghi khớp theo mã (cột "Mã"/"code"). Mã không bao giờ đánh số lại.
+  * Dòng có mã mới trong Excel  -> thêm bản ghi mới, báo các trường kỹ thuật còn thiếu.
+  * Mã có trong JSON mà không có trong Excel -> giữ nguyên, chỉ cảnh báo (không xóa).
+- Ô ghi bằng tên (phương pháp, dụng cụ, hoạt động, yếu tố) được đổi về mã. Tên không tìm thấy -> lỗi, không ghi gì.
+- Các cột tính sẵn (số bài luyện, số hoạt động dùng, "Dùng trong...", "Ý kiến người duyệt"...) chỉ để đọc, script bỏ qua.
+  Ý kiến người duyệt được in ra cuối báo cáo.
+Cần: Python 3.9+, openpyxl.
+"""
+import json, os, re, sys, unicodedata
+from collections import defaultdict
+
+try:
+    from openpyxl import load_workbook
+except ImportError:
+    sys.exit('Thiếu thư viện openpyxl: pip install openpyxl')
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+XL = os.path.join(HERE, '..', 'human-review-table')
+if '--excel' in sys.argv:  # thư mục Excel khác, dùng khi thử
+    XL = sys.argv[sys.argv.index('--excel') + 1]
+WRITE = '--write' in sys.argv
+
+ERR, WARN, CHG, NOTE = [], [], [], []
+CODE_RE = re.compile(r'\b(?:[A-Z]{1,4}\d{0,2}-[A-Z0-9.]+|NG-\d+|N\d+)\b')
+
+
+def nfc(s):
+    return unicodedata.normalize('NFC', s) if isinstance(s, str) else s
+
+
+def txt(v):
+    """Chuẩn hóa ô: None/'' -> '', bỏ khoảng trắng đầu cuối."""
+    if v is None:
+        return ''
+    if isinstance(v, float) and v.is_integer():
+        v = int(v)
+    return nfc(str(v)).strip()
+
+
+def same(a, b):
+    na = '' if a in (None, [], {}) else a
+    nb = '' if b in (None, [], {}) else b
+    if isinstance(na, str) and isinstance(nb, str):
+        return na.replace('**', '').strip() == nb.replace('**', '').strip()
+    return na == nb
+
+
+def load(name):
+    with open(os.path.join(HERE, name), encoding='utf-8') as f:
+        return json.load(f)
+
+
+DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
+                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json']}
+DIRTY = set()
+
+
+# ---------------------------------------------------------------- đọc sheet
+def open_sheet(fname, prefix, first_header):
+    path = os.path.join(XL, fname)
+    wb = load_workbook(path, data_only=True)
+    ws = next((s for s in wb.worksheets if nfc(s.title).startswith(prefix)), None)
+    if ws is None:
+        ERR.append(f'{fname}: không thấy sheet bắt đầu bằng "{prefix}"')
+        return [], {}
+    rows = list(ws.iter_rows(values_only=True))
+    for i, r in enumerate(rows[:10]):
+        if r and txt(r[0]) == first_header:
+            hdr = [txt(x) for x in r]
+            out = []
+            for j, row in enumerate(rows[i + 1:], start=i + 2):
+                rec = {h: row[k] if k < len(row) else None for k, h in enumerate(hdr) if h}
+                rec['__row'] = j
+                out.append(rec)
+            return out, {'file': fname, 'sheet': ws.title}
+    ERR.append(f'{fname} / {ws.title}: không thấy dòng tiêu đề bắt đầu bằng "{first_header}"')
+    return [], {}
+
+
+def where(loc, row, col):
+    return f'{loc["file"]} / {loc["sheet"]} / dòng {row} / cột "{col}"'
+
+
+# ---------------------------------------------------------------- tra tên -> mã
+class Lookup:
+    def __init__(self, label):
+        self.label, self.by_name, self.codes = label, {}, set()
+
+    def add(self, code, name):
+        self.codes.add(code)
+        if name:
+            self.by_name.setdefault(nfc(name).strip().lower(), set()).add(code)
+
+    def code(self, s, loc, row, col):
+        s = nfc(s).strip()
+        if s in self.codes:
+            return s
+        hit = self.by_name.get(s.lower())
+        if hit and len(hit) == 1:
+            return next(iter(hit))
+        if hit:
+            ERR.append(f'{where(loc, row, col)}: tên "{s}" trùng nhiều mã {sorted(hit)}; ghi mã thay cho tên')
+        else:
+            ERR.append(f'{where(loc, row, col)}: không tìm thấy {self.label} "{s}"')
+        return None
+
+
+def split(v, sep='; '):
+    """Tách theo dấu phân cách, bỏ qua dấu nằm trong ngoặc: "Kumon (học theo phiếu, tăng dần)" là một mục."""
+    s = txt(v)
+    if not s:
+        return []
+    if sep == '\n':
+        parts = s.splitlines()
+    else:
+        parts, depth, cur, i = [], 0, '', 0
+        while i < len(s):
+            ch = s[i]
+            depth += ch == '('
+            depth -= ch == ')'
+            if depth == 0 and s.startswith(sep, i):
+                parts.append(cur)
+                cur, i = '', i + len(sep)
+                continue
+            cur += ch
+            i += 1
+        parts.append(cur)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def LST(field, sep='; '):
+    """Cột danh sách chữ. Nếu ô đúng bằng danh sách cũ nối lại thì không đổi (mục có thể chứa dấu phân cách)."""
+    def f(v, r, row, col):
+        old = r.get(field) or []
+        if txt(v) == sep.join(old):
+            return []
+        return [(field, split(v, sep))]
+    return f
+
+
+def bullets(v):
+    return [re.sub(r'^[•\-]\s*', '', x).strip() for x in split(v, '\n')]
+
+
+def codes_in(v):
+    """Lấy các mã đứng đầu mỗi mục trong ô dạng "MÃ tên; MÃ tên"."""
+    out = []
+    for part in split(v):
+        m = re.match(r'([A-Z]{1,5}\d{0,2}-[A-Z0-9.]+)', part)
+        if m:
+            out.append(m.group(1))
+    return out
+
+
+def names_to_codes(v, lk, loc, row, col, sep='; '):
+    res = [lk.code(x, loc, row, col) for x in split(v, sep)]
+    return None if None in res else res
+
+
+# ---------------------------------------------------------------- áp thay đổi
+def apply(table, key, rec, field, new, loc, row, col):
+    old = rec.get(field)
+    if same(old, new):
+        return
+    rec[field] = new
+    DIRTY.add(table)
+    CHG.append(f'{table} {key}.{field}: {short(old)} → {short(new)}  ({loc["sheet"]}, dòng {row}, cột "{col}")')
+
+
+def short(v):
+    s = json.dumps(v, ensure_ascii=False) if not isinstance(v, str) else v
+    s = s.replace('\n', ' ⏎ ')
+    return (s[:70] + '…') if len(s) > 70 else (s or '∅')
+
+
+def sync(table, records, key_field, rows, loc, mapping, key_of=None, new_record=None):
+    """mapping: {cột Excel: hàm(cell, rec, row, col) -> list[(field, value)] | None}."""
+    idx = {r[key_field]: r for r in records}
+    seen, fresh = set(), []
+    known = set().union(*[set(r) for r in records]) if records else set()
+    for x in rows:
+        key = key_of(x) if key_of else txt(x.get(list(x.keys())[0]))
+        if not key:
+            continue
+        seen.add(key)
+        rec = idx.get(key)
+        if rec is None:
+            rec = new_record(key) if new_record else {key_field: key}
+            records.append(rec)
+            idx[key] = rec
+            DIRTY.add(table)
+            CHG.append(f'{table} {key}: BẢN GHI MỚI ({loc["sheet"]}, dòng {x["__row"]})')
+            fresh.append((key, rec))
+        for col, fn in mapping.items():
+            if col not in x:
+                ERR.append(f'{loc["file"]} / {loc["sheet"]}: thiếu cột "{col}"')
+                continue
+            out = fn(x[col], rec, x['__row'], col)
+            for field, val in (out or []):
+                apply(table, key, rec, field, val, loc, x['__row'], col)
+    for key, rec in fresh:
+        lack = sorted(f for f in known - set(rec) if not f.startswith('__'))
+        if lack:
+            WARN.append(f'{table} {key}: bản ghi mới còn thiếu các trường {lack[:12]}{"…" if len(lack) > 12 else ""}; điền ở Excel (nếu có cột) hoặc trong JSON')
+    missing = [k for k in idx if k not in seen and idx[k].get('trang_thai') != 'chuyen_sang_cong_cu']
+    if missing:
+        WARN.append(f'{table}: {len(missing)} mã có trong JSON nhưng không có trong Excel (giữ nguyên): {", ".join(missing[:10])}{"…" if len(missing) > 10 else ""}')
+    return seen
+
+
+def comments(rows, loc, col='Ý kiến người duyệt'):
+    for x in rows:
+        if txt(x.get(col)):
+            NOTE.append(f'{loc["sheet"]} {txt(list(x.values())[0])}: {txt(x[col])}')
+
+
+T = lambda field: (lambda v, r, row, col: [(field, txt(v))])            # cột chữ
+BUL = lambda field: (lambda v, r, row, col: [(field, bullets(v))])      # cột gạch đầu dòng
+
+
+def REF(field, lk, loc, sep='; ', many=True, join=None):
+    def f(v, r, row, col):
+        if many:
+            codes = names_to_codes(v, lk(), loc(), row, col, sep)
+            if codes is None:
+                return None
+            return [(field, join.join(codes) if join else codes)]
+        s = txt(v)
+        c = lk().code(s, loc(), row, col) if s else ''
+        return None if c is None else [(field, c)]
+    return f
+
+
+# Bảng tra tên -> mã dựng từ JSON TRƯỚC khi đồng bộ, rồi thêm tên mới sau khi đồng bộ.
+# Nhờ vậy khi đổi tên một hoạt động ở sheet của nó, các sheet khác còn ghi tên cũ vẫn tra được.
+LK_E, LK_M, LK_T, LK_A, LK_ALIVE = (Lookup(x) for x in ('yếu tố', 'phương pháp', 'dụng cụ – kỹ thuật', 'hoạt động', 'hoạt động'))
+
+
+def fill(lk, recs, name='name', keep=lambda r: True):
+    for r in recs:
+        if keep(r):
+            lk.add(r.get('code'), r.get(name))
+            lk.add(r.get('code'), r.get('ten_cu'))   # tên cũ vẫn tra được, để sheet khác chưa sửa tên không bị lỗi
+
+
+def RENAME(field='name'):
+    """Đổi tên: tên cũ được giữ ở trường ten_cu (nếu chưa có) để các sheet khác còn ghi tên cũ vẫn tra được."""
+    def f(v, r, row, col):
+        new, old = txt(v), r.get(field)
+        if same(old, new):
+            return []
+        out = [(field, new)]
+        if old and not r.get('ten_cu'):
+            out.append(('ten_cu', old))
+        return out
+    return f
+
+
+def fill_all():
+    fill(LK_E, DATA['elements.json']); fill(LK_M, DATA['methods_v5.json']); fill(LK_T, DATA['tools_v5.json'])
+    fill(LK_A, DATA['activities_v5.json'])
+    fill(LK_ALIVE, DATA['activities_v5.json'], keep=lambda r: r.get('trang_thai') != 'chuyen_sang_cong_cu')
+
+
+fill_all()
+
+def ten_cu(v, r, row, col):
+    # Ô "Tên cũ" để trống thì giữ nguyên (không xóa tên cũ qua Excel).
+    old = r.get('ten_cu', '') if r.get('ten_cu') != r.get('name') else ''
+    return [] if not txt(v) or same(old, txt(v)) else [('ten_cu', txt(v))]
+
+
+
+# ================================================================ Bảng 1
+E = DATA['elements.json']
+rows, L1 = open_sheet('cau-truc-bang-01-con-nguoi.xlsx', 'Trụ cột', 'code')
+PILLAR = {txt(x['code']): txt(x.get('name')) for x in rows if txt(x.get('code'))}
+rows, L = open_sheet('cau-truc-bang-01-con-nguoi.xlsx', 'Yếu tố', 'code')
+
+
+def core(v, r, row, col):
+    c = txt(v)
+    if c == (r.get('core') or '').split(' ')[0]:
+        return []
+    if c not in PILLAR:
+        ERR.append(f'{where(L, row, col)}: không có trụ cột "{c}"')
+        return None
+    return [('core', f'{c} {PILLAR[c]}')]
+
+
+# Cột tên ở Bảng 1 có thể kèm ghi chú tên gọi khác ("CN gọi: …"): bỏ phần ghi chú.
+# Các cột định nghĩa, gồm, không gồm, cảnh báo còn lẫn ghi chú nguồn ("Bản HC 23/11") nên chưa chuyển sang JSON.
+first_line = lambda v, r, row, col: [('name', re.sub(r'\s*CN gọi:.*$', '', txt(v).splitlines()[0]).strip() if txt(v) else '')]
+sync('elements.json', E, 'code', rows, L, {'name': first_line, 'core': core})
+
+fill_all()
+
+# ================================================================ Bảng 4: phương pháp, dụng cụ (trước Bảng 3 vì Bảng 3 trỏ tới)
+M = DATA['methods_v5.json']
+rows, L = open_sheet('cau-truc-bang-04-phuong-phap.xlsx', 'Phương pháp', 'Mã')
+
+
+def nguon(field, empty_label):
+    def f(v, r, row, col):
+        s = txt(v)
+        return [(field, [] if s in ('', empty_label) else split(s, ', '))]
+    return f
+
+
+sync('methods_v5.json', M, 'code', rows, L, {
+    'Phương pháp / Mô hình': RENAME(), 'Cách làm (cơ chế)': T('mech'), 'Mức bằng chứng, giới hạn': T('bang_chung'),
+    'Nguồn': nguon('nguon', 'chưa có nguồn trong kho')})
+comments(rows, L)
+fill_all()
+
+TO = DATA['tools_v5.json']
+rows, L = open_sheet('cau-truc-bang-04-phuong-phap.xlsx', 'Dụng cụ', 'Mã')
+rows = [x for x in rows if txt(x.get('Loại')) != 'Chuyển từ hoạt động']
+LOAI = {'Dụng cụ': 'dung_cu', 'Kỹ thuật': 'ky_thuat'}
+
+
+def loai(v, r, row, col):
+    s = txt(v)
+    if s not in LOAI and s not in LOAI.values():
+        ERR.append(f'{where(L, row, col)}: Loại phải là "Dụng cụ" hoặc "Kỹ thuật"')
+        return None
+    return [('loai', LOAI.get(s, s))]
+
+
+def how(v, r, row, col):
+    old = r.get('how') or r.get('mo_ta') or ''
+    return [] if same(old, txt(v)) else [('how', txt(v))]
+
+
+sync('tools_v5.json', TO, 'code', rows, L, {
+    'Tên': RENAME(), 'Tên cũ': ten_cu, 'Loại': loai, 'Cách dùng': how, 'Lưu ý theo tuổi': T('luu_y'),
+    'Tuổi': T('age'), 'Nguồn': nguon('nguon', 'chưa ghi nguồn')})
+comments(rows, L)
+fill_all()
+
+# ================================================================ Bảng 3
+A = DATA['activities_v5.json']
+rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã')
+
+
+def tuoi(v, r, row, col):
+    s = txt(v)
+    if s == f"{r.get('age_min')}–{r.get('age_max') or '18'}":
+        return []
+    m = re.match(r'^(\d+)\s*[–-]\s*(\d+)$', s)
+    if not m:
+        ERR.append(f'{where(L, row, col)}: tuổi phải dạng "6–11", đang là "{s}"')
+        return None
+    lo, hi = int(m.group(1)), int(m.group(2))
+    return [('age_min', lo), ('age_max', None if hi == 18 and r.get('age_max') is None else hi)]
+
+
+def targets(kind):
+    tag = '(Gốc)' if kind == 'goc' else '(Nhánh)'
+
+    def f(v, r, row, col):
+        codes = names_to_codes(v, LK_E, L, row, col)
+        if codes is None:
+            return None
+        old = r.get('targets') or []
+        cur = [t.split()[0] for t in old if tag in t]
+        if cur == codes:
+            return []
+        keep = [t for t in old if tag not in t]
+        new = [next((t for t in old if t.startswith(c + ' ') and tag in t), f'{c} {next(e["name"] for e in E if e["code"] == c)} {tag}') for c in codes]
+        return [('targets', (new + keep) if kind == 'goc' else (keep + new))]
+    return f
+
+
+def mh_phu(v, r, row, col):
+    codes = names_to_codes(v, LK_M, L, row, col, ', ')
+    if codes is None:
+        return None
+    old = [x.strip() for x in (r.get('mh_phu') or '').split(',') if x.strip()]
+    return [] if old == codes else [('mh_phu', ', '.join(codes))]
+
+
+sync('activities_v5.json', A, 'code', rows, L, {
+    'Hoạt động': RENAME(), 'Tên cũ': ten_cu, 'Tuổi': tuoi, 'Mục tiêu chính': targets('goc'), 'Mục tiêu phụ': targets('nhanh'),
+    'Tổ chức': T('to_chuc'), 'Tính chất': T('tinh_chat'), 'Động/Tĩnh': T('dong_tinh'),
+    'Phương pháp chính': REF('mh_chinh', lambda: LK_M, lambda: L, many=False), 'Phương pháp phụ': mh_phu,
+    'Hướng dẫn triển khai': T('huong_dan_trien_khai'), 'Quy tắc an toàn': BUL('quy_tac_an_toan'),
+    'Dụng cụ – kỹ thuật': REF('cong_cu_kem', lambda: LK_T, lambda: L),
+    'Chủ đề môn học': LST('chu_de', ', ')},
+    new_record=lambda k: {'code': k, 'group': k.split('-')[0], 'targets': [], 'bai_luyen': [], 'cong_cu_kem': [], 'chu_de': [],
+                          'trang_thai': 'moi_nhap'})
+comments(rows, L)
+fill_all()
+
+SIT = DATA['sit_tam_v5.json']
+rows, Ls = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Tình huống', 'Mã')
+LK_SIT = Lookup('tình huống')
+for x in rows:
+    if txt(x.get('Mã')):
+        LK_SIT.add(txt(x['Mã']), txt(x.get('Tình huống')))
+sit_codes = {s['code'] for s in SIT}
+sync('sit_tam_v5.json', SIT, 'code', [x for x in rows if txt(x.get('Mã')) in sit_codes], Ls, {'Tình huống': T('ten')})
+
+CD = DATA['chu_de_v5.json']
+rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Chủ đề', 'Mã')
+fill_all()
+sync('chu_de_v5.json', CD, 'code', rows, L, {
+    'Chủ đề': T('ten'), 'Yếu tố': REF('yeu_to', lambda: LK_E, lambda: L),
+    'Phương pháp hợp': REF('phuong_phap', lambda: LK_M, lambda: L), 'Hoạt động': REF('hoat_dong', lambda: LK_ALIVE, lambda: L)})
+
+# ================================================================ Bảng 4: bài luyện
+B = DATA['bl_v5.json']
+rows, L = open_sheet('cau-truc-bang-04-phuong-phap.xlsx', 'Bài luyện', 'Mã')
+CAP = {'Mầm non': 'MN', 'Tiểu học': 'TH', 'THCS': 'THCS', 'THPT': 'THPT'}
+
+
+def bl_ten(v, r, row, col):
+    s = txt(v)
+    if same(r.get('ten_moi') or r.get('ten'), s):
+        return []
+    return [('ten_moi', s)] if (r.get('ten_moi') or r.get('ten')) else [('ten', s)]
+
+
+def bl_cap(v, r, row, col):
+    s = CAP.get(txt(v), txt(v))
+    return [] if s == r.get('cap') else [('cap', s)]
+
+
+def bl_goc(v, r, row, col):
+    c = LK_E.code(txt(v), L, row, col)
+    if c is None:
+        return None
+    return [] if (r.get('goc') or '').split(' ')[0] == c else [('goc', f'{c} {next(e["name"] for e in E if e["code"] == c)}')]
+
+
+def bl_boi_canh(v, r, row, col):
+    s = txt(v)
+    if s.startswith('Tình huống: '):
+        c = LK_SIT.code(s[len('Tình huống: '):], L, row, col)
+        kind = 'tinh_huong'
+    else:
+        c = LK_A.code(s, L, row, col)
+        kind = 'hoat_dong'
+    if c is None:
+        return None
+    return [] if c == r.get('boi_canh') else [('boi_canh', c), ('loai_boi_canh', kind)]
+
+
+sync('bl_v5.json', B, 'bl', rows, L, {
+    'Bài luyện': bl_ten, 'Cấp': bl_cap, 'Kỹ năng': T('ky_nang'), 'Yếu tố': bl_goc, 'Bối cảnh': bl_boi_canh,
+    'Phương pháp': REF('mh', lambda: LK_M, lambda: L, many=False), 'Dụng cụ – kỹ thuật': REF('cong_cu', lambda: LK_T, lambda: L),
+    'Mục tiêu': T('muc_tieu'), 'Lưu ý tuổi, an toàn': T('luu_y')})
+comments(rows, L)
+
+# ================================================================ Bảng 2
+B2 = DATA['b02.json']
+F2 = 'cau-truc-bang-02-moi-truong-chu-the.xlsx'
+rows, L = open_sheet(F2, '02A', 'Mã')
+sync('b02.json', B2['moi_truong'], 'ma', rows, L, {'Lớp': T('lop'), 'Thành phần': T('thanh_phan')})
+comments(rows, L)
+LK_MT = Lookup('lớp môi trường')
+for m in B2['moi_truong']:
+    LK_MT.add(m['ma'], m['lop'])
+LK_ATM = Lookup('hoạt động, dụng cụ hay phương pháp')
+for lk in (LK_ALIVE, LK_T, LK_M):
+    for n, cs in lk.by_name.items():
+        for c in cs:
+            LK_ATM.add(c, n)
+NGN = Lookup('nguồn')
+for k, v in B2['nguon'].items():
+    NGN.add(k, v)
+
+rows, L = open_sheet(F2, '02B', 'Mã')
+sync('b02.json', B2['diem_kiem_tra'], 'ma', rows, L, {
+    'Lớp': REF('mt', lambda: LK_MT, lambda: L, many=False), 'Điểm kiểm tra': T('diem'),
+    'Yếu tố liên quan (Bảng 1)': REF('yeu_to', lambda: LK_E, lambda: L),
+    'An toàn': lambda v, r, row, col: [('an_toan', txt(v).lower() == 'có')],
+    'Cần ưu tiên': T('can_uu_tien'), 'Có thể tốt hơn': T('co_the_tot_hon'), 'Đang tốt': T('dang_tot'), 'Gợi ý điều chỉnh': T('goi_y'),
+    'Hoạt động (Bảng 3)': REF('hoat_dong', lambda: LK_ATM, lambda: L), 'Dụng cụ – kỹ thuật': REF('dung_cu', lambda: LK_ATM, lambda: L),
+    'Phương pháp (Bảng 4)': REF('phuong_phap', lambda: LK_ATM, lambda: L), 'Mã an toàn (AT)': T('ma_AT'),
+    'Nguồn': REF('nguon', lambda: NGN, lambda: L), 'Cần nguồn / giới hạn nguồn': T('can_nguon'), 'Ghi chú': T('ghi_chu')})
+comments(rows, L)
+
+rows, L = open_sheet(F2, '02C', 'Mã')
+
+
+def cau(v, r, row, col):
+    s = txt(v)
+    pairs = re.findall(r'Tránh: "(.*?)"\nNên: "(.*?)"(?=\n|$)', s, flags=re.S)
+    head = s.split('Tránh: "')[0].strip()
+    out = [('cau', [list(p) for p in pairs])]
+    if head or r.get('cau_cho'):
+        out.append(('cau_cho', head))
+    return out
+
+
+sync('b02.json', B2['chu_the'], 'ma', rows, L, {
+    'Chủ thể': T('ten'), 'Thuộc lớp': LST('lop', ', '), 'Vai trò': T('vai_tro'),
+    'Nguyên tắc khi tương tác': BUL('nguyen_tac'), 'Lỗi thường gặp (Pal gắn cờ)': BUL('loi'), 'Câu nên tránh → nên nói': cau,
+    'Phương pháp ưu tiên': REF('phuong_phap', lambda: LK_ATM, lambda: L), 'Dụng cụ – kỹ thuật': REF('dung_cu', lambda: LK_ATM, lambda: L),
+    'Hoạt động gắn': REF('hoat_dong', lambda: LK_ATM, lambda: L), 'Ghi chú': T('ghi_chu')})
+comments(rows, L)
+
+rows, L = open_sheet(F2, '02D', 'Câu hỏi')
+occ = defaultdict(int)
+for p in B2['tham_so']:
+    occ[p['ma']] += 1
+    p['__k'] = f"{p['ma']}#{occ[p['ma']]}"
+occ.clear()
+
+
+def kd(x):
+    m = txt(x.get('Mã tham số'))
+    if not m:
+        return ''
+    occ[m] += 1
+    return f'{m}#{occ[m]}'
+
+
+sync('b02.json', B2['tham_so'], '__k', rows, L, {
+    'Câu hỏi': T('nhom'), 'Giá trị': T('gia_tri'), 'Hành động': T('hanh_dong'), 'Luật': T('khoa'), 'Luật ưu tiên': T('uu_tien')},
+    key_of=kd, new_record=lambda k: {'ma': k.split('#')[0], '__k': k})
+for p in B2['tham_so']:
+    p.pop('__k', None)
+comments(rows, L)
+
+rows, L = open_sheet(F2, 'Nguồn', 'Mã')
+for x in rows:
+    k, v = txt(x.get('Mã')), txt(x.get('Nguồn'))
+    if k and not same(B2['nguon'].get(k), v):
+        CHG.append(f'b02.json nguon.{k}: {short(B2["nguon"].get(k))} → {short(v)}')
+        B2['nguon'][k] = v
+        DIRTY.add('b02.json')
+
+# ================================================================ Bảng ưu tiên kỹ năng
+U = DATA['ut_v1.json']
+FU = 'cau-truc-bang-uu-tien-ky-nang.xlsx'
+rows, L = open_sheet(FU, 'Ưu tiên', 'Mã')
+NHOM_INV = {v: k for k, v in U['nhom'].items()}
+MUC_INV = {v: k for k, v in U['muc'].items()}
+CAPS = ['MN', 'TH', 'THCS', 'THPT']
+TT = {'Hiệu lực': 'hieu_luc', 'Hết hiệu lực': 'het_hieu_luc'}
+
+
+def inv(field, table, label):
+    def f(v, r, row, col):
+        s = txt(v)
+        if s in table.values():
+            return [(field, s)]
+        if s not in table:
+            ERR.append(f'{where(L, row, col)}: {label} "{s}" không hợp lệ; chọn một trong {list(table)}')
+            return None
+        return [(field, table[s])]
+    return f
+
+
+def ut_yeu_to(v, r, row, col):
+    s = txt(v)
+    main, _, kem = s.partition(' · đi kèm: ')
+    return [('yeu_to', codes_in(main)), ('yeu_to_kem', [x.strip() for x in kem.split(',') if x.strip()])]
+
+
+def muc_cap(cap):
+    def f(v, r, row, col):
+        s = txt(v)
+        code = MUC_INV.get(s, s if s in U['muc'] else None)
+        if code is None:
+            ERR.append(f'{where(L, row, col)}: mức "{s}" không hợp lệ; chọn một trong {list(MUC_INV)}')
+            return None
+        return [('muc_theo_cap', {**r.get('muc_theo_cap', {}), cap: code})]
+    return f
+
+
+def dot_cap(cap):
+    def f(v, r, row, col):
+        s = txt(v)
+        d = dict(r.get('dot_giao_trinh', {}))
+        if s:
+            d[cap] = s
+        else:
+            d.pop(cap, None)
+        return [('dot_giao_trinh', d)]
+    return f
+
+
+ut_map = {'Nhóm': inv('nhom', NHOM_INV, 'nhóm'), 'Kỹ năng': T('ten'), 'Yếu tố (Bảng 1)': ut_yeu_to}
+for c in CAPS:
+    ut_map[f'Mức {c}'] = muc_cap(c)
+    ut_map[f'Đợt giáo trình {c}'] = dot_cap(c)
+ut_map.update({'Dữ liệu đã có': T('du_lieu_co'), 'Tiêu chí đạt': T('tieu_chi_dat'), 'Cách rèn': T('cach_ren'), 'Ghi chú': T('ghi_chu'),
+               'Hiệu lực từ': T('hieu_luc_tu'), 'Xem lại': T('xem_lai'), 'Trạng thái': inv('trang_thai', TT, 'trạng thái')})
+for u in U['ut']:
+    u['__k'] = f"{u['ma_UT']}#v{u.get('phien_ban', 1)}"
+sync('ut_v1.json', U['ut'], '__k', rows, L, ut_map,
+     key_of=lambda x: f"{txt(x.get('Mã'))}#v{txt(x.get('Phiên bản')) or 1}" if txt(x.get('Mã')) else '',
+     new_record=lambda k: {'ma_UT': k.split('#')[0], 'phien_ban': int(k.split('#v')[1]), '__k': k, 'yeu_to_kem': [],
+                           'muc_theo_cap': {}, 'dot_giao_trinh': {}, 'bo_sung_cho_duyet': False})
+for u in U['ut']:
+    u.pop('__k', None)
+
+rows, L = open_sheet(FU, 'Nâng mức', 'Mã')
+sync('ut_v1.json', U['utn'], 'ma_UTN', rows, L, {
+    'Chuyên đề': lambda v, r, row, col: [('chuyen_de', (re.search(r'CDE-\d+', txt(v)) or [txt(v)])[0])],
+    'Mục trong chuyên đề': T('nguon'), 'Kỹ năng (mã UT)': lambda v, r, row, col: [('ma_UT', txt(v).split(' ')[0])],
+    'Nâng lên': lambda v, r, row, col: [('nang_len', MUC_INV.get(txt(v), txt(v)))], 'Từ cấp': T('tu_cap'), 'Lý do': T('ly_do')})
+rows, L = open_sheet(FU, 'Quy tắc Pal', 'Mã')
+sync('ut_v1.json', U['quy_tac'], 'ma', rows, L, {'Quy tắc': T('noi_dung')})
+
+# kiểm độ phủ UT-R08: mỗi yếu tố thuộc ít nhất một dòng UT còn hiệu lực, chỉ một nhóm
+grp = defaultdict(set)
+for u in U['ut']:
+    if u.get('trang_thai', 'hieu_luc') == 'hieu_luc':
+        for c in u['yeu_to']:
+            grp[c].add(u['nhom'])
+for e in E:
+    if e['code'] not in grp:
+        ERR.append(f'UT-R08: yếu tố {e["code"]} chưa thuộc dòng UT nào còn hiệu lực')
+    elif len(grp[e['code']]) > 1:
+        ERR.append(f'UT-R08: yếu tố {e["code"]} nằm ở nhiều nhóm {sorted(grp[e["code"]])}')
+
+# ================================================================ Chuyên đề du học
+C = DATA['cde01_du_hoc.json']
+FC = 'chuyen-de-01-du-hoc.xlsx'
+rows, L = open_sheet(FC, 'Chuyên đề', 'Trường')
+KV = {'Tên': ('ten', txt), 'Câu hỏi phụ huynh': ('cau_hoi', lambda v: split(v, '\n')), 'Tuổi': ('tuoi', txt), 'Luồng': ('luong', txt),
+      'Nhóm bản đồ': ('nhom_ban_do', lambda v: split(v, ', ')), 'Yếu tố': ('yeu_to', codes_in), 'Hạn rà soát': ('han_ra_soat', txt)}
+for x in rows:
+    k = txt(x.get('Trường'))
+    if k in KV:
+        f, p = KV[k]
+        apply('cde01_du_hoc.json', 'CDE', C['chuyen_de'], f, p(x.get('Giá trị')), L, x['__row'], 'Giá trị')
+rows, L = open_sheet(FC, 'Lựa chọn', 'Mã')
+sync('cde01_du_hoc.json', C['lua_chon'], 'ma', rows, L, {
+    'Loại': T('loai'), 'Lựa chọn': T('ten'), 'Bản chất': T('ban_chat'), 'Được': T('uu'), 'Mất, rủi ro': T('nhuoc'), 'Hợp với': T('hop_voi'),
+    'Điều kiện cần': T('dieu_kien'), 'Dữ kiện có hạn / cần kiểm': LST('du_kien_co_han')})
+
+
+def muc_tieu(v, r, row, col):
+    out = []
+    for line in split(v, '\n'):
+        m = re.match(r'^[•\-]\s*(.+?):\s*(.+)\s*\[(.+?)\]\s*$', line)
+        if not m:
+            ERR.append(f'{where(L, row, col)}: dòng mục tiêu phải dạng "• Trụ cột: mục tiêu [đo được|quan sát]": "{line}"')
+            return None
+        out.append([m.group(1).strip(), m.group(2).strip(), m.group(3).strip()])
+    return [('muc_tieu', out)]
+
+
+rows, L = open_sheet(FC, 'Mốc', 'Mã')
+sync('cde01_du_hoc.json', C['moc'], 'ma', rows, L, {
+    'Chặng': T('chang'), 'Việc cần làm': T('viec'), 'Mục tiêu theo trụ cột': muc_tieu,
+    'Hoạt động, bài luyện': lambda v, r, row, col: [('hoat_dong', codes_in(v))], 'Quyết định ở mốc này': T('quyet_dinh')})
+rows, L = open_sheet(FC, 'Kỹ năng cần rèn', 'Mã')
+sync('cde01_du_hoc.json', C['khoang_cach_hoc'], 'ma', rows, L, {
+    'Khác biệt cách học': T('ten'), 'Ở đại học nước ngoài': T('khac_biet'), 'Yếu tố (Bảng 1)': lambda v, r, row, col: [('yeu_to', codes_in(v))],
+    'Rèn từ sớm theo cấp': T('ren_som'),
+    'Hoạt động, bài luyện, dụng cụ, phương pháp': lambda v, r, row, col: [('hoat_dong', codes_in(v))]})
+rows, L = open_sheet(FC, 'Bảng 05', 'Mã')
+sync('cde01_du_hoc.json', C['bang05'], 'ma', rows, L, {
+    'Bước': T('ten'), 'Thời điểm': T('thoi_diem'), 'Nội dung': T('noi_dung'), 'Phạm vi': T('pham_vi'), 'Nguồn': T('nguon'),
+    'Hiệu lực từ': T('valid_from'), 'Rà soát': T('review_due'), 'Trạng thái': T('trang_thai')})
+
+
+def whole(field, sheet, first, ncol, single=False):
+    rows, L = open_sheet(FC, sheet, first)
+    new = [txt(list(x.values())[1]) if single else [txt(v) for v in list(x.values())[:ncol]] for x in rows if txt(list(x.values())[0])]
+    old = C[field]
+    if not same(old, new):
+        C[field] = new
+        DIRTY.add('cde01_du_hoc.json')
+        CHG.append(f'cde01_du_hoc.json {field}: thay cả danh sách ({len(old)} → {len(new)} dòng, sheet "{L.get("sheet")}")')
+
+
+whole('hoat_dong_de_xuat', 'Hoạt động đề xuất', 'Mã đề xuất', 4)
+whole('can_kiem', 'Cần kiểm', 'Dữ kiện trong cẩm nang', 3)
+whole('quy_tac_pal', 'Quy tắc Pal', '#', 2, single=True)
+whole('nguon', 'Nguồn', 'Mã', 4)
+
+# ================================================================ báo cáo
+print(f'== Thay đổi: {len(CHG)}')
+for x in CHG:
+    print('  ', x)
+if WARN:
+    print(f'== Cảnh báo: {len(WARN)}')
+    for x in WARN:
+        print('  ', x)
+if NOTE:
+    print(f'== Ý kiến người duyệt trong Excel: {len(NOTE)}')
+    for x in NOTE:
+        print('  ', x)
+if ERR:
+    print(f'== LỖI: {len(ERR)} (không ghi file nào)')
+    for x in ERR:
+        print('  ', x)
+    sys.exit(1)
+if WRITE and DIRTY:
+    for n in sorted(DIRTY):
+        with open(os.path.join(HERE, n), 'w', encoding='utf-8') as f:
+            json.dump(DATA[n], f, ensure_ascii=False, indent=1)
+            f.write('\n')
+    print('== Đã ghi:', ', '.join(sorted(DIRTY)))
+elif DIRTY:
+    print('== Chưa ghi. Chạy lại với --write để cập nhật:', ', '.join(sorted(DIRTY)))
+else:
+    print('== Excel và JSON đã khớp.')

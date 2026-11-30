@@ -2,7 +2,7 @@
 
 - v0.2: thêm mục 3 "Khi nào chuyên đề được kích hoạt", theo chốt của chủ sản phẩm ngày 29/11. Thêm trường `kich_hoat`.
 
-File duyệt chuyên đề đầu tiên: `excel/chuyen-de-01-du-hoc.xlsx`. Dữ liệu: `data/cde01_du_hoc.json`. Nội dung tra cứu: `content-chuyen-de-du-hoc.md`.
+File duyệt chuyên đề đầu tiên: `human-review-table/chuyen-de-01-du-hoc.xlsx`. Dữ liệu: `ai-data-gen/cde01_du_hoc.json`. Nội dung tra cứu: `content-chuyen-de-du-hoc.md`.
 
 **Mục đích.** Chuyên đề là một chủ đề lớn mà phụ huynh hỏi xuyên nhiều năm và nhiều trụ cột. Ví dụ: du học, chuyển cấp, dậy thì, điện thoại đầu tiên, có em bé, học nghề.
 

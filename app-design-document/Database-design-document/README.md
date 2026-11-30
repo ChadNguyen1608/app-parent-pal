@@ -6,21 +6,51 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 
 ## 1. Danh mục
 
-| # | Bảng | File duyệt (Excel) | Spec | Dữ liệu máy đọc | Trạng thái |
+| # | Bảng | File duyệt (`human-review-table/`) | Spec | Dữ liệu cho AI (`ai-data-gen/`) | Trạng thái |
 |---|---|---|---|---|---|
-| 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 40 yếu tố | `excel/cau-truc-bang-01-con-nguoi.xlsx` (v5) | `spec-bang-01-con-nguoi-tru-cot.md` (nội dung cũ hơn Excel, hệ mã vẫn đúng) | `data/elements.json` | Mã đóng băng |
-| 2 | Bảng 2 · Môi trường & Chủ thể: MT-01..06, 22 điểm kiểm tra, CT-01..09, tham số bối cảnh | `excel/cau-truc-bang-02-moi-truong-chu-the.xlsx` | `spec-bang-02-moi-truong-chu-the.md` | `data/b02.json` | v2, chờ duyệt AT-15, AT-16 |
-| 3 | Bảng 3 · Hoạt động: 101 HĐ, chủ đề môn học, tình huống làm bối cảnh | `excel/cau-truc-bang-03-hoat-dong.xlsx` | `spec-bang-03-04-v5.md` | `data/activities_v5.json`, `data/chu_de_v5.json`, `data/sit_tam_v5.json` | v5 |
-| 4 | Bảng 4 · Phương pháp: 23 MH, 52 dụng cụ – kỹ thuật, 174 bài luyện | `excel/cau-truc-bang-04-phuong-phap.xlsx` | `spec-bang-03-04-v5.md` | `data/methods_v5.json`, `data/tools_v5.json`, `data/bl_v5.json` | v5 |
-| 5 | Bảng ưu tiên kỹ năng (UT-, UTN-) | `excel/cau-truc-bang-uu-tien-ky-nang.xlsx` | `spec-bang-uu-tien-ky-nang.md` | `data/ut_v1.json` | v1.1, đã duyệt 29/11 |
-| 6 | Bảng chuyên đề (CDE-, LC-, CM-, YC-, PL-) · chuyên đề đầu tiên CDE-01 Du học | `excel/chuyen-de-01-du-hoc.xlsx` | `spec-chuyen-de.md`, `content-chuyen-de-du-hoc.md` | `data/cde01_du_hoc.json` | Cấu trúc v0.2; nội dung du học nháp, 8 dữ kiện chờ kiểm chứng |
-| 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | (không có Excel) | `spec-luong-tu-van.md` | `data/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
+| 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 40 yếu tố | `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (v5) | `spec-bang-01-con-nguoi-tru-cot.md` (nội dung cũ hơn Excel, hệ mã vẫn đúng) | `ai-data-gen/elements.json` | Mã đóng băng |
+| 2 | Bảng 2 · Môi trường & Chủ thể: MT-01..06, 22 điểm kiểm tra, CT-01..09, tham số bối cảnh | `human-review-table/cau-truc-bang-02-moi-truong-chu-the.xlsx` | `spec-bang-02-moi-truong-chu-the.md` | `ai-data-gen/b02.json` | v2, chờ duyệt AT-15, AT-16 |
+| 3 | Bảng 3 · Hoạt động: 101 HĐ, chủ đề môn học, tình huống làm bối cảnh | `human-review-table/cau-truc-bang-03-hoat-dong.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/activities_v5.json`, `ai-data-gen/chu_de_v5.json`, `ai-data-gen/sit_tam_v5.json` | v5 |
+| 4 | Bảng 4 · Phương pháp: 23 MH, 52 dụng cụ – kỹ thuật, 174 bài luyện | `human-review-table/cau-truc-bang-04-phuong-phap.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/methods_v5.json`, `ai-data-gen/tools_v5.json`, `ai-data-gen/bl_v5.json` | v5 |
+| 5 | Bảng ưu tiên kỹ năng (UT-, UTN-) | `human-review-table/cau-truc-bang-uu-tien-ky-nang.xlsx` | `spec-bang-uu-tien-ky-nang.md` | `ai-data-gen/ut_v1.json` | v1.1, đã duyệt 29/11 |
+| 6 | Bảng chuyên đề (CDE-, LC-, CM-, YC-, PL-) · chuyên đề đầu tiên CDE-01 Du học | `human-review-table/chuyen-de-01-du-hoc.xlsx` | `spec-chuyen-de.md`, `content-chuyen-de-du-hoc.md` | `ai-data-gen/cde01_du_hoc.json` | Cấu trúc v0.2; nội dung du học nháp, 8 dữ kiện chờ kiểm chứng |
+| 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | (không có Excel) | `spec-luong-tu-van.md` | `ai-data-gen/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
 
 Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Người", "Cấu Trúc - Bảng 2 - Môi Trường & Chủ Thể", "Cấu Trúc - Bảng 3 - Hoạt Động", "Cấu Trúc - Bảng 4 - Phương Pháp", "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT)", "Chuyên đề - Du học (CDE-01)". Trên repo dùng tên không dấu, chữ thường, nối gạch ngang theo quy ước của repo.
 
 Bảng 3 và Bảng 4 được tách từ file chung `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo; nội dung giữ nguyên. Hai trang làm việc của vòng phản biện ("Phản biện & xử lý", "So sánh 19 câu v4→v5") không đưa lên.
 
-## 2. Các bảng nối với nhau thế nào
+**Ba loại file**
+- `human-review-table/`: bảng Excel cho người duyệt đọc và sửa. Có trang hướng dẫn, tên dễ đọc.
+- `ai-data-gen/`: dữ liệu JSON cho AI và script nạp dữ liệu đọc, kèm script `excel-to-json.py` chuyển Excel sang JSON.
+- Các file `.md`: spec giải thích thiết kế (cột, mã, quy tắc, quyết định, việc còn mở).
+
+## 2. Cập nhật dữ liệu AI sau khi sửa Excel
+
+Excel là bản chuẩn cho các cột người duyệt sửa. Sửa Excel xong thì chạy:
+
+```
+python3 app-design-document/Database-design-document/ai-data-gen/excel-to-json.py          # xem thay đổi, chưa ghi
+python3 app-design-document/Database-design-document/ai-data-gen/excel-to-json.py --write  # ghi vào JSON
+```
+
+Cần Python 3.9 trở lên và thư viện `openpyxl`. Chạy xong, đưa cả Excel và JSON vào cùng một PR.
+
+Script làm gì:
+- Khớp bản ghi theo **mã**. Chỉ cập nhật trường tương ứng với cột Excel. Các trường kỹ thuật chỉ có trong JSON (thời lượng, chi phí, chỗ cần, tải…) giữ nguyên.
+- Ô ghi bằng **tên** (yếu tố, phương pháp, dụng cụ, hoạt động) được đổi về mã. Ghi mã thay cho tên cũng được. Tên không tìm thấy hoặc trùng nhiều mã thì báo **lỗi kèm file, sheet, dòng, cột** và **không ghi file nào**.
+- Đổi tên một mục: tên cũ được giữ ở trường `ten_cu`, nên các sheet khác còn ghi tên cũ vẫn tra được.
+- Dòng có **mã mới**: thêm bản ghi, báo các trường còn thiếu để bổ sung. Mã có trong JSON mà không có trong Excel: **giữ nguyên**, chỉ cảnh báo (không xóa, vì mã không bao giờ bỏ).
+- Bảng ưu tiên: thêm phiên bản mới của một dòng bằng cách thêm dòng cùng mã, tăng cột "Phiên bản" (UT-R09). Script kiểm lại độ phủ 40 yếu tố (UT-R08).
+- In ra các ý kiến trong cột "Ý kiến người duyệt" để người xử lý đọc.
+
+Script không làm:
+- Không sửa Excel. Đổi tên ở một sheet thì các sheet khác vẫn hiện tên cũ cho tới khi sửa tay.
+- Bỏ qua các cột tính sẵn: số bài luyện, số hoạt động dùng, "Dùng trong…", "Chủ thể chính", độ phủ, lỗ hổng dữ liệu, số hoạt động bị khóa.
+- Bảng 1: chỉ đồng bộ tên và trụ cột. Các cột định nghĩa, gồm, không gồm, cảnh báo trong Excel còn lẫn ghi chú nguồn (ví dụ "Bản HC 23/11") nên chưa chuyển sang JSON.
+- `targets_v3.json` (bảng mục tiêu luồng 3) chưa có file Excel.
+
+## 3. Các bảng nối với nhau thế nào
 
 ```
 Bảng 1 (yếu tố) ◄── mọi bảng khác trỏ vào mã yếu tố
@@ -33,13 +63,13 @@ Bảng 1 (yếu tố) ◄── mọi bảng khác trỏ vào mã yếu tố
 Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên để trả lời (luồng 1 nhanh, 2 ngắn hạn, 3 dài hạn)
 ```
 
-## 3. Quy ước chung
+## 4. Quy ước chung
 - **Mã ổn định:** không đánh số lại. Mục đổi tên, chuyển bảng hay bị bỏ vẫn giữ mã và ghi trạng thái.
 - **Dữ kiện có thời hạn** (chính sách, học phí, visa) chỉ nằm ở Bảng 05 (PL-), có ngày hiệu lực và hạn rà soát.
 - **Sức khỏe, dinh dưỡng:** chỉ thông tin đã kiểm chứng, không chẩn đoán, luôn gợi ý gặp bác sĩ. Môn dễ chấn thương chỉ kèm cảnh báo.
 - Nội dung do AI soạn ghi `người soạn: AI`, không tự chuyển sang "đã duyệt".
 
-## 4. Việc còn mở
+## 5. Việc còn mở
 - Bước kiểm tra data: nguồn còn thiếu ở Bảng 2, 3, 4; 8 dữ kiện du học trong hàng đợi CK-; chuyển nguồn NG-663..672 vào kho nguồn.
 - Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04 chưa có bài luyện; TQ-02, TQ-04, DS-01, DS-03, GT-01 chưa có hoạt động Gốc.
 - Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, mở rộng TAM-02, GT-02).

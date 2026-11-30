@@ -1,7 +1,7 @@
 > ⚠️ **NỘI DUNG CŨ HƠN EXCEL BẢNG 01 v5** (đánh dấu 25/11/2026).
 > - **Hệ mã trong file này vẫn đúng** (NM-/TT- cho trụ cột; THAN/TAM/DUC/TQ/TD/GT/DS cho yếu tố). Bảng đổi mã ở **mục 8** vẫn là bảng chuẩn để đổi mã từ spec v1, v2.
 > - **Nội dung đã cũ:** thiếu **TD-08 Cảm thụ thẩm mỹ & nghệ thuật** (tổng là **40** yếu tố, không phải 39); chưa có phần **mở rộng định nghĩa TAM-02** (gồm biểu đạt bản thân) và **GT-02** (nhận phần biểu đạt, thay cho yếu tố "Tự tin" riêng); một số tên, định nghĩa, cảnh báo đã được chỉnh trong Excel.
-> - Nguồn chuẩn: Excel `excel/cau-truc-bang-01-con-nguoi.xlsx` (bản v5). Quy ước chung: `spec-khung-du-lieu-theo-lop-agent.md`.
+> - Nguồn chuẩn: Excel `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (bản v5). Quy ước chung: `spec-khung-du-lieu-theo-lop-agent.md`.
 
 # Bảng 01 – Con người & Trụ cột (bản chuẩn v1)
 
