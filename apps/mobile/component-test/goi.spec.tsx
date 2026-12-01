@@ -91,23 +91,30 @@ describe('Màn license (D-77, LIC-02, LIC-03)', () => {
   }
   let homeOf: Home = null;
 
-  it('cấp license từ kho cho con, rồi chuyển sang con kia bị cooldown: nút chuyển khóa và ghi ngày được chuyển lại', async () => {
+  it('cấp license từ kho cho con (không chờ); chuyển lần đầu được ngay; sau khi chuyển thì nút chuyển khóa và ghi ngày được chuyển lại (D-82)', async () => {
     const api = await twoKids();
     homeOf = await api.getHome();
     const { refreshPlan } = await show(api);
     const view = await render(<License />);
     expect(screen.getByText('License chưa cấp cho con: 3')).toBeTruthy();
-    await fireEvent.press(screen.getAllByText('Cấp license cho Bin')[0]);
+    await fireEvent.press(screen.getByText('Cấp license cho Bin'));
     await waitFor(() => expect(refreshPlan).toHaveBeenCalled());
     view.unmount();
+    const again = await show(api);
+    const v2 = await render(<License />);
+    expect(await screen.findByText(/^Có license trả phí, hết hạn/)).toBeTruthy();
+    expect(screen.queryByText(/^Chuyển lại được sau/)).toBeNull();
+    expect(screen.getByText('License chưa cấp cho con: 2')).toBeTruthy();
+    await fireEvent.press(screen.getByText('Chuyển license sang Na'));
+    await waitFor(() => expect(again.refreshPlan).toHaveBeenCalled());
+    v2.unmount();
     await show(api);
     await render(<License />);
-    expect(await screen.findByText(/^Có license trả phí, hết hạn/)).toBeTruthy();
-    expect(screen.getByText(/^Chuyển lại được sau \d\d\/\d\d\/\d{4}\.$/)).toBeTruthy();
-    const move = screen.getByText('Chuyển license sang Na');
+    expect(await screen.findByText(/^Chuyển lại được sau \d\d\/\d\d\/\d{4}\.$/)).toBeTruthy();
+    const move = screen.getByText('Chuyển license sang Bin');
     expect(move.props.accessibilityState?.disabled ?? move.parent?.props.accessibilityState?.disabled).toBeTruthy();
-    expect(screen.getByText('License chưa cấp cho con: 2')).toBeTruthy();
   });
+
 
   it('trả license về kho: con về quyền miễn phí; lỗi từ máy chủ hiện bằng lời tiếng Việt, không popup', async () => {
     const api = await twoKids();

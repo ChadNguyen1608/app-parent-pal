@@ -265,9 +265,9 @@ test('Pal giả lập: hết lượt thì RATE_LIMITED, bị khóa thì PAL_LOCK
 const D = 86_400_000;
 const T0 = Date.UTC(2026, 11, 1);
 /** Hộ giả lập với `n` con (mặc định 2) và đồng hồ chỉnh được. */
-async function spaceApi(o: { plan?: 'FREE' | 'TRIAL' | 'SUBSCRIBED'; n?: number; trialClaimed?: boolean; role?: 'PRIMARY' | 'SUPPORTER' } = {}) {
+async function spaceApi(o: { plan?: 'FREE' | 'TRIAL' | 'SUBSCRIBED'; n?: number; trialClaimed?: boolean; trialNotOpenYet?: boolean; role?: 'PRIMARY' | 'SUPPORTER' } = {}) {
   const clock = { t: T0 };
-  const api = createMockApi({ ...fast, now: () => clock.t, ...(o.plan ? { plan: o.plan } : {}), ...(o.trialClaimed ? { trialClaimed: true } : {}), ...(o.role ? { role: o.role } : {}) });
+  const api = createMockApi({ ...fast, now: () => clock.t, ...(o.plan ? { plan: o.plan } : {}), ...(o.trialClaimed ? { trialClaimed: true } : {}), ...(o.trialNotOpenYet ? { trialNotOpenYet: true } : {}), ...(o.role ? { role: o.role } : {}) });
   await api.auth.sendEmailOtp('a@b.vn');
   await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
   const { householdId } = await api.familyCreate('chị Lan');
@@ -304,15 +304,18 @@ test('sức chứa (D-77, FS-CAP.child): FREE thêm con thứ hai bị PLAN_REQU
   await assert.rejects(f.api.childCreate({ householdId: f.householdId, callName: 'Tom', grade: 3, hasDevice: false }), (e: unknown) => e instanceof ApiError && e.code === 'PLAN_REQUIRED');
 });
 
-test('dùng thử (D-78): FREE bấm Dùng thử được 2 license TRIAL 10 ngày (Owner + Child cho con đầu); dùng lại, hộ đã có license, máy/email đã dùng thử đều TRIAL_USED', async () => {
+test('dùng thử (D-78): FREE bấm Dùng thử được 2 license TRIAL 10 ngày (Owner + Child trong kho, phụ huynh chọn con: D-82); dùng lại, hộ đã có license, máy/email đã dùng thử đều TRIAL_USED', async () => {
   const f = await spaceApi({ plan: 'FREE', n: 1 });
   assert.equal((await f.api.mySpace()).trialAvailable, true);
   const r = await f.api.trialStart();
-  assert.deepEqual(r, { trialEndsAt: new Date(T0 + 10 * D).toISOString(), childId: f.kids[0] });
+  assert.deepEqual(r, { trialEndsAt: new Date(T0 + 10 * D).toISOString(), childId: null });
   const p = await f.api.mySpace();
   assert.deepEqual([p.tier, p.trialAvailable], ['TRIAL', false]);
-  assert.deepEqual(p.licenses.map((l) => [l.kind, l.source, l.childId]), [['OWNER', 'TRIAL', null], ['CHILD', 'TRIAL', f.kids[0]]]);
-  assert.deepEqual(p.children.map((c) => c.tier), ['SUBSCRIBED']);
+  assert.deepEqual(p.licenses.map((l) => [l.kind, l.source, l.childId]), [['OWNER', 'TRIAL', null], ['CHILD', 'TRIAL', null]]);
+  assert.deepEqual(p.children.map((c) => c.tier), ['FREE'], 'chưa chọn con thì license con nằm trong kho');
+  const lic = p.licenses.find((l) => l.kind === 'CHILD')!;
+  assert.equal((await f.api.licenseAssign(lic.id, f.kids[0])).action, 'ASSIGN');
+  assert.deepEqual((await f.api.mySpace()).children.map((c) => c.tier), ['SUBSCRIBED']);
   await assert.rejects(f.api.trialStart(), (e: unknown) => e instanceof ApiError && e.code === 'TRIAL_USED' && e.rule === 'D-78.household');
   await rejects((await spaceApi({ plan: 'SUBSCRIBED' })).api.trialStart(), 'TRIAL_USED');
   await rejects((await spaceApi({ plan: 'TRIAL' })).api.trialStart(), 'TRIAL_USED');
@@ -322,31 +325,35 @@ test('dùng thử (D-78): FREE bấm Dùng thử được 2 license TRIAL 10 ng�
   const pick = await spaceApi({ plan: 'FREE', n: 1 });
   assert.equal((await pick.api.trialStart(pick.kids[0])).childId, pick.kids[0]);
   await rejects((await spaceApi({ plan: 'FREE', n: 1 })).api.trialStart('con-khong-co'), 'NOT_FOUND');
+  await assert.rejects((await spaceApi({ plan: 'FREE', n: 1, trialNotOpenYet: true })).api.trialStart(), (e: unknown) => e instanceof ApiError && e.code === 'VALIDATION' && e.rule === 'D-82.trial_open');
+  const early = await (await spaceApi({ plan: 'FREE', n: 1, trialNotOpenYet: true })).api.mySpace();
+  assert.equal(early.trialAvailable, false);
+  assert.match(early.trialOpensOn ?? '', /^\d{4}-\d\d-\d\d$/);
   await rejects(createMockApi(fast).trialStart(), 'UNAUTHENTICATED');
   await rejects(createMockApi({ ...fast, plan: 'FREE', frozen: true }).trialStart(), 'UNAUTHENTICATED');
 });
 
-test('license (D-77, LIC-02, LIC-03): cấp từ Pool, chuyển sau 7 ngày, trả về Pool giữ cooldown, con đã có license, chỉ Owner', async () => {
+test('license (D-77, LIC-02, LIC-03, D-82): cấp lần đầu không đặt mốc; cooldown 7 ngày tính từ lần chuyển; qua Pool sang con khác là chuyển; cấp lại đúng con cũ được; chỉ Owner', async () => {
   const { api, kids, clock } = await spaceApi({ plan: 'SUBSCRIBED' });
   const pool = (await api.mySpace()).licenses.filter((l) => l.kind === 'CHILD').map((l) => l.id);
   const a = await api.licenseAssign(pool[0], kids[0]);
-  assert.deepEqual([a.action, a.replay, a.cooldownUntil], ['ASSIGN', false, new Date(T0 + 7 * D).toISOString()]);
+  assert.deepEqual([a.action, a.replay, a.cooldownUntil], ['ASSIGN', false, null]);
   assert.equal((await api.licenseAssign(pool[0], kids[0])).replay, true);
   await assert.rejects(api.licenseAssign(pool[1], kids[0]), (e: unknown) => e instanceof ApiError && e.code === 'VALIDATION' && e.rule === 'LIC-02');
-  // chuyển ngay: chưa đủ cooldown
-  await assert.rejects(api.licenseAssign(pool[0], kids[1]), (e: unknown) => e instanceof ApiError && e.code === 'RATE_LIMITED' && e.rule === 'LIC-03' && /Chuyển lại được sau 08\/12\/2026/.test(e.userMessage));
-  clock.t = T0 + 7 * D;
+  // chuyển lần đầu được ngay (chưa có mốc), đặt mốc 7 ngày
   const t = await api.licenseAssign(pool[0], kids[1]);
-  assert.equal(t.action, 'TRANSFER');
-  const s = await api.mySpace();
-  assert.deepEqual(s.children.map((c) => [c.tier, c.licenseId]), [['FREE', null], ['SUBSCRIBED', pool[0]]], 'con nguồn về Free, con đích lên Subscribed, cả hai vẫn là thành viên');
-  // trả về Pool không đặt lại cooldown (ví dụ V1.0: trả ngày 10, chuyển lại được ngày 15)
-  clock.t = T0 + 10 * D;
+  assert.deepEqual([t.action, t.cooldownUntil], ['TRANSFER', new Date(T0 + 7 * D).toISOString()]);
+  assert.deepEqual((await api.mySpace()).children.map((c) => [c.tier, c.licenseId]), [['FREE', null], ['SUBSCRIBED', pool[0]]], 'con nguồn về Free, con đích lên Subscribed, cả hai vẫn là thành viên');
+  await assert.rejects(api.licenseAssign(pool[0], kids[0]), (e: unknown) => e instanceof ApiError && e.code === 'RATE_LIMITED' && e.rule === 'LIC-03' && /Chuyển lại được sau 08\/12\/2026/.test(e.userMessage));
+  // trả về Pool giữ mốc: cấp cho con khác vẫn bị chặn, cấp lại đúng con cũ thì được
+  clock.t = T0 + 3 * D;
   assert.equal((await api.licenseRelease(pool[0])).replay, false);
   assert.equal((await api.licenseRelease(pool[0])).replay, true);
   await assert.rejects(api.licenseAssign(pool[0], kids[0]), (e: unknown) => e instanceof ApiError && e.code === 'RATE_LIMITED');
-  clock.t = T0 + 14 * D;
-  assert.equal((await api.licenseAssign(pool[0], kids[0])).action, 'ASSIGN');
+  assert.equal((await api.licenseAssign(pool[0], kids[1])).action, 'ASSIGN');
+  await api.licenseRelease(pool[0]);
+  clock.t = T0 + 7 * D;
+  assert.equal((await api.licenseAssign(pool[0], kids[0])).action, 'TRANSFER');
   await rejects(api.licenseAssign('lic-khong-co', kids[0]), 'NOT_FOUND');
   await rejects(api.licenseAssign(pool[0], 'con-khong-co'), 'NOT_FOUND');
   await rejects(api.licenseRelease((await api.mySpace()).licenses[0].id), 'VALIDATION'); // Owner License
@@ -369,15 +376,17 @@ test('license hết hạn: con về Free, còn trong danh sách; Owner License h
   await rejects(api.licenseAssign(lic.id, kids[1]), 'VALIDATION');
 });
 
-test('Remove Child (D-77): xóa hồ sơ con trả license về Pool, giữ cooldown', async () => {
+test('Remove Child (D-77): xóa hồ sơ con trả license về Pool, giữ mốc cooldown của lần chuyển', async () => {
   const { api, kids } = await spaceApi({ plan: 'SUBSCRIBED' });
   const lic = (await api.mySpace()).licenses.find((l) => l.kind === 'CHILD')!;
-  await api.licenseAssign(lic.id, kids[0]);
+  await api.licenseAssign(lic.id, kids[1]);
+  await api.licenseAssign(lic.id, kids[0]); // chuyển: đặt mốc
   await api.deletionRequest('HO_SO_CON', kids[0]);
   const s = await api.mySpace();
   assert.deepEqual(s.children.map((c) => c.childId), [kids[1]]);
   const back = s.licenses.find((l) => l.id === lic.id)!;
   assert.deepEqual([back.childId, back.cooldownUntil], [null, new Date(T0 + 7 * D).toISOString()]);
+  await rejects(api.licenseAssign(lic.id, kids[1]), 'RATE_LIMITED');
 });
 
 test('máy con (D-79): my_family_state theo Child License của con đã ghép; Free vẫn xem lịch, hỏi thăm, báo bố mẹ; đóng băng báo riêng', async () => {

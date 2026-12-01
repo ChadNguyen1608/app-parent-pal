@@ -44,10 +44,18 @@ export function planLines(space: SpaceInfo): string[] {
   const lines = [t('goi.cau.suc_chua', { childUsed: c.childUsed, childMax: c.childMax, guardianUsed: c.guardianUsed, guardianMax: c.guardianMax })];
   if (space.tier === 'FREE') {
     lines.push(space.expired ? t('goi.cau.goi_het_han_van_giu') : t('goi.cau.lich_co_ban'));
+    const opens = trialOpenLine(space);
+    if (opens) lines.push(opens);
   } else {
     lines.push(t('goi.cau.goi_con_han_den', { date: formatDateVn(space.ownerExpiresAt) }));
   }
   return lines;
+}
+
+/** D-82: dùng thử chỉ bật được từ ngày thứ 3 kể từ khi tạo FamilySpace. Trước ngày đó trả dòng "Dùng thử mở từ ngày ..."; còn lại null. */
+export function trialOpenLine(space: SpaceInfo): string | null {
+  if (space.tier !== 'FREE' || space.trialAvailable || !space.trialOpensOn) return null;
+  return t('goi.cau.dung_thu_mo_tu', { date: formatDateVn(`${space.trialOpensOn}T00:00:00+07:00`) });
 }
 
 /** Một license còn hạn có chuyển được ngay không (đã qua cooldown), tính theo giờ máy khách. Máy chủ vẫn kiểm lại. */

@@ -15,12 +15,14 @@
 --   * Child tier (private.child_tier): SUBSCRIBED khi con có Child License còn hạn, ngược lại FREE (SUB-02: hết hạn thì Seat về Free, giữ hồ sơ).
 --
 -- QUYẾT ĐỊNH MẶC ĐỊNH (V1.0 chưa chốt; CHỜ CHỦ SẢN PHẨM DUYỆT):
---   a. Cooldown 7 ngày liên tục TÍNH TỪ lần cấp/chuyển gần nhất của license đó (kể cả lần cấp đầu tiên cho một con); đủ đúng 7x24 giờ là được
---      (ví dụ V1.0: ngày 01 cấp, ngày 08 chuyển được). Thu hồi về Pool (release) và Remove Child KHÔNG đặt lại mốc; cấp lại từ Pool vẫn phải chờ hết cooldown.
---      Cấp lần đầu cho license mới (chưa từng cấp, last_moved_at null) không phải chờ. Dùng thử: license Child TRIAL cấp ngay cho con tính là lần cấp đầu.
+--   a. (CHỐT 01/12/2026, D-82) Cooldown 7 ngày liên tục TÍNH TỪ LẦN CHUYỂN gần nhất của license đó; đủ đúng 7x24 giờ là được.
+--      Cấp lần đầu KHÔNG đặt mốc. "Chuyển" = license đổi sang một con khác con giữ nó lần trước (last_child_id), kể cả khi đi qua Pool
+--      (thu hồi rồi cấp cho con khác, hoặc Remove Child rồi cấp cho con khác). Thu hồi rồi cấp lại đúng con cũ không tính là chuyển.
 --   b. Remove Child = ẩn hồ sơ con (app.child_delete, hidden_at): trigger đưa license về Pool, giữ last_moved_at. Suspended/Reactivate là giai đoạn sau.
 --   c. Vượt sức chứa khi thêm con: PLAN_REQUIRED (HTTP 402) quy tắc FS-CAP.child. Hộ đã có nhiều con hơn mức Free khi Owner hết hạn thì giữ nguyên (SUB-01).
 --   d. Dùng thử một lần theo HỘ (đã từng có bất kỳ Owner License) và theo máy/email (private.trial_claims, như D-72). 10 ngày (D-78), cố định theo setting trial_days.
+--      (CHỐT 01/12/2026, D-82) Chỉ bật được từ ngày thứ 3 kể từ ngày tạo FamilySpace (giờ Việt Nam; ngày tạo là ngày 1), setting trial_open_day.
+--      License Child TRIAL: phụ huynh chọn con (Seat) khi bật, hoặc để trong Pool rồi cấp sau. Không tự gán.
 --   e. License PAID/MANUAL do chủ sản phẩm cấp bằng app.license_grant (chỉ hệ thống); chưa có thanh toán thật. Hạn bắt buộc khai rõ.
 --   f. Dữ liệu cũ household_plans chuyển thành license (xem khối DO bên dưới): PREMIUM -> Owner MANUAL + tối đa 3 Child MANUAL hạn 90 ngày; TRIAL -> Owner TRIAL + 1 Child TRIAL.
 --   g. Giới hạn máy (DEV-01): mỗi Child tối đa `device_max_child` (2) máy, áp cho mã 6 số; vượt -> DEVICE_LIMIT (HTTP 409). Thay DEVICE_KEY_LIMIT (D-74).
@@ -32,7 +34,8 @@ update private.settings set value_int = 10, status = 'DA_CHOT', grp = 'goi',
   note = 'D-78: dùng thử 10 ngày (Owner License + Child License TRIAL)' where key = 'trial_days';
 delete from private.settings where key in ('trial_plans_max', 'trial_edits_max', 'trial_device_keys');
 insert into private.settings (key, value_int, grp, status, note) values
-  ('lic_cooldown_days', 7, 'license', 'CHUA_CHOT', 'LIC-03: cooldown chuyển Child License, 7 ngày liên tục tính từ lần cấp/chuyển gần nhất của license đó. Cách đếm chưa chốt (V1.0 mục 7)'),
+  ('lic_cooldown_days', 7, 'license', 'DA_CHOT', 'LIC-03, D-82: cooldown chuyển Child License, 7 ngày liên tục tính từ lần chuyển gần nhất của license đó (cấp lần đầu không đặt mốc)'),
+  ('trial_open_day', 3, 'goi', 'DA_CHOT', 'D-82: dùng thử bật được từ ngày thứ mấy kể từ ngày tạo FamilySpace (ngày tạo = ngày 1, giờ Việt Nam)'),
   ('cap_child_free', 1, 'license', 'DA_CHOT', 'V1.0 mục 1: sức chứa Child, Owner Free'),
   ('cap_guardian_free', 1, 'license', 'DA_CHOT', 'V1.0 mục 1: sức chứa Guardian, Owner Free'),
   ('cap_child_subscribed', 3, 'license', 'DA_CHOT', 'V1.0 mục 1: sức chứa Child, Owner License còn hạn (cũng là số Child License tối đa)'),
@@ -76,7 +79,8 @@ create table app.licenses (
   starts_at        timestamptz not null default now(),
   expires_at       timestamptz not null,
   child_id         uuid references app.children (id) on delete set null,     -- Seat được cấp; null = trong Pool
-  last_moved_at    timestamptz,                                               -- lần cấp/chuyển gần nhất (cooldown LIC-03)
+  last_moved_at    timestamptz,                                               -- lần CHUYỂN gần nhất (cooldown LIC-03, D-82); cấp lần đầu không đặt
+  last_child_id    uuid references app.children (id) on delete set null,     -- con giữ license gần nhất (để nhận ra chuyển qua Pool)
   expired_noted_at timestamptz,                                               -- job đã ghi nhận hết hạn
   set_by           text not null default 'system' check (set_by ~ '^[A-Za-z0-9_.:-]{1,40}$'),
   note             text check (note is null or char_length(note) <= 500),     -- ghi chú vận hành, KHÔNG ghi dữ liệu cá nhân
@@ -121,8 +125,8 @@ begin
       v_n := 0;
       for c in select ch.id from app.children ch where ch.household_id = r.household_id and ch.hidden_at is null order by ch.created_at, ch.id loop
         exit when v_n >= (case when r.tier = 'PREMIUM' then 3 else 1 end);
-        insert into app.licenses (household_id, kind, source, starts_at, expires_at, child_id, set_by, note)
-        values (r.household_id, 'CHILD', v_src, v_beg, v_end, c.id, 'migrated', 'chuyển từ household_plans');
+        insert into app.licenses (household_id, kind, source, starts_at, expires_at, child_id, last_child_id, set_by, note)
+        values (r.household_id, 'CHILD', v_src, v_beg, v_end, c.id, c.id, 'migrated', 'chuyển từ household_plans');
         v_n := v_n + 1;
       end loop;
     end if;
@@ -196,7 +200,7 @@ create function app.tg_child_release_license() returns trigger
 language plpgsql security definer set search_path = '' as $$
 begin
   if old.hidden_at is null and new.hidden_at is not null then
-    update app.licenses set child_id = null, updated_at = now() where child_id = new.id;     -- LIC-03: giữ last_moved_at
+    update app.licenses set child_id = null, updated_at = now() where child_id = new.id;     -- LIC-03: giữ last_moved_at, last_child_id
   end if;
   return null;
 end $$;
@@ -219,6 +223,8 @@ declare
   v_cd    int := private.param_int('lic_cooldown_days');
   v_until timestamptz;
   v_prev  uuid;
+  v_move  boolean;
+  v_mark  timestamptz;
 begin
   if v_uid is null then perform app.fail('UNAUTHENTICATED'); end if;
   if p_license is null or p_child is null then perform app.fail('VALIDATION', 'LIC', 'Thiếu license hoặc con.'); end if;
@@ -239,20 +245,23 @@ begin
   if exists (select 1 from app.licenses l where l.child_id = p_child and l.id <> p_license) then
     perform app.fail('VALIDATION', 'LIC-02', 'Con này đã có license. Hãy thu hồi hoặc chuyển license đó trước.');
   end if;
-  if v_l.last_moved_at is not null then
+  -- D-82: là CHUYỂN khi license đang ở con khác, hoặc lần trước ở con khác (đi qua Pool). Cấp lần đầu, hoặc cấp lại đúng con cũ, không phải chuyển.
+  v_move := v_l.child_id is not null or (v_l.last_child_id is not null and v_l.last_child_id <> p_child);
+  if v_move and v_l.last_moved_at is not null then
     v_until := v_l.last_moved_at + make_interval(days => v_cd);
     if v_until > now() then
       perform app.fail('RATE_LIMITED', 'LIC-03',
-        format('License này vừa được cấp hoặc chuyển. Chuyển lại được sau %s.', to_char(v_until at time zone 'Asia/Ho_Chi_Minh', 'DD/MM/YYYY HH24:MI')));
+        format('License này vừa được chuyển. Chuyển lại được sau %s.', to_char(v_until at time zone 'Asia/Ho_Chi_Minh', 'DD/MM/YYYY HH24:MI')));
     end if;
   end if;
   v_prev := v_l.child_id;
-  update app.licenses l set child_id = p_child, last_moved_at = now(), updated_at = now() where l.id = p_license;
+  v_mark := case when v_move then now() else v_l.last_moved_at end;
+  update app.licenses l set child_id = p_child, last_child_id = p_child, last_moved_at = v_mark, updated_at = now() where l.id = p_license;
   perform private.audit_write_auto(v_c.household_id, 'license.changed', 'license:' || p_license,
-    jsonb_build_object('action', case when v_prev is null then 'ASSIGN' else 'TRANSFER' end, 'kind', 'CHILD', 'source', v_l.source));
+    jsonb_build_object('action', case when v_move then 'TRANSFER' else 'ASSIGN' end, 'kind', 'CHILD', 'source', v_l.source));
   return jsonb_build_object('ok', true, 'replay', false, 'license_id', p_license, 'child_id', p_child,
-    'action', case when v_prev is null then 'ASSIGN' else 'TRANSFER' end, 'from_child_id', v_prev,
-    'cooldown_until', now() + make_interval(days => v_cd));
+    'action', case when v_move then 'TRANSFER' else 'ASSIGN' end, 'from_child_id', coalesce(v_prev, case when v_move then v_l.last_child_id end),
+    'cooldown_until', case when v_mark is not null and v_mark + make_interval(days => v_cd) > now() then v_mark + make_interval(days => v_cd) end);
 end $$;
 
 -- Thu hồi về Pool: Seat về Free, license giữ hạn và mốc cooldown (không đặt lại). Luôn được phép (không có cooldown ở chiều này).
@@ -313,8 +322,8 @@ begin
       end if;
     end if;
   end if;
-  insert into app.licenses (household_id, kind, source, starts_at, expires_at, child_id, last_moved_at, set_by, note)
-  values (p_household, p_kind, p_source, now(), p_expires_at, p_child, case when p_child is not null then now() end, p_set_by, nullif(btrim(p_note), ''))
+  insert into app.licenses (household_id, kind, source, starts_at, expires_at, child_id, last_child_id, set_by, note)
+  values (p_household, p_kind, p_source, now(), p_expires_at, p_child, p_child, p_set_by, nullif(btrim(p_note), ''))
   returning id into v_id;
   perform private.audit_write_auto(p_household, 'license.changed', 'license:' || v_id,
     jsonb_build_object('action', 'GRANT', 'kind', p_kind, 'source', p_source));
@@ -343,7 +352,14 @@ begin
   return jsonb_build_object('ok', true, 'license_id', p_license, 'tier', private.plan_tier(v_l.household_id));
 end $$;
 
--- ============================================================ dùng thử (D-78): 1 Owner License + 1 Child License TRIAL, 10 ngày, một lần
+-- ============================================================ dùng thử (D-78, D-82): 1 Owner License + 1 Child License TRIAL, 10 ngày, một lần
+-- Ngày (giờ Việt Nam) bắt đầu bật được dùng thử: ngày tạo FamilySpace là ngày 1, setting trial_open_day (3) là ngày thứ mấy.
+create function private.trial_open_date(p_created timestamptz) returns date
+language sql stable security definer set search_path = '' as $$
+  select (p_created at time zone 'Asia/Ho_Chi_Minh')::date + greatest(private.param_int('trial_open_day') - 1, 0);
+$$;
+revoke all on function private.trial_open_date(timestamptz) from public, anon, authenticated;
+
 create function app.trial_start(p_device_hash text, p_child uuid default null) returns jsonb
 language plpgsql security definer set search_path = '' as $$
 declare
@@ -355,6 +371,7 @@ declare
   v_days   int := private.param_int('trial_days');
   v_ends   timestamptz;
   v_child  uuid;
+  v_open   date;
 begin
   if v_uid is null then perform app.fail('UNAUTHENTICATED'); end if;
   if app.is_anonymous_caller() then perform app.fail('FORBIDDEN', 'D-78', 'Chỉ Owner của gia đình bắt đầu dùng thử.'); end if;
@@ -371,6 +388,10 @@ begin
   if exists (select 1 from app.licenses l where l.household_id = v_h.id and l.kind = 'OWNER') then
     perform app.fail('TRIAL_USED', 'D-78.household', 'Gia đình này đã dùng thử hoặc đã có gói.');
   end if;
+  v_open := private.trial_open_date(v_h.created_at);
+  if (now() at time zone 'Asia/Ho_Chi_Minh')::date < v_open then
+    perform app.fail('VALIDATION', 'D-82.trial_open', format('Dùng thử mở từ ngày %s.', to_char(v_open, 'DD/MM/YYYY')));
+  end if;
 
   select u.email into v_email from auth.users u where u.id = v_uid;
   if v_email is null or btrim(v_email) = '' then
@@ -381,12 +402,9 @@ begin
     perform app.fail('TRIAL_USED', 'D-78.claim', 'Máy này hoặc email này đã dùng thử rồi.');
   end if;
 
-  if p_child is not null then
+  if p_child is not null then     -- D-82: phụ huynh chọn Seat; không chọn thì license Child nằm trong Pool, cấp sau ở màn License
     select c.id into v_child from app.children c where c.id = p_child and c.household_id = v_h.id and c.hidden_at is null and c.state = 'HOAT_DONG';
     if v_child is null then perform app.fail('NOT_FOUND', null, 'Không tìm thấy con.'); end if;
-  else
-    select c.id into v_child from app.children c where c.household_id = v_h.id and c.hidden_at is null and c.state = 'HOAT_DONG'
-     order by c.created_at, c.id limit 1;     -- con đầu tiên; chưa có con thì license Child nằm trong Pool
   end if;
 
   begin
@@ -397,8 +415,8 @@ begin
 
   v_ends := now() + make_interval(days => v_days);
   insert into app.licenses (household_id, kind, source, starts_at, expires_at, set_by) values (v_h.id, 'OWNER', 'TRIAL', now(), v_ends, 'self');
-  insert into app.licenses (household_id, kind, source, starts_at, expires_at, child_id, last_moved_at, set_by)
-  values (v_h.id, 'CHILD', 'TRIAL', now(), v_ends, v_child, case when v_child is not null then now() end, 'self');
+  insert into app.licenses (household_id, kind, source, starts_at, expires_at, child_id, last_child_id, set_by)
+  values (v_h.id, 'CHILD', 'TRIAL', now(), v_ends, v_child, v_child, 'self');
   perform private.audit_write_auto(v_h.id, 'license.changed', 'household:' || v_h.id, jsonb_build_object('action', 'GRANT', 'kind', 'OWNER', 'source', 'TRIAL'));
   return jsonb_build_object('ok', true, 'tier', 'TRIAL', 'trial_ends_at', v_ends, 'child_id', v_child);
 end $$;
@@ -416,6 +434,7 @@ declare
   v_kids jsonb;
   v_exp  timestamptz;
   v_ever boolean;
+  v_open date;
 begin
   if v_uid is null then perform app.fail('UNAUTHENTICATED'); end if;
   if app.is_anonymous_caller() then perform app.fail('FORBIDDEN', 'D-77', 'Chỉ người lớn trong gia đình xem gói.'); end if;
@@ -425,6 +444,7 @@ begin
   v_pal := private.pal_state(v_uid);
   select max(l.expires_at) into v_exp from app.licenses l where l.household_id = v_hh and l.kind = 'OWNER' and l.starts_at <= now() and l.expires_at > now();
   select exists (select 1 from app.licenses l where l.household_id = v_hh and l.kind = 'OWNER') into v_ever;
+  select private.trial_open_date(h.created_at) into v_open from app.households h where h.id = v_hh;
   select coalesce(jsonb_agg(jsonb_build_object('id', l.id, 'kind', l.kind, 'source', l.source, 'starts_at', l.starts_at, 'expires_at', l.expires_at,
            'child_id', l.child_id,
            'cooldown_until', case when l.kind = 'CHILD' and l.last_moved_at is not null and l.last_moved_at + make_interval(days => v_cd) > now()
@@ -449,7 +469,8 @@ begin
     'licenses', v_lics,
     'children', v_kids,
     'pal_questions_left', (v_pal -> 'remaining'),
-    'trial_available', v_tier = 'FREE' and not v_ever,
+    'trial_available', v_tier = 'FREE' and not v_ever and (now() at time zone 'Asia/Ho_Chi_Minh')::date >= v_open,
+    'trial_opens_on', case when not v_ever then to_char(v_open, 'YYYY-MM-DD') end,
     'trial_days', private.param_int('trial_days'),
     'cooldown_days', v_cd);
 end $$;

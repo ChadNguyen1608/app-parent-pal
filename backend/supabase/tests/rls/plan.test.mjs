@@ -104,7 +104,7 @@ describe('LIC-DB: bảng app.licenses và hàm hệ thống', { skip }, () => {
     for (const c of calls) assert.equal(J(run(SVC, `select ${c}`)).ok, true, c);
   });
 
-  it('LIC-DB-03: license_grant: kiểm đầu vào, tối đa 3 Child License còn hạn, cấp thẳng cho con tính là lần cấp đầu, một con một license', () => {
+  it('LIC-DB-03: license_grant: kiểm đầu vào, tối đa 3 Child License còn hạn, cấp thẳng cho con là lần cấp đầu (không đặt mốc cooldown, D-82), một con một license', () => {
     const bad = (sql, code, st, rule) => rejected(run(SVC, sql), code, st, rule);
     bad(`select app.license_grant('${HH1}', 'OWNER', 'TRIAL', now() + interval '1 day')`, 'VALIDATION', 'PT422');    // TRIAL chỉ qua trial_start
     bad(`select app.license_grant('${HH1}', 'GIFT', 'MANUAL', now() + interval '1 day')`, 'VALIDATION', 'PT422');
@@ -118,7 +118,7 @@ describe('LIC-DB: bảng app.licenses và hàm hệ thống', { skip }, () => {
     bad(`select app.license_grant('${HH1}', 'CHILD', 'MANUAL', now() + interval '1 day', '${SU}')`, 'NOT_FOUND', 'PT404');   // con hộ khác
     bad(`select app.license_grant('${HH1}', 'CHILD', 'MANUAL', now() + interval '1 day', '${NA}')`, 'VALIDATION', 'PT422', 'LIC-02');   // Na đã có license
     const r = run(SVC, `select app.license_grant('${HH1}', 'CHILD', 'PAID', now() + interval '20 days', '${BIN}', 'gói 1', 'owner:test');
-      select kind, source, child_id = '${BIN}', last_moved_at is not null, set_by from app.licenses where child_id = '${BIN}';
+      select kind, source, child_id = '${BIN}', last_moved_at is null and last_child_id = '${BIN}', set_by from app.licenses where child_id = '${BIN}';
       select app.license_grant('${HH1}', 'CHILD', 'MANUAL', now() + interval '20 days');
       select count(*) from app.licenses where household_id = '${HH1}' and kind = 'CHILD'`);
     assert.ok(r.ok, r.err);
@@ -199,13 +199,14 @@ describe('LIC-CAP: sức chứa FamilySpace (V1.0 mục 1) và SUB-01', { skip }
     assert.ok(a.ok, a.err);
     const b = run(MAI, `select app.family_create('chị Mai'); ${SQL('A')} ${SQL('B')}`, { setup: TERMS(MAI.sub) });
     rejected(b, 'PLAN_REQUIRED', 'PT402', 'FS-CAP.child');
-    const c = run(MAI, `select app.family_create('chị Mai'); ${SQL('A')} select app.trial_start('${H64}'); ${SQL('B')} ${SQL('C')} select app.my_space()`, { setup: TERMS(MAI.sub) });
+    const OPEN = TERMS(MAI.sub) + ` update private.settings set value_int = 1 where key = 'trial_open_day';`;      // hộ tạo trong lần chạy: mở dùng thử từ ngày 1 cho test này
+    const c = run(MAI, `select app.family_create('chị Mai'); ${SQL('A')} select app.trial_start('${H64}'); ${SQL('B')} ${SQL('C')} select app.my_space()`, { setup: OPEN });
     assert.ok(c.ok, c.err);
     const sp = J(c, 5);
     assert.deepEqual(sp.capacity, { child_max: 3, guardian_max: 2, child_used: 3, guardian_used: 0 });
-    rejected(run(MAI, `select app.family_create('chị Mai'); ${SQL('A')} select app.trial_start('${H64}'); ${SQL('B')} ${SQL('C')} ${SQL('D')}`, { setup: TERMS(MAI.sub) }), 'PLAN_REQUIRED', 'PT402', 'FS-CAP.child');
+    rejected(run(MAI, `select app.family_create('chị Mai'); ${SQL('A')} select app.trial_start('${H64}'); ${SQL('B')} ${SQL('C')} ${SQL('D')}`, { setup: OPEN }), 'PLAN_REQUIRED', 'PT402', 'FS-CAP.child');
     const exp = run(MAI, `select app.family_create('chị Mai'); ${SQL('A')} select app.trial_start('${H64}'); ${SQL('B')} ${SQL('C')}
-      ${adm(`update app.licenses set starts_at = now() - interval '11 days', expires_at = now() - interval '1 hour'`)} ${as(MAI)} select app.my_space()`, { setup: TERMS(MAI.sub) });
+      ${adm(`update app.licenses set starts_at = now() - interval '11 days', expires_at = now() - interval '1 hour'`)} ${as(MAI)} select app.my_space()`, { setup: OPEN });
     const e = J(exp, 5);
     assert.equal(e.tier, 'FREE'); assert.equal(e.expired, true);
     assert.deepEqual(e.capacity, { child_max: 1, guardian_max: 1, child_used: 3, guardian_used: 0 });   // giữ nguyên thành viên vượt ngưỡng Free
@@ -215,7 +216,7 @@ describe('LIC-CAP: sức chứa FamilySpace (V1.0 mục 1) và SUB-01', { skip }
 
 describe('LIC-MOVE: cấp, chuyển, thu hồi Child License; cooldown 7 ngày (V1.0 LIC-02, LIC-03)', { skip }, () => {
   const assign = (who, lic, child, setup = '') => run(who, `select app.license_assign('${lic}', '${child}')`, { setup });
-  it('LIC-MOVE-01: chuyển license từ Na sang Bin (khi đủ 7 ngày): Na về Free, Bin Subscribed, hồ sơ và thành viên giữ nguyên; mốc cooldown mới', () => {
+  it('LIC-MOVE-01: chuyển license từ Na sang Bin (khi đủ 7 ngày): Na về Free, Bin Subscribed, hồ sơ và thành viên giữ nguyên; mốc cooldown mới (chuyển đặt mốc)', () => {
     const r = run(QL, `select app.license_assign('${L_NA}', '${BIN}');
       ${adm(`select private.child_tier('${NA}'), private.child_tier('${BIN}'), (select count(*) from app.children where hidden_at is null and household_id = '${HH1}'),
         (select last_moved_at > now() - interval '1 minute' from app.licenses where id = '${L_NA}'), (select expires_at > now() + interval '300 days' from app.licenses where id = '${L_NA}')`)}`,
@@ -225,26 +226,36 @@ describe('LIC-MOVE: cấp, chuyển, thu hồi Child License; cooldown 7 ngày (
     assert.match(o.cooldown_until, /^\d{4}-\d\d-\d\dT/);
     assert.equal(r.rows[1], 'FREE|SUBSCRIBED|2|t|t', 'giữ hạn license, giữ cả hai trẻ');
   });
-  it('LIC-MOVE-02: cooldown tính từ lần cấp/chuyển gần nhất: chuyển lại ngay, hoặc khi chưa đủ 7 ngày, bị RATE_LIMITED LIC-03; đủ 7 ngày thì được', () => {
+  it('LIC-MOVE-02: cooldown tính từ lần CHUYỂN gần nhất (D-82): chuyển lại ngay, hoặc khi chưa đủ 7 ngày, bị RATE_LIMITED LIC-03; đủ 7 ngày thì được', () => {
     const back = `select app.license_assign('${L_NA}', '${BIN}'); select app.license_assign('${L_NA}', '${NA}')`;
     rejected(run(QL, back, { setup: MOVED(L_NA, '8 days') }), 'RATE_LIMITED', 'PT429', 'LIC-03');
     rejected(assign(QL, L_NA, BIN, MOVED(L_NA, '6 days 23 hours')), 'RATE_LIMITED', 'PT429', 'LIC-03');
     assert.equal(J(assign(QL, L_NA, BIN, MOVED(L_NA, '7 days'))).action, 'TRANSFER');
     const msg = assign(QL, L_NA, BIN, MOVED(L_NA, '2 days')).err;
     assert.match(msg, /Chuyển lại được sau \d\d\/\d\d\/\d{4} \d\d:\d\d/);
-    // ví dụ V1.0: license mới cấp lần đầu (chưa có mốc) được cấp ngay; cấp xong chuyển ngay thì bị chặn
-    const fresh = run(QL, `select app.license_assign('${POOL_ID}', '${BIN}'); select app.license_assign('${POOL_ID}', '${NA}')`, { setup: POOL_FIXED() + `update app.licenses set child_id = null where id = '${L_NA}';` });
-    rejected(fresh, 'RATE_LIMITED', 'PT429', 'LIC-03');
-    assert.equal(J(run(QL, `select app.license_assign('${POOL_ID}', '${BIN}')`, { setup: POOL_FIXED() })).action, 'ASSIGN');
+    // D-82: cấp lần đầu không đặt mốc, nên chuyển lần đầu được ngay; chuyển xong thì lần chuyển kế tiếp phải chờ 7 ngày
+    const third = run(QL, `select app.license_assign('${POOL_ID}', '${BIN}'); select app.license_assign('${POOL_ID}', '${NA}'); select app.license_assign('${POOL_ID}', '${BIN}')`,
+      { setup: POOL_FIXED() + `update app.licenses set child_id = null where id = '${L_NA}';` });
+    rejected(third, 'RATE_LIMITED', 'PT429', 'LIC-03');
+    const first = run(QL, `select app.license_assign('${POOL_ID}', '${BIN}'); ${adm(`select last_moved_at is null from app.licenses where id = '${POOL_ID}'`)} ${as(QL)}
+      select app.license_assign('${POOL_ID}', '${NA}')`, { setup: POOL_FIXED() + `update app.licenses set child_id = null where id = '${L_NA}';` });
+    assert.ok(first.ok, first.err);
+    assert.deepEqual([J(first, 0).action, J(first, 0).cooldown_until, first.rows[1], J(first, 2).action], ['ASSIGN', null, 't', 'TRANSFER']);
+    assert.match(J(first, 2).cooldown_until, /^\d{4}-\d\d-\d\dT/);
   });
-  it('LIC-MOVE-03: thu hồi về Pool luôn được và KHÔNG đặt lại mốc; cấp lại trong cooldown bị chặn, hết cooldown thì cấp được (ví dụ V1.0: ngày 10 trả, ngày 15 chuyển)', () => {
+  it('LIC-MOVE-03: thu hồi về Pool luôn được và KHÔNG đặt lại mốc; cấp cho con khác qua Pool là chuyển (trong cooldown bị chặn, hết thì được); cấp lại đúng con cũ không phải chuyển', () => {
     const rel = run(QL, `select app.license_release('${L_NA}'); select app.license_release('${L_NA}');
       ${adm(`select child_id is null, last_moved_at < now() - interval '1 day', private.child_tier('${NA}') from app.licenses where id = '${L_NA}'`)}`, { setup: MOVED(L_NA, '2 days') });
     assert.equal(J(rel, 0).replay, false);
     assert.equal(J(rel, 1).replay, true);
     assert.equal(rel.rows[2], 't|t|FREE');
     rejected(run(QL, `select app.license_release('${L_NA}'); select app.license_assign('${L_NA}', '${BIN}')`, { setup: MOVED(L_NA, '2 days') }), 'RATE_LIMITED', 'PT429', 'LIC-03');
-    assert.equal(J(run(QL, `select app.license_release('${L_NA}'); select app.license_assign('${L_NA}', '${BIN}')`, { setup: MOVED(L_NA, '7 days') }), 1).action, 'ASSIGN');
+    assert.equal(J(run(QL, `select app.license_release('${L_NA}'); select app.license_assign('${L_NA}', '${BIN}')`, { setup: MOVED(L_NA, '7 days') }), 1).action, 'TRANSFER');
+    const same = run(QL, `select app.license_release('${L_NA}'); select app.license_assign('${L_NA}', '${NA}');
+      ${adm(`select last_moved_at < now() - interval '1 day' from app.licenses where id = '${L_NA}'`)}`, { setup: MOVED(L_NA, '2 days') });
+    assert.ok(same.ok, same.err);
+    assert.equal(J(same, 1).action, 'ASSIGN');
+    assert.equal(same.rows[2], 't', 'cấp lại đúng con cũ không đặt lại mốc');
   });
   it('LIC-MOVE-04: Remove Child (child_delete) trả license về Pool và giữ cooldown; hồ sơ con vẫn còn (ẩn, không xóa)', () => {
     const r = run(QL, `select app.child_delete('${NA}', true);
@@ -256,7 +267,7 @@ describe('LIC-MOVE: cấp, chuyển, thu hồi Child License; cooldown 7 ngày (
       select app.license_assign('${L_NA}', '${BIN}')`, { setup: MOVED(L_NA, '8 days') });
     assert.ok(ok.ok, ok.err);
     assert.equal(ok.rows[1], 't|t|1');
-    assert.equal(J(ok, 2).action, 'ASSIGN');
+    assert.equal(J(ok, 2).action, 'TRANSFER');
   });
   it('LIC-MOVE-05: kiểm điều kiện: con đã có license (LIC-02), license hết hạn, gán lại cùng con = replay, license/con của hộ khác, Owner License, con ẩn', () => {
     rejected(assign(QL, POOL_ID, NA, POOL_FIXED()), 'VALIDATION', 'PT422', 'LIC-02');
@@ -298,17 +309,17 @@ describe('LIC-MOVE: cấp, chuyển, thu hồi Child License; cooldown 7 ngày (
 const gen = () => '99999999-9999-4999-8999-999999999999';
 
 describe('LIC-TRIAL: dùng thử 10 ngày (D-78): 1 Owner License + 1 Child License TRIAL, một lần', { skip }, () => {
-  const FRESH1 = NO_LIC(HH1);                       // hộ 1 chưa từng có license
+  const FRESH1 = NO_LIC(HH1) + `update app.households set created_at = now() - interval '2 days' where id = '${HH1}';`;   // hộ 1 chưa từng có license, tạo từ 2 ngày trước (đang ở ngày thứ 3)
   const start = (who, hash = H64, setup = FRESH1, child = null) => run(who, `select app.trial_start('${hash}'${child ? `, '${child}'` : ''})`, { setup });
-  it('LIC-TRIAL-01: đủ điều kiện: 2 license TRIAL hạn 10 ngày (Owner + Child cho con đầu tiên), một dòng trial_claims (băm), my_space báo TRIAL', () => {
-    const r = run(QL, `select app.trial_start('${H64}'); ${adm(`select kind, source, child_id is not distinct from '${NA}'::uuid, expires_at between now() + interval '9 days 23 hours' and now() + interval '10 days', last_moved_at is not null
+  it('LIC-TRIAL-01: đủ điều kiện: 2 license TRIAL hạn 10 ngày (Owner + Child phụ huynh chọn con), một dòng trial_claims (băm), my_space báo TRIAL', () => {
+    const r = run(QL, `select app.trial_start('${H64}', '${NA}'); ${adm(`select kind, source, child_id is not distinct from '${NA}'::uuid, expires_at between now() + interval '9 days 23 hours' and now() + interval '10 days', last_moved_at is not null
         from app.licenses where household_id = '${HH1}' order by kind;
       select count(*), min(device_hash), min(email_norm_hash) = private.email_hash('hoa@example.test') from private.trial_claims where household_id = '${HH1}'`)} ${as(QL)}
       select app.my_space()`, { setup: FRESH1 });
     assert.ok(r.ok, r.err);
     const o = J(r, 0);
     assert.deepEqual([o.ok, o.tier, o.child_id], [true, 'TRIAL', NA]);
-    assert.equal(r.rows[1], 'CHILD|TRIAL|t|t|t');
+    assert.equal(r.rows[1], 'CHILD|TRIAL|t|t|f', 'cấp lần đầu không đặt mốc cooldown');
     assert.equal(r.rows[2], 'OWNER|TRIAL|f|t|f');
     assert.equal(r.rows[3], `1|${H64}|t`);
     const sp = J(r, 4);
@@ -317,14 +328,18 @@ describe('LIC-TRIAL: dùng thử 10 ngày (D-78): 1 Owner License + 1 Child Lice
     assert.equal(sp.children.find((c) => c.child_id === BIN).tier, 'FREE');
     assert.equal(sp.children.find((c) => c.child_id === NA).license_source, 'TRIAL');
   });
-  it('LIC-TRIAL-02: chọn con (p_child); con hộ khác hoặc con ẩn NOT_FOUND; chưa có con thì license Child nằm trong Pool và cấp được ngay sau đó', () => {
+  it('LIC-TRIAL-02: chọn con (p_child); không chọn thì license Child nằm trong Pool (không tự gán, D-82); con hộ khác hoặc con ẩn NOT_FOUND', () => {
+    const pool = run(QL, `select app.trial_start('${H64}'); ${adm(`select string_agg(coalesce(child_id::text, '-'), ',' order by kind) from app.licenses where household_id = '${HH1}'`)}`, { setup: FRESH1 });
+    assert.ok(pool.ok, pool.err);
+    assert.equal(J(pool, 0).child_id, null);
+    assert.equal(pool.rows[1], '-,-');
     const r = run(QL, `select app.trial_start('${H64}', '${BIN}'); ${adm(`select string_agg(coalesce(child_id::text, '-'), ',' order by kind) from app.licenses where household_id = '${HH1}'`)}`, { setup: FRESH1 });
     assert.equal(J(r, 0).child_id, BIN);
     assert.equal(r.rows[1], `${BIN},-`);
     rejected(start(QL, H64, FRESH1, SU), 'NOT_FOUND', 'PT404');
     rejected(start(QL, H64, FRESH1 + `update app.children set hidden_at = now(), hidden_reason = 'XOA' where id = '${BIN}';`, BIN), 'NOT_FOUND', 'PT404');
     const m = run(MAI, `select app.family_create('chị Mai'); select app.trial_start('${H64}'); ${adm(`select child_id is null, last_moved_at is null from app.licenses where kind = 'CHILD' and household_id in (select household_id from app.members where user_id = '${MAI.sub}')`)} ${as(MAI)}
-      select app.child_create((select household_id from app.members where user_id = '${MAI.sub}'), 'bé A', p_grade => 2)`.replace(/\(select household_id from app\.members where user_id = '[^']*'\)/, `(select id from app.households where label is null order by created_at desc limit 1)`), { setup: TERMS(MAI.sub) });
+      select app.child_create((select household_id from app.members where user_id = '${MAI.sub}'), 'bé A', p_grade => 2)`.replace(/\(select household_id from app\.members where user_id = '[^']*'\)/, `(select id from app.households where label is null order by created_at desc limit 1)`), { setup: TERMS(MAI.sub) + ` update private.settings set value_int = 1 where key = 'trial_open_day';` });
     assert.ok(m.ok, m.err);
     assert.equal(m.rows[2], 't|t');
   });
@@ -350,6 +365,32 @@ describe('LIC-TRIAL: dùng thử 10 ngày (D-78): 1 Owner License + 1 Child Lice
       { setup: `${FRESH1} update private.settings set value_int = 3 where key = 'trial_days';` });
     assert.equal(r.rows[1], 't');
     assert.equal(admin(`select value_int || ':' || status from private.settings where key = 'trial_days'`).rows[0], '10:DA_CHOT');
+  });
+});
+
+describe('LIC-TRIAL-OPEN: dùng thử chỉ bật được từ ngày thứ 3 kể từ ngày tạo FamilySpace (D-82)', { skip }, () => {
+  const AGE = (iv) => NO_LIC(HH1) + `update app.households set created_at = now() - interval '${iv}' where id = '${HH1}';`;
+  const VN_MIDDAY = (days) => NO_LIC(HH1) + `update app.households set created_at = ((now() at time zone 'Asia/Ho_Chi_Minh')::date - ${days} + time '12:00') at time zone 'Asia/Ho_Chi_Minh' where id = '${HH1}';`;
+  it('LIC-TRIAL-OPEN-01: ngày 1 và ngày 2 bị từ chối (VALIDATION D-82.trial_open, kèm ngày mở); ngày 3 trở đi được; tính theo ngày giờ Việt Nam', () => {
+    for (const d of [0, 1]) {
+      const r = run(QL, `select app.trial_start('${H64}')`, { setup: VN_MIDDAY(d) });
+      rejected(r, 'VALIDATION', 'PT422', 'D-82.trial_open');
+      assert.match(r.err, /Dùng thử mở từ ngày \d\d\/\d\d\/\d{4}\./);
+    }
+    assert.ok(run(QL, `select app.trial_start('${H64}')`, { setup: VN_MIDDAY(2) }).ok);
+    assert.ok(run(QL, `select app.trial_start('${H64}')`, { setup: AGE('30 days') }).ok);
+  });
+  it('LIC-TRIAL-OPEN-02: my_space báo trial_available false và trial_opens_on trước ngày mở; true từ ngày mở; hộ đã có license thì trial_opens_on null', () => {
+    const before = J(run(QL, `select app.my_space()`, { setup: VN_MIDDAY(1) }));
+    assert.equal(before.trial_available, false);
+    assert.match(before.trial_opens_on, /^\d{4}-\d\d-\d\d$/);
+    const open = J(run(QL, `select app.my_space()`, { setup: VN_MIDDAY(2) }));
+    assert.equal(open.trial_available, true);
+    assert.equal(J(run(QL, `select app.my_space()`)).trial_opens_on, null);
+  });
+  it('LIC-TRIAL-OPEN-03: setting trial_open_day có hiệu lực không sửa hàm (1 = mở ngay ngày tạo)', () => {
+    assert.ok(run(QL, `select app.trial_start('${H64}')`, { setup: VN_MIDDAY(0) + ` update private.settings set value_int = 1 where key = 'trial_open_day';` }).ok);
+    assert.equal(admin(`select value_int || ':' || status from private.settings where key = 'trial_open_day'`).rows[0], '3:DA_CHOT');
   });
 });
 
@@ -485,10 +526,10 @@ describe('LIC-SPACE: app.my_space (thay my_plan)', { skip }, () => {
     const used = Number(admin(`select count(*) from app.pal_messages where household_id = '${HH1}' and role = 'user' and counted and created_at >= private.vn_day_start()`).rows[0]);
     assert.equal(p.pal_questions_left, 30 - used);
     assert.deepEqual(Object.keys(p).sort(), ['capacity', 'children', 'cooldown_days', 'device_max_child', 'expired', 'licenses', 'ok', 'owner_expires_at',
-      'pal_questions_left', 'tier', 'trial_available', 'trial_days']);
+      'pal_questions_left', 'tier', 'trial_available', 'trial_days', 'trial_opens_on']);
   });
   it('LIC-SPACE-02: Free chưa từng có license: sức chứa Free, còn dùng thử được; từng có license rồi hết hạn: expired = true, không còn dùng thử; Pal 10 hoặc 20 hoặc 30 lượt/ngày', () => {
-    const f = my(QL, NO_LIC(HH1));
+    const f = my(QL, NO_LIC(HH1) + `update app.households set created_at = now() - interval '2 days' where id = '${HH1}';`);
     assert.deepEqual([f.tier, f.expired, f.trial_available, f.owner_expires_at], ['FREE', false, true, null]);
     assert.deepEqual(f.capacity, { child_max: 1, guardian_max: 1, child_used: 2, guardian_used: 1 });
     const e = my(QL, OWNER_EXPIRED(HH1));
@@ -605,7 +646,7 @@ describe('SET: bảng setting chung private.settings (D-81)', { skip }, () => {
     assert.deepEqual(['free', 'trial', 'subscribed'].map((t) => v(`pal_tokens_per_day_${t}`)), ['30000:CHUA_CHOT', '60000:CHUA_CHOT', '90000:CHUA_CHOT']);
     assert.deepEqual(['cap_child_free', 'cap_guardian_free', 'cap_child_subscribed', 'cap_guardian_subscribed'].map(v), ['1:DA_CHOT', '1:DA_CHOT', '3:DA_CHOT', '2:DA_CHOT']);
     assert.deepEqual(['device_max_child', 'device_max_guardian', 'device_max_owner'].map(v), ['2:DA_CHOT', '2:DA_CHOT', '3:DA_CHOT']);
-    assert.equal(v('lic_cooldown_days'), '7:CHUA_CHOT');
+    assert.equal(v('lic_cooldown_days'), '7:DA_CHOT');
     assert.equal(admin(`select count(*) from private.settings where key in ('pal_questions_per_day_premium', 'pal_household_tokens_per_day', 'trial_plans_max', 'trial_edits_max', 'trial_device_keys')`).rows[0], '0');
   });
   it('SET-04: app.setting_set: đặt số hoặc chữ, đổi trạng thái và ghi chú, cập nhật updated_at; sai kiểu, khóa lạ, trạng thái lạ, giá trị sai khuôn bị từ chối', () => {

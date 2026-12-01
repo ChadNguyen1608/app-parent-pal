@@ -107,6 +107,8 @@ export type MockOptions = {
   termsAccepted?: boolean;
   /** Giả lập mã máy hoặc email đã dùng thử ở nơi khác: trialStart trả TRIAL_USED. */
   trialClaimed?: boolean;
+  /** Giả lập hộ mới tạo chưa tới ngày thứ 3 (D-82): chưa bật được dùng thử. */
+  trialNotOpenYet?: boolean;
   /** Số lần pair_pending trả pending=false trước khi có yêu cầu chờ (mặc định 1). */
   acceptAfter?: number;
   /** Trạng thái Pal giả lập (mặc định OK). OFF: ẩn mục Pal. LOCKED: Pal đang tạm dừng. */
@@ -146,10 +148,11 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   let plan: PlanTier = opts.plan ?? MOCK_DEFAULT_PLAN;
   let trialUsed = plan !== 'FREE'; // đã từng có Owner License
   let trialEndsAt: string | null = null; // chỉ có khi dùng thử bắt đầu bằng trialStart
-  type MockLicense = { id: string; kind: 'OWNER' | 'CHILD'; source: 'TRIAL' | 'PAID' | 'MANUAL'; childId: string | null; expiresAt: number; lastMovedAt: number | null };
+  type MockLicense = { id: string; kind: 'OWNER' | 'CHILD'; source: 'TRIAL' | 'PAID' | 'MANUAL'; childId: string | null; lastChildId: string | null; expiresAt: number; lastMovedAt: number | null };
   const licenses: MockLicense[] = [];
   const addLicense = (kind: 'OWNER' | 'CHILD', source: MockLicense['source'], days: number, childId: string | null = null) => {
-    licenses.push({ id: `lic-${licenses.length + 1}`, kind, source, childId, expiresAt: now() + days * 86_400_000, lastMovedAt: childId ? now() : null });
+    // D-82: cấp lần đầu không đặt mốc cooldown; mốc chỉ đặt khi chuyển.
+    licenses.push({ id: `lic-${licenses.length + 1}`, kind, source, childId, lastChildId: childId, expiresAt: now() + days * 86_400_000, lastMovedAt: null });
   };
   if (plan === 'TRIAL') {
     addLicense('OWNER', 'TRIAL', MOCK_TRIAL_DAYS);
@@ -419,7 +422,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
           return { childId: c.id, tier: childTierOf(c.id), licenseId: l?.id ?? null, licenseSource: l?.source ?? null, licenseActive: l ? activeLic(l) : false, licenseExpiresAt: l ? new Date(l.expiresAt).toISOString() : null, cooldownUntil: l ? iso(cooldownUntil(l)) : null };
         }),
         palQuestionsLeft: palStatus().remaining,
-        trialAvailable: tier === 'FREE' && !trialUsed,
+        trialAvailable: tier === 'FREE' && !trialUsed && !opts.trialNotOpenYet,
+        trialOpensOn: licenses.length > 0 || trialUsed ? null : opts.trialNotOpenYet ? new Date(now() + 86_400_000).toISOString().slice(0, 10) : new Date(now() - 86_400_000).toISOString().slice(0, 10),
         trialDays: MOCK_TRIAL_DAYS,
       };
     },
@@ -429,7 +433,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       await pause();
       if (licenses.length > 0 || trialUsed) fail('TRIAL_USED', 'D-78.household', 'Gia đình này đã dùng thử hoặc đã có gói.');
       if (opts.trialClaimed) fail('TRIAL_USED', 'D-78.claim', 'Máy này hoặc email này đã dùng thử rồi.');
-      const target = childId ? visibleChild(childId).id : (visible()[0]?.id ?? null);
+      if (opts.trialNotOpenYet) fail('VALIDATION', 'D-82.trial_open', 'Dùng thử chưa mở.');
+      const target = childId ? visibleChild(childId).id : null; // D-82: phụ huynh chọn Seat; không chọn thì license con nằm trong kho
       addLicense('OWNER', 'TRIAL', MOCK_TRIAL_DAYS);
       addLicense('CHILD', 'TRIAL', MOCK_TRIAL_DAYS, target);
       trialUsed = true;
@@ -449,11 +454,14 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       if (l.childId === childId) return { action: null, replay: true, cooldownUntil: iso(cooldownUntil(l)) };
       const other = licOf(childId);
       if (other && other.id !== l.id) fail('VALIDATION', 'LIC-02', 'Con này đã có license. Hãy thu hồi hoặc chuyển license đó trước.');
-      const until = cooldownUntil(l);
-      if (until !== null) fail('RATE_LIMITED', 'LIC-03', `License này vừa được cấp hoặc chuyển. Chuyển lại được sau ${formatDateVn(new Date(until).toISOString())}.`);
-      const action = l.childId === null ? 'ASSIGN' : 'TRANSFER';
+      // D-82: chuyển = license đang ở con khác, hoặc lần trước ở con khác (đi qua Pool). Cooldown chỉ tính từ lần chuyển.
+      const move = l.childId !== null || (l.lastChildId !== null && l.lastChildId !== childId);
+      const until = move ? cooldownUntil(l) : null;
+      if (until !== null) fail('RATE_LIMITED', 'LIC-03', `License này vừa được chuyển. Chuyển lại được sau ${formatDateVn(new Date(until).toISOString())}.`);
+      const action = move ? 'TRANSFER' : 'ASSIGN';
       l.childId = childId;
-      l.lastMovedAt = now();
+      l.lastChildId = childId;
+      if (move) l.lastMovedAt = now();
       return { action, replay: false, cooldownUntil: iso(cooldownUntil(l)) };
     },
 

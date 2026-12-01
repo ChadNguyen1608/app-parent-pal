@@ -278,7 +278,7 @@ const DRILL = (reason = 'GIA_LAP_DIEN_TAP', prelude = RICH, root = HH1, call = `
           join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1]
           where c.contype = 'f' and array_length(c.conkey, 1) = 1 and c.connamespace in ('app'::regnamespace, 'private'::regnamespace)
             and c.confrelid::regclass::text not in ('app.purposes', 'app.policy_versions', 'private.audit_events', 'app.trial_slots')
-            and not (c.conrelid::regclass::text = 'app.licenses' and a.attname = 'child_id')   -- D-77: license thuộc hộ (Pool); xóa con chỉ trả license về Pool (ON DELETE SET NULL)
+            and not (c.conrelid::regclass::text = 'app.licenses' and a.attname in ('child_id', 'last_child_id'))   -- D-77: license thuộc hộ (Pool); xóa con chỉ trả license về Pool (ON DELETE SET NULL)
             and exists (select 1 from pg_attribute x where x.attrelid = c.conrelid and x.attname = 'id' and not x.attisdropped)
       loop
         execute format('insert into pp_ids select t.id::text from %s t where t.%I::text in (select id from pp_ids) on conflict do nothing', fk.child_tbl, fk.col);

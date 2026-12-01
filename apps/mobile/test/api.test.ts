@@ -214,7 +214,7 @@ test('my_space (D-77): đọc gói, sức chứa, license và từng con; thiế
       { childId: 'c1', tier: 'SUBSCRIBED', licenseId: 'l1', licenseSource: 'MANUAL', licenseActive: true, licenseExpiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z' },
       { childId: 'c2', tier: 'FREE', licenseId: null, licenseSource: null, licenseActive: false, licenseExpiresAt: null, cooldownUntil: null },
     ],
-    palQuestionsLeft: 30, trialAvailable: false, trialDays: 10,
+    palQuestionsLeft: 30, trialAvailable: false, trialOpensOn: null, trialDays: 10,
   });
   assert.deepEqual(calls.map((c) => [c.schema, c.fn, c.args]), [['app', 'my_space', undefined]]);
   const free = createSupabaseApi(fakeClient({ my_space: { data: { ...SPACE_OK, tier: 'FREE', trial_available: true } } }).client);

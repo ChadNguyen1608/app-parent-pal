@@ -197,6 +197,22 @@ Chốt phạm vi Request của Child Free, luồng xử lý Request tồn đọn
 
 Chốt danh mục dọn dữ liệu chi tiết, thời hạn hội thoại AI, quy trình Delete và kiểm thử quyền riêng tư.
 
+## 7b  Quyết định bổ sung của chủ sản phẩm (01/12/2026, D-82)
+
+Các điểm dưới đây thay cách hiểu ở mục 3 (LIC-03), mục 7 ("Nội dung cần đặc tả sau") và phần dùng thử. Nguồn: `Owner_Decision_Log_20261115.md`, dòng D-82.
+
+| Điểm | Quyết định |
+|---|---|
+| Cooldown chuyển Child License | 7 ngày liên tục, tính từ **lần chuyển gần nhất** của license đó. Cấp lần đầu không đặt mốc, nên lần chuyển đầu tiên làm được ngay. |
+| Thế nào là "chuyển" | License đổi sang con khác con giữ nó lần trước, kể cả khi đi qua Pool (trả về kho rồi cấp con khác, hoặc Remove Child rồi cấp con khác). Trả về kho rồi cấp lại đúng con cũ không phải chuyển. |
+| Dùng thử | Mỗi FamilySpace một lần: 1 Owner License + 1 Child License, 10 ngày. Chỉ bật được **từ ngày thứ 3** kể từ ngày tạo FamilySpace (ngày tạo là ngày 1, theo giờ Việt Nam). Vẫn chặn máy hoặc email đã dùng thử. |
+| Child License dùng thử | Phụ huynh chọn Seat để kích hoạt. Không chọn thì license nằm trong Pool, phụ huynh cấp sau ở màn License. Không tự gán cho con nào. |
+| Owner License hết hạn | Owner vẫn cấp, chuyển, trả về Pool các Child License còn hạn (theo cooldown). Chỉ bị giới hạn Free khi thêm con hoặc Reactivate. |
+| Child License hết hạn | Con về bản Free (xem lịch, check-in, "Báo bố mẹ ngay"). Hồ sơ và máy đã ghép giữ nguyên. |
+| Trần token Pal mỗi ngày | 30k / 60k / 90k (Free / Dùng thử / Trả phí) là số tạm; chốt sau khi test. Lượt hỏi 10 / 20 / 30 câu đã chốt (D-81). |
+
+Ví dụ theo D-82 · License L001, ba con A, B, C. Ngày 01 cấp cho A (không đặt mốc). Ngày 02 chuyển sang B (được ngay, đặt mốc ngày 02). Ngày 05 trả về Pool. Ngày 06 cấp lại cho B: được (cùng con). Ngày 06 cấp cho C: bị từ chối, chuyển được từ ngày 09.
+
 ## 8  Đối chiếu các quyết định Q1 đến Q25
 
 Nguồn quyết định · Hội thoại “Phân biệt thiết bị bố mẹ con cái”, các lượt chốt Q1–Q25.

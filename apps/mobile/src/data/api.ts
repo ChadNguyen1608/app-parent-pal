@@ -386,6 +386,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
         palQuestionsLeft: asInt(o.pal_questions_left),
         // Thiếu trial_available: coi là KHÔNG dùng thử được (không mở nút khi chưa chắc).
         trialAvailable: o.trial_available === true,
+        trialOpensOn: typeof o.trial_opens_on === 'string' && /^\d{4}-\d\d-\d\d$/.test(o.trial_opens_on) ? o.trial_opens_on : null,
         trialDays: asInt(o.trial_days) ?? 0,
       };
     },

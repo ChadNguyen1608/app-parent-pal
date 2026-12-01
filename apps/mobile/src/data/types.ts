@@ -161,6 +161,8 @@ export type SpaceInfo = {
   palQuestionsLeft: number | null;
   /** Hộ chưa từng có Owner License: được bấm "Dùng thử" (máy chủ còn kiểm mã máy và email). */
   trialAvailable: boolean;
+  /** Ngày (YYYY-MM-DD, giờ VN) mở dùng thử (D-82: ngày thứ 3 từ khi tạo FamilySpace); null khi hộ đã từng có license. */
+  trialOpensOn: string | null;
   trialDays: number;
 };
 

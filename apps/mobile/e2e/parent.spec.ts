@@ -252,14 +252,14 @@ test('dùng thử: máy hoặc email đã dùng thử -> lời từ chối tiế
   await expect(page.getByText('Gói: Miễn phí')).toBeVisible();
 });
 
-test('license (gói trả phí): cấp license từ kho cho con, nút chuyển/ trả về kho hiện; trả về kho thì con về quyền miễn phí', async ({ page }) => {
+test('license (gói trả phí): cấp license từ kho cho con (không chờ), nút chuyển/ trả về kho hiện; trả về kho thì con về quyền miễn phí', async ({ page }) => {
   await giaDinhVoiGoi(page, 'SUBSCRIBED');
   await expect(page.getByText('Gói: Trả phí').filter({ visible: true })).toBeVisible();
   await page.getByRole('button', { name: 'Quản lý license' }).filter({ visible: true }).click();
   await expect(page.getByText('License chưa cấp cho con: 3').filter({ visible: true })).toBeVisible();
   await page.getByRole('button', { name: 'Cấp license cho Bin' }).filter({ visible: true }).click();
   await expect(page.getByText(/^Có license trả phí, hết hạn/).filter({ visible: true })).toBeVisible();
-  await expect(page.getByText(/^Chuyển lại được sau \d\d\/\d\d\/\d{4}\.$/).filter({ visible: true })).toBeVisible();
+  await expect(page.getByText(/^Chuyển lại được sau/).filter({ visible: true })).toHaveCount(0);   // D-82: cấp lần đầu không đặt mốc
   await expect(page.getByText('License chưa cấp cho con: 2').filter({ visible: true })).toBeVisible();
   await page.getByRole('button', { name: 'Trả license về kho' }).filter({ visible: true }).click();
   await expect(page.getByText('Chưa có license (quyền miễn phí).').filter({ visible: true })).toBeVisible();

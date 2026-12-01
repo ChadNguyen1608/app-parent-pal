@@ -12,7 +12,7 @@ const base: SpaceInfo = {
     { id: 'l1', kind: 'CHILD', source: 'MANUAL', childId: 'c1', startsAt: null, expiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z' },
     { id: 'l2', kind: 'CHILD', source: 'TRIAL', childId: null, startsAt: null, expiresAt: '2026-12-10T00:00:00Z', cooldownUntil: null },
   ],
-  children: [], palQuestionsLeft: 30, trialAvailable: false, trialDays: 10,
+  children: [], palQuestionsLeft: 30, trialAvailable: false, trialOpensOn: null, trialDays: 10,
 };
 
 test('formatDateVn: dd/mm/yyyy theo giờ Việt Nam, không phụ thuộc múi giờ máy; rỗng khi không hợp lệ', () => {

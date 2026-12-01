@@ -533,6 +533,7 @@ const BANG = {
   "goi.cau.suc_chua": { vi: "Con: {childUsed}/{childMax}. Người lớn theo dõi: {guardianUsed}/{guardianMax}.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm FamilySpace V1.0 (D-77 đến D-81), chờ chủ sản phẩm duyệt." },
   "goi.cau.goi_het_han_van_giu": { vi: "Gói trả phí hoặc dùng thử đã hết hạn. Các con và người lớn đang có vẫn được giữ.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm FamilySpace V1.0 (D-77 đến D-81), chờ chủ sản phẩm duyệt." },
   "goi.cau.lich_co_ban": { vi: "Bạn lập, chỉnh tay và đồng bộ một bảng lịch cơ bản cho con.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm FamilySpace V1.0 (D-77 đến D-81), chờ chủ sản phẩm duyệt." },
+  "goi.cau.dung_thu_mo_tu": { vi: "Dùng thử mở từ ngày {date}.", man: "CHUNG", trang_thai: "tam", ghi_chu: "D-82: dùng thử bật được từ ngày thứ 3 kể từ khi tạo gia đình." },
   "goi.cau.goi_con_han_den": { vi: "Gói còn hạn đến {date}.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm FamilySpace V1.0 (D-77 đến D-81), chờ chủ sản phẩm duyệt." },
   "goi.cau.chuyen_lai_duoc_sau": { vi: "Chuyển lại được sau {date}.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm FamilySpace V1.0 (D-77 đến D-81), chờ chủ sản phẩm duyệt." },
   "goi.cau.chua_co_license": { vi: "Chưa có license (quyền miễn phí).", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm FamilySpace V1.0 (D-77 đến D-81), chờ chủ sản phẩm duyệt." },
