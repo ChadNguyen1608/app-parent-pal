@@ -42,10 +42,10 @@ jobs:
           supabase --version
           supabase link --project-ref "$PROJECT_REF"
       - name: Danh sách migration (cục bộ và đám mây)
-        run: supabase migration list --linked
+        run: supabase migration list --remote
       - name: Áp thử (dry run)
         if: inputs.che_do == 'thu'
-        run: supabase db push --linked --dry-run
+        run: supabase db push --remote --dry-run
       - name: Áp thật
         if: inputs.che_do == 'that'
-        run: supabase db push --linked
+        run: supabase db push --remote
