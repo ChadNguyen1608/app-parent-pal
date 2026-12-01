@@ -41,6 +41,7 @@ async function vaoGhepMay(page: Page) {
   await vaoAppNgay(page);
   await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await page.getByRole('button', { name: 'Ghép máy của con' }).click();
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true }).click();   // D-80: mã 6 số là đường dự phòng
   await expect(page.getByRole('textbox', { name: /Mã trên máy con/ })).toBeVisible();
 }
 
@@ -216,6 +217,7 @@ test('gói dùng thử (mặc định): hiện gói, sức chứa và license c�
   await expect(page.getByText('Con: 1/3. Người lớn theo dõi: 0/2.')).toBeVisible();
   await expect(page.getByText('Chưa có license (quyền miễn phí).')).toBeVisible();
   await page.getByRole('button', { name: 'Ghép máy của con', exact: true }).click();
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true }).click();
   await expect(page.getByRole('textbox', { name: /Mã trên máy con/ })).toBeVisible();
   await page.getByRole('textbox', { name: /Mã trên máy con/ }).fill('123456');
   await page.getByRole('button', { name: 'Ghép máy', exact: true }).click();
