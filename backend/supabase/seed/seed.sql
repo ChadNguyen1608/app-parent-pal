@@ -16,11 +16,6 @@ insert into app.households (id, label, data_class) values
   ('00000000-0000-4000-8000-000000000101', 'Nhà giả lập 1', 'GIA_LAP'),
   ('00000000-0000-4000-8000-000000000102', 'Nhà giả lập 2', 'GIA_LAP');
 
--- D-68: gói dịch vụ của hai hộ giả. Cả hai PREMIUM (5 khóa ghép máy, D-74) để các luồng ghép máy, lịch, đồng bộ của test chạy được; test gói đổi bằng setup.
-insert into app.household_plans (household_id, tier, set_by, note, device_keys) values
-  ('00000000-0000-4000-8000-000000000101', 'PREMIUM', 'seed', 'Dữ liệu giả', 5),
-  ('00000000-0000-4000-8000-000000000102', 'PREMIUM', 'seed', 'Dữ liệu giả', 5);
-
 insert into app.members (id, household_id, user_id, role, call_name) values
   ('00000000-0000-4000-8000-000000000201', '00000000-0000-4000-8000-000000000101', '00000000-0000-4000-8000-0000000000a1', 'PRIMARY',   'chị Hoa'),
   ('00000000-0000-4000-8000-000000000202', '00000000-0000-4000-8000-000000000101', '00000000-0000-4000-8000-0000000000a2', 'SUPPORTER', 'anh Minh'),
@@ -30,6 +25,14 @@ insert into app.children (id, household_id, call_name, grade, mode, has_device) 
   ('00000000-0000-4000-8000-000000000301', '00000000-0000-4000-8000-000000000101', 'bé Na',  5, 'CHILD_EXECUTED', true),
   ('00000000-0000-4000-8000-000000000302', '00000000-0000-4000-8000-000000000101', 'bé Bin', 2, 'PARENT_LED',     false),
   ('00000000-0000-4000-8000-000000000303', '00000000-0000-4000-8000-000000000102', 'bé Su',  4, 'CHILD_EXECUTED', true);
+
+-- D-77: license của hai hộ giả. Cả hai hộ có Owner License MANUAL còn hạn (SUBSCRIBED); bé Na và bé Su có Child License MANUAL (Subscribed),
+-- bé Bin không có (Free). Test gói đổi bằng setup (app.license_grant, update app.licenses).
+insert into app.licenses (id, household_id, kind, source, starts_at, expires_at, child_id, last_child_id, set_by, note) values
+  ('00000000-0000-4000-8000-0000000006a1', '00000000-0000-4000-8000-000000000101', 'OWNER', 'MANUAL', now() - interval '1 day', now() + interval '365 days', null, null, 'seed', 'Dữ liệu giả'),
+  ('00000000-0000-4000-8000-0000000006a2', '00000000-0000-4000-8000-000000000101', 'CHILD', 'MANUAL', now() - interval '1 day', now() + interval '365 days', '00000000-0000-4000-8000-000000000301', '00000000-0000-4000-8000-000000000301', 'seed', 'Dữ liệu giả'),
+  ('00000000-0000-4000-8000-0000000006a3', '00000000-0000-4000-8000-000000000102', 'OWNER', 'MANUAL', now() - interval '1 day', now() + interval '365 days', null, null, 'seed', 'Dữ liệu giả'),
+  ('00000000-0000-4000-8000-0000000006a4', '00000000-0000-4000-8000-000000000102', 'CHILD', 'MANUAL', now() - interval '1 day', now() + interval '365 days', '00000000-0000-4000-8000-000000000303', '00000000-0000-4000-8000-000000000303', 'seed', 'Dữ liệu giả');
 
 -- anh Minh (NL) chỉ được xem bé Na, không xem bé Bin.
 insert into app.grants (member_id, child_id, resource, action, purpose_code) values

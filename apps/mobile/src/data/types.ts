@@ -116,33 +116,70 @@ export type ChildInput = {
   idempotencyKey?: string;
 };
 
-/** Gói dịch vụ của hộ (D-68). */
-export type PlanTier = 'FREE' | 'TRIAL' | 'PREMIUM';
+/** Gói của hộ (D-77): suy từ Owner License còn hạn. SUBSCRIBED = có Owner License trả phí hoặc cấp tay; TRIAL = chỉ có license dùng thử; FREE = không có license còn hạn. */
+export type PlanTier = 'FREE' | 'TRIAL' | 'SUBSCRIBED';
 
-/** Mức dùng gói của MỘT con (D-72: đếm theo con). editsLeft null = không giới hạn (PREMIUM). */
-export type PlanChildUsage = { childId: string; plansUsed: number; editsUsed: number; editsLeft: number | null };
+/** Sức chứa FamilySpace theo gói (V1.0 mục 1): Free 1 Child + 1 Guardian, Subscribed 3 + 2. Số đã dùng có thể vượt sức chứa khi Owner hết hạn (SUB-01: giữ thành viên). */
+export type SpaceCapacity = { childMax: number; guardianMax: number; childUsed: number; guardianUsed: number };
 
-/** Kết quả app.my_plan(). Giá trị null ở plansMax / editsMax nghĩa là không giới hạn (PREMIUM). Số kế hoạch và lượt sửa là MỖI CON (D-72). */
-export type PlanInfo = {
-  tier: PlanTier;
-  /** Gói TRIAL đã quá hạn (máy chủ coi như FREE). */
-  expired: boolean;
-  plansMax: number | null;
-  editsMax: number | null;
-  children: PlanChildUsage[];
-  /** Số câu hỏi Pal còn lại; null khi chưa có bộ đếm (agent Pal làm sau). */
-  palQuestionsLeft: number | null;
-  trialEndsAt: string | null;
-  /** Hộ chưa từng dùng thử hay PREMIUM, đang FREE: được bấm "Dùng thử" (máy chủ còn kiểm mã máy và email). */
-  trialAvailable: boolean;
-  trialDays: number;
-  /** D-74: số khóa ghép máy con của gói (FREE 0, dùng thử 1, Premium theo chủ sản phẩm đặt) và số khóa đã dùng (máy đang ghép + yêu cầu đang chờ). */
-  deviceKeys: number;
-  deviceKeysUsed: number;
+/** Một license còn hạn trong Pool của gia đình. childId null = đang nằm trong Pool (chưa cấp cho con). cooldownUntil: chưa tới mốc này thì chưa chuyển được (LIC-03). */
+export type LicenseInfo = {
+  id: string;
+  kind: 'OWNER' | 'CHILD';
+  source: 'TRIAL' | 'PAID' | 'MANUAL';
+  childId: string | null;
+  startsAt: string | null;
+  expiresAt: string;
+  cooldownUntil: string | null;
 };
 
-/** Kết quả app.my_family_state() cho máy con. planActive=false: hộ hết dùng thử hoặc hạ gói, hoặc máy này vượt số khóa ghép máy; máy con tạm dừng chờ bố mẹ cập nhật (D-72, D-74). */
-export type MyFamilyState = { frozen: boolean; planActive: boolean };
+/** Quyền của một con (người lớn xem): tier theo Child License. licenseId null: con chưa có license (Seat Free). */
+export type SpaceChild = {
+  childId: string;
+  tier: 'FREE' | 'SUBSCRIBED';
+  licenseId: string | null;
+  licenseSource: 'TRIAL' | 'PAID' | 'MANUAL' | null;
+  licenseActive: boolean;
+  licenseExpiresAt: string | null;
+  cooldownUntil: string | null;
+};
+
+/** Kết quả app.my_space() (D-77, thay my_plan). Chỉ người lớn trong hộ; người lớn chỉ thấy con mình có quyền xem. */
+export type SpaceInfo = {
+  tier: PlanTier;
+  /** Từng có Owner License nhưng đã hết hạn (đang FREE): không dùng thử lại được. */
+  expired: boolean;
+  ownerExpiresAt: string | null;
+  capacity: SpaceCapacity;
+  /** Số máy tối đa của một Child (DEV-01). */
+  deviceMaxChild: number;
+  /** Số ngày cooldown giữa hai lần chuyển một license (LIC-03). */
+  cooldownDays: number;
+  licenses: LicenseInfo[];
+  children: SpaceChild[];
+  /** Số câu hỏi Pal còn lại hôm nay; null khi chưa có bộ đếm. */
+  palQuestionsLeft: number | null;
+  /** Hộ chưa từng có Owner License: được bấm "Dùng thử" (máy chủ còn kiểm mã máy và email). */
+  trialAvailable: boolean;
+  /** Ngày (YYYY-MM-DD, giờ VN) mở dùng thử (D-82: ngày thứ 3 từ khi tạo FamilySpace); null khi hộ đã từng có license. */
+  trialOpensOn: string | null;
+  trialDays: number;
+};
+
+/** Quyền của máy con theo Child License (V1.0 mục 5, D-79). Free vẫn xem lịch, hỏi thăm sau giờ học và "Báo bố mẹ ngay". */
+export type ChildAccess = {
+  childTier: 'FREE' | 'SUBSCRIBED';
+  canViewSchedule: boolean;
+  canCheckin: boolean;
+  canAlert: boolean;
+  canMarkDone: boolean;
+  canReport: boolean;
+  canReminders: boolean;
+  canAi: boolean;
+};
+
+/** Kết quả app.my_family_state() cho máy con. */
+export type MyFamilyState = { frozen: boolean } & ChildAccess;
 
 export type PairCode = { code: string; expiresAt: string | null };
 
@@ -199,11 +236,15 @@ export interface Api {
   /** Gọi khi người lớn mở app. Client tự giới hạn tối đa 1 lần/giờ như máy chủ. Trả touched=false nếu không gọi hoặc máy chủ bỏ qua. */
   touchActive(): Promise<{ touched: boolean }>;
   childCreate(input: ChildInput): Promise<{ childId: string }>;
-  /** Gói dịch vụ của hộ và số lượt còn lại (D-68). Chỉ người lớn trong hộ. */
-  myPlan(): Promise<PlanInfo>;
-  /** Bắt đầu dùng thử (D-72). Ném TRIAL_USED nếu máy hoặc email đã dùng thử, hoặc hộ đã dùng thử / có gói. */
-  trialStart(): Promise<{ trialEndsAt: string | null }>;
-  /** Máy con: hộ có đóng băng không và gói còn hoạt động không (D-72). */
+  /** FamilySpace: gói, sức chứa, license, từng con và số lượt Pal còn lại (D-77). Chỉ người lớn trong hộ. */
+  mySpace(): Promise<SpaceInfo>;
+  /** Bắt đầu dùng thử 10 ngày (D-78): 1 Owner License + 1 Child License, một lần. childId: con nhận Child License (mặc định con đầu tiên). Ném TRIAL_USED nếu hộ đã từng có license hoặc máy/email đã dùng thử. */
+  trialStart(childId?: string): Promise<{ trialEndsAt: string | null; childId: string | null }>;
+  /** Cấp license từ Pool cho một con, hoặc chuyển license từ con khác sang (LIC-02). Ném RATE_LIMITED (rule LIC-03) khi chưa đủ cooldown. Chỉ Owner. */
+  licenseAssign(licenseId: string, childId: string): Promise<{ action: 'ASSIGN' | 'TRANSFER' | null; replay: boolean; cooldownUntil: string | null }>;
+  /** Trả license về Pool (con về Free); không đặt lại cooldown. Chỉ Owner. */
+  licenseRelease(licenseId: string): Promise<{ replay: boolean }>;
+  /** Máy con: hộ có đóng băng không và quyền theo Child License (D-77, D-79). */
   myFamilyState(): Promise<MyFamilyState>;
   /** pin: bắt buộc ở lần ghép đầu của QL (đặt PIN cùng lúc), không gửi các lần sau. */
   pairConfirm(childId: string, code: string, pin?: string): Promise<PairConfirmResult>;

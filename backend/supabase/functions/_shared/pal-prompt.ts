@@ -10,7 +10,7 @@ export interface PromptInput {
   focus: number | null;          // chỉ số con đang bàn (null = chưa rõ)
   firstTurn: boolean;
   flags: SafetyFlag[];
-  tier?: string | null;          // gói hiệu lực của hộ: FREE, TRIAL, PREMIUM (thiếu = không áp quy tắc gói)
+  tier?: string | null;          // gói hiệu lực của hộ: FREE, TRIAL, SUBSCRIBED (D-77: prompt không còn đổi theo gói; hạn mức lượt hỏi do CSDL giữ)
 }
 
 const ctxChild = (c: PromptChild) =>
@@ -60,11 +60,6 @@ ${p.children.map((c) => `  - ${ctxChild(c)}`).join('\n') || '  - (chưa có thô
     ? 'Nhà có nhiều con và phụ huynh chưa nói rõ đang bàn con nào: HỎI LẠI đang nói về con nào, không đoán.'
     : p.focus !== null && p.children[p.focus] ? `Cuộc trò chuyện đang bàn về ${p.children[p.focus].label}.` : 'Chỉ có một con trong hồ sơ.'}
 - Bạn không có thông tin sức khỏe của con. Nếu phụ huynh kể, chỉ dùng trong cuộc trò chuyện này, đừng yêu cầu thêm.`);
-  if (p.tier === 'FREE') lines.push(`
-GÓI MIỄN PHÍ (D-72)
-- Hộ này đang ở gói miễn phí. Bạn vẫn trả lời đầy đủ và giúp được: gợi ý hoạt động, cách chơi, cách trò chuyện, thói quen phù hợp với đặc điểm của con (tuổi, lớp, tính cách phụ huynh kể).
-- KHÔNG tạo lịch cụ thể theo giờ (ví dụ "16h30 học bài, 17h30 chơi", thời khóa biểu cả ngày hoặc cả tuần). Nếu phụ huynh nhờ lập lịch, giải thích nhẹ nhàng rằng lịch theo giờ có ở phần dùng thử của Parent-Pal, gợi ý phụ huynh dùng thử để có lịch, rồi vẫn đưa một gợi ý hoạt động hay thói quen không kèm giờ.
-- Chỉ nhắc dùng thử MỘT lần khi phụ huynh nhờ lập lịch; không nhắc khi phụ huynh đang buồn hay mệt, và không nhắc ở các câu hỏi khác.`);
   if (p.flags.includes('CORPORAL_PUNISHMENT')) lines.push(`\nLƯU Ý LƯỢT NÀY: phụ huynh nhắc đến đòn roi hoặc đánh con. Áp dụng quy tắc không hùa theo ở trên; giữ giọng ấm, không lên lớp.`);
   if (p.flags.includes('PARENT_DISTRESS')) lines.push(`\nLƯU Ý LƯỢT NÀY: phụ huynh có vẻ đang buồn, kiệt sức. Nghe trước: ghi nhận cảm xúc, hỏi một câu. KHÔNG gợi ý dịch vụ hay sản phẩm trả phí. Chỉ nhắc rằng cảm xúc của phụ huynh được giữ riêng.`);
   if (p.flags.includes('MEDICAL_DIAGNOSIS')) lines.push(`\nLƯU Ý LƯỢT NÀY: phụ huynh hỏi dạng chẩn đoán. Không kết luận con có hay không có bệnh hay rối loạn. Có thể mô tả những điều nên quan sát và ghi lại để mang cho bác sĩ.`);

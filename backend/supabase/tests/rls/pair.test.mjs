@@ -260,7 +260,7 @@ describe('FN-PAIR: mã ghép và xác nhận hai bên (T1.5; BR-FAM-030..039; AC
     assert.equal(J(lan).ok, true);
   });
 
-  it('FN-PAIR-07 / AC-FAM-12 / FR01-T08: máy đã ghép ở hộ A, hộ B nhập mã - từ chối chung; mã đúng bị đếm và khóa sau N lần; con đã có liên kết bị từ chối', () => {
+  it('FN-PAIR-07 / AC-FAM-12 / FR01-T08: máy đã ghép ở hộ A, hộ B nhập mã - từ chối chung; mã đúng bị đếm và khóa sau N lần; con đủ 2 máy thì máy thứ ba bị DEVICE_LIMIT (DEV-01)', () => {
     const inject = `${injectCode(U.DEV_NA)} update app.children set has_device=true where id='${SU}';`;
     const r = run(HK, `select app.pair_confirm('${SU}', '123456', '${PIN}');
       ${adm(`select attempts || ':' || state from private.pairing_codes where code_hmac = ${hmac('123456')}; select count(*) from app.device_bindings where device_user_id = '${U.DEV_NA}'`)}`,
@@ -274,7 +274,11 @@ describe('FN-PAIR: mã ghép và xác nhận hai bên (T1.5; BR-FAM-030..039; AC
     assert.equal(five.rows[5], '5:HET_HAN');
     // hộ B không chọn được con của hộ A; hộ A không ghép lại con đang có liên kết (kể cả có mã)
     NOT_FOUND(run(HK, `select app.pair_confirm('${NA}', '123456', '${PIN}')`, { setup: injectCode(U.DEV_NEW) }));
-    VALIDATION(run(QL, `select app.pair_confirm('${NA}', '123456')`, { setup: injectCode(U.DEV_NEW) }), 'BR-FAM-032');
+    // DEV-01: Na đã có 1 máy thì ghép được máy thứ hai (cần PIN lần đầu); đủ 2 máy thì máy thứ ba bị DEVICE_LIMIT
+    VALIDATION(run(QL, `select app.pair_confirm('${NA}', '123456')`, { setup: injectCode(U.DEV_NEW) }), 'FR-01');
+    const two = `insert into auth.users(id) values ('00000000-0000-4000-8000-0000000000f4');
+      insert into app.device_bindings(child_id,device_user_id,epoch,state,paired_by_member_id,paired_at) values ('${NA}','00000000-0000-4000-8000-0000000000f4',2,'HIEU_LUC','${MEM_HOA}',now());`;
+    rejected(run(QL, `select app.pair_confirm('${NA}', '123456', '${PIN}')`, { setup: injectCode(U.DEV_NEW) + two }), 'DEVICE_LIMIT', 'PT409', 'DEV-01');
   });
 
   it('FN-PAIR-08 / AC-FAM-16 / FR01-T05 / FR01-T06: sau khi hộ A hủy, cùng hộ ghép lại bình thường (epoch mới); hộ B chỉ được CHO_XAC_MINH, không quyền gì', () => {
@@ -518,6 +522,9 @@ describe('FR01-T: hủy liên kết, PIN, epoch (T1.6; FR-01; AC-FAM-13..15; c�
     // đường vòng: máy con đặt lại PIN; người lớn khác hủy; người ngoài hủy; claim giả
     FORBIDDEN(run(DEV_NA, `select app.pin_set('${PIN2}')`), 'FR-01');
     FORBIDDEN(run(NL, unlink(NL), { setup: PIN_NA }));
+    // người lớn khác chỉ định thẳng máy (p_binding) cũng không hủy được
+    FORBIDDEN(run(NL, `select app.unlink_device('${NA}', '${PIN}', null, '${BIND_NA}');`, { setup: PIN_NA }));
+    assert.equal(run(QL, stateNa).rows[0], 'HIEU_LUC:1');
     NOT_FOUND(run(HK, unlink(HK), { setup: PIN_NA }));
     FORBIDDEN(run({ ...QL, claims: { is_anonymous: true } }, unlink(QL), { setup: PIN_NA }));
     NOT_FOUND(run(DEV_NEW, unlink(DEV_NEW), { setup: PIN_NA }));

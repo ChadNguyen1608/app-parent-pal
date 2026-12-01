@@ -278,6 +278,7 @@ const DRILL = (reason = 'GIA_LAP_DIEN_TAP', prelude = RICH, root = HH1, call = `
           join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1]
           where c.contype = 'f' and array_length(c.conkey, 1) = 1 and c.connamespace in ('app'::regnamespace, 'private'::regnamespace)
             and c.confrelid::regclass::text not in ('app.purposes', 'app.policy_versions', 'private.audit_events', 'app.trial_slots')
+            and not (c.conrelid::regclass::text = 'app.licenses' and a.attname in ('child_id', 'last_child_id'))   -- D-77: license thuộc hộ (Pool); xóa con chỉ trả license về Pool (ON DELETE SET NULL)
             and exists (select 1 from pg_attribute x where x.attrelid = c.conrelid and x.attname = 'id' and not x.attisdropped)
       loop
         execute format('insert into pp_ids select t.id::text from %s t where t.%I::text in (select id from pp_ids) on conflict do nothing', fk.child_tbl, fk.col);
@@ -348,7 +349,7 @@ describe('TRIAL-PURGE: diễn tập xóa trên dữ liệu giả (seed) - không
   });
 
   it('TRIAL-PURGE-05: tham số purge_delete_auth_users = 0: không xóa auth.users, trả danh sách id cho Edge Function', () => {
-    const r = admin(`update private.params set value_int = 0 where key = 'purge_delete_auth_users';
+    const r = admin(`update private.settings set value_int = 0 where key = 'purge_delete_auth_users';
       select app.purge_household('${HH1}', 'OWNER') as pr \\gset
       select jsonb_array_length((:'pr'::jsonb)->'auth_user_ids'); select count(*) from auth.users where id in ('${U_HOA}', '${U_MINH}', '${U_NA}')`);
     assert.ok(r.ok, r.err);
@@ -474,7 +475,7 @@ describe('TRIAL-EVID: bằng chứng xóa không chứa dữ liệu cá nhân (D
 describe('TRIAL-FK: mọi bảng mới phải có cách xóa theo hộ (chặn bảng quên khai trong purge_household)', { skip }, () => {
   it('TRIAL-FK-01: mỗi bảng app/private (ngoài danh sách toàn cục) có đường khóa ngoại tới households/children/members/auth.users', () => {
     const GLOBAL = ['app.purposes', 'app.policy_versions', 'app.trial_slots', 'app.deletion_evidence', 'app.job_runs',
-      'private.params', 'private.audit_events', 'private.purge_context'];
+      'private.settings', 'private.audit_events', 'private.purge_context'];
     const r = admin(`with recursive linked(tbl) as (
         select 'app.households' union select 'app.children' union select 'app.members' union select 'auth.users'
         union select format('%I.%I', cn.nspname, cc.relname) from pg_constraint k
@@ -514,9 +515,11 @@ describe('TRIAL-FK: mọi bảng mới phải có cách xóa theo hộ (chặn b
       select tbl from linked order by 1`).rows;
     assert.ok(kids.includes('app.child_health_notes') && kids.includes('app.consent_events'), kids.join(','));
     const fn = admin(`select pg_get_functiondef('app.purge_child(uuid,text)'::regprocedure)`).rows.join('\n');
-    for (const t of kids.filter((x) => !['app.trial_slots'].includes(x))) {
+    for (const t of kids.filter((x) => !['app.trial_slots', 'app.licenses'].includes(x))) {
       assert.ok(fn.includes(`delete from ${t} `), `purge_child không xóa ${t}`);
     }
+    // D-77: license thuộc hộ (Pool), không phải dữ liệu của con: xóa con chỉ gỡ license khỏi Seat (khóa ngoại SET NULL), license không bị xóa
+    assert.equal(admin(`select confdeltype from pg_constraint where conrelid = 'app.licenses'::regclass and contype = 'f' and confrelid = 'app.children'::regclass`).rows[0], 'n');
     // bảng theo con nhưng không có khóa ngoại: audit_log (subject_ref), pair_throttle/pairing_codes (máy con)
     for (const t of ['app.audit_log', 'private.pair_throttle', 'private.pairing_codes']) assert.ok(fn.includes(`delete from ${t} `), t);
   });

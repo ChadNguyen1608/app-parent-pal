@@ -31,7 +31,7 @@ const rejected = (r, code, st, rule = '') => {
 const NO_EXEC = (r) => { assert.equal(r.ok, false); assert.equal(r.code, '42501'); };
 const adm = (sql) => `reset role;\n${sql};\nset local role authenticated;\n`;
 const ACCEPTED = (uid, v = 'private.terms_current_version()') => `insert into app.terms_acceptances(user_id, terms_version) values ('${uid}', ${v});`;
-const SET_VERSION = (v) => `update private.terms_version set version = '${v}';`;
+const SET_VERSION = (v) => `update private.settings set value_text = '${v}' where key = 'terms_version';`;
 
 describe('TERMS-ST: app.terms_status', { skip }, () => {
   it('TERMS-ST-01: người lớn chưa đồng ý: accepted=false, current_version là bản hiện hành; đồng ý rồi: true', () => {
@@ -164,18 +164,18 @@ describe('TERMS-LOG: chỉ-thêm, không đọc hoặc ghi trực tiếp', { ski
     }
   });
 
-  it('TERMS-LOG-02: người dùng đăng nhập không đọc, không ghi trực tiếp bảng đồng ý (42501); không chọc được private.terms_version', () => {
+  it('TERMS-LOG-02: người dùng đăng nhập không đọc, không ghi trực tiếp bảng đồng ý (42501); không chọc được private.settings', () => {
     for (const sql of [`select count(*) from app.terms_acceptances`, `insert into app.terms_acceptances(user_id, terms_version) values ('${MAI_SUB}', 'x')`,
-      `select version from private.terms_version`, `update private.terms_version set version = 'x'`]) {
+      `select version from private.settings where key = 'terms_version'`, `update private.settings set value_text = 'x' where key = 'terms_version'`]) {
       NO_EXEC(run(MAI, sql, { setup: ACCEPTED(MAI_SUB) }));
     }
   });
 
-  it('TERMS-LOG-03: phiên bản hiện hành là một dòng, mã ngắn hợp lệ; không thêm dòng thứ hai, không cho mã sai khuôn', () => {
-    const one = run({ role: 'admin' }, `select (select count(*) from private.terms_version) || '|' || version || '|' || status from private.terms_version`);
+  it('TERMS-LOG-03: phiên bản hiện hành là một dòng (khóa terms_version trong private.settings), mã ngắn hợp lệ; không thêm dòng thứ hai, không cho mã sai khuôn', () => {
+    const one = run({ role: 'admin' }, `select (select count(*) from private.settings where key = 'terms_version') || '|' || value_text || '|' || status from private.settings where key = 'terms_version'`);
     assert.equal(one.rows[0], `1|${CUR}|CHUA_CHOT`);
-    assert.equal(run({ role: 'admin' }, `insert into private.terms_version(id, version, note) values (false, 'x', 'n')`).ok, false);
-    assert.equal(run({ role: 'admin' }, `update private.terms_version set version = 'có dấu cách'`).ok, false);
+    assert.equal(run({ role: 'admin' }, `insert into private.settings(key, value_text, grp, note) values ('terms_version', 'x', 'dieu_khoan', 'n')`).ok, false);
+    assert.equal(run({ role: 'admin' }, `update private.settings set value_text = 'có dấu cách' where key = 'terms_version'`).ok, false);
   });
 });
 

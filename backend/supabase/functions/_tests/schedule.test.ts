@@ -130,14 +130,14 @@ Deno.test('T3.2 preview: P1..P8 chạy trên dữ liệu máy chủ giả, khôn
   assert(quaTai.blockers.some((b: any) => b.rule === 'C/A1'), 'P6 (quá tải) phải bị chặn vì có ngày XUNG_DOT');
 });
 
-Deno.test('D-72 preview: gói không đủ (FREE, hết lượt) -> PLAN_REQUIRED 402, kiểm gói chạy TRƯỚC; không đọc dữ liệu, không chạy bộ xếp', async () => {
-  const planError = new ApiError('PLAN_REQUIRED', 'D-68.free', 'Cần gói');
+Deno.test('D-77 preview: không đủ quyền với con -> lỗi từ RPC kiểm quyền (403), kiểm chạy TRƯỚC; không đọc dữ liệu, không chạy bộ xếp', async () => {
+  const planError = new ApiError('FORBIDDEN', 'AD-01', 'Không có quyền');
   const f = fake(inputsOf(P('P2')), { planError });
   const e: any = await preview({ profile_id: PID }, f.deps).then(() => null, (x) => x);
-  assertEquals([e?.code, e?.status, e?.rule], ['PLAN_REQUIRED', 402, 'D-68.free']);
+  assertEquals([e?.code, e?.status, e?.rule], ['FORBIDDEN', 403, 'AD-01']);
   assertEquals(f.calls.map((c) => c.fn), ['schedule_plan_check']);
   assertEquals(f.calls[0].args, { p_profile: PID });
-  // đủ gói: gọi kiểm gói đúng một lần rồi mới đọc dữ liệu
+  // đủ quyền: gọi kiểm quyền đúng một lần rồi mới đọc dữ liệu
   const ok = fake(inputsOf(P('P2')));
   await preview({ profile_id: PID }, ok.deps);
   assertEquals(ok.calls.map((c) => c.fn), ['schedule_plan_check', 'schedule_inputs']);
@@ -147,10 +147,10 @@ Deno.test('D-72 preview: gói không đủ (FREE, hết lượt) -> PLAN_REQUIRE
   assertEquals(bad.calls.length, 0);
 });
 
-Deno.test('D-72 commit: Edge Function không tự kiểm gói; PLAN_REQUIRED từ SQL (schedule_commit_apply) được chuyển nguyên mã 402', async () => {
-  const f = fake(inputsOf(P('P2')), { applyError: new ApiError('PLAN_REQUIRED', 'D-68.trial_edit', 'hết lượt') });
+Deno.test('D-77 commit: Edge Function không tự kiểm gói; lỗi từ SQL (schedule_commit_apply) được chuyển nguyên mã', async () => {
+  const f = fake(inputsOf(P('P2')), { applyError: new ApiError('FORBIDDEN', 'AD-03', 'không có quyền') });
   const e: any = await commit(body(), f.deps).then(() => null, (x) => x);
-  assertEquals([e?.code, e?.status, e?.rule], ['PLAN_REQUIRED', 402, 'D-68.trial_edit']);
+  assertEquals([e?.code, e?.status, e?.rule], ['FORBIDDEN', 403, 'AD-03']);
 });
 
 Deno.test('T3.2 preview: cùng đầu vào cho cùng input_hash; đổi một thẻ thì đổi (AC-06)', async () => {
@@ -284,8 +284,8 @@ Deno.test('API: handler chỉ nhận POST + Bearer + JSON object; lỗi theo d�
   assertEquals([pr.code, pr.status, pr.rule, pr.messageVi], ['PLAN_REQUIRED', 402, 'D-68.free', 'Cần gói']);   // D-68
   const tu = fromDbError({ message: 'TRIAL_USED', details: 'D-72.claim', hint: 'đã dùng thử' });
   assertEquals([tu.code, tu.status, tu.rule], ['TRIAL_USED', 409, 'D-72.claim']);   // D-72
-  const dk = fromDbError({ message: 'DEVICE_KEY_LIMIT', details: 'D-74.keys', hint: 'Hết khóa ghép máy' });
-  assertEquals([dk.code, dk.status, dk.rule, dk.messageVi], ['DEVICE_KEY_LIMIT', 402, 'D-74.keys', 'Hết khóa ghép máy']);   // D-74
+  const dk = fromDbError({ message: 'DEVICE_LIMIT', details: 'DEV-01', hint: 'Con này đã ghép đủ 2 máy' });
+  assertEquals([dk.code, dk.status, dk.rule, dk.messageVi], ['DEVICE_LIMIT', 409, 'DEV-01', 'Con này đã ghép đủ 2 máy']);   // D-77
   assertEquals(fromDbError({ message: 'relation "x" does not exist' }).code, 'INTERNAL');
 });
 

@@ -221,9 +221,9 @@ describe('RLS-SCHEMA: ràng buộc dữ liệu của baseline', { skip }, () => 
          insert into app.device_bindings(child_id,device_user_id) values ('${BIN}','00000000-0000-4000-8000-0000000000f2')`,
       '23514');
   });
-  it('mỗi con chỉ một liên kết HIEU_LUC', () => {
-    bad(`insert into auth.users(id) values ('00000000-0000-4000-8000-0000000000f3');
-         insert into app.device_bindings(child_id,device_user_id,state) values ('${NA}','00000000-0000-4000-8000-0000000000f3','HIEU_LUC')`,
+  it('mỗi máy chỉ một liên kết HIEU_LUC (DEV-01: một con có thể có nhiều máy, giới hạn 2 ở hàm ghép, không ở chỉ mục)', () => {
+    bad(`update app.children set has_device = true where id = '${BIN}';
+         insert into app.device_bindings(child_id,device_user_id,state) values ('${BIN}','00000000-0000-4000-8000-0000000000a3','HIEU_LUC')`,
       '23505');
   });
   it('mã ghép đang hạn là duy nhất (dùng một lần)', () => {

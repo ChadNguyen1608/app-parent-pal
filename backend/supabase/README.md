@@ -6,7 +6,7 @@ Nơi đặt dự án đám mây chưa chốt (LQ-08); chưa tạo dự án nào.
 | Thư mục / file | Nội dung |
 |---|---|
 | `config.toml` | Cấu hình Supabase CLI cục bộ, tối thiểu. `private` không nằm trong `[api] schemas` |
-| `migrations/` | `…100000` baseline T0.2: hộ, thành viên + vai trò, con, grants, thiết bị ghép, mã ghép một lần, phần D-38. `…110000` T1.1: `purposes`, `mode_history`, `invitations`, `app.can`, mã lỗi `app.fail`, FK `grants.purpose_code`. `…120000` T1.3: `child_create/update/delete`. `…130000` T1.4: `mode_set`. `…140000` T1.2: `family_create`, `touch_active`, `private.params`. `…150000` T1.5: ghép máy (`pair_*`), Parent PIN (`pin_set`, `pin_verify` nội bộ), `access_state` thêm `child.pair` và claim epoch, `RATE_LIMITED`. `…160000` T1.6: `unlink_device`. `…170000` T1.8: `member_invite` (khung, cờ `invites_enabled=0`, luôn `FEATURE_OFF`). `…180000` hàm phụ trợ RLS (`can`, `can_household`, `is_member`, `is_self_member`) chuyển sang schema `app_internal` không mở API; 5 hàm không còn dùng thu hồi EXECUTE. `…20261116110000` T2.5: `audit_log` + cơ chế ghi. `…120000` T2.1: mục đích thứ 8, `policy_versions`, `consent_events`, `purpose_state`, `consent_record`, nối `access_state` với đồng ý. `…130000` T2.2: `deletion_requests`, `consent_withdraw_all` hai bước. `…140000` T2.3: đóng băng 30 ngày, `household_reopen`, `deletion_request`, `job_daily`. `…20261117100000` T3.1: `schedule_profiles`, `activity_cards`, `schedule_versions` (bất biến), `schedule_state`, `schedule_answers`. `…110000` T3.2: `profile_save`, `schedule_inputs`, `schedule_commit_apply`, outbox `notifications`, mở rộng `purge_household`. `…150000` T2.4: `trial_slots`, `purge_household`, `deletion_evidence`, `job_trial_purge`, `export_request` (`BLOCKED_H4`). `20261119100000` D-68, D-71: gói dịch vụ (`household_plans`, `my_plan`, `plan_set`), mã lỗi `PLAN_REQUIRED` (402), chặn tạo/sửa kế hoạch và ghép máy, mở ghi chú hoạt động. `20261119150000` D-72: đếm dùng thử theo con, FREE nhập được nhưng không xem trước/tạo lịch (`schedule_plan_check`), `trial_start` + `private.trial_claims`, `plan_active` cho máy con, outbox `goi_doi`, `plan.expired` |
+| `migrations/` | `…100000` baseline T0.2: hộ, thành viên + vai trò, con, grants, thiết bị ghép, mã ghép một lần, phần D-38. `…110000` T1.1: `purposes`, `mode_history`, `invitations`, `app.can`, mã lỗi `app.fail`, FK `grants.purpose_code`. `…120000` T1.3: `child_create/update/delete`. `…130000` T1.4: `mode_set`. `…140000` T1.2: `family_create`, `touch_active`, `private.settings`. `…150000` T1.5: ghép máy (`pair_*`), Parent PIN (`pin_set`, `pin_verify` nội bộ), `access_state` thêm `child.pair` và claim epoch, `RATE_LIMITED`. `…160000` T1.6: `unlink_device`. `…170000` T1.8: `member_invite` (khung, cờ `invites_enabled=0`, luôn `FEATURE_OFF`). `…180000` hàm phụ trợ RLS (`can`, `can_household`, `is_member`, `is_self_member`) chuyển sang schema `app_internal` không mở API; 5 hàm không còn dùng thu hồi EXECUTE. `…20261116110000` T2.5: `audit_log` + cơ chế ghi. `…120000` T2.1: mục đích thứ 8, `policy_versions`, `consent_events`, `purpose_state`, `consent_record`, nối `access_state` với đồng ý. `…130000` T2.2: `deletion_requests`, `consent_withdraw_all` hai bước. `…140000` T2.3: đóng băng 30 ngày, `household_reopen`, `deletion_request`, `job_daily`. `…20261117100000` T3.1: `schedule_profiles`, `activity_cards`, `schedule_versions` (bất biến), `schedule_state`, `schedule_answers`. `…110000` T3.2: `profile_save`, `schedule_inputs`, `schedule_commit_apply`, outbox `notifications`, mở rộng `purge_household`. `…150000` T2.4: `trial_slots`, `purge_household`, `deletion_evidence`, `job_trial_purge`, `export_request` (`BLOCKED_H4`). `20261119100000` D-68, D-71: gói dịch vụ (`household_plans`, `my_plan`, `plan_set`), mã lỗi `PLAN_REQUIRED` (402), chặn tạo/sửa kế hoạch và ghép máy, mở ghi chú hoạt động. `20261119150000` D-72: đếm dùng thử theo con, FREE nhập được nhưng không xem trước/tạo lịch (`schedule_plan_check`), `trial_start` + `private.trial_claims`, `plan_active` cho máy con, outbox `goi_doi`, `plan.expired` |
 | `seed/` | Dữ liệu giả (chị Hoa, anh Minh, bé Na, bé Bin, cô Lan, bé Su). **Không dữ liệu thật của trẻ** |
 | `tests/stub/` | `supabase-stub.sql`: vai `anon`/`authenticated`/`service_role`, schema `auth`, `auth.uid()`/`auth.jwt()`, `pgcrypto` ở schema `extensions`, `vault.decrypted_secrets` với khóa GIẢ chỉ để test. **Chỉ dùng cho test trên Postgres thuần, không nằm trong migrations** |
 | `tests/rls/` | Test bằng `node:test` + `psql` (không package): `rls.test.mjs` (RLS-GEN/ROLE/SCHEMA/D38), `fn.test.mjs` (FN-CAN/TBL/CHILD/MODE), `pair.test.mjs` (FN-FAM, FN-PAIR, FN-PIN, FR01-T01..T10, RLS-EPOCH), `member.test.mjs` (MEM-INV, MEM-NL), `consent.test.mjs` (CON-01..08, 22, CON-D58, CON-WA: T2.1, T2.2), `audit.test.mjs` (AUD-01..06: T2.5), `lifecycle.test.mjs` (LC-JOB/FROZEN/REOPEN/DEL/SWITCH/CRON: T2.3), `trial.test.mjs` (TRIAL-SLOT/JOB/WD/PURGE/H4/EXP/EVID/FK: T2.4), `schedule.test.mjs` (SCH-RLS/VER/PS/IN/CM/SIG: T3.1, T3.2), `plan.test.mjs` (PLAN-DB/AUD/MY/GATE/PAIR/SYNC/PURGE: D-68; PLAN-TRIAL/ACTIVE/NOTIFY/EXP: D-72), `policy-matrix.json`, `mutations/` |
@@ -169,7 +169,7 @@ Thêm vào `app.access_state`: hành động `child.pair` (như `child.update`: 
 
 Mọi lỗi khác dùng `app.fail` (raise, HTTP thật): thêm `RATE_LIMITED` -> `PT429`. Thành công trả `{"ok": true, ...}`. Máy khách và Edge Function phải kiểm `ok`, đừng chỉ dựa mã HTTP.
 
-### Tham số chưa chốt (bảng `private.params`, mọi dòng `CHUA_CHOT`, chờ OW-06 / Q-TS-01)
+### Tham số chưa chốt (bảng `private.settings`, mọi dòng `CHUA_CHOT`, chờ OW-06 / Q-TS-01)
 
 | Khóa | Mặc định | Nguồn |
 |---|---|---|
@@ -183,7 +183,7 @@ Mọi lỗi khác dùng `app.fail` (raise, HTTP thật): thêm `RATE_LIMITED` ->
 | `pin_bcrypt_cost` | 10 | pgcrypto `gen_salt('bf', 10)` |
 | `touch_active_min_interval_minutes` | 60 | Tech Spec bảng nghiệm thu 1 |
 
-Đổi giá trị = `update private.params` (service_role) hoặc migration; không phải sửa hàm.
+Đổi giá trị = `update private.settings` (service_role) hoặc migration; không phải sửa hàm.
 
 ### Khóa bí mật (KHÔNG commit khóa thật)
 
@@ -281,7 +281,7 @@ Chỉ sau khi chủ sản phẩm đồng ý áp lên đám mây mới chạy `su
 
 ### Rút toàn bộ (T2.2)
 
-`app.consent_withdraw_all(p_child, p_confirm_token)`. Bước 1 (không mã): trả hệ quả và `confirm_token` dùng một lần (hạn `withdraw_confirm_ttl_minutes`=10 trong `private.params`), không đổi dữ liệu. Bước 2 (có mã): một giao dịch ghi `RUT` mọi mục đang bật (`RUT_TOAN_BO`), hủy liên kết máy con (`RUT_DONG_Y`), ẩn hồ sơ (`state='CHO_XOA'`, `hidden_reason='RUT_DONG_Y'`; mọi hàm dùng `app.can` nên từ chối ghi và đọc), tạo `deletion_requests` (`CHO_QUYET_HAN`, `due_at` null vì hạn xóa hẳn `UNKNOWN`). Gửi lặp: `replay` và giữ `accepted_at` đầu. Không xóa hẳn, `hard_deleted=false` (xóa thật: T2.3/T2.4).
+`app.consent_withdraw_all(p_child, p_confirm_token)`. Bước 1 (không mã): trả hệ quả và `confirm_token` dùng một lần (hạn `withdraw_confirm_ttl_minutes`=10 trong `private.settings`), không đổi dữ liệu. Bước 2 (có mã): một giao dịch ghi `RUT` mọi mục đang bật (`RUT_TOAN_BO`), hủy liên kết máy con (`RUT_DONG_Y`), ẩn hồ sơ (`state='CHO_XOA'`, `hidden_reason='RUT_DONG_Y'`; mọi hàm dùng `app.can` nên từ chối ghi và đọc), tạo `deletion_requests` (`CHO_QUYET_HAN`, `due_at` null vì hạn xóa hẳn `UNKNOWN`). Gửi lặp: `replay` và giữ `accepted_at` đầu. Không xóa hẳn, `hard_deleted=false` (xóa thật: T2.3/T2.4).
 
 ### Audit (T2.5)
 
@@ -320,7 +320,7 @@ Chỉ sau khi chủ sản phẩm đồng ý áp lên đám mây mới chạy `su
 - `app.export_request(p_scope, p_child)`: QL, luôn `BLOCKED_H4` (chưa có bản xuất; AC-CON-19, 21 chưa kiểm được).
 - Diễn tập xóa (`TRIAL-PURGE-01`): dựng tập id của hộ bằng đóng bao theo khóa ngoại cộng id `auth.users`, purge, rồi quét MỌI bảng `app`/`private`/`auth.users` tìm id đó; số dòng giảm phải khớp bằng chứng. `TRIAL-FK-01` bắt bảng mới không có đường khóa ngoại tới hộ/con/thành viên/`auth.users` và không được xóa trong `purge_household`.
 
-### Tham số mới (`private.params`)
+### Tham số mới (`private.settings`)
 
 | Khóa | Giá trị | Trạng thái | Ý nghĩa |
 |---|---|---|---|
@@ -395,6 +395,8 @@ Kiểm sàn cứng và ô đỏ nằm ở Edge Function (bộ xếp là TS): t�
 
 ## D-68, D-71: gói dịch vụ FREE / TRIAL / PREMIUM (19/11/2026)
 
+> **Đã thay bởi D-77 đến D-81 (mục "D-77 đến D-81" bên dưới).** Giữ làm lịch sử; bảng và hàm nêu ở đây đã bỏ.
+
 Migration `20261119100000_d68_goi_dich_vu.sql`. **D-72 (mục sau) sửa lại cách đếm (theo con), cho FREE nhập thông tin và đổi `my_plan`; bảng bên dưới là bản D-68 gốc.** Chưa có thanh toán thật: chủ sản phẩm đặt gói bằng `service_role`. Người soạn: AI, chưa kiểm chứng độc lập.
 
 | Gói | Tạo/sửa kế hoạch | Ghép máy con, đồng bộ lịch sang máy con |
@@ -406,7 +408,7 @@ Migration `20261119100000_d68_goi_dich_vu.sql`. **D-72 (mục sau) sửa lại c
 - Bảng `app.household_plans` (`household_id` khóa chính, `tier`, `trial_started_at`, `trial_ends_at` tùy chọn, `set_by`, `note`): RLS bật, không chính sách, người dùng không đọc trực tiếp. Chỉ `app.plan_set(p_household, p_tier, p_trial_ends_at, p_note, p_set_by)` (service_role, có `private.require_system`) ghi.
 - `app.my_plan()` (người lớn trong hộ): `{ok, tier, expired, plans_used, plans_max, edits_used, edits_left, pal_questions_left, trial_ends_at}`; PREMIUM có `plans_max` và `edits_left` là null (không giới hạn); `pal_questions_left` luôn null (agent Pal làm phần đếm).
 - Mã lỗi `PLAN_REQUIRED`: `PT402` (HTTP 402). Quy tắc: `D-68.free`, `D-68.trial_plan`, `D-68.trial_edit`, `D-68.premium`. Lời Việt do máy chủ trả; app có câu dự phòng.
-- Tham số `private.params`: `trial_plans_max = 1`, `trial_edits_max = 3` (`DA_CHOT`, D-68).
+- Tham số `private.settings`: `trial_plans_max = 1`, `trial_edits_max = 3` (`DA_CHOT`, D-68).
 - Audit `plan.changed` `{old_tier, new_tier}` (trigger trên `household_plans`, hệ thống); đổi hạn hoặc ghi chú không ghi. `purge_household` xóa `household_plans`.
 - Hàm nội bộ: `private.plan_tier` (gói hiệu lực), `plan_usage`, `plan_check_schedule`, `plan_require_premium`.
 - Seed: hai hộ giả PREMIUM (để các test ghép máy, lịch hiện có chạy); test gói đổi bằng `setup`.
@@ -423,6 +425,8 @@ Migration `20261119100000_d68_goi_dich_vu.sql`. **D-72 (mục sau) sửa lại c
 8. Ghi chú hoạt động (D-71): 500 ký tự, nguyên văn, chưa lọc từ khóa khẩn. Lọc trước khi phát hành.
 
 ## D-72: gói dịch vụ, chi tiết (19/11/2026)
+
+> **Đã thay bởi D-77 đến D-81 (mục "D-77 đến D-81" bên dưới).** Giữ làm lịch sử; bảng và hàm nêu ở đây đã bỏ.
 
 Migration `20261119150000_d72_goi_chi_tiet.sql` (sửa D-68 ở trên). Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/progress/Owner_Decision_Log_20261115.md` D-72.
 
@@ -452,6 +456,8 @@ Migration `20261119150000_d72_goi_chi_tiet.sql` (sửa D-68 ở trên). Người
 
 ## D-74: dùng thử 7 ngày và khóa ghép máy (28/11/2026)
 
+> **Đã thay bởi D-77 đến D-81 (mục "D-77 đến D-81" bên dưới).** Giữ làm lịch sử; bảng và hàm nêu ở đây đã bỏ.
+
 Migration `20261128100000_d74_dung_thu_khoa_ghep_may.sql` (sửa D-68, D-72). Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/progress/Owner_Decision_Log_20261115.md` (D-74). Đã có sẵn từ D-72 và không đổi: đã dùng thử thì không dùng thử lại (`trial_claims`, `had_premium`).
 
 - **Khóa**: `household_plans.device_keys` (int, mặc định 1, 0..50) là số khóa của PREMIUM, chủ sản phẩm đặt qua `app.plan_set(..., p_device_keys)` (null = giữ nguyên). TRIAL luôn dùng tham số `trial_device_keys` = 1 (DA_CHOT), FREE = 0. `trial_days` = 7 chuyển sang DA_CHOT.
@@ -469,6 +475,46 @@ Migration `20261128100000_d74_dung_thu_khoa_ghep_may.sql` (sửa D-68, D-72). Ng
 2. Số khóa tối đa 50; `CHO_XAC_MINH` không giữ khóa; yêu cầu chờ quá 5 phút nhả khóa.
 3. Khóa tính theo hộ (không chia theo con); `plan_set` không ghi audit riêng cho đổi số khóa (chỉ `plan.changed` khi đổi gói).
 4. Hết hạn TRIAL theo thời gian: máy con biết qua `my_family_state` (lúc vào app/trở lại nền trước) và `goi_doi` do job ngày ghi.
+
+## D-77 đến D-81: FamilySpace giai đoạn 1 (30/11/2026)
+
+Migration `20261130200000_d81_bang_setting_chung.sql`, `20261130210000_d77_familyspace_license.sql`, `20261130220000_d77_purge_household_license.sql`. Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/progress/Owner_Decision_Log_20261115.md` (D-77 đến D-81); nghiệp vụ chuẩn: `app-design-document/progress/FamilySpace_Business_Logic_V1.0.md`. **Thay D-68, D-72, D-74 ở mọi điểm mâu thuẫn** (ba mục trên giữ làm lịch sử; bảng `household_plans`, `device_keys`, `my_plan`, `plan_set`, `DEVICE_KEY_LIMIT` đã bỏ). Giai đoạn 1 chưa làm: Guardian, QR một lần, bảng phụ Frozen, chuyển Owner, Journal.
+
+### Bảng setting chung (D-81)
+
+- `private.settings` (đổi tên từ `private.params`): `key`, `value_int` HOẶC `value_text` (đúng một), `grp` (nhóm), `status` (`DA_CHOT`/`CHUA_CHOT`), `note`, `updated_at`. Phiên bản thỏa thuận (`terms_version`) gộp vào đây (nhóm `dieu_khoan`); bảng `private.terms_version` đã bỏ. `private.param_int(key)` giữ nguyên chữ ký; thêm `private.setting_text(key)`. Khóa thiếu thì lỗi `INTERNAL` (không đoán giá trị).
+- `app.setting_set(p_key, p_int, p_text, p_status, p_note)`: chỉ `service_role` (`require_system`). Kiểm kiểu, khuôn khóa và trạng thái; trả `{ok, key, old, new}`.
+- Khóa mới: `trial_days` 10 (DA_CHOT), `lic_cooldown_days` 7 (CHUA_CHOT, V1.0 nêu "cửa sổ 7 ngày", chưa chốt biên), `cap_child_free` 1, `cap_guardian_free` 1, `cap_child_subscribed` 3, `cap_guardian_subscribed` 2, `device_max_child` 2, `device_max_guardian` 2, `device_max_owner` 3 (hai khóa sau chưa áp), `pal_questions_per_day_free/trial/subscribed` 10/20/30 (DA_CHOT), `pal_tokens_per_day_free/trial/subscribed` 30.000/60.000/90.000 (CHUA_CHOT). Bỏ `pal_questions_per_day_premium`, `pal_household_tokens_per_day`, `trial_plans_max`, `trial_edits_max`, `trial_device_keys`.
+- Pal: không còn tự khóa hộ khi đột biến token (`pal_check_usage` chỉ ghi `ops_alerts` loại `SPIKE_HOUSEHOLD`, hành động `NONE`, một lần mỗi ngày). Tự tắt toàn hệ thống (`SPIKE_SYSTEM`, `pal_enabled = 0`) giữ nguyên. Khóa tay `private.pal_locks` và `app.pal_unlock` vẫn còn cho chủ sản phẩm.
+
+### License và Seat (D-77, V1.0 mục 1, 3, 5)
+
+- **Không có bảng Seat riêng.** Seat Owner = thành viên `PRIMARY`; Seat Guardian = thành viên khác đã tham gia; Seat Child = con chưa ẩn. Sức chứa tính từ gói: Free 1 Child + 1 Guardian; Subscribed 3 + 2 (`private.capacity`).
+- `app.licenses` (RLS bật, không cấp quyền cho `anon`/`authenticated`): `id`, `household_id`, `kind` (`OWNER`/`CHILD`), `source` (`TRIAL`/`PAID`/`MANUAL`), `starts_at`, `expires_at`, `child_id` (Child License gắn với con; null = nằm trong Pool; `ON DELETE SET NULL`, mỗi con tối đa một license), `last_moved_at` (mốc cooldown), `expired_noted_at`, `set_by`, `note`. Migration chuyển dữ liệu từ `household_plans`: PREMIUM -> Owner License `MANUAL` hạn 90 ngày kể từ lúc chạy migration + Child License `MANUAL` cùng hạn cho tối đa 3 con đầu; TRIAL còn hạn -> Owner License `TRIAL` cùng hạn + Child License cho con đầu; hộ đã hết hạn -> chỉ một Owner License đã hết hạn (giữ "đã dùng thử").
+- **Gói của hộ** (`private.plan_tier`): có Owner License `PAID`/`MANUAL` còn hạn = `SUBSCRIBED`; chỉ có `TRIAL` còn hạn = `TRIAL`; còn lại `FREE`. **Gói của con** (`private.child_tier`): Child License còn hạn gắn với con chưa ẩn = `SUBSCRIBED`, không thì `FREE` (độc lập với Owner License: SUB-01).
+- Hàm cho Owner (người quản lý chính, hộ không đóng băng): `app.license_assign(p_license, p_child)` (cấp từ Pool hoặc chuyển từ con khác; con đã có license -> `VALIDATION` `LIC-02`; chưa đủ cooldown -> `RATE_LIMITED` `LIC-03` kèm ngày được chuyển lại; gán lại cùng con -> `replay`), `app.license_release(p_license)` (trả về Pool, luôn được, **không** đặt lại cooldown). Owner hết hạn vẫn cấp/chuyển Child License còn hạn (SUB-01).
+- Hàm cho chủ sản phẩm (`service_role`): `app.license_grant(p_household, p_kind, p_source, p_expires_at, p_child, p_note, p_set_by)` (PAID/MANUAL; tối đa 3 Child License còn hạn, `LIC-01`; gắn thẳng vào con thì tính là lần cấp đầu), `app.license_set_expiry(p_license, p_expires_at)` (gia hạn hoặc cho hết hạn ngay).
+- **Remove Child** (`child_delete`): trigger trả license về Pool, giữ `last_moved_at` (LIC-03). Hồ sơ con ẩn, không xóa.
+- **Dùng thử** `app.trial_start(p_device_hash, p_child default null)`: Owner, hộ chưa từng có Owner License nào (`TRIAL_USED` `D-78.household`), mã máy/email chưa dùng (`TRIAL_USED` `D-78.claim`, bảng `private.trial_claims`, băm, không xóa khi xóa hộ). Tạo 2 license `TRIAL` hạn `trial_days` (10): Owner và Child (gắn con đầu tiên hoặc con chỉ định; chưa có con thì nằm trong Pool). Trả `{tier:'TRIAL', trial_ends_at, child_id}`.
+- **`app.my_space()`** (thay `my_plan`; người lớn trong hộ): `{tier, expired, trial_available, trial_days, owner_expires_at, capacity{child_max, guardian_max, child_used, guardian_used}, cooldown_days, device_max_child, licenses[], children[{child_id, tier, license_id, license_source, license_active, license_expires_at, cooldown_until}], pal_questions_left}`. Người lớn chỉ thấy con mình có quyền xem.
+- **`app.my_family_state()`** (máy con) trả thêm `child_tier`, `can_view_schedule`, `can_checkin`, `can_alert` (cả hai luôn true, D-79), `can_mark_done`, `can_report`, `can_reminders`, `can_ai` (true khi có Child License). Bỏ `plan_active`.
+- Sức chứa: `child_create` vượt sức chứa -> `PLAN_REQUIRED` (402), quy tắc `FS-CAP.child`. Hộ đã có nhiều con hơn mức Free khi Owner hết hạn thì giữ nguyên (SUB-01).
+- Hết hạn: `private.job_plan_expiry` (chạy trong job ngày) đánh dấu `expired_noted_at` một lần, ghi audit `plan.expired` cho dùng thử Owner, và outbox `goi_doi` cho máy con khi Child License hết hạn. Trigger trên `app.licenses` ghi `goi_doi` khi đổi con, thời hạn. Audit `license.changed` (meta chỉ mã `action/kind/source`).
+- Lịch (D-77): `profile_save`, `schedule_plan_check`, `schedule_commit_apply` **không còn chặn theo gói**; mọi gói Owner đều tạo, sửa tay, đồng bộ; outbox `lich_moi` cho mọi máy con còn hiệu lực. Edge Function và prompt Pal không còn nhánh gói FREE.
+- Giới hạn máy (DEV-01): một con tối đa `device_max_child` (2) máy `HIEU_LUC`, áp cho mã 6 số (`pair_confirm`, `pair_accept`); vượt -> `DEVICE_LIMIT` (409). Bỏ chỉ mục "một liên kết hiệu lực mỗi con". `app.unlink_device(p_child, p_pin, p_epoch, p_binding)`: con có 2 máy thì Owner phải chọn `p_binding` (`VALIDATION` `DEV-02`); máy con hủy chính máy mình.
+- Pal theo gói của Owner: hạn mức 10/20/30 lượt mỗi ngày, trần token 30k/60k/90k mỗi ngày mỗi hộ (đổi bằng setting).
+- `purge_household` xóa `app.licenses` của hộ (số dòng vào bằng chứng), giữ `trial_claims`. `purge_child` không xóa license: license về Pool.
+- Test: `plan.test.mjs` (mã LIC-DB, LIC-TIER, LIC-CAP, LIC-MOVE, LIC-TRIAL, LIC-GATE, LIC-DEV, LIC-SPACE, LIC-EXP, LIC-NOTIFY, LIC-PURGE, SET), `pal.test.mjs` (hạn mức theo gói, đột biến chỉ cảnh báo); mutation `m260` đến `m289`. Mutation cũ của D-68/D-72/D-74 đã xóa.
+
+### Quyết định mặc định D-77 đến D-81 (CHỜ CHỦ SẢN PHẨM DUYỆT)
+
+1. Cooldown 7 ngày tính từ lần cấp/chuyển gần nhất của từng license (kể cả lần cấp đầu); trả về Pool không đặt lại; chuyển được khi `now >= last_moved_at + 7 ngày` (biên đóng).
+2. Dùng thử: một lần cho mỗi hộ (hộ đã có bất kỳ Owner License, kể cả hết hạn hoặc trả phí, không dùng thử được) cộng chống lặp theo mã máy và email. Bỏ trường hợp "từng PREMIUM đặt tay".
+3. Child License của dùng thử gắn vào con đầu tiên (theo ngày tạo) nếu không chỉ định.
+4. Owner hết hạn vẫn cấp, chuyển, thu hồi Child License còn hạn; chỉ chặn thêm con vượt sức chứa Free.
+5. Bỏ hẳn nhánh gói FREE trong prompt Pal (không còn "không tạo lịch theo giờ", không gợi ý dùng thử).
+6. `device_max_guardian`, `device_max_owner` đã có trong setting nhưng chưa áp (chưa có máy người lớn ghép theo Seat).
+7. Mốc hết hạn: Child License hết hạn thì máy con vẫn giữ liên kết, chỉ mất quyền trả phí; không tự gỡ license khỏi con (chỉ gỡ khi cấp license mới cho con đó).
 
 ## D-76: thỏa thuận người dùng khi đăng ký
 
@@ -513,8 +559,8 @@ Migration `20261119200000_pal_tu_van_d69.sql`, Edge Function `functions/pal-chat
 
 ### Theo dõi token
 
-- **Ghi mỗi lần gọi AI** vào `private.ai_usage`: giờ, hộ, thành viên, model, `input_tokens`, `output_tokens` (từ `usage` của API), `est_cost_usd` ước tính từ giá trong `private.params` (`ai_price_in_usd_x100_per_mtok`, `ai_price_out_usd_x100_per_mtok`; đang `0` = chủ sản phẩm chưa điền nguồn giá nên chi phí ước tính là 0).
-- **Giới hạn cứng** (`private.params`, mọi dòng `CHUA_CHOT`): `pal_max_output_tokens` 1024, `pal_max_question_chars` 2000, `pal_max_per_minute` 6 (mỗi người), `pal_household_tokens_per_day` 60000, `pal_system_tokens_per_day` 2000000, lượt hỏi/ngày theo gói `pal_questions_per_day_free/trial/premium` = 5/20/100. Chạm ngưỡng thì Edge Function trả `RATE_LIMITED` (`PAL-QUOTA`, `PAL-TOKENS`, `PAL-BUSY`, `PAL-RATE`) và không gọi API. Gói lấy từ `private.household_tier` = `private.plan_tier` (D-68/D-72: không có dòng hoặc TRIAL hết hạn = FREE). FREE được hỏi Pal (gợi ý hoạt động theo đặc điểm con) nhưng system prompt cấm đưa lịch cụ thể theo giờ và gợi ý dùng thử để có lịch (D-72). `app.my_plan().pal_questions_left` trả số lượt còn lại thật trong ngày (migration `20261128200000_pal_my_plan_luot_hoi.sql`, chép `my_plan` của D-74, chỉ đổi dòng này).
+- **Ghi mỗi lần gọi AI** vào `private.ai_usage`: giờ, hộ, thành viên, model, `input_tokens`, `output_tokens` (từ `usage` của API), `est_cost_usd` ước tính từ giá trong `private.settings` (`ai_price_in_usd_x100_per_mtok`, `ai_price_out_usd_x100_per_mtok`; đang `0` = chủ sản phẩm chưa điền nguồn giá nên chi phí ước tính là 0).
+- **Giới hạn cứng** (`private.settings`, mọi dòng `CHUA_CHOT`): `pal_max_output_tokens` 1024, `pal_max_question_chars` 2000, `pal_max_per_minute` 6 (mỗi người), `pal_household_tokens_per_day` 60000, `pal_system_tokens_per_day` 2000000, lượt hỏi/ngày theo gói `pal_questions_per_day_free/trial/premium` = 5/20/100. Chạm ngưỡng thì Edge Function trả `RATE_LIMITED` (`PAL-QUOTA`, `PAL-TOKENS`, `PAL-BUSY`, `PAL-RATE`) và không gọi API. Gói lấy từ `private.household_tier` = `private.plan_tier` (D-68/D-72: không có dòng hoặc TRIAL hết hạn = FREE). FREE được hỏi Pal (gợi ý hoạt động theo đặc điểm con) nhưng system prompt cấm đưa lịch cụ thể theo giờ và gợi ý dùng thử để có lịch (D-72). `app.my_plan().pal_questions_left` trả số lượt còn lại thật trong ngày (migration `20261128200000_pal_my_plan_luot_hoi.sql`, chép `my_plan` của D-74, chỉ đổi dòng này).
 - **Phát hiện đột biến** (`private.pal_check_usage`, chạy sau mỗi lượt có tính):
   - Hộ: token 1 giờ qua > `pal_spike_factor` (5) × trung bình theo giờ của chính hộ đó trong 7 ngày, nhưng tối thiểu `pal_spike_floor_tokens_per_hour` (20000) để hộ mới không bị khóa oan. Vượt: ghi `SPIKE_HOUSEHOLD` và **khóa Pal của hộ** (`private.pal_locks`) cho tới khi chủ sản phẩm mở. Người lớn trong hộ chỉ thấy "Pal đang tạm dừng" (mã `PAL_LOCKED`, HTTP 423).
   - Hệ thống: token 1 giờ > `pal_system_tokens_per_hour` (500000). Vượt: ghi `SPIKE_SYSTEM` và đặt `pal_enabled = 0` (tắt Pal cho mọi người).

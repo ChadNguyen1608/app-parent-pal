@@ -187,75 +187,110 @@ test('emailRedirectTo được truyền; link đổi phiên bằng exchangeCodeF
   await assert.rejects(api.auth.completeFromLink({ kind: 'error', errorCode: 'otp_expired' }), (e: unknown) => e instanceof ApiError && e.code === 'OTP_INVALID');
 });
 
-test('my_plan: đọc gói theo con (D-72); PREMIUM không giới hạn là null; phản hồi lạ bị từ chối (không đoán gói)', async () => {
-  const { client, calls } = fakeClient({
-    my_plan: { data: { ok: true, tier: 'TRIAL', expired: false, plans_max: 1, edits_max: 3, children: [{ child_id: 'c1', plans_used: 1, edits_used: 2, edits_left: 1 }, { child_id: 'c2', plans_used: 0, edits_used: 0, edits_left: 3 }],
-      pal_questions_left: null, trial_ends_at: '2026-12-01T00:00:00Z', trial_available: false, trial_days: 7, device_keys: 1, device_keys_used: 0 } },
-  });
+const SPACE_OK = {
+  ok: true, tier: 'SUBSCRIBED', expired: false, owner_expires_at: '2027-01-01T00:00:00Z',
+  capacity: { child_max: 3, guardian_max: 2, child_used: 2, guardian_used: 1 }, device_max_child: 2, cooldown_days: 7,
+  licenses: [
+    { id: 'o1', kind: 'OWNER', source: 'MANUAL', starts_at: '2026-11-01T00:00:00Z', expires_at: '2027-01-01T00:00:00Z', child_id: null, cooldown_until: null },
+    { id: 'l1', kind: 'CHILD', source: 'MANUAL', starts_at: '2026-11-01T00:00:00Z', expires_at: '2027-01-01T00:00:00Z', child_id: 'c1', cooldown_until: '2026-12-07T00:00:00Z' },
+  ],
+  children: [
+    { child_id: 'c1', tier: 'SUBSCRIBED', license_id: 'l1', license_source: 'MANUAL', license_expires_at: '2027-01-01T00:00:00Z', license_active: true, cooldown_until: '2026-12-07T00:00:00Z' },
+    { child_id: 'c2', tier: 'FREE', license_id: null, license_source: null, license_expires_at: null, license_active: false, cooldown_until: null },
+  ],
+  pal_questions_left: 30, trial_available: false, trial_days: 10,
+};
+
+test('my_space (D-77): đọc gói, sức chứa, license và từng con; thiếu trial_available coi là không dùng thử được; phản hồi lạ bị từ chối (không đoán gói)', async () => {
+  const { client, calls } = fakeClient({ my_space: { data: SPACE_OK } });
   const api = createSupabaseApi(client);
-  assert.deepEqual(await api.myPlan(), {
-    tier: 'TRIAL', expired: false, plansMax: 1, editsMax: 3,
-    children: [{ childId: 'c1', plansUsed: 1, editsUsed: 2, editsLeft: 1 }, { childId: 'c2', plansUsed: 0, editsUsed: 0, editsLeft: 3 }],
-    palQuestionsLeft: null, trialEndsAt: '2026-12-01T00:00:00Z', trialAvailable: false, trialDays: 7, deviceKeys: 1, deviceKeysUsed: 0,
+  assert.deepEqual(await api.mySpace(), {
+    tier: 'SUBSCRIBED', expired: false, ownerExpiresAt: '2027-01-01T00:00:00Z', capacity: { childMax: 3, guardianMax: 2, childUsed: 2, guardianUsed: 1 }, deviceMaxChild: 2, cooldownDays: 7,
+    licenses: [
+      { id: 'o1', kind: 'OWNER', source: 'MANUAL', childId: null, startsAt: '2026-11-01T00:00:00Z', expiresAt: '2027-01-01T00:00:00Z', cooldownUntil: null },
+      { id: 'l1', kind: 'CHILD', source: 'MANUAL', childId: 'c1', startsAt: '2026-11-01T00:00:00Z', expiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z' },
+    ],
+    children: [
+      { childId: 'c1', tier: 'SUBSCRIBED', licenseId: 'l1', licenseSource: 'MANUAL', licenseActive: true, licenseExpiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z' },
+      { childId: 'c2', tier: 'FREE', licenseId: null, licenseSource: null, licenseActive: false, licenseExpiresAt: null, cooldownUntil: null },
+    ],
+    palQuestionsLeft: 30, trialAvailable: false, trialOpensOn: null, trialDays: 10,
   });
-  assert.deepEqual(calls.map((c) => [c.schema, c.fn, c.args]), [['app', 'my_plan', undefined]]);
+  assert.deepEqual(calls.map((c) => [c.schema, c.fn, c.args]), [['app', 'my_space', undefined]]);
+  const free = createSupabaseApi(fakeClient({ my_space: { data: { ...SPACE_OK, tier: 'FREE', trial_available: true } } }).client);
+  assert.equal((await free.mySpace()).trialAvailable, true);
+  const noFlag = createSupabaseApi(fakeClient({ my_space: { data: { ...SPACE_OK, tier: 'FREE', trial_available: undefined } } }).client);
+  assert.equal((await noFlag.mySpace()).trialAvailable, false);
 
-  const prem = createSupabaseApi(fakeClient({ my_plan: { data: { ok: true, tier: 'PREMIUM', expired: false, plans_max: null, edits_max: null, children: [{ child_id: 'c1', plans_used: 3, edits_used: 9, edits_left: null }], pal_questions_left: 5, trial_ends_at: null, trial_available: false, trial_days: 7, device_keys: 3, device_keys_used: 2 } } }).client);
-  assert.deepEqual(await prem.myPlan(), { tier: 'PREMIUM', expired: false, plansMax: null, editsMax: null, children: [{ childId: 'c1', plansUsed: 3, editsUsed: 9, editsLeft: null }], palQuestionsLeft: 5, trialEndsAt: null, trialAvailable: false, trialDays: 7, deviceKeys: 3, deviceKeysUsed: 2 });
-
-  const free = createSupabaseApi(fakeClient({ my_plan: { data: { ok: true, tier: 'FREE', expired: false, plans_max: 0, edits_max: 0, children: [], trial_available: true, trial_days: 7, device_keys: 0, device_keys_used: 0 } } }).client);
-  assert.equal((await free.myPlan()).trialAvailable, true);
-  // trial_available thiếu: coi là KHÔNG dùng thử được (không mở nút khi chưa chắc)
-  const noFlag = createSupabaseApi(fakeClient({ my_plan: { data: { ok: true, tier: 'FREE', children: [], device_keys: 0, device_keys_used: 0 } } }).client);
-  assert.equal((await noFlag.myPlan()).trialAvailable, false);
-
-  for (const data of [null, {}, { ok: true }, { ok: true, tier: 'GOLD', children: [] }, { ok: true, tier: 'PREMIUM' }, { ok: true, tier: 'TRIAL', children: [{ child_id: 'c' }] },
-    { ok: true, tier: 'TRIAL', children: [{ plans_used: 0, edits_used: 0 }] },
-    { ok: true, tier: 'PREMIUM', children: [], device_keys_used: 0 }, { ok: true, tier: 'PREMIUM', children: [], device_keys: 1 }]) {   // D-74: thiếu số khóa thì không đoán
-    const bad = createSupabaseApi(fakeClient({ my_plan: { data } }).client);
-    await assert.rejects(bad.myPlan(), (e: unknown) => e instanceof ApiError && e.code === 'UNKNOWN', JSON.stringify(data));
+  const cap = SPACE_OK.capacity;
+  for (const data of [null, {}, { ok: true }, { ...SPACE_OK, tier: 'GOLD' }, { ...SPACE_OK, tier: 'PREMIUM' }, { ...SPACE_OK, children: undefined }, { ...SPACE_OK, licenses: undefined },
+    { ...SPACE_OK, capacity: { ...cap, child_max: undefined } }, { ...SPACE_OK, capacity: undefined }, { ...SPACE_OK, device_max_child: undefined }, { ...SPACE_OK, cooldown_days: undefined },
+    { ...SPACE_OK, children: [{ tier: 'FREE' }] }, { ...SPACE_OK, children: [{ child_id: 'c', tier: 'GOLD' }] },
+    { ...SPACE_OK, licenses: [{ id: 'x', kind: 'GIFT', source: 'MANUAL', expires_at: 'x' }] }, { ...SPACE_OK, licenses: [{ id: 'x', kind: 'CHILD', source: 'MANUAL' }] }]) {
+    const bad = createSupabaseApi(fakeClient({ my_space: { data } }).client);
+    await assert.rejects(bad.mySpace(), (e: unknown) => e instanceof ApiError && e.code === 'UNKNOWN', JSON.stringify(data));
   }
 });
 
-test('trial_start (D-72): gửi băm của Android ID + muối chứ không gửi Android ID thô; TRIAL_USED (409) thành lời tiếng Việt', async () => {
-  const { client, calls } = fakeClient({ trial_start: { data: { ok: true, tier: 'TRIAL', trial_ends_at: '2026-11-26T00:00:00Z' } } });
+test('trial_start (D-78): gửi băm của Android ID + muối chứ không gửi Android ID thô; chọn con thì gửi p_child; TRIAL_USED (409) thành lời tiếng Việt', async () => {
+  const { client, calls } = fakeClient({ trial_start: { data: { ok: true, tier: 'TRIAL', trial_ends_at: '2026-12-10T00:00:00Z', child_id: 'c1' } } });
   const api = createSupabaseApi(client, undefined, async () => 'ANDROID-ID-THO-123');
-  assert.deepEqual(await api.trialStart(), { trialEndsAt: '2026-11-26T00:00:00Z' });
+  assert.deepEqual(await api.trialStart(), { trialEndsAt: '2026-12-10T00:00:00Z', childId: 'c1' });
+  assert.deepEqual(Object.keys(calls[0].args as object), ['p_device_hash']);
   const sent = String((calls[0].args as { p_device_hash: string }).p_device_hash);
   assert.match(sent, /^[0-9a-f]{64}$/);
   assert.equal(sent, deviceHash('ANDROID-ID-THO-123'));
   assert.ok(!JSON.stringify(calls).includes('ANDROID-ID-THO-123'), 'Android ID thô không được rời máy');
+  await api.trialStart('c2');
+  assert.equal((calls[1].args as { p_child: string }).p_child, 'c2');
 
-  const used = createSupabaseApi(fakeClient({ trial_start: { error: { message: 'TRIAL_USED', details: 'D-72.claim', hint: 'Máy này hoặc email này đã dùng thử rồi.', code: 'PT409' } } }).client);
-  await assert.rejects(used.trialStart(), (e: unknown) => e instanceof ApiError && e.code === 'TRIAL_USED' && e.rule === 'D-72.claim' && e.userMessage === 'Máy này hoặc email này đã dùng thử rồi.');
-  const noHint = createSupabaseApi(fakeClient({ trial_start: { error: { message: 'TRIAL_USED', details: 'D-72.household', code: 'PT409' } } }).client);
+  const used = createSupabaseApi(fakeClient({ trial_start: { error: { message: 'TRIAL_USED', details: 'D-78.claim', hint: 'Máy này hoặc email này đã dùng thử rồi.', code: 'PT409' } } }).client);
+  await assert.rejects(used.trialStart(), (e: unknown) => e instanceof ApiError && e.code === 'TRIAL_USED' && e.rule === 'D-78.claim' && e.userMessage === 'Máy này hoặc email này đã dùng thử rồi.');
+  const noHint = createSupabaseApi(fakeClient({ trial_start: { error: { message: 'TRIAL_USED', details: 'D-78.household', code: 'PT409' } } }).client);
   await assert.rejects(noHint.trialStart(), (e: unknown) => e instanceof ApiError && e.code === 'TRIAL_USED' && /đã dùng thử/.test(e.userMessage));
 });
 
-test('my_family_state (máy con, D-72): plan_active; thiếu trường thì coi là không hoạt động', async () => {
-  const mk = (data: unknown) => createSupabaseApi(fakeClient({ my_family_state: { data } }).client);
-  assert.deepEqual(await mk({ ok: true, state: 'HOAT_DONG', frozen: false, plan_active: true }).myFamilyState(), { frozen: false, planActive: true });
-  assert.deepEqual(await mk({ ok: true, state: 'HOAT_DONG', frozen: false, plan_active: false }).myFamilyState(), { frozen: false, planActive: false });
-  assert.deepEqual(await mk({ ok: true, state: 'DONG_BANG', frozen: true }).myFamilyState(), { frozen: true, planActive: false });
-  await assert.rejects(mk({ frozen: false, plan_active: true }).myFamilyState(), (e: unknown) => e instanceof ApiError);
-});
-
-test('DEVICE_KEY_LIMIT (HTTP 402, D-74) từ pair_confirm thành ApiError riêng, giữ quy tắc và lời tiếng Việt; PT402 trơ trụi vẫn là PLAN_REQUIRED', async () => {
-  const { client } = fakeClient({
-    pair_confirm: { error: { message: 'DEVICE_KEY_LIMIT', details: 'D-74.keys', hint: 'Gói hiện tại ghép được tối đa 1 máy của con và đã dùng hết khóa ghép máy.', code: 'PT402' } },
-  });
-  await assert.rejects(createSupabaseApi(client).pairConfirm('c', '123456'),
-    (e: unknown) => e instanceof ApiError && e.code === 'DEVICE_KEY_LIMIT' && e.rule === 'D-74.keys' && e.userMessage.includes('khóa ghép máy'));
-  const noMsg = fakeClient({ pair_confirm: { error: { message: 'x', details: 'D-74.keys', code: 'PT402' } } });
-  await assert.rejects(createSupabaseApi(noMsg.client).pairConfirm('c', '123456'), (e: unknown) => e instanceof ApiError && e.code === 'PLAN_REQUIRED');
-  const noHint = fakeClient({ pair_confirm: { error: { message: 'DEVICE_KEY_LIMIT', details: 'D-74.keys', code: 'PT402' } } });
-  await assert.rejects(createSupabaseApi(noHint.client).pairConfirm('c', '123456'), (e: unknown) => e instanceof ApiError && e.code === 'DEVICE_KEY_LIMIT' && /hết khóa ghép máy|dùng hết khóa/.test(e.userMessage));
-});
-
-test('PLAN_REQUIRED (HTTP 402) từ pair_confirm thành ApiError có quy tắc D-68', async () => {
-  const { client } = fakeClient({
-    pair_confirm: { error: { message: 'PLAN_REQUIRED', details: 'D-68.premium', hint: 'Cần gói dùng thử hoặc Premium để ghép máy của con.', code: 'PT402' } },
+test('license_assign, license_release (D-77): gửi đúng tham số; RATE_LIMITED LIC-03 giữ lời máy chủ', async () => {
+  const { client, calls } = fakeClient({
+    license_assign: { data: { ok: true, replay: false, license_id: 'l1', child_id: 'c2', action: 'TRANSFER', from_child_id: 'c1', cooldown_until: '2026-12-08T00:00:00Z' } },
+    license_release: { data: { ok: true, replay: false, license_id: 'l1' } },
   });
   const api = createSupabaseApi(client);
-  await assert.rejects(api.pairConfirm('c', '123456'), (e: unknown) => e instanceof ApiError && e.code === 'PLAN_REQUIRED' && e.rule === 'D-68.premium' && e.userMessage.includes('Premium'));
+  assert.deepEqual(await api.licenseAssign('l1', 'c2'), { action: 'TRANSFER', replay: false, cooldownUntil: '2026-12-08T00:00:00Z' });
+  assert.deepEqual(await api.licenseRelease('l1'), { replay: false });
+  assert.deepEqual(calls.map((c) => [c.fn, c.args]), [['license_assign', { p_license: 'l1', p_child: 'c2' }], ['license_release', { p_license: 'l1' }]]);
+  const same = createSupabaseApi(fakeClient({ license_assign: { data: { ok: true, replay: true, license_id: 'l1', child_id: 'c2' } } }).client);
+  assert.deepEqual(await same.licenseAssign('l1', 'c2'), { action: null, replay: true, cooldownUntil: null });
+  const cool = createSupabaseApi(fakeClient({ license_assign: { error: { message: 'RATE_LIMITED', details: 'LIC-03', hint: 'License này vừa được cấp hoặc chuyển. Chuyển lại được sau 08/12/2026 07:00.', code: 'PT429' } } }).client);
+  await assert.rejects(cool.licenseAssign('l1', 'c3'), (e: unknown) => e instanceof ApiError && e.code === 'RATE_LIMITED' && e.rule === 'LIC-03' && /Chuyển lại được sau/.test(e.userMessage));
+});
+
+test('my_family_state (máy con, D-79): quyền theo Child License; thiếu trường thì coi là không có quyền đó', async () => {
+  const mk = (data: unknown) => createSupabaseApi(fakeClient({ my_family_state: { data } }).client);
+  const sub = { ok: true, state: 'HOAT_DONG', frozen: false, child_tier: 'SUBSCRIBED', can_view_schedule: true, can_checkin: true, can_alert: true, can_mark_done: true, can_report: true, can_reminders: true, can_ai: true };
+  assert.deepEqual(await mk(sub).myFamilyState(), { frozen: false, childTier: 'SUBSCRIBED', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: true, canReport: true, canReminders: true, canAi: true });
+  const free = { ...sub, child_tier: 'FREE', can_mark_done: false, can_report: false, can_reminders: false, can_ai: false };
+  assert.deepEqual(await mk(free).myFamilyState(), { frozen: false, childTier: 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: false, canReport: false, canReminders: false, canAi: false });
+  assert.deepEqual(await mk({ ok: true, state: 'DONG_BANG', frozen: true }).myFamilyState(), { frozen: true, childTier: 'FREE', canViewSchedule: false, canCheckin: false, canAlert: false, canMarkDone: false, canReport: false, canReminders: false, canAi: false });
+  await assert.rejects(mk({ frozen: false, child_tier: 'FREE' }).myFamilyState(), (e: unknown) => e instanceof ApiError);
+});
+
+test('DEVICE_LIMIT (HTTP 409, DEV-01) từ pair_confirm thành ApiError riêng, giữ quy tắc và lời tiếng Việt; PT409 trơ trụi không bị đoán', async () => {
+  const { client } = fakeClient({
+    pair_confirm: { error: { message: 'DEVICE_LIMIT', details: 'DEV-01', hint: 'Con này đã ghép đủ 2 máy. Hãy hủy liên kết một máy trước khi ghép thêm.', code: 'PT409' } },
+  });
+  await assert.rejects(createSupabaseApi(client).pairConfirm('c', '123456'),
+    (e: unknown) => e instanceof ApiError && e.code === 'DEVICE_LIMIT' && e.rule === 'DEV-01' && e.userMessage.includes('ghép đủ 2 máy'));
+  const noHint = fakeClient({ pair_confirm: { error: { message: 'DEVICE_LIMIT', details: 'DEV-01', code: 'PT409' } } });
+  await assert.rejects(createSupabaseApi(noHint.client).pairConfirm('c', '123456'), (e: unknown) => e instanceof ApiError && e.code === 'DEVICE_LIMIT' && /đủ số máy/.test(e.userMessage));
+  const noMsg = fakeClient({ pair_confirm: { error: { message: 'x', details: 'DEV-01', code: 'PT409' } } });
+  await assert.rejects(createSupabaseApi(noMsg.client).pairConfirm('c', '123456'), (e: unknown) => e instanceof ApiError && e.code !== 'DEVICE_LIMIT');
+});
+
+test('PLAN_REQUIRED (HTTP 402) từ child_create thành ApiError có quy tắc FS-CAP.child', async () => {
+  const { client } = fakeClient({
+    child_create: { error: { message: 'PLAN_REQUIRED', details: 'FS-CAP.child', hint: 'Gói hiện tại của gia đình có tối đa 1 con.', code: 'PT402' } },
+  });
+  const api = createSupabaseApi(client);
+  await assert.rejects(api.childCreate({ householdId: 'h', callName: 'Na', grade: 2, hasDevice: false }), (e: unknown) => e instanceof ApiError && e.code === 'PLAN_REQUIRED' && e.rule === 'FS-CAP.child' && e.userMessage.includes('tối đa 1 con'));
 });

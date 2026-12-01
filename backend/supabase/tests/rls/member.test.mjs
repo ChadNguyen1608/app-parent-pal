@@ -22,11 +22,11 @@ const invite = (actor, opts, role = 'OBSERVER') =>
   run(actor, `select app.member_invite('${role}', array['${NA}']::uuid[], array['MD-LICH'])`, opts);
 const dev = { ...A.CON, claims: { is_anonymous: true } };
 const invCount = `(select count(*) from app.invitations) || ':' || (select count(*) from app.grants) || ':' || (select count(*) from app.members)`;
-const FLAG_ON = `update private.params set value_int = 1 where key = 'invites_enabled';`;
+const FLAG_ON = `update private.settings set value_int = 1 where key = 'invites_enabled';`;
 
 describe('MEM-INV: app.member_invite - khung, cờ invites_enabled tắt (T1.8, D-35)', { skip }, () => {
-  it('MEM-INV-01: cờ invites_enabled có trong private.params, giá trị 0, CHUA_CHOT', () => {
-    const r = admin(`select value_int || ':' || status from private.params where key = 'invites_enabled'`);
+  it('MEM-INV-01: cờ invites_enabled có trong private.settings, giá trị 0, CHUA_CHOT', () => {
+    const r = admin(`select value_int || ':' || status from private.settings where key = 'invites_enabled'`);
     assert.ok(r.ok, r.err);
     assert.equal(r.rows[0], '0:CHUA_CHOT');
   });
@@ -80,9 +80,9 @@ describe('MEM-INV: app.member_invite - khung, cờ invites_enabled tắt (T1.8, 
 
   it('MEM-INV-07: cờ khác 1 (0, 2, -1) đều coi là tắt; thiếu dòng cờ thì INTERNAL, không bật', () => {
     for (const v of [0, 2, -1]) {
-      rejected(invite(A.QL, { setup: `update private.params set value_int = ${v} where key = 'invites_enabled';` }), 'FEATURE_OFF', 'PT403');
+      rejected(invite(A.QL, { setup: `update private.settings set value_int = ${v} where key = 'invites_enabled';` }), 'FEATURE_OFF', 'PT403');
     }
-    rejected(invite(A.QL, { setup: `delete from private.params where key = 'invites_enabled';` }), 'INTERNAL', 'PT500');
+    rejected(invite(A.QL, { setup: `delete from private.settings where key = 'invites_enabled';` }), 'INTERNAL', 'PT500');
   });
 });
 

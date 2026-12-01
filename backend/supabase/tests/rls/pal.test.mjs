@@ -1,7 +1,7 @@
 // Test D-69 (Pal tư vấn) + theo dõi token. Bảng pal_conversations/pal_messages (RLS riêng), app.pal_quota/pal_prepare/pal_record_turn,
 // private.ai_usage/ops_alerts/pal_locks, hàm chủ sản phẩm (service_role). Dữ liệu: chỉ tên giả.
 // Mã: PAL-RLS (đọc theo vai, ghi trực tiếp), PAL-AUTH, PAL-FLAG (cờ), PAL-Q (hạn mức lượt/ngày), PAL-RATE (câu/phút), PAL-PREP, PAL-SIG (chữ ký),
-//     PAL-REC (ghi lượt), PAL-TOK (token, chi phí, trần ngày), PAL-SPIKE (đột biến, tự khóa, ngưỡng sàn), PAL-OWN (hàm chủ sản phẩm).
+//     PAL-REC (ghi lượt), PAL-TOK (token, chi phí, trần ngày), PAL-SPIKE (đột biến chỉ cảnh báo, ngưỡng sàn), PAL-OWN (hàm chủ sản phẩm).
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -31,7 +31,7 @@ const rejected = (r, code, st, rule = '') => {
 const SEEDED = DB_URL ? Number(admin(`select count(*) from app.pal_messages where household_id = '${HH1}' and role = 'user' and counted and created_at >= private.vn_day_start()`).rows[0]) : 0;
 const q = (s) => `$q$${s}$q$`;
 const K = (n) => `40000000-0000-4000-8000-0000000001${String(n).padStart(2, '0')}`;
-const PRM = (k, v) => `update private.params set value_int = ${v} where key = '${k}';`;
+const PRM = (k, v) => `update private.settings set value_int = ${v} where key = '${k}';`;
 
 /** Dựng setup (ký) + lời gọi pal_record_turn. i = chỉ số biến chữ ký để gọi nhiều lần trong một lần chạy. */
 function rec(o = {}, i = 0) {
@@ -125,23 +125,23 @@ describe('PAL-FLAG: cờ bật/tắt', { skip }, () => {
 });
 
 describe('PAL-Q: hạn mức lượt hỏi mỗi ngày theo gói', { skip }, () => {
-  // Seed: cả hai hộ PREMIUM. TIER đặt gói trực tiếp (quản trị, trong giao dịch thử); không có dòng = FREE.
-  const TIER = (tier, o = {}) => tier === 'NONE' ? `delete from app.household_plans where household_id = '${HH1}';`
+  // Seed: cả hai hộ có Owner License MANUAL còn hạn (SUBSCRIBED). TIER đặt gói qua app.licenses (quản trị, trong giao dịch thử); không có license = FREE.
+  const TIER = (tier, o = {}) => tier === 'NONE' || tier === 'FREE' ? `delete from app.licenses where household_id = '${HH1}' and kind = 'OWNER';`
     : tier === 'TRIAL'
-      ? `update app.household_plans set tier = 'TRIAL', trial_started_at = now() - interval '3 days', trial_ends_at = ${o.ends || `now() + interval '4 days'`} where household_id = '${HH1}';`
-      : `update app.household_plans set tier = '${tier}' where household_id = '${HH1}';`;
-  it('PAL-Q-01: gói của hộ lấy từ app.household_plans (seed PREMIUM, giới hạn 100); đếm theo hộ trong ngày giờ VN', () => {
+      ? `update app.licenses set source = 'TRIAL'${o.ends ? `, starts_at = now() - interval '5 days', expires_at = ${o.ends}` : ''} where household_id = '${HH1}' and kind = 'OWNER';`
+      : '';
+  it('PAL-Q-01: gói của hộ lấy từ Owner License (seed SUBSCRIBED, giới hạn 30, D-81); đếm theo hộ trong ngày giờ VN', () => {
     const r = J(run(QL, quota()));
     const seeded = Number(admin(`select count(*) from app.pal_messages where household_id = '${HH1}' and role = 'user' and counted and created_at >= private.vn_day_start()`).rows[0]);
     assert.ok(seeded <= 2);   // seed: chị Hoa 1 + anh Minh 1 (cùng hộ), 5 phút trước; 0 nếu vừa qua nửa đêm giờ VN
-    assert.deepEqual([r.state, r.tier, r.limit, r.used, r.remaining], ['OK', 'PREMIUM', 100, seeded, 100 - seeded]);
+    assert.deepEqual([r.state, r.tier, r.limit, r.used, r.remaining], ['OK', 'SUBSCRIBED', 30, seeded, 30 - seeded]);
     assert.equal(J(run(HK, quota())).used, 0);
     const old = `insert into app.pal_messages(conversation_id, household_id, member_id, child_id, seq, role, content, counted, created_at)
       values ('${CONV_HOA}', '${HH1}', '00000000-0000-4000-8000-000000000201', '${NA}', 3, 'user', 'cũ', true, now() - interval '2 days');`;
     assert.equal(J(run(QL, quota(), { setup: old })).used, seeded, 'tin của hôm kia không tính vào hôm nay');
   });
   it('PAL-Q-02: hết lượt thì lượt tính phí bị RATE_LIMITED, lượt an toàn (không tính) vẫn ghi được; lượt gọi AI làm giảm remaining', () => {
-    const lim = PRM('pal_questions_per_day_premium', SEEDED + 2);
+    const lim = PRM('pal_questions_per_day_subscribed', SEEDED + 2);
     const r = many([{ key: K(1) }, { key: K(2), counted: true, conv: null }, { key: K(3), counted: false, flags: ['EMERGENCY_DANGER_LIFE'], tin: null, tout: null, model: null }], lim);
     const res = run(QL, `select ${rec({ key: K(1) }, 0).call}::text; select ${rec({ key: K(2) }, 1).call}::text; ${quota()}`, { setup: r.setup });
     assert.ok(res.ok, res.err);
@@ -157,17 +157,17 @@ describe('PAL-Q: hạn mức lượt hỏi mỗi ngày theo gói', { skip }, () 
     assert.ok(safe.ok, safe.err);
     assert.equal(J(safe, 2).state, 'QUOTA');
   });
-  it('PAL-Q-03: giới hạn theo gói hiệu lực: FREE 5, TRIAL 20, PREMIUM 100; không có dòng gói = FREE; TRIAL hết hạn = FREE; đổi tham số thì đổi giới hạn', () => {
+  it('PAL-Q-03: giới hạn theo gói hiệu lực: FREE 10, TRIAL 20, SUBSCRIBED 30 (D-81); không có Owner License = FREE; TRIAL hết hạn = FREE; đổi tham số thì đổi giới hạn', () => {
     const lim = (setup) => { const r = J(run(QL, quota(), { setup })); return [r.tier, r.limit]; };
-    assert.deepEqual(lim(TIER('FREE')), ['FREE', 5]);
+    assert.deepEqual(lim(TIER('FREE')), ['FREE', 10]);
     assert.deepEqual(lim(TIER('TRIAL')), ['TRIAL', 20]);
-    assert.deepEqual(lim(TIER('PREMIUM')), ['PREMIUM', 100]);
-    assert.deepEqual(lim(TIER('NONE')), ['FREE', 5], 'hộ chưa có dòng gói là FREE');
-    assert.deepEqual(lim(TIER('TRIAL', { ends: `now() - interval '1 hour'` })), ['FREE', 5], 'TRIAL hết hạn tính FREE');
+    assert.deepEqual(lim(TIER('SUBSCRIBED')), ['SUBSCRIBED', 30]);
+    assert.deepEqual(lim(TIER('NONE')), ['FREE', 10], 'hộ chưa có license là FREE');
+    assert.deepEqual(lim(TIER('TRIAL', { ends: `now() - interval '1 hour'` })), ['FREE', 10], 'TRIAL hết hạn tính FREE');
     assert.equal(J(run(QL, quota(), { setup: TIER('TRIAL') + PRM('pal_questions_per_day_trial', 7) })).limit, 7);
     assert.equal(J(run(QL, quota(), { setup: TIER('FREE') + PRM('pal_questions_per_day_free', 3) })).limit, 3);
   });
-  it('PAL-Q-04: gói FREE hết 5 lượt thì QUOTA (hạ gói giữa chừng cũng tính theo gói mới); hạn mức đếm theo hộ; pal_prepare báo gói cho Edge Function', () => {
+  it('PAL-Q-04: gói FREE hết lượt thì QUOTA (hạ gói giữa chừng cũng tính theo gói mới); hạn mức đếm theo hộ; pal_prepare báo gói cho Edge Function', () => {
     const lim = TIER('FREE') + PRM('pal_questions_per_day_free', SEEDED + 1);
     const one = rec({ key: K(1) }, 0);
     const res = run(QL, `select ${one.call}::text; ${quota()}`, { setup: lim + one.setup });
@@ -176,9 +176,9 @@ describe('PAL-Q: hạn mức lượt hỏi mỗi ngày theo gói', { skip }, () 
     assert.equal(J(run(QL, `select app.pal_prepare()::text`, { setup: TIER('FREE') })).tier, 'FREE');
     assert.equal(J(run(QL, `select app.pal_prepare()::text`, { setup: TIER('TRIAL') })).tier, 'TRIAL');
   });
-  it('PAL-Q-05: my_plan trả pal_questions_left thật, trùng pal_quota().remaining ở mọi gói', () => {
-    for (const t of ['FREE', 'TRIAL', 'PREMIUM']) {
-      const res = run(QL, `select app.my_plan()::text; ${quota()}`, { setup: TIER(t) });
+  it('PAL-Q-05: my_space trả pal_questions_left thật, trùng pal_quota().remaining ở mọi gói', () => {
+    for (const t of ['FREE', 'TRIAL', 'SUBSCRIBED']) {
+      const res = run(QL, `select app.my_space()::text; ${quota()}`, { setup: TIER(t) });
       assert.equal(J(res, 0).pal_questions_left, J(res, 1).remaining, t);
       assert.equal(J(res, 0).tier, t);
     }
@@ -248,7 +248,7 @@ describe('PAL-REC: ghi một lượt hỏi-đáp', { skip }, () => {
       from app.pal_messages m where m.idempotency_key = '${K(1)}' or (m.seq = 2 and m.conversation_id = (select conversation_id from app.pal_messages where idempotency_key = '${K(1)}')) order by m.seq`, { setup: r.setup });
     assert.ok(res.ok, res.err);
     const out = J(res);
-    assert.deepEqual([out.ok, out.replay, out.remaining], [true, false, 100 - SEEDED - 1]);
+    assert.deepEqual([out.ok, out.replay, out.remaining], [true, false, 30 - SEEDED - 1]);
     assert.deepEqual(res.rows.slice(1), ['1:user:true:PARENT_DISTRESS:100', '2:assistant:false:PARENT_DISTRESS:-']);
     const asNl = run(QL, `select ${r.call}::text; reset role; select set_config('request.jwt.claims', '{"sub":"${NL.sub}","role":"authenticated"}', true) as _c \\gset
       set local role authenticated; select count(*) from app.pal_messages where idempotency_key = '${K(1)}'`, { setup: r.setup });
@@ -297,7 +297,7 @@ describe('PAL-TOK: theo dõi token, chi phí, trần ngày', { skip }, () => {
     assert.deepEqual(res.rows.slice(2), [`${HH1}:00000000-0000-4000-8000-000000000201:claude-sonnet-5-5:1000:500:0.010500`]);
   });
   it('PAL-TOK-02: chạm trần token/ngày của hộ: state TOKENS, lượt tính phí tiếp theo RATE_LIMITED, có cảnh báo mềm và cứng; hộ khác không ảnh hưởng', () => {
-    const cap = PRM('pal_household_tokens_per_day', 1000) + PRM('pal_spike_floor_tokens_per_hour', 1000000);
+    const cap = PRM('pal_tokens_per_day_subscribed', 1000) + PRM('pal_spike_floor_tokens_per_hour', 1000000);
     const a = rec({ key: K(1), tin: 600, tout: 500 }, 0);
     const b = rec({ key: K(2), tin: 10, tout: 10 }, 1);
     const res = run(QL, `select ${a.call}::text; ${quota()} reset role; select kind || ':' || scope || ':' || action from private.ops_alerts order by kind; set local role authenticated; select ${b.call}`,
@@ -310,7 +310,7 @@ describe('PAL-TOK: theo dõi token, chi phí, trần ngày', { skip }, () => {
     assert.equal(stateOf(run(HK, quota(), { setup: cap })), 'OK');
   });
   it('PAL-TOK-03: mốc 80% trần ngày chỉ ghi cảnh báo mềm (một lần trong ngày), chưa khóa, state vẫn OK', () => {
-    const cap = PRM('pal_household_tokens_per_day', 1000) + PRM('pal_spike_floor_tokens_per_hour', 1000000);
+    const cap = PRM('pal_tokens_per_day_subscribed', 1000) + PRM('pal_spike_floor_tokens_per_hour', 1000000);
     const a = rec({ key: K(1), tin: 500, tout: 350 }, 0), b = rec({ key: K(2), tin: 1, tout: 1 }, 1);
     const res = run(QL, `select ${a.call}::text; select ${b.call}::text; reset role; select kind || ':' || action from private.ops_alerts; select count(*) from private.pal_locks;`, { setup: cap + a.setup + b.setup });
     assert.ok(res.ok, res.err);
@@ -328,27 +328,22 @@ describe('PAL-TOK: theo dõi token, chi phí, trần ngày', { skip }, () => {
   });
 });
 
-describe('PAL-SPIKE: đột biến, tự khóa, ngưỡng sàn', { skip }, () => {
+describe('PAL-SPIKE: đột biến (chỉ cảnh báo, D-81), ngưỡng sàn', { skip }, () => {
   const hist = (tokens) => `insert into private.ai_usage(household_id, member_id, model, input_tokens, output_tokens, at)
     select '${HH1}', '00000000-0000-4000-8000-000000000201', 'm', ${tokens} / 168, 0, now() - interval '2 hours' - (g * interval '1 hour') from generate_series(0, 167) g;`;
-  const noDay = PRM('pal_household_tokens_per_day', 100000000) + PRM('pal_system_tokens_per_day', 100000000) + PRM('pal_system_tokens_per_hour', 100000000);
-  it('PAL-SPIKE-01: token 1 giờ > N lần trung bình 7 ngày và trên sàn -> ghi cảnh báo + TỰ KHÓA hộ; lượt tính phí sau đó PAL_LOCKED; lượt an toàn vẫn ghi; hộ khác không bị khóa', () => {
+  const noDay = PRM('pal_tokens_per_day_subscribed', 100000000) + PRM('pal_system_tokens_per_day', 100000000) + PRM('pal_system_tokens_per_hour', 100000000);
+  it('PAL-SPIKE-01 (D-81): token 1 giờ > N lần trung bình 7 ngày và trên sàn -> CHỈ ghi cảnh báo (một lần mỗi ngày), KHÔNG khóa hộ; lượt tiếp theo vẫn ghi được', () => {
     const set = noDay + PRM('pal_spike_floor_tokens_per_hour', 100) + PRM('pal_spike_factor', 5) + hist(1680);   // trung bình 10/giờ
     const a = rec({ key: K(1), tin: 500, tout: 100 }, 0), b = rec({ key: K(2) }, 1);
     const s = rec({ key: K(3), counted: false, flags: ['EMERGENCY_SELF_HARM'], tin: null, tout: null, model: null }, 2);
-    const res = run(QL, `select ${a.call}::text; ${quota()} select ${s.call}::text;
-      reset role; select kind || ':' || scope || ':' || action || ':' || (metrics ->> 'tokens_1h') || ':' || (metrics ->> 'factor') from private.ops_alerts; set local role authenticated; select ${b.call}`,
+    const ok = run(QL, `select ${a.call}::text; ${quota()} select ${s.call}::text; select ${b.call}::text; reset role; select kind || ':' || scope || ':' || action || ':' || (metrics ->> 'tokens_1h') || ':' || (metrics ->> 'factor') from private.ops_alerts; select count(*) from private.pal_locks;`,
       { setup: set + a.setup + b.setup + s.setup });
-    rejected(res, 'FORBIDDEN', 'PT403', 'PAL_LOCKED');
-    const ok = run(QL, `select ${a.call}::text; ${quota()} select ${s.call}::text; reset role; select kind || ':' || scope || ':' || action || ':' || (metrics ->> 'tokens_1h') || ':' || (metrics ->> 'factor') from private.ops_alerts;`,
-      { setup: set + a.setup + s.setup });
     assert.ok(ok.ok, ok.err);
-    assert.equal(J(ok, 0).state, 'LOCKED');
-    assert.equal(stateOf(ok, 1), 'LOCKED');
-    assert.equal(J(ok, 2).ok, true, 'lượt an toàn vẫn ghi được khi bị khóa');
-    assert.deepEqual(ok.rows.slice(3), ['SPIKE_HOUSEHOLD:HOUSEHOLD:LOCK_HOUSEHOLD:600:5']);
-    assert.equal(stateOf(run(HK, quota(), { setup: set + a.setup })), 'OK');
-    assert.equal(stateOf(run(NL, quota(), { setup: set })), 'OK', 'trước khi có đột biến thì chưa khóa');
+    assert.equal(J(ok, 0).state, 'OK');
+    assert.equal(stateOf(ok, 1), 'OK', 'đột biến không khóa hộ');
+    assert.equal(J(ok, 2).ok, true);
+    assert.equal(J(ok, 3).ok, true, 'lượt tính phí sau đột biến vẫn ghi được');
+    assert.deepEqual(ok.rows.slice(4), ['SPIKE_HOUSEHOLD:HOUSEHOLD:NONE:600:5', '0'], 'một cảnh báo, không có khóa');
   });
   it('PAL-SPIKE-02: ngưỡng sàn - dưới sàn thì không coi là đột biến dù gấp N lần trung bình (hộ mới không bị khóa oan)', () => {
     const set = noDay + PRM('pal_spike_floor_tokens_per_hour', 20000) + PRM('pal_spike_factor', 5);
@@ -357,21 +352,24 @@ describe('PAL-SPIKE: đột biến, tự khóa, ngưỡng sàn', { skip }, () =>
     assert.ok(res.ok, res.err);
     assert.deepEqual([J(res, 0).state, stateOf(res, 1), res.rows[2]], ['OK', 'OK', '0']);
   });
-  it('PAL-SPIKE-03: trên sàn nhưng chưa quá N lần trung bình thì không khóa; quá N lần thì khóa', () => {
+  it('PAL-SPIKE-03: trên sàn nhưng chưa quá N lần trung bình thì không cảnh báo; quá N lần thì cảnh báo, không khóa', () => {
     const set = noDay + PRM('pal_spike_floor_tokens_per_hour', 100) + PRM('pal_spike_factor', 5) + hist(168000);   // trung bình 1000/giờ -> ngưỡng 5000
+    const alerts = `reset role; select count(*) from private.ops_alerts where kind = 'SPIKE_HOUSEHOLD'`;
     const small = rec({ key: K(1), tin: 3000, tout: 1000 }, 0);
-    assert.equal(J(run(QL, `select ${small.call}::text`, { setup: set + small.setup })).state, 'OK');
+    const rs = run(QL, `select ${small.call}::text; ${alerts}`, { setup: set + small.setup });
+    assert.deepEqual([J(rs, 0).state, rs.rows[1]], ['OK', '0']);
     const big = rec({ key: K(1), tin: 5000, tout: 1500 }, 0);
-    assert.equal(J(run(QL, `select ${big.call}::text`, { setup: set + big.setup })).state, 'LOCKED');
+    const rb = run(QL, `select ${big.call}::text; ${alerts}`, { setup: set + big.setup });
+    assert.deepEqual([J(rb, 0).state, rb.rows[1]], ['OK', '1']);
   });
   it('PAL-SPIKE-04: token toàn hệ thống trong 1 giờ vượt ngưỡng -> cảnh báo + TẮT TOÀN BỘ (pal_enabled = 0), mọi hộ thấy OFF', () => {
-    const set = PRM('pal_household_tokens_per_day', 100000000) + PRM('pal_system_tokens_per_day', 100000000) + PRM('pal_spike_floor_tokens_per_hour', 100000000) + PRM('pal_system_tokens_per_hour', 500);
+    const set = PRM('pal_tokens_per_day_subscribed', 100000000) + PRM('pal_system_tokens_per_day', 100000000) + PRM('pal_spike_floor_tokens_per_hour', 100000000) + PRM('pal_system_tokens_per_hour', 500);
     const a = rec({ key: K(1), tin: 400, tout: 200 }, 0);
-    const res = run(QL, `select ${a.call}::text; ${quota()} reset role; select kind || ':' || scope || ':' || action from private.ops_alerts; select value_int from private.params where key = 'pal_enabled'; set local role authenticated;`, { setup: set + a.setup });
+    const res = run(QL, `select ${a.call}::text; ${quota()} reset role; select kind || ':' || scope || ':' || action from private.ops_alerts; select value_int from private.settings where key = 'pal_enabled'; set local role authenticated;`, { setup: set + a.setup });
     assert.ok(res.ok, res.err);
     assert.equal(J(res, 0).state, 'OFF');
     assert.deepEqual(res.rows.slice(2), ['SPIKE_SYSTEM:SYSTEM:DISABLE_ALL', '0']);
-    assert.equal(stateOf(run(HK, quota(), { setup: set + `update private.params set value_int = 0 where key = 'pal_enabled';` })), 'OFF');
+    assert.equal(stateOf(run(HK, quota(), { setup: set + `update private.settings set value_int = 0 where key = 'pal_enabled';` })), 'OFF');
   });
 });
 
@@ -406,14 +404,14 @@ describe('PAL-OWN: hàm cho chủ sản phẩm (chỉ service_role)', { skip }, 
     assert.equal(stateOf(run(QL, quota(), { setup: lock })), 'LOCKED');
     const un = run(SVC, `select app.pal_unlock('${HH1}')::text; select app.pal_unlock('${HH1}')::text; select count(*) from private.pal_locks; select kind from private.ops_alerts`, { setup: lock });
     assert.deepEqual([J(un, 0).unlocked, J(un, 1).unlocked, un.rows[2], un.rows[3]], [true, false, '0', 'UNLOCKED']);
-    const off = run(SVC, `select app.pal_set_enabled(false)::text; select value_int from private.params where key = 'pal_enabled'; select app.pal_set_enabled(true)::text; select value_int from private.params where key = 'pal_enabled'`);
+    const off = run(SVC, `select app.pal_set_enabled(false)::text; select value_int from private.settings where key = 'pal_enabled'; select app.pal_set_enabled(true)::text; select value_int from private.settings where key = 'pal_enabled'`);
     assert.deepEqual([J(off, 0).enabled, off.rows[1], J(off, 2).enabled, off.rows[3]], [false, '0', true, '1']);
     rejected(run(SVC, `select app.pal_set_enabled(null)`), 'VALIDATION', 'PT422');
     const secret = 'NOI-DUNG-RIENG-TU-KHONG-DUOC-LO';
     const a = rec({ key: K(1), user: secret, tin: 900, tout: 900 }, 0);
     const alerts = run(QL, `select ${a.call}::text; reset role; select set_config('request.jwt.claims', '{"role":"service_role"}', true) as _c \\gset
  set local role service_role; select app.ai_alerts_list()::text`,
-      { setup: PRM('pal_household_tokens_per_day', 1000) + PRM('pal_spike_floor_tokens_per_hour', 1) + a.setup });
+      { setup: PRM('pal_tokens_per_day_subscribed', 1000) + PRM('pal_spike_floor_tokens_per_hour', 1) + a.setup });
     assert.ok(alerts.ok, alerts.err);
     const list = JSON.parse(alerts.rows.at(-1));
     assert.ok(list.length >= 2);

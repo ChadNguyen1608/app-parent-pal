@@ -88,7 +88,7 @@ describe('ALR-SEND: máy con gửi câu có sẵn (D-67)', { skip }, () => {
     const six = `do $s$ begin for i in 1..6 loop perform app.child_alert_send('DON_SOM'); end loop; end $s$;`;
     RATE(run(DEV_NA, `${six} ${send('DON_SOM')}`, { setup: ON }));
     assert.ok(run(DEV_NA, `${six} ${adm(`update app.child_alerts set created_at = now() - interval '2 hours'`)} ${send('DON_SOM')}`, { setup: ON }).ok);
-    const p = admin(`select value_int || ':' || status from private.params where key = 'child_alert_max_per_hour'`);
+    const p = admin(`select value_int || ':' || status from private.settings where key = 'child_alert_max_per_hour'`);
     assert.equal(p.rows[0], '6:CHUA_CHOT');
   });
   it('ALR-SEND-08: gửi lặp cùng khóa trả bản cũ (replay), không ghi thêm, không tính vào giới hạn; khóa của câu khác -> VALIDATION', () => {
@@ -178,7 +178,7 @@ describe('ALR-SEEN: người lớn đánh dấu đã xem (D-67)', { skip }, () =
 
 describe('ALR-JOB: xóa thật sau 7 ngày (D-67)', { skip }, () => {
   it('ALR-JOB-01: tham số child_alert_retention_days = 7 DA_CHOT', () => {
-    assert.equal(admin(`select value_int || ':' || status from private.params where key = 'child_alert_retention_days'`).rows[0], '7:DA_CHOT');
+    assert.equal(admin(`select value_int || ':' || status from private.settings where key = 'child_alert_retention_days'`).rows[0], '7:DA_CHOT');
   });
   it('ALR-JOB-02: job_daily xóa THẬT thông báo quá 7 ngày, giữ cái mới; báo số đã xóa; chạy lại không đổi', () => {
     const seed = `${ON} insert into app.child_alerts (child_id, binding_id, kind, created_at) values

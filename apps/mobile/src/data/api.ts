@@ -31,12 +31,14 @@ import type {
   PalQuota,
   PalReply,
   PalState,
-  PlanChildUsage,
-  PlanInfo,
+  LicenseInfo,
   PlanTier,
   Purpose,
   PurposeStatus,
   SessionInfo,
+  SpaceCapacity,
+  SpaceChild,
+  SpaceInfo,
 } from './types.ts';
 
 /** Cột mà client đọc từ mỗi bảng schema app. test/contract.test.ts kiểm từng cột có trong migration. */
@@ -346,46 +348,80 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       return { childId };
     },
 
-    async myPlan(): Promise<PlanInfo> {
-      const o = await rpcOk('my_plan', undefined);
-      // Phản hồi lạ thì từ chối chứ không đoán gói (không bao giờ mặc định thành PREMIUM).
-      const tier = o.tier === 'FREE' || o.tier === 'TRIAL' || o.tier === 'PREMIUM' ? (o.tier as PlanTier) : null;
-      const deviceKeys = asInt(o.device_keys);
-      const deviceKeysUsed = asInt(o.device_keys_used);
-      if (!tier || !Array.isArray(o.children) || deviceKeys === null || deviceKeysUsed === null) throw toApiError(new Error(t('loi.hop_dong.my_plan_phan_hoi_sai_hop_dong')));
-      const children: PlanChildUsage[] = o.children.map((raw) => {
+    async mySpace(): Promise<SpaceInfo> {
+      const o = await rpcOk('my_space', undefined);
+      // Phản hồi lạ thì từ chối chứ không đoán gói (không bao giờ mặc định thành SUBSCRIBED).
+      const bad = () => toApiError(new Error(t('loi.hop_dong.my_space_phan_hoi_sai_hop_dong')));
+      const tier = o.tier === 'FREE' || o.tier === 'TRIAL' || o.tier === 'SUBSCRIBED' ? (o.tier as PlanTier) : null;
+      const cap = asObj(o.capacity);
+      const capacity: SpaceCapacity = { childMax: asInt(cap.child_max) ?? -1, guardianMax: asInt(cap.guardian_max) ?? -1, childUsed: asInt(cap.child_used) ?? -1, guardianUsed: asInt(cap.guardian_used) ?? -1 };
+      const deviceMaxChild = asInt(o.device_max_child);
+      const cooldownDays = asInt(o.cooldown_days);
+      if (!tier || !Array.isArray(o.children) || !Array.isArray(o.licenses) || Object.values(capacity).some((n) => n < 0) || deviceMaxChild === null || cooldownDays === null) throw bad();
+      const licenses: LicenseInfo[] = o.licenses.map((raw) => {
+        const k = asObj(raw);
+        const id = asStr(k.id);
+        const expiresAt = asStr(k.expires_at);
+        const kind = k.kind === 'OWNER' || k.kind === 'CHILD' ? k.kind : null;
+        const source = k.source === 'TRIAL' || k.source === 'PAID' || k.source === 'MANUAL' ? k.source : null;
+        if (!id || !expiresAt || !kind || !source) throw bad();
+        return { id, kind, source, childId: asStr(k.child_id), startsAt: asStr(k.starts_at), expiresAt, cooldownUntil: asStr(k.cooldown_until) };
+      });
+      const children: SpaceChild[] = o.children.map((raw) => {
         const k = asObj(raw);
         const childId = asStr(k.child_id);
-        const plansUsed = asInt(k.plans_used);
-        const editsUsed = asInt(k.edits_used);
-        if (!childId || plansUsed === null || editsUsed === null) throw toApiError(new Error(t('loi.hop_dong.my_plan_phan_hoi_sai_hop_dong_2')));
-        return { childId, plansUsed, editsUsed, editsLeft: asInt(k.edits_left) };
+        if (!childId || (k.tier !== 'FREE' && k.tier !== 'SUBSCRIBED')) throw bad();
+        const src = k.license_source === 'TRIAL' || k.license_source === 'PAID' || k.license_source === 'MANUAL' ? k.license_source : null;
+        return { childId, tier: k.tier, licenseId: asStr(k.license_id), licenseSource: src, licenseActive: k.license_active === true, licenseExpiresAt: asStr(k.license_expires_at), cooldownUntil: asStr(k.cooldown_until) };
       });
       return {
         tier,
         expired: o.expired === true,
-        plansMax: asInt(o.plans_max),
-        editsMax: asInt(o.edits_max),
+        ownerExpiresAt: asStr(o.owner_expires_at),
+        capacity,
+        deviceMaxChild,
+        cooldownDays,
+        licenses,
         children,
         palQuestionsLeft: asInt(o.pal_questions_left),
-        trialEndsAt: asStr(o.trial_ends_at),
+        // Thiếu trial_available: coi là KHÔNG dùng thử được (không mở nút khi chưa chắc).
         trialAvailable: o.trial_available === true,
+        trialOpensOn: typeof o.trial_opens_on === 'string' && /^\d{4}-\d\d-\d\d$/.test(o.trial_opens_on) ? o.trial_opens_on : null,
         trialDays: asInt(o.trial_days) ?? 0,
-        deviceKeys,
-        deviceKeysUsed,
       };
     },
 
-    async trialStart() {
+    async trialStart(childId) {
       // Chỉ gửi băm của Android ID + muối; máy chủ không nhận Android ID thô.
-      const o = await rpcOk('trial_start', { p_device_hash: deviceHash(await getDeviceId()) });
-      return { trialEndsAt: asStr(o.trial_ends_at) };
+      const o = await rpcOk('trial_start', { p_device_hash: deviceHash(await getDeviceId()), ...(childId ? { p_child: childId } : {}) });
+      return { trialEndsAt: asStr(o.trial_ends_at), childId: asStr(o.child_id) };
+    },
+
+    async licenseAssign(licenseId, childId) {
+      const o = await rpcOk('license_assign', { p_license: licenseId, p_child: childId });
+      const action = o.action === 'ASSIGN' || o.action === 'TRANSFER' ? o.action : null;
+      return { action, replay: o.replay === true, cooldownUntil: asStr(o.cooldown_until) };
+    },
+
+    async licenseRelease(licenseId) {
+      const o = await rpcOk('license_release', { p_license: licenseId });
+      return { replay: o.replay === true };
     },
 
     async myFamilyState(): Promise<MyFamilyState> {
       const o = await rpcOk('my_family_state', undefined);
-      // Thiếu plan_active thì coi là KHÔNG hoạt động (an toàn: không mở tính năng khi chưa chắc).
-      return { frozen: o.frozen === true, planActive: o.plan_active === true };
+      // Thiếu trường nào thì coi là KHÔNG có quyền đó (an toàn: không mở tính năng khi chưa chắc). Xem lịch, hỏi thăm, "Báo bố mẹ ngay" không phụ thuộc gói (D-79), nhưng vẫn đọc từ máy chủ.
+      return {
+        frozen: o.frozen === true,
+        childTier: o.child_tier === 'SUBSCRIBED' ? 'SUBSCRIBED' : 'FREE',
+        canViewSchedule: o.can_view_schedule === true,
+        canCheckin: o.can_checkin === true,
+        canAlert: o.can_alert === true,
+        canMarkDone: o.can_mark_done === true,
+        canReport: o.can_report === true,
+        canReminders: o.can_reminders === true,
+        canAi: o.can_ai === true,
+      };
     },
 
     async pairConfirm(childId, code, pin) {
