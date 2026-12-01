@@ -151,6 +151,15 @@ const BANG = {
   "ca02qr.nut.quet_lai": { vi: "Quét lại", man: "CA-02", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-80 (ghép máy bằng QR), chờ chủ sản phẩm duyệt." },
   "ca01.nut.quet_qr": { vi: "Quét mã QR của bố mẹ", man: "CA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-80 (ghép máy bằng QR), chờ chủ sản phẩm duyệt." },
   "ca01.doan.hoac_quet_qr": { vi: "Hoặc con lấy một mã 6 số rồi đưa bố mẹ nhập.", man: "CA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-80 (ghép máy bằng QR), chờ chủ sản phẩm duyệt." },
+  "ca_layout.tieu_de.chua_ket_noi": { vi: "Chưa kết nối được", man: "CA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "ca_layout.doan.chua_ket_noi": { vi: "Máy chưa kết nối được tới ParentPal. Hãy kiểm tra mạng rồi thử lại. Máy vẫn đang được ghép, không cần ghép lại.", man: "CA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "ca_layout.nut.thu_lai": { vi: "Thử lại", man: "CA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "maycon.cau.may_khong_ro": { vi: "Máy chưa báo tên mẫu", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "maycon.cau.he_dieu_hanh": { vi: "{os} {version}", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "maycon.cau.phien_ban_app": { vi: "Phiên bản app {version}", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "maycon.cau.dung_gan_nhat": { vi: "Dùng gần nhất: {when}", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "maycon.cau.chua_dung": { vi: "Chưa mở app từ khi ghép", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
+  "maycon.cau.goi_free_1_may": { vi: "Gói miễn phí: con dùng được 1 máy. Có license của con thì dùng được 2 máy.", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm D-83 (Child App Auth V1.0), chờ chủ sản phẩm duyệt." },
   "pa13.tieu_de_man": { vi: "Ghép máy của con", man: "PA-13", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
   // PA-14

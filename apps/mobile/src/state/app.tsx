@@ -6,7 +6,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 
 import { getApi } from '../data';
 import { parseAuthLink } from '../data/auth-link';
-import { errorMessage } from '../data/errors';
+import { ApiError, errorMessage } from '../data/errors';
+import { readDeviceInfo } from '../data/device-info';
 import { uuidv4 } from '../data/uuid';
 import type { Api, Binding, ChildAccess, Home, SessionInfo, SpaceInfo, TermsStatus } from '../data/types';
 import { APP_VARIANT } from '../variant';
@@ -19,7 +20,8 @@ import { t } from '@/content/cau-chu';
  */
 export type ParentStage = 'loading' | 'out' | 'needTerms' | 'needHome' | 'frozen' | 'closing' | 'ready';
 /** Máy con: loading → unpaired (CA-01, CA-02) → justPaired (CA-03) → intro (CA-16) → ready. */
-export type ChildStage = 'loading' | 'unpaired' | 'justPaired' | 'intro' | 'ready';
+/** offline: chưa hỏi được máy chủ (mất mạng, máy chủ lỗi); máy vẫn giữ phiên và liên kết, không coi là chưa ghép (AUTH-08, D-83). */
+export type ChildStage = 'loading' | 'offline' | 'unpaired' | 'justPaired' | 'intro' | 'ready';
 
 type Ctx = {
   api: Api;
@@ -50,6 +52,8 @@ type Ctx = {
   onPaired: (b: Binding) => void;
   /** Đọc lại liên kết từ máy chủ (sau CONFLICT_REV). Trả false nếu liên kết không còn (đã về màn chưa ghép). */
   refreshBinding: () => Promise<boolean>;
+  /** Máy con: hỏi lại máy chủ sau khi mất mạng (màn offline). */
+  retryChild: () => void;
   acknowledgeJustPaired: () => void;
   acknowledgeIntro: () => Promise<void>;
   /** CA-17: máy từng ghép nhưng nay không còn liên kết (tự hủy hoặc bố mẹ rút/xóa). */
@@ -89,6 +93,22 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
   const [childId, setChildId] = useState<string | null>(null);
   const [bindingEpoch, setBindingEpoch] = useState<number | null>(null);
   const [childStage, setChildStage] = useState<ChildStage>('loading');
+  const [bindingCheck, setBindingCheck] = useState(0); // tăng để hỏi lại máy chủ máy này còn được ghép không
+  const recheckBinding = useCallback(() => setBindingCheck((n) => n + 1), []);
+  const lastDeviceReport = useRef(0);
+  // Máy con thôi được ghép (tự hủy bằng PIN, hoặc bố mẹ gỡ): bỏ phiên ẩn danh, quên dữ liệu cục bộ, về màn mất kết nối (RMV-14, D-83).
+  // Ghép lại sẽ dùng tài khoản ẩn danh mới.
+  const forgetDevice = useCallback(async () => {
+    await AsyncStorage.removeItem(INTRO_KEY).catch(() => undefined);
+    await AsyncStorage.setItem(WAS_PAIRED_KEY, '1').catch(() => undefined);
+    setDisconnected(true);
+    await api?.auth.signOut().catch(() => undefined);
+    setSession(null);
+    setChildId(null);
+    setBindingEpoch(null);
+    setChildAccess(null);
+    setChildStage('unpaired');
+  }, [api]); // eslint-disable-line react-hooks/exhaustive-deps
   const [childAccess, setChildAccess] = useState<ChildAccess | null>(null);
   const [disconnected, setDisconnected] = useState(false);
   const [frozenFamily, setFrozenFamily] = useState(false);
@@ -248,7 +268,9 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
         if (!b) {
           setChildId(null);
           setBindingEpoch(null);
-          setChildStage('unpaired');
+          // Máy từng ghép mà máy chủ không còn liên kết: đã bị gỡ (RMV-05). Bỏ phiên và dữ liệu cục bộ, về màn mất kết nối (RMV-14, D-83).
+          if ((await AsyncStorage.getItem(WAS_PAIRED_KEY).catch(() => null)) === '1') await forgetDevice();
+          else setChildStage('unpaired');
           return;
         }
         setChildId(b.childId);
@@ -256,14 +278,34 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
         await AsyncStorage.setItem(WAS_PAIRED_KEY, '1').catch(() => undefined);
         const seen = (await AsyncStorage.getItem(INTRO_KEY)) === '1';
         if (alive) setChildStage((cur) => (cur === 'justPaired' ? cur : seen ? 'ready' : 'intro'));
-      } catch {
-        if (alive) setChildStage('unpaired');
+      } catch (e) {
+        // AUTH-08 (D-83): lỗi mạng hay máy chủ tạm thời không có nghĩa là máy chưa ghép. Giữ phiên, không tạo tài khoản mới, cho thử lại.
+        if (alive) setChildStage(e instanceof ApiError && (e.code === 'UNAUTHENTICATED' || e.code === 'FORBIDDEN') ? 'unpaired' : 'offline');
       }
     })();
     return () => {
       alive = false;
     };
-  }, [api, isParent, booted, childSession?.userId]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [api, isParent, booted, childSession?.userId, bindingCheck]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Máy con đã vào app: báo thông tin máy và lần dùng (D-83, mục 6), lúc vào và khi trở lại nền trước, tối đa mỗi giờ một lần.
+  // Máy chủ trả "không còn ghép" thì hỏi lại liên kết (máy bị gỡ trong lúc đang mở app).
+  useEffect(() => {
+    if (isParent || childStage !== 'ready' || bindingEpoch === null) return;
+    const report = () => {
+      if (Date.now() - lastDeviceReport.current < 3_600_000) return;
+      lastDeviceReport.current = Date.now();
+      api.deviceReport(readDeviceInfo(), bindingEpoch).catch((e) => {
+        if (e instanceof ApiError && (e.code === 'NOT_FOUND' || e.code === 'CONFLICT_REV')) recheckBinding();
+        else lastDeviceReport.current = 0; // lỗi mạng: lần sau thử lại
+      });
+    };
+    report();
+    const sub = AppState.addEventListener('change', (st) => {
+      if (st === 'active') report();
+    });
+    return () => sub.remove();
+  }, [api, isParent, childStage, bindingEpoch, recheckBinding]);
 
   // Máy con đã vào app: hỏi máy chủ gia đình có đóng băng không và gói còn hoạt động không (D-72, D-74), lúc vào và mỗi lần app trở lại nền trước.
   useEffect(() => {
@@ -279,7 +321,10 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
           setChildAccess(access);
           if (!st.frozen) setPauseSeen(false);
         })
-        .catch(() => undefined); // không đọc được thì giữ trạng thái cũ, không chặn
+        .catch((e) => {
+          // không đọc được thì giữ trạng thái cũ, không chặn; máy chủ báo máy không còn ghép thì hỏi lại liên kết (RMV-05)
+          if (e instanceof ApiError && e.code === 'NOT_FOUND') recheckBinding();
+        });
     void check();
     const sub = AppState.addEventListener('change', (st) => {
       if (st === 'active') void check();
@@ -288,7 +333,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
       alive = false;
       sub.remove();
     };
-  }, [api, isParent, childStage]);
+  }, [api, isParent, childStage, recheckBinding]);
 
   const baseStage: ParentStage = !booted
     ? 'loading'
@@ -374,18 +419,13 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
       },
       paused: frozenFamily && !pauseSeen,
       dismissPause: () => setPauseSeen(true),
-      onUnlinked: async () => {
-        await AsyncStorage.removeItem(INTRO_KEY).catch(() => undefined);
-        await AsyncStorage.setItem(WAS_PAIRED_KEY, '1').catch(() => undefined);
-        setDisconnected(true);
-        await api.auth.signOut().catch(() => undefined);
-        setSession(null);
-        setChildId(null);
-        setBindingEpoch(null);
-        setChildStage('unpaired');
+      onUnlinked: forgetDevice,
+      retryChild: () => {
+        setChildStage('loading');
+        recheckBinding();
       },
     }),
-    [api, session, parentStage, home, refreshHome, terms, refreshTerms, plan, refreshPlan, linkError, childStage, childId, childAccess, bindingEpoch, disconnected, frozenFamily, pauseSeen],
+    [api, session, parentStage, home, refreshHome, terms, refreshTerms, plan, refreshPlan, linkError, childStage, childId, childAccess, bindingEpoch, disconnected, frozenFamily, pauseSeen, forgetDevice, recheckBinding],
   );
 
   return <AppCtx.Provider value={value}>{children}</AppCtx.Provider>;

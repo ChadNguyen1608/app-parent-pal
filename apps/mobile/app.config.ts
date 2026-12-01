@@ -44,6 +44,7 @@ export function resolveVariant(raw: string | undefined): Variant {
 export default ({ config }: ConfigContext): ExpoConfig => {
   const variant = resolveVariant(process.env.APP_VARIANT);
   const v = VARIANTS[variant];
+  const isChild = variant === 'child';
   const isProduction = process.env.EAS_BUILD_PROFILE === 'production';
 
   return {
@@ -64,8 +65,8 @@ export default ({ config }: ConfigContext): ExpoConfig => {
         monochromeImage: './assets/images/android-icon-monochrome.png',
       },
       predictiveBackGestureEnabled: false,
-      // Quyền tối thiểu (D-45): thông báo và báo thức chính xác cho nhắc giờ.
-      // Không location, camera, microphone.
+      // Quyền tối thiểu (D-45): thông báo và báo thức chính xác cho nhắc giờ. Không location, microphone.
+      // Camera chỉ ở app con, để quét QR ghép máy (D-80).
       permissions: [
         'android.permission.POST_NOTIFICATIONS',
         'android.permission.SCHEDULE_EXACT_ALARM',
@@ -78,9 +79,11 @@ export default ({ config }: ConfigContext): ExpoConfig => {
         'android.permission.ACCESS_COARSE_LOCATION',
         'android.permission.ACCESS_FINE_LOCATION',
         'android.permission.ACCESS_BACKGROUND_LOCATION',
-        'android.permission.CAMERA',
+        ...(isChild ? [] : ['android.permission.CAMERA']),
         'android.permission.RECORD_AUDIO',
       ],
+      // App con: không cho Android Auto Backup mang phiên đăng nhập sang máy khác (SES-09, INS-04, D-83).
+      ...(isChild ? { allowBackup: false } : {}),
     },
     plugins: [
       'expo-router',
@@ -89,8 +92,11 @@ export default ({ config }: ConfigContext): ExpoConfig => {
       ['expo-notifications', { defaultChannel: 'default' }],
       ['expo-build-properties', { android: { usesCleartextTraffic: !isProduction } }],
       'expo-asset',
-      // D-80: máy con quét QR ghép máy. Không xin micro (không quay video).
-      ['expo-camera', { cameraPermission: 'Cho phép ParentPal dùng camera để quét mã QR ghép máy.', microphonePermission: false, recordAudioAndroid: false }],
+      // D-80: máy con quét QR ghép máy. Không xin micro (không quay video). App bố mẹ không cần camera.
+      ...(isChild
+        ? [['expo-camera', { cameraPermission: 'Cho phép ParentPal dùng camera để quét mã QR ghép máy.', microphonePermission: false, recordAudioAndroid: false }] as [string, Record<string, unknown>]]
+        : []),
+      'expo-secure-store',
     ],
     extra: {
       appVariant: variant,

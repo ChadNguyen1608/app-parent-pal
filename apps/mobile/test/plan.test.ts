@@ -51,8 +51,8 @@ test('cooldown: coolingDown và cooldownLine theo giờ truyền vào', () => {
 
 test('childLicenseLine, licenseLabel, poolLicenses', () => {
   assert.equal(childLicenseLine(undefined), 'Chưa có license (quyền miễn phí).');
-  assert.equal(childLicenseLine({ childId: 'c', tier: 'FREE', licenseId: null, licenseSource: null, licenseActive: false, licenseExpiresAt: null, cooldownUntil: null }), 'Chưa có license (quyền miễn phí).');
-  assert.equal(childLicenseLine({ childId: 'c', tier: 'SUBSCRIBED', licenseId: 'l1', licenseSource: 'TRIAL', licenseActive: true, licenseExpiresAt: '2026-12-10T00:00:00Z', cooldownUntil: null }), 'Có license dùng thử, hết hạn 10/12/2026.');
+  assert.equal(childLicenseLine({ childId: 'c', tier: 'FREE', licenseId: null, licenseSource: null, licenseActive: false, licenseExpiresAt: null, cooldownUntil: null, deviceMax: 1 }), 'Chưa có license (quyền miễn phí).');
+  assert.equal(childLicenseLine({ childId: 'c', tier: 'SUBSCRIBED', licenseId: 'l1', licenseSource: 'TRIAL', licenseActive: true, licenseExpiresAt: '2026-12-10T00:00:00Z', cooldownUntil: null, deviceMax: 2 }), 'Có license dùng thử, hết hạn 10/12/2026.');
   assert.match(licenseLabel(base.licenses[0]), /^License của Owner \(cấp tay\)/);
   assert.match(licenseLabel(base.licenses[2]), /^License cho con \(dùng thử\), hết hạn 10\/12\/2026$/);
   assert.deepEqual(poolLicenses(base).map((l) => l.id), ['l2']);

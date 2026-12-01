@@ -142,6 +142,8 @@ export type SpaceChild = {
   licenseActive: boolean;
   licenseExpiresAt: string | null;
   cooldownUntil: string | null;
+  /** D-83 (DEC-10): số máy tối đa của con này: Free 1, có Child License 2. */
+  deviceMax: number;
 };
 
 /** Kết quả app.my_space() (D-77, thay my_plan). Chỉ người lớn trong hộ; người lớn chỉ thấy con mình có quyền xem. */
@@ -196,7 +198,19 @@ export type Binding = { childId: string; epoch: number };
 /** D-80: QR ghép máy do Owner tạo. payload là nội dung vẽ thành QR ('ppal:pair:v1:<mã>'), dùng một lần, có hạn. */
 export type PairQr = { payload: string; expiresAt: string | null; ttlMinutes: number; pinSet: boolean };
 /** D-80, DEV-02: một máy đang ghép của con (để Owner chọn máy cần gỡ). */
-export type ChildDevice = { bindingId: string; epoch: number; pairedAt: string | null };
+/** D-83 (mục 6): tên mẫu máy, không phải tên máy do người dùng đặt (hay chứa tên thật của trẻ). */
+export type ChildDevice = {
+  bindingId: string;
+  epoch: number;
+  pairedAt: string | null;
+  deviceModel: string | null;
+  osName: string | null;
+  osVersion: string | null;
+  appVersion: string | null;
+  lastActiveAt: string | null;
+};
+/** Thông tin máy con tự báo (D-83). */
+export type DeviceInfo = { model: string | null; osName: string | null; osVersion: string | null; appVersion: string | null };
 export type ChildDevices = { deviceMax: number; devices: ChildDevice[] };
 
 /**
@@ -297,6 +311,8 @@ export interface Api {
   pairDecline(): Promise<void>;
   /** Liên kết hiệu lực của máy này (đọc device_bindings), để nhớ qua lần mở app sau. */
   getMyBinding(): Promise<Binding | null>;
+  /** D-83: máy con báo thông tin máy và lần dùng (mở app). Máy đã bị gỡ: NOT_FOUND hoặc CONFLICT_REV. */
+  deviceReport(info: DeviceInfo, bindingEpoch?: number): Promise<void>;
   /** CA-16: mã các mục đích đang HIỆU LỰC (bật, được thu, mục cha cũng hiệu lực) mà máy con được xem. */
   getMyConsent(childId: string): Promise<string[]>;
   /** CA-18: gia đình có đang tạm dừng không (my_family_state). */

@@ -427,8 +427,19 @@ test('ghép bằng QR (D-80): Owner tạo QR (lần đầu kèm PIN), máy con q
   assert.equal(b.childId, childId);
   await assert.rejects(api.pairQrRedeem(MOCK_QR_PAYLOAD), (e: unknown) => e instanceof ApiError && e.code === 'VALIDATION' && e.rule === 'BR-FAM-036');
   const list = await api.childDevices(childId);
-  assert.equal(list.deviceMax, 2);
+  assert.equal(list.deviceMax, 1, 'D-83: con chưa có license ghép tối đa 1 máy');
   assert.equal(list.devices.length, 1);
+  await assert.rejects(api.pairQrCreate(childId), (e: unknown) => e instanceof ApiError && e.code === 'DEVICE_LIMIT');
+  await api.deviceReport({ model: 'Pixel 7', osName: 'Android', osVersion: '14', appVersion: '0.1.0' }, b.epoch);
+  const info = (await api.childDevices(childId)).devices[0];
+  assert.deepEqual([info.deviceModel, info.osName, info.osVersion, info.appVersion], ['Pixel 7', 'Android', '14', '0.1.0']);
+  assert.ok(info.lastActiveAt);
+  await assert.rejects(api.deviceReport({ model: null, osName: null, osVersion: null, appVersion: null }, b.epoch + 5), (e: unknown) => e instanceof ApiError && e.code === 'CONFLICT_REV');
+  const lic = (await api.mySpace()).licenses.find((l) => l.kind === 'CHILD' && !l.childId);
+  if (lic) {
+    await api.licenseAssign(lic.id, childId);
+    assert.equal((await api.childDevices(childId)).deviceMax, 2, 'có license thì 2 máy');
+  }
   await assert.rejects(api.unlinkDevice(childId, '111111', list.devices[0].epoch, list.devices[0].bindingId), (e: unknown) => e instanceof ApiError && e.code === 'FORBIDDEN');
   await api.unlinkDevice(childId, '246801', list.devices[0].epoch, list.devices[0].bindingId);
   assert.equal((await api.childDevices(childId)).devices.length, 0);

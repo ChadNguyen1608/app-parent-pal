@@ -1,7 +1,7 @@
 import { Redirect, Stack } from 'expo-router';
 
 import { useApp } from '@/state/app';
-import { Center, P } from '@/ui/kit';
+import { Btn, Center, H1, P } from '@/ui/kit';
 import { APP_VARIANT } from '@/variant';
 import { t } from '@/content/cau-chu';
 
@@ -9,8 +9,18 @@ import { t } from '@/content/cau-chu';
 // Cổng theo giai đoạn ghép. Chưa ghép: chỉ CA-01, CA-02 (không thấy chương trình của phụ huynh).
 // D-75: không có nút "Con cần giúp đỡ"; mọi vấn đề của con đi qua bố mẹ ("Báo bố mẹ ngay").
 export default function ChildLayout() {
-  const { childStage, paused } = useApp();
+  const { childStage, paused, retryChild } = useApp();
   if (APP_VARIANT !== 'child') return <Redirect href="/" />;
+  if (childStage === 'offline') {
+    // AUTH-08 (D-83): mất mạng không phải "chưa ghép"; giữ phiên, cho thử lại.
+    return (
+      <Center>
+        <H1>{t('ca_layout.tieu_de.chua_ket_noi')}</H1>
+        <P>{t('ca_layout.doan.chua_ket_noi')}</P>
+        <Btn label={t('ca_layout.nut.thu_lai')} onPress={retryChild} />
+      </Center>
+    );
+  }
   if (childStage === 'loading') {
     return (
       <Center>
