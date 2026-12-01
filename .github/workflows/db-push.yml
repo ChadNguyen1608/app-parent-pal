@@ -58,4 +58,4 @@ jobs:
         run: supabase db push --db-url "$DB_URL" --dry-run
       - name: Áp thật
         if: inputs.che_do == 'that'
-        run: supabase db push --db-url "$DB_URL"
+        run: supabase db push --db-url "$DB_URL" --yes   # chạy tay ở chế độ "that" đã là xác nhận
