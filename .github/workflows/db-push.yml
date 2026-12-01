@@ -41,6 +41,9 @@ jobs:
         run: |
           supabase --version
           supabase link --project-ref "$PROJECT_REF"
+          ls supabase/.temp || true
+          # pooler-url không chứa mật khẩu; in để kiểm cổng IPv4 (runner GitHub không có IPv6)
+          sed -E 's#://([^:@/]+):[^@]*@#://\1:***@#' supabase/.temp/pooler-url 2>/dev/null || echo "chưa có pooler-url"
       - name: Danh sách migration (cục bộ và đám mây)
         run: supabase migration list --remote
       - name: Áp thử (dry run)
