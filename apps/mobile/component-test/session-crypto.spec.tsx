@@ -1,9 +1,9 @@
-// D-83 (SES-08): phiên đăng nhập lưu dạng mã hóa; bản cũ chưa mã hóa hay khóa sai đều không dùng lại.
-import { test } from 'node:test';
+// D-83 (SES-08). Chạy bằng jest (cần aes-js của app; job check ở gốc không cài thư viện của app).
+//: phiên đăng nhập lưu dạng mã hóa; bản cũ chưa mã hóa hay khóa sai đều không dùng lại.
 import assert from 'node:assert/strict';
 import { randomBytes } from 'node:crypto';
 
-import { decrypt, encrypt } from '../src/data/session-crypto.ts';
+import { decrypt, encrypt } from '../src/data/session-crypto';
 
 const key = randomBytes(32).toString('hex');
 const iv = () => new Uint8Array(randomBytes(16));
