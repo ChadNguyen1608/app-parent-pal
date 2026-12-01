@@ -89,6 +89,8 @@ export default ({ config }: ConfigContext): ExpoConfig => {
       ['expo-notifications', { defaultChannel: 'default' }],
       ['expo-build-properties', { android: { usesCleartextTraffic: !isProduction } }],
       'expo-asset',
+      // D-80: máy con quét QR ghép máy. Không xin micro (không quay video).
+      ['expo-camera', { cameraPermission: 'Cho phép ParentPal dùng camera để quét mã QR ghép máy.', microphonePermission: false, recordAudioAndroid: false }],
     ],
     extra: {
       appVariant: variant,

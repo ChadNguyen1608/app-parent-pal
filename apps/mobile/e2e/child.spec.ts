@@ -154,3 +154,18 @@ test('hộ đang dùng thử (mock mặc định TRIAL): máy con hoạt động
   await expect(page.getByRole('heading', { name: 'Hôm nay' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Tạm dừng' })).toHaveCount(0);
 });
+
+test('ghép bằng QR (D-80): "Quét mã QR của bố mẹ" -> (bản web) dán nội dung mã -> hỏi Đồng ý -> đã kết nối; mã sai báo lời chung', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Quét mã QR của bố mẹ' }).click();
+  await expect(page.getByRole('heading', { name: 'Quét mã QR của bố mẹ' }).last()).toBeVisible();
+  await page.getByRole('textbox', { name: 'Nội dung mã QR' }).fill('ppal:pair:v1:sai');
+  await page.getByRole('button', { name: 'Gửi mã' }).click();
+  await expect(page.getByText('Mã QR không đúng hoặc đã hết hạn. Hãy nhờ bố mẹ tạo mã mới.')).toBeVisible();
+  await page.getByRole('textbox', { name: 'Nội dung mã QR' }).fill('ppal:pair:v1:MockQr_Token-0123456789');
+  await page.getByRole('button', { name: 'Gửi mã' }).click();
+  await expect(page.getByRole('button', { name: 'Đồng ý' })).toBeVisible();
+  await expect(page.getByText(/vừa tạo mã cho máy này/)).toBeVisible();
+  await page.getByRole('button', { name: 'Đồng ý' }).click();
+  await expect(page.getByRole('heading', { name: 'Đã kết nối' })).toBeVisible();
+});

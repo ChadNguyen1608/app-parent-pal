@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { ApiError } from '../src/data/errors.ts';
-import { MOCK_ADULT_NAME, MOCK_DEFAULT_PIN, MOCK_OTP, MOCK_PAIR_CODE, MOCK_TERMS_VERSION, createMockApi } from '../src/data/mock.ts';
+import { MOCK_ADULT_NAME, MOCK_DEFAULT_PIN, MOCK_OTP, MOCK_PAIR_CODE, MOCK_QR_PAYLOAD, MOCK_TERMS_VERSION, createMockApi } from '../src/data/mock.ts';
 
 const fast = { latencyMs: 0, termsAccepted: true };   // D-76: đã đồng ý Điều khoản để familyCreate chạy
 /** Ghép máy không còn phụ thuộc gói (D-77); gói SUBSCRIBED dùng cho các test cần nhiều con và license. */
@@ -407,4 +407,29 @@ test('ghép máy (D-77): không còn phụ thuộc gói; FREE ghép được; gh
   const f = await spaceApi({ plan: 'FREE', n: 1 });
   assert.equal((await f.api.pairConfirm(f.kids[0], MOCK_PAIR_CODE, '482915')).state, 'CHO_XAC_NHAN_MAY_CON');
   assert.equal((await f.api.pairConfirm(f.kids[0], MOCK_PAIR_CODE)).state, 'CHO_XAC_NHAN_MAY_CON');
+});
+
+test('ghép bằng QR (D-80): Owner tạo QR (lần đầu kèm PIN), máy con quét thì được hỏi Đồng ý; quét lại, mã sai bị từ chối; danh sách máy và gỡ máy bằng PIN', async () => {
+  const api = createMockApi({ ...fast, plan: 'SUBSCRIBED' });
+  await api.auth.sendEmailOtp('a@b.vn');
+  await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
+  const { householdId } = await api.familyCreate('chị Lan');
+  const { childId } = await api.childCreate({ householdId, callName: 'Bin', grade: 3, ageYears: null, hasDevice: true, idempotencyKey: 'k' });
+  await assert.rejects(api.pairQrCreate(childId), (e: unknown) => e instanceof ApiError && e.code === 'VALIDATION' && e.rule === 'FR-01');
+  const qr = await api.pairQrCreate(childId, '246801');
+  assert.deepEqual([qr.payload, qr.pinSet, qr.ttlMinutes], [MOCK_QR_PAYLOAD, true, 10]);
+  await assert.rejects(api.pairQrCreate(childId, '246801'), (e: unknown) => e instanceof ApiError && e.rule === 'FR-01'); // đã có PIN
+  await assert.rejects(api.pairQrRedeem('ppal:pair:v1:sai'), (e: unknown) => e instanceof ApiError && e.code === 'NOT_FOUND' && e.rule === 'ID-01');
+  assert.deepEqual(await api.pairQrRedeem(MOCK_QR_PAYLOAD), { state: 'CHO_XAC_NHAN_MAY_CON' });
+  const p = await api.pairPending();
+  assert.equal(p.pending, true);
+  const b = await api.pairAccept();
+  assert.equal(b.childId, childId);
+  await assert.rejects(api.pairQrRedeem(MOCK_QR_PAYLOAD), (e: unknown) => e instanceof ApiError && e.code === 'VALIDATION' && e.rule === 'BR-FAM-036');
+  const list = await api.childDevices(childId);
+  assert.equal(list.deviceMax, 2);
+  assert.equal(list.devices.length, 1);
+  await assert.rejects(api.unlinkDevice(childId, '111111', list.devices[0].epoch, list.devices[0].bindingId), (e: unknown) => e instanceof ApiError && e.code === 'FORBIDDEN');
+  await api.unlinkDevice(childId, '246801', list.devices[0].epoch, list.devices[0].bindingId);
+  assert.equal((await api.childDevices(childId)).devices.length, 0);
 });

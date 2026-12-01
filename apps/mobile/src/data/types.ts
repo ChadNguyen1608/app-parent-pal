@@ -193,6 +193,12 @@ export type PairPending = { pending: false } | { pending: true; adultCallName: s
 /** Liên kết hiệu lực của máy con. epoch phải gửi lại khi hủy (FR01-T09). */
 export type Binding = { childId: string; epoch: number };
 
+/** D-80: QR ghép máy do Owner tạo. payload là nội dung vẽ thành QR ('ppal:pair:v1:<mã>'), dùng một lần, có hạn. */
+export type PairQr = { payload: string; expiresAt: string | null; ttlMinutes: number; pinSet: boolean };
+/** D-80, DEV-02: một máy đang ghép của con (để Owner chọn máy cần gỡ). */
+export type ChildDevice = { bindingId: string; epoch: number; pairedAt: string | null };
+export type ChildDevices = { deviceMax: number; devices: ChildDevice[] };
+
 /**
  * Trạng thái Pal tư vấn (D-69) do máy chủ quyết. OK: dùng được. OFF: cờ tắt (app ẩn mục Pal). LOCKED: đang tạm dừng cho hộ này.
  * Các trạng thái còn lại: Pal hiện nhưng chưa trả lời được (hết lượt, quá nhanh, chưa đồng ý lập lịch, hộ tạm dừng).
@@ -248,6 +254,10 @@ export interface Api {
   myFamilyState(): Promise<MyFamilyState>;
   /** pin: bắt buộc ở lần ghép đầu của QL (đặt PIN cùng lúc), không gửi các lần sau. */
   pairConfirm(childId: string, code: string, pin?: string): Promise<PairConfirmResult>;
+  /** D-80: Owner tạo QR ghép máy cho con. pin: bắt buộc khi Owner chưa đặt PIN (như pairConfirm). */
+  pairQrCreate(childId: string, pin?: string): Promise<PairQr>;
+  /** D-80, DEV-02: máy đang ghép của con. Chỉ Owner. */
+  childDevices(childId: string): Promise<ChildDevices>;
   pinSet(pin: string): Promise<void>;
   /** PA-02, PA-32: danh mục mục đích và trạng thái của một con. */
   getConsentOverview(childId: string): Promise<ConsentOverview>;
@@ -278,6 +288,8 @@ export interface Api {
   exportRequest(scope: 'GIA_DINH' | 'HO_SO_CON', childId?: string | null): Promise<void>;
   // Máy con
   pairCodeCreate(): Promise<PairCode>;
+  /** D-80: máy con quét QR của bố mẹ. Thành công thì có yêu cầu chờ con bấm Đồng ý (pairPending). Sai hoặc hết hạn: ApiError. */
+  pairQrRedeem(content: string): Promise<{ state: PairConfirmState }>;
   pairPending(): Promise<PairPending>;
   /** Bấm Đồng ý. epoch là binding_epoch phải lưu để hủy sau này. */
   pairAccept(): Promise<Binding>;
@@ -294,7 +306,7 @@ export interface Api {
   /** CA-21: gửi một trong ba câu có sẵn (child_alert_send). Máy chủ chỉ nhận mã câu; RATE_LIMITED khi bấm quá nhiều. */
   childAlertSend(kind: AlertKind, idempotencyKey?: string, bindingEpoch?: number): Promise<{ id: string; replay: boolean; createdAt: string | null }>;
   /** bindingEpoch: máy con bắt buộc gửi; QL có thể bỏ. */
-  unlinkDevice(childId: string, pin: string, bindingEpoch?: number): Promise<void>;
+  unlinkDevice(childId: string, pin: string, bindingEpoch?: number, bindingId?: string): Promise<void>;
   // Pal tư vấn (D-69). Chỉ người lớn; máy con bị từ chối.
   /** Trạng thái và số lượt còn lại hôm nay (giờ Việt Nam). */
   palQuota(): Promise<PalQuota>;

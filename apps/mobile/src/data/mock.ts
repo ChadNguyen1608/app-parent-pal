@@ -56,6 +56,9 @@ import { checkPin } from './validate.ts';
 export const MOCK_OTP = '123456';
 export const MOCK_LINK_CODE = 'mock-link'; // ?code=mock-link trong link giả lập
 export const MOCK_PAIR_CODE = '123456';
+/** D-80: nội dung QR giả lập. Máy con (mock) chấp nhận đúng chuỗi này một lần; QR do pairQrCreate tạo cũng dùng chuỗi này. */
+export const MOCK_QR_PAYLOAD = 'ppal:pair:v1:MockQr_Token-0123456789';
+export const MOCK_QR_TTL_MINUTES = 10;
 /** PIN mặc định của máy con giả lập khi chưa đặt PIN trong phiên. Không dùng 123456: máy chủ coi là dễ đoán. */
 export const MOCK_DEFAULT_PIN = '482915';
 export const MOCK_MAX_PIN_TRIES = 5;
@@ -147,6 +150,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   const acceptAfter = opts.acceptAfter ?? 1;
   let plan: PlanTier = opts.plan ?? MOCK_DEFAULT_PLAN;
   let trialUsed = plan !== 'FREE'; // đã từng có Owner License
+  let qrFor: string | null = null; // D-80: con mà QR giả lập gần nhất trỏ tới
+  let qrUsed = false;
   let trialEndsAt: string | null = null; // chỉ có khi dùng thử bắt đầu bằng trialStart
   type MockLicense = { id: string; kind: 'OWNER' | 'CHILD'; source: 'TRIAL' | 'PAID' | 'MANUAL'; childId: string | null; lastChildId: string | null; expiresAt: number; lastMovedAt: number | null };
   const licenses: MockLicense[] = [];
@@ -508,6 +513,32 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       return { state: 'CHO_XAC_NHAN_MAY_CON', epoch: 1, pinSet: pinIn !== undefined };
     },
 
+    async pairQrCreate(childId, pinIn) {
+      writable();
+      primaryOnly('Chỉ Owner của gia đình tạo mã QR ghép máy.');
+      await pause();
+      const child = visibleChild(childId);
+      if (!child.hasDevice) fail('VALIDATION', 'BR-FAM-037', 'Con chưa có máy riêng. Chưa ghép được.');
+      if (child.pairState === 'PAIRED' && MOCK_DEVICE_MAX_CHILD <= 1) fail('DEVICE_LIMIT', 'DEV-01', 'Con này đã ghép đủ máy.');
+      if (pin === null && pinIn === undefined) fail('VALIDATION', 'FR-01', 'Cần đặt Parent PIN khi ghép lần đầu.');
+      if (pin !== null && pinIn !== undefined) fail('VALIDATION', 'FR-01', 'Đã có PIN. Muốn đổi PIN, hãy dùng chức năng đổi PIN.');
+      if (pinIn !== undefined) {
+        const bad = checkPin(pinIn, pinIn);
+        if (bad) fail('VALIDATION', 'FR-01', bad);
+        pin = pinIn;
+      }
+      qrFor = childId;
+      return { payload: MOCK_QR_PAYLOAD, expiresAt: new Date(now() + MOCK_QR_TTL_MINUTES * 60_000).toISOString(), ttlMinutes: MOCK_QR_TTL_MINUTES, pinSet: pinIn !== undefined };
+    },
+
+    async childDevices(childId) {
+      needLogin();
+      primaryOnly('Chỉ Owner của gia đình xem máy của con.');
+      await pause();
+      const child = visibleChild(childId);
+      return { deviceMax: MOCK_DEVICE_MAX_CHILD, devices: child.pairState === 'PAIRED' ? [{ bindingId: `bind-${childId}`, epoch: 1, pairedAt: new Date(now() - 86_400_000).toISOString() }] : [] };
+    },
+
     async pinSet(p) {
       writable();
       await pause();
@@ -833,6 +864,21 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       return { code, expiresAt: new Date(now() + 10 * 60_000).toISOString() };
     },
 
+    async pairQrRedeem(content) {
+      needLogin();
+      await pause();
+      if (bound) fail('VALIDATION', 'BR-FAM-036', 'Máy này đã ghép. Hãy hủy liên kết trước khi ghép lại.');
+      const c = content.trim();
+      if (qrUsed || (c !== MOCK_QR_PAYLOAD && c !== MOCK_QR_PAYLOAD.replace('ppal:pair:v1:', ''))) {
+        throw apiErrorFromFailure({ ok: false, error: { code: 'NOT_FOUND', rule: 'ID-01', message_vi: 'Mã QR không đúng hoặc đã hết hạn. Hãy nhờ bố mẹ tạo mã mới.' } }, now());
+      }
+      qrUsed = true;
+      pairedChildId = qrFor ?? pairedChildId;
+      codesIssued = Math.max(codesIssued, 1);
+      pendingShown = true; // con quét QR là bố mẹ đã tạo yêu cầu: hỏi "Kết nối với ...?" ngay
+      return { state: 'CHO_XAC_NHAN_MAY_CON' as const };
+    },
+
     async pairPending(): Promise<PairPending> {
       needLogin();
       await pause();
@@ -852,6 +898,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       epochSeq += 1;
       pendingShown = false;
       bound = { childId: pairedChildId ?? 'mock-child-1', epoch: epochSeq };
+      const kid = children.find((c) => c.id === bound!.childId);
+      if (kid) kid.pairState = 'PAIRED'; // phía bố mẹ (cùng mock) thấy con đã ghép
       return { ...bound };
     },
 
@@ -867,11 +915,23 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       return bound ? { ...bound } : null;
     },
 
-    async unlinkDevice(childId, p, bindingEpoch) {
+    async unlinkDevice(childId, p, bindingEpoch, bindingId) {
       const me = needLogin();
       await pause();
       const bad = checkPin(p);
       if (bad) fail('VALIDATION', 'FR-01', bad);
+      if (bindingId !== undefined) {
+        // D-80, DEV-02: Owner gỡ một máy được chọn (danh sách từ childDevices).
+        const child = visibleChild(childId);
+        if (bindingId !== `bind-${childId}` || child.pairState !== 'PAIRED') fail('NOT_FOUND', '', 'Không có liên kết nào để hủy.');
+        if (p !== (pin ?? MOCK_DEFAULT_PIN)) {
+          pinTries += 1;
+          throw apiErrorFromFailure({ ok: false, error: { code: 'FORBIDDEN', rule: 'FR01-T02', message_vi: 'PIN chưa đúng.', attempts_left: MOCK_MAX_PIN_TRIES - pinTries, locked_until: null } }, now());
+        }
+        child.pairState = 'NONE';
+        pinTries = 0;
+        return;
+      }
       if (!bound || bound.childId !== childId) fail('NOT_FOUND', '', 'Không có liên kết nào để hủy.');
       if (me.isAnonymous && bindingEpoch === undefined) fail('VALIDATION', 'FR01-T09', 'Thiếu epoch của liên kết.');
       if (bindingEpoch !== undefined && bindingEpoch !== bound.epoch) fail('CONFLICT_REV', 'FR01-T09', 'Liên kết đã thay đổi. Hãy tải lại.');

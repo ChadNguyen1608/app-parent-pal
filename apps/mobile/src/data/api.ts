@@ -432,6 +432,27 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       return { state: state as PairConfirmState, epoch: asInt(o.epoch) ?? 0, pinSet: o.pin_set === true };
     },
 
+    async pairQrCreate(childId, pin) {
+      const o = await rpcOk('pair_qr_create', { p_child: childId, ...(pin !== undefined ? { p_pin: pin } : {}) });
+      const payload = asStr(o.payload);
+      if (!payload || !/^ppal:pair:v1:[A-Za-z0-9_-]{22}$/.test(payload)) throw toApiError(new Error(t('loi.hop_dong.pair_qr_create_sai')));
+      return { payload, expiresAt: asStr(o.expires_at), ttlMinutes: asInt(o.ttl_minutes) ?? 0, pinSet: o.pin_set === true };
+    },
+
+    async childDevices(childId) {
+      const o = await rpcOk('child_devices', { p_child: childId });
+      const max = asInt(o.device_max);
+      if (max === null || !Array.isArray(o.devices)) throw toApiError(new Error(t('loi.hop_dong.child_devices_sai')));
+      const devices = o.devices.map((raw) => {
+        const d = asObj(raw);
+        const bindingId = asStr(d.binding_id);
+        const epoch = asInt(d.epoch);
+        if (!bindingId || epoch === null) throw toApiError(new Error(t('loi.hop_dong.child_devices_sai')));
+        return { bindingId, epoch, pairedAt: asStr(d.paired_at) };
+      });
+      return { deviceMax: max, devices };
+    },
+
     async pinSet(pin) {
       await rpcOk('pin_set', { p_pin: pin });
     },
@@ -599,6 +620,13 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       return { code, expiresAt: asStr(o.expires_at) };
     },
 
+    async pairQrRedeem(content) {
+      const o = await rpcOk('pair_qr_redeem', { p_token: content.trim() });
+      const state = o.state === 'CHO_XAC_MINH' ? 'CHO_XAC_MINH' : o.state === 'CHO_XAC_NHAN_MAY_CON' ? 'CHO_XAC_NHAN_MAY_CON' : null;
+      if (!state) throw toApiError(new Error(t('loi.hop_dong.pair_qr_redeem_sai')));
+      return { state: state as PairConfirmState };
+    },
+
     async pairPending() {
       const o = asObj(await rpc('pair_pending', undefined));
       if (o.pending !== true) return { pending: false as const };
@@ -632,8 +660,8 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       return childId && epoch !== null ? { childId, epoch } : null;
     },
 
-    async unlinkDevice(childId, pin, bindingEpoch) {
-      await rpcOk('unlink_device', { p_child: childId, p_pin: pin, ...(bindingEpoch !== undefined ? { p_binding_epoch: bindingEpoch } : {}) });
+    async unlinkDevice(childId, pin, bindingEpoch, bindingId) {
+      await rpcOk('unlink_device', { p_child: childId, p_pin: pin, ...(bindingEpoch !== undefined ? { p_binding_epoch: bindingEpoch } : {}), ...(bindingId !== undefined ? { p_binding: bindingId } : {}) });
     },
 
     async palQuota(): Promise<PalQuota> {

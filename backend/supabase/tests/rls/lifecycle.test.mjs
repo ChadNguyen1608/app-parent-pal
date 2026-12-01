@@ -164,6 +164,8 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
     pin_set: (s) => FROZEN(run(QL, `select app.pin_set('735190')`, s)),
     pair_confirm: (s) => FROZEN(run(QL, `select app.pair_confirm('${BIN}', '654321')`, s)),
     pair_accept: (s) => FROZEN(run(DEV_NEW, `select app.pair_accept()`, s)),
+    pair_qr_create: (s) => FROZEN(run(QL, `select app.pair_qr_create('${NA}', '482916')`, s)),
+    child_devices: (s) => FROZEN(run(QL, `select app.child_devices('${NA}')`, s)),   // quản lý máy (D-80): như ghép máy, tạm dừng thì chưa làm được
     consent_record: (s) => {
       FROZEN(run(QL, `select app.consent_record('${BIN}', 'MD-SUCKHOE', 'DONG_Y')`, s));   // đồng ý MỚI: FROZEN
       assert.equal(J(run(QL, `select app.consent_record('${NA}', 'MD-SUCKHOE', 'RUT')`, s)).changed, true);   // RÚT luôn được (D-64)
@@ -213,6 +215,7 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
     export_request: ['luôn BLOCKED_H4 (không ghi gì)', (s) => rejected(run(QL, `select app.export_request()`, s), 'BLOCKED_H4', 'PT403')],
     health_note_delete: ['xóa là thu hẹp, luôn được (D-66)', (s) => assert.equal(J(run(QL, `select app.health_note_delete((select id from app.child_health_notes limit 1))`, s)).deleted, true)],
     child_setting_get: ['chỉ đọc', (s) => assert.equal(J(run(QL, `select app.child_setting_get('${NA}')`, s)).ai_chat_enabled, false)],
+    pair_qr_redeem: ['máy con chưa gắn hộ; mã sai trả {"ok": false}, mã đúng của hộ đóng băng trả FROZEN (qr.test QR-REDEEM-05)', (s) => assert.equal(J(run({ ...DEV_NEW, sub: '00000000-0000-4000-8000-0000000000a7' }, `select app.pair_qr_redeem('${'A'.repeat(22)}')`, s)).ok, false)],
     my_space: ['chỉ đọc gói, sức chứa và license (D-77)', (s) => assert.equal(J(run(QL, `select app.my_space()`, s)).tier, 'SUBSCRIBED')],
     my_family_state: ['máy con biết hộ đóng băng (D-41)', (s) => assert.equal(J(run(DEV_NA, `select app.my_family_state()`, s)).frozen, true)],
     pal_quota: ['chỉ đọc', (s) => assert.equal(J(run(QL, `select app.pal_quota()`, s)).state, 'FROZEN')],

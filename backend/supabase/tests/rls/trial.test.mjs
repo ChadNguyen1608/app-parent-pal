@@ -249,6 +249,7 @@ const RICH = `
     perform private.pin_store('${MEM_HOA}', '${PIN}');
     insert into private.pair_throttle(scope, key, failed_count) values ('HOUSEHOLD', '${HH1}', 1), ('USER', '${U_HOA}', 1), ('USER', '${U_NA}', 1), ('USER', '${U_LAN}', 1);
     insert into private.pairing_codes(device_user_id, code_hmac, expires_at) values ('${U_NA}', private.pair_hmac('135790'), now() + interval '10 minutes');
+    insert into private.pair_qr_invites(household_id, child_id, created_by, token_hmac, expires_at) values ('${HH1}', '${NA}', '${MEM_HOA}', private.pair_qr_hmac('AAAAAAAAAAAAAAAAAAAAAA'), now() + interval '10 minutes');
     insert into private.lifecycle_notices(household_id, kind, anchor_at) values ('${HH1}', 'NHAC_QL', now());
     insert into private.withdraw_confirmations(child_id, member_id, expires_at) values ('${NA}', '${MEM_HOA}', now() + interval '10 minutes');
     insert into app.deletion_requests(household_id, scope, child_id, requested_by, reason) values ('${HH1}', 'HO_SO_CON', '${BIN}', '${MEM_HOA}', 'XOA_HO_SO');

@@ -44,7 +44,7 @@ describe('Tab Gia đình theo gói (D-77)', () => {
     await fireEvent.press(screen.getByText('Quản lý license'));
     expect(mockPush).toHaveBeenCalledWith('/(parent)/license');
     await fireEvent.press(screen.getByText('Ghép máy của con'));
-    expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/ghep-may', params: { childId: home!.children[0].id } });
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/(parent)/ghep-qr', params: { childId: home!.children[0].id } });
   });
 
   it('FREE: nói rõ lập được bảng lịch cơ bản; ghép máy không bị khóa theo gói; có nút Dùng thử 10 ngày dẫn tới màn "Cần gói"', async () => {

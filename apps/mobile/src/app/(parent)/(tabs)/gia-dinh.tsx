@@ -61,7 +61,10 @@ export default function GiaDinh() {
           {plan ? <P muted>{childLicenseLine(plan.children.find((x) => x.childId === c.id))}</P> : null}
           <Btn label={t('pa03.nut.suc_khoe_cua', { callName: c.callName })} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/suc-khoe', params: { childId: c.id } })} />
           {c.hasDevice && c.pairState !== 'PAIRED' ? (
-            <Btn label={t('pa03.nut.ghep_may_cua_con')} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/ghep-may', params: { childId: c.id } })} />
+            <Btn label={t('pa03.nut.ghep_may_cua_con')} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/ghep-qr', params: { childId: c.id } })} />
+          ) : null}
+          {c.hasDevice && c.pairState === 'PAIRED' ? (
+            <Btn label={t('pa03.nut.may_cua', { callName: c.callName })} kind="secondary" onPress={() => router.push({ pathname: '/(parent)/may-cua-con', params: { childId: c.id } })} />
           ) : null}
         </View>
       ))}
