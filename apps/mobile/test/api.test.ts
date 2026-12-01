@@ -195,7 +195,7 @@ const SPACE_OK = {
     { id: 'l1', kind: 'CHILD', source: 'MANUAL', starts_at: '2026-11-01T00:00:00Z', expires_at: '2027-01-01T00:00:00Z', child_id: 'c1', cooldown_until: '2026-12-07T00:00:00Z' },
   ],
   children: [
-    { child_id: 'c1', tier: 'SUBSCRIBED', license_id: 'l1', license_source: 'MANUAL', license_expires_at: '2027-01-01T00:00:00Z', license_active: true, cooldown_until: '2026-12-07T00:00:00Z' },
+    { child_id: 'c1', tier: 'SUBSCRIBED', license_id: 'l1', license_source: 'MANUAL', license_expires_at: '2027-01-01T00:00:00Z', license_active: true, cooldown_until: '2026-12-07T00:00:00Z', device_max: 2 },
     { child_id: 'c2', tier: 'FREE', license_id: null, license_source: null, license_expires_at: null, license_active: false, cooldown_until: null },
   ],
   pal_questions_left: 30, trial_available: false, trial_days: 10,
@@ -211,8 +211,8 @@ test('my_space (D-77): đọc gói, sức chứa, license và từng con; thiế
       { id: 'l1', kind: 'CHILD', source: 'MANUAL', childId: 'c1', startsAt: '2026-11-01T00:00:00Z', expiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z' },
     ],
     children: [
-      { childId: 'c1', tier: 'SUBSCRIBED', licenseId: 'l1', licenseSource: 'MANUAL', licenseActive: true, licenseExpiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z' },
-      { childId: 'c2', tier: 'FREE', licenseId: null, licenseSource: null, licenseActive: false, licenseExpiresAt: null, cooldownUntil: null },
+      { childId: 'c1', tier: 'SUBSCRIBED', licenseId: 'l1', licenseSource: 'MANUAL', licenseActive: true, licenseExpiresAt: '2027-01-01T00:00:00Z', cooldownUntil: '2026-12-07T00:00:00Z', deviceMax: 2 },
+      { childId: 'c2', tier: 'FREE', licenseId: null, licenseSource: null, licenseActive: false, licenseExpiresAt: null, cooldownUntil: null, deviceMax: 1 },
     ],
     palQuestionsLeft: 30, trialAvailable: false, trialOpensOn: null, trialDays: 10,
   });

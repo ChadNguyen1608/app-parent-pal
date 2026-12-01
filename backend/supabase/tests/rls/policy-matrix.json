@@ -580,6 +580,9 @@
     ],
     "child_devices": [
       "authenticated"
+    ],
+    "device_report": [
+      "authenticated"
     ]
   },
   "app_internal_functions": {

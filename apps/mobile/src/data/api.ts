@@ -232,7 +232,9 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       },
       async signOut() {
         lastTouch = null;
-        await authCall(async () => ({ data: null, error: (await client.auth.signOut()).error }));
+        // Đăng xuất toàn cục (thu hồi refresh token trên máy chủ). Mất mạng thì vẫn xóa phiên trên máy (RMV-14, D-83): không giữ lại credential.
+        const r = await client.auth.signOut();
+        if (r.error) await client.auth.signOut({ scope: 'local' });
       },
     },
 
@@ -372,7 +374,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
         const childId = asStr(k.child_id);
         if (!childId || (k.tier !== 'FREE' && k.tier !== 'SUBSCRIBED')) throw bad();
         const src = k.license_source === 'TRIAL' || k.license_source === 'PAID' || k.license_source === 'MANUAL' ? k.license_source : null;
-        return { childId, tier: k.tier, licenseId: asStr(k.license_id), licenseSource: src, licenseActive: k.license_active === true, licenseExpiresAt: asStr(k.license_expires_at), cooldownUntil: asStr(k.cooldown_until) };
+        return { childId, tier: k.tier, licenseId: asStr(k.license_id), licenseSource: src, licenseActive: k.license_active === true, licenseExpiresAt: asStr(k.license_expires_at), cooldownUntil: asStr(k.cooldown_until), deviceMax: asInt(k.device_max) ?? 1 };
       });
       return {
         tier,
@@ -448,7 +450,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
         const bindingId = asStr(d.binding_id);
         const epoch = asInt(d.epoch);
         if (!bindingId || epoch === null) throw toApiError(new Error(t('loi.hop_dong.child_devices_sai')));
-        return { bindingId, epoch, pairedAt: asStr(d.paired_at) };
+        return { bindingId, epoch, pairedAt: asStr(d.paired_at), deviceModel: asStr(d.device_model), osName: asStr(d.os_name), osVersion: asStr(d.os_version), appVersion: asStr(d.app_version), lastActiveAt: asStr(d.last_active_at) };
       });
       return { deviceMax: max, devices };
     },
@@ -658,6 +660,10 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       const childId = asStr(o.child_id);
       const epoch = asInt(o.epoch);
       return childId && epoch !== null ? { childId, epoch } : null;
+    },
+
+    async deviceReport(info, bindingEpoch) {
+      await rpcOk('device_report', { p_model: info.model, p_os_name: info.osName, p_os_version: info.osVersion, p_app_version: info.appVersion, ...(bindingEpoch !== undefined ? { p_binding_epoch: bindingEpoch } : {}) });
     },
 
     async unlinkDevice(childId, pin, bindingEpoch, bindingId) {

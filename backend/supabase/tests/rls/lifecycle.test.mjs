@@ -204,6 +204,7 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
   };
   // Ngoại lệ (được làm khi đóng băng) và lý do; mỗi hàm kiểm một lời gọi cụ thể.
   const EXCEPTIONS = {
+    device_report: ['máy con báo thông tin máy và lần dùng; không đổi dữ liệu của con (D-83)', (s) => assert.equal(J(run(DEV_NA, `select app.device_report('Pixel 7', 'Android', '14', '1.0.0', null)`, s)).ok, true)],
     touch_active: ['ghi nhận hoạt động của người lớn, không tự mở lại', (s) => assert.equal(J(run(QL, `select app.touch_active()`, s)).touched, true)],
     household_reopen: ['lối ra: chỉ QL, có xác nhận', (s) => assert.equal(J(run(QL, `select app.household_reopen(true)`, s)).changed, true)],
     unlink_device: ['chỉ thu hẹp quyền (hủy liên kết) vẫn được', (s) => assert.equal(J(run(QL, `select app.unlink_device('${NA}', '${PIN}')`, s)).ok, true)],

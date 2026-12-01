@@ -10,7 +10,16 @@ import { Btn, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
 import { t } from '@/content/cau-chu';
 
-// D-80, DEV-01, DEV-02: máy đang ghép của một con (tối đa 2). Owner gỡ máy được chọn bằng Parent PIN (unlink_device với p_binding).
+/** Ngày giờ theo giờ Việt Nam: dd/mm/yyyy hh:mm. */
+function formatDateTimeVn(iso: string): string {
+  const ms = Date.parse(iso);
+  if (Number.isNaN(ms)) return '';
+  const d = new Date(ms + 7 * 3_600_000);
+  const p = (n: number) => String(n).padStart(2, '0');
+  return `${p(d.getUTCDate())}/${p(d.getUTCMonth() + 1)}/${d.getUTCFullYear()} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}`;
+}
+
+// D-80, D-83: máy đang ghép của một con (Free 1 máy, có Child License 2 máy). Owner gỡ máy được chọn bằng Parent PIN (unlink_device với p_binding).
 // Gỡ máy chỉ thu hồi máy đó; hồ sơ và dữ liệu của con giữ nguyên (FR01-T10).
 export default function MayCuaCon() {
   const router = useRouter();
@@ -68,7 +77,14 @@ export default function MayCuaCon() {
           {list.devices.length === 0 ? <P>{t('maycon.cau.chua_co_may')}</P> : null}
           {list.devices.map((d) => (
             <View key={d.bindingId} style={s.card}>
-              <Text style={s.name}>{t('maycon.cau.may_ghep_ngay', { date: formatDateVn(d.pairedAt) })}</Text>
+              <Text style={s.name}>{d.deviceModel ?? t('maycon.cau.may_khong_ro')}</Text>
+              <Text style={s.meta}>
+                {[d.osName ? t('maycon.cau.he_dieu_hanh', { os: d.osName, version: d.osVersion ?? '' }).trim() : null, d.appVersion ? t('maycon.cau.phien_ban_app', { version: d.appVersion }) : null]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </Text>
+              <Text style={s.meta}>{t('maycon.cau.may_ghep_ngay', { date: formatDateVn(d.pairedAt) })}</Text>
+              <Text style={s.meta}>{d.lastActiveAt ? t('maycon.cau.dung_gan_nhat', { when: formatDateTimeVn(d.lastActiveAt) }) : t('maycon.cau.chua_dung')}</Text>
               {picked?.bindingId === d.bindingId ? (
                 <>
                   <Field label={t('maycon.nhan.pin_de_go')} value={pin} onChangeText={(v) => setPin(v.replace(/\D/g, '').slice(0, PIN_LENGTH))} keyboardType="number-pad" secureTextEntry maxLength={PIN_LENGTH} />
@@ -82,6 +98,7 @@ export default function MayCuaCon() {
             </View>
           ))}
           {full ? <P muted>{t('maycon.cau.du_may', { max: list.deviceMax })}</P> : null}
+          {list.deviceMax <= 1 ? <P muted>{t('maycon.cau.goi_free_1_may')}</P> : null}
           {!full && child.hasDevice ? (
             <Btn label={t('maycon.nut.ghep_them')} onPress={() => router.push({ pathname: '/(parent)/ghep-qr', params: { childId: child.id } })} />
           ) : null}
@@ -95,4 +112,5 @@ export default function MayCuaCon() {
 const s = StyleSheet.create({
   card: { borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 8 },
   name: { fontSize: 17, fontWeight: '600' },
+  meta: { fontSize: 14, color: '#4A5361' },
 });

@@ -132,7 +132,7 @@ describe('QR-DEV: danh sách máy của con để gỡ (D-80, DEV-02)', { skip }
     const o = J(run(QL, `select app.child_devices('${NA}')`));
     assert.equal(o.device_max, 2);
     assert.deepEqual(o.devices.map((d) => [d.binding_id, d.epoch]), [[BIND_NA, 1]]);
-    assert.deepEqual(Object.keys(o.devices[0]).sort(), ['binding_id', 'epoch', 'paired_at']);
+    assert.deepEqual(Object.keys(o.devices[0]).sort(), ['app_version', 'binding_id', 'device_model', 'epoch', 'last_active_at', 'os_name', 'os_version', 'paired_at']);
     assert.equal(run(NL, `select app.child_devices('${NA}')`).ok, false);
     rejected(run(HK, `select app.child_devices('${NA}')`), 'NOT_FOUND', 'PT404');
     assert.equal(run(DEV_NA, `select app.child_devices('${NA}')`).ok, false);

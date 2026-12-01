@@ -57,7 +57,9 @@ describe('Máy của con (D-80, DEV-02)', () => {
     mockParams = { childId: kid.id };
     mockUseApp.mockReturnValue({ api, home, refreshHome: async () => undefined });
     await render(<MayCuaCon />);
-    await waitFor(() => expect(screen.getByText('Đã ghép 1/2 máy.')).toBeTruthy());
+    await waitFor(() => expect(screen.getByText('Đã ghép 1/1 máy.')).toBeTruthy());
+    expect(screen.getByText('Gói miễn phí: con dùng được 1 máy. Có license của con thì dùng được 2 máy.')).toBeTruthy();
+    expect(screen.getByText('Chưa mở app từ khi ghép')).toBeTruthy();
     await fireEvent.press(screen.getByText('Gỡ máy này'));
     await fireEvent.changeText(screen.getByLabelText('Nhập Parent PIN để gỡ máy'), '111111');
     await fireEvent.press(screen.getByText('Gỡ máy'));

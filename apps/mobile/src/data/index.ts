@@ -1,5 +1,4 @@
-// Chọn bản thật hoặc giả lập theo cấu hình. Chỉ file này import module native (AsyncStorage).
-import AsyncStorage from '@react-native-async-storage/async-storage';
+// Chọn bản thật hoặc giả lập theo cấu hình. Chỉ file này (và session-storage.ts) import module native.
 import { createClient } from '@supabase/supabase-js';
 import * as Application from 'expo-application';
 import { AppState, Platform } from 'react-native';
@@ -9,7 +8,9 @@ import { t } from '../content/cau-chu';
 import { createSupabaseApi } from './api';
 import { FAKE_DEVICE_ID } from './device-hash';
 import { createMockApi, isPlanTier } from './mock';
+import { createSessionStorage, ensureInstallation, SESSION_STORAGE_KEY } from './session-storage';
 import type { Api } from './types';
+import { APP_VARIANT } from '../variant';
 
 let instance: Api | null = null;
 
@@ -29,10 +30,13 @@ export function getApi(): Api | null {
     // demoAlert: báo mẫu để thử màn của bố mẹ (hai app giả lập không thấy nhau)
     instance = createMockApi({ demoAlert: true, ...(isPlanTier(q) ? { plan: q } : {}), ...(used ? { trialClaimed: true } : {}), ...(early ? { trialNotOpenYet: true } : {}) });
   } else if (BACKEND === 'supabase') {
+    // D-83: app con kiểm bản cài trước khi đọc phiên (cài lại, khôi phục sang máy khác thì phải ghép lại).
+    const ready = APP_VARIANT === 'child' ? ensureInstallation() : Promise.resolve(false);
     const client = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
       auth: {
-        // Phiên (kể cả phiên ẩn danh của máy con) lưu bằng AsyncStorage theo khuyến nghị Supabase cho Expo.
-        storage: AsyncStorage,
+        // Phiên (kể cả phiên ẩn danh của máy con) được mã hóa; khóa ở Keychain/Keystore "chỉ máy này" (session-storage.ts).
+        storage: createSessionStorage(ready),
+        storageKey: SESSION_STORAGE_KEY,
         autoRefreshToken: true,
         persistSession: true,
         detectSessionInUrl: false,

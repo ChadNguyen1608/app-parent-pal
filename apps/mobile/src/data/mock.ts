@@ -25,6 +25,7 @@ import type {
   Api,
   AlertKind,
   Binding,
+  DeviceInfo,
   Child,
   ChildAlert,
   ChildInput,
@@ -94,6 +95,8 @@ export const MOCK_TRIAL_DAYS = 10;
 export const MOCK_LICENSE_COOLDOWN_DAYS = 7;
 export const MOCK_CAPACITY = { FREE: { child: 1, guardian: 1 }, PAID: { child: 3, guardian: 2 } } as const;
 export const MOCK_DEVICE_MAX_CHILD = 2;
+/** D-83 (DEC-10): con gói Free ghép tối đa 1 máy. */
+export const MOCK_DEVICE_MAX_CHILD_FREE = 1;
 /** D-76: phiên bản Điều khoản hiện hành của bản giả lập (như private.terms_version của máy chủ). */
 export const MOCK_TERMS_VERSION = '2026-11-28-nhap';
 
@@ -150,6 +153,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   const acceptAfter = opts.acceptAfter ?? 1;
   let plan: PlanTier = opts.plan ?? MOCK_DEFAULT_PLAN;
   let trialUsed = plan !== 'FREE'; // đã từng có Owner License
+  const deviceInfo = new Map<string, DeviceInfo & { at: number }>(); // D-83: thông tin máy con tự báo, theo con
+  const deviceMaxOf = (childId: string) => (childTierOf(childId) === 'SUBSCRIBED' ? MOCK_DEVICE_MAX_CHILD : MOCK_DEVICE_MAX_CHILD_FREE);
   let qrFor: string | null = null; // D-80: con mà QR giả lập gần nhất trỏ tới
   let qrUsed = false;
   let trialEndsAt: string | null = null; // chỉ có khi dùng thử bắt đầu bằng trialStart
@@ -424,7 +429,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
         licenses: live.map((l) => ({ id: l.id, kind: l.kind, source: l.source, childId: l.childId, startsAt: null, expiresAt: new Date(l.expiresAt).toISOString(), cooldownUntil: iso(cooldownUntil(l)) })),
         children: visible().map((c) => {
           const l = licOf(c.id);
-          return { childId: c.id, tier: childTierOf(c.id), licenseId: l?.id ?? null, licenseSource: l?.source ?? null, licenseActive: l ? activeLic(l) : false, licenseExpiresAt: l ? new Date(l.expiresAt).toISOString() : null, cooldownUntil: l ? iso(cooldownUntil(l)) : null };
+          return { childId: c.id, tier: childTierOf(c.id), licenseId: l?.id ?? null, licenseSource: l?.source ?? null, licenseActive: l ? activeLic(l) : false, licenseExpiresAt: l ? new Date(l.expiresAt).toISOString() : null, cooldownUntil: l ? iso(cooldownUntil(l)) : null, deviceMax: deviceMaxOf(c.id) };
         }),
         palQuestionsLeft: palStatus().remaining,
         trialAvailable: tier === 'FREE' && !trialUsed && !opts.trialNotOpenYet,
@@ -519,7 +524,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       await pause();
       const child = visibleChild(childId);
       if (!child.hasDevice) fail('VALIDATION', 'BR-FAM-037', 'Con chưa có máy riêng. Chưa ghép được.');
-      if (child.pairState === 'PAIRED' && MOCK_DEVICE_MAX_CHILD <= 1) fail('DEVICE_LIMIT', 'DEV-01', 'Con này đã ghép đủ máy.');
+      if (child.pairState === 'PAIRED' && deviceMaxOf(childId) <= 1) fail('DEVICE_LIMIT', 'DEV-01', `Con này đã ghép đủ ${deviceMaxOf(childId)} máy. Hãy gỡ một máy cũ trước khi ghép máy mới.`);
       if (pin === null && pinIn === undefined) fail('VALIDATION', 'FR-01', 'Cần đặt Parent PIN khi ghép lần đầu.');
       if (pin !== null && pinIn !== undefined) fail('VALIDATION', 'FR-01', 'Đã có PIN. Muốn đổi PIN, hãy dùng chức năng đổi PIN.');
       if (pinIn !== undefined) {
@@ -536,7 +541,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       primaryOnly('Chỉ Owner của gia đình xem máy của con.');
       await pause();
       const child = visibleChild(childId);
-      return { deviceMax: MOCK_DEVICE_MAX_CHILD, devices: child.pairState === 'PAIRED' ? [{ bindingId: `bind-${childId}`, epoch: 1, pairedAt: new Date(now() - 86_400_000).toISOString() }] : [] };
+      const info = deviceInfo.get(childId);
+      return { deviceMax: deviceMaxOf(childId), devices: child.pairState === 'PAIRED' ? [{ bindingId: `bind-${childId}`, epoch: 1, pairedAt: new Date(now() - 86_400_000).toISOString(), deviceModel: info?.model ?? null, osName: info?.osName ?? null, osVersion: info?.osVersion ?? null, appVersion: info?.appVersion ?? null, lastActiveAt: info ? new Date(info.at).toISOString() : null }] : [] };
     },
 
     async pinSet(p) {
@@ -862,6 +868,14 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       pendingShown = false;
       const code = codesIssued === 1 ? MOCK_PAIR_CODE : String(Math.floor(100000 + Math.random() * 900000));
       return { code, expiresAt: new Date(now() + 10 * 60_000).toISOString() };
+    },
+
+    async deviceReport(info, bindingEpoch) {
+      needLogin();
+      await pause();
+      if (!bound) fail('NOT_FOUND', 'RMV-05', 'Máy này không còn được ghép.');
+      if (bindingEpoch !== undefined && bindingEpoch !== bound.epoch) fail('CONFLICT_REV', 'RMV-05', 'Máy này không còn là máy đã ghép.');
+      deviceInfo.set(bound.childId, { ...info, at: now() });
     },
 
     async pairQrRedeem(content) {
