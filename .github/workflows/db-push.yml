@@ -1,6 +1,6 @@
 # Đẩy migration trong backend/supabase/migrations lên dự án Supabase đám mây (chạy tay).
 # Cần 2 secret của repo (chủ sản phẩm nhập ở GitHub > Settings > Secrets and variables > Actions; không gửi qua chat):
-#   SUPABASE_ACCESS_TOKEN  : Supabase > Account > Access Tokens
+#   SUPABASE_ACCESS_TOKEN  : Supabase > Account > Access Tokens (hiện workflow chỉ cần mật khẩu DB; token giữ cho lệnh CLI cần API)
 #   SUPABASE_DB_PASSWORD   : mật khẩu cơ sở dữ liệu của dự án (Project Settings > Database)
 # Không chạy seed (dữ liệu giả chỉ dùng cho test cục bộ). Chạy "thu" (dry run) trước để xem danh sách sẽ áp.
 name: Đẩy migration lên Supabase
@@ -36,13 +36,26 @@ jobs:
         run: |
           [ -n "$SUPABASE_ACCESS_TOKEN" ] || { echo "Thiếu secret SUPABASE_ACCESS_TOKEN"; exit 1; }
           [ -n "$SUPABASE_DB_PASSWORD" ] || { echo "Thiếu secret SUPABASE_DB_PASSWORD"; exit 1; }
-      - name: Liên kết dự án
-        run: supabase link --project-ref "$PROJECT_REF" --password "$SUPABASE_DB_PASSWORD"
+      - name: Chuỗi kết nối qua pooler (IPv4)
+        # Runner GitHub không có IPv6, còn địa chỉ DB trực tiếp chỉ có IPv6: đi qua Supavisor (session mode, cổng 5432).
+        # Thử lần lượt các cụm pooler của vùng ap-northeast-1; giữ cụm nào đăng nhập được. Chuỗi kết nối được che trong log.
+        run: |
+          ENC=$(python3 -c 'import os,urllib.parse;print(urllib.parse.quote(os.environ["SUPABASE_DB_PASSWORD"],safe=""))')
+          for h in aws-0-ap-northeast-1 aws-1-ap-northeast-1; do
+            URL="postgresql://postgres.${PROJECT_REF}:${ENC}@${h}.pooler.supabase.com:5432/postgres"
+            echo "::add-mask::$URL"
+            if PGCONNECT_TIMEOUT=10 psql "$URL" -Atc "select 'ket noi duoc: ' || current_user" ; then
+              echo "Dùng cụm $h"
+              echo "DB_URL=$URL" >> "$GITHUB_ENV"
+              exit 0
+            fi
+          done
+          echo "Không kết nối được qua pooler"; exit 1
       - name: Danh sách migration (cục bộ và đám mây)
-        run: supabase migration list --password "$SUPABASE_DB_PASSWORD"
+        run: supabase migration list --db-url "$DB_URL"
       - name: Áp thử (dry run)
         if: inputs.che_do == 'thu'
-        run: supabase db push --dry-run --password "$SUPABASE_DB_PASSWORD"
+        run: supabase db push --db-url "$DB_URL" --dry-run
       - name: Áp thật
         if: inputs.che_do == 'that'
-        run: supabase db push --password "$SUPABASE_DB_PASSWORD"
+        run: supabase db push --db-url "$DB_URL"
