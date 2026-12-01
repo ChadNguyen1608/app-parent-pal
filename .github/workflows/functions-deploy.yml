@@ -1,0 +1,50 @@
+# Deploy Edge Function trong backend/supabase/functions lên dự án Supabase đám mây (chạy tay).
+# Cần secret SUPABASE_ACCESS_TOKEN có quyền "Edge Functions: Read-write" cho dự án này
+# (chủ sản phẩm tạo token ở Supabase > Account > Access Tokens, nhập vào GitHub Secrets; không gửi qua chat).
+# Secret của hàm (SCHEDULE_COMMIT_KEY, PAL_RECORD_KEY, ANTHROPIC_API_KEY) nhập ở Supabase > Edge Functions > Secrets, không nằm ở đây.
+name: Deploy Edge Function lên Supabase
+on:
+  workflow_dispatch:
+    inputs:
+      ham:
+        description: "Tên hàm (pal-chat, profile-save, schedule-commit, schedule-preview) hoặc 'tat-ca'"
+        type: choice
+        options: [tat-ca, pal-chat, profile-save, schedule-commit, schedule-preview]
+        default: tat-ca
+permissions:
+  contents: read
+concurrency:
+  group: functions-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      PROJECT_REF: roadpnpkjwjgfgottiwx
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kiểm bản sao bộ xếp lịch trong functions/_shared khớp mã gốc
+        working-directory: .
+        run: node scripts/sync-shared.mjs --check
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Kiểm secret
+        run: '[ -n "$SUPABASE_ACCESS_TOKEN" ] || { echo "Thiếu secret SUPABASE_ACCESS_TOKEN"; exit 1; }'
+      - name: Deploy
+        run: |
+          supabase --version
+          if [ "${{ inputs.ham }}" = "tat-ca" ]; then
+            for f in pal-chat profile-save schedule-commit schedule-preview; do
+              supabase functions deploy "$f" --project-ref "$PROJECT_REF" --use-api
+            done
+          else
+            supabase functions deploy "${{ inputs.ham }}" --project-ref "$PROJECT_REF" --use-api
+          fi
