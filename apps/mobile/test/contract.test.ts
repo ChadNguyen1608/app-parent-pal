@@ -134,6 +134,9 @@ async function driveApi(): Promise<Call[]> {
     child_create: { child_id: 'c' },
     pair_code_create: { code: '123456', expires_at: 'x', ttl_minutes: 10 },
     pair_confirm: { ok: true, binding_id: 'b', state: 'CHO_XAC_NHAN_MAY_CON', epoch: 1, pin_set: true },
+    pair_qr_create: { ok: true, token: 'AAAAAAAAAAAAAAAAAAAAAA', payload: 'ppal:pair:v1:AAAAAAAAAAAAAAAAAAAAAA', expires_at: 'x', ttl_minutes: 10, pin_set: true },
+    pair_qr_redeem: { ok: true, binding_id: 'b', state: 'CHO_XAC_NHAN_MAY_CON', epoch: 2 },
+    child_devices: { ok: true, child_id: 'c', device_max: 2, devices: [{ binding_id: 'b', epoch: 1, paired_at: 'x' }] },
     pin_set: { ok: true, created: true },
     pair_pending: { pending: true, binding_id: 'b', adult_call_name: 'x', expires_at: 'x' },
     pair_accept: { ok: true, replay: false, binding_id: 'b', child_id: 'c', epoch: 2 },
@@ -197,12 +200,16 @@ async function driveApi(): Promise<Call[]> {
   await api.pairCodeCreate();
   await api.pairConfirm('c', '123456', '246801');
   await api.pairConfirm('c', '123456');
+  await api.pairQrCreate('c', '246801');
+  await api.childDevices('c');
+  await api.pairQrRedeem('ppal:pair:v1:AAAAAAAAAAAAAAAAAAAAAA');
   await api.pinSet('246801');
   await api.pairPending();
   await api.pairAccept();
   await api.pairDecline();
   await api.unlinkDevice('c', '246801', 2);
   await api.unlinkDevice('c', '246801');
+  await api.unlinkDevice('c', '246801', 3, 'b');
   await api.palQuota();
   await api.palSend({ message: 'xin chào', conversationId: 'v', childId: 'c', idempotencyKey: 'k' });
   await api.palSend({ message: 'xin chào', idempotencyKey: 'k' });
@@ -292,8 +299,11 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     pair_accept: ['ok', 'child_id', 'epoch'],
     pair_decline: ['ok'],
     unlink_device: ['ok'],
+    pair_qr_create: ['ok', 'payload', 'expires_at', 'ttl_minutes', 'pin_set'],
+    pair_qr_redeem: ['ok', 'state'],
+    child_devices: ['ok', 'device_max', 'devices', 'binding_id', 'epoch', 'paired_at'],
     pal_quota: ['state', 'tier', 'limit', 'used', 'remaining'],
-    my_space: ['ok', 'tier', 'expired', 'owner_expires_at', 'capacity', 'child_max', 'guardian_max', 'child_used', 'guardian_used', 'device_max_child', 'cooldown_days', 'licenses', 'children', 'child_id', 'license_id', 'license_source', 'license_expires_at', 'license_active', 'cooldown_until', 'starts_at', 'expires_at', 'pal_questions_left', 'trial_available', 'trial_days'],
+    my_space: ['ok', 'tier', 'expired', 'owner_expires_at', 'capacity', 'child_max', 'guardian_max', 'child_used', 'guardian_used', 'device_max_child', 'cooldown_days', 'licenses', 'children', 'child_id', 'license_id', 'license_source', 'license_expires_at', 'license_active', 'cooldown_until', 'starts_at', 'expires_at', 'pal_questions_left', 'trial_available', 'trial_opens_on', 'trial_days'],
     trial_start: ['ok', 'trial_ends_at', 'child_id'],
     license_assign: ['ok', 'replay', 'action', 'cooldown_until'],
     license_release: ['ok', 'replay'],

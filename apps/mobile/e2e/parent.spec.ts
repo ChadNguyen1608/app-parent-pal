@@ -41,6 +41,7 @@ async function vaoGhepMay(page: Page) {
   await vaoAppNgay(page);
   await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await page.getByRole('button', { name: 'Ghép máy của con' }).click();
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true }).click();   // D-80: mã 6 số là đường dự phòng
   await expect(page.getByRole('textbox', { name: /Mã trên máy con/ })).toBeVisible();
 }
 
@@ -74,7 +75,11 @@ test('đăng nhập, làm quen, thêm con, ghép máy lần đầu với PIN (g�
   await expect(page.getByText(/Chưa ghép máy/)).toBeVisible();
   await shot(page, 'pa03-gia-dinh');
 
+  // D-80: nút ghép mở màn QR (lần đầu chưa có PIN thì hỏi PIN); đường dự phòng là mã 6 số.
   await page.getByRole('button', { name: 'Ghép máy của con' }).click();
+  await expect(page.getByRole('heading', { name: 'Ghép máy của Bin' })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: /Đặt PIN/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true }).click();
   await page.getByRole('textbox', { name: /Mã trên máy con/ }).fill('123456');
   await page.getByRole('button', { name: 'Ghép máy' }).click();
   // PA-13: lần đầu máy chủ đòi PIN, mới hiện ô đặt PIN.
@@ -212,6 +217,7 @@ test('gói dùng thử (mặc định): hiện gói, sức chứa và license c�
   await expect(page.getByText('Con: 1/3. Người lớn theo dõi: 0/2.')).toBeVisible();
   await expect(page.getByText('Chưa có license (quyền miễn phí).')).toBeVisible();
   await page.getByRole('button', { name: 'Ghép máy của con', exact: true }).click();
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true }).click();
   await expect(page.getByRole('textbox', { name: /Mã trên máy con/ })).toBeVisible();
   await page.getByRole('textbox', { name: /Mã trên máy con/ }).fill('123456');
   await page.getByRole('button', { name: 'Ghép máy', exact: true }).click();
@@ -437,4 +443,17 @@ test('xuất dữ liệu: máy chủ báo chưa mở ở bản thử', async ({ 
   await page.getByRole('button', { name: 'Yêu cầu xuất dữ liệu' }).click();
   await page.getByRole('button', { name: 'Gửi yêu cầu xuất' }).click();
   await expect(page.getByRole('alert')).toContainText('Xuất dữ liệu chưa mở ở bản thử.');
+});
+
+test('ghép máy bằng QR (D-80): lần đầu đặt PIN rồi hiện mã QR dùng một lần, có giờ hết hạn và lối dùng mã 6 số', async ({ page }) => {
+  await giaDinhVoiGoi(page, 'SUBSCRIBED');
+  await page.getByRole('button', { name: 'Ghép máy của con' }).filter({ visible: true }).click();
+  await expect(page.getByRole('heading', { name: 'Ghép máy của Bin' })).toBeVisible();
+  await page.getByRole('textbox', { name: /Đặt PIN/ }).fill('482915');
+  await page.getByRole('textbox', { name: 'Nhập lại PIN' }).fill('482915');
+  await page.getByRole('button', { name: 'Tạo mã QR' }).click();
+  await expect(page.getByRole('img', { name: 'Mã QR để ghép máy của Bin' })).toBeVisible();
+  await expect(page.getByText(/^Mã dùng một lần, hết hạn lúc \d\d:\d\d\.$/)).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true })).toBeVisible();
+  await shot(page, 'pa13-ghep-qr');
 });

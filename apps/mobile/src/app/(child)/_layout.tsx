@@ -23,6 +23,7 @@ export default function ChildLayout() {
       <Stack.Protected guard={childStage === 'unpaired'}>
         <Stack.Screen name="chao" options={{ title: 'Parent-Pal' }} />
         <Stack.Screen name="ma-ghep" options={{ title: t('ca02.tieu_de_man') }} />
+        <Stack.Screen name="quet-qr" options={{ title: t('ca02qr.tieu_de_man') }} />
       </Stack.Protected>
       <Stack.Protected guard={childStage === 'justPaired'}>
         <Stack.Screen name="ghep-xong" options={{ title: t('ca03.tieu_de_man') }} />
