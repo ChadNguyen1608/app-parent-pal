@@ -43,8 +43,8 @@ jobs:
           supabase --version
           if [ "${{ inputs.ham }}" = "tat-ca" ]; then
             for f in pal-chat profile-save schedule-commit schedule-preview; do
-              supabase functions deploy "$f" --project-ref "$PROJECT_REF" --use-api
+              supabase functions deploy "$f" --remote "$PROJECT_REF" --use-api --yes
             done
           else
-            supabase functions deploy "${{ inputs.ham }}" --project-ref "$PROJECT_REF" --use-api
+            supabase functions deploy "${{ inputs.ham }}" --remote "$PROJECT_REF" --use-api --yes
           fi
