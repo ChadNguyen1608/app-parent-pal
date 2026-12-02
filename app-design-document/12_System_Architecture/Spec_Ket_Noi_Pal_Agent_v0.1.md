@@ -9,6 +9,8 @@ Quy ước: **PHẢI** = bắt buộc để qua nghiệm thu. **NÊN** = khuyế
 
 ---
 
+> Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `documents/pal/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
+
 > Ghi chú (30/11/2026): nghiệp vụ gói theo **FamilySpace V1.0** (D-77..D-81, `app-design-document/progress/FamilySpace_Business_Logic_V1.0.md`, đang đưa vào repo). Tham số (quota, trần token) chuyển sang bảng setting chung (D-81); tên `private.params` trong tài liệu này có thể đổi theo bảng mới.
 
 ## 1. Mục đích, phạm vi, sơ đồ
