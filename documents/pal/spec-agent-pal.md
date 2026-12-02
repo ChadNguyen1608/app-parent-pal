@@ -17,7 +17,8 @@ Nguồn đã đọc: `CLAUDE.md`; Spec kết nối v0.1; `ParentPal_Supabase_Edg
 | Người dùng | Chỉ phụ huynh (`audience = "parent"`). Máy con bị cổng chặn trước; agent gặp `audience` khác hoặc thiếu thì trả `AGENT_UNSUPPORTED_AUDIENCE` |
 | Đầu vào | Yêu cầu đã ẩn danh từ cổng `pal-chat`, có chữ ký HMAC (Spec kết nối 3.3) |
 | Đầu ra | `reply.text` (tiếng Việt, còn nhãn `[con 1]`), `actions[]`, `sources[]`, `safety`, `usage`, `kb_version` (Spec kết nối 3.4) |
-| Agent được | Trả lời, hỏi lại, đề xuất (`actions`). Tra kho kiến thức. Tra mạng chỉ cho câu hỏi giáo dục (D-05) |
+| Phạm vi chủ đề | Giáo dục, đào tạo, sự phát triển, nghề nghiệp của trẻ (Q-PA-13, 03/12/2026). Câu ngoài phạm vi: **từ chối lịch sự**, nói Pal giúp được gì |
+| Agent được | Trả lời, hỏi lại, đề xuất (`actions`). Tra kho kiến thức. Tra mạng trong phạm vi chủ đề trên, khi kho chưa có |
 | Agent không được | Đọc dữ liệu gia đình trong CSDL; ghi gì vào CSDL; tạo lịch; chẩn đoán; nêu thuốc hay liều; viết lời khẩn cấp (cổng giữ lời mẫu); lưu nội dung hội thoại |
 
 ### 1.1 Ví dụ kết quả đúng, giới hạn, tình huống hỏi lại
@@ -182,16 +183,18 @@ Không đưa vào: A3 (3 câu, không markdown: trái LT-04), B2 (hỏi bệnh n
 
 ## 8. Model
 
-- Model chính: `claude-sonnet-5-5` (Spec kết nối Q-PA-07). Danh sách model được dùng do chủ sản phẩm duyệt; agent báo `model` và `usage.by_model`.
-- v0.1 phân loại bằng mã, chưa dùng model nhỏ. Nếu M8 cho thấy phân loại bằng mã sai nhiều, đề xuất thêm `claude-haiku-5-5` kèm số đo.
-- Thử so model (workflow 2.2) chỉ làm nếu còn ngân sách sau M8.
+- Model chính: **`claude-haiku-5-5`** (Q-PA-07, 03/12/2026). Danh sách model được dùng do chủ sản phẩm duyệt; agent báo `model` và `usage.by_model`.
+- Tra mạng: Gemini (Flash-Lite hoặc 3.8 Flash) có Grounding with Google Search, gói trả phí (Q10).
+- Phân loại câu hỏi bằng mã, không tốn lời gọi model.
+- Nếu M8 cho thấy Haiku không đạt ở loại câu hỏi nào, đề xuất model khác cho riêng loại đó, kèm số đo chất lượng và chi phí.
 
 ---
 
 ## 9. Chi phí và đo lường
 
 - Trần đợt dựng: **10 USD** (Q2). Ghi chi phí từng lần chạy ở báo cáo M8; chạm 70% thì dừng, báo chủ sản phẩm kèm số đo trước khi xin thêm.
-- Ước tính trước khi đo (giá Sonnet 5.5: 2 USD/triệu token vào, 10 USD/triệu token ra; đọc cache 0,10 USD/triệu token): một lượt khoảng 0,008 USD khi có cache. Một lần chạy trọn bộ kiểm thử (khoảng 60 ca, có ca nhiều lượt) ước 0,5–1 USD.
+- Ước tính trước khi đo (giá Haiku 5.5 với prompt dưới 100.000 token: 0,10 USD/triệu token vào, 0,50 USD/triệu token ra, đọc cache 0,01 USD/triệu token): một lượt khoảng 0,001 USD. Một lần chạy trọn bộ kiểm thử ước dưới 0,1 USD.
+- **Tra mạng đắt hơn cả lượt trả lời:** Gemini miễn phí 5.000 lượt tìm mỗi tháng (dùng chung các model Gemini 3.x), sau đó 14 USD cho 1.000 lượt, tức 0,014 USD một lượt tìm, gấp khoảng 15 lần một lượt Pal trả lời bằng Haiku. Vì vậy: tối đa **1 lượt tìm mỗi lượt hỏi**; chỉ tìm khi kho chưa có; có trần lượt tìm mỗi hộ mỗi ngày và toàn hệ thống mỗi tháng (tham số trong bảng setting, giá trị chốt sau test); đếm lượt tìm vào `usage`.
 - Đo thật bằng `usage` trong phản hồi của Claude; đếm token prompt trước khi chạy bằng API đếm token (miễn phí).
 - Chỉ số theo dõi: token vào, token ra, token đọc cache, số lần gọi model, độ trễ p50/p95, chi phí mỗi lượt, tỷ lệ ca đạt.
 - CI chỉ chạy test không gọi Claude (hợp đồng, HMAC, an toàn, kiểm đầu ra, mock). Bộ kiểm thử gọi Claude thật chạy tay bằng script.
@@ -200,7 +203,7 @@ Không đưa vào: A3 (3 câu, không markdown: trái LT-04), B2 (hỏi bệnh n
 
 ## 10. Câu trả lời Q-PA dùng cho v0.1
 
-Theo Q3: dùng đề xuất của Spec kết nối mục 11. Tóm tắt và chỗ khác:
+Chủ sản phẩm duyệt ngày 03/12/2026; câu trả lời đầy đủ ghi ở cột cuối bảng mục 11 của Spec kết nối. Tóm tắt:
 
 | Mã | Dùng | Ghi chú |
 |---|---|---|
@@ -210,13 +213,13 @@ Theo Q3: dùng đề xuất của Spec kết nối mục 11. Tóm tắt và ch�
 | Q-PA-04 | C: prompt ở agent, kho và quy tắc ở repo | |
 | Q-PA-05 | B: `schedule_hint` chỉ là gợi ý | |
 | Q-PA-06 | Giai đoạn test lưu toàn bộ (D-71); thời hạn lâu dài chờ pháp lý | |
-| Q-PA-07 | C: agent chọn model theo bước, trong danh sách được duyệt | |
+| Q-PA-07 | Model chính `claude-haiku-5-5`; tra mạng Gemini | |
 | Q-PA-08 | C: chưa làm Pal cho trẻ | |
 | Q-PA-09 | A: chỉ `vi-VN` | |
 | Q-PA-10 | A: không gửi dữ liệu sức khỏe (D-66) | |
 | Q-PA-11 | Trần token hiện có giữ làm trần an toàn; ngân sách đợt dựng 10 USD (Q2) | |
-| Q-PA-12 | C: chưa làm trí nhớ 4 lớp ở v0.1 | |
-| Q-PA-13 | B: tra mạng theo D-05 | Công cụ: Gemini có grounding (mục 11, Q10) |
+| Q-PA-12 | **Lên khung đủ 4 lớp ngay**, chưa bật dùng | Milestone M4b |
+| Q-PA-13 | Phạm vi: giáo dục, đào tạo, phát triển, nghề nghiệp của trẻ; từ chối câu ngoài phạm vi; tra mạng trong phạm vi này, mức tra chỉnh qua test thật | Mở rộng hơn D-05 (D-05 chỉ cho giáo dục, đào tạo). Công cụ: Gemini (Q10) |
 | Q-PA-14 | Agent chạy trong dự án Supabase hiện có (Q1) | Câu hỏi chuyển dữ liệu ra nước ngoài (Claude API) vẫn chờ pháp lý |
 | Q-PA-15 | C: dự phòng `claude` chỉ bật tay; lượt `escalate_*` không tính lượt hỏi | |
 
@@ -241,6 +244,7 @@ Kế hoạch đầy đủ: `claude/plan-dung-agent-pal.md` trên project Parent-
 | M2 | Bộ ca kiểm thử EV- (45 câu thật + ca an toàn, từ chối, nhiều con, FREE) | Không |
 | M3 | Prompt v1 (cấu trúc cache, 9 quy tắc), đếm token | Ít |
 | M4 | Schema `kb`, script nạp, RPC tra kho, báo cáo độ phủ và thiếu nguồn | Không |
+| M4b | Khung trí nhớ 4 lớp (Q-PA-12): spec + migration bảng, phạm vi riêng/cả nhà, nguồn, xem/sửa/xóa; chưa bật | Không |
 | M5 | Tool và 3 luồng (luồng 1 → 2 → 3) | Có |
 | M6 | An toàn riêng của agent, kiểm đầu ra | Không |
 | M7 | Cổng: gọi agent, bỏ `PARENT_DISTRESS`, bật cache cho nhánh `claude`, đơn giá token | Không |
