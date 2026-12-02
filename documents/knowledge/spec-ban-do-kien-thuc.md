@@ -1,10 +1,11 @@
 # Parent-Pal: Bản đồ bộ kiến thức (tiền mang thai → 24 tuổi)
 
-Bản v5.23 — 15/11/2026. Trạng thái: **đã chốt quy tắc cấu trúc**; đã có nội dung nháp cho 0–6, 6–11, 11–15 và 15–18 tuổi (chờ chuyên gia duyệt).
+Bản v5.24 — 02/12/2026. Trạng thái: **đã chốt quy tắc cấu trúc**; đã có nội dung nháp cho 0–6, 6–11, 11–15 và 15–18 tuổi, và bộ kỹ năng mềm (chờ chuyên gia duyệt).
 
 Lịch sử thay đổi:
 - **v5.23 (15/11):** theo quyết định của chủ sản phẩm (OD-05, D-05 trong `app-design-document/progress/Owner_Decision_Log_20261115.md`): thu hẹp quy tắc "khi kho chưa có thông tin" (§1.1). Chỉ câu hỏi giáo dục, đào tạo (kể cả trường, trung tâm học) được tra mạng; thủ tục, cơ sở dịch vụ, giá chờ chính sách riêng.
-- **v5.21, v5.22 (7/11, 11/11):** kỹ năng mềm. Hai bản này hiện chỉ có trong bản sao ở project Parent-Pal trên claude.ai, chưa đưa vào repo; số v5.21 đã dùng ở đó, nên bản 15/11 đánh số v5.23.
+- **v5.24 (02/12):** đưa bộ kỹ năng mềm (v5.21, v5.22) vào repo: `documents/knowledge/soft-skills/` (9 file, nháp, người soạn AI), nguồn ở `ref-kho-nguon.md` mục 18 và 19. Mã nguồn NG-509 đến NG-529 của bản kỹ năng mềm trùng với mục 17 (Tải và phục hồi) nên được đánh lại thành NG-631 đến NG-651.
+- **v5.21, v5.22 (7/11, 11/11):** kỹ năng mềm. Hai bản này lúc đầu chỉ có trong bản sao ở project Parent-Pal trên claude.ai (đưa vào repo ở v5.24); số v5.21 đã dùng ở đó, nên bản 15/11 đánh số v5.23.
 - **v2:** trục dọc là độ tuổi; các mảng kiến thức ("làn") chạy theo trục đó.
 - **v3:** mở rộng trục tuổi: năm đầu đời vào giai đoạn 0–6 tuổi; thêm giai đoạn 18–24 tuổi.
 - **v4:** thay 9 làn bằng khung 4 tầng: 3 cấp + lớp nền → 16 nhóm → chủ đề con → mẩu kiến thức.
@@ -694,6 +695,7 @@ Mỗi mẩu có **1 nhóm chính**, tối đa **1 nhóm phụ**. Ca nào mơ h�
 | Khám trước khi chơi thể thao thi đấu, chấn động não | 1 | 12 | Sức khỏe (1/11) |
 | Mốc pháp lý theo tuổi (căn cước, nghĩa vụ quân sự, bầu cử, bằng lái) | 16 (nhãn `thủ_tục`) | 17 | Quyền, nghĩa vụ công dân (1/11) |
 | Làm thêm khi 15–18 tuổi, tài khoản ngân hàng, giao dịch dân sự | 14 (nhãn `thủ_tục`) | 16, 15 | Kỹ năng sống tự lập (1/11) |
+| Kỹ năng mềm (23 kỹ năng: tự điều hành, tương tác, tư duy, lãnh đạo, tham gia) | Theo từng kỹ năng: 2, 3, 4, 5, 6, 13, 14, 16 (bảng ở `soft-skills/content-00-tong-quan-ky-nang-mem.md`, mục 2) | Nền cho phần an toàn | Không thêm nhóm mới; mỗi kỹ năng vào nhóm gần nhất của bản đồ (7/11) |
 | Chọn môn lớp 10, thi tốt nghiệp THPT, tuyển sinh đại học | 17 (nhãn `thủ_tục`) | 8, 15 | Bước chuyển (1/11) |
 
 ## 10. Đối chiếu hệ làn v3 → khung hiện tại
