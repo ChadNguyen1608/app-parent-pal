@@ -216,21 +216,19 @@ Theo Q3: dùng đề xuất của Spec kết nối mục 11. Tóm tắt và ch�
 | Q-PA-10 | A: không gửi dữ liệu sức khỏe (D-66) | |
 | Q-PA-11 | Trần token hiện có giữ làm trần an toàn; ngân sách đợt dựng 10 USD (Q2) | |
 | Q-PA-12 | C: chưa làm trí nhớ 4 lớp ở v0.1 | |
-| Q-PA-13 | B: tra mạng theo D-05 | Cần chọn công cụ tra mạng, mục 11 câu 2 |
+| Q-PA-13 | B: tra mạng theo D-05 | Công cụ: Gemini có grounding (mục 11, Q10) |
 | Q-PA-14 | Agent chạy trong dự án Supabase hiện có (Q1) | Câu hỏi chuyển dữ liệu ra nước ngoài (Claude API) vẫn chờ pháp lý |
 | Q-PA-15 | C: dự phòng `claude` chỉ bật tay; lượt `escalate_*` không tính lượt hỏi | |
 
 ---
 
-## 11. Câu hỏi còn mở
+## 11. Quyết định bổ sung ngày 03/12/2026
 
-| # | Câu hỏi | Đề xuất mặc định |
+| # | Quyết định | Hệ quả |
 |---|---|---|
-| 1 | Cho phép agent đọc schema `kb` (chỉ nội dung kho, đã công khai trong repo) qua RPC đọc-chỉ, và có bảng bộ đệm idempotency chứa phản hồi đã ẩn danh trong 15 phút? | Có |
-| 2 | Tra mạng dùng công cụ nào? Tool web search của Claude API tính phí theo lượt tìm, không cần tài khoản mới | Dùng tool của Claude API; **tắt** tới khi M5 xong luồng chính |
-| 3 | Lời mẫu khi phụ huynh hỏi thuốc (cổng) hiện chỉ nêu 115 cho "dấu hiệu nặng". Có cần đổi thành đủ 3 số theo Q4? | Giữ 115: đây không phải tình huống nguy hiểm mà là câu hỏi về thuốc |
-
----
+| Q9 | Agent được đọc schema `kb` qua RPC đọc-chỉ; có bảng bộ đệm idempotency 15 phút (mục 5) | Làm ở M1 (bộ đệm) và M4 (kho) |
+| Q10 | Tra mạng dùng **Gemini** (Flash-Lite hoặc Gemini 3.8 Flash) với Grounding with Google Search, không dùng tool tìm kiếm của Claude | Là nhà cung cấp và tài khoản mới (Google), khóa để trong secret của Supabase. Phải dùng **gói trả phí**: gói miễn phí không có grounding và dữ liệu được dùng để cải thiện sản phẩm của Google. Truy vấn gửi đi chỉ là câu chung đã ẩn danh (Spec kết nối 6.5). Quyết định này thay mục X5 của Spec kết nối cho riêng việc tra mạng. Tắt tới khi M5 xong luồng chính |
+| Q11 | Câu hỏi về thuốc và chữa bệnh: Pal **chỉ thông báo thẳng** rằng việc này không nằm trong phạm vi đồng hành của Pal | Sửa lời mẫu `MEDICAL_DRUG` của cổng ở M7; câu chữ chờ chủ sản phẩm duyệt. Lời khẩn cấp (115, 113, 111) giữ nguyên |
 
 ## 12. Milestone
 
