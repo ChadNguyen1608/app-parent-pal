@@ -46,7 +46,7 @@ Dấu “—” biểu thị quyền không được cấp trong phạm vi thao 
 | Tạo, sửa và đồng bộ Bảng 1 | Có, thủ công | Có | — | Nhận và xem |
 | Tạo, sửa bảng phụ và dùng AI lập kế hoạch | — | Có | — | Theo quyền cá nhân |
 | Duyệt Request | — | Có | Dự kiến, chưa triển khai | Gửi theo quyền |
-| Tư vấn với Pal | Giới hạn mỗi ngày | Theo quota gói | Có, trên app người lớn (PER-03) | AI Companion khi Subscribed |
+| Tư vấn với Pal | Giới hạn mỗi ngày | Theo quota gói | Không; chỉ Owner hỏi Pal (PER-03) | AI Companion khi Subscribed |
 | Khởi tạo chuyển Owner | Có, theo điều kiện | Có, theo điều kiện | Tiếp nhận nếu đủ điều kiện | — |
 | Đọc Journal riêng tư của trẻ | — | — | — | Chủ thể được xác thực |
 
@@ -54,7 +54,7 @@ Dấu “—” biểu thị quyền không được cấp trong phạm vi thao 
 
 PER-02 · Q17, Q21 Owner Free tạo, chỉnh tay và đồng bộ một bảng cơ bản là Bảng 1. Owner vẫn quản lý FamilySpace, thành viên, thiết bị và license, đồng thời có thể trò chuyện với Pal để nhận tư vấn trong giới hạn ngày. Số lượt chưa chốt.
 
-PER-03 · Chủ sản phẩm chốt 03/12/2026. Guardian tải và dùng **app người lớn** (cùng app với Owner), đăng nhập bằng tài khoản người lớn của mình, và trò chuyện được với Pal. Khi chuyển quyền Owner (OWN-01), Guardian nhận quyền tiếp tục dùng ngay trên app đang có, không cài lại, không đổi tài khoản; Owner cũ trở thành Guardian và cũng tiếp tục dùng như vậy. Hội thoại Pal của mỗi người lớn vẫn là phạm vi riêng của người đó, không chuyển theo quyền Owner. Lượt hỏi Pal của Guardian hiện tính chung vào hạn mức ngày của FamilySpace (theo gói của Owner); cách tính riêng nếu cần sẽ chốt sau test.
+PER-03 · Chủ sản phẩm chốt 03/12/2026 (sửa cùng ngày). Guardian tải **app người lớn** (cùng app với Owner). Sau khi đăng nhập có hai lựa chọn: **Tham gia bằng QR** vào FamilySpace của một Owner khác với vai trò Guardian, hoặc **Tạo FamilySpace** mới và thành Owner (luồng 4.1). **Chỉ Owner được hỏi Pal (AI).** Guardian theo dõi lịch của trẻ và hỗ trợ duyệt, không trò chuyện với Pal. Khi chuyển quyền Owner (OWN-01), người nhận dùng tiếp trên app đang có, không cài lại, và từ đó có quyền hỏi Pal; Owner cũ trở thành Guardian. Lượt hỏi tính theo hộ (FamilySpace). AI của trẻ là phần riêng, không thuộc Pal của phụ huynh.
 
 > Sửa ngày 03/12/2026 (D-86): Guardian **không** trò chuyện với Pal; Guardian chỉ theo dõi trẻ (lịch, việc đã làm, tin con báo) và, ở gói Subscribe, duyệt yêu cầu của trẻ thay Owner (đợt sau). Phần còn lại của PER-03 giữ nguyên.
 

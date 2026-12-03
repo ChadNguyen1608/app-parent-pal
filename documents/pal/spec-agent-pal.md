@@ -14,7 +14,7 @@ Nguồn đã đọc: `CLAUDE.md`; Spec kết nối v0.1; `ParentPal_Supabase_Edg
 
 | Mục | Nội dung |
 |---|---|
-| Người dùng | Phụ huynh trên **app người lớn**: Owner và Guardian (`audience = "parent"`). Guardian tải cùng app người lớn; khi chuyển quyền Owner thì tiếp tục dùng luôn, không cài lại (FamilySpace PER-03, 03/12/2026). Hội thoại của mỗi người lớn là phạm vi riêng. Lượt hỏi tính chung theo hộ. Máy con bị cổng chặn trước; agent gặp `audience` khác hoặc thiếu thì trả `AGENT_UNSUPPORTED_AUDIENCE` |
+| Người dùng | **Chỉ Owner** của FamilySpace, trên app người lớn (`audience = "parent"`). Guardian dùng cùng app nhưng chỉ theo dõi lịch và hỗ trợ duyệt, không hỏi Pal; khi nhận chuyển quyền Owner thì hỏi được ngay, không cài lại (FamilySpace PER-03). Lượt hỏi tính theo hộ. Cổng chặn Guardian và máy con trước khi gọi agent; agent gặp `audience` khác hoặc thiếu thì trả `AGENT_UNSUPPORTED_AUDIENCE` |
 | Đầu vào | Yêu cầu đã ẩn danh từ cổng `pal-chat`, có chữ ký HMAC (Spec kết nối 3.3) |
 | Đầu ra | `reply.text` (tiếng Việt, còn nhãn `[con 1]`), `actions[]`, `sources[]`, `safety`, `usage`, `kb_version` (Spec kết nối 3.4) |
 | Phạm vi chủ đề | Giáo dục, đào tạo, sự phát triển, nghề nghiệp của trẻ (Q-PA-13, 03/12/2026). Câu ngoài phạm vi: **từ chối lịch sự**, nói Pal giúp được gì |
@@ -233,7 +233,7 @@ Chủ sản phẩm duyệt ngày 03/12/2026; câu trả lời đầy đủ ghi �
 | Q10 | Tra mạng dùng **Gemini** (Flash-Lite hoặc Gemini 3.8 Flash) với Grounding with Google Search, không dùng tool tìm kiếm của Claude | Là nhà cung cấp và tài khoản mới (Google), khóa để trong secret của Supabase. Phải dùng **gói trả phí**: gói miễn phí không có grounding và dữ liệu được dùng để cải thiện sản phẩm của Google. Truy vấn gửi đi chỉ là câu chung đã ẩn danh (Spec kết nối 6.5). Quyết định này thay mục X5 của Spec kết nối cho riêng việc tra mạng. Tắt tới khi M5 xong luồng chính |
 | Q11 | Câu hỏi về thuốc và chữa bệnh: Pal **chỉ thông báo thẳng** rằng việc này không nằm trong phạm vi đồng hành của Pal | Sửa lời mẫu `MEDICAL_DRUG` của cổng ở M7; câu chữ chờ chủ sản phẩm duyệt. Lời khẩn cấp (115, 113, 111) giữ nguyên |
 | Q12 | Tra mạng có 4 lớp chặn: (1) hỏi phụ huynh trước khi tìm, có nút bấm; (2) dùng lại kết quả trong 30 ngày cho mọi gia đình (truy vấn là câu chung, không có thông tin riêng); kết quả vào hàng đợi kiểm chứng; (3) trần lượt tìm mỗi hộ mỗi ngày FREE 1, TRIAL 3, SUBSCRIBED 5 và trần hệ thống 5.000 lượt mỗi tháng (đúng phần miễn phí của Gemini); chạm trần thì báo kho chưa có và chỉ nơi tra chính thức; (4) chỉ nâng trần khi có số đo | Làm ở M5d; trần để trong bảng setting, chỉnh sau test không cần sửa mã |
-| Q13 | Guardian dùng Pal trên app người lớn; chuyển quyền Owner thì dùng tiếp (FamilySpace PER-03) | Không đổi cổng: cổng hiện đã cho mọi người lớn trong hộ dùng Pal |
+| Q13 | Chỉ Owner hỏi Pal; Guardian theo dõi lịch, hỗ trợ duyệt (FamilySpace PER-03, sửa 03/12/2026) | Cổng hiện cho mọi người lớn trong hộ dùng Pal: sửa ở M7 để chỉ Owner (Guardian nhận lỗi `FEATURE_OFF`, app ẩn mục Pal với Guardian) |
 
 ---
 
