@@ -6,12 +6,13 @@ import { uuidv4 } from '@/data/uuid';
 import { checkCallName, parseGrade } from '@/data/validate';
 import { useApp } from '@/state/app';
 import { deletionLine } from '@/ui/deletion-status';
+import { GuardianJoin } from '@/ui/GuardianJoin';
 import { Btn, Choice, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
 import { t } from '@/content/cau-chu';
 
 // Lần đầu sau khi đăng nhập (D-85): màn chính hai lựa chọn — tạo FamilySpace mới (gói Free, người tạo là Owner) hoặc tham gia FamilySpace đã có.
-// Tham gia bằng mã mời chưa mở (chờ phần Guardian); nút dẫn tới màn báo sắp mở.
+// Tham gia (D-86): quét QR của Owner hoặc nhập mã 6 số, vào ngay với vai Guardian (ui/GuardianJoin).
 // Tạo mới: tạo hộ (family_create) rồi hồ sơ con tối thiểu (PA-04 rút gọn).
 // D-73: không còn màn đồng ý (PA-02). Máy chủ (child_create) tự ghi đồng ý lõi và hai mục riêng (sức khỏe, con báo bố mẹ) mặc định
 // trong cùng giao dịch; phụ huynh tắt sau trong Cài đặt dữ liệu. PA-05..07 thuộc task sau. Chỉ nhập tên gọi, không họ tên đầy đủ.
@@ -89,13 +90,7 @@ export default function BatDau() {
   }
 
   if (!householdId && mode === 'tham_gia') {
-    return (
-      <Screen>
-        <H1>{t('pa04.tieu_de.tham_gia_familyspace')}</H1>
-        <Notice kind="info">{t('pa04.doan.tham_gia_sap_mo')}</Notice>
-        <Btn label={t('pa04.nut.quay_lai')} kind="secondary" onPress={() => setMode('chon')} />
-      </Screen>
-    );
+    return <GuardianJoin onBack={() => setMode('chon')} />;
   }
 
   if (!householdId) {

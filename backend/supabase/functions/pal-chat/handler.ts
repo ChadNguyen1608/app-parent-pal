@@ -24,6 +24,7 @@ function stateError(state: string): ApiError | null {
   switch (state) {
     case 'OFF': return new ApiError('FEATURE_OFF', 'PAL-FLAG', 'Tính năng trò chuyện với Pal đang tắt.');
     case 'NO_HOUSEHOLD': return new ApiError('FORBIDDEN', 'PAL-HH', 'Bạn chưa thuộc gia đình nào.');
+    case 'NOT_OWNER': return new ApiError('FORBIDDEN', 'PAL-ROLE', 'Chỉ người quản lý gia đình trò chuyện với Pal.');   // D-86: Guardian chỉ theo dõi
     case 'FROZEN': return new ApiError('FROZEN', 'BR-FAM-054', 'Gia đình đang tạm dừng, chưa thay đổi được.');
     case 'NO_CONSENT': return new ApiError('FORBIDDEN', 'PAL-CONSENT', 'Cần đồng ý lập lịch cho ít nhất một con trước khi trò chuyện với Pal.');
     default: return null;

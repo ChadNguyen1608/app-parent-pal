@@ -193,7 +193,7 @@ describe('PAL-RATE: số câu mỗi phút mỗi người', { skip }, () => {
     rejected(res, 'RATE_LIMITED', 'PT429', 'PAL-RATE');
     const ok = run(QL, `select ${one.call}::text; ${quota()}`, { setup: lim + one.setup });
     assert.equal(stateOf(ok, 1), 'RATE');
-    assert.equal(stateOf(run(NL, quota(), { setup: lim })), 'OK');
+    assert.equal(stateOf(run(NL, quota(), { setup: lim })), 'NOT_OWNER');   // D-86: người lớn không phải Owner không hỏi Pal
   });
 });
 
@@ -271,7 +271,7 @@ describe('PAL-REC: ghi một lượt hỏi-đáp', { skip }, () => {
     const wrongChild = rec({ conv: CONV_HOA, child: BIN });
     rejected(run(QL, `select ${wrongChild.call}`, { setup: wrongChild.setup }), 'VALIDATION', 'PT422', 'PAL-CHILD');
     const noAccess = rec({ child: BIN });
-    rejected(run(NL, `select ${noAccess.call}`, { setup: noAccess.setup }), 'NOT_FOUND', 'PT404', 'PAL-CHILD');
+    rejected(run(QL, `select ${rec({ child: '00000000-0000-4000-8000-000000000303' }).call}`, { setup: rec({ child: '00000000-0000-4000-8000-000000000303' }).setup }), 'NOT_FOUND', 'PT404', 'PAL-CHILD');
   });
   it('PAL-REC-04: cờ lạ bị CSDL từ chối; lượt tính phí thiếu token/model bị VALIDATION; nội dung rỗng bị VALIDATION', () => {
     const bad = rec({ flags: ['CO_LA'] });

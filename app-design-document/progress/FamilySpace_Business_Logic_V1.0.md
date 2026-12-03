@@ -56,6 +56,8 @@ PER-02 · Q17, Q21 Owner Free tạo, chỉnh tay và đồng bộ một bảng c
 
 PER-03 · Chủ sản phẩm chốt 03/12/2026 (sửa cùng ngày). Guardian tải **app người lớn** (cùng app với Owner). Sau khi đăng nhập có hai lựa chọn: **Tham gia bằng QR** vào FamilySpace của một Owner khác với vai trò Guardian, hoặc **Tạo FamilySpace** mới và thành Owner (luồng 4.1). **Chỉ Owner được hỏi Pal (AI).** Guardian theo dõi lịch của trẻ và hỗ trợ duyệt, không trò chuyện với Pal. Khi chuyển quyền Owner (OWN-01), người nhận dùng tiếp trên app đang có, không cài lại, và từ đó có quyền hỏi Pal; Owner cũ trở thành Guardian. Lượt hỏi tính theo hộ (FamilySpace). AI của trẻ là phần riêng, không thuộc Pal của phụ huynh.
 
+> Sửa ngày 03/12/2026 (D-86): Guardian **không** trò chuyện với Pal; Guardian chỉ theo dõi trẻ (lịch, việc đã làm, tin con báo) và, ở gói Subscribe, duyệt yêu cầu của trẻ thay Owner (đợt sau). Phần còn lại của PER-03 giữ nguyên.
+
 Owner Subscribed có thể tạo và sửa bảng phụ, lập kế hoạch chi tiết, dùng Pal để hỗ trợ lộ trình, cột mốc, điều chỉnh kế hoạch và đánh giá phát triển hoặc kết quả. Phạm vi kiểm tra cân bằng cho Bảng 1 cần làm rõ.
 
 ## 3  Phân bổ license và chuyển Owner

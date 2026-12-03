@@ -154,13 +154,40 @@ test('thỏa thuận (D-76): không đồng ý thì không đi tiếp, chỉ đ�
   await expect(page.getByRole('heading', { name: 'Thỏa thuận sử dụng' }).last()).toBeVisible();
 });
 
-test('màn chính (D-85): tham gia FamilySpace đã có báo sắp mở, Quay lại về màn chính', async ({ page }) => {
+test('tham gia FamilySpace (D-86): nhập tên và mã mời 6 số, vào với vai Guardian; không có tab Lên kế hoạch, không quản lý gói, PIN', async ({ page }) => {
   await dangNhap(page);
   await page.getByRole('button', { name: 'Tham gia FamilySpace đã có' }).click();
   await expect(page.getByRole('heading', { name: 'Tham gia FamilySpace đã có' })).toBeVisible();
-  await expect(page.getByText(/Tính năng này sắp mở/)).toBeVisible();
-  await page.getByRole('button', { name: 'Quay lại' }).click();
-  await expect(page.getByRole('heading', { name: 'Bạn muốn bắt đầu thế nào?' })).toBeVisible();
+  await page.getByRole('textbox', { name: 'Cách gọi bạn' }).fill('anh Minh');
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).click();
+  await page.getByRole('textbox', { name: 'Mã mời 6 số' }).fill('000000');
+  await page.getByRole('button', { name: 'Tham gia', exact: true }).click();
+  await expect(page.getByText(/Mã mời không đúng hoặc đã hết hạn/)).toBeVisible();
+  await page.getByRole('textbox', { name: 'Mã mời 6 số' }).fill('246810');
+  await page.getByRole('button', { name: 'Tham gia', exact: true }).click();
+  await page.getByRole('tab', { name: /Gia đình$/ }).click();
+  await expect(page.getByText(/Bạn là Guardian của gia đình này/).filter({ visible: true })).toBeVisible();
+  await expect(page.getByRole('tab', { name: /Lên kế hoạch$/ })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /PIN/ }).filter({ visible: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /Thông báo của con/ }).filter({ visible: true }).first()).toBeVisible();
+});
+
+test('mời Guardian (D-86): Owner mở Người lớn trong gia đình, Mời Guardian hiện QR, đổi sang mã 6 số, hủy lời mời', async ({ page }) => {
+  await dangNhap(page, 'SUBSCRIBED');
+  await themCon(page);
+  await page.getByRole('button', { name: 'Lưu' }).click();
+  await vaoAppNgay(page);
+  await page.getByRole('tab', { name: /Gia đình$/ }).click();
+  await page.getByRole('button', { name: 'Người lớn trong gia đình' }).filter({ visible: true }).click();
+  await expect(page.getByText('Gia đình chưa có Guardian.').filter({ visible: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Mời Guardian' }).filter({ visible: true }).click();
+  await expect(page.getByLabel('Mã QR mời Guardian').filter({ visible: true })).toBeVisible();
+  await expect(page.getByText(/^Mã hết hạn lúc \d\d:\d\d\.$/).filter({ visible: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Dùng mã 6 số thay cho QR' }).filter({ visible: true }).click();
+  await expect(page.getByText('246810').filter({ visible: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Hủy lời mời' }).filter({ visible: true }).click();
+  await expect(page.getByText('246810').filter({ visible: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Mời Guardian' }).filter({ visible: true })).toBeVisible();
 });
 
 test('đăng nhập (D-85): báo mã dùng được 10 phút, nút gửi lại mã chờ 60 giây', async ({ page }) => {

@@ -33,6 +33,7 @@ export const PAL_TEXT = {
   busy: t('pa22.busy.pal_dang_ban_ban_thu'),
   rate: t('pa22.rate.ban_nhan_hoi_nhanh_cho'),
   noHousehold: t('pa22.no_household.ban_can_tao_gia_dinh'),
+  notOwner: t('pa22.not_owner.chi_owner'),
   safetyTag: t('pa22.safety_tag.thong_tin_ho_tro'),
 } as const;
 
@@ -46,6 +47,7 @@ export function palBlockedText(q: PalQuota | null): string | null {
     case 'FROZEN': return PAL_TEXT.frozen;
     case 'NO_CONSENT': return PAL_TEXT.noConsent;
     case 'NO_HOUSEHOLD': return PAL_TEXT.noHousehold;
+    case 'NOT_OWNER': return PAL_TEXT.notOwner;
     case 'QUOTA': return PAL_TEXT.noMore;
     case 'TOKENS': return PAL_TEXT.noMore;
     case 'BUSY': return PAL_TEXT.busy;

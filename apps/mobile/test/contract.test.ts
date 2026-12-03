@@ -162,6 +162,10 @@ async function driveApi(): Promise<Call[]> {
     export_request: { ok: true },
     child_setting_get: { ok: true, ai_chat_enabled: false },
     child_setting_set: { ok: true, key: 'ai_chat_enabled', value: true, changed: true },
+    guardian_invite_create: { ok: true, invitation_id: 'i', kind: 'QR', token: 'AAAAAAAAAAAAAAAAAAAAAA', payload: 'ppal:invite:v1:AAAAAAAAAAAAAAAAAAAAAA', code: null, expires_at: 'x', ttl_minutes: 10 },
+    guardian_invite_cancel: { ok: true, cancelled: 1 },
+    guardian_join: { ok: true, household_id: 'h', member_id: 'm', role: 'SUPPORTER', call_name: 'x' },
+    guardian_remove: { ok: true, replay: false, member_id: 'm' },
   };
   /** Truy vấn giả: mọi bộ lọc trả chính nó; await ra danh sách rỗng; maybeSingle ra null. */
   const query = (table: string, columns: string) => {
@@ -203,6 +207,11 @@ async function driveApi(): Promise<Call[]> {
   await api.pairConfirm('c', '123456');
   await api.pairQrCreate('c', '246801');
   await api.childDevices('c');
+  await api.guardianInviteCreate('QR');
+  await api.guardianInviteCancel();
+  await api.guardianJoin('ppal:invite:v1:AAAAAAAAAAAAAAAAAAAAAA', 'x');
+  await api.guardianRemove('m');
+  await api.listAdults();
   await api.deviceReport({ model: 'Pixel 7', osName: 'Android', osVersion: '14', appVersion: '0.1.0' }, 1);
   await api.pairQrRedeem('ppal:pair:v1:AAAAAAAAAAAAAAAAAAAAAA');
   await api.pinSet('246801');

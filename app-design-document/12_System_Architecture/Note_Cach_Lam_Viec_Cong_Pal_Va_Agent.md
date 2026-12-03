@@ -45,6 +45,7 @@ App (chỉ gọi pal-chat, không giữ khóa)
 - Backend coi **mọi phiên ẩn danh là máy con** và chặn Pal. Giữ nguyên quy tắc này.
 - Không có Guest. Người lớn muốn dùng Pal **phải đăng nhập bằng email + mã OTP** và thuộc một FamilySpace.
 - Phân quyền Pal cho người lớn dựa vào bảng thành viên (`members`, vai trò) và gói, không dựa vào cờ ẩn danh.
+- **Chỉ Owner (`PRIMARY`) dùng Pal** (D-86). Guardian (`SUPPORTER`) chỉ theo dõi: `private.pal_state` trả `NOT_OWNER`, `pal-chat` báo FORBIDDEN `PAL-ROLE` và không gọi agent. Vì vậy agent không cần xử lý người hỏi là Guardian.
 - Tài khoản chưa thuộc FamilySpace nào **không dùng được Pal** (D-85). Muốn dùng Pal thì tạo FamilySpace Free hoặc tham gia một FamilySpace. Hợp đồng kết nối không cần thêm đường riêng.
 
 ### 3.3. Deploy `pal-agent`
