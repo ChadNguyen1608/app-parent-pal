@@ -8,6 +8,7 @@ import { getApi } from '../data';
 import { parseAuthLink } from '../data/auth-link';
 import { ApiError, errorMessage } from '../data/errors';
 import { readDeviceInfo } from '../data/device-info';
+import { registerPush, unregisterPush } from '../data/push';
 import { uuidv4 } from '../data/uuid';
 import type { Api, Binding, ChildAccess, Home, SessionInfo, SpaceInfo, TermsStatus } from '../data/types';
 import { APP_VARIANT } from '../variant';
@@ -249,6 +250,21 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
     return () => sub.remove();
   }, [api, touchEligible]);
 
+  // T3.5: thông báo đẩy. Người lớn đã có gia đình, hoặc máy con đã vào app: đăng ký token FCM của máy (mỗi phiên một lần),
+  // và mỗi lần mở app thì nhờ máy chủ gửi các thông báo còn chờ của gia đình (gửi lại hàng chưa gửi được).
+  const pushEligible = isParent ? Boolean(parentSession && home) : childStage === 'ready';
+  const pushUser = session?.userId ?? null;
+  useEffect(() => {
+    if (!pushEligible || !pushUser) return;
+    void registerPush(api);
+    const kick = () => void api.notifyKick();
+    kick();
+    const sub = AppState.addEventListener('change', (st) => {
+      if (st === 'active') kick();
+    });
+    return () => sub.remove();
+  }, [api, pushEligible, pushUser]);
+
   // Máy con: có phiên ẩn danh thì hỏi máy chủ đã ghép chưa.
   const childSession = !isParent && session ? session : null;
   useEffect(() => {
@@ -376,6 +392,7 @@ function Inner({ api, children }: { api: Api; children: ReactNode }) {
       plan,
       refreshPlan,
       signOut: async () => {
+        await unregisterPush(api);
         await api.auth.signOut();
         setSession(null);
       },

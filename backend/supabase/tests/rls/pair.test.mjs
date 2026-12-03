@@ -576,9 +576,10 @@ describe('FR01-T: hủy liên kết, PIN, epoch (T1.6; FR-01; AC-FAM-13..15; c�
     const o = J(r);
     assert.deepEqual(Object.keys(o).sort(), ['epoch', 'ok', 'replay', 'unlinked']);
     assert.ok(!JSON.stringify(o).includes(PIN));
-    // hàm không tạo hàng đợi thông báo hay token: chưa có bảng nào; ghi nhận bằng việc commit chỉ đụng device_bindings/pairing_codes
-    const tables = admin(`select count(*) from information_schema.tables where table_schema in ('app','private') and (table_name ilike '%notif%' and table_name <> 'notifications') or table_name ilike '%push%'`);
-    assert.equal(tables.rows[0], '0');
+    // T3.5: hủy liên kết xóa luôn token thông báo của máy đó (trigger), máy bị hủy không nhận đẩy nữa
+    const tok = run(DEV_NA, `select app.push_register('fcm-token-gia-0009:APA91b_test'); ${unlink(DEV_NA)}; reset role; select count(*) from private.push_tokens`, { setup: PIN_NA });
+    assert.ok(tok.ok, tok.err);
+    assert.equal(tok.rows.at(-1), '0');
   });
 
   it('FR01-T05 / FR01-T07: cùng hộ ghép lại sau hủy bằng mã mới - bình thường, epoch lớn hơn mọi liên kết cũ, không thừa hưởng id cũ', () => {

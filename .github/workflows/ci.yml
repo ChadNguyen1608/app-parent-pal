@@ -37,10 +37,10 @@ jobs:
           deno-version: v2.x
       - name: Kiểu (deno check)
         working-directory: backend/supabase/functions
-        run: deno check _tests/schedule.test.ts */index.ts
+        run: deno check _tests/schedule.test.ts _tests/pal.test.ts _tests/notify.test.ts */index.ts
       - name: Test Edge Function (Deno)
         working-directory: backend/supabase/functions
-        run: deno test --allow-read --allow-run=node _tests/schedule.test.ts
+        run: deno test --allow-read --allow-run=node _tests/schedule.test.ts _tests/pal.test.ts _tests/notify.test.ts
 
   mobile-e2e:
     # Test component, E2E và so ảnh cho apps/mobile trên bản web (dữ liệu giả), không cần máy Android.

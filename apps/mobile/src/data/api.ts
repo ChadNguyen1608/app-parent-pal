@@ -475,6 +475,22 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       });
     },
 
+    async pushRegister(token, platform) {
+      await rpcOk('push_register', { p_token: token, p_platform: platform });
+    },
+
+    async pushUnregister(token) {
+      await rpcOk('push_unregister', { p_token: token });
+    },
+
+    async notifyKick() {
+      try {
+        await client.functions.invoke('notify-dispatch', { body: {} });
+      } catch {
+        // gửi đẩy là việc phụ: lỗi thì lần sau gửi lại, không làm hỏng thao tác chính
+      }
+    },
+
     async childDevices(childId) {
       const o = await rpcOk('child_devices', { p_child: childId });
       const max = asInt(o.device_max);

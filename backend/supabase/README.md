@@ -594,3 +594,31 @@ select app.pal_set_enabled(true);                                         -- b�
 ### Giới hạn bản đầu
 
 `purge_household`/`purge_child` ở migration Pal xóa đủ bảng của T3.2 + Pal + `household_plans` (D-68), không xóa `trial_claims`. Chưa tìm vector; không gửi dữ liệu sức khỏe; phạm vi hội thoại chỉ `RIENG`; danh sách từ khóa an toàn và câu trả lời tĩnh chờ chuyên gia xem (cổng B-6); đột biến m150..m169 và m230..m234 (m233, m234: nối gói thật, my_plan; main đã dùng m170, m171 cho gói).
+
+## D-86: Guardian (03/12/2026)
+
+- Owner mời: `app.guardian_invite_create('QR' | 'CODE')`, hạn 10 phút (`guardian_invite_ttl_minutes`), chỉ lưu HMAC trong `app.invitations`. Hủy: `app.guardian_invite_cancel()`.
+- Người lớn tham gia: `app.guardian_join(mã QR hoặc 6 số, tên gọi)`. Vào ngay vai `SUPPORTER`, grant `MD-LICH` và `MD-CONBAO` cho mọi trẻ (trẻ thêm sau tự có, cột `members.sees_all_children`).
+- Owner gỡ: `app.guardian_remove(member)`. Guardian tự rời: `app.deletion_request('NGUOI_LON_ROI', null, true)`.
+- Một người một gia đình đang tham gia: chỉ mục `members_one_active_per_user`. Setting `adult_max_families` = 1.
+- Guardian không hỏi Pal: `private.pal_state` trả `NOT_OWNER`.
+- Dọn tài khoản trong `job_daily`: `private.job_auth_cleanup` (chưa nhập OTP quá 24 giờ, máy con chưa từng ghép quá 7 ngày).
+
+## T3.5: thông báo đẩy FCM (03/12/2026)
+
+### Luồng
+
+1. Tin cần đẩy nằm trong hàng đợi `app.notifications` (đã có từ T3.2): `con_bao` cho Owner và Guardian, `lich_moi` và `goi_doi` cho máy con.
+2. Mỗi máy đăng ký token FCM của mình: `app.push_register(token, 'android')`; đăng xuất thì `app.push_unregister`. Token nằm ở `private.push_tokens`, không vai nào đọc. Người lớn rời hoặc bị gỡ, máy con bị thu hồi: token bị xóa ngay (trigger).
+3. Sau khi tạo tin, app gọi Edge Function **`notify-dispatch`** (thân rỗng). Hàm hỏi `app.notify_scope()` bằng JWT người gọi để biết gia đình, rồi dùng khóa service_role (Supabase cấp sẵn) gọi `app.notify_claim` / `app.notify_report` (chỉ service_role) để lấy hàng chờ của đúng gia đình đó kèm token, gửi FCM HTTP v1, ghi kết quả.
+4. App cũng gọi `notify-dispatch` mỗi lần mở app, để gửi lại tin chưa gửi được. Gửi lỗi tối đa `notify_max_attempts` lần; tin cũ hơn `notify_max_age_hours` thì bỏ.
+5. Nội dung đẩy chỉ `{type, id}` và một câu chung, không tên con, không loại tin. Câu chữ ở `functions/_shared/fcm.ts` (tạm, chờ duyệt).
+
+### Việc chủ sản phẩm cần làm để đẩy chạy thật
+
+1. Firebase project: thêm **hai app Android** với tên gói `vn.parentbestpal.parent` và `vn.parentbestpal.child`, tải `google-services.json` (một file chứa cả hai app), đặt ở `key\google-services.json` cho `scripts/build-local.ps1` (hoặc biến file `GOOGLE_SERVICES_JSON` trên EAS). Không commit file này.
+2. Firebase → Project settings → Service accounts → Generate new private key. Mở Supabase → Edge Functions → Secrets, thêm secret **`FCM_SERVICE_ACCOUNT`** với toàn bộ nội dung file JSON. Không gửi qua chat, không commit.
+3. Chạy workflow "Deploy Edge Function lên Supabase", chọn `notify-dispatch` (hoặc `tat-ca`), và workflow "Đẩy migration lên Supabase".
+4. Build lại APK cả hai app.
+
+Chưa có `FCM_SERVICE_ACCOUNT` thì `notify-dispatch` trả `skipped: NO_FCM` và giữ nguyên hàng đợi; chưa có `google-services.json` thì app bỏ qua đăng ký token. Nhắc giờ cục bộ trên máy con không phụ thuộc phần này.
