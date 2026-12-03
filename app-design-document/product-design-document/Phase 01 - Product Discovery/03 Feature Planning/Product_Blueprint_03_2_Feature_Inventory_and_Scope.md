@@ -384,7 +384,6 @@ Các mục này là câu hỏi phải kiểm chứng, **không phải kết qu�
 
 **Nguồn quyết định:** `Feature_3_2_L3_Coverage_Audit_REVIEW.md`, `Feature_3_2_L3_Issue_Resolution_Round_1_REVIEW.md`, `Feature_3_2_L3_Resolution_Decision_Log_APPROVED.md`, `Feature_3_2_Proposed_Canonical_Diff_v2_REVIEW.md`, Package A–E và `Feature_3_2_Consolidation_Decision_Log_APPROVED.md`.
 
+## Thay đổi 03/12/2026: định danh và đăng nhập (D-85)
 
-
-## Amendment 2026-12-03 — Identity & Trial
-F01-G01 Account & Authentication: bỏ anonymous Guest, guest migration và password login trong MVP; local-only intro, email OTP, persistent refresh session, account tồn tại ngoài FamilySpace. Child pairing only; giữ child identity/device principal riêng. AI Trial là account-level entitlement độc lập Seat/license, quota một lần, mất vĩnh viễn sau khi trở thành thành viên, tư vấn chung không lưu lịch sử dài hạn hay hồ sơ trẻ. Google/Apple deferred. Không cấp ID L4 mới trước mapping review; xem Business Logic V1.1 addendum.
+**F01-G01 Account & Authentication:** bỏ Guest, bỏ chuyển đổi tài khoản khách và đăng nhập bằng mật khẩu ở MVP. App người lớn: mở app là đăng ký hoặc đăng nhập bằng email và OTP 6 số, phải xác minh mới dùng app; phiên được giữ và tự gia hạn. Tài khoản chưa thuộc FamilySpace chỉ có màn chính hai lựa chọn: tham gia FamilySpace đã có hoặc tạo FamilySpace mới (Free, ai cũng tạo được). Không có lượt Pal ngoài FamilySpace. App con: chỉ ghép máy, định danh ẩn danh kỹ thuật không phải tài khoản khách. Guardian gói Free xem lịch, không có hỗ trợ duyệt. Google, Apple để sau. Chưa cấp mã L4 mới. Chi tiết: `Phase 03 - System Design/08 Business Logic/Identity_Authentication_Business_Logic_V1.1.md`.

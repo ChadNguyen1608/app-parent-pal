@@ -274,5 +274,6 @@ Mỗi Use Case trước khi được coi `REVIEWED` cần:
 
 **CHƯA THỰC HIỆN:** chấm điểm L3/L4 chính thức, chọn MVP, đặc tả kỹ thuật/API/data schema, giải quyết toàn bộ MR, chỉnh sửa 3.2 do FI issues. Không bắt đầu 3.5.
 
-## Amendment 2026-12-03
-UC-001 onboarding: local-only intro → verified email OTP → explicit create/join FamilySpace → pairing Child. UC-007/017/023 và mọi use case family phải kiểm tra membership/permission/entitlement; không Guest. Pre-family trial chỉ tư vấn chung, một quota cố định, chấm dứt vĩnh viễn khi từng trở thành thành viên. Không lưu lịch sử dài hạn/child profile. Chi tiết kỹ thuật và mapping ID mới chờ review.
+## Thay đổi 03/12/2026 (D-85)
+
+**UC-001** (làm quen lần đầu): email và OTP → thỏa thuận (D-76) → màn chính: tham gia FamilySpace đã có hoặc tạo FamilySpace Free → gán Seat → ghép máy trẻ. **UC-007, UC-017, UC-023** và mọi use case của gia đình kiểm tra thành viên, quyền và gói; không có Guest. Chi tiết: `Phase 03 - System Design/08 Business Logic/Identity_Authentication_Business_Logic_V1.1.md`.

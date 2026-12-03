@@ -260,7 +260,6 @@ Tổng số bản sao: 152.
 | --- | --- |
 | [documents/app/ref-nhat-ky-test.md](../../documents/app/ref-nhat-ky-test.md) | [ref-nhat-ky-test.md](Phase%2006%20-%20Testing%20and%20QA/20%20Device%20and%20Compatibility%20Testing/ref-nhat-ky-test.md) |
 
+## 03/12/2026: bỏ Guest, định danh và đăng nhập
 
-
-## 2026-12-03 — Authentication & AI Trial
-Owner approved AUTH-Q1–Q6; updated Child App rules and User Flows 4.0–4.2, Feature Inventory and Use Case Mapping with amendment. Business Logic V1.1 addendum overrides conflicting authentication only. Original FamilySpace DOCX retained. Full Markdown conversion of DOCX and broader historical/architecture reconciliation still outstanding; technical review required. No runtime implementation changes.
+Hoàn tác commit `92006fb` theo yêu cầu chủ sản phẩm, soạn lại bằng tiếng Việt theo hướng bỏ đăng nhập khách và xử lý các điểm của bài rà kỹ thuật. Chủ sản phẩm mô tả lại luồng: đăng ký và xác minh email → màn chính hai lựa chọn (tham gia hoặc tạo FamilySpace) → FamilySpace Free. Bỏ lượt Pal ngoài FamilySpace; "Dùng thử FamilySpace" đổi tên thành "Dùng thử Subscribe". Sửa: 4.0, 4.1 (v0.8), 4.2 (v0.4), 4.4, Feature Inventory 3.2, Use Case Mapping 3.4, Child App Authentication (mục 13), thêm `Phase 03 - System Design/08 Business Logic/Identity_Authentication_Business_Logic_V1.1.md`. Quyết định: D-85. Không đổi mã.
