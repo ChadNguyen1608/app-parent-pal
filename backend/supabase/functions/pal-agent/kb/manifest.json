@@ -1,0 +1,21 @@
+{
+  "kb_version": "kb-2026-12-03.2",
+  "sha256": "a7c5f46c32b78a8d688524aeec3b708b9fa1b82a990d99fe5165a2e3d3440bf2",
+  "built_from": "repo",
+  "chunks": 1978,
+  "counts": {
+    "kien_thuc_tuoi": 210,
+    "kien_thuc_nen": 23,
+    "phuong_phap": 127,
+    "thu_tuc": 69,
+    "theo_mua": 10,
+    "ky_nang_mem": 1117,
+    "hoat_dong": 101,
+    "yeu_to": 40,
+    "phuong_phap_bang": 23,
+    "cong_cu": 52,
+    "bai_luyen": 174,
+    "uu_tien": 32
+  },
+  "unsourced": 1145
+}
