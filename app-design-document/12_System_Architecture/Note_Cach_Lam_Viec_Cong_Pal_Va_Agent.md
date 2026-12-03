@@ -2,7 +2,7 @@
 
 - Ngày: 03/12/2026. Quyết định: D-84 trong `app-design-document/progress/Owner_Decision_Log_20261115.md`.
 - Người soạn: AI (Claude, agent dựng backend và app). Chủ sản phẩm đã duyệt 3 điểm ở mục 3.
-- Đọc cùng: `Spec_Ket_Noi_Pal_Agent_v0.1.md` (hợp đồng kết nối), `documents/pal/spec-agent-pal.md` (spec agent), kế hoạch agent `claude/plan-dung-agent-pal.md` (project Parent-Pal trên claude.ai).
+- Đọc cùng: `Spec_Ket_Noi_Pal_Agent_v0.1.md` (hợp đồng kết nối), `agent-design-document/spec-agent-pal.md` (spec agent), kế hoạch agent `claude/plan-dung-agent-pal.md` (project Parent-Pal trên claude.ai).
 
 ## 1. Hai bên là ai
 

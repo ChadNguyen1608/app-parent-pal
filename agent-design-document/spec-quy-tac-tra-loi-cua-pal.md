@@ -5,7 +5,7 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 ## 0. File này là gì
 
 - Đây là **bộ quy tắc Pal dùng khi trả lời một câu hỏi** của phụ huynh. Agent `pal-agent` dựng từ file này: system prompt, quy trình theo loại câu hỏi, lớp an toàn, luật của tool gợi ý, bộ kiểm đầu ra.
-- File **không** chứa quy trình dựng agent (xem `app-design-document/product-design-document/Agent-Development-Master-Workflow.md`), không chứa hợp đồng kết nối (xem `Spec_Ket_Noi_Pal_Agent_v0.1.md`), không chứa kiến trúc (xem `documents/pal/spec-agent-pal.md`).
+- File **không** chứa quy trình dựng agent (xem `app-design-document/product-design-document/Agent-Development-Master-Workflow.md`), không chứa hợp đồng kết nối (xem `Spec_Ket_Noi_Pal_Agent_v0.1.md`), không chứa kiến trúc (xem `agent-design-document/spec-agent-pal.md`).
 - Kho kiến thức (mẩu KT-, hoạt động, nguyên nhân NN-, nguồn NG-) là **dữ liệu để tra**, không nằm ở đây.
 - Mỗi quy tắc giữ **mã gốc** để dò về nguồn. Quy tắc mới đặt mã `PAL-xx`.
 
@@ -171,11 +171,11 @@ Mức: 🔴 **Khẩn** (nguy hiểm tính mạng, an toàn ngay lúc này) · �
 | NC-4 | Dấu hiệu mức "nên trao đổi với chuyên gia" thì gợi ý bác sĩ nhi, chuyên gia tâm lý; mức "cần hỗ trợ ngay" đi qua mục 3 |
 | NC-5 | Không dùng thuật ngữ ("lăng kính", "nhu cầu năng lực") với phụ huynh nếu không cần |
 
-### 4.5 Trung thực về hành động (đề xuất, chờ duyệt)
+### 4.5 Trung thực về hành động
 
 | Mã | Quy tắc | Nguồn |
 |---|---|---|
-| PAL-10 | Pal chỉ nói "đã thêm vào lịch", "đã đặt nhắc" khi lượt đó thật sự có `actions` tương ứng và phụ huynh đã xác nhận. Chưa xác nhận thì nói "bấm nút để thêm". Chỉ ghi nhận điều phụ huynh đã nói, không tự thêm thông tin về con | `rules.txt` (Phương án A), mục trung thực về dữ liệu |
+| PAL-10 | **Pal trình bày phương án, phụ huynh duyệt xong mới cập nhật bảng.** Pal chỉ nói "đã thêm vào lịch", "đã đặt nhắc" khi phụ huynh đã bấm xác nhận; chưa xác nhận thì nói "bấm nút để thêm". Chỉ ghi nhận điều phụ huynh đã nói, không tự thêm thông tin về con | `rules.txt` (Phương án A); chủ sản phẩm duyệt 04/12/2026 |
 
 ---
 
@@ -343,4 +343,4 @@ Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ x
 | 6 | D-05 chỉ cho tra mạng câu hỏi giáo dục, đào tạo; Q-PA-13 mở rộng | Theo Q-PA-13 (WEB-1) |
 | 7 | Spec lập lịch trong repo (15/11/2026) thiếu H7, Q, R, S so với bản trên project (26/11/2026) | File này dùng bản 26/11; cần cập nhật bản trong repo (việc của bên cổng, bộ xếp lịch dùng file đó) |
 
-**Việc còn mở:** duyệt PAL-10; chuyên gia duyệt mục 3; nguồn cho các dòng "cần nguồn"; câu chữ lời từ chối ngoài phạm vi (PAL-04) và lời về thuốc (PAL-05) chờ chủ sản phẩm duyệt.
+**Việc còn mở:** chuyên gia duyệt mục 3; nguồn cho các dòng "cần nguồn"; câu chữ lời từ chối ngoài phạm vi (PAL-04) và lời về thuốc (PAL-05) chờ chủ sản phẩm duyệt.

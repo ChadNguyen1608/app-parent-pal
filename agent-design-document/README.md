@@ -4,6 +4,9 @@ Thư mục chứa tài liệu dùng để dựng agent AI Pal (`pal-agent`). Ng�
 
 | File | Nội dung |
 |---|---|
+| `spec-agent-pal.md` | Spec agent `pal-agent`: nhiệm vụ, kiến trúc trên Supabase, kho kiến thức, prompt, chi phí, quyết định 03–04/12/2026 |
 | `spec-quy-tac-tra-loi-cua-pal.md` | Bộ quy tắc Pal dùng khi trả lời: phạm vi, an toàn (AT-01..16), nguyên tắc trò chuyện, quy trình LH-02, gợi ý hoạt động, lịch, tra mạng, quyền riêng tư, đầu ra |
 
-Liên quan: `documents/pal/spec-agent-pal.md` (spec agent, kiến trúc), `app-design-document/12_System_Architecture/Spec_Ket_Noi_Pal_Agent_v0.1.md` (hợp đồng cổng–agent), `app-design-document/product-design-document/Agent-Development-Master-Workflow.md` (quy trình dựng agent, không phải quy tắc trả lời).
+Liên quan: `app-design-document/12_System_Architecture/Spec_Ket_Noi_Pal_Agent_v0.1.md` (hợp đồng cổng–agent), `app-design-document/product-design-document/Agent-Development-Master-Workflow.md` (quy trình dựng agent, không phải quy tắc trả lời).
+
+Quy ước: mọi tài liệu do bên agent (dựng AI Pal) soạn đặt trong thư mục này (chủ sản phẩm chốt 04/12/2026).
