@@ -40,6 +40,7 @@ create table auth.users (
   role text,
   email text,
   is_anonymous boolean not null default false,
+  email_confirmed_at timestamptz,   -- như Supabase Auth: có giá trị khi người dùng đã nhập đúng OTP
   created_at timestamptz not null default now()
 );
 grant usage on schema auth to anon, authenticated, service_role;

@@ -52,6 +52,7 @@ export const TABLE_READS = {
   purpose_state: 'child_id, purpose_code, state, active_since',
   deletion_requests: 'id, scope, child_id, accepted_at, state',
   members_names: 'id, call_name',
+  members_adults: 'id, user_id, call_name, role',
   child_health_notes: 'id, child_id, kind, content, declared_by_member_id, declared_by_role, declared_at, source_note, active',
   child_alerts: 'id, child_id, kind, created_at, seen_at',
 } as const;
@@ -75,7 +76,7 @@ const asObj = (v: unknown): Obj => (typeof v === 'object' && v !== null ? (v as 
 const asStr = (v: unknown): string | null => (typeof v === 'string' && v !== '' ? v : null);
 const asInt = (v: unknown): number | null => (typeof v === 'number' && Number.isInteger(v) ? v : null);
 
-const PAL_STATES: ReadonlySet<string> = new Set(['OK', 'OFF', 'LOCKED', 'FROZEN', 'NO_CONSENT', 'BUSY', 'TOKENS', 'QUOTA', 'RATE', 'NO_HOUSEHOLD']);
+const PAL_STATES: ReadonlySet<string> = new Set(['OK', 'OFF', 'LOCKED', 'FROZEN', 'NO_CONSENT', 'BUSY', 'TOKENS', 'QUOTA', 'RATE', 'NO_HOUSEHOLD', 'NOT_OWNER']);
 const asPalState = (v: unknown): PalState => (typeof v === 'string' && PAL_STATES.has(v) ? (v as PalState) : 'OFF');
 const asNum = (v: unknown): number | null => (typeof v === 'number' && Number.isFinite(v) ? v : null);
 
@@ -439,6 +440,39 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       const payload = asStr(o.payload);
       if (!payload || !/^ppal:pair:v1:[A-Za-z0-9_-]{22}$/.test(payload)) throw toApiError(new Error(t('loi.hop_dong.pair_qr_create_sai')));
       return { payload, expiresAt: asStr(o.expires_at), ttlMinutes: asInt(o.ttl_minutes) ?? 0, pinSet: o.pin_set === true };
+    },
+
+    async guardianInviteCreate(kind) {
+      const o = await rpcOk('guardian_invite_create', { p_kind: kind });
+      const payload = asStr(o.payload);
+      const code = asStr(o.code);
+      if (kind === 'QR' ? !payload || !/^ppal:invite:v1:[A-Za-z0-9_-]{22}$/.test(payload) : !code || !/^\d{6}$/.test(code)) {
+        throw toApiError(new Error(t('loi.hop_dong.guardian_invite_sai')));
+      }
+      return { kind, payload, code, expiresAt: asStr(o.expires_at), ttlMinutes: asInt(o.ttl_minutes) ?? 0 };
+    },
+
+    async guardianInviteCancel() {
+      await rpcOk('guardian_invite_cancel', undefined);
+    },
+
+    async guardianJoin(secret, callName) {
+      await rpcOk('guardian_join', { p_secret: secret.trim(), p_call_name: callName });
+    },
+
+    async guardianRemove(memberId) {
+      await rpcOk('guardian_remove', { p_member: memberId });
+    },
+
+    async listAdults() {
+      const me = needSession(toSessionInfo((await authCall(() => client.auth.getSession())).session));
+      const r = await db().from('members').select(cols('members_adults')).eq('status', 'DA_THAM_GIA').order('joined_at', { ascending: true });
+      if (r.error) throw toApiError(r.error);
+      return (r.data ?? []).map((raw) => {
+        const m = asObj(raw);
+        const role = String(m.role ?? '');
+        return { memberId: String(m.id), callName: String(m.call_name ?? ''), role: (ROLES.includes(role) ? role : 'OBSERVER') as MemberRole, isSelf: m.user_id === me.userId };
+      });
     },
 
     async childDevices(childId) {

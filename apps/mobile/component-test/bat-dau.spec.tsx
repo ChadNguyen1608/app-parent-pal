@@ -2,17 +2,18 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 
 import BatDau from '../src/app/(parent)/bat-dau';
-import { createMockApi } from '../src/data/mock';
+import { MOCK_INVITE_CODE, createMockApi } from '../src/data/mock';
 
 const mockUseApp = jest.fn();
 jest.mock('@/state/app', () => ({ useApp: () => mockUseApp() }));
+jest.mock('expo-camera', () => ({ CameraView: () => null, useCameraPermissions: () => [{ granted: false, canAskAgain: true }, jest.fn()] }));
 
 async function setup() {
   const api = createMockApi({ latencyMs: 0, termsAccepted: true });
   await api.auth.sendEmailOtp('test.gia@example.com');
   await api.auth.verifyEmailOtp('test.gia@example.com', '123456');
   const refreshHome = jest.fn(async () => undefined);
-  mockUseApp.mockReturnValue({ api, home: null, refreshHome });
+  mockUseApp.mockReturnValue({ api, home: null, refreshHome, refreshTerms: jest.fn(async () => undefined) });
   return { api, refreshHome };
 }
 
@@ -63,15 +64,36 @@ describe('Màn chính hai lựa chọn (D-85)', () => {
     expect(screen.queryByLabelText('Cách gọi bạn')).toBeNull();
   });
 
-  it('tham gia: báo sắp mở, không gọi máy chủ; Quay lại về màn chính', async () => {
-    const { api } = await setup();
-    const spy = jest.spyOn(api, 'familyCreate');
+  it('tham gia (D-86): nhập tên và mã 6 số thì vào gia đình với vai Guardian, không tạo gia đình mới; Quay lại về màn chính', async () => {
+    const { api, refreshHome } = await setup();
+    const create = jest.spyOn(api, 'familyCreate');
+    const join = jest.spyOn(api, 'guardianJoin');
     await render(<BatDau />);
     await fireEvent.press(screen.getByText('Tham gia FamilySpace đã có'));
-    expect(screen.getByText(/Tính năng này sắp mở/)).toBeTruthy();
+    expect(screen.getByLabelText('Cách gọi bạn')).toBeTruthy();
+    await fireEvent.press(screen.getByText('Dùng mã 6 số thay cho QR'));
+    await fireEvent.changeText(screen.getByLabelText('Cách gọi bạn'), 'anh Minh');
+    await fireEvent.changeText(screen.getByLabelText('Mã mời 6 số'), MOCK_INVITE_CODE);
+    await fireEvent.press(screen.getByText('Tham gia'));
+    await waitFor(() => expect(refreshHome).toHaveBeenCalled());
+    expect(join).toHaveBeenCalledWith(MOCK_INVITE_CODE, 'anh Minh');
+    expect(create).not.toHaveBeenCalled();
+    expect((await api.getHome())!.role).toBe('SUPPORTER');
+  });
+
+  it('tham gia: mã sai báo lỗi, chưa vào gia đình; Quay lại về màn chính', async () => {
+    const { api, refreshHome } = await setup();
+    await render(<BatDau />);
+    await fireEvent.press(screen.getByText('Tham gia FamilySpace đã có'));
+    await fireEvent.press(screen.getByText('Dùng mã 6 số thay cho QR'));
+    await fireEvent.changeText(screen.getByLabelText('Cách gọi bạn'), 'anh Minh');
+    await fireEvent.changeText(screen.getByLabelText('Mã mời 6 số'), '000000');
+    await fireEvent.press(screen.getByText('Tham gia'));
+    await waitFor(() => screen.getByText(/Mã mời không đúng hoặc đã hết hạn/));
+    expect(refreshHome).not.toHaveBeenCalled();
+    expect(await api.getHome()).toBeNull();
     await fireEvent.press(screen.getByText('Quay lại'));
     expect(screen.getByText('Bạn muốn bắt đầu thế nào?')).toBeTruthy();
-    expect(spy).not.toHaveBeenCalled();
   });
 
   it('tạo mới rồi Quay lại: về màn chính, chưa tạo hộ', async () => {

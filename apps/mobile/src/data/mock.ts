@@ -60,6 +60,10 @@ export const MOCK_PAIR_CODE = '123456';
 /** D-80: nội dung QR giả lập. Máy con (mock) chấp nhận đúng chuỗi này một lần; QR do pairQrCreate tạo cũng dùng chuỗi này. */
 export const MOCK_QR_PAYLOAD = 'ppal:pair:v1:MockQr_Token-0123456789';
 export const MOCK_QR_TTL_MINUTES = 10;
+/** D-86: lời mời Guardian giả lập (QR và mã 6 số). guardianJoin nhận một trong hai để vào một gia đình giả với vai Guardian. */
+export const MOCK_INVITE_PAYLOAD = 'ppal:invite:v1:MockInvite_Tok-01234567';
+export const MOCK_INVITE_CODE = '246810';
+export const MOCK_INVITE_TTL_MINUTES = 10;
 /** PIN mặc định của máy con giả lập khi chưa đặt PIN trong phiên. Không dùng 123456: máy chủ coi là dễ đoán. */
 export const MOCK_DEFAULT_PIN = '482915';
 export const MOCK_MAX_PIN_TRIES = 5;
@@ -145,7 +149,13 @@ function fail(code: string, rule: string, hint: string): never {
 }
 
 /** Bản giả lập kèm móc cho test: đổi trạng thái hộ như job đóng băng của máy chủ. */
-export type MockApi = Api & { setHouseholdState(s: HouseholdState): void; /** D-76: đổi phiên bản Điều khoản hiện hành; mọi người dùng phải đồng ý lại. */ setTermsVersion(v: string): void };
+export type MockApi = Api & {
+  setHouseholdState(s: HouseholdState): void;
+  /** D-76: đổi phiên bản Điều khoản hiện hành; mọi người dùng phải đồng ý lại. */
+  setTermsVersion(v: string): void;
+  /** D-86: thêm một Guardian giả vào gia đình của Owner. */
+  mockAddGuardian(callName: string): void;
+};
 
 export function createMockApi(opts: MockOptions = {}): MockApi {
   const now = opts.now ?? (() => Date.now());
@@ -180,7 +190,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   let pendingEmail: string | null = null;
   let household: { id: string; memberCallName: string } | null = null;
   let hhState: HouseholdState = opts.frozen ? 'DONG_BANG' : 'HOAT_DONG';
-  const role: MemberRole = opts.role ?? 'PRIMARY';
+  let role: MemberRole = opts.role ?? 'PRIMARY';
+  const guardians: { memberId: string; callName: string }[] = []; // D-86: Guardian giả lập trong gia đình của Owner
   const children: Child[] = [];
   const hidden = new Set<string>();
   const consent = new Map<string, Map<string, { state: PurposeStatus; activeSince: string | null }>>();
@@ -272,6 +283,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   const id = (p: string) => `${p}-${++seq}`;
   const palStatus = (): PalQuota => {
     if (!household) return { state: 'NO_HOUSEHOLD', tier: null, limit: null, used: null, remaining: null };
+    if (role !== 'PRIMARY') return { state: 'NOT_OWNER', tier: tierNow(), limit: null, used: null, remaining: null };   // D-86
     const forced = opts.palState ?? 'OK';
     const limit = MOCK_PAL_LIMITS[tierNow()];
     const remaining = Math.max(0, limit - palUsed);
@@ -534,6 +546,65 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       }
       qrFor = childId;
       return { payload: MOCK_QR_PAYLOAD, expiresAt: new Date(now() + MOCK_QR_TTL_MINUTES * 60_000).toISOString(), ttlMinutes: MOCK_QR_TTL_MINUTES, pinSet: pinIn !== undefined };
+    },
+
+    async guardianInviteCreate(kind) {
+      writable();
+      primaryOnly('Chỉ người quản lý gia đình (Owner) mời được Guardian.');
+      await pause();
+      const max = tierNow() === 'FREE' ? MOCK_CAPACITY.FREE.guardian : MOCK_CAPACITY.PAID.guardian;
+      if (guardians.length >= max) fail('VALIDATION', 'FS-01', `Gia đình đã đủ ${max} Guardian theo gói hiện tại.`);
+      const expiresAt = new Date(now() + MOCK_INVITE_TTL_MINUTES * 60_000).toISOString();
+      return kind === 'QR'
+        ? { kind, payload: MOCK_INVITE_PAYLOAD, code: null, expiresAt, ttlMinutes: MOCK_INVITE_TTL_MINUTES }
+        : { kind, payload: null, code: MOCK_INVITE_CODE, expiresAt, ttlMinutes: MOCK_INVITE_TTL_MINUTES };
+    },
+
+    async guardianInviteCancel() {
+      needLogin();
+      primaryOnly('Chỉ người quản lý gia đình (Owner) hủy được lời mời.');
+      await pause();
+    },
+
+    async guardianJoin(secret, callName) {
+      needLogin();
+      await pause();
+      if (!termsOk) fail('TERMS_REQUIRED', 'D-76', 'Bạn cần đồng ý Điều khoản sử dụng trước khi tham gia gia đình.');
+      const name = callName.trim();
+      if (name === '') fail('VALIDATION', 'BR-FAM-001', 'Cần tên gọi của bạn.');
+      if (name.length > 40) fail('VALIDATION', 'BR-FAM-001', 'Tên gọi tối đa 40 ký tự.');
+      if (household) fail('VALIDATION', 'BR-FAM-001', 'Tài khoản này đã thuộc một gia đình. Hãy rời gia đình đó trước.');
+      const v = secret.trim();
+      if (v !== MOCK_INVITE_PAYLOAD && v !== MOCK_INVITE_CODE) fail('NOT_FOUND', 'D-86', 'Mã mời không đúng hoặc đã hết hạn. Hãy nhờ người quản lý gia đình tạo mã mới.');
+      // Gia đình giả có sẵn một con (bé Na) đã bật đồng ý, kèm một tin con báo để Guardian thấy.
+      household = { id: id('hh'), memberCallName: name };
+      role = 'SUPPORTER';
+      const childId = id('child');
+      children.push({ id: childId, callName: 'Na', grade: 4, ageYears: null, hasDevice: true, pairState: 'PAIRED', coreConsent: true, healthConsent: true, alertConsent: true });
+      const m = states(childId);
+      for (const code of [PURPOSE_LICH, PURPOSE_SUCKHOE, PURPOSE_CONBAO]) m.set(code, { state: 'DANG_BAT', activeSince: new Date(now()).toISOString() });
+      alerts.push({ id: id('alert'), childId, kind: 'DON_SOM', createdAt: new Date(now() - 10 * 60_000).toISOString(), seenAt: null, key: null });
+    },
+
+    async guardianRemove(memberId) {
+      writable();
+      primaryOnly('Chỉ người quản lý gia đình (Owner) gỡ được Guardian.');
+      await pause();
+      const i = guardians.findIndex((g) => g.memberId === memberId);
+      if (i >= 0) guardians.splice(i, 1);
+    },
+
+    async listAdults() {
+      needLogin();
+      await pause();
+      if (!household) return [];
+      const me = { memberId: 'mem-me', callName: household.memberCallName, role, isSelf: true };
+      return [me, ...guardians.map((g) => ({ ...g, role: 'SUPPORTER' as MemberRole, isSelf: false }))];
+    },
+
+    /** Chỉ giả lập: thêm một Guardian vào gia đình của Owner (như có người vừa quét QR). */
+    mockAddGuardian(callName: string) {
+      guardians.push({ memberId: id('mem'), callName });
     },
 
     async childDevices(childId) {

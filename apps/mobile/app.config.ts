@@ -79,7 +79,6 @@ export default ({ config }: ConfigContext): ExpoConfig => {
         'android.permission.ACCESS_COARSE_LOCATION',
         'android.permission.ACCESS_FINE_LOCATION',
         'android.permission.ACCESS_BACKGROUND_LOCATION',
-        ...(isChild ? [] : ['android.permission.CAMERA']),
         'android.permission.RECORD_AUDIO',
       ],
       // App con: không cho Android Auto Backup mang phiên đăng nhập sang máy khác (SES-09, INS-04, D-83).
@@ -92,10 +91,8 @@ export default ({ config }: ConfigContext): ExpoConfig => {
       ['expo-notifications', { defaultChannel: 'default' }],
       ['expo-build-properties', { android: { usesCleartextTraffic: !isProduction } }],
       'expo-asset',
-      // D-80: máy con quét QR ghép máy. Không xin micro (không quay video). App bố mẹ không cần camera.
-      ...(isChild
-        ? [['expo-camera', { cameraPermission: 'Cho phép ParentPal dùng camera để quét mã QR ghép máy.', microphonePermission: false, recordAudioAndroid: false }] as [string, Record<string, unknown>]]
-        : []),
+      // D-80: máy con quét QR ghép máy. D-86: app người lớn quét QR mời Guardian. Không xin micro (không quay video).
+      ['expo-camera', { cameraPermission: isChild ? 'Cho phép ParentPal dùng camera để quét mã QR ghép máy.' : 'Cho phép ParentPal dùng camera để quét mã QR mời vào gia đình.', microphonePermission: false, recordAudioAndroid: false }] as [string, Record<string, unknown>],
       'expo-secure-store',
     ],
     extra: {

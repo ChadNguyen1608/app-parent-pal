@@ -203,3 +203,36 @@ describe('GRD-RM: Owner gỡ Guardian (D-86)', { skip }, () => {
     assert.deepEqual(r.rows, ['true', 'DA_ROI']);
   });
 });
+
+describe('CLEAN: dọn tài khoản không dùng tới (D-86)', { skip }, () => {
+  const U = (n) => `00000000-0000-4000-8000-0000000c00${n}`;
+  const SETUP = `insert into auth.users (id, aud, role, email, is_anonymous, email_confirmed_at, created_at) values
+    ('${U('01')}', 'authenticated', 'authenticated', 'cu-chua-xac-minh@example.test', false, null, now() - interval '25 hours'),
+    ('${U('02')}', 'authenticated', 'authenticated', 'moi-chua-xac-minh@example.test', false, null, now() - interval '23 hours'),
+    ('${U('03')}', 'authenticated', 'authenticated', 'da-xac-minh@example.test', false, now() - interval '30 days', now() - interval '30 days'),
+    ('${U('04')}', 'authenticated', 'authenticated', null, true, null, now() - interval '8 days'),
+    ('${U('05')}', 'authenticated', 'authenticated', null, true, null, now() - interval '6 days');
+    insert into private.pairing_codes (device_user_id, code_hmac, expires_at) values ('${U('04')}', 'gia-hmac-don', now() - interval '7 days');
+    update auth.users set created_at = now() - interval '60 days' where id in ('00000000-0000-4000-8000-0000000000a1', '00000000-0000-4000-8000-0000000000a3');`;
+  it('CLEAN-01: xóa người lớn chưa nhập OTP quá 24 giờ và máy con chưa từng ghép quá 7 ngày; giữ người đã xác minh, thành viên, máy đã ghép, bản ghi còn mới', () => {
+    const r = run({ role: 'admin' }, `select private.job_auth_cleanup()::text;
+      select string_agg(right(id::text, 2), ',' order by id) from auth.users where id::text like '00000000-0000-4000-8000-0000000c00%';
+      select count(*) from auth.users where id in ('00000000-0000-4000-8000-0000000000a1', '00000000-0000-4000-8000-0000000000a3');
+      select count(*) from private.pairing_codes where code_hmac = 'gia-hmac-don';`, { setup: SETUP });
+    const o = J(r, 0);
+    assert.deepEqual([o.unverified_adults, o.unpaired_devices, o.deleted], [1, 1, true]);
+    assert.equal(r.rows[1], '02,03,05');
+    assert.equal(r.rows[2], '2');
+    assert.equal(r.rows[3], '0');
+  });
+  it('CLEAN-02: purge_delete_auth_users = 0 thì chỉ đếm, không xóa; job_daily có mục auth_cleanup; người dùng thường không gọi được', () => {
+    const r = run({ role: 'admin' }, `update private.settings set value_int = 0 where key = 'purge_delete_auth_users';
+      select private.job_auth_cleanup()::text;
+      select count(*) from auth.users where id::text like '00000000-0000-4000-8000-0000000c00%';
+      select (private.job_daily()) ? 'auth_cleanup';`, { setup: SETUP });
+    assert.equal(J(r, 0).deleted, false);
+    assert.equal(r.rows[1], '5');
+    assert.equal(r.rows[2], 't');
+    NO_EXEC(run(QL, `select private.job_auth_cleanup()`));
+  });
+});

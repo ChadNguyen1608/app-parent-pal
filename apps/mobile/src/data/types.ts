@@ -197,6 +197,10 @@ export type Binding = { childId: string; epoch: number };
 
 /** D-80: QR ghép máy do Owner tạo. payload là nội dung vẽ thành QR ('ppal:pair:v1:<mã>'), dùng một lần, có hạn. */
 export type PairQr = { payload: string; expiresAt: string | null; ttlMinutes: number; pinSet: boolean };
+/** D-86: lời mời Guardian. QR có payload, mã 6 số có code. Hạn ngắn (tạo xong quét ngay). */
+export type GuardianInvite = { kind: 'QR' | 'CODE'; payload: string | null; code: string | null; expiresAt: string | null; ttlMinutes: number };
+/** Người lớn đang tham gia gia đình (Owner hoặc Guardian). */
+export type Adult = { memberId: string; callName: string; role: MemberRole; isSelf: boolean };
 /** D-80, DEV-02: một máy đang ghép của con (để Owner chọn máy cần gỡ). */
 /** D-83 (mục 6): tên mẫu máy, không phải tên máy do người dùng đặt (hay chứa tên thật của trẻ). */
 export type ChildDevice = {
@@ -217,7 +221,8 @@ export type ChildDevices = { deviceMax: number; devices: ChildDevice[] };
  * Trạng thái Pal tư vấn (D-69) do máy chủ quyết. OK: dùng được. OFF: cờ tắt (app ẩn mục Pal). LOCKED: đang tạm dừng cho hộ này.
  * Các trạng thái còn lại: Pal hiện nhưng chưa trả lời được (hết lượt, quá nhanh, chưa đồng ý lập lịch, hộ tạm dừng).
  */
-export type PalState = 'OK' | 'OFF' | 'LOCKED' | 'FROZEN' | 'NO_CONSENT' | 'BUSY' | 'TOKENS' | 'QUOTA' | 'RATE' | 'NO_HOUSEHOLD';
+/** NOT_OWNER (D-86): Guardian chỉ theo dõi, không trò chuyện với Pal. */
+export type PalState = 'OK' | 'OFF' | 'LOCKED' | 'FROZEN' | 'NO_CONSENT' | 'BUSY' | 'TOKENS' | 'QUOTA' | 'RATE' | 'NO_HOUSEHOLD' | 'NOT_OWNER';
 export type PalQuota = { state: PalState; tier: string | null; limit: number | null; used: number | null; remaining: number | null };
 export type PalMessage = { id: string; role: 'user' | 'assistant'; content: string; flags: string[]; createdAt: string };
 export type PalReply = {
@@ -270,6 +275,16 @@ export interface Api {
   pairConfirm(childId: string, code: string, pin?: string): Promise<PairConfirmResult>;
   /** D-80: Owner tạo QR ghép máy cho con. pin: bắt buộc khi Owner chưa đặt PIN (như pairConfirm). */
   pairQrCreate(childId: string, pin?: string): Promise<PairQr>;
+  /** D-86: Owner tạo lời mời Guardian (QR chính, mã 6 số dự phòng). Lời mời cũ còn hạn bị hủy. */
+  guardianInviteCreate(kind: 'QR' | 'CODE'): Promise<GuardianInvite>;
+  /** D-86: Owner hủy lời mời còn hạn. */
+  guardianInviteCancel(): Promise<void>;
+  /** D-86: người lớn chưa thuộc gia đình nào tham gia bằng nội dung QR hoặc mã 6 số; vào ngay với vai Guardian. */
+  guardianJoin(secret: string, callName: string): Promise<void>;
+  /** D-86: Owner gỡ một Guardian. */
+  guardianRemove(memberId: string): Promise<void>;
+  /** Người lớn đang tham gia gia đình của mình. */
+  listAdults(): Promise<Adult[]>;
   /** D-80, DEV-02: máy đang ghép của con. Chỉ Owner. */
   childDevices(childId: string): Promise<ChildDevices>;
   pinSet(pin: string): Promise<void>;

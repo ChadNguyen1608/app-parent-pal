@@ -50,6 +50,7 @@ export default function ParentLayout() {
         <Stack.Screen name="dat-pin" options={{ title: t('pa14.tieu_de_man') }} />
         <Stack.Screen name="phien" options={{ title: t('pa38.tieu_de_man') }} />
         <Stack.Screen name="pal" options={{ title: t('pa22.tieu_de_man') }} />
+        <Stack.Screen name="nguoi-lon" options={{ title: t('nguoilon.tieu_de_man') }} />
       </Stack.Protected>
     </Stack>
   );
