@@ -9,7 +9,8 @@ import {
 } from '../_shared/pal-agent-protocol.ts';
 import { PAL_ACTIVITY_CODES } from '../_shared/pal-activity-codes.ts';
 import { callAgent, type AgentConfig } from '../_shared/pal-agent-client.ts';
-import { handleAgent, newState, type AgentState } from '../pal-agent/handler.ts';
+import { handleAgent, newState, type AgentState, type Responder } from '../pal-agent/handler.ts';
+import { realResponder } from '../pal-agent/orchestrator.ts';
 import { MOCK_SCENARIOS } from '../pal-agent/mock.ts';
 import { run, type PalDeps } from '../pal-chat/handler.ts';
 
@@ -90,7 +91,7 @@ Deno.test('AGENT-REQ: audience lạ 422; schema lạ 422; mock bị tắt 403; c
 });
 
 // ------------------------------------------------------------------ cổng gọi agent trong tiến trình
-interface Scn { tier?: string; state?: string; tokensToday?: number; env?: Record<string, string>; history?: any[] }
+interface Scn { tier?: string; state?: string; tokensToday?: number; env?: Record<string, string>; history?: any[]; responder?: Responder; agentEnv?: Record<string, string> }
 function harness(s: Scn = {}) {
   const st = newState(() => T0, async (ms) => { if (ms >= 40_000) throw new DOMException('quá giờ', 'TimeoutError'); });
   const recorded: any[] = [];
@@ -122,7 +123,7 @@ function harness(s: Scn = {}) {
   const fakeFetch = (async (url: string, init: any) => {
     agentCalls.push(url);
     sentBodies.push(new TextDecoder().decode(init.body));
-    return await handleAgent(new Request(url, { method: 'POST', headers: init.headers, body: init.body }), (k) => AGENT_ENV[k], st);
+    return await handleAgent(new Request(url, { method: 'POST', headers: init.headers, body: init.body }), (k) => (s.agentEnv ?? AGENT_ENV)[k], st, s.responder);
   }) as unknown as typeof fetch;
   let id = 0;
   const deps: PalDeps = { db, env: (k) => env[k], fetch: fakeFetch, newId: () => `7c1f0a52-3b1e-4d59-9a0e-2f6f0d1c${String(1000 + ++id).padStart(4, '0')}`,
@@ -239,6 +240,21 @@ Deno.test('GATE-CONFIG: PAL_BACKEND lạ hoặc thiếu secret agent -> FEATURE_
     try { await run(ask('ok_basic'), h.deps); throw new Error('lẽ ra lỗi'); } catch (e) { assertEquals((e as ApiError).code, 'FEATURE_OFF'); }
   }
   assertEquals(MOCK_SCENARIOS.length, 20);
+});
+
+Deno.test('E2E: PAL_BACKEND=agent, agent gọi Claude giả - tên thật không ra ngoài ở cả hai chặng; nhãn đổi lại khi trả app', async () => {
+  const toClaude: string[] = [];
+  const claude = (async (_u: string, init: any) => {
+    toClaude.push(init.body);
+    return new Response(JSON.stringify({ model: 'claude-haiku-5-5', stop_reason: 'tool_use', usage: { input_tokens: 900, output_tokens: 70 },
+      content: [{ type: 'tool_use', id: 'f', name: 'final_answer', input: { reply: 'Mình nghe [phụ huynh]. [con 1] hay cáu lúc nào trong ngày?', safety: { action: 'none' } } }] }), { status: 200 });
+  }) as unknown as typeof fetch;
+  const h = harness({ env: { PAL_BACKEND: 'agent' }, responder: realResponder(claude),
+    agentEnv: { PAL_AGENT_KEY_ID: 'k1', PAL_AGENT_KEY: AGENT_KEY, ANTHROPIC_API_KEY: 'sk-ant-TEST-ONLY-fake' } });
+  const r = await run({ message: 'Bé Na hay cáu, chị Hoa mệt quá', idempotency_key: IDEM, child_id: NA }, h.deps);
+  for (const body of [...h.sentBodies, ...toClaude]) for (const n of ['Na', 'Hoa', 'Minh', 'Bin']) assert(!new RegExp(`(?<![\\p{L}])${n}(?![\\p{L}])`, 'u').test(body), `${n} lộ`);
+  assertEquals(r.reply, 'Mình nghe chị Hoa. bé Na hay cáu lúc nào trong ngày?');
+  assertEquals([h.recorded[0].p_in_tokens, h.recorded[0].p_model], [900, 'claude-haiku-5-5']);
 });
 
 Deno.test('GATE-BUDGET: hết trần token của hộ thì KHÔNG gọi agent (kiểm ước lượng trước như đường claude)', async () => {
