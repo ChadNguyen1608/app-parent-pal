@@ -186,6 +186,7 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
       VALIDATION(run(QL, `select app.deletion_request('GIA_DINH', null, true)`, s), 'BR-FAM-083');          // không còn FROZEN: còn người lớn khác
       assert.equal(J(run(NL, `select app.deletion_request('NGUOI_LON_ROI', null, true)`, s)).scope, 'NGUOI_LON_ROI');
     },
+    guardian_invite_create: (s) => FROZEN(run(QL, `select app.guardian_invite_create('QR')`, s)),   // D-86: tạm dừng thì chưa mời được
     health_note_add: (s) => FROZEN(run(QL, `select app.health_note_add('${NA}', 'KHAC', 'ghi chú thử')`, s)),
     health_note_update: (s) => FROZEN(run(QL, `select app.health_note_update((select id from app.child_health_notes limit 1), '{"content": "x"}')`, s)),
     child_alert_send: (s) => FROZEN(run(DEV_NA, `select app.child_alert_send('DON_SOM')`, s)),
@@ -223,6 +224,9 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
     pal_prepare: ['chỉ đọc', (s) => assert.equal(J(run(QL, `select app.pal_prepare()`, s)).state, 'FROZEN')],
     terms_status: ['chỉ đọc trạng thái đồng ý điều khoản (D-76)', (s) => assert.equal(J(run(QL, `select app.terms_status()`, s)).accepted, false)],
     terms_accept: ['đồng ý điều khoản là của người dùng, không phải dữ liệu của hộ (D-76)', (s) => assert.equal(J(run(QL, `select app.terms_accept('2026-11-28-nhap')`, s)).accepted, true)],
+    guardian_invite_cancel: ['chỉ thu hẹp: hủy lời mời (D-86)', (s) => assert.equal(J(run(QL, `select app.guardian_invite_cancel()`, s)).ok, true)],
+    guardian_remove: ['chỉ thu hẹp: gỡ Guardian (D-86)', (s) => assert.equal(J(run(QL, `select app.guardian_remove('00000000-0000-4000-8000-000000000202')`, s)).ok, true)],
+    guardian_join: ['người chưa thuộc hộ; mã sai trả {"ok": false}, mã đúng của hộ tạm dừng trả FROZEN (D-86)', (s) => rejected(run({ role: 'authenticated', sub: '00000000-0000-4000-8000-0000000000a6' }, `select app.guardian_join('123456', 'chị Mai')`, s), 'TERMS_REQUIRED', 'PT428')],
     member_invite: ['tính năng tắt', (s) => rejected(run(QL, `select app.member_invite('SUPPORTER')`, s), 'FEATURE_OFF', 'PT403')],
   };
 

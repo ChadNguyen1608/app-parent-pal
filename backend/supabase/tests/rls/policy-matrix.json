@@ -583,7 +583,20 @@
     ],
     "device_report": [
       "authenticated"
-    ]
+    ],
+    "guardian_invite_create": [
+      "authenticated"
+    ],
+    "guardian_invite_cancel": [
+      "authenticated"
+    ],
+    "guardian_join": [
+      "authenticated"
+    ],
+    "guardian_remove": [
+      "authenticated"
+    ],
+    "tg_child_guardian_grant": []
   },
   "app_internal_functions": {
     "_doc": "Hàm phụ trợ của chính sách RLS, nằm schema app_internal (không mở API, T1.8-b). Vai được EXECUTE (ngoài service_role). Chính sách chạy với quyền người gọi nên authenticated cần EXECUTE; anon không có gì. Hàm mới phải khai ở đây.",

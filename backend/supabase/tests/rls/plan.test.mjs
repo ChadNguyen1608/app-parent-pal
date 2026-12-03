@@ -637,7 +637,7 @@ describe('SET: bảng setting chung private.settings (D-81)', { skip }, () => {
     assert.equal(admin(`insert into private.settings(key, value_int, grp, note) values ('Khoa Moi', 1, 'khac', 'n')`).code, '23514');
     assert.equal(admin(`insert into private.settings(key, value_int, grp, note) values ('khoa_moi', 1, 'khac', 'n')`).ok, true);
     assert.deepEqual(admin(`select distinct grp from private.settings order by 1`).rows,
-      ['ghep_may', 'goi', 'khac', 'license', 'pal', 'pin', 'thiet_bi', 'thu_noi_bo', 'vong_doi', 'dieu_khoan'].sort());
+      ['ghep_may', 'goi', 'khac', 'license', 'nguoi_lon', 'pal', 'pin', 'thiet_bi', 'thu_noi_bo', 'vong_doi', 'dieu_khoan'].sort());
   });
   it('SET-03: giá trị mặc định D-78, D-81, V1.0: dùng thử 10 ngày; Pal 10/20/30 lượt và trần token 30k/60k/90k; sức chứa; giới hạn máy', () => {
     const v = (k) => admin(`select coalesce(value_int::text, value_text) || ':' || status from private.settings where key = '${k}'`).rows[0];

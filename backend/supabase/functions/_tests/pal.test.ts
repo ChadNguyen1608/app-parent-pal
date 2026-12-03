@@ -202,7 +202,7 @@ Deno.test('PAL-CHAT: hỏi thuốc không gọi AI; hỏi chẩn đoán gọi AI
 });
 
 Deno.test('PAL-CHAT: cờ tắt, hộ chưa đồng ý/đóng băng/không có hộ - lỗi đúng mã, KHÔNG gọi AI', async () => {
-  const cases: Array<[string, string]> = [['OFF', 'FEATURE_OFF'], ['NO_CONSENT', 'FORBIDDEN'], ['FROZEN', 'FROZEN'], ['NO_HOUSEHOLD', 'FORBIDDEN']];
+  const cases: Array<[string, string]> = [['OFF', 'FEATURE_OFF'], ['NO_CONSENT', 'FORBIDDEN'], ['FROZEN', 'FROZEN'], ['NO_HOUSEHOLD', 'FORBIDDEN'], ['NOT_OWNER', 'FORBIDDEN']];
   for (const [state, code] of cases) {
     const f = fakeEnv({ state });
     const e = await assertRejects(() => run(body('chào Pal'), f.deps), ApiError) as ApiError;

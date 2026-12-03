@@ -96,8 +96,10 @@ describe('FN-FAM: tạo hộ và hoạt động (T1.2; BR-FAM-001, 050; AC-FAM-2
 
   it('FN-FAM-03: từ chối đúng mã - đã là người lớn khác của hộ, đã rời hộ, máy con, chưa đăng nhập, anon, tên sai', () => {
     VALIDATION(run(NL, `select app.family_create('anh Minh')`), 'BR-FAM-001');
-    VALIDATION(run(ADULT_NEW, `select app.family_create('chị Mai')`, {
-      setup: `insert into app.members(household_id,user_id,role,call_name,status) values ('${HH2}','${U.ADULT_NEW}','SUPPORTER','chị Mai','DA_ROI');` }), 'BR-FAM-001');
+    // D-86: đã rời hộ cũ (DA_ROI) thì tạo được gia đình mới; một người chỉ một gia đình ĐANG tham gia.
+    const left = run(ADULT_NEW, `select app.family_create('chị Mai')`, {
+      setup: `${TERMS_NEW} insert into app.members(household_id,user_id,role,call_name,status) values ('${HH2}','${U.ADULT_NEW}','SUPPORTER','chị Mai','DA_ROI');` });
+    assert.ok(left.ok, left.err);
     FORBIDDEN(run(DEV_NEW, `select app.family_create('bé')`), 'FR-01');                       // máy con (cột auth.users + claim)
     FORBIDDEN(run({ ...ADULT_NEW, claims: { is_anonymous: true } }, `select app.family_create('chị Mai')`), 'FR-01');   // claim đủ
     UNAUTH(run({ role: 'authenticated' }, `select app.family_create('chị Mai')`));
