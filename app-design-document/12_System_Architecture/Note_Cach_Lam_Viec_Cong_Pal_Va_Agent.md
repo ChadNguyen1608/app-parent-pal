@@ -45,7 +45,7 @@ App (chỉ gọi pal-chat, không giữ khóa)
 - Backend coi **mọi phiên ẩn danh là máy con** và chặn Pal. Giữ nguyên quy tắc này.
 - Không có Guest. Người lớn muốn dùng Pal, kể cả khi chưa thuộc FamilySpace nào, **phải đăng nhập bằng email + mã OTP trước**.
 - Phân quyền Pal cho người lớn dựa vào bảng thành viên (`members`, vai trò) và gói, không dựa vào cờ ẩn danh.
-- Tài khoản chưa thuộc FamilySpace được **Hỏi thử Pal** (tư vấn chung, số lượt cố định một lần). Việc còn lại của bên cổng: sổ lượt theo tài khoản (không theo hộ) và đường gọi không có hộ. Việc của hợp đồng kết nối v0.2: thêm giá trị `tier` riêng (ví dụ `AI_TRIAL`), `context.children = []`, không lịch, không trí nhớ. Quy tắc: `product-design-document/Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md` mục 5.
+- Tài khoản chưa thuộc FamilySpace được **Dùng thử Trợ Lý Pal** (tư vấn chung, số lượt cố định một lần). Việc còn lại của bên cổng: sổ lượt theo tài khoản (không theo hộ) và đường gọi không có hộ. Việc của hợp đồng kết nối v0.2: thêm giá trị `tier` riêng (ví dụ `AI_TRIAL`), `context.children = []`, không lịch, không trí nhớ. Quy tắc: `product-design-document/Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md` mục 5.
 
 ### 3.3. Deploy `pal-agent`
 

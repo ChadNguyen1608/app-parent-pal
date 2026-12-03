@@ -314,11 +314,11 @@ Chưa lựa chọn provider, Database Schema, API Contract hoặc công nghệ c
 
 ## 13. Bổ sung 03/12/2026 (D-85)
 
-Liên quan: [Định danh, đăng nhập và Hỏi thử Pal V1.1](Identity_Authentication_AI_Trial_Business_Logic_V1.1.md).
+Liên quan: [Định danh, đăng nhập và Dùng thử Trợ Lý Pal V1.1](Identity_Authentication_AI_Trial_Business_Logic_V1.1.md).
 
 | Mã | Quy tắc |
 |---|---|
 | AUTH-09 | Không có Guest ở cả hai app. Định danh ẩn danh của App Con chỉ là phương tiện để ghép máy (AUTH-01). |
 | PAIR-12 | QR: Owner tạo và hiện, App Con quét. Mã 6 số (dự phòng, D-80): **App Con hiện mã, Owner đã đăng nhập nhập mã** trên Parent App. Không cho bản cài chưa ghép gửi mã 6 số do Owner tạo lên Backend, vì mã 6 số đoán được. |
-| RMV-15 | Hiện hành: Remove Child thu hồi mọi thiết bị của trẻ; thiết bị nhận trạng thái thu hồi thì đăng xuất và xóa dữ liệu cục bộ (RMV-14). Chế độ Disconnected của FamilySpace V1.0 (MEM-01, PRV-01: trẻ bị gỡ vẫn xem dữ liệu cá nhân) chưa làm ở MVP, chờ quyết định. |
+| RMV-15 | Hiện hành: Remove Child thu hồi mọi thiết bị của trẻ; thiết bị nhận trạng thái thu hồi thì đăng xuất và xóa dữ liệu cục bộ (RMV-14). Chế độ Disconnected của FamilySpace V1.0 (MEM-01, PRV-01: trẻ bị gỡ vẫn xem dữ liệu cá nhân) không làm ở MVP (AUTH-D2); khi làm, trẻ xác thực bằng PIN riêng. |
 | AUTH-TR-10 | Đề xuất dọn định danh ẩn danh của bản cài chưa từng ghép sau 7 ngày. |
