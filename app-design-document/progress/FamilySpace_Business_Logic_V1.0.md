@@ -46,13 +46,15 @@ Dấu “—” biểu thị quyền không được cấp trong phạm vi thao 
 | Tạo, sửa và đồng bộ Bảng 1 | Có, thủ công | Có | — | Nhận và xem |
 | Tạo, sửa bảng phụ và dùng AI lập kế hoạch | — | Có | — | Theo quyền cá nhân |
 | Duyệt Request | — | Có | Dự kiến, chưa triển khai | Gửi theo quyền |
-| Tư vấn với Pal | Giới hạn mỗi ngày | Theo quota gói | Chưa chốt | AI Companion khi Subscribed |
+| Tư vấn với Pal | Giới hạn mỗi ngày | Theo quota gói | Có, trên app người lớn (PER-03) | AI Companion khi Subscribed |
 | Khởi tạo chuyển Owner | Có, theo điều kiện | Có, theo điều kiện | Tiếp nhận nếu đủ điều kiện | — |
 | Đọc Journal riêng tư của trẻ | — | — | — | Chủ thể được xác thực |
 
 ### Quyền của Owner theo gói
 
 PER-02 · Q17, Q21 Owner Free tạo, chỉnh tay và đồng bộ một bảng cơ bản là Bảng 1. Owner vẫn quản lý FamilySpace, thành viên, thiết bị và license, đồng thời có thể trò chuyện với Pal để nhận tư vấn trong giới hạn ngày. Số lượt chưa chốt.
+
+PER-03 · Chủ sản phẩm chốt 03/12/2026. Guardian tải và dùng **app người lớn** (cùng app với Owner), đăng nhập bằng tài khoản người lớn của mình, và trò chuyện được với Pal. Khi chuyển quyền Owner (OWN-01), Guardian nhận quyền tiếp tục dùng ngay trên app đang có, không cài lại, không đổi tài khoản; Owner cũ trở thành Guardian và cũng tiếp tục dùng như vậy. Hội thoại Pal của mỗi người lớn vẫn là phạm vi riêng của người đó, không chuyển theo quyền Owner. Lượt hỏi Pal của Guardian hiện tính chung vào hạn mức ngày của FamilySpace (theo gói của Owner); cách tính riêng nếu cần sẽ chốt sau test.
 
 Owner Subscribed có thể tạo và sửa bảng phụ, lập kế hoạch chi tiết, dùng Pal để hỗ trợ lộ trình, cột mốc, điều chỉnh kế hoạch và đánh giá phát triển hoặc kết quả. Phạm vi kiểm tra cân bằng cho Bảng 1 cần làm rõ.
 
