@@ -260,7 +260,3 @@ Tổng số bản sao: 152.
 | --- | --- |
 | [documents/app/ref-nhat-ky-test.md](../../documents/app/ref-nhat-ky-test.md) | [ref-nhat-ky-test.md](Phase%2006%20-%20Testing%20and%20QA/20%20Device%20and%20Compatibility%20Testing/ref-nhat-ky-test.md) |
 
-
-
-## 2026-12-03 — Authentication & AI Trial
-Owner approved AUTH-Q1–Q6; updated Child App rules and User Flows 4.0–4.2, Feature Inventory and Use Case Mapping with amendment. Business Logic V1.1 addendum overrides conflicting authentication only. Original FamilySpace DOCX retained. Full Markdown conversion of DOCX and broader historical/architecture reconciliation still outstanding; technical review required. No runtime implementation changes.

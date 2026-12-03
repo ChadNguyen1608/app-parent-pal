@@ -8,7 +8,7 @@
 
 ## 1. Nguyên tắc chung
 
-App Con sử dụng Pairing-based Authentication, không yêu cầu email, số điện thoại, username hay mật khẩu. Mỗi Child Account cho phép tối đa **02 thiết bị liên kết và sử dụng đồng thời**. Khi hết slot, Owner phải chủ động remove một thiết bị cũ. Cài đặt lại App luôn yêu cầu ghép nối lại bằng QR hoặc mã 6 số. Phiên đăng nhập được duy trì qua việc đóng App và khởi động lại máy. Quản lý thiết bị độc lập với Child Profile, Seat và License.
+App Con sử dụng Anonymous Authentication, không yêu cầu email, số điện thoại, username hay mật khẩu. Mỗi Child Account cho phép tối đa **02 thiết bị liên kết và sử dụng đồng thời**. Khi hết slot, Owner phải chủ động remove một thiết bị cũ. Cài đặt lại App luôn yêu cầu ghép nối lại bằng QR hoặc mã 6 số. Phiên đăng nhập được duy trì qua việc đóng App và khởi động lại máy. Quản lý thiết bị độc lập với Child Profile, Seat và License.
 
 ## 2. Định danh và quan hệ dữ liệu
 
@@ -17,7 +17,7 @@ App Con sử dụng Pairing-based Authentication, không yêu cầu email, số 
 | family_space_id | FamilySpace |
 | seat_id | Child Seat |
 | child_id | Hồ sơ trẻ dài hạn |
-| user_id | Principal xác thực thiết bị sau pairing |
+| user_id | Principal xác thực ẩn danh |
 | device_id | Bản ghi liên kết thiết bị |
 | installation_id | Bản cài đặt App |
 | session_id | Phiên xác thực |
@@ -28,11 +28,11 @@ flowchart TD
  S --> C[Child Account / Child Profile]
  C --> D1[Device Slot 01]
  C --> D2[Device Slot 02]
- D1 --> A1[Device Principal A / Installation A / Session A]
- D2 --> A2[Device Principal B / Installation B / Session B]
+ D1 --> A1[Anonymous User A / Installation A / Session A]
+ D2 --> A2[Anonymous User B / Installation B / Session B]
 ```
 
-Hai bản cài đặt có thể có user_id khác nhau nhưng truy cập cùng child_id. Giới hạn thiết bị áp dụng theo Child Account, không theo từng device principal user_id. Dữ liệu phát triển không phụ thuộc vào vòng đời tài khoản xác thực.
+Hai bản cài đặt có thể có user_id khác nhau nhưng truy cập cùng child_id. Giới hạn thiết bị áp dụng theo Child Account, không theo từng anonymous user_id. Dữ liệu phát triển không phụ thuộc vào vòng đời tài khoản xác thực.
 
 ## 3. Business Rules
 
@@ -40,10 +40,10 @@ Hai bản cài đặt có thể có user_id khác nhau nhưng truy cập cùng c
 
 | Rule ID | Quy tắc |
 |---|---|
-| AUTH-01 | App Con sử dụng Pairing-based Authentication; không có Guest Account. |
+| AUTH-01 | App Con sử dụng Anonymous Authentication. |
 | AUTH-02 | Trẻ không cần thông tin đăng nhập cá nhân. |
-| AUTH-03 | Chỉ cấp principal/phiên xác thực thiết bị sau khi pairing hợp lệ; không tạo Guest Account. |
-| AUTH-04 | Bản cài đặt chưa ghép nối không được truy cập Child Profile. |
+| AUTH-03 | Mỗi bản cài đặt mới được cấp định danh xác thực ẩn danh riêng. |
+| AUTH-04 | Tài khoản chưa ghép nối không được truy cập Child Profile. |
 | AUTH-05 | Chỉ cấp quyền sau khi ghép nối thành công. |
 | AUTH-06 | Backend là nguồn xác nhận chính thức về xác thực và quyền truy cập. |
 | AUTH-07 | Không dùng user_id đơn thuần làm bằng chứng xác thực. |
@@ -151,7 +151,7 @@ Slot được tính theo liên kết còn hiệu lực, không theo số thiết
 
 ```mermaid
 flowchart TD
- A[Cài Child App] --> B[Hiển thị hướng dẫn pairing]
+ A[Cài Child App] --> B[Tạo Anonymous Account]
  B --> C[Quét QR / nhập mã 6 số]
  C --> D{Backend xác nhận mã và còn slot?}
  D -->|Có| E[Liên kết Child Account]
@@ -190,12 +190,12 @@ Owner xem số slot đã sử dụng (0/2, 1/2, 2/2), Device Name, Device Type, 
 | Rule ID | Quy tắc |
 |---|---|
 | DATA-01 | Dữ liệu phát triển gắn child_id. |
-| DATA-02 | Principal xác thực thiết bị là phương tiện xác thực, không phải chủ sở hữu dữ liệu. |
+| DATA-02 | Tài khoản ẩn danh là phương tiện xác thực, không phải chủ sở hữu dữ liệu. |
 | DATA-03 | Hai thiết bị truy cập cùng Child Profile. |
 | DATA-04 | Đồng bộ qua Backend. |
 | DATA-05 | Remove Device không xóa dữ liệu Backend. |
 | DATA-06 | Không thay đổi quyền Owner đối với Child Journal. |
-| DATA-07 | Ghép nối lại không cần migrate dữ liệu giữa device principals. |
+| DATA-07 | Ghép nối lại không cần migrate dữ liệu giữa anonymous accounts. |
 | DATA-08 | Backend kiểm tra quyền từng thiết bị độc lập. |
 | DATA-09 | Xử lý xung đột chỉnh sửa đồng thời. |
 | DATA-10 | Dữ liệu chưa đồng bộ không mặc nhiên được khôi phục trên máy mới. |
@@ -257,7 +257,7 @@ Ví dụ FamilySpace có 3 Child Seats, 1 paid license, 5/6 device slots đang s
 
 | ID | Quyết định |
 |---|---|
-| DEC-01 | App Con dùng xác thực qua pairing (thay thế quyết định tài khoản ẩn danh) |
+| DEC-01 | App Con dùng tài khoản ẩn danh |
 | DEC-02 | Duy trì phiên trên thiết bị |
 | DEC-03 | Tối đa 02 thiết bị mỗi Child Account |
 | DEC-04 | Hai thiết bị sử dụng đồng thời |
@@ -276,7 +276,7 @@ Ví dụ FamilySpace có 3 Child Seats, 1 paid license, 5/6 device slots đang s
 | DEC-12 | Không tự giải phóng slot do lâu không hoạt động |
 | DEC-13 | Cài lại không tự thay thế bản ghi thiết bị cũ |
 | DEC-14 | Hủy kết nối bằng PIN cũng giải phóng slot |
-| DEC-15 | Mỗi installation có principal thiết bị riêng sau pairing, cùng liên kết Child Profile |
+| DEC-15 | Mỗi installation có principal ẩn danh riêng, cùng liên kết Child Profile |
 
 Các quy tắc chi tiết triển khai chưa được xác nhận riêng là đề xuất, không mặc nhiên trở thành baseline đã duyệt.
 
@@ -293,7 +293,7 @@ Các quy tắc chi tiết triển khai chưa được xác nhận riêng là đ�
 | AUTH-TR-07 | Offline Access và thời hạn quyền offline |
 | AUTH-TR-08 | Đồng bộ và conflict resolution |
 | AUTH-TR-09 | PIN Verification, Retry Limit, Recovery |
-| AUTH-TR-10 | Dọn dẹp principal thiết bị đã thu hồi theo chính sách |
+| AUTH-TR-10 | Dọn dẹp anonymous accounts không liên kết |
 | AUTH-TR-11 | Transaction đồng thời và giới hạn slot |
 | AUTH-TR-12 | Xóa/khóa cache của thiết bị bị remove |
 | AUTH-TR-13 | Xác thực trẻ khi khôi phục quyền truy cập dữ liệu riêng tư trên máy mới |
@@ -310,7 +310,3 @@ Các quy tắc chi tiết triển khai chưa được xác nhận riêng là đ�
 - Phase 4 – Pre-Development: prototype, validation, kiểm thử thực tế iOS/Android và tiêu chí nghiệm thu.
 
 Chưa lựa chọn provider, Database Schema, API Contract hoặc công nghệ cụ thể. Chưa kiểm chứng hành vi trên thiết bị thực tế. Tài liệu này không tự sửa các tài liệu baseline khác.
-
-
-## 13. Amendment 2026-12-03
-Không có Anonymous Guest Account. Xem [Identity & AI Trial V1.1](Identity_Authentication_AI_Trial_Business_Logic_V1.1.md). Giữ nguyên các giới hạn thiết bị, PIN và quyền riêng tư đã duyệt. Disconnected personal data access theo MEM-01/PRV-01 là ngoại lệ cần đặc tả xác thực riêng; chưa từng pairing không được truy cập dữ liệu.
