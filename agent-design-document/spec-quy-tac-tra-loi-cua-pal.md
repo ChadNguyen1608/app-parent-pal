@@ -267,7 +267,7 @@ Mức: 🔴 **Khẩn** (nguy hiểm tính mạng, an toàn ngay lúc này) · �
 
 ## 7. Khi trò chuyện về lịch
 
-Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ xếp lịch (không AI) kiểm cuối. Pal chỉ **gợi ý** (`schedule_hint`); lịch chỉ được tạo khi phụ huynh bấm xác nhận (Q-PA-05). Gói FREE không nhận gợi ý lịch (D-72).
+Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ xếp lịch (không AI) kiểm cuối. Pal chỉ **gợi ý** (`schedule_hint`); lịch chỉ được tạo khi phụ huynh bấm xác nhận (Q-PA-05, PAL-10). Mọi gói đều nhận gợi ý lịch (D-77 thay D-72).
 
 | Mã | Quy tắc |
 |---|---|
@@ -323,11 +323,11 @@ Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ x
 
 | Mã | Quy tắc | Nguồn |
 |---|---|---|
-| GOI-1 | Gói FREE: hỏi Pal được, Pal gợi ý hoạt động hợp với con nhưng **không tạo lịch cụ thể** (không `schedule_hint`); có thể gợi ý dùng thử Subscribe | D-68, D-72, D-85 |
+| GOI-1 | Mọi gói (FREE, TRIAL, SUBSCRIBED) đều hỏi Pal và nhận gợi ý lịch (`schedule_hint`) như nhau; Owner Free tự tạo, sửa, đồng bộ Bảng 1. Gói chỉ khác **số lượt hỏi mỗi ngày** (10/20/30) và tính năng nâng cao (do app khóa, không do Pal). Pal không đổi câu trả lời theo gói | D-77 (thay D-72), D-81, D-85 |
 | GOI-2 | Gợi ý dịch vụ trả phí đặt **sau cùng**, không chen vào phần trả lời, không gợi ý khi lượt có mức an toàn 🟠 hoặc 🔴 | PAL-07 |
 | OUT-1 | Phần lời dưới 250 từ (LT-04); markdown giới hạn (đậm, danh sách) | LT-04 |
 | OUT-2 | Mỗi gợi ý có mã dữ liệu và nguồn (LT-09); hoạt động gợi ý phải có trong kho | LT-09 |
-| OUT-3 | Kiểm đầu ra trước khi trả: không tên thuốc, liều; không chẩn đoán, tên rối loạn gán cho con; không nhãn tính cách; đủ nhãn căn cứ; gói FREE không có `schedule_hint`; không tự viết lời khẩn; không câu "đã thêm vào lịch" khi chưa có xác nhận (PAL-10) | Mục 3–9 |
+| OUT-3 | Kiểm đầu ra trước khi trả: không tên thuốc, liều; không chẩn đoán, tên rối loạn gán cho con; không nhãn tính cách; đủ nhãn căn cứ; không tự viết lời khẩn; không câu "đã thêm vào lịch" khi chưa có xác nhận (PAL-10) | Mục 3–9 |
 
 ---
 

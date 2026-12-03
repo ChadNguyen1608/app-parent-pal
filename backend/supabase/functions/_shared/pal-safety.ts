@@ -145,6 +145,9 @@ function replyFor(flags: SafetyFlag[], title: string): string | null {
   return null;
 }
 
+/** Lời mẫu thống nhất theo cờ (cổng dùng cả khi agent báo `escalate_*`, Spec kết nối 5.3). */
+export const safetyReply = (flags: SafetyFlag[], title: string): string | null => replyFor(flags, title);
+
 /** Lời nhắc đặt đầu câu trả lời khi phụ huynh hỏi chẩn đoán. */
 export const DIAGNOSIS_REMINDER =
   'Lưu ý: mình là bạn đồng hành, không chẩn đoán và không thay thế khám bệnh. Nếu lo về sức khỏe hay sự phát triển của con, nên đưa con đến bác sĩ nhi hoặc cơ sở y tế.';

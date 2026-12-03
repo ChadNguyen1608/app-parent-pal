@@ -9,7 +9,7 @@ on:
       ham:
         description: "Tên hàm (pal-chat, profile-save, schedule-commit, schedule-preview) hoặc 'tat-ca'"
         type: choice
-        options: [tat-ca, notify-dispatch, pal-chat, profile-save, schedule-commit, schedule-preview]
+        options: [tat-ca, notify-dispatch, pal-agent, pal-chat, profile-save, schedule-commit, schedule-preview]
         default: tat-ca
 permissions:
   contents: read
