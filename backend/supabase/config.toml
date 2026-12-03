@@ -45,3 +45,11 @@ jwt_expiry = 3600
 enable_signup = true
 # Máy con đăng nhập ẩn danh (Architecture / D-46b còn chờ chủ sản phẩm; giả định ẩn danh).
 enable_anonymous_sign_ins = true
+
+# D-85: đăng nhập người lớn bằng email + OTP 6 số. Mã hết hạn sau 10 phút; gửi lại cho cùng email cách nhau ít nhất 60 giây.
+# File này chỉ áp cho máy chủ chạy ở máy dev. Trên dự án cloud phải đặt cùng giá trị ở Dashboard:
+# Authentication → Sign In / Providers → Email (Email OTP Expiration = 600 giây).
+[auth.email]
+otp_length = 6
+otp_expiry = 600
+max_frequency = "60s"
