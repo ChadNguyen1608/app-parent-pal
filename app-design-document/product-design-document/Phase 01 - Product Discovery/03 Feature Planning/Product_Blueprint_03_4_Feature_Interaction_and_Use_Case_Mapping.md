@@ -273,3 +273,6 @@ Mỗi Use Case trước khi được coi `REVIEWED` cần:
 **BASELINE_PROPOSED:** 24 UC đại diện; các main/alternative flow minh họa; phân công owner sơ bộ, chính sách đồng ý, đặc tả release gates. Các phương án chỉ có thể triển khai sau khi chính sách pháp lý/an toàn và các phụ thuộc được xác nhận.
 
 **CHƯA THỰC HIỆN:** chấm điểm L3/L4 chính thức, chọn MVP, đặc tả kỹ thuật/API/data schema, giải quyết toàn bộ MR, chỉnh sửa 3.2 do FI issues. Không bắt đầu 3.5.
+
+## Amendment 2026-12-03
+UC-001 onboarding: local-only intro → verified email OTP → explicit create/join FamilySpace → pairing Child. UC-007/017/023 và mọi use case family phải kiểm tra membership/permission/entitlement; không Guest. Pre-family trial chỉ tư vấn chung, một quota cố định, chấm dứt vĩnh viễn khi từng trở thành thành viên. Không lưu lịch sử dài hạn/child profile. Chi tiết kỹ thuật và mapping ID mới chờ review.

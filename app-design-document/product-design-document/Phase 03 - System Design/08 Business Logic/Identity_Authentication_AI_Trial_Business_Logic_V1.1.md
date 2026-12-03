@@ -1,0 +1,20 @@
+# Identity, Authentication & AI Trial — Business Logic V1.1 addendum
+
+Status: Owner decisions approved 2026-12-03; pending technical review. Applies to FamilySpace V1.0 and affected product design documents. The original DOCX remains historical evidence; this addendum overrides conflicting authentication/onboarding rules only.
+
+## Rules
+- Parent App and Child App have distinct App Identity; this is not proof of user role. Server authorization must validate session, membership, seat and permissions. A single physical device can install both apps.
+- No anonymous guest user account, guest purchase, guest migration, or anonymous AI quota. Before authentication Parent App displays bundled Pal introduction, static schedule and indicative price only; no backend calls, telemetry or persistent user data. Transaction prices must be verified when purchasing.
+- First server-backed action requires email and six-digit OTP. Create account only after successful verification; existing email signs into the existing account. Session persists and refreshes automatically while valid. Google/Apple sign-in deferred pending separate approval.
+- Verified accounts without a FamilySpace have no Seat or License. FamilySpace creation or joining is explicit. Creating child profiles, schedules, pairing, purchasing and family data access require appropriate active membership and permissions.
+- AUTH-Q1: Trial is a fixed one-time account quota; no periodic reset. AUTH-Q2: No durable trial conversation history. AUTH-Q3: Once an account has ever become a valid FamilySpace member, trial eligibility is permanently extinguished on that account, including remaining quota after leaving. AUTH-Q4: Persistent session with automatic refresh. AUTH-Q5: Email verification, rate limits and device risk signals. AUTH-Q6: General advice only; no child profile creation or child profile memory. Trial is not a Seat License and cannot be transferred.
+- Child App has no independent registration, email/password/OTP or Guest Mode. Unlinked installations only show pairing instructions. Owner initiates one-use expiring QR or six-digit pairing code for an existing child identity. Backend validates membership, permissions and slots before issuing device-bound child session. Device authentication principal is not an anonymous guest account. Provider mechanism remains open.
+- Preserve two simultaneous child device slots, owner removal when full, reinstallation requires pairing, PIN for child-initiated unlink, separate child journal authentication. Device revocation does not remove child or downgrade license.
+- Disconnected former child: family sync, requests and family features stop; preserve existing MEM-01/PRV-01 safe personal-history/Journal access exception. Recovery authentication and offline revocation policy require technical review. No access merely because an Owner paired the device.
+- Preserve all other V1.0 Q1–Q25, including adult transition (no automatic role change at 18), capacity, cooldown, frozen tables and core data retention. Trial history policy does not alter family AI history policy.
+
+## Technical review / acceptance
+Verify no pre-auth network traffic; OTP replay, expiry, throttling, account duplication and secure refresh; enforce quota atomically across concurrent sessions; ensure joining and leaving cannot restore trial; prevent trial child data persistence; enforce server authorization irrespective of app identifiers; verify pairing races, revocation and journal privacy. Numerical quota, token/OTP TTL, retention of transient content, device risk implementation, provider and disconnected recovery remain open. Existing approved device rules override earlier open questions in Change Proposal v0.2. Shared device profile switching and independent adult account transition remain open.
+
+## Revision
+2026-12-03 — incorporates owner-approved AUTH-Q1–Q6 and removal of anonymous Guest; no code changes.
