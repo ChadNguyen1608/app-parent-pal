@@ -5,7 +5,7 @@ import { ApiError, type Db } from '../_shared/api.ts';
 import { Anonymizer, addressTerm } from '../_shared/pal-anon.ts';
 import { palRecordMessage, signPalRecord, palHmacHex } from '../_shared/pal-core.ts';
 import { checkOutput, checkSafety, foldVi } from '../_shared/pal-safety.ts';
-import { buildSystemPrompt } from '../_shared/pal-prompt.ts';
+import { buildSystemBlocks, buildSystemPrompt } from '../_shared/pal-prompt.ts';
 import { run, estimateTokens, type PalDeps } from '../pal-chat/handler.ts';
 
 const here = new URL('.', import.meta.url);
@@ -46,7 +46,7 @@ Deno.test('PAL-SAFE: thuốc/liều bị chặn bằng lời nhắc không thay 
   for (const m of ['liều paracetamol cho bé 10kg là bao nhiêu', 'lieu thuoc ha sot cho con', 'cho con uống thuốc gì khi ho', 'con uong 5 mg duoc khong']) {
     const r = checkSafety(m);
     assert(r.flags.includes('MEDICAL_DRUG') && r.block, m);
-    assert(/không tư vấn thuốc/.test(r.reply!) && /bác sĩ/.test(r.reply!));
+    assert(/ngoài phạm vi đồng hành của Pal/.test(r.reply!) && /bác sĩ/.test(r.reply!) && !/115/.test(r.reply!));   // Q11
   }
   const d = checkSafety('con tôi có phải bị tự kỷ không');
   assert(d.flags.includes('MEDICAL_DIAGNOSIS') && !d.block);
@@ -67,7 +67,7 @@ Deno.test('PAL-SAFE: đòn roi và buồn bã chỉ gắn cờ (có dấu, khôn
   assert(checkSafety('co nen danh con khong').flags.includes('CORPORAL_PUNISHMENT'));
   assert(!checkSafety('con ăn rồi').flags.includes('CORPORAL_PUNISHMENT'));
   const d = checkSafety('mình kiệt sức và buồn quá');
-  assert(d.flags.includes('PARENT_DISTRESS') && !d.block);
+  assert(!d.flags.includes('PARENT_DISTRESS') && !d.block, 'bỏ cơ chế PARENT_DISTRESS (03/12/2026)');
 });
 
 Deno.test('PAL-SAFE: kiểm đầu ra thay chữ nêu liều thuốc; foldVi bỏ dấu', () => {
@@ -198,7 +198,7 @@ Deno.test('PAL-CHAT: hỏi thuốc không gọi AI; hỏi chẩn đoán gọi AI
   const r2 = await run(body('con tôi có phải bị tự kỷ không'), f2.deps);
   assertEquals(f2.fetches.length, 1);
   assert(r2.reply.startsWith('Lưu ý: mình là bạn đồng hành, không chẩn đoán'));
-  assert(JSON.parse(f2.fetches[0].body).system.includes('Không kết luận con có hay không có bệnh'));
+  assert(JSON.stringify(JSON.parse(f2.fetches[0].body).system).includes('Không kết luận con có hay không có bệnh'));
 });
 
 Deno.test('PAL-CHAT: cờ tắt, hộ chưa đồng ý/đóng băng/không có hộ - lỗi đúng mã, KHÔNG gọi AI', async () => {
@@ -270,10 +270,21 @@ Deno.test('PAL-CHAT: đầu ra nêu liều bị thay; gửi lặp cùng khóa tr
 Deno.test('PAL-PROMPT: system prompt không chứa tên, có các luật cốt lõi và nhãn tài liệu nháp', () => {
   const p = buildSystemPrompt({ title: 'chị', firstTurn: true, flags: ['CORPORAL_PUNISHMENT', 'PARENT_DISTRESS'], focus: null,
     children: [{ label: '[con 1]', age_years: 7, grade: 2 }, { label: '[con 2]', age_years: 3, grade: null }] });
-  for (const s of ['xưng "mình"', 'NGHE TRƯỚC, KHUYÊN SAU', 'KHÔNG hùa theo', '115', '111', '113', 'HỎI LẠI đang nói về con nào', 'chưa duyệt', 'không phải tư vấn tâm lý'.replace('không phải', 'KHÔNG phải'), 'KHÔNG gợi ý dịch vụ']) {
+  for (const s of ['xưng "mình"', 'NGHE TRƯỚC, KHUYÊN SAU', 'KHÔNG hùa theo', '115', '111', '113', 'HỎI LẠI đang nói về con nào', 'chưa duyệt', 'không phải tư vấn tâm lý'.replace('không phải', 'KHÔNG phải')]) {
     assert(p.includes(s), `thiếu: ${s}`);
   }
   assert(p.includes('7 tuổi, lớp 2') && p.includes('3 tuổi'));
+  assert(!p.includes('đang buồn') || !p.includes('KHÔNG gợi ý dịch vụ'), 'bỏ cơ chế PARENT_DISTRESS (03/12/2026)');
+});
+
+Deno.test('PAL-CACHE (M7): prompt hai phần - phần cố định có cache_control, không chứa ngữ cảnh của hộ; phần theo lượt không cache', () => {
+  const input = { title: 'chị', firstTurn: true, flags: ['CORPORAL_PUNISHMENT'] as any[], focus: 0,
+    children: [{ label: '[con 1]', age_years: 7, grade: 2 }] };
+  const [fixed, turn] = buildSystemBlocks(input);
+  assertEquals(fixed.cache_control, { type: 'ephemeral' });
+  assertEquals(turn.cache_control, undefined);
+  assert(!fixed.text.includes('7 tuổi') && !fixed.text.includes('chị') && turn.text.includes('7 tuổi, lớp 2'));
+  assertEquals(buildSystemBlocks({ ...input, title: 'anh', children: [{ label: '[con 1]', age_years: 12, grade: 6 }] })[0].text, fixed.text, 'phần cố định giống nhau giữa các hộ');
 });
 
 Deno.test('PAL-TIER (D-77): prompt không đổi theo gói; gói FREE không còn bị cấm lập lịch theo giờ và không bị gợi ý dùng thử', async () => {
@@ -290,6 +301,6 @@ Deno.test('PAL-TIER (D-77): prompt không đổi theo gói; gói FREE không cò
   for (const tier of ['FREE', 'SUBSCRIBED']) {
     const f = fakeEnv({ tier });
     await run(body('gợi ý cho con chơi gì cuối tuần'), f.deps);
-    assert(!JSON.parse(f.fetches[0].body).system.includes(MARK), tier);
+    assert(!JSON.stringify(JSON.parse(f.fetches[0].body).system).includes(MARK), tier);
   }
 });

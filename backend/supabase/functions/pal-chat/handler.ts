@@ -10,7 +10,7 @@ import { ApiError, type Deps } from '../_shared/api.ts';
 import { Anonymizer, addressTerm } from '../_shared/pal-anon.ts';
 import { signPalRecord } from '../_shared/pal-core.ts';
 import { DEFAULT_PAL_MODEL, buildRequest, callClaude, type LlmMessage } from '../_shared/pal-llm.ts';
-import { buildSystemPrompt } from '../_shared/pal-prompt.ts';
+import { buildSystemBlocks } from '../_shared/pal-prompt.ts';
 import { DIAGNOSIS_REMINDER, checkOutput, checkSafety, safetyReply, type SafetyFlag } from '../_shared/pal-safety.ts';
 import { agentConfig, callAgent } from '../_shared/pal-agent-client.ts';
 import { ACTION_TEXT_FIELDS, AGENT_SCHEMA, EMERGENCY_FLAGS, knownFlags, sanitizeActions, type AgentRequest } from '../_shared/pal-agent-protocol.ts';
@@ -105,7 +105,7 @@ export async function run(body: any, deps0: Deps): Promise<PalChatResult> {
   const history: Array<{ role: 'user' | 'assistant'; content: string }> = Array.isArray(prep.history) ? prep.history : [];
   const convChild: string | null = recChild;
   const focus = convChild ? children.findIndex((c) => c.id === convChild) : -1;
-  const system = buildSystemPrompt({
+  const system = buildSystemBlocks({
     title, tier: typeof prep.tier === 'string' ? prep.tier : null, firstTurn: history.length === 0, flags: safety.flags, focus: focus >= 0 ? focus : null,
     children: children.map((c, i) => ({ label: `[con ${i + 1}]`, age_years: c.age_years, grade: c.grade })),
   });
@@ -116,7 +116,7 @@ export async function run(body: any, deps0: Deps): Promise<PalChatResult> {
   const maxOut: number = prep.max_output_tokens;
 
   // --- 6. kiểm ngân sách token bằng ước lượng TRƯỚC khi gọi (cả đường claude và đường agent)
-  const est = estimateTokens(system.length + msgs.reduce((n, m) => n + m.content.length, 0)) + maxOut;
+  const est = estimateTokens(system.reduce((n, b) => n + b.text.length, 0) + msgs.reduce((n, m) => n + m.content.length, 0)) + maxOut;
   if (prep.tokens_today + est > prep.tokens_cap) throw limitError('TOKENS');
   if (prep.system_tokens_today + est > prep.system_budget) throw limitError('BUSY');
 

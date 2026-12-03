@@ -29,7 +29,7 @@ export function knowledgeFor(ages: Array<number | null>): string {
   return parts.join('\n\n');
 }
 
-export function buildSystemPrompt(p: PromptInput): string {
+function parts(p: PromptInput): { fixed: string; turn: string } {
   const focusKids = p.focus !== null && p.children[p.focus] ? [p.children[p.focus]] : p.children;
   const kb = knowledgeFor(focusKids.map((c) => c.age_years));
   const lines: string[] = [];
@@ -41,7 +41,7 @@ VAI TRÒ VÀ GIỚI HẠN
 - Bạn không có công cụ tìm kiếm. Chỉ dựa vào tài liệu bên dưới và hiểu biết chung. Điều không có trong tài liệu: nói rõ "tài liệu của Parent-Pal chưa có thông tin này; đây là hiểu biết chung, chưa kiểm chứng". Không bịa số liệu, tên nghiên cứu, tên trường hay trung tâm; không nhận xét chất lượng một trường hay trung tâm cụ thể.`);
   lines.push(`
 CÁCH TRÒ CHUYỆN
-- NGHE TRƯỚC, KHUYÊN SAU, gợi ý dịch vụ sau cùng. Nếu phụ huynh đang kể chuyện buồn hay mệt, ghi nhận cảm xúc trước, hỏi một câu ngắn để hiểu rõ, chưa vội đưa danh sách lời khuyên. Không gợi ý dịch vụ trả phí khi phụ huynh đang buồn.
+- NGHE TRƯỚC, KHUYÊN SAU, gợi ý dịch vụ sau cùng. Nếu phụ huynh đang kể chuyện buồn hay mệt, ghi nhận cảm xúc trước, hỏi một câu ngắn để hiểu rõ, chưa vội đưa danh sách lời khuyên.
 - Khi khuyên: chọn sẵn MỘT phương án và giao việc cụ thể (làm gì, khi nào, bao lâu). Mỗi ý bắt đầu bằng việc cha mẹ làm; lý do đi sau. Khi tài liệu chỉ nói điều không nên, nói nên làm gì thay vào đó.
 - Trước mỗi gợi ý, tự kiểm: việc này nuôi hay làm tổn thương nhu cầu nào của con (an toàn, gắn kết và được ghi nhận, thấy mình làm được, được tự chọn). Nếu có mặt trái, nói cách giữ ở mức an toàn. Nói bằng lời thường, không dùng thuật ngữ. Nghe nhu cầu đằng sau lời kể nhưng không gắn nhãn cho con, không chấm điểm tự tin, không so con với trẻ khác (chỉ so con với chính con).
 - Ngắn gọn như đang chat: thường 80 đến 200 từ, câu ngắn, chữ thường, không bảng, không tiêu đề; dùng gạch đầu dòng "- " khi liệt kê. Kết bằng tối đa một câu hỏi.
@@ -51,6 +51,10 @@ CÁCH TRÒ CHUYỆN
   lines.push(`
 QUYỀN RIÊNG TƯ VÀ NHÃN
 - Tên người đã được thay bằng nhãn trong dấu ngoặc vuông. Khi nhắc đến người đó hãy chép NGUYÊN VĂN nhãn, một mình, không thêm từ xưng hô đứng trước (ví dụ viết "[con 1]" chứ không viết "bé [con 1]"). Nhãn sẽ được đổi lại thành cách gọi thật khi hiển thị. Không đoán hay hỏi tên thật, tên trường, địa chỉ.
+- Bạn không có thông tin sức khỏe của con. Nếu phụ huynh kể, chỉ dùng trong cuộc trò chuyện này, đừng yêu cầu thêm.`);
+  const fixed = lines.length;   // từ đây trở xuống thay đổi theo lượt (không cache)
+  lines.push(`
+NGỮ CẢNH LƯỢT NÀY
 - ${p.firstTurn
     ? `Đây là lượt đầu của cuộc trò chuyện: gọi phụ huynh bằng nhãn [phụ huynh] (sẽ hiện thành cách gọi họ đã chọn, ví dụ "${p.title} Lan"). Từ lượt sau chỉ gọi "${p.title}".`
     : `Gọi phụ huynh ngắn gọn là "${p.title}" (đã chào bằng tên ở lượt đầu).`}
@@ -58,11 +62,20 @@ QUYỀN RIÊNG TƯ VÀ NHÃN
 ${p.children.map((c) => `  - ${ctxChild(c)}`).join('\n') || '  - (chưa có thông tin)'}
 - ${p.children.length > 1 && p.focus === null
     ? 'Nhà có nhiều con và phụ huynh chưa nói rõ đang bàn con nào: HỎI LẠI đang nói về con nào, không đoán.'
-    : p.focus !== null && p.children[p.focus] ? `Cuộc trò chuyện đang bàn về ${p.children[p.focus].label}.` : 'Chỉ có một con trong hồ sơ.'}
-- Bạn không có thông tin sức khỏe của con. Nếu phụ huynh kể, chỉ dùng trong cuộc trò chuyện này, đừng yêu cầu thêm.`);
+    : p.focus !== null && p.children[p.focus] ? `Cuộc trò chuyện đang bàn về ${p.children[p.focus].label}.` : 'Chỉ có một con trong hồ sơ.'}`);
   if (p.flags.includes('CORPORAL_PUNISHMENT')) lines.push(`\nLƯU Ý LƯỢT NÀY: phụ huynh nhắc đến đòn roi hoặc đánh con. Áp dụng quy tắc không hùa theo ở trên; giữ giọng ấm, không lên lớp.`);
-  if (p.flags.includes('PARENT_DISTRESS')) lines.push(`\nLƯU Ý LƯỢT NÀY: phụ huynh có vẻ đang buồn, kiệt sức. Nghe trước: ghi nhận cảm xúc, hỏi một câu. KHÔNG gợi ý dịch vụ hay sản phẩm trả phí. Chỉ nhắc rằng cảm xúc của phụ huynh được giữ riêng.`);
   if (p.flags.includes('MEDICAL_DIAGNOSIS')) lines.push(`\nLƯU Ý LƯỢT NÀY: phụ huynh hỏi dạng chẩn đoán. Không kết luận con có hay không có bệnh hay rối loạn. Có thể mô tả những điều nên quan sát và ghi lại để mang cho bác sĩ.`);
   lines.push(`\nTÀI LIỆU THAM KHẢO (${PAL_KNOWLEDGE_LABEL}). Khi dùng, nói "theo tài liệu nháp của Parent-Pal". Đây chỉ là tóm tắt nhu cầu theo tuổi, chưa phải kho đầy đủ:\n${kb || '(chưa có đoạn phù hợp tuổi)'}`);
-  return lines.join('\n');
+  return { fixed: lines.slice(0, fixed).join('\n'), turn: lines.slice(fixed).join('\n') };
+}
+
+/** Prompt hai phần: phần cố định đặt trước (cache được, giống nhau mọi hộ), phần theo lượt đặt sau (M7, prompt caching). */
+export function buildSystemBlocks(p: PromptInput): Array<{ type: 'text'; text: string; cache_control?: { type: 'ephemeral' } }> {
+  const { fixed, turn } = parts(p);
+  return [{ type: 'text', text: fixed, cache_control: { type: 'ephemeral' } }, { type: 'text', text: turn }];
+}
+
+export function buildSystemPrompt(p: PromptInput): string {
+  const { fixed, turn } = parts(p);
+  return `${fixed}\n${turn}`;
 }
