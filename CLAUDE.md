@@ -54,6 +54,7 @@ Mục lục và quy ước đặt tên: `documents/README.md`.
 | `documents/pal/guide-cach-pal-tra-loi.md` | Cách Pal trả lời câu hỏi lập kế hoạch |
 | `documents/pal/spec-quy-tac-lap-lich.md` | **Quy tắc lập lịch của Pal, nguồn chuẩn.** Đổi quy tắc thì sửa ở đây trước, rồi mới sửa skill `lap-lich-sinh-hoat-tre` và mã app. Bản thử `prototype/index.html` giữ nguyên từ 15/11/2026 |
 | `documents/pal/spec-agent-pal.md` | Spec agent Pal (`pal-agent`): nhiệm vụ, kiến trúc trên Supabase, kho kiến thức, prompt, chi phí, quyết định 03/12/2026. Hợp đồng kết nối chuẩn ở `app-design-document/12_System_Architecture/Spec_Ket_Noi_Pal_Agent_v0.1.md` |
+| `agent-design-document/spec-quy-tac-tra-loi-cua-pal.md` | Bộ quy tắc Pal dùng khi trả lời (an toàn AT-, LH-02, gợi ý hoạt động, tra mạng, quyền riêng tư); agent `pal-agent` dựng prompt và lớp kiểm từ file này |
 | `documents/pal/spec-quy-thoi-gian-va-tab-cua-con.md` | Đặc tả quỹ thời gian, hoạt động cố định, giai đoạn tạm thời, tab của con |
 | `documents/pal/ref-tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
 | `prototype/` | Bản thử "Pal – Lập lịch cho con" (`index.html`) |
