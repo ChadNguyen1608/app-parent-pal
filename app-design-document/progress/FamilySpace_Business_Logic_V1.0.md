@@ -56,6 +56,8 @@ PER-02 · Q17, Q21 Owner Free tạo, chỉnh tay và đồng bộ một bảng c
 
 PER-03 · Chủ sản phẩm chốt 03/12/2026. Guardian tải và dùng **app người lớn** (cùng app với Owner), đăng nhập bằng tài khoản người lớn của mình, và trò chuyện được với Pal. Khi chuyển quyền Owner (OWN-01), Guardian nhận quyền tiếp tục dùng ngay trên app đang có, không cài lại, không đổi tài khoản; Owner cũ trở thành Guardian và cũng tiếp tục dùng như vậy. Hội thoại Pal của mỗi người lớn vẫn là phạm vi riêng của người đó, không chuyển theo quyền Owner. Lượt hỏi Pal của Guardian hiện tính chung vào hạn mức ngày của FamilySpace (theo gói của Owner); cách tính riêng nếu cần sẽ chốt sau test.
 
+> Sửa ngày 03/12/2026 (D-86): Guardian **không** trò chuyện với Pal; Guardian chỉ theo dõi trẻ (lịch, việc đã làm, tin con báo) và, ở gói Subscribe, duyệt yêu cầu của trẻ thay Owner (đợt sau). Phần còn lại của PER-03 giữ nguyên.
+
 Owner Subscribed có thể tạo và sửa bảng phụ, lập kế hoạch chi tiết, dùng Pal để hỗ trợ lộ trình, cột mốc, điều chỉnh kế hoạch và đánh giá phát triển hoặc kết quả. Phạm vi kiểm tra cân bằng cho Bảng 1 cần làm rõ.
 
 ## 3  Phân bổ license và chuyển Owner

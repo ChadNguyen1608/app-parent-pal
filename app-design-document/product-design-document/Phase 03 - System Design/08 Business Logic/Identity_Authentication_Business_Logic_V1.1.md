@@ -38,7 +38,7 @@ flowchart TD
     C --> D{"Đã thuộc FamilySpace?"}
     D -->|Có| H["Trang chủ FamilySpace"]
     D -->|Chưa| E["Màn chính: hai lựa chọn"]
-    E -->|Tham gia FamilySpace đã có| F["Nhập mã mời do Owner tạo → vào với vai trò Guardian"]
+    E -->|Tham gia FamilySpace đã có| F["Quét QR trên máy Owner (hoặc nhập mã 6 số) → vào ngay với vai Guardian"]
     E -->|Tạo FamilySpace mới| G["Tạo FamilySpace Free → người tạo là Owner"]
     F --> H
     G --> H
@@ -49,7 +49,7 @@ flowchart TD
 | ID-P01 | Mở app là vào màn đăng ký hoặc đăng nhập. **Phải xác minh email mới dùng app.** Trước đó app không gọi API nào của Parent-Pal ngoài gửi và kiểm mã OTP, không gửi số liệu đo. |
 | ID-P02 | Không có Guest: không đăng nhập ẩn danh cho người lớn, không mua trước khi đăng nhập, không mật khẩu. |
 | ID-P03 | Email đã có tài khoản thì đăng nhập vào đúng tài khoản đó, không tạo tài khoản thứ hai. |
-| ID-P04 | Nhà cung cấp (Supabase Auth) tạo bản ghi đăng nhập ngay khi gửi mã. Quy tắc nghiệp vụ: **chưa nhập đúng OTP thì không có phiên, không có quyền gì và không có dòng dữ liệu nào của app**. Bản ghi chưa xác thực quá 24 giờ được dọn [ĐỀ XUẤT]. |
+| ID-P04 | Nhà cung cấp (Supabase Auth) tạo bản ghi đăng nhập ngay khi gửi mã. Quy tắc nghiệp vụ: **chưa nhập đúng OTP thì không có phiên, không có quyền gì và không có dòng dữ liệu nào của app**. Bản ghi chưa xác thực quá **24 giờ** được job hằng ngày xóa (D-86, setting `auth_unverified_purge_hours`). |
 | ID-P05 | OTP 6 số, dùng một lần, hạn **10 phút** (mặc định của Supabase là 1 giờ, phải đổi trong cấu hình). Gửi lại sau ít nhất 60 giây; giới hạn số lần nhập sai và số mã gửi mỗi giờ cho mỗi email. |
 | ID-P06 | Phiên được giữ khi đóng app và khởi động lại máy, tự gia hạn khi còn hợp lệ. Chỉ đăng nhập lại khi người dùng đăng xuất, phiên bị thu hồi hoặc không khôi phục được. |
 | ID-P07 | Sau đăng nhập lần đầu là màn thỏa thuận (D-76). Chưa đồng ý bản hiện hành thì không tạo hay tham gia FamilySpace được. |
@@ -65,9 +65,11 @@ flowchart TD
 | Tạo FamilySpace, gán Seat, mời Guardian | Có, theo sức chứa Free (1 trẻ, 1 Guardian) | Có, theo sức chứa Subscribe (3 trẻ, 2 Guardian) | Không |
 | Xếp lịch thủ công, đồng bộ sang máy con | Có | Có | Không |
 | Xem lịch | Có | Có | **Có** |
-| Hỏi Pal | Có giới hạn (D-81) | Theo gói (D-81) | Theo PER-03 |
+| Hỏi Pal | Có giới hạn (D-81) | Theo gói (D-81) | **Không** (D-86, thay phần Pal của PER-03) |
 | Tính năng nâng cao (lịch bằng AI, nhắc tự động, báo cáo…) | Khóa | Có | Theo vai trò |
-| Hỗ trợ duyệt (duyệt Request của trẻ, duyệt thay đổi lịch) | — | — | **Không** ở gói Free; có hay không ở gói Subscribe chưa quyết (FamilySpace V1.0 ghi là tính năng tương lai) |
+| Theo dõi trẻ: lịch, việc con đã làm, tin "Báo bố mẹ ngay" | Có | Có | **Có**, với mọi trẻ trong FamilySpace (D-86) |
+| Hỗ trợ duyệt (duyệt yêu cầu của trẻ thay Owner, ví dụ xin nghỉ ốm) | — | — | **Không** ở gói Free; **có** ở gói Subscribe (D-86). Tính năng yêu cầu của trẻ làm ở đợt sau |
+| Sức khỏe của trẻ, báo cáo tuần | Có | Có | **Không** (D-86) |
 | Mua gói, cấp và chuyển license | Chỉ Owner | Chỉ Owner | Không |
 
 **Seat trong tài liệu và trong máy chủ.** Tài liệu nghiệp vụ gọi "Seat" là một chỗ trong sức chứa gia đình. Máy chủ hiện không có bảng Seat riêng: sức chứa tính bằng số trẻ và Guardian đang Active, license gắn thẳng với trẻ. Khi tài liệu nói "gán Seat", máy chủ hiểu là tạo hoặc kích hoạt hồ sơ trẻ trong giới hạn sức chứa.
@@ -82,7 +84,7 @@ Giữ nguyên D-83 (Child App Authentication & Device Management Rules), có th�
 | ID-C02 | Chỉ khi ghép thành công (bản ghi ghép máy còn hiệu lực) máy con mới đọc được dữ liệu của đúng trẻ đó. |
 | ID-C03 | **Chiều ghép máy.** QR: Owner tạo và hiện QR trên app người lớn, máy con quét (mã 128 bit, dùng một lần, D-80). Mã 6 số (dự phòng): **máy con hiện mã, Owner đã đăng nhập nhập mã** trên app người lớn. Không bao giờ để máy chưa ghép gửi mã 6 số do Owner tạo lên máy chủ: chỉ có 1 triệu mã và không giới hạn được theo tài khoản, nên đoán được. Đây là cách mã nguồn đang chạy. |
 | ID-C04 | Giới hạn máy theo D-83: trẻ gói Free 1 máy, trẻ có Child License (trả phí hoặc dùng thử) 2 máy. |
-| ID-C05 | Định danh kỹ thuật của bản cài chưa từng ghép được dọn sau 7 ngày [ĐỀ XUẤT] (AUTH-TR-10). |
+| ID-C05 | Định danh kỹ thuật của bản cài chưa từng ghép được job hằng ngày xóa sau **7 ngày** (D-86, AUTH-TR-10, setting `anon_unpaired_purge_days`). |
 
 **Remove Device, Remove Child và Disconnected.** Remove Device thu hồi một máy; Remove Child thu hồi mọi máy của trẻ. Máy nhận trạng thái thu hồi thì đăng xuất và xóa dữ liệu trên máy (RMV-14). Chế độ **Disconnected** của FamilySpace V1.0 (MEM-01, PRV-01: trẻ bị gỡ vẫn xem dữ liệu cá nhân) **không làm ở MVP**. Khi làm (sau MVP), trẻ xác thực bằng PIN riêng; còn phải thiết kế: tách hẳn Remove Device với Remove Child trên máy, dữ liệu giữ trên máy bao lâu, quên PIN thì sao.
 
@@ -130,8 +132,22 @@ Giữ nguyên D-83 (Child App Authentication & Device Management Rules), có th�
 | AUTH-D8 | Tên gọi | "Dùng thử FamilySpace" đổi thành "Dùng thử Subscribe" |
 | AUTH-D9 | Guardian gói Free | Xem lịch, không có tính năng hỗ trợ duyệt |
 
+## 9. Guardian (D-86, 03/12/2026)
+
+| Mã | Quy tắc |
+| --- | --- |
+| GD-01 | Owner mời Guardian ở mục **Người lớn trong gia đình**. QR là cách chính, mã 6 số dự phòng. Hạn **10 phút**: tạo xong người kia quét ngay (việc nội bộ gia đình). Mỗi gia đình một lời mời còn hạn. |
+| GD-02 | Người lớn đã đăng nhập, đã đồng ý điều khoản, chưa thuộc gia đình nào quét QR hoặc nhập mã thì **vào ngay** với vai Guardian, Owner không duyệt thêm. Mã sai, hết hạn, đã dùng đều báo cùng một câu; sai 5 lần trong 15 phút thì khóa 15 phút. |
+| GD-03 | Guardian thấy **mọi trẻ** trong FamilySpace, kể cả trẻ thêm sau: lịch, việc con đã làm, tin "Báo bố mẹ ngay". Không thấy sức khỏe, báo cáo tuần, Nhật ký của trẻ. |
+| GD-04 | Guardian **không trò chuyện với Pal** (máy chủ trả `NOT_OWNER`), không sửa lịch, không quản lý gói, không ghép máy. |
+| GD-05 | Gói Subscribe: Guardian duyệt yêu cầu của trẻ thay Owner (ví dụ xin nghỉ ốm). Làm cùng tính năng yêu cầu của trẻ ở đợt sau. |
+| GD-06 | Owner gỡ Guardian (có bước xác nhận); Guardian tự rời ở mục Xóa tài khoản và dữ liệu. Người đã rời hoặc bị gỡ tham gia hoặc tạo gia đình khác được. |
+| GD-07 | Mỗi người lớn thuộc **một** FamilySpace lúc này. Để sẵn setting `adult_max_families` = 1 cho người hỗ trợ nhiều gia đình sau này (khi mở cần bỏ chỉ mục một-gia-đình và làm màn chuyển gia đình). |
+| GD-08 | Sức chứa Guardian theo gói: Free 1, Subscribe 2 (D-77). Đủ thì không tạo được lời mời và không quét vào được. |
+
 ## Lịch sử
 
 - 03/12/2026: soạn lại sau khi hoàn tác `92006fb`; bỏ Guest; xử lý các điểm của bài rà kỹ thuật `claude/review-identity-auth-ai-trial-92006fb.md` (project Parent-Pal).
 - 03/12/2026: chủ sản phẩm duyệt AUTH-D1, D2, D5, D6.
+- 03/12/2026: thêm mục 9 Guardian (D-86); hai con số dọn tài khoản (24 giờ, 7 ngày) đã chốt.
 - 03/12/2026: chủ sản phẩm mô tả lại luồng; bỏ Dùng thử Trợ Lý Pal (AUTH-D3, D4), thêm AUTH-D7 đến D9; đổi tên file từ `Identity_Authentication_AI_Trial_Business_Logic_V1.1.md`. Không đổi mã.
