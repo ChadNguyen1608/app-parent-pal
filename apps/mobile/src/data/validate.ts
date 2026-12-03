@@ -5,6 +5,10 @@ import { t } from '../content/cau-chu.ts';
 export const PIN_LENGTH = 6; // Tech Spec T-03 (đề xuất nội bộ)
 export const PAIR_CODE_LENGTH = 6; // pair_code_create: lpad(..., 6), khớp migration T1.5
 export const OTP_LENGTH = 6;
+/** D-85: mã OTP hết hạn sau 10 phút (cấu hình Auth của Supabase, `otp_expiry` = 600). */
+export const OTP_TTL_MINUTES = 10;
+/** Giãn cách tối thiểu giữa hai lần gửi mã cho cùng email (Supabase `max_frequency` mặc định 60 giây). */
+export const OTP_RESEND_SECONDS = 60;
 
 export function checkEmail(email: string): string | null {
   const v = email.trim();

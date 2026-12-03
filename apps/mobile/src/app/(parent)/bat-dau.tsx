@@ -10,12 +10,15 @@ import { Btn, Choice, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
 import { t } from '@/content/cau-chu';
 
-// Lần đầu sau khi đăng nhập: tạo hộ (family_create) rồi hồ sơ con tối thiểu (PA-04 rút gọn).
+// Lần đầu sau khi đăng nhập (D-85): màn chính hai lựa chọn — tạo FamilySpace mới (gói Free, người tạo là Owner) hoặc tham gia FamilySpace đã có.
+// Tham gia bằng mã mời chưa mở (chờ phần Guardian); nút dẫn tới màn báo sắp mở.
+// Tạo mới: tạo hộ (family_create) rồi hồ sơ con tối thiểu (PA-04 rút gọn).
 // D-73: không còn màn đồng ý (PA-02). Máy chủ (child_create) tự ghi đồng ý lõi và hai mục riêng (sức khỏe, con báo bố mẹ) mặc định
 // trong cùng giao dịch; phụ huynh tắt sau trong Cài đặt dữ liệu. PA-05..07 thuộc task sau. Chỉ nhập tên gọi, không họ tên đầy đủ.
 export default function BatDau() {
   const { api, home, refreshHome, refreshTerms } = useApp();
   const [householdId, setHouseholdId] = useState<string | null>(home?.householdId ?? null);
+  const [mode, setMode] = useState<'chon' | 'tao' | 'tham_gia'>('chon');
   const [myName, setMyName] = useState('');
   const [childName, setChildName] = useState('');
   const [gradeText, setGradeText] = useState('');
@@ -68,6 +71,33 @@ export default function BatDau() {
     });
   }
 
+  if (!householdId && mode === 'chon') {
+    return (
+      <Screen>
+        <H1>{t('pa04.tieu_de.ban_muon_bat_dau')}</H1>
+        <P>{t('pa04.doan.tao_hoac_tham_gia')}</P>
+        <View style={{ gap: 8 }}>
+          <Btn label={t('pa04.nut.tao_familyspace_moi')} onPress={() => setMode('tao')} />
+          <P muted>{t('pa04.doan.tao_moi_mien_phi')}</P>
+        </View>
+        <View style={{ gap: 8 }}>
+          <Btn label={t('pa04.nut.tham_gia_familyspace')} kind="secondary" onPress={() => setMode('tham_gia')} />
+          <P muted>{t('pa04.doan.tham_gia_bang_ma_moi')}</P>
+        </View>
+      </Screen>
+    );
+  }
+
+  if (!householdId && mode === 'tham_gia') {
+    return (
+      <Screen>
+        <H1>{t('pa04.tieu_de.tham_gia_familyspace')}</H1>
+        <Notice kind="info">{t('pa04.doan.tham_gia_sap_mo')}</Notice>
+        <Btn label={t('pa04.nut.quay_lai')} kind="secondary" onPress={() => setMode('chon')} />
+      </Screen>
+    );
+  }
+
   if (!householdId) {
     return (
       <Screen>
@@ -76,6 +106,7 @@ export default function BatDau() {
         <Field label={t('pa04.nhan.cach_goi_ban')} value={myName} onChangeText={setMyName} autoCapitalize="words" error={errors.myName} />
         {fam.error ? <Notice>{fam.error}</Notice> : null}
         <Btn label={t('pa04.nut.tiep_tuc')} onPress={createFamily} busy={fam.busy} />
+        <Btn label={t('pa04.nut.quay_lai')} kind="secondary" onPress={() => setMode('chon')} disabled={fam.busy} />
       </Screen>
     );
   }

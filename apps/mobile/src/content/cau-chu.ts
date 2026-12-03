@@ -26,6 +26,8 @@ const BANG = {
   "pa01.nut.xac_nhan": { vi: "Xác nhận", man: "PA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "pa01.nut.gui_lai_ma": { vi: "Gửi lại mã", man: "PA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "pa01.nut.doi_email": { vi: "Đổi email", man: "PA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
+  "pa01.cau.ma_dung_duoc_trong": { vi: "Mã dùng được trong {phut} phút.", man: "PA-01", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa01.nut.gui_lai_ma_sau": { vi: "Gửi lại mã sau {giay} giây", man: "PA-01", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
   "pa01.tieu_de_man": { vi: "Đăng nhập", man: "PA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
   // PA-04
@@ -49,6 +51,15 @@ const BANG = {
   "pa04.lua_chon.khong": { vi: "Không", man: "PA-04", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "pa04.doan.chua_co_may_rieng_thi": { vi: "Chưa có máy riêng thì bạn vẫn lập lịch được, chỉ chưa ghép máy với con.", man: "PA-04", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "pa04.nut.luu": { vi: "Lưu", man: "PA-04", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
+  "pa04.tieu_de.ban_muon_bat_dau": { vi: "Bạn muốn bắt đầu thế nào?", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.doan.tao_hoac_tham_gia": { vi: "Bạn tạo FamilySpace mới cho gia đình mình, hoặc tham gia FamilySpace mà người thân đã tạo.", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.nut.tao_familyspace_moi": { vi: "Tạo FamilySpace mới", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.doan.tao_moi_mien_phi": { vi: "Miễn phí. Bạn là người quản lý (Owner): thêm con, xếp lịch, hỏi Pal trong giới hạn của gói miễn phí.", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.nut.tham_gia_familyspace": { vi: "Tham gia FamilySpace đã có", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.doan.tham_gia_bang_ma_moi": { vi: "Dùng mã mời do người quản lý FamilySpace gửi cho bạn.", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.tieu_de.tham_gia_familyspace": { vi: "Tham gia FamilySpace đã có", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.doan.tham_gia_sap_mo": { vi: "Tính năng này sắp mở. Khi mở, bạn nhập mã mời do người quản lý FamilySpace gửi để vào cùng gia đình.", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
+  "pa04.nut.quay_lai": { vi: "Quay lại", man: "PA-04", trang_thai: "tam", ghi_chu: "D-85, câu chữ tạm, chờ duyệt." },
   "pa04.tieu_de_man": { vi: "Bắt đầu", man: "PA-04", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
   // PA-06

@@ -1,15 +1,16 @@
 import * as Linking from 'expo-linking';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 
 import { AUTH_CALLBACK_PATH } from '@/data/auth-link';
-import { OTP_LENGTH, checkEmail, checkOtp } from '@/data/validate';
+import { OTP_LENGTH, OTP_RESEND_SECONDS, OTP_TTL_MINUTES, checkEmail, checkOtp } from '@/data/validate';
 import { useApp } from '@/state/app';
 import { Btn, Field, H1, Notice, P, Screen } from '@/ui/kit';
 import { useAction } from '@/ui/useAction';
 import { t } from '@/content/cau-chu';
 
-// PA-01 Đăng ký / Đăng nhập (D-49): email nhận mã 6 số, không mật khẩu. Người mới và người cũ dùng cùng một luồng.
+// PA-01 Đăng ký / Đăng nhập (D-49, D-85): email nhận mã 6 số, không mật khẩu, không Guest. Người mới và người cũ dùng cùng một luồng.
+// Phải xác minh mới dùng app. Mã hết hạn sau OTP_TTL_MINUTES phút; gửi lại sau OTP_RESEND_SECONDS giây (máy chủ cũng chặn).
 export default function DangNhap() {
   const { api, linkError, clearLinkError } = useApp();
   const [step, setStep] = useState<'email' | 'otp'>('email');
@@ -17,8 +18,15 @@ export default function DangNhap() {
   const [token, setToken] = useState('');
   const [fieldError, setFieldError] = useState<string | null>(null);
   const [sentNote, setSentNote] = useState<string | null>(null);
+  const [wait, setWait] = useState(0); // số giây còn phải chờ trước khi gửi lại mã
   const send = useAction();
   const verify = useAction();
+
+  useEffect(() => {
+    if (wait <= 0) return;
+    const id = setTimeout(() => setWait((w) => w - 1), 1000);
+    return () => clearTimeout(id);
+  }, [wait]);
 
   async function sendCode() {
     const bad = checkEmail(email);
@@ -28,7 +36,8 @@ export default function DangNhap() {
     const ok = await send.run(() => api.auth.sendEmailOtp(email, Linking.createURL(AUTH_CALLBACK_PATH)));
     if (ok) {
       setToken('');
-      setSentNote(t('pa01.cau.minh_da_gui_ma_so', { otpLength: OTP_LENGTH, email: email.trim() }));
+      setSentNote(`${t('pa01.cau.minh_da_gui_ma_so', { otpLength: OTP_LENGTH, email: email.trim() })} ${t('pa01.cau.ma_dung_duoc_trong', { phut: OTP_TTL_MINUTES })}`);
+      setWait(OTP_RESEND_SECONDS);
       setStep('otp');
     }
   }
@@ -86,7 +95,13 @@ export default function DangNhap() {
           {verify.error ? <Notice>{verify.error}</Notice> : null}
           <Btn label={t('pa01.nut.xac_nhan')} onPress={checkCode} busy={verify.busy} />
           <View style={{ gap: 10 }}>
-            <Btn label={t('pa01.nut.gui_lai_ma')} kind="secondary" onPress={sendCode} busy={send.busy} />
+            <Btn
+              label={wait > 0 ? t('pa01.nut.gui_lai_ma_sau', { giay: wait }) : t('pa01.nut.gui_lai_ma')}
+              kind="secondary"
+              onPress={sendCode}
+              busy={send.busy}
+              disabled={wait > 0}
+            />
             <Btn
               label={t('pa01.nut.doi_email')}
               kind="secondary"

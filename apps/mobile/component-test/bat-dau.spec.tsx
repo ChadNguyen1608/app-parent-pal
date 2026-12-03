@@ -17,6 +17,7 @@ async function setup() {
 }
 
 async function fillAndSave() {
+  await fireEvent.press(screen.getByText('Tạo FamilySpace mới'));
   await fireEvent.changeText(screen.getByLabelText('Cách gọi bạn'), 'chị Lan');
   await fireEvent.press(screen.getByText('Tiếp tục'));
   await waitFor(() => screen.getByText('Thêm con'));
@@ -49,5 +50,38 @@ describe('Bắt đầu: đồng ý mặc định do máy chủ ghi (D-73)', () =
     await fireEvent.press(screen.getByText('Lưu'));
     await waitFor(() => expect(refreshHome).toHaveBeenCalled());
     expect((await api.getHome())!.children).toHaveLength(1);
+  });
+});
+
+describe('Màn chính hai lựa chọn (D-85)', () => {
+  it('chưa có FamilySpace: hiện hai lựa chọn, chưa hiện ô cách gọi', async () => {
+    await setup();
+    await render(<BatDau />);
+    expect(screen.getByText('Bạn muốn bắt đầu thế nào?')).toBeTruthy();
+    expect(screen.getByText('Tạo FamilySpace mới')).toBeTruthy();
+    expect(screen.getByText('Tham gia FamilySpace đã có')).toBeTruthy();
+    expect(screen.queryByLabelText('Cách gọi bạn')).toBeNull();
+  });
+
+  it('tham gia: báo sắp mở, không gọi máy chủ; Quay lại về màn chính', async () => {
+    const { api } = await setup();
+    const spy = jest.spyOn(api, 'familyCreate');
+    await render(<BatDau />);
+    await fireEvent.press(screen.getByText('Tham gia FamilySpace đã có'));
+    expect(screen.getByText(/Tính năng này sắp mở/)).toBeTruthy();
+    await fireEvent.press(screen.getByText('Quay lại'));
+    expect(screen.getByText('Bạn muốn bắt đầu thế nào?')).toBeTruthy();
+    expect(spy).not.toHaveBeenCalled();
+  });
+
+  it('tạo mới rồi Quay lại: về màn chính, chưa tạo hộ', async () => {
+    const { api } = await setup();
+    const spy = jest.spyOn(api, 'familyCreate');
+    await render(<BatDau />);
+    await fireEvent.press(screen.getByText('Tạo FamilySpace mới'));
+    expect(screen.getByLabelText('Cách gọi bạn')).toBeTruthy();
+    await fireEvent.press(screen.getByText('Quay lại'));
+    expect(screen.getByText('Bạn muốn bắt đầu thế nào?')).toBeTruthy();
+    expect(spy).not.toHaveBeenCalled();
   });
 });

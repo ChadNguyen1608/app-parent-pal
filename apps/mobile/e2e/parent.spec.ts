@@ -21,6 +21,7 @@ async function dangNhap(page: Page, plan?: 'FREE' | 'TRIAL' | 'SUBSCRIBED') {
 }
 
 async function themCon(page: Page) {
+  await page.getByRole('button', { name: 'Tạo FamilySpace mới' }).click();
   await page.getByRole('textbox', { name: 'Cách gọi bạn' }).fill('chị Lan');
   await page.getByRole('button', { name: 'Tiếp tục' }).click();
   await page.getByRole('textbox', { name: 'Tên gọi của con' }).fill('Bin');
@@ -58,6 +59,9 @@ test('đăng nhập, làm quen, thêm con, ghép máy lần đầu với PIN (g�
   await page.getByRole('textbox', { name: 'Mã 6 số' }).fill('123456');
   await page.getByRole('button', { name: 'Xác nhận' }).click();
   await dongYThoaThuan(page);
+  await expect(page.getByRole('heading', { name: 'Bạn muốn bắt đầu thế nào?' })).toBeVisible();   // D-85: màn chính hai lựa chọn
+  await shot(page, 'pa04-man-chinh');
+  await page.getByRole('button', { name: 'Tạo FamilySpace mới' }).click();
   await expect(page.getByRole('heading', { name: 'Mình gọi bạn là gì?' })).toBeVisible();
 
   await page.getByRole('textbox', { name: 'Cách gọi bạn' }).fill('chị Lan');
@@ -129,7 +133,7 @@ test('thỏa thuận lúc đăng ký (D-76): hiện ngay sau đăng nhập lần
   await expect(page.getByRole('textbox', { name: 'Cách gọi bạn' })).toHaveCount(0);
   await expect(page.getByRole('tab', { name: /Gia đình$/ })).toHaveCount(0);
   await page.getByRole('button', { name: 'Đồng ý', exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'Mình gọi bạn là gì?' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Bạn muốn bắt đầu thế nào?' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Thỏa thuận sử dụng' })).toHaveCount(0);
 });
 
@@ -150,8 +154,26 @@ test('thỏa thuận (D-76): không đồng ý thì không đi tiếp, chỉ đ�
   await expect(page.getByRole('heading', { name: 'Thỏa thuận sử dụng' }).last()).toBeVisible();
 });
 
+test('màn chính (D-85): tham gia FamilySpace đã có báo sắp mở, Quay lại về màn chính', async ({ page }) => {
+  await dangNhap(page);
+  await page.getByRole('button', { name: 'Tham gia FamilySpace đã có' }).click();
+  await expect(page.getByRole('heading', { name: 'Tham gia FamilySpace đã có' })).toBeVisible();
+  await expect(page.getByText(/Tính năng này sắp mở/)).toBeVisible();
+  await page.getByRole('button', { name: 'Quay lại' }).click();
+  await expect(page.getByRole('heading', { name: 'Bạn muốn bắt đầu thế nào?' })).toBeVisible();
+});
+
+test('đăng nhập (D-85): báo mã dùng được 10 phút, nút gửi lại mã chờ 60 giây', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('textbox', { name: 'Email của bạn' }).fill('test.gia@example.com');
+  await page.getByRole('button', { name: 'Gửi mã cho mình' }).click();
+  await expect(page.getByText(/Mã dùng được trong 10 phút/)).toBeVisible();
+  await expect(page.getByRole('button', { name: /Gửi lại mã sau \d+ giây/ })).toBeDisabled();
+});
+
 test('nhánh lỗi: thiếu tên gọi, thiếu lớp hoặc tuổi, chưa chọn máy riêng', async ({ page }) => {
   await dangNhap(page);
+  await page.getByRole('button', { name: 'Tạo FamilySpace mới' }).click();
   await page.getByRole('button', { name: 'Tiếp tục' }).click();
   await expect(page.getByRole('heading', { name: 'Mình gọi bạn là gì?' })).toBeVisible();
   await page.getByRole('textbox', { name: 'Cách gọi bạn' }).fill('chị Lan');
