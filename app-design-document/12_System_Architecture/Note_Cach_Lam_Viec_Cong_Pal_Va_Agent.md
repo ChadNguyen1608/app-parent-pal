@@ -40,12 +40,12 @@ App (chỉ gọi pal-chat, không giữ khóa)
 - Lý do: các phần này dính tới DB, quyền, lượt hỏi, token và bộ test bảo mật mà bên cổng đang giữ.
 - Bên agent tự quyết và tự merge (khi CI đạt) phần chỉ nằm trong `backend/supabase/functions/pal-agent/` và tài liệu của agent, nếu PR không đổi thiết kế sản phẩm (D-62).
 
-### 3.2. Guest dùng Pal phải đăng nhập email
+### 3.2. Người lớn dùng Pal phải đăng nhập email (không có Guest, D-85)
 
 - Backend coi **mọi phiên ẩn danh là máy con** và chặn Pal. Giữ nguyên quy tắc này.
-- Người lớn chưa đăng ký đầy đủ (Guest, dùng thử) muốn dùng Pal thì **phải đăng nhập bằng email + mã OTP trước**, như phụ huynh. Không có loại tài khoản khách ẩn danh.
+- Không có Guest. Người lớn muốn dùng Pal, kể cả khi chưa thuộc FamilySpace nào, **phải đăng nhập bằng email + mã OTP trước**.
 - Phân quyền Pal cho người lớn dựa vào bảng thành viên (`members`, vai trò) và gói, không dựa vào cờ ẩn danh.
-- Việc còn lại: bên cổng làm phần đăng nhập và lượt trải nghiệm cho Guest khi luồng onboarding mới (bản 0.9, nhánh `docs/organize-parentbestpal-design`) được chốt.
+- Tài khoản chưa thuộc FamilySpace được **Hỏi thử Pal** (tư vấn chung, số lượt cố định một lần). Việc còn lại của bên cổng: sổ lượt theo tài khoản (không theo hộ) và đường gọi không có hộ. Việc của hợp đồng kết nối v0.2: thêm giá trị `tier` riêng (ví dụ `AI_TRIAL`), `context.children = []`, không lịch, không trí nhớ. Quy tắc: `product-design-document/Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md` mục 5.
 
 ### 3.3. Deploy `pal-agent`
 

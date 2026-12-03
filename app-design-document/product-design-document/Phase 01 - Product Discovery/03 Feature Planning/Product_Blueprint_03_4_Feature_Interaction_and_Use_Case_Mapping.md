@@ -273,3 +273,7 @@ Mỗi Use Case trước khi được coi `REVIEWED` cần:
 **BASELINE_PROPOSED:** 24 UC đại diện; các main/alternative flow minh họa; phân công owner sơ bộ, chính sách đồng ý, đặc tả release gates. Các phương án chỉ có thể triển khai sau khi chính sách pháp lý/an toàn và các phụ thuộc được xác nhận.
 
 **CHƯA THỰC HIỆN:** chấm điểm L3/L4 chính thức, chọn MVP, đặc tả kỹ thuật/API/data schema, giải quyết toàn bộ MR, chỉnh sửa 3.2 do FI issues. Không bắt đầu 3.5.
+
+## Thay đổi 03/12/2026 (D-85)
+
+**UC-001** (làm quen lần đầu): giới hạn trong app → email và OTP → thỏa thuận (D-76) → tạo hoặc tham gia FamilySpace (có thể Hỏi thử Pal trước) → ghép máy trẻ. **UC-007, UC-017, UC-023** và mọi use case của gia đình kiểm tra thành viên, quyền và gói; không có Guest. Hỏi thử Pal chỉ tư vấn chung, một lần, mất vĩnh viễn khi đã từng là thành viên. Chi tiết: `Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md`.

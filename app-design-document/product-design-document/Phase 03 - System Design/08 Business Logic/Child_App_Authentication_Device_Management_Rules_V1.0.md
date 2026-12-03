@@ -5,10 +5,11 @@
 - Phase: 03 – System Design
 - Step: 08 – Business Logic
 - Status: Confirmed decisions + proposed supplementary rules
+- Bổ sung 03/12/2026: giới hạn máy theo D-83, DEC-10 đến DEC-15 đã chốt (D-83), làm rõ định danh ẩn danh và chiều ghép máy (D-85). Xem mục 13.
 
 ## 1. Nguyên tắc chung
 
-App Con sử dụng Anonymous Authentication, không yêu cầu email, số điện thoại, username hay mật khẩu. Mỗi Child Account cho phép tối đa **02 thiết bị liên kết và sử dụng đồng thời**. Khi hết slot, Owner phải chủ động remove một thiết bị cũ. Cài đặt lại App luôn yêu cầu ghép nối lại bằng QR hoặc mã 6 số. Phiên đăng nhập được duy trì qua việc đóng App và khởi động lại máy. Quản lý thiết bị độc lập với Child Profile, Seat và License.
+App Con sử dụng Anonymous Authentication, không yêu cầu email, số điện thoại, username hay mật khẩu. Mỗi Child Account cho phép tối đa **01 thiết bị ở gói Free, 02 thiết bị khi có Child License** (trả phí hoặc dùng thử), dùng đồng thời (D-83). Khi hết slot, Owner phải chủ động remove một thiết bị cũ. Cài đặt lại App luôn yêu cầu ghép nối lại bằng QR hoặc mã 6 số. Phiên đăng nhập được duy trì qua việc đóng App và khởi động lại máy. Quản lý thiết bị độc lập với Child Profile, Seat và License.
 
 ## 2. Định danh và quan hệ dữ liệu
 
@@ -40,7 +41,7 @@ Hai bản cài đặt có thể có user_id khác nhau nhưng truy cập cùng c
 
 | Rule ID | Quy tắc |
 |---|---|
-| AUTH-01 | App Con sử dụng Anonymous Authentication. |
+| AUTH-01 | App Con sử dụng Anonymous Authentication. Định danh ẩn danh là định danh kỹ thuật của bản cài, **không phải tài khoản khách (Guest)**: trước khi ghép không đọc được dữ liệu nào, không gọi được Pal, chỉ gọi được các hàm ghép máy. |
 | AUTH-02 | Trẻ không cần thông tin đăng nhập cá nhân. |
 | AUTH-03 | Mỗi bản cài đặt mới được cấp định danh xác thực ẩn danh riêng. |
 | AUTH-04 | Tài khoản chưa ghép nối không được truy cập Child Profile. |
@@ -67,7 +68,7 @@ Hai bản cài đặt có thể có user_id khác nhau nhưng truy cập cùng c
 
 | Rule ID | Quy tắc |
 |---|---|
-| DEV-01 | Tối đa 02 Device Slots mỗi Child Account. |
+| DEV-01 | Tối đa 01 Device Slot mỗi Child Account gói Free, 02 khi có Child License (D-83). |
 | DEV-02 | Mỗi bản cài đặt đã ghép nối chiếm 01 slot. |
 | DEV-03 | Hai thiết bị được sử dụng đồng thời. |
 | DEV-04 | Không phân biệt thiết bị chính/phụ. |
@@ -77,7 +78,7 @@ Hai bản cài đặt có thể có user_id khác nhau nhưng truy cập cùng c
 | DEV-08 | Không tự động remove thiết bị lâu không hoạt động. |
 | DEV-09 | Thiết bị offline hoặc tắt nguồn vẫn chiếm slot. |
 | DEV-10 | Backend thực thi giới hạn. |
-| DEV-11 | Ghép nối đồng thời không được vượt giới hạn 02 thiết bị. |
+| DEV-11 | Ghép nối đồng thời không được vượt giới hạn thiết bị. |
 | DEV-12 | Device Slot độc lập với Child Seat và License. |
 
 ### 3.4. Installation & Reinstallation
@@ -183,7 +184,7 @@ flowchart TD
 
 ## 6. Device Management trên Parent App
 
-Owner xem số slot đã sử dụng (0/2, 1/2, 2/2), Device Name, Device Type, OS, Device Status (Connected/Removed), Paired At, Last Active At, App Version và thao tác Remove Device. Khi đủ slot, hiển thị yêu cầu remove thiết bị trước khi ghép nối mới. Đây là yêu cầu chức năng, không phải UI Design chính thức.
+Owner xem số slot đã sử dụng (ví dụ 0/1, 1/1 ở gói Free; 0/2, 1/2, 2/2 khi có Child License), Device Name, Device Type, OS, Device Status (Connected/Removed), Paired At, Last Active At, App Version và thao tác Remove Device. Khi đủ slot, hiển thị yêu cầu remove thiết bị trước khi ghép nối mới. Đây là yêu cầu chức năng, không phải UI Design chính thức.
 
 ## 7. Data Ownership & Privacy
 
@@ -211,7 +212,7 @@ Owner xem số slot đã sử dụng (0/2, 1/2, 2/2), Device Name, Device Type, 
 | Cập nhật App | Giữ liên kết |
 | Xóa dữ liệu App | Ghép nối lại |
 | Chuyển dữ liệu sang máy mới | Ghép nối lại |
-| Đủ 2 slot, một máy cài lại | Owner remove một thiết bị trước |
+| Đủ slot, một máy cài lại | Owner remove một thiết bị trước |
 | Remove máy online | Thu hồi quyền server; chuyển về pairing khi nhận trạng thái |
 | Remove máy offline | Thu hồi quyền server; nhận trạng thái khi kết nối lại |
 | Remove cả hai máy | Child Profile, Seat, License vẫn tồn tại |
@@ -259,7 +260,7 @@ Ví dụ FamilySpace có 3 Child Seats, 1 paid license, 5/6 device slots đang s
 |---|---|
 | DEC-01 | App Con dùng tài khoản ẩn danh |
 | DEC-02 | Duy trì phiên trên thiết bị |
-| DEC-03 | Tối đa 02 thiết bị mỗi Child Account |
+| DEC-03 | Tối đa 02 thiết bị mỗi Child Account (D-83: Free 01, có Child License 02) |
 | DEC-04 | Hai thiết bị sử dụng đồng thời |
 | DEC-05 | Không tự thay thế thiết bị cũ |
 | DEC-06 | Owner phải remove thiết bị cũ khi hết slot |
@@ -267,11 +268,11 @@ Ví dụ FamilySpace có 3 Child Seats, 1 paid license, 5/6 device slots đang s
 | DEC-08 | Pairing bằng QR hoặc mã 6 số |
 | DEC-09 | Hủy kết nối từ App Con cần PIN |
 
-### 11.2. Proposed – chưa xác nhận riêng
+### 11.2. Proposed – đã chốt ngày 02/12/2026 (D-83)
 
 | ID | Đề xuất |
 |---|---|
-| DEC-10 | Cùng giới hạn 02 thiết bị cho Free và Subscription |
+| DEC-10 | ~~Cùng giới hạn 02 thiết bị cho Free và Subscription~~ → **Free 01, Subscription và dùng thử 02** (D-83) |
 | DEC-11 | Hai thiết bị có quyền tương đương, không phân biệt chính/phụ |
 | DEC-12 | Không tự giải phóng slot do lâu không hoạt động |
 | DEC-13 | Cài lại không tự thay thế bản ghi thiết bị cũ |
@@ -310,3 +311,14 @@ Các quy tắc chi tiết triển khai chưa được xác nhận riêng là đ�
 - Phase 4 – Pre-Development: prototype, validation, kiểm thử thực tế iOS/Android và tiêu chí nghiệm thu.
 
 Chưa lựa chọn provider, Database Schema, API Contract hoặc công nghệ cụ thể. Chưa kiểm chứng hành vi trên thiết bị thực tế. Tài liệu này không tự sửa các tài liệu baseline khác.
+
+## 13. Bổ sung 03/12/2026 (D-85)
+
+Liên quan: [Định danh, đăng nhập và Hỏi thử Pal V1.1](Identity_Authentication_AI_Trial_Business_Logic_V1.1.md).
+
+| Mã | Quy tắc |
+|---|---|
+| AUTH-09 | Không có Guest ở cả hai app. Định danh ẩn danh của App Con chỉ là phương tiện để ghép máy (AUTH-01). |
+| PAIR-12 | QR: Owner tạo và hiện, App Con quét. Mã 6 số (dự phòng, D-80): **App Con hiện mã, Owner đã đăng nhập nhập mã** trên Parent App. Không cho bản cài chưa ghép gửi mã 6 số do Owner tạo lên Backend, vì mã 6 số đoán được. |
+| RMV-15 | Hiện hành: Remove Child thu hồi mọi thiết bị của trẻ; thiết bị nhận trạng thái thu hồi thì đăng xuất và xóa dữ liệu cục bộ (RMV-14). Chế độ Disconnected của FamilySpace V1.0 (MEM-01, PRV-01: trẻ bị gỡ vẫn xem dữ liệu cá nhân) chưa làm ở MVP, chờ quyết định. |
+| AUTH-TR-10 | Đề xuất dọn định danh ẩn danh của bản cài chưa từng ghép sau 7 ngày. |

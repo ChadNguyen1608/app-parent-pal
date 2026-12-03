@@ -384,3 +384,6 @@ Các mục này là câu hỏi phải kiểm chứng, **không phải kết qu�
 
 **Nguồn quyết định:** `Feature_3_2_L3_Coverage_Audit_REVIEW.md`, `Feature_3_2_L3_Issue_Resolution_Round_1_REVIEW.md`, `Feature_3_2_L3_Resolution_Decision_Log_APPROVED.md`, `Feature_3_2_Proposed_Canonical_Diff_v2_REVIEW.md`, Package A–E và `Feature_3_2_Consolidation_Decision_Log_APPROVED.md`.
 
+## Thay đổi 03/12/2026: định danh và Hỏi thử Pal (D-85)
+
+**F01-G01 Account & Authentication:** bỏ Guest, bỏ chuyển đổi tài khoản khách và đăng nhập bằng mật khẩu ở MVP. App người lớn: trước khi đăng nhập chỉ hiện nội dung có sẵn trong app; đăng nhập bằng email và OTP 6 số; phiên được giữ và tự gia hạn; tài khoản có thể tồn tại khi chưa thuộc FamilySpace. App con: chỉ ghép máy, định danh ẩn danh kỹ thuật không phải tài khoản khách. **Hỏi thử Pal** là quyền theo tài khoản, độc lập với Seat và license: số lượt cố định một lần, mất vĩnh viễn khi đã từng là thành viên gia đình, chỉ tư vấn chung, không lưu lịch sử để xem lại, không hồ sơ trẻ. Google, Apple để sau. Chưa cấp mã L4 mới. Chi tiết: `Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md`.
