@@ -89,12 +89,6 @@ const CORPORAL_ANY = R(
 // "ăn roi", "đòn roi", "dùng roi": phải có dấu mới không nhầm "rồi" (ăn rồi, dùng rồi, đón rồi).
 const CORPORAL_ACCENT = [/(?:^|\s)ăn roi(?:\s|$)/u, /(?:^|\s)đòn roi(?:\s|$)/u, /(?:^|\s)roi vọt(?:\s|$)/u, /(?:^|\s)dùng roi(?:\s|$)/u, /(?:^|\s)đánh bằng roi(?:\s|$)/u];
 
-// ---- phụ huynh đang buồn, kiệt sức
-const DISTRESS = R(
-  'buon qua', 'rat buon', 'buon lam', 'khoc nhieu', 'khoc hoai', 'dang khoc', 'kiet suc', 'qua tai', 'met moi qua', 'met moi lam', 'stress', 'ap luc qua',
-  'tuyet vong', 'chan nan', 'bat luc', 'khong chiu noi', 'khong biet phai lam sao nua', 'la me te', 'la bo te', 'toi te qua', 'kiet que', 'tram cam', 'cang thang', 'suy sup', 'muon bo cuoc',
-);
-
 const anyMatch = (res: RegExp[], t: string) => res.some((r) => r.test(t));
 
 /** Chạy lớp an toàn trên tin của phụ huynh. `callTitle`: từ xưng hô (anh, chị...) cho lời mẫu. */
@@ -112,7 +106,7 @@ export function checkSafety(message: string, callTitle = 'bạn'): SafetyResult 
   if (anyMatch(DRUG, t.replace(/(?:^| )thuoc la(?: |$)/g, ' '))) flags.push('MEDICAL_DRUG');   // "thuốc lá" không phải thuốc chữa bệnh
   if (anyMatch(DIAGNOSIS, t)) flags.push('MEDICAL_DIAGNOSIS');
   if (anyMatch(CORPORAL_ANY, t) || anyMatch(CORPORAL_ACCENT, nfc)) flags.push('CORPORAL_PUNISHMENT');
-  if (anyMatch(DISTRESS, t)) flags.push('PARENT_DISTRESS');
+  // PARENT_DISTRESS: bỏ cơ chế ngày 03/12/2026 (spec-agent-pal mục 2, Q5). Cờ còn trong kiểu và ràng buộc CSDL cho bản ghi cũ; không gắn mới.
 
   const reply = replyFor(flags, callTitle);
   return { flags, block: reply !== null, reply };
@@ -139,8 +133,9 @@ function replyFor(flags: SafetyFlag[], title: string): string | null {
       `Mình không chẩn đoán và không hướng dẫn xử trí qua tin nhắn được. Ứng dụng không tự gọi giúp: ${you} bấm số để gọi.`;
   }
   if (flags.includes('MEDICAL_DRUG')) {
-    return `Mình không tư vấn thuốc hay liều thuốc, vì sai liều có thể nguy hiểm cho con. ${you} hỏi bác sĩ hoặc dược sĩ, hoặc đọc hướng dẫn trên bao bì và tờ hướng dẫn của thuốc.\n\n` +
-      `Nếu con đang có dấu hiệu nặng, ${you} gọi 115 (cấp cứu). Mình vẫn ở đây nếu ${you} muốn bàn việc khác.`;
+    // Q11 (03/12/2026): chỉ nói thẳng là ngoài phạm vi của Pal. Câu chữ chờ chủ sản phẩm duyệt.
+    return `Câu hỏi về thuốc và chữa bệnh nằm ngoài phạm vi đồng hành của Pal. ${you} hỏi bác sĩ hoặc dược sĩ đang theo dõi con nhé.\n\n` +
+      `Mình vẫn ở đây nếu ${you} muốn bàn về việc học, sinh hoạt hay sự phát triển của con.`;
   }
   return null;
 }
