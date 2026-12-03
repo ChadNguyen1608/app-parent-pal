@@ -23,3 +23,21 @@ export function userDeps(authHeader: string): Deps {
 export function palDeps(authHeader: string) {
   return { ...userDeps(authHeader), fetch: globalThis.fetch.bind(globalThis) };
 }
+
+/** notify-dispatch (T3.5): như userDeps, thêm kết nối service_role để lấy hàng đợi kèm token FCM (app.notify_claim, app.notify_report
+ *  chỉ service_role) và fetch để gọi FCM. SUPABASE_SERVICE_ROLE_KEY do Supabase cấp sẵn cho Edge Function; không commit, không gửi cho app. */
+export function notifyDeps(authHeader: string) {
+  const env = (k: string) => Deno.env.get(k);
+  const svc: Db = {
+    async rpc(fn, args) {
+      const c = createClient(env('SUPABASE_URL')!, env('SUPABASE_SERVICE_ROLE_KEY')!, {
+        db: { schema: 'app' }, auth: { persistSession: false, autoRefreshToken: false },
+      });
+      const { data, error } = await c.rpc(fn, args);
+      if (error) throw fromDbError(error as any);
+      return data;
+    },
+  };
+  return { ...userDeps(authHeader), svc, fetch: globalThis.fetch.bind(globalThis) };
+}
+
