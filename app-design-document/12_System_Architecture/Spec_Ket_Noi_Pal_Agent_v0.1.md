@@ -11,7 +11,7 @@ Quy ước: **PHẢI** = bắt buộc để qua nghiệm thu. **NÊN** = khuyế
 
 > Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `documents/pal/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
 
-> Ghi chú (03/12/2026, D-85): bỏ Guest. Bản v0.2 cần thêm đường cho **Dùng thử Trợ Lý Pal** của tài khoản chưa thuộc FamilySpace: một giá trị `tier` riêng (ví dụ `AI_TRIAL`), `context.children = []`, `policy.allow_hourly_schedule = false`, không gửi mã hộ; agent không đề xuất lịch, không ghi nhớ. Quy tắc: `product-design-document/Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md` mục 5.
+> Ghi chú (03/12/2026, D-85): bỏ Guest. Người lớn phải đăng nhập email + OTP và thuộc một FamilySpace mới dùng được Pal; không có lượt Pal ngoài FamilySpace. Hợp đồng không cần thêm giá trị `tier` mới.
 
 > Ghi chú (30/11/2026): nghiệp vụ gói theo **FamilySpace V1.0** (D-77..D-81, `app-design-document/progress/FamilySpace_Business_Logic_V1.0.md`, đang đưa vào repo). Tham số (quota, trần token) chuyển sang bảng setting chung (D-81); tên `private.params` trong tài liệu này có thể đổi theo bảng mới.
 

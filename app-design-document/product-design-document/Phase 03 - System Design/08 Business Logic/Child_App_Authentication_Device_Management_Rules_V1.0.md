@@ -314,7 +314,7 @@ Chưa lựa chọn provider, Database Schema, API Contract hoặc công nghệ c
 
 ## 13. Bổ sung 03/12/2026 (D-85)
 
-Liên quan: [Định danh, đăng nhập và Dùng thử Trợ Lý Pal V1.1](Identity_Authentication_AI_Trial_Business_Logic_V1.1.md).
+Liên quan: [Định danh và đăng nhập V1.1](Identity_Authentication_Business_Logic_V1.1.md).
 
 | Mã | Quy tắc |
 |---|---|

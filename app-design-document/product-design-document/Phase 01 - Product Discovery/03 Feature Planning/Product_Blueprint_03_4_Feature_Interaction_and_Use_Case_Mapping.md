@@ -276,4 +276,4 @@ Mỗi Use Case trước khi được coi `REVIEWED` cần:
 
 ## Thay đổi 03/12/2026 (D-85)
 
-**UC-001** (làm quen lần đầu): giới hạn trong app → email và OTP → thỏa thuận (D-76) → tạo hoặc tham gia FamilySpace (có thể Dùng thử Trợ Lý Pal trước) → ghép máy trẻ. **UC-007, UC-017, UC-023** và mọi use case của gia đình kiểm tra thành viên, quyền và gói; không có Guest. Dùng thử Trợ Lý Pal chỉ tư vấn chung, một lần, mất vĩnh viễn khi đã từng là thành viên. Chi tiết: `Phase 03 - System Design/08 Business Logic/Identity_Authentication_AI_Trial_Business_Logic_V1.1.md`.
+**UC-001** (làm quen lần đầu): email và OTP → thỏa thuận (D-76) → màn chính: tham gia FamilySpace đã có hoặc tạo FamilySpace Free → gán Seat → ghép máy trẻ. **UC-007, UC-017, UC-023** và mọi use case của gia đình kiểm tra thành viên, quyền và gói; không có Guest. Chi tiết: `Phase 03 - System Design/08 Business Logic/Identity_Authentication_Business_Logic_V1.1.md`.
