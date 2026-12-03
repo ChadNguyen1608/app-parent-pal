@@ -90,7 +90,7 @@ Deno.test('AGENT-REQ: audience lạ 422; schema lạ 422; mock bị tắt 403; c
 });
 
 // ------------------------------------------------------------------ cổng gọi agent trong tiến trình
-interface Scn { tier?: string; state?: string; env?: Record<string, string>; history?: any[] }
+interface Scn { tier?: string; state?: string; tokensToday?: number; env?: Record<string, string>; history?: any[] }
 function harness(s: Scn = {}) {
   const st = newState(() => T0, async (ms) => { if (ms >= 40_000) throw new DOMException('quá giờ', 'TimeoutError'); });
   const recorded: any[] = [];
@@ -103,7 +103,7 @@ function harness(s: Scn = {}) {
   const db: Db = {
     async rpc(fn, args) {
       if (fn === 'pal_prepare') {
-        return { state: s.state ?? 'OK', tier: s.tier ?? 'TRIAL', remaining: 19, tokens_today: 0, tokens_cap: 60000, system_tokens_today: 0,
+        return { state: s.state ?? 'OK', tier: s.tier ?? 'TRIAL', remaining: 19, tokens_today: s.tokensToday ?? 0, tokens_cap: 60000, system_tokens_today: 0,
           system_budget: 2_000_000, max_output_tokens: 1024, max_question_chars: 2000, replay: null,
           children: [{ id: NA, call_name: 'bé Na', age_years: 7, grade: 2 }, { id: BIN, call_name: 'bé Bin', age_years: 3, grade: null }],
           adults: [{ id: 'm1', call_name: 'chị Hoa', self: true }, { id: 'm2', call_name: 'anh Minh', self: false }],
@@ -239,4 +239,10 @@ Deno.test('GATE-CONFIG: PAL_BACKEND lạ hoặc thiếu secret agent -> FEATURE_
     try { await run(ask('ok_basic'), h.deps); throw new Error('lẽ ra lỗi'); } catch (e) { assertEquals((e as ApiError).code, 'FEATURE_OFF'); }
   }
   assertEquals(MOCK_SCENARIOS.length, 20);
+});
+
+Deno.test('GATE-BUDGET: hết trần token của hộ thì KHÔNG gọi agent (kiểm ước lượng trước như đường claude)', async () => {
+  const h = harness({ tokensToday: 59_500 });
+  try { await run(ask('ok_basic'), h.deps); throw new Error('lẽ ra lỗi'); } catch (e) { assertEquals((e as ApiError).rule, 'PAL-TOKENS'); }
+  assertEquals(h.agentCalls.length, 0);
 });
