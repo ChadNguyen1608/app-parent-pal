@@ -34,8 +34,10 @@ export default function BaoBoMe() {
         throw e;
       }
     });
-    if (ok) setSent(true);
-    else if (conflict) void refreshBinding();
+    if (ok) {
+      setSent(true);
+      void api.notifyKick(); // T3.5: nhờ máy chủ đẩy ngay thông báo tới bố mẹ và Guardian
+    } else if (conflict) void refreshBinding();
   }
 
   if (sent) {

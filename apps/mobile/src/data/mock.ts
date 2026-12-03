@@ -602,6 +602,14 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       return [me, ...guardians.map((g) => ({ ...g, role: 'SUPPORTER' as MemberRole, isSelf: false }))];
     },
 
+    async pushRegister() {
+      needLogin();
+    },
+
+    async pushUnregister() {},
+
+    async notifyKick() {},
+
     /** Chỉ giả lập: thêm một Guardian vào gia đình của Owner (như có người vừa quét QR). */
     mockAddGuardian(callName: string) {
       guardians.push({ memberId: id('mem'), callName });

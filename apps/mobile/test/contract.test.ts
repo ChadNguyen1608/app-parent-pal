@@ -166,6 +166,8 @@ async function driveApi(): Promise<Call[]> {
     guardian_invite_cancel: { ok: true, cancelled: 1 },
     guardian_join: { ok: true, household_id: 'h', member_id: 'm', role: 'SUPPORTER', call_name: 'x' },
     guardian_remove: { ok: true, replay: false, member_id: 'm' },
+    push_register: { ok: true },
+    push_unregister: { ok: true, removed: 1 },
   };
   /** Truy vấn giả: mọi bộ lọc trả chính nó; await ra danh sách rỗng; maybeSingle ra null. */
   const query = (table: string, columns: string) => {
@@ -212,6 +214,9 @@ async function driveApi(): Promise<Call[]> {
   await api.guardianJoin('ppal:invite:v1:AAAAAAAAAAAAAAAAAAAAAA', 'x');
   await api.guardianRemove('m');
   await api.listAdults();
+  await api.pushRegister('fcm-token-gia-0001:APA91b_test', 'android');
+  await api.pushUnregister('fcm-token-gia-0001:APA91b_test');
+  await api.notifyKick();
   await api.deviceReport({ model: 'Pixel 7', osName: 'Android', osVersion: '14', appVersion: '0.1.0' }, 1);
   await api.pairQrRedeem('ppal:pair:v1:AAAAAAAAAAAAAAAAAAAAAA');
   await api.pinSet('246801');
@@ -495,7 +500,9 @@ test('Pal: client gọi Edge Function pal-chat với đúng trường mà handle
   assert.ok(paInvokes.length >= 2);
   const handler = readFileSync(PAL_HANDLER, 'utf8');
   const read = new Set([...handler.matchAll(/\bbody\.(\w+)/g)].map((m) => m[1]));
-  for (const inv of paInvokes) {
+  // T3.5: notify-dispatch không nhận trường nào (thân rỗng); các lời gọi còn lại phải là pal-chat.
+  for (const inv of paInvokes.filter((x) => x.name === 'notify-dispatch')) assert.deepEqual(inv.body, {});
+  for (const inv of paInvokes.filter((x) => x.name !== 'notify-dispatch')) {
     assert.equal(inv.name, 'pal-chat');
     for (const k of Object.keys(inv.body)) assert.ok(read.has(k), `client gửi trường '${k}' mà handler pal-chat không đọc`);
   }

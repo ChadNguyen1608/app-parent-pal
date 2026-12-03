@@ -285,6 +285,12 @@ export interface Api {
   guardianRemove(memberId: string): Promise<void>;
   /** Người lớn đang tham gia gia đình của mình. */
   listAdults(): Promise<Adult[]>;
+  /** T3.5: đăng ký token FCM của máy (người lớn đang tham gia, hoặc máy con đã ghép). */
+  pushRegister(token: string, platform: 'android' | 'ios'): Promise<void>;
+  /** T3.5: gỡ token FCM của máy (khi đăng xuất). */
+  pushUnregister(token: string): Promise<void>;
+  /** T3.5: nhờ máy chủ gửi các thông báo đẩy đang chờ của gia đình mình (Edge Function notify-dispatch). Không ném lỗi. */
+  notifyKick(): Promise<void>;
   /** D-80, DEV-02: máy đang ghép của con. Chỉ Owner. */
   childDevices(childId: string): Promise<ChildDevices>;
   pinSet(pin: string): Promise<void>;

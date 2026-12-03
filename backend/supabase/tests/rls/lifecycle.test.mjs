@@ -227,6 +227,9 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
     guardian_invite_cancel: ['chỉ thu hẹp: hủy lời mời (D-86)', (s) => assert.equal(J(run(QL, `select app.guardian_invite_cancel()`, s)).ok, true)],
     guardian_remove: ['chỉ thu hẹp: gỡ Guardian (D-86)', (s) => assert.equal(J(run(QL, `select app.guardian_remove('00000000-0000-4000-8000-000000000202')`, s)).ok, true)],
     guardian_join: ['người chưa thuộc hộ; mã sai trả {"ok": false}, mã đúng của hộ tạm dừng trả FROZEN (D-86)', (s) => rejected(run({ role: 'authenticated', sub: '00000000-0000-4000-8000-0000000000a6' }, `select app.guardian_join('123456', 'chị Mai')`, s), 'TERMS_REQUIRED', 'PT428')],
+    push_register: ['token thông báo của chính máy, không phải dữ liệu của hộ (T3.5)', (s) => assert.equal(J(run(QL, `select app.push_register('fcm-token-gia-0001:APA91b_test')`, s)).ok, true)],
+    push_unregister: ['chỉ thu hẹp: gỡ token của chính mình', (s) => assert.equal(J(run(QL, `select app.push_unregister('fcm-token-gia-0001:APA91b_test')`, s)).ok, true)],
+    notify_scope: ['chỉ đọc', (s) => assert.equal(run(QL, `select app.notify_scope()`, s).ok, true)],
     member_invite: ['tính năng tắt', (s) => rejected(run(QL, `select app.member_invite('SUPPORTER')`, s), 'FEATURE_OFF', 'PT403')],
   };
 
