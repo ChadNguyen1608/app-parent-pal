@@ -43,7 +43,7 @@ App (chỉ gọi pal-chat, không giữ khóa)
 ### 3.2. Người lớn dùng Pal phải đăng nhập email (không có Guest, D-85)
 
 - Backend coi **mọi phiên ẩn danh là máy con** và chặn Pal. Giữ nguyên quy tắc này.
-- Không có Guest. Người lớn muốn dùng Pal, kể cả khi chưa thuộc FamilySpace nào, **phải đăng nhập bằng email + mã OTP trước**.
+- Không có Guest. Người lớn muốn dùng Pal **phải đăng nhập bằng email + mã OTP** và thuộc một FamilySpace.
 - Phân quyền Pal cho người lớn dựa vào bảng thành viên (`members`, vai trò) và gói, không dựa vào cờ ẩn danh.
 - Tài khoản chưa thuộc FamilySpace nào **không dùng được Pal** (D-85). Muốn dùng Pal thì tạo FamilySpace Free hoặc tham gia một FamilySpace. Hợp đồng kết nối không cần thêm đường riêng.
 
