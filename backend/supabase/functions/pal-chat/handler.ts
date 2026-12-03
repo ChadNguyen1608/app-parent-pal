@@ -114,17 +114,18 @@ export async function run(body: any, deps0: Deps): Promise<PalChatResult> {
   msgs.push({ role: 'user', content: anon.anonymize(message) });
 
   const maxOut: number = prep.max_output_tokens;
+
+  // --- 6. kiểm ngân sách token bằng ước lượng TRƯỚC khi gọi (cả đường claude và đường agent)
+  const est = estimateTokens(system.length + msgs.reduce((n, m) => n + m.content.length, 0)) + maxOut;
+  if (prep.tokens_today + est > prep.tokens_cap) throw limitError('TOKENS');
+  if (prep.system_tokens_today + est > prep.system_budget) throw limitError('BUSY');
+
   if (agentCfg) {
     return await viaAgent({ deps, cfg: agentCfg, anon, msgs, children, adults, title, focus, safetyFlags: safety.flags, prep, conversationId, key, body, record });
   }
   const req = buildRequest(model, system, msgs, maxOut);
   const leaked = anon.leaks(JSON.stringify(req));
   if (leaked.length) throw new ApiError('INTERNAL', 'PAL-ANON', 'Có lỗi phía máy chủ.');   // thất bại an toàn: không gửi
-
-  // --- 6. kiểm ngân sách token bằng ước lượng TRƯỚC khi gọi
-  const est = estimateTokens(system.length + msgs.reduce((n, m) => n + m.content.length, 0)) + maxOut;
-  if (prep.tokens_today + est > prep.tokens_cap) throw limitError('TOKENS');
-  if (prep.system_tokens_today + est > prep.system_budget) throw limitError('BUSY');
 
   // --- 7. gọi AI, đổi nhãn về tên, kiểm đầu ra
   const out = await callClaude(deps.fetch, apiKey, model, system, msgs, maxOut);

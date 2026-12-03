@@ -91,7 +91,7 @@ Deno.test('AGENT-REQ: audience lạ 422; schema lạ 422; mock bị tắt 403; c
 });
 
 // ------------------------------------------------------------------ cổng gọi agent trong tiến trình
-interface Scn { tier?: string; state?: string; env?: Record<string, string>; history?: any[]; responder?: Responder; agentEnv?: Record<string, string> }
+interface Scn { tier?: string; state?: string; tokensToday?: number; env?: Record<string, string>; history?: any[]; responder?: Responder; agentEnv?: Record<string, string> }
 function harness(s: Scn = {}) {
   const st = newState(() => T0, async (ms) => { if (ms >= 40_000) throw new DOMException('quá giờ', 'TimeoutError'); });
   const recorded: any[] = [];
@@ -104,7 +104,7 @@ function harness(s: Scn = {}) {
   const db: Db = {
     async rpc(fn, args) {
       if (fn === 'pal_prepare') {
-        return { state: s.state ?? 'OK', tier: s.tier ?? 'TRIAL', remaining: 19, tokens_today: 0, tokens_cap: 60000, system_tokens_today: 0,
+        return { state: s.state ?? 'OK', tier: s.tier ?? 'TRIAL', remaining: 19, tokens_today: s.tokensToday ?? 0, tokens_cap: 60000, system_tokens_today: 0,
           system_budget: 2_000_000, max_output_tokens: 1024, max_question_chars: 2000, replay: null,
           children: [{ id: NA, call_name: 'bé Na', age_years: 7, grade: 2 }, { id: BIN, call_name: 'bé Bin', age_years: 3, grade: null }],
           adults: [{ id: 'm1', call_name: 'chị Hoa', self: true }, { id: 'm2', call_name: 'anh Minh', self: false }],
@@ -255,4 +255,10 @@ Deno.test('E2E: PAL_BACKEND=agent, agent gọi Claude giả - tên thật không
   for (const body of [...h.sentBodies, ...toClaude]) for (const n of ['Na', 'Hoa', 'Minh', 'Bin']) assert(!new RegExp(`(?<![\\p{L}])${n}(?![\\p{L}])`, 'u').test(body), `${n} lộ`);
   assertEquals(r.reply, 'Mình nghe chị Hoa. bé Na hay cáu lúc nào trong ngày?');
   assertEquals([h.recorded[0].p_in_tokens, h.recorded[0].p_model], [900, 'claude-haiku-5-5']);
+});
+
+Deno.test('GATE-BUDGET: hết trần token của hộ thì KHÔNG gọi agent (kiểm ước lượng trước như đường claude)', async () => {
+  const h = harness({ tokensToday: 59_500 });
+  try { await run(ask('ok_basic'), h.deps); throw new Error('lẽ ra lỗi'); } catch (e) { assertEquals((e as ApiError).rule, 'PAL-TOKENS'); }
+  assertEquals(h.agentCalls.length, 0);
 });
