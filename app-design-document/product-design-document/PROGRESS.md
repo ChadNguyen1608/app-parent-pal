@@ -10,7 +10,7 @@ Cập nhật 02/12/2026. Phân loại theo **App Development Master Workflow v0.
 | 01 · Product Discovery | 01 Product Vision | Đã có bản thiết kế và các quyết định nền, còn giả thuyết và câu hỏi mở. Bằng chứng: `01_Product_Vision.md`. |
 | 01 · Product Discovery | 02 User Research | Đã tổng hợp và phân nhóm ở cấp Blueprint. Nghiên cứu thực địa, thị trường và đối thủ chưa được xác nhận đầy đủ. Bằng chứng: bộ 02.1–02.6, summary và backlog. |
 | 01 · Product Discovery | 03 Feature Planning | Có 3.1–3.4. Inventory 3.2-R1 có 8 domains, 51 groups và 106 L3. Hồ sơ L4 có quyết định đã duyệt, baseline có điều kiện và các bản review. Chưa xác nhận Inventory L4 hoàn tất. Scoring và lựa chọn MVP còn mở. 3.4 có phương pháp đã duyệt và 24 use case ở trạng thái đề xuất. |
-| 01 · Product Discovery | 04 User Flow | 4.0 là bản đồ và tiêu chí rà soát. 4.1 v0.7 chờ duyệt theo 4.0. 4.2–4.3 v0.3 và 4.4 v0.1 là bản nháp theo 4.0. 4.5–4.9 chờ đặc tả. |
+| 01 · Product Discovery | 04 User Flow | 4.0 là bản đồ và tiêu chí rà soát. 4.1 v0.9 ghi nhận tạo hoặc tham gia FamilySpace sau đăng nhập. 4.2 v0.5 cập nhật giới hạn 2 thiết bị Owner và chuyển quyền. 4.3 v0.3 và 4.4 v0.1 là bản nháp. 4.5–4.9 chờ đặc tả. |
 | 02 · Product Design | 05–07 | 06 có đặc tả UX cho prototype lập lịch và tab của con. Chưa tìm thấy bộ IA (05), UX đầy đủ (06) hoặc UI/design system (07) cho sản phẩm. |
 | 03 · System Design | 08–10 | 08 có quy tắc lập lịch và tài liệu căn cứ cho prototype. Các mục 8.0–8.13, 9.1–9.12 và 10.1–10.12 ở cây nguồn là 38 tệp rỗng. Chưa có bộ nghiệp vụ, kiến trúc và đặc tả kỹ thuật cấp hệ thống theo khung đó. |
 | 04 · Pre-Development | 11–12 | 11 có mô tả prototype HTML và đặc tả Android Phương án A. Chưa xác nhận PoC hoàn tất hoặc có đủ hồ sơ kế hoạch và thiết lập dự án (12). |
@@ -251,4 +251,3 @@ Tổng số bản sao đã đối chiếu SHA-256: 150.
 | Nguồn (đường dẫn từ gốc repo) | Bản sao |
 | --- | --- |
 | [documents/app/ref-nhat-ky-test.md](../../documents/app/ref-nhat-ky-test.md) | [ref-nhat-ky-test.md](Phase%2006%20-%20Testing%20and%20QA/20%20Device%20and%20Compatibility%20Testing/ref-nhat-ky-test.md) |
-
