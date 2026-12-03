@@ -9,7 +9,7 @@ Quy ước: **PHẢI** = bắt buộc để qua nghiệm thu. **NÊN** = khuyế
 
 ---
 
-> Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `documents/pal/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
+> Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `agent-design-document/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
 
 > Ghi chú (03/12/2026, D-85): bỏ Guest. Người lớn phải đăng nhập email + OTP và thuộc một FamilySpace mới dùng được Pal; không có lượt Pal ngoài FamilySpace. Hợp đồng không cần thêm giá trị `tier` mới.
 
