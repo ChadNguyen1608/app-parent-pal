@@ -8,6 +8,9 @@ import { t } from '@/content/cau-chu';
 
 // 5 tab theo HF-01 (UI-Q1, 05/12/2026): Trang chủ, Thông tin, AI Trợ lý, Gia đình, Cá nhân.
 // Icon theo hand-off câu chữ: House, biểu đồ cột, Sparkles, Users, UserRound.
+// Vào khung chính là mở Trang chủ (mặc định expo-router lấy tab theo thứ tự tên tệp).
+export const unstable_settings = { initialRouteName: 'trang-chu' };
+
 const icon = (I: LucideIcon) =>
   function TabIcon({ color, size }: { color: unknown; size: number }) {
     return <I color={typeof color === 'string' ? color : undefined} size={size - 2} strokeWidth={2} />;
