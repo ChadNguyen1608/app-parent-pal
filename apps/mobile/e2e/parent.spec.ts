@@ -129,7 +129,43 @@ test('Trang chủ (HF-01): lời chào theo cách gọi, 6 ô, sao gói, ô con 
   await expect(page.getByRole('heading', { name: 'License của gia đình' }).last()).toBeVisible();
   await page.goBack();
   await page.getByRole('button', { name: 'Xem trang của Bin' }).click();
-  await expect(page.getByText('Bin').last()).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Bin', exact: true })).toBeVisible();
+});
+
+// PA-003 trang của con (HF-02): ba tab, tab giữ nguyên; lịch, tiến độ, đề xuất là dữ liệu mẫu của bản giả lập (BE-01..BE-03).
+test('trang của con (HF-02): Tổng quan x/y việc, 6 ô, Lịch hôm nay, Đề xuất Duyệt; ô chưa có mở màn đang làm', async ({ page }) => {
+  await dangNhap(page, 'SUBSCRIBED');
+  await themCon(page);
+  await page.getByRole('button', { name: 'Lưu' }).click();
+  await vaoAppNgay(page);
+  await page.getByRole('button', { name: 'Xem trang của Bin' }).click();
+  await expect(page.getByRole('heading', { name: 'Bin', exact: true })).toBeVisible();
+  await expect(page.getByText('Lớp 3')).toBeVisible();
+  await expect(page.getByText('Chuyển con: Bin')).toBeVisible();
+  await expect(page.getByText('3/4 việc')).toBeVisible();
+  await expect(page.getByText('Khám phá cùng Bin')).toBeVisible();
+  for (const o of ['Mục tiêu', 'Kế hoạch', 'Báo cáo', 'Sức khỏe', 'Kỹ năng', 'Học tập']) await expect(page.getByRole('button', { name: o, exact: true })).toBeVisible();
+  await shot(page, 'pa003-tong-quan');
+
+  await page.getByRole('button', { name: 'Kỹ năng', exact: true }).click();
+  await expect(page.getByText(/Tính năng này đang được làm/).last()).toBeVisible();
+  await page.goBack();
+
+  await page.getByRole('tab', { name: 'Lịch' }).click();
+  await expect(page.getByText('Đọc sách')).toBeVisible();
+  await expect(page.getByText('20:00')).toBeVisible();
+  await shot(page, 'pa003-lich');
+
+  await page.getByRole('tab', { name: 'Đề xuất' }).click();
+  await expect(page.getByText('Bin đề xuất chuyển sang 20:30.')).toBeVisible();
+  await expect(page.getByText('Chờ duyệt')).toBeVisible();
+  await shot(page, 'pa003-de-xuat');
+  await page.getByRole('button', { name: 'Duyệt', exact: true }).click();
+  await expect(page.getByText('Đã duyệt')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Duyệt', exact: true })).toHaveCount(0);
+
+  await page.getByRole('button', { name: 'Quay lại Trang chủ' }).click();
+  await expect(page.getByRole('heading', { name: 'Chào chị Lan!' })).toBeVisible();
 });
 
 test('Trang chủ gói Free: ô Child 2, Child 3, Guardian 2 khóa', async ({ page }) => {
