@@ -18,7 +18,7 @@ import { t } from '@/content/cau-chu';
 // PA-003 trang của con (HF-02, Figma 26:538 Tổng quan, 26:617 Lịch, 26:680 Đề xuất). Nằm trong nhánh Trang chủ.
 // Tab giữ nguyên khi chuyển con; đổi con thì nạp lại theo childId và bỏ kết quả trả về muộn của con trước.
 // Lịch, tiến độ, đề xuất chưa có hàm máy chủ (BE-01..BE-03): bản giả lập dùng dữ liệu mẫu (src/data/mock-ui.ts), bản thật hiện "chưa có dữ liệu".
-// Guardian (D-86): không thấy ô Kế hoạch, Sức khỏe, không duyệt đề xuất (chỉ xem, UI-Q5).
+// Guardian (D-86): không thấy ô Kế hoạch, Báo cáo, Sức khỏe, không duyệt đề xuất (chỉ xem, UI-Q5).
 
 type TabKey = 'tong-quan' | 'lich' | 'de-xuat';
 
@@ -91,7 +91,7 @@ export default function TrangCuaCon() {
   const tiles: { key: string; label: string; Icon: LucideIcon; onPress: () => void; ownerOnly?: boolean }[] = [
     { key: 'muc-tieu', label: t('pa003.o.muc_tieu'), Icon: Target, onPress: () => soon(t('pa003.o.muc_tieu')) },
     { key: 'ke-hoach', label: t('pa003.o.ke_hoach'), Icon: CalendarDays, onPress: () => router.push('/(parent)/ke-hoach'), ownerOnly: true },
-    { key: 'bao-cao', label: t('pa003.o.bao_cao'), Icon: ClipboardList, onPress: () => router.push('/(parent)/bao-cao') },
+    { key: 'bao-cao', label: t('pa003.o.bao_cao'), Icon: ClipboardList, onPress: () => router.push('/(parent)/bao-cao'), ownerOnly: true }, // D-86: Guardian không xem báo cáo tuần
     { key: 'suc-khoe', label: t('pa003.o.suc_khoe'), Icon: HeartPulse, onPress: () => router.push({ pathname: '/(parent)/suc-khoe', params: { childId: child.id } }), ownerOnly: true },
     { key: 'ky-nang', label: t('pa003.o.ky_nang'), Icon: Puzzle, onPress: () => soon(t('pa003.o.ky_nang')) },
     { key: 'hoc-tap', label: t('pa003.o.hoc_tap'), Icon: BookOpen, onPress: () => soon(t('pa003.o.hoc_tap')) },
