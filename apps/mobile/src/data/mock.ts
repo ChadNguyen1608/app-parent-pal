@@ -51,6 +51,10 @@ import type {
   PurposeStatus,
   SessionInfo,
   SpaceInfo,
+  MarkBy,
+  ScheduleDay,
+  ScheduleItem,
+  TodayProgress,
 } from './types.ts';
 import { checkPin } from './validate.ts';
 
@@ -281,6 +285,40 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
     if (role !== 'PRIMARY') fail('FORBIDDEN', 'BR-CON-053', msg);
   };
   const id = (p: string) => `${p}-${++seq}`;
+  // BE-01/02: lịch mẫu giống nhau mỗi ngày; dấu Xong giữ trong bộ nhớ theo con|ngày|khóa khối.
+  const MOCK_DAY: { start: string; end: string; title: string; confirm: string; markBy: MarkBy }[] = [
+    { start: '07:00', end: '11:30', title: 'Học ở trường', confirm: 'Không cần', markBy: null },
+    { start: '17:00', end: '17:45', title: 'Vận động', confirm: 'Con bấm Xong', markBy: 'CHILD' },
+    { start: '19:00', end: '19:45', title: 'Làm bài tập', confirm: 'Ảnh', markBy: 'CHILD' },
+    { start: '20:00', end: '20:30', title: 'Đọc sách', confirm: 'Con bấm Xong', markBy: 'CHILD' },
+    { start: '20:30', end: '20:40', title: 'Bố mẹ ký sổ', confirm: 'Bố mẹ xác nhận', markBy: 'PARENT' },
+  ];
+  const checks = new Map<string, string>();   // khóa -> giờ xong (ISO)
+  const vnDate = (t: number) => new Date(t + 7 * 3_600_000).toISOString().slice(0, 10);
+  const WEEKDAYS = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+  const scheduleReader = (childId: string) => {
+    const me = needLogin();
+    if (me.isAnonymous) {
+      if (!bound || bound.childId !== childId) fail('NOT_FOUND', 'BE-01', 'Không tìm thấy.');
+      return 'DEVICE' as const;
+    }
+    visibleChild(childId);
+    return 'ADULT' as const;
+  };
+  const mockDay = (childId: string, date: string): ScheduleDay => {
+    const items: ScheduleItem[] = MOCK_DAY.map((b) => {
+      const key = `${b.start}|${b.title}`;
+      const markBy = b.markBy;
+      const doneAt = markBy ? checks.get(`${childId}|${date}|${key}`) ?? null : null;
+      return { key, start: b.start, end: b.end, title: b.title, tasks: [], group: null, kind: null, confirm: b.confirm, markBy, counts: markBy !== null, done: doneAt !== null, doneAt };
+    });
+    const counted = items.filter((i) => i.counts);
+    return { date, weekday: WEEKDAYS[new Date(`${date}T00:00:00Z`).getUTCDay()], exception: false, done: counted.filter((i) => i.done).length, total: counted.length, items };
+  };
+  const mockProgress = (childId: string): TodayProgress => {
+    const d = mockDay(childId, vnDate(now()));
+    return { childId, hasSchedule: true, date: d.date, done: d.done, total: d.total };
+  };
   const palStatus = (): PalQuota => {
     if (!household) return { state: 'NO_HOUSEHOLD', tier: null, limit: null, used: null, remaining: null };
     if (role !== 'PRIMARY') return { state: 'NOT_OWNER', tier: tierNow(), limit: null, used: null, remaining: null };   // D-86
@@ -613,6 +651,44 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
     /** Chỉ giả lập: thêm một Guardian vào gia đình của Owner (như có người vừa quét QR). */
     mockAddGuardian(callName: string) {
       guardians.push({ memberId: id('mem'), callName });
+    },
+
+    async childSchedule(childId, from, to) {
+      scheduleReader(childId);
+      await pause();
+      const today = vnDate(now());
+      const f = from ?? today;
+      const tt = to ?? from ?? today;
+      if (tt < f) fail('VALIDATION', 'BE-01', 'Ngày kết thúc phải sau ngày bắt đầu.');
+      const days: ScheduleDay[] = [];
+      for (let t = Date.parse(`${f}T00:00:00Z`); t <= Date.parse(`${tt}T00:00:00Z`); t += 86_400_000) {
+        if (days.length >= 42) fail('VALIDATION', 'BE-01', 'Mỗi lần đọc tối đa 42 ngày.');
+        days.push(mockDay(childId, new Date(t).toISOString().slice(0, 10)));
+      }
+      return { childId, hasSchedule: true, versionId: 'mock-version-1', rev: 1, today, days };
+    },
+
+    async childTodayProgress(childId) {
+      scheduleReader(childId);
+      await pause();
+      return mockProgress(childId);
+    },
+
+    async taskCheck(childId, key, done) {
+      const who = scheduleReader(childId);
+      writable();
+      await pause();
+      const today = vnDate(now());
+      const item = mockDay(childId, today).items.find((i) => i.key === key);
+      if (!item) fail('NOT_FOUND', 'BE-02', 'Không có việc này trong lịch hôm nay.');
+      if (who === 'DEVICE' && item.markBy !== 'CHILD') fail('FORBIDDEN', 'BE-02', 'Việc này không do con tự đánh dấu.');
+      if (who === 'DEVICE' && childTierOf(childId) !== 'SUBSCRIBED') fail('FORBIDDEN', 'D-79', 'Đánh dấu Xong cần Child License còn hạn.');
+      if (who === 'ADULT' && item.markBy !== 'PARENT') fail('FORBIDDEN', 'BE-02', 'Việc này do con tự đánh dấu.');
+      if (who === 'ADULT') primaryOnly('Chỉ người quản lý gia đình xác nhận việc này.');
+      const k = `${childId}|${today}|${key}`;
+      if (done && !checks.has(k)) checks.set(k, new Date(now()).toISOString());
+      if (!done) checks.delete(k);
+      return mockProgress(childId);
     },
 
     async childDevices(childId) {

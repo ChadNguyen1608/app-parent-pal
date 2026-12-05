@@ -167,6 +167,9 @@ async function driveApi(): Promise<Call[]> {
     guardian_join: { ok: true, household_id: 'h', member_id: 'm', role: 'SUPPORTER', call_name: 'x' },
     guardian_remove: { ok: true, replay: false, member_id: 'm' },
     push_register: { ok: true },
+    child_schedule: { ok: true, child_id: 'c', has_schedule: true, version_id: 'v', rev: 1, committed_at: 'x', today: '2026-12-07', days: [{ date: '2026-12-07', weekday: 'T2', exception: false, done: 0, total: 1, items: [{ key: '19:00|x', start: '19:00', end: '19:45', title: 'x', tasks: [], group: 'hoc_nha', kind: null, load: 'vua', confirm: 'x', mark_by: 'CHILD', counts: true, done: false, done_at: null }] }] },
+    child_today_progress: { ok: true, child_id: 'c', has_schedule: true, date: '2026-12-07', done: 0, total: 1 },
+    task_check: { ok: true, child_id: 'c', date: '2026-12-07', key: '19:00|x', done: true, progress: { child_id: 'c', has_schedule: true, date: '2026-12-07', done: 1, total: 1 } },
     push_unregister: { ok: true, removed: 1 },
   };
   /** Truy vấn giả: mọi bộ lọc trả chính nó; await ra danh sách rỗng; maybeSingle ra null. */
@@ -215,6 +218,10 @@ async function driveApi(): Promise<Call[]> {
   await api.guardianRemove('m');
   await api.listAdults();
   await api.pushRegister('fcm-token-gia-0001:APA91b_test', 'android');
+  await api.childSchedule('c');
+  await api.childSchedule('c', '2026-12-07', '2026-12-13');
+  await api.childTodayProgress('c');
+  await api.taskCheck('c', '19:00|x', true);
   await api.pushUnregister('fcm-token-gia-0001:APA91b_test');
   await api.notifyKick();
   await api.deviceReport({ model: 'Pixel 7', osName: 'Android', osVersion: '14', appVersion: '0.1.0' }, 1);
@@ -324,6 +331,9 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     trial_start: ['ok', 'trial_ends_at', 'child_id'],
     license_assign: ['ok', 'replay', 'action', 'cooldown_until'],
     license_release: ['ok', 'replay'],
+    child_schedule: ['ok', 'child_id', 'has_schedule', 'version_id', 'rev', 'today', 'days'],
+    child_today_progress: ['ok', 'child_id', 'has_schedule', 'date', 'done', 'total'],
+    task_check: ['ok', 'progress'],
     my_family_state: ['ok', 'frozen', 'child_tier', 'can_view_schedule', 'can_checkin', 'can_alert', 'can_mark_done', 'can_report', 'can_reminders', 'can_ai'],
   };
   for (const [fn, fields] of Object.entries(reads)) {

@@ -393,6 +393,9 @@
     },
     "push_tokens": {
       "spec": "T3.5, F04-G07: token FCM của từng máy; không vai nào đọc; ghi qua app.push_register/push_unregister; Edge Function notify-dispatch đọc qua app.notify_claim (service_role)"
+    },
+    "task_checks": {
+      "spec": "BE-02 (D-88): nhật ký Xong/Hoàn tác theo con, ngày, khối; chỉ-thêm qua app.task_check; không vai nào đọc trực tiếp; xóa khi purge con/hộ"
     }
   },
   "app_functions": {
@@ -612,7 +615,16 @@
     "notify_claim": [],
     "notify_report": [],
     "tg_push_tokens_member": [],
-    "tg_push_tokens_binding": []
+    "tg_push_tokens_binding": [],
+    "child_schedule": [
+      "authenticated"
+    ],
+    "child_today_progress": [
+      "authenticated"
+    ],
+    "task_check": [
+      "authenticated"
+    ]
   },
   "app_internal_functions": {
     "_doc": "Hàm phụ trợ của chính sách RLS, nằm schema app_internal (không mở API, T1.8-b). Vai được EXECUTE (ngoài service_role). Chính sách chạy với quyền người gọi nên authenticated cần EXECUTE; anon không có gì. Hàm mới phải khai ở đây.",

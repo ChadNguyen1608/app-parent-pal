@@ -444,3 +444,31 @@ test('ghép bằng QR (D-80): Owner tạo QR (lần đầu kèm PIN), máy con q
   await api.unlinkDevice(childId, '246801', list.devices[0].epoch, list.devices[0].bindingId);
   assert.equal((await api.childDevices(childId)).devices.length, 0);
 });
+
+test('BE-01/02: lịch theo ngày/tuần, máy con bấm Xong/Hoàn tác, Owner xác nhận khối của bố mẹ, tiến độ x/y', async () => {
+  const at = Date.parse('2026-12-07T03:00:00Z');   // 10:00 thứ Hai giờ Việt Nam
+  const api = createMockApi({ ...fast, now: () => at });
+  await api.auth.sendEmailOtp('a@b.vn');
+  await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
+  const { householdId } = await api.familyCreate('chị Lan');
+  const { childId } = await api.childCreate({ householdId, callName: 'Bống', grade: 4, hasDevice: true });
+
+  const day = await api.childSchedule(childId);
+  assert.equal(day.today, '2026-12-07');
+  assert.deepEqual(day.days.map((d) => d.weekday), ['T2']);
+  const week = await api.childSchedule(childId, '2026-12-07', '2026-12-13');
+  assert.equal(week.days.length, 7);
+  await rejects(api.childSchedule(childId, '2026-12-10', '2026-12-09'), 'VALIDATION');
+
+  const items = day.days[0].items;
+  const kidItem = items.find((i) => i.markBy === 'CHILD')!;
+  const parentItem = items.find((i) => i.markBy === 'PARENT')!;
+  assert.equal(items.find((i) => i.markBy === null)?.counts, false);
+  await rejects(api.taskCheck(childId, kidItem.key, true), 'FORBIDDEN');   // người lớn không bấm thay con
+  const p1 = await api.taskCheck(childId, parentItem.key, true);
+  assert.deepEqual([p1.done, p1.total], [1, day.days[0].total]);
+  assert.equal((await api.taskCheck(childId, parentItem.key, true)).done, 1, 'bấm lặp an toàn');
+  assert.equal((await api.taskCheck(childId, parentItem.key, false)).done, 0, 'Hoàn tác');
+  await rejects(api.taskCheck(childId, '09:99|x', true), 'NOT_FOUND');
+  assert.equal((await api.childTodayProgress(childId)).done, 0);
+});
