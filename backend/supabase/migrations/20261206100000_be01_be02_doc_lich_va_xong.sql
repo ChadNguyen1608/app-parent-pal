@@ -6,7 +6,7 @@
 -- Tiến độ là con tự báo, không phải năng lực; chỉ "x/y việc", không phần trăm, không điểm (UI-Q6).
 --
 -- Ai đọc: người lớn có quyền xem lịch của con (Owner; Guardian có grant MD-LICH, D-86), máy con đã ghép đọc lịch của chính mình.
--- Ai bấm Xong/Hoàn tác: máy con cho khối "Con bấm Xong"/"Ảnh"; Owner cho khối "Bố mẹ xác nhận". Chỉ trong ngày hôm nay (giờ Việt Nam).
+-- Ai bấm Xong/Hoàn tác: máy con (con có Child License còn hạn, D-79) cho khối "Con bấm Xong"/"Ảnh"; Owner cho khối "Bố mẹ xác nhận". Chỉ trong ngày hôm nay (giờ Việt Nam).
 -- Khóa khối: "HH:MM|tên khối" (đổi lịch mà khối giữ giờ và tên thì dấu Xong vẫn đúng).
 
 insert into private.settings (key, value_int, grp, status, note) values
@@ -173,6 +173,9 @@ begin
       perform app.fail('FORBIDDEN', 'BE-02', 'Việc này không do con tự đánh dấu.');
     end if;
     select b.id into v_actor from app.device_bindings b where b.child_id = p_child and b.device_user_id = v_uid and b.state = 'HIEU_LUC' limit 1;
+    if private.child_tier(p_child) <> 'SUBSCRIBED' then   -- D-79: con gói Free xem lịch, chưa đánh dấu Xong
+      perform app.fail('FORBIDDEN', 'D-79', 'Đánh dấu Xong cần Child License còn hạn.');
+    end if;
   else
     if coalesce(v_blk ->> 'xac_nhan', '') <> 'Bố mẹ xác nhận' then
       perform app.fail('FORBIDDEN', 'BE-02', 'Việc này do con tự đánh dấu.');

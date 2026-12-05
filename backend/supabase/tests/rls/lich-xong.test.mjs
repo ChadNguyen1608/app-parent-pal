@@ -130,6 +130,11 @@ describe('TASK: Xong/Hoàn tác và tiến độ hôm nay (BE-02)', { skip }, ()
     assert.ok(it0.done_at);
     rejected(run(HK, check(K_SIGN), { setup: SETUP }), 'NOT_FOUND', 'PT404');
   });
+  it('TASK-07: con gói Free (không có Child License còn hạn) xem lịch được, không bấm Xong (D-79)', () => {
+    const free = `${SETUP} update app.licenses set child_id = null where child_id = '${NA}';`;
+    assert.equal(J(run(DEV_NA, sched(), { setup: free })).has_schedule, true);
+    rejected(run(DEV_NA, check(K_HW), { setup: free }), 'FORBIDDEN', 'PT403', 'D-79');
+  });
   it('TASK-06: gia đình đóng băng thì không bấm Xong (FROZEN)', () => {
     rejected(run(DEV_NA, check(K_HW), { setup: `${SETUP} update app.households set frozen_at = now() where id = '00000000-0000-4000-8000-000000000101';` }),
       'FROZEN', 'PT423');

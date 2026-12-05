@@ -320,7 +320,7 @@ export interface Api {
   childSchedule(childId: string, from?: string, to?: string): Promise<ChildSchedule>;
   /** BE-02: "Đã xong x/y" của hôm nay. */
   childTodayProgress(childId: string): Promise<TodayProgress>;
-  /** BE-02: bấm Xong (done=true) hoặc Hoàn tác (done=false) một khối của hôm nay. Máy con: khối markBy CHILD; Owner: khối markBy PARENT.
+  /** BE-02: bấm Xong (done=true) hoặc Hoàn tác (done=false) một khối của hôm nay. Máy con: khối markBy CHILD, cần Child License còn hạn (D-79, xem myFamilyState().canMarkDone); Owner: khối markBy PARENT.
    *  Sai người bấm: FORBIDDEN; khối không có hôm nay: NOT_FOUND; gia đình tạm dừng: FROZEN. Gọi lặp an toàn. Trả tiến độ mới. */
   taskCheck(childId: string, key: string, done: boolean): Promise<TodayProgress>;
   /** D-80, DEV-02: máy đang ghép của con. Chỉ Owner. */

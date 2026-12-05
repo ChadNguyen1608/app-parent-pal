@@ -682,6 +682,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       const item = mockDay(childId, today).items.find((i) => i.key === key);
       if (!item) fail('NOT_FOUND', 'BE-02', 'Không có việc này trong lịch hôm nay.');
       if (who === 'DEVICE' && item.markBy !== 'CHILD') fail('FORBIDDEN', 'BE-02', 'Việc này không do con tự đánh dấu.');
+      if (who === 'DEVICE' && childTierOf(childId) !== 'SUBSCRIBED') fail('FORBIDDEN', 'D-79', 'Đánh dấu Xong cần Child License còn hạn.');
       if (who === 'ADULT' && item.markBy !== 'PARENT') fail('FORBIDDEN', 'BE-02', 'Việc này do con tự đánh dấu.');
       if (who === 'ADULT') primaryOnly('Chỉ người quản lý gia đình xác nhận việc này.');
       const k = `${childId}|${today}|${key}`;
