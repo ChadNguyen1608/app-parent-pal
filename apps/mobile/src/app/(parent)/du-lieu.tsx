@@ -1,5 +1,7 @@
 import { useRouter } from 'expo-router';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C } from '@/ui/theme';
 
 import { useApp } from '@/state/app';
 import { deletionLine } from '@/ui/deletion-status';
@@ -8,9 +10,9 @@ import { t } from '@/content/cau-chu';
 
 function Row({ label, value }: { label: string; value: string }) {
   return (
-    <View style={{ minHeight: 48, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8, borderBottomWidth: 1, borderBottomColor: '#E4E6EA' }}>
+    <View style={{ minHeight: 48, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8, borderBottomWidth: 1, borderBottomColor: C.border }}>
       <Text style={{ fontSize: 15, flexShrink: 1 }}>{label}</Text>
-      <Text style={{ fontSize: 15, color: '#555' }}>{value}</Text>
+      <Text style={{ fontSize: 15, color: C.textSecondary }}>{value}</Text>
     </View>
   );
 }

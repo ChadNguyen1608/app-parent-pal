@@ -1,6 +1,7 @@
 import { Redirect, Stack } from 'expo-router';
 
 import { useApp } from '@/state/app';
+import { STACK_OPTIONS } from '@/ui/nav-style';
 import { Center, P } from '@/ui/kit';
 import { APP_VARIANT } from '@/variant';
 import { t } from '@/content/cau-chu';
@@ -17,7 +18,7 @@ export default function ParentLayout() {
     );
   }
   return (
-    <Stack>
+    <Stack screenOptions={STACK_OPTIONS}>
       <Stack.Protected guard={parentStage === 'out'}>
         <Stack.Screen name="dang-nhap" options={{ title: t('pa01.tieu_de_man'), headerShown: false }} />
       </Stack.Protected>

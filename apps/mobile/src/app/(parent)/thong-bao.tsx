@@ -1,6 +1,8 @@
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C, RADIUS } from '@/ui/theme';
 
 import { errorMessage } from '@/data/errors';
 import type { ChildAlert } from '@/data/types';
@@ -54,7 +56,7 @@ export default function ThongBao() {
       {act.error ? <Notice>{act.error}</Notice> : null}
       {alerts !== null && shown.length === 0 && !loadError ? <P muted>{t('pa15.doan.chua_co_bao_nao_trong')}</P> : null}
       {shown.map((a) => (
-        <View key={a.id} style={{ borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 6, backgroundColor: a.seenAt ? '#fff' : '#FDF3E7' }} accessible={false}>
+        <View key={a.id} style={{ borderWidth: 1, borderColor: C.border, borderRadius: RADIUS.card, padding: 14, gap: 6, backgroundColor: a.seenAt ? C.surface : C.secondary }} accessible={false}>
           <Text style={{ fontSize: 17, fontWeight: '700' }}>
             {nameOf(a.childId)}: {PARENT_LINE[a.kind]}
           </Text>

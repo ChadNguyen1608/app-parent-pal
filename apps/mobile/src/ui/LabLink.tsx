@@ -1,5 +1,7 @@
 import { Link } from 'expo-router';
-import { StyleSheet, Text } from 'react-native';
+import { StyleSheet } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C } from '@/ui/theme';
 
 import { LAB_ENABLED } from '@/variant';
 import { t } from '@/content/cau-chu';
@@ -14,4 +16,4 @@ export function LabLink() {
   );
 }
 
-const styles = StyleSheet.create({ link: { color: '#208AEF', marginTop: 16, fontWeight: '600' } });
+const styles = StyleSheet.create({ link: { color: C.primary, marginTop: 16, fontWeight: '600' } });

@@ -1,4 +1,5 @@
-import { ScrollView, Text, View } from 'react-native';
+import { ScrollView, View } from 'react-native';
+import { Text } from '@/ui/Text';
 
 import { DIEU_KHOAN, DIEU_KHOAN_NHAN_DE } from '@/content/dieu-khoan';
 import { COLORS } from '@/ui/kit';

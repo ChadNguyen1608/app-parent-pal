@@ -1,5 +1,7 @@
 import { Tabs } from 'expo-router';
 
+import { TABS_OPTIONS } from '@/ui/nav-style';
+
 import { useApp } from '@/state/app';
 import { t } from '@/content/cau-chu';
 
@@ -9,7 +11,7 @@ export default function ParentTabs() {
   const { home } = useApp();
   const isOwner = home?.role === 'PRIMARY';
   return (
-    <Tabs>
+    <Tabs screenOptions={TABS_OPTIONS}>
       <Tabs.Screen name="lich-tuan" options={{ title: t('pa_tab.tieu_de.lich_tuan') }} />
       <Tabs.Screen name="len-ke-hoach" options={{ title: t('pa_tab.tieu_de.len_ke_hoach'), href: isOwner ? undefined : null }} />
       <Tabs.Screen name="tuan-qua" options={{ title: t('pa_tab.tieu_de.tuan_qua') }} />

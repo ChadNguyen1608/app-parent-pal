@@ -1,6 +1,8 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C, RADIUS } from '@/ui/theme';
 
 import { effectiveCodes, PURPOSE_SUCKHOE } from '@/data/consent';
 import { errorMessage } from '@/data/errors';
@@ -134,7 +136,7 @@ export default function SucKhoe() {
       {act.error ? <Notice>{act.error}</Notice> : null}
       {notes.length === 0 && !loadError ? <P muted>{t('pa06.doan.chua_co_ghi_chu_nao')}</P> : null}
       {notes.map((n) => (
-        <View key={n.id} style={{ borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 6, opacity: n.active ? 1 : 0.7 }}>
+        <View key={n.id} style={{ borderWidth: 1, borderColor: C.border, borderRadius: RADIUS.card, backgroundColor: C.surface, padding: 14, gap: 6, opacity: n.active ? 1 : 0.7 }}>
           <Text style={{ fontSize: 16, fontWeight: '700' }}>
             {KIND_LABEL[n.kind]}
             {n.active ? '' : t('pa06.chu.dang_tat')}

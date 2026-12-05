@@ -1,6 +1,8 @@
 import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C } from '@/ui/theme';
 
 import { errorMessage } from '@/data/errors';
 import { useApp } from '@/state/app';
@@ -38,7 +40,7 @@ export default function BoMeThay() {
       <P big>{t('ca16.doan.da_ket_noi_voi_gia')}</P>
       {(lines ?? []).map((l) => (
         <View key={l.text} style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }} accessible accessibilityLabel={`${l.see ? t('ca16.cau.bo_me_thay') : t('ca16.cau.bo_me_khong_thay')}: ${l.text}`}>
-          <Text aria-hidden style={{ fontSize: 20, fontWeight: '700', width: 24, color: l.see ? '#208AEF' : '#C0392B' }}>
+          <Text aria-hidden style={{ fontSize: 20, fontWeight: '700', width: 24, color: l.see ? C.primary : C.danger }}>
             {l.see ? '✓' : '✗'}
           </Text>
           <Text style={{ flex: 1, fontSize: 20, lineHeight: 28 }}>
