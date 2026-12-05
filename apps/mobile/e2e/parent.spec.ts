@@ -104,6 +104,42 @@ test('đăng nhập, làm quen, thêm con, ghép máy lần đầu với PIN (g�
   await shot(page, 'pa13-da-nhap-ma-dung');
 });
 
+// PA-001 Trang chủ (HF-01): 6 ô theo sức chứa (UI-Q3), sao gói ở ô Owner và ô con (UI-Q4), bấm ô con mở trang của con.
+test('Trang chủ (HF-01): lời chào theo cách gọi, 6 ô, sao gói, ô con mở trang của con; gói Free có ô khóa', async ({ page }) => {
+  await dangNhap(page, 'SUBSCRIBED');
+  await themCon(page);
+  await page.getByRole('button', { name: 'Lưu' }).click();
+  await vaoAppNgay(page);
+  await expect(page.getByRole('heading', { name: 'Chào chị Lan!' })).toBeVisible();
+  await expect(page.getByText('Chọn con để xem dữ liệu riêng')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Xem trang của Bin' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Mời Guardian' })).toHaveCount(2);
+  await expect(page.getByRole('button', { name: 'Thêm con' })).toHaveCount(2);
+  await expect(page.getByRole('button', { name: /Xem license của gia đình$/ })).toHaveCount(2);
+  await expect(page.getByLabel(/đang khóa/)).toHaveCount(0);
+  await shot(page, 'pa001-trang-chu');
+
+  // Gỡ con chưa làm (BE-04): chỉ báo, không gọi máy chủ.
+  await page.getByRole('button', { name: 'Gỡ Bin khỏi gia đình' }).click();
+  await expect(page.getByText(/Gỡ Bin khỏi gia đình đang được làm/)).toBeVisible();
+  await page.getByRole('button', { name: 'Thôi' }).click();
+  await expect(page.getByRole('button', { name: 'Xem trang của Bin' })).toBeVisible();
+
+  await page.getByRole('button', { name: /^Bin đang dùng bản Free/ }).click();
+  await expect(page.getByRole('heading', { name: 'License của gia đình' }).last()).toBeVisible();
+  await page.goBack();
+  await page.getByRole('button', { name: 'Xem trang của Bin' }).click();
+  await expect(page.getByText('Bin').last()).toBeVisible();
+});
+
+test('Trang chủ gói Free: ô Child 2, Child 3, Guardian 2 khóa', async ({ page }) => {
+  await dangNhap(page, 'FREE');
+  await themCon(page);
+  await page.getByRole('button', { name: 'Lưu' }).click();
+  await vaoAppNgay(page);
+  await expect(page.getByLabel(/^Ô (Child 2|Child 3|Guardian 2) đang khóa/)).toHaveCount(3);
+});
+
 test('nhánh lỗi: email sai, mã đăng nhập sai', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('textbox', { name: 'Email của bạn' }).fill('khong-phai-email');
@@ -165,6 +201,10 @@ test('tham gia FamilySpace (D-86): nhập tên và mã mời 6 số, vào với 
   await expect(page.getByText(/Mã mời không đúng hoặc đã hết hạn/)).toBeVisible();
   await page.getByRole('textbox', { name: 'Mã mời 6 số' }).fill('246810');
   await page.getByRole('button', { name: 'Tham gia', exact: true }).click();
+  // Trang chủ của Guardian: không có sao gói, không có nút gỡ (D-86, UI-Q4).
+  await expect(page.getByRole('heading', { name: 'Chào anh Minh!' })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Xem license của gia đình/ })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /khỏi gia đình$/ })).toHaveCount(0);
   await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await expect(page.getByText(/Bạn là Guardian của gia đình này/).filter({ visible: true })).toBeVisible();
   await expect(page.getByRole('tab', { name: /AI Trợ lý$/ })).toHaveCount(0);
