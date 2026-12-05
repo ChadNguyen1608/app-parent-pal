@@ -24,9 +24,10 @@ export { Text } from './Text';
 export const COLORS = { primary: C.primary, danger: C.danger, text: C.text, muted: C.textSecondary, line: C.border, bgSoft: C.secondary };
 export const MIN_TOUCH = TOUCH.button;
 
-export function Screen({ children, big }: { children: ReactNode; big?: boolean }) {
+/** top: màn không có thanh tiêu đề (màn trong tab) thì chừa vùng tai thỏ ở trên. */
+export function Screen({ children, big, top }: { children: ReactNode; big?: boolean; top?: boolean }) {
   return (
-    <SafeAreaView style={s.root} edges={['bottom', 'left', 'right']}>
+    <SafeAreaView style={s.root} edges={top ? ['top', 'left', 'right'] : ['bottom', 'left', 'right']}>
       <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <ScrollView contentContainerStyle={[s.scroll, big && { gap: 20 }]} keyboardShouldPersistTaps="handled">
           {children}
@@ -83,7 +84,7 @@ export function Btn({
   );
 }
 
-export function Field({ label, hint, error, ...rest }: TextInputProps & { label: string; hint?: string; error?: string | null }) {
+export function Field({ label, hint, error, style, ...rest }: TextInputProps & { label: string; hint?: string; error?: string | null }) {
   return (
     <View style={{ gap: 6 }}>
       <Text style={s.label}>{label}</Text>
@@ -91,8 +92,8 @@ export function Field({ label, hint, error, ...rest }: TextInputProps & { label:
       <TextInput
         accessibilityLabel={label}
         placeholderTextColor={C.textSecondary}
-        style={[s.input, error ? { borderColor: COLORS.danger } : null]}
         {...rest}
+        style={[s.input, style, error ? { borderColor: COLORS.danger } : null]}
       />
       {error ? <Text style={s.errorText}>{error}</Text> : null}
     </View>

@@ -17,6 +17,7 @@ export {
   Puzzle,
   Sparkles,
   Star,
+  Sun,
   Target,
   UserRound,
   Users,

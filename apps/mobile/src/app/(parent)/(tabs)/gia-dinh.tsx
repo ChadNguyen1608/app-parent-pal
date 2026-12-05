@@ -8,7 +8,6 @@ import { PLAN_RULES, childLicenseLine, planLines, tierLabel } from '@/data/plan'
 import type { Child } from '@/data/types';
 import { useApp } from '@/state/app';
 import { Btn, H1, P, Screen } from '@/ui/kit';
-import { LabLink } from '@/ui/LabLink';
 import { t } from '@/content/cau-chu';
 
 function pairText(c: Child): string {
@@ -18,7 +17,8 @@ function pairText(c: Child): string {
   return t('pa03.cau.chua_ghep_may');
 }
 
-// PA-03 rút gọn: thẻ từng con + lối vào PA-06 (sức khỏe của con), PA-13 (ghép máy), PA-14 (PIN), PA-15 (báo của con), PA-32 (quyền riêng tư), Cài đặt dữ liệu (D-73), PA-33, PA-35, PA-38.
+// PA-03 rút gọn: thẻ từng con + lối vào PA-06 (sức khỏe của con), PA-13 (ghép máy), PA-14 (PIN), PA-15 (báo của con), Người lớn.
+// Từ 05/12/2026 (UI-Q2): quyền riêng tư, Cài đặt dữ liệu, PA-33, PA-35, PA-38 chuyển sang tab Cá nhân.
 export default function GiaDinh() {
   const router = useRouter();
   const { api, home, refreshHome, plan, refreshPlan } = useApp();
@@ -38,7 +38,7 @@ export default function GiaDinh() {
   // D-86: Guardian chỉ theo dõi: không quản lý gói, sức khỏe, ghép máy, PIN, dữ liệu của gia đình.
   const isOwner = home?.role === 'PRIMARY';
   return (
-    <Screen>
+    <Screen top>
       <H1>{t('pa03.tieu_de.gia_dinh')}</H1>
       {!isOwner && home ? <P>{t('pa03.doan.ban_la_guardian')}</P> : null}
       {plan && isOwner ? (
@@ -75,13 +75,7 @@ export default function GiaDinh() {
       ))}
       {alertsOn ? <Btn label={unseen > 0 ? t('pa03.nut.thong_bao_cua_con_chua', { unseen }) : t('pa03.nut.thong_bao_cua_con')} kind="secondary" onPress={() => router.push('/(parent)/thong-bao')} /> : null}
       <Btn label={t('pa03.nut.nguoi_lon')} kind="secondary" onPress={() => router.push('/(parent)/nguoi-lon')} />
-      {isOwner ? <Btn label={t('pa03.nut.cai_dat_du_lieu')} kind="secondary" onPress={() => router.push('/(parent)/cai-dat-du-lieu')} /> : null}
-      <Btn label={t('pa03.nut.quyen_rieng_tu_va_dieu')} kind="secondary" onPress={() => router.push('/(parent)/quyen-rieng-tu')} />
-      {isOwner ? <Btn label={t('pa03.nut.du_lieu_cua_gia_dinh')} kind="secondary" onPress={() => router.push('/(parent)/du-lieu')} /> : null}
-      <Btn label={t('pa03.nut.xoa_tai_khoan_va_du')} kind="secondary" onPress={() => router.push('/(parent)/xoa')} />
       {isOwner ? <Btn label={t('pa03.nut.dat_hoac_doi_ma_pin')} kind="secondary" onPress={() => router.push('/(parent)/dat-pin')} /> : null}
-      <Btn label={t('pa03.nut.phien_dang_nhap')} kind="secondary" onPress={() => router.push('/(parent)/phien')} />
-      <LabLink />
     </Screen>
   );
 }
