@@ -507,6 +507,27 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       return toProgress(asObj(o.progress));
     },
 
+    async childRemove(childId, confirm) {
+      const o = await rpcOk('child_remove', { p_child: childId, p_confirm: confirm });
+      return { bindingsRevoked: asInt(o.bindings_revoked) ?? 0, licenseId: asStr(o.license_id), replay: o.replay === true };
+    },
+
+    async childrenRemoved() {
+      const o = await rpcOk('children_removed', undefined);
+      const cap = asObj(o.capacity);
+      const items = (Array.isArray(o.items) ? o.items : []).map((raw) => {
+        const c = asObj(raw);
+        return { childId: String(c.child_id ?? ''), callName: String(c.call_name ?? ''), grade: asInt(c.grade), ageYears: asInt(c.age_years),
+          hasDevice: c.has_device === true, removedAt: String(c.removed_at ?? ''), hasSchedule: c.has_schedule === true };
+      });
+      return { items, capacity: { childMax: asInt(cap.child_max) ?? 0, guardianMax: asInt(cap.guardian_max) ?? 0, childUsed: asInt(cap.child_used) ?? 0, guardianUsed: asInt(cap.guardian_used) ?? 0 } };
+    },
+
+    async childRestore(childId) {
+      const o = await rpcOk('child_restore', { p_child: childId });
+      return { childId: asStr(o.child_id) ?? childId, replay: o.replay === true };
+    },
+
     async proposalCreate(input) {
       const o = await rpcOk('proposal_create', {
         p_kind: input.kind, p_scope: input.scope, p_date_from: input.dateFrom, p_date_to: input.dateTo ?? null,

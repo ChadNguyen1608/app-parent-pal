@@ -167,6 +167,9 @@ async function driveApi(): Promise<Call[]> {
     guardian_join: { ok: true, household_id: 'h', member_id: 'm', role: 'SUPPORTER', call_name: 'x' },
     guardian_remove: { ok: true, replay: false, member_id: 'm' },
     push_register: { ok: true },
+    child_remove: { ok: true, replay: false, child_id: 'c', bindings_revoked: 1, license_id: 'l' },
+    children_removed: { ok: true, capacity: { child_max: 3, guardian_max: 2, child_used: 1, guardian_used: 0 }, items: [{ child_id: 'c', call_name: 'x', grade: 4, age_years: null, has_device: true, removed_at: 'x', has_schedule: true }] },
+    child_restore: { ok: true, replay: false, child_id: 'c', call_name: 'x', grade: 4, age_years: null, mode: 'UNSET', mode_epoch: 0, has_device: true },
     proposal_create: { ok: true, replay: false, proposal: { id: 'p', child_id: 'c', kind: 'XIN_NGHI', scope: 'NGAY', date_from: '2026-12-08', date_to: null, activity_id: null, activity_name: null, block_key: null, note: null, state: 'CHO_DUYET', created_at: 'x', decided_at: null, decided_by_call_name: null, decided_by_role: null, comment: null, applied_version_id: null, applied_at: null, can_decide: false } },
     proposal_cancel: { ok: true, replay: false, state: 'DA_HUY' },
     proposal_list: { ok: true, items: [{ id: 'p', child_id: 'c', kind: 'XIN_NGHI', scope: 'NGAY', date_from: '2026-12-08', date_to: null, activity_id: null, activity_name: null, block_key: null, note: null, state: 'CHO_DUYET', created_at: 'x', decided_at: null, decided_by_call_name: null, decided_by_role: null, comment: null, applied_version_id: null, applied_at: null, can_decide: false }], pending: 1 },
@@ -229,6 +232,9 @@ async function driveApi(): Promise<Call[]> {
   await api.proposalCreate({ kind: 'XIN_NGHI', scope: 'NGAY', dateFrom: '2026-12-08' });
   await api.proposalCreate({ kind: 'KHAC', scope: 'NGAY', dateFrom: '2026-12-08', dateTo: '2026-12-09', activityId: 'a', blockKey: 'k', note: 'x', idempotencyKey: 'i' });
   await api.proposalCancel('p');
+  await api.childRemove('c', true);
+  await api.childrenRemoved();
+  await api.childRestore('c');
   await api.proposalList();
   await api.proposalList('c', 'CHO_DUYET');
   await api.proposalDecide('p', true);
@@ -348,6 +354,8 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     child_today_progress: ['ok', 'child_id', 'has_schedule', 'date', 'done', 'total'],
     task_check: ['ok', 'progress'],
     proposal_create: ['ok', 'replay', 'proposal'],
+    child_remove: ['ok', 'replay', 'bindings_revoked', 'license_id'],
+    children_removed: ['ok', 'capacity', 'items', 'child_id', 'call_name', 'grade', 'age_years', 'has_device', 'removed_at', 'has_schedule'],
     proposal_list: ['ok', 'items', 'pending'],
     proposal_decide: ['ok', 'proposal', 'next'],
     proposal_mark_applied: ['ok', 'proposal'],

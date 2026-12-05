@@ -642,6 +642,15 @@
     ],
     "proposal_mark_applied": [
       "authenticated"
+    ],
+    "child_remove": [
+      "authenticated"
+    ],
+    "children_removed": [
+      "authenticated"
+    ],
+    "child_restore": [
+      "authenticated"
     ]
   },
   "app_internal_functions": {
