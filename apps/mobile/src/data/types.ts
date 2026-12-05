@@ -226,6 +226,9 @@ export type ScheduleDay = { date: string; weekday: string; exception: boolean; d
 /** BE-01: lịch đã chốt trong khoảng ngày. hasSchedule=false: con chưa có lịch, days rỗng. today: ngày hôm nay theo giờ Việt Nam. */
 export type ChildSchedule = { childId: string; hasSchedule: boolean; versionId: string | null; rev: number | null; today: string; days: ScheduleDay[] };
 /** BE-02: tiến độ hôm nay, chỉ x/y (không phần trăm, không điểm; UI-Q6). */
+/** BE-05: con đã gỡ khỏi gia đình, còn hồ sơ trên máy chủ. */
+export type RemovedChild = { childId: string; callName: string; grade: number | null; ageYears: number | null; hasDevice: boolean; removedAt: string; hasSchedule: boolean };
+
 /** BE-03: loại đề xuất của con. */
 export type ProposalKind = 'XIN_NGHI' | 'DOI_MON' | 'BOT_LICH' | 'KHAC';
 /** NGAY: một hoặc vài ngày (tối đa 14); THANG: từ dateFrom, áp vào lịch tháng. */
@@ -364,6 +367,13 @@ export interface Api {
   /** BE-02: bấm Xong (done=true) hoặc Hoàn tác (done=false) một khối của hôm nay. Máy con: khối markBy CHILD, cần Child License còn hạn (D-79, xem myFamilyState().canMarkDone); Owner: khối markBy PARENT.
    *  Sai người bấm: FORBIDDEN; khối không có hôm nay: NOT_FOUND; gia đình tạm dừng: FROZEN. Gọi lặp an toàn. Trả tiến độ mới. */
   taskCheck(childId: string, key: string, done: boolean): Promise<TodayProgress>;
+  /** BE-04: Owner gỡ con khỏi gia đình (confirm=true là xác nhận lần hai). Seat trống; Child License về Pool, hạn không đổi;
+   *  máy con bị thu hồi và tự xóa dữ liệu trên máy; hồ sơ, cài đặt, lịch giữ trên máy chủ để thêm lại. Gọi lặp an toàn. */
+  childRemove(childId: string, confirm: boolean): Promise<{ bindingsRevoked: number; licenseId: string | null; replay: boolean }>;
+  /** BE-05: con đã gỡ (Owner) và sức chứa hiện tại. */
+  childrenRemoved(): Promise<{ items: RemovedChild[]; capacity: SpaceCapacity }>;
+  /** BE-05: Owner thêm lại con đã gỡ, không nhập lại hồ sơ. Hết Seat: PLAN_REQUIRED. Con về Free cho tới khi được cấp license; máy ghép lại. */
+  childRestore(childId: string): Promise<{ childId: string; replay: boolean }>;
   /** BE-03: máy con gửi đề xuất (cần canPropose). Ném RATE_LIMITED khi quá nhiều đề xuất chờ hoặc trong ngày. */
   proposalCreate(input: ProposalInput): Promise<Proposal>;
   /** BE-03: máy con rút đề xuất đang chờ. */

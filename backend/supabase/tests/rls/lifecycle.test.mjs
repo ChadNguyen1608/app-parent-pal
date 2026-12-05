@@ -205,6 +205,8 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
       set local role authenticated; select app.proposal_decide(:'pid'::uuid, true)`, s)),
     proposal_mark_applied: (s) => FROZEN(run(QL, `reset role; insert into private.child_proposals (child_id, kind, scope, date_from, idempotency_key, state) values ('${NA}', 'XIN_NGHI', 'NGAY', current_date, gen_random_uuid(), 'DA_DUYET') returning id as pid \\gset
       set local role authenticated; select app.proposal_mark_applied(:'pid'::uuid, '00000000-0000-4000-8000-000000000521')`, s)),
+    child_remove: (s) => assert.equal(J(run(QL, `select app.child_remove('${NA}', true)`, s)).ok, true),   // BE-04: gỡ là thu hẹp, luôn được (như child_delete, D-64)
+    child_restore: (s) => FROZEN(run(QL, `select app.child_remove('${NA}', true); select app.child_restore('${NA}')`, s)),   // BE-05
     task_check: (s) => FROZEN(run(DEV_NA, `select app.task_check('${NA}', '19:00|Làm bài tập', true)`, s)),   // BE-02: tạm dừng thì chưa bấm Xong
     pal_record_turn: (s) => FROZEN(run(QL, `select app.pal_record_turn(null, null, '40000000-0000-4000-8000-0000000000f1', 'u', 'a', '{}', false, null, null, null, :'sig')`,
       { setup: `${s.setup} select private.pal_record_sign(private.pal_record_message('-', '-', '40000000-0000-4000-8000-0000000000f1', 'u', 'a', '', false, null, null, null)) as sig \\gset` })),
@@ -241,6 +243,7 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
     proposal_list: ['chỉ đọc (BE-03)', (s) => assert.equal(J(run(QL, `select app.proposal_list()`, s)).ok, true)],
     proposal_cancel: ['chỉ thu hẹp: con rút đề xuất đang chờ (BE-03)', (s) => assert.equal(run(DEV_NA, `reset role; insert into private.child_proposals (child_id, kind, scope, date_from, idempotency_key) values ('${NA}', 'XIN_NGHI', 'NGAY', current_date, gen_random_uuid()) returning id as pid \\gset
       set local role authenticated; select app.proposal_cancel(:'pid'::uuid)`, s).ok, true)],
+    children_removed: ['chỉ đọc (BE-05)', (s) => assert.equal(J(run(QL, `select app.children_removed()`, s)).ok, true)],
     member_invite: ['tính năng tắt', (s) => rejected(run(QL, `select app.member_invite('SUPPORTER')`, s), 'FEATURE_OFF', 'PT403')],
   };
 

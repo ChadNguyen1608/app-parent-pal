@@ -484,3 +484,23 @@ test('BE-03: con gửi đề xuất, Owner từ chối kèm lời nhắn, duyệ
   await rejects(api.proposalCreate({ kind: 'XIN_NGHI', scope: 'NGAY', dateFrom: '2026-12-08' }), 'FORBIDDEN');   // người lớn không gửi
   assert.ok(childId);
 });
+
+test('BE-04/05: Owner gỡ con (license về Pool), danh sách con đã gỡ, thêm lại không nhập hồ sơ; hết Seat thì PLAN_REQUIRED', async () => {
+  const api = createMockApi({ ...fast, now: () => Date.parse('2026-12-07T03:00:00Z') });
+  await api.auth.sendEmailOtp('a@b.vn');
+  await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
+  const { householdId } = await api.familyCreate('chị Lan');
+  const { childId } = await api.childCreate({ householdId, callName: 'Bống', grade: 4, hasDevice: true });
+  await rejects(api.childRemove(childId, false), 'VALIDATION');
+  assert.equal((await api.childRemove(childId, true)).replay, false);
+  assert.equal((await api.childRemove(childId, true)).replay, true);
+  const r = await api.childrenRemoved();
+  assert.deepEqual(r.items.map((x) => [x.childId, x.callName, x.grade]), [[childId, 'Bống', 4]]);
+  assert.equal(r.capacity.childUsed, 0);
+  const fill: string[] = [];
+  for (let i = 0; i < r.capacity.childMax; i++) fill.push((await api.childCreate({ householdId, callName: `Mít ${i}`, grade: 2, hasDevice: false })).childId);
+  await rejects(api.childRestore(childId), 'PLAN_REQUIRED');
+  await api.childRemove(fill[0], true);
+  assert.equal((await api.childRestore(childId)).replay, false);
+  assert.ok((await api.getHome())?.children.some((c) => c.id === childId && c.callName === 'Bống'));
+});

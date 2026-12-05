@@ -296,6 +296,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   ];
   const checks = new Map<string, string>();
   const proposals: Proposal[] = [];
+  const removed = new Map<string, string>();   // BE-04: con đã gỡ -> giờ gỡ
   /** Guardian duyệt khi gói không phải FREE (BE-03). */
   const canDecide = () => !session?.isAnonymous && (role === 'PRIMARY' || (role === 'SUPPORTER' && tierNow() !== 'FREE'));
   const findProposal = (pid: string): Proposal => {
@@ -700,6 +701,52 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       if (done && !checks.has(k)) checks.set(k, new Date(now()).toISOString());
       if (!done) checks.delete(k);
       return mockProgress(childId);
+    },
+
+    async childRemove(childId, confirm) {
+      needLogin();
+      noKid();
+      if (removed.has(childId) && role === 'PRIMARY') return { bindingsRevoked: 0, licenseId: null, replay: true };
+      visibleChild(childId);
+      primaryOnly('Chỉ Owner gỡ con khỏi gia đình.');
+      if (!confirm) fail('VALIDATION', 'BE-04', 'Cần xác nhận lần hai để gỡ con khỏi gia đình.');
+      await pause();
+      const licenseId = licOf(childId)?.id ?? null;
+      hideChild(childId);   // license về Pool, giữ hạn và mốc cooldown
+      removed.set(childId, new Date(now()).toISOString());
+      const c = children.find((x) => x.id === childId);
+      const wasPaired = c?.pairState === 'PAIRED';
+      if (c) c.pairState = 'NONE';
+      if (bound?.childId === childId) bound = null;
+      for (const p of proposals) if (p.childId === childId && p.state === 'CHO_DUYET') p.state = 'DA_HUY';
+      return { bindingsRevoked: wasPaired ? 1 : 0, licenseId, replay: false };
+    },
+
+    async childrenRemoved() {
+      needLogin();
+      noKid();
+      primaryOnly('Chỉ Owner xem con đã gỡ.');
+      await pause();
+      const childMax = tierNow() === 'FREE' ? MOCK_CAPACITY.FREE.child : MOCK_CAPACITY.PAID.child;
+      const items = children.filter((c) => removed.has(c.id)).map((c) => ({ childId: c.id, callName: c.callName, grade: c.grade, ageYears: c.ageYears, hasDevice: c.hasDevice, removedAt: removed.get(c.id)!, hasSchedule: true }));
+      return { items, capacity: { childMax, guardianMax: tierNow() === 'FREE' ? MOCK_CAPACITY.FREE.guardian : MOCK_CAPACITY.PAID.guardian, childUsed: visible().length, guardianUsed: guardians.length } };
+    },
+
+    async childRestore(childId) {
+      needLogin();
+      noKid();
+      if (!removed.has(childId)) {
+        if (visible().some((c) => c.id === childId)) return { childId, replay: true };
+        fail('NOT_FOUND', 'BE-05', 'Không tìm thấy.');
+      }
+      primaryOnly('Chỉ Owner thêm lại con.');
+      writable();
+      await pause();
+      const capMax = tierNow() === 'FREE' ? MOCK_CAPACITY.FREE.child : MOCK_CAPACITY.PAID.child;
+      if (visible().length >= capMax) fail('PLAN_REQUIRED', 'FS-CAP.child', `Gói hiện tại của gia đình có tối đa ${capMax} con.`);
+      removed.delete(childId);
+      hidden.delete(childId);
+      return { childId, replay: false };
     },
 
     async proposalCreate(input) {
