@@ -1,6 +1,6 @@
 // BE-01, BE-02 (D-88): đọc kết quả child_schedule / child_today_progress / task_check từ máy chủ.
 // Ai bấm Xong (mark_by) do máy chủ tính từ cách xác nhận của khối; client không so khớp chữ của bộ xếp lịch.
-import type { ChildSchedule, ScheduleDay, ScheduleItem, TodayProgress } from './types.ts';
+import type { ChildSchedule, MemberRole, Proposal, ProposalKind, ProposalScope, ProposalState, ScheduleDay, ScheduleItem, TodayProgress } from './types.ts';
 
 type Obj = Record<string, unknown>;
 const asObj = (v: unknown): Obj => (typeof v === 'object' && v !== null ? (v as Obj) : {});
@@ -58,5 +58,37 @@ export function toProgress(raw: unknown): TodayProgress {
     date: String(o.date ?? ''),
     done: asNum(o.done),
     total: asNum(o.total),
+  };
+}
+
+const KINDS: ProposalKind[] = ['XIN_NGHI', 'DOI_MON', 'BOT_LICH', 'KHAC'];
+const STATES: ProposalState[] = ['CHO_DUYET', 'DA_DUYET', 'TU_CHOI', 'DA_AP_DUNG', 'DA_HUY'];
+const ROLES: MemberRole[] = ['PRIMARY', 'SUPPORTER', 'OBSERVER'];
+
+export function toProposal(raw: unknown): Proposal {
+  const o = asObj(raw);
+  const kind = String(o.kind ?? '');
+  const state = String(o.state ?? '');
+  const role = String(o.decided_by_role ?? '');
+  return {
+    id: String(o.id ?? ''),
+    childId: String(o.child_id ?? ''),
+    kind: (KINDS.includes(kind as ProposalKind) ? kind : 'KHAC') as ProposalKind,
+    scope: (o.scope === 'THANG' ? 'THANG' : 'NGAY') as ProposalScope,
+    dateFrom: String(o.date_from ?? ''),
+    dateTo: asStr(o.date_to),
+    activityId: asStr(o.activity_id),
+    activityName: asStr(o.activity_name),
+    blockKey: asStr(o.block_key),
+    note: asStr(o.note),
+    state: (STATES.includes(state as ProposalState) ? state : 'CHO_DUYET') as ProposalState,
+    createdAt: String(o.created_at ?? ''),
+    decidedAt: asStr(o.decided_at),
+    decidedByCallName: asStr(o.decided_by_call_name),
+    decidedByRole: ROLES.includes(role as MemberRole) ? (role as MemberRole) : null,
+    comment: asStr(o.comment),
+    appliedVersionId: asStr(o.applied_version_id),
+    appliedAt: asStr(o.applied_at),
+    canDecide: o.can_decide === true,
   };
 }

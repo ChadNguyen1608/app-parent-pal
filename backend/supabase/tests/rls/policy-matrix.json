@@ -396,6 +396,9 @@
     },
     "task_checks": {
       "spec": "BE-02 (D-88): nhật ký Xong/Hoàn tác theo con, ngày, khối; chỉ-thêm qua app.task_check; không vai nào đọc trực tiếp; xóa khi purge con/hộ"
+    },
+    "child_proposals": {
+      "spec": "BE-03 (D-88): đề xuất của con; đọc ghi qua app.proposal_*; không vai nào đọc trực tiếp; xóa khi purge con/hộ"
     }
   },
   "app_functions": {
@@ -623,6 +626,21 @@
       "authenticated"
     ],
     "task_check": [
+      "authenticated"
+    ],
+    "proposal_create": [
+      "authenticated"
+    ],
+    "proposal_cancel": [
+      "authenticated"
+    ],
+    "proposal_list": [
+      "authenticated"
+    ],
+    "proposal_decide": [
+      "authenticated"
+    ],
+    "proposal_mark_applied": [
       "authenticated"
     ]
   },

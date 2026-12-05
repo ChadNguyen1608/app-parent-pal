@@ -10,6 +10,8 @@ export const PUSH_TEXT: Record<string, { title: string; body: string }> = {
   con_bao: { title: 'ParentPal', body: 'Con vừa gửi tin cho bạn. Mở app để xem.' },
   lich_moi: { title: 'ParentPal', body: 'Bố mẹ vừa gửi lịch mới.' },
   goi_doi: { title: 'ParentPal', body: 'Gói của con vừa thay đổi.' },
+  de_xuat_moi: { title: 'ParentPal', body: 'Con vừa gửi một đề xuất. Mở app để xem.' },
+  de_xuat_ket_qua: { title: 'ParentPal', body: 'Đề xuất đã có trả lời. Mở app để xem.' },
 };
 
 export function parseServiceAccount(raw: string | undefined): ServiceAccount | null {

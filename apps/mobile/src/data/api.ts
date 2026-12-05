@@ -7,7 +7,7 @@ import { effectiveCodes, PURPOSE_CONBAO, PURPOSE_LICH, PURPOSE_SUCKHOE } from '.
 import { t } from '../content/cau-chu.ts';
 import { ApiError, FALLBACK_MESSAGES, apiErrorFromFailure, toApiError } from './errors.ts';
 import { deviceHash } from './device-hash.ts';
-import { toProgress, toSchedule } from './schedule.ts';
+import { toProgress, toProposal, toSchedule } from './schedule.ts';
 import type {
   Api,
   AlertKind,
@@ -425,6 +425,7 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
         canReport: o.can_report === true,
         canReminders: o.can_reminders === true,
         canAi: o.can_ai === true,
+        canPropose: o.can_propose === true,
       };
     },
 
@@ -504,6 +505,34 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async taskCheck(childId, key, done) {
       const o = await rpcOk('task_check', { p_child: childId, p_block_key: key, p_done: done });
       return toProgress(asObj(o.progress));
+    },
+
+    async proposalCreate(input) {
+      const o = await rpcOk('proposal_create', {
+        p_kind: input.kind, p_scope: input.scope, p_date_from: input.dateFrom, p_date_to: input.dateTo ?? null,
+        p_activity: input.activityId ?? null, p_block_key: input.blockKey ?? null, p_note: input.note ?? null,
+        p_idempotency_key: input.idempotencyKey ?? null,
+      });
+      return toProposal(o.proposal);
+    },
+
+    async proposalCancel(id) {
+      await rpcOk('proposal_cancel', { p_id: id });
+    },
+
+    async proposalList(childId, state) {
+      const o = await rpcOk('proposal_list', { p_child: childId ?? null, p_state: state ?? null });
+      return { items: Array.isArray(o.items) ? o.items.map(toProposal) : [], pending: asInt(o.pending) ?? 0 };
+    },
+
+    async proposalDecide(id, approve, comment) {
+      const o = await rpcOk('proposal_decide', { p_id: id, p_approve: approve, p_comment: comment ?? null });
+      return { proposal: toProposal(o.proposal), next: o.next === 'LAP_LICH' ? 'LAP_LICH' : null };
+    },
+
+    async proposalMarkApplied(id, versionId) {
+      const o = await rpcOk('proposal_mark_applied', { p_id: id, p_version: versionId });
+      return toProposal(o.proposal);
     },
 
     async childDevices(childId) {

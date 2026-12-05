@@ -148,7 +148,7 @@ async function driveApi(): Promise<Call[]> {
     trial_start: { ok: true, tier: 'TRIAL', trial_ends_at: 'x', child_id: 'c' },
     license_assign: { ok: true, replay: false, license_id: 'l', child_id: 'c', action: 'ASSIGN', from_child_id: null, cooldown_until: 'x' },
     license_release: { ok: true, replay: false, license_id: 'l' },
-    my_family_state: { ok: true, state: 'HOAT_DONG', frozen: false, child_tier: 'SUBSCRIBED', can_view_schedule: true, can_checkin: true, can_alert: true, can_mark_done: true, can_report: true, can_reminders: true, can_ai: true },
+    my_family_state: { ok: true, state: 'HOAT_DONG', frozen: false, child_tier: 'SUBSCRIBED', can_view_schedule: true, can_checkin: true, can_alert: true, can_mark_done: true, can_report: true, can_reminders: true, can_ai: true, can_propose: true },
     consent_record: { ok: true, changed: true, replay: false, effective: true },
     child_consent_record: { ok: true, changed: true, replay: false, consented_at: 'x', policy_version_id: 'p' },
     child_alert_send: { ok: true, replay: false, id: 'a', kind: 'KHONG_KHOE', created_at: 'x' },
@@ -167,6 +167,11 @@ async function driveApi(): Promise<Call[]> {
     guardian_join: { ok: true, household_id: 'h', member_id: 'm', role: 'SUPPORTER', call_name: 'x' },
     guardian_remove: { ok: true, replay: false, member_id: 'm' },
     push_register: { ok: true },
+    proposal_create: { ok: true, replay: false, proposal: { id: 'p', child_id: 'c', kind: 'XIN_NGHI', scope: 'NGAY', date_from: '2026-12-08', date_to: null, activity_id: null, activity_name: null, block_key: null, note: null, state: 'CHO_DUYET', created_at: 'x', decided_at: null, decided_by_call_name: null, decided_by_role: null, comment: null, applied_version_id: null, applied_at: null, can_decide: false } },
+    proposal_cancel: { ok: true, replay: false, state: 'DA_HUY' },
+    proposal_list: { ok: true, items: [{ id: 'p', child_id: 'c', kind: 'XIN_NGHI', scope: 'NGAY', date_from: '2026-12-08', date_to: null, activity_id: null, activity_name: null, block_key: null, note: null, state: 'CHO_DUYET', created_at: 'x', decided_at: null, decided_by_call_name: null, decided_by_role: null, comment: null, applied_version_id: null, applied_at: null, can_decide: false }], pending: 1 },
+    proposal_decide: { ok: true, replay: false, proposal: { id: 'p', child_id: 'c', kind: 'XIN_NGHI', scope: 'NGAY', date_from: '2026-12-08', date_to: null, activity_id: null, activity_name: null, block_key: null, note: null, state: 'CHO_DUYET', created_at: 'x', decided_at: null, decided_by_call_name: null, decided_by_role: null, comment: null, applied_version_id: null, applied_at: null, can_decide: false }, next: 'LAP_LICH' },
+    proposal_mark_applied: { ok: true, replay: false, proposal: { id: 'p', child_id: 'c', kind: 'XIN_NGHI', scope: 'NGAY', date_from: '2026-12-08', date_to: null, activity_id: null, activity_name: null, block_key: null, note: null, state: 'CHO_DUYET', created_at: 'x', decided_at: null, decided_by_call_name: null, decided_by_role: null, comment: null, applied_version_id: null, applied_at: null, can_decide: false } },
     child_schedule: { ok: true, child_id: 'c', has_schedule: true, version_id: 'v', rev: 1, committed_at: 'x', today: '2026-12-07', days: [{ date: '2026-12-07', weekday: 'T2', exception: false, done: 0, total: 1, items: [{ key: '19:00|x', start: '19:00', end: '19:45', title: 'x', tasks: [], group: 'hoc_nha', kind: null, load: 'vua', confirm: 'x', mark_by: 'CHILD', counts: true, done: false, done_at: null }] }] },
     child_today_progress: { ok: true, child_id: 'c', has_schedule: true, date: '2026-12-07', done: 0, total: 1 },
     task_check: { ok: true, child_id: 'c', date: '2026-12-07', key: '19:00|x', done: true, progress: { child_id: 'c', has_schedule: true, date: '2026-12-07', done: 1, total: 1 } },
@@ -221,6 +226,14 @@ async function driveApi(): Promise<Call[]> {
   await api.childSchedule('c');
   await api.childSchedule('c', '2026-12-07', '2026-12-13');
   await api.childTodayProgress('c');
+  await api.proposalCreate({ kind: 'XIN_NGHI', scope: 'NGAY', dateFrom: '2026-12-08' });
+  await api.proposalCreate({ kind: 'KHAC', scope: 'NGAY', dateFrom: '2026-12-08', dateTo: '2026-12-09', activityId: 'a', blockKey: 'k', note: 'x', idempotencyKey: 'i' });
+  await api.proposalCancel('p');
+  await api.proposalList();
+  await api.proposalList('c', 'CHO_DUYET');
+  await api.proposalDecide('p', true);
+  await api.proposalDecide('p', false, 'x');
+  await api.proposalMarkApplied('p', 'v');
   await api.taskCheck('c', '19:00|x', true);
   await api.pushUnregister('fcm-token-gia-0001:APA91b_test');
   await api.notifyKick();
@@ -334,13 +347,18 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     child_schedule: ['ok', 'child_id', 'has_schedule', 'version_id', 'rev', 'today', 'days'],
     child_today_progress: ['ok', 'child_id', 'has_schedule', 'date', 'done', 'total'],
     task_check: ['ok', 'progress'],
-    my_family_state: ['ok', 'frozen', 'child_tier', 'can_view_schedule', 'can_checkin', 'can_alert', 'can_mark_done', 'can_report', 'can_reminders', 'can_ai'],
+    proposal_create: ['ok', 'replay', 'proposal'],
+    proposal_list: ['ok', 'items', 'pending'],
+    proposal_decide: ['ok', 'proposal', 'next'],
+    proposal_mark_applied: ['ok', 'proposal'],
+    my_family_state: ['ok', 'frozen', 'child_tier', 'can_view_schedule', 'can_checkin', 'can_alert', 'can_mark_done', 'can_report', 'can_reminders', 'can_ai', 'can_propose'],
   };
   for (const [fn, fields] of Object.entries(reads)) {
     let body = fns.get(fn)!.body;
     if (fn === 'child_create') body += fns.get('child_json')?.body ?? '';
     if (fn === 'my_space') body += sql.match(/function private\.capacity[\s\S]*?\$\$;/)?.[0] ?? '';
     if (fn === 'my_space') body += [...sql.matchAll(/pg_get_functiondef\('app\.my_space\(\)'[\s\S]*?execute n;/g)].map((m) => m[0]).join('\n'); // trường thêm bằng sửa thân hàm (D-83)
+    if (fn === 'my_family_state') body += [...sql.matchAll(/pg_get_functiondef\('app\.my_family_state\(\)'[\s\S]*?end \$\$;/g)].map((m) => m[0]).join('\n'); // can_propose thêm bằng sửa thân hàm (BE-03)
     if (fn === 'pair_confirm') body += sql.match(/function private\.pair_fail[\s\S]*?\$\$;/)?.[0] ?? '';
     for (const f of fields) assert.match(body, new RegExp(`'${f}'`), `app.${fn} không trả trường '${f}'`);
   }

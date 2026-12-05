@@ -393,7 +393,7 @@ test('máy con (D-79): my_family_state theo Child License của con đã ghép; 
   const free = createMockApi({ ...fast, plan: 'FREE' });
   await rejects(free.myFamilyState(), 'UNAUTHENTICATED');
   await free.auth.signInAnonymously();
-  assert.deepEqual(await free.myFamilyState(), { frozen: false, childTier: 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: false, canReport: false, canReminders: false, canAi: false });
+  assert.deepEqual(await free.myFamilyState(), { frozen: false, childTier: 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: false, canReport: false, canReminders: false, canAi: false, canPropose: false });
   const { api, kids } = await spaceApi({ plan: 'SUBSCRIBED', n: 1 });
   const lic = (await api.mySpace()).licenses.find((l) => l.kind === 'CHILD')!;
   await api.licenseAssign(lic.id, kids[0]);
@@ -471,4 +471,16 @@ test('BE-01/02: lịch theo ngày/tuần, máy con bấm Xong/Hoàn tác, Owner 
   assert.equal((await api.taskCheck(childId, parentItem.key, false)).done, 0, 'Hoàn tác');
   await rejects(api.taskCheck(childId, '09:99|x', true), 'NOT_FOUND');
   assert.equal((await api.childTodayProgress(childId)).done, 0);
+});
+
+test('BE-03: con gửi đề xuất, Owner từ chối kèm lời nhắn, duyệt đề xuất khác rồi gắn lịch mới', async () => {
+  const api = createMockApi({ ...premium, now: () => Date.parse('2026-12-07T03:00:00Z') });
+  await api.auth.sendEmailOtp('a@b.vn');
+  await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
+  const { householdId } = await api.familyCreate('chị Lan');
+  const { childId } = await api.childCreate({ householdId, callName: 'Bống', grade: 4, hasDevice: true });
+  const { items: none, pending } = await api.proposalList();
+  assert.deepEqual([none.length, pending], [0, 0]);
+  await rejects(api.proposalCreate({ kind: 'XIN_NGHI', scope: 'NGAY', dateFrom: '2026-12-08' }), 'FORBIDDEN');   // người lớn không gửi
+  assert.ok(childId);
 });

@@ -52,6 +52,7 @@ import type {
   SessionInfo,
   SpaceInfo,
   MarkBy,
+  Proposal,
   ScheduleDay,
   ScheduleItem,
   TodayProgress,
@@ -293,7 +294,17 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
     { start: '20:00', end: '20:30', title: 'Đọc sách', confirm: 'Con bấm Xong', markBy: 'CHILD' },
     { start: '20:30', end: '20:40', title: 'Bố mẹ ký sổ', confirm: 'Bố mẹ xác nhận', markBy: 'PARENT' },
   ];
-  const checks = new Map<string, string>();   // khóa -> giờ xong (ISO)
+  const checks = new Map<string, string>();
+  const proposals: Proposal[] = [];
+  /** Guardian duyệt khi gói không phải FREE (BE-03). */
+  const canDecide = () => !session?.isAnonymous && (role === 'PRIMARY' || (role === 'SUPPORTER' && tierNow() !== 'FREE'));
+  const findProposal = (pid: string): Proposal => {
+    const p = proposals.find((x) => x.id === pid);
+    if (!p) fail('NOT_FOUND', 'BE-03', 'Không tìm thấy.');
+    if (session?.isAnonymous ? bound?.childId !== p.childId : !visible().some((c) => c.id === p.childId)) fail('NOT_FOUND', 'BE-03', 'Không tìm thấy.');
+    return p;
+  };
+  const viewP = (p: Proposal): Proposal => ({ ...p, canDecide: p.state === 'CHO_DUYET' && canDecide() });   // khóa -> giờ xong (ISO)
   const vnDate = (t: number) => new Date(t + 7 * 3_600_000).toISOString().slice(0, 10);
   const WEEKDAYS = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
   const scheduleReader = (childId: string) => {
@@ -542,7 +553,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       await pause();
       const cid = pairedChildId ?? visible()[0]?.id ?? null;
       const sub = cid !== null && childTierOf(cid) === 'SUBSCRIBED';
-      return { frozen: hhState === 'DONG_BANG', childTier: sub ? 'SUBSCRIBED' : 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: sub, canReport: sub, canReminders: sub, canAi: sub };
+      return { frozen: hhState === 'DONG_BANG', childTier: sub ? 'SUBSCRIBED' : 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: sub, canReport: sub, canReminders: sub, canAi: sub, canPropose: sub };
     },
 
     async pairConfirm(childId, code, pinIn): Promise<PairConfirmResult> {
@@ -689,6 +700,72 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       if (done && !checks.has(k)) checks.set(k, new Date(now()).toISOString());
       if (!done) checks.delete(k);
       return mockProgress(childId);
+    },
+
+    async proposalCreate(input) {
+      const kid = asKid();
+      writable();
+      await pause();
+      const dup = input.idempotencyKey ? proposals.find((p) => p.id === `prop-${input.idempotencyKey}`) : undefined;
+      if (dup) return viewP(dup);
+      if (childTierOf(kid.childId) !== 'SUBSCRIBED') fail('FORBIDDEN', 'D-79', 'Gửi đề xuất cần Child License còn hạn.');
+      if (input.kind === 'KHAC' && !input.note?.trim()) fail('VALIDATION', 'BE-03', 'Con ghi thêm mong muốn nhé.');
+      if ((input.note ?? '').length > 300) fail('VALIDATION', 'BE-03', 'Ghi chú dài tối đa 300 ký tự.');
+      if (input.scope === 'THANG' && input.dateTo) fail('VALIDATION', 'BE-03', 'Ngày kết thúc không hợp lệ.');
+      if (proposals.filter((p) => p.childId === kid.childId && p.state === 'CHO_DUYET').length >= 5) {
+        fail('RATE_LIMITED', 'BE-03', 'Con đang có nhiều đề xuất chờ bố mẹ xem. Chờ bố mẹ trả lời nhé.');
+      }
+      const p: Proposal = {
+        id: input.idempotencyKey ? `prop-${input.idempotencyKey}` : id('prop'), childId: kid.childId, kind: input.kind, scope: input.scope,
+        dateFrom: input.dateFrom, dateTo: input.dateTo ?? null, activityId: input.activityId ?? null, activityName: null, blockKey: input.blockKey ?? null,
+        note: input.note?.trim() || null, state: 'CHO_DUYET', createdAt: new Date(now()).toISOString(), decidedAt: null, decidedByCallName: null,
+        decidedByRole: null, comment: null, appliedVersionId: null, appliedAt: null, canDecide: false,
+      };
+      proposals.unshift(p);
+      return viewP(p);
+    },
+
+    async proposalCancel(pid) {
+      asKid();
+      await pause();
+      const p = findProposal(pid);
+      if (p.state === 'DA_HUY') return;
+      if (p.state !== 'CHO_DUYET') fail('VALIDATION', 'BE-03', 'Bố mẹ đã trả lời đề xuất này.');
+      p.state = 'DA_HUY';
+    },
+
+    async proposalList(childId, state) {
+      const me = needLogin();
+      await pause();
+      if (childId) scheduleReader(childId);
+      const kids = childId ? [childId] : me.isAnonymous ? (bound ? [bound.childId] : []) : visible().map((c) => c.id);
+      const all = proposals.filter((p) => kids.includes(p.childId));
+      return { items: all.filter((p) => !state || p.state === state).map(viewP), pending: all.filter((p) => p.state === 'CHO_DUYET').length };
+    },
+
+    async proposalDecide(pid, approve, comment) {
+      noKid();
+      const p = findProposal(pid);
+      if (!canDecide()) fail('FORBIDDEN', 'BE-03', 'Guardian duyệt đề xuất khi gia đình có gói. Nhờ Owner duyệt nhé.');
+      writable();
+      await pause();
+      const st = approve ? 'DA_DUYET' : 'TU_CHOI';
+      if (p.state === st) return { proposal: viewP(p), next: null };
+      if (p.state !== 'CHO_DUYET') fail('VALIDATION', 'BE-03', 'Đề xuất này đã được xử lý.');
+      Object.assign(p, { state: st, decidedAt: new Date(now()).toISOString(), decidedByCallName: household?.memberCallName ?? null, decidedByRole: role, comment: comment?.trim() || null });
+      return { proposal: viewP(p), next: approve ? 'LAP_LICH' : null };
+    },
+
+    async proposalMarkApplied(pid, versionId) {
+      noKid();
+      const p = findProposal(pid);
+      primaryOnly('Chỉ Owner cập nhật lịch.');
+      writable();
+      await pause();
+      if (p.state === 'DA_AP_DUNG' && p.appliedVersionId === versionId) return viewP(p);
+      if (p.state !== 'DA_DUYET') fail('VALIDATION', 'BE-03', 'Chỉ gắn lịch cho đề xuất đã duyệt.');
+      Object.assign(p, { state: 'DA_AP_DUNG', appliedVersionId: versionId, appliedAt: new Date(now()).toISOString() });
+      return viewP(p);
     },
 
     async childDevices(childId) {

@@ -178,6 +178,8 @@ export type ChildAccess = {
   canReport: boolean;
   canReminders: boolean;
   canAi: boolean;
+  /** BE-03: gửi đề xuất đổi lịch (Child License còn hạn). */
+  canPropose: boolean;
 };
 
 /** Kết quả app.my_family_state() cho máy con. */
@@ -224,6 +226,45 @@ export type ScheduleDay = { date: string; weekday: string; exception: boolean; d
 /** BE-01: lịch đã chốt trong khoảng ngày. hasSchedule=false: con chưa có lịch, days rỗng. today: ngày hôm nay theo giờ Việt Nam. */
 export type ChildSchedule = { childId: string; hasSchedule: boolean; versionId: string | null; rev: number | null; today: string; days: ScheduleDay[] };
 /** BE-02: tiến độ hôm nay, chỉ x/y (không phần trăm, không điểm; UI-Q6). */
+/** BE-03: loại đề xuất của con. */
+export type ProposalKind = 'XIN_NGHI' | 'DOI_MON' | 'BOT_LICH' | 'KHAC';
+/** NGAY: một hoặc vài ngày (tối đa 14); THANG: từ dateFrom, áp vào lịch tháng. */
+export type ProposalScope = 'NGAY' | 'THANG';
+/** CHO_DUYET -> DA_DUYET (chờ Owner lưu lịch mới) -> DA_AP_DUNG; hoặc TU_CHOI; hoặc DA_HUY (con rút). */
+export type ProposalState = 'CHO_DUYET' | 'DA_DUYET' | 'TU_CHOI' | 'DA_AP_DUNG' | 'DA_HUY';
+export type Proposal = {
+  id: string;
+  childId: string;
+  kind: ProposalKind;
+  scope: ProposalScope;
+  dateFrom: string;
+  dateTo: string | null;
+  activityId: string | null;
+  activityName: string | null;
+  blockKey: string | null;
+  note: string | null;
+  state: ProposalState;
+  createdAt: string;
+  decidedAt: string | null;
+  decidedByCallName: string | null;
+  decidedByRole: MemberRole | null;
+  /** Lời nhắn của người duyệt (tùy chọn, cả khi duyệt hoặc từ chối); con đọc được. */
+  comment: string | null;
+  appliedVersionId: string | null;
+  appliedAt: string | null;
+  /** Người gọi được Duyệt/Từ chối đề xuất này ngay bây giờ. */
+  canDecide: boolean;
+};
+export type ProposalInput = {
+  kind: ProposalKind;
+  scope: ProposalScope;
+  dateFrom: string;
+  dateTo?: string;
+  activityId?: string;
+  blockKey?: string;
+  note?: string;
+  idempotencyKey?: string;
+};
 export type TodayProgress = { childId: string; hasSchedule: boolean; date: string; done: number; total: number };
 /** D-80, DEV-02: một máy đang ghép của con (để Owner chọn máy cần gỡ). */
 /** D-83 (mục 6): tên mẫu máy, không phải tên máy do người dùng đặt (hay chứa tên thật của trẻ). */
@@ -323,6 +364,16 @@ export interface Api {
   /** BE-02: bấm Xong (done=true) hoặc Hoàn tác (done=false) một khối của hôm nay. Máy con: khối markBy CHILD, cần Child License còn hạn (D-79, xem myFamilyState().canMarkDone); Owner: khối markBy PARENT.
    *  Sai người bấm: FORBIDDEN; khối không có hôm nay: NOT_FOUND; gia đình tạm dừng: FROZEN. Gọi lặp an toàn. Trả tiến độ mới. */
   taskCheck(childId: string, key: string, done: boolean): Promise<TodayProgress>;
+  /** BE-03: máy con gửi đề xuất (cần canPropose). Ném RATE_LIMITED khi quá nhiều đề xuất chờ hoặc trong ngày. */
+  proposalCreate(input: ProposalInput): Promise<Proposal>;
+  /** BE-03: máy con rút đề xuất đang chờ. */
+  proposalCancel(id: string): Promise<void>;
+  /** BE-03: máy con: đề xuất của mình; người lớn: của một con (childId) hoặc mọi con được xem lịch. pending: số đang chờ. */
+  proposalList(childId?: string, state?: ProposalState): Promise<{ items: Proposal[]; pending: number }>;
+  /** BE-03: Duyệt hoặc Từ chối, comment tùy chọn. Owner; Guardian khi gia đình có gói. Duyệt xong next = 'LAP_LICH': Owner lập lịch mới rồi gọi proposalMarkApplied. */
+  proposalDecide(id: string, approve: boolean, comment?: string): Promise<{ proposal: Proposal; next: 'LAP_LICH' | null }>;
+  /** BE-03: Owner gắn phiên bản lịch vừa lưu (sau khi duyệt) vào đề xuất -> DA_AP_DUNG. */
+  proposalMarkApplied(id: string, versionId: string): Promise<Proposal>;
   /** D-80, DEV-02: máy đang ghép của con. Chỉ Owner. */
   childDevices(childId: string): Promise<ChildDevices>;
   pinSet(pin: string): Promise<void>;

@@ -592,7 +592,7 @@ describe('CON-FAM: app.my_family_state - máy con biết hộ có đóng băng k
     assert.equal(o.child_tier, 'SUBSCRIBED');   // seed: bé Na có Child License MANUAL còn hạn
     assert.deepEqual([o.can_view_schedule, o.can_checkin, o.can_alert, o.can_mark_done, o.can_report, o.can_reminders, o.can_ai],
       [true, true, true, true, true, true, true]);
-    assert.deepEqual(Object.keys(o).sort(), ['can_ai', 'can_alert', 'can_checkin', 'can_mark_done', 'can_reminders', 'can_report', 'can_view_schedule', 'child_tier', 'frozen', 'ok', 'state'].sort());
+    assert.deepEqual(Object.keys(o).sort(), ['can_ai', 'can_alert', 'can_propose', 'can_checkin', 'can_mark_done', 'can_reminders', 'can_report', 'can_view_schedule', 'child_tier', 'frozen', 'ok', 'state'].sort());
   });
   it('CON-FAM-02: đóng băng -> frozen=true (máy con vẫn ghép); hộ CHO_XOA -> frozen=true', () => {
     const f = J(run(DEV_NA, st, { setup: FREEZE }));
