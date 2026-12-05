@@ -7,7 +7,7 @@ import { effectiveCodes, PURPOSE_CONBAO, PURPOSE_LICH, PURPOSE_SUCKHOE } from '.
 import { t } from '../content/cau-chu.ts';
 import { ApiError, FALLBACK_MESSAGES, apiErrorFromFailure, toApiError } from './errors.ts';
 import { deviceHash } from './device-hash.ts';
-import { toProgress, toProposal, toSchedule } from './schedule.ts';
+import { toOwnerTransfer, toProgress, toProposal, toSchedule } from './schedule.ts';
 import type {
   Api,
   AlertKind,
@@ -505,6 +505,26 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
     async taskCheck(childId, key, done) {
       const o = await rpcOk('task_check', { p_child: childId, p_block_key: key, p_done: done });
       return toProgress(asObj(o.progress));
+    },
+
+    async ownerTransferRequest(toMemberId) {
+      return toOwnerTransfer((await rpcOk('owner_transfer_request', { p_to_member: toMemberId })).transfer);
+    },
+
+    async ownerTransferCancel() {
+      await rpcOk('owner_transfer_cancel', undefined);
+    },
+
+    async ownerTransferPending() {
+      const o = await rpcOk('owner_transfer_pending', undefined);
+      if (!o.transfer || (o.direction !== 'IN' && o.direction !== 'OUT')) return null;
+      return { transfer: toOwnerTransfer(o.transfer), direction: o.direction };
+    },
+
+    async ownerTransferRespond(id, accept) {
+      const o = await rpcOk('owner_transfer_respond', { p_id: id, p_accept: accept });
+      const role = String(o.role ?? '');
+      return { transfer: toOwnerTransfer(o.transfer), role: (ROLES.includes(role) ? role : 'OBSERVER') as MemberRole };
     },
 
     async childRemove(childId, confirm) {

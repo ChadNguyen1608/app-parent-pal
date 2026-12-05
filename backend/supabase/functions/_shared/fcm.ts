@@ -11,6 +11,7 @@ export const PUSH_TEXT: Record<string, { title: string; body: string }> = {
   lich_moi: { title: 'ParentPal', body: 'Bố mẹ vừa gửi lịch mới.' },
   goi_doi: { title: 'ParentPal', body: 'Gói của con vừa thay đổi.' },
   de_xuat_moi: { title: 'ParentPal', body: 'Con vừa gửi một đề xuất. Mở app để xem.' },
+  owner_chuyen: { title: 'ParentPal', body: 'Có thay đổi về người quản lý gia đình. Mở app để xem.' },
   de_xuat_ket_qua: { title: 'ParentPal', body: 'Đề xuất đã có trả lời. Mở app để xem.' },
 };
 

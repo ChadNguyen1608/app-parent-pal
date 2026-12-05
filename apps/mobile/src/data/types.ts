@@ -226,6 +226,19 @@ export type ScheduleDay = { date: string; weekday: string; exception: boolean; d
 /** BE-01: lịch đã chốt trong khoảng ngày. hasSchedule=false: con chưa có lịch, days rỗng. today: ngày hôm nay theo giờ Việt Nam. */
 export type ChildSchedule = { childId: string; hasSchedule: boolean; versionId: string | null; rev: number | null; today: string; days: ScheduleDay[] };
 /** BE-02: tiến độ hôm nay, chỉ x/y (không phần trăm, không điểm; UI-Q6). */
+/** BE-06: yêu cầu chuyển Owner. state HET_HAN khi quá hạn chưa trả lời. */
+export type OwnerTransfer = {
+  id: string;
+  state: 'CHO' | 'DONG_Y' | 'TU_CHOI' | 'HUY' | 'HET_HAN';
+  fromMemberId: string;
+  fromCallName: string;
+  toMemberId: string;
+  toCallName: string;
+  createdAt: string;
+  expiresAt: string;
+  decidedAt: string | null;
+};
+
 /** BE-05: con đã gỡ khỏi gia đình, còn hồ sơ trên máy chủ. */
 export type RemovedChild = { childId: string; callName: string; grade: number | null; ageYears: number | null; hasDevice: boolean; removedAt: string; hasSchedule: boolean };
 
@@ -374,6 +387,14 @@ export interface Api {
   childrenRemoved(): Promise<{ items: RemovedChild[]; capacity: SpaceCapacity }>;
   /** BE-05: Owner thêm lại con đã gỡ, không nhập lại hồ sơ. Hết Seat: PLAN_REQUIRED. Con về Free cho tới khi được cấp license; máy ghép lại. */
   childRestore(childId: string): Promise<{ childId: string; replay: boolean }>;
+  /** BE-06: Owner gửi yêu cầu chuyển Owner cho một Guardian đang tham gia (memberId từ listAdults). Yêu cầu cũ đang chờ bị thay. */
+  ownerTransferRequest(toMemberId: string): Promise<OwnerTransfer>;
+  /** BE-06: Owner hủy yêu cầu đang chờ. */
+  ownerTransferCancel(): Promise<void>;
+  /** BE-06: yêu cầu đang chờ liên quan tới mình: OUT (mình là Owner đã gửi), IN (mình được mời nhận). */
+  ownerTransferPending(): Promise<{ transfer: OwnerTransfer; direction: 'IN' | 'OUT' } | null>;
+  /** BE-06: người nhận Đồng ý (đổi vai ngay: mình thành Owner, Owner cũ thành Guardian) hoặc Từ chối. Trả vai mới của mình. */
+  ownerTransferRespond(id: string, accept: boolean): Promise<{ transfer: OwnerTransfer; role: MemberRole }>;
   /** BE-03: máy con gửi đề xuất (cần canPropose). Ném RATE_LIMITED khi quá nhiều đề xuất chờ hoặc trong ngày. */
   proposalCreate(input: ProposalInput): Promise<Proposal>;
   /** BE-03: máy con rút đề xuất đang chờ. */

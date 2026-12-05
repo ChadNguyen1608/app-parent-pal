@@ -504,3 +504,21 @@ test('BE-04/05: Owner gỡ con (license về Pool), danh sách con đã gỡ, th
   assert.equal((await api.childRestore(childId)).replay, false);
   assert.ok((await api.getHome())?.children.some((c) => c.id === childId && c.callName === 'Bống'));
 });
+
+test('BE-06: Owner gửi yêu cầu chuyển Owner cho Guardian; chỉ Guardian đang tham gia; hủy; Guardian đồng ý thì mình thành Guardian', async () => {
+  const api = createMockApi(premium);
+  await api.auth.sendEmailOtp('a@b.vn');
+  await api.auth.verifyEmailOtp('a@b.vn', MOCK_OTP);
+  await api.familyCreate('chị Lan');
+  await rejects(api.ownerTransferRequest('mem-khong-co'), 'VALIDATION');
+  api.mockAddGuardian('anh Minh');
+  const g = (await api.listAdults()).find((a) => !a.isSelf)!;
+  const t = await api.ownerTransferRequest(g.memberId);
+  assert.deepEqual([t.state, t.toCallName], ['CHO', 'anh Minh']);
+  assert.equal((await api.ownerTransferPending())?.direction, 'OUT');
+  await api.ownerTransferCancel();
+  assert.equal(await api.ownerTransferPending(), null);
+  await api.ownerTransferRequest(g.memberId);
+  api.mockAcceptOwnerTransfer();
+  assert.equal((await api.getHome())?.role, 'SUPPORTER');
+});

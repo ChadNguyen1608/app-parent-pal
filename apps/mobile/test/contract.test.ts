@@ -167,6 +167,10 @@ async function driveApi(): Promise<Call[]> {
     guardian_join: { ok: true, household_id: 'h', member_id: 'm', role: 'SUPPORTER', call_name: 'x' },
     guardian_remove: { ok: true, replay: false, member_id: 'm' },
     push_register: { ok: true },
+    owner_transfer_request: { ok: true, replay: false, transfer: { id: 't', state: 'CHO', from_member_id: 'a', from_call_name: 'x', to_member_id: 'b', to_call_name: 'y', created_at: 'x', expires_at: 'x', decided_at: null } },
+    owner_transfer_cancel: { ok: true, cancelled: 1 },
+    owner_transfer_pending: { ok: true, transfer: { id: 't', state: 'CHO', from_member_id: 'a', from_call_name: 'x', to_member_id: 'b', to_call_name: 'y', created_at: 'x', expires_at: 'x', decided_at: null }, direction: 'OUT' },
+    owner_transfer_respond: { ok: true, replay: false, transfer: { id: 't', state: 'CHO', from_member_id: 'a', from_call_name: 'x', to_member_id: 'b', to_call_name: 'y', created_at: 'x', expires_at: 'x', decided_at: null }, role: 'PRIMARY' },
     child_remove: { ok: true, replay: false, child_id: 'c', bindings_revoked: 1, license_id: 'l' },
     children_removed: { ok: true, capacity: { child_max: 3, guardian_max: 2, child_used: 1, guardian_used: 0 }, items: [{ child_id: 'c', call_name: 'x', grade: 4, age_years: null, has_device: true, removed_at: 'x', has_schedule: true }] },
     child_restore: { ok: true, replay: false, child_id: 'c', call_name: 'x', grade: 4, age_years: null, mode: 'UNSET', mode_epoch: 0, has_device: true },
@@ -233,6 +237,10 @@ async function driveApi(): Promise<Call[]> {
   await api.proposalCreate({ kind: 'KHAC', scope: 'NGAY', dateFrom: '2026-12-08', dateTo: '2026-12-09', activityId: 'a', blockKey: 'k', note: 'x', idempotencyKey: 'i' });
   await api.proposalCancel('p');
   await api.childRemove('c', true);
+  await api.ownerTransferRequest('b');
+  await api.ownerTransferCancel();
+  await api.ownerTransferPending();
+  await api.ownerTransferRespond('t', true);
   await api.childrenRemoved();
   await api.childRestore('c');
   await api.proposalList();
@@ -354,6 +362,9 @@ test('trường kết quả mà client đọc có trong jsonb_build_object của
     child_today_progress: ['ok', 'child_id', 'has_schedule', 'date', 'done', 'total'],
     task_check: ['ok', 'progress'],
     proposal_create: ['ok', 'replay', 'proposal'],
+    owner_transfer_request: ['ok', 'transfer'],
+    owner_transfer_pending: ['ok', 'transfer', 'direction'],
+    owner_transfer_respond: ['ok', 'transfer', 'role'],
     child_remove: ['ok', 'replay', 'bindings_revoked', 'license_id'],
     children_removed: ['ok', 'capacity', 'items', 'child_id', 'call_name', 'grade', 'age_years', 'has_device', 'removed_at', 'has_schedule'],
     proposal_list: ['ok', 'items', 'pending'],

@@ -1,6 +1,6 @@
 // BE-01, BE-02 (D-88): đọc kết quả child_schedule / child_today_progress / task_check từ máy chủ.
 // Ai bấm Xong (mark_by) do máy chủ tính từ cách xác nhận của khối; client không so khớp chữ của bộ xếp lịch.
-import type { ChildSchedule, MemberRole, Proposal, ProposalKind, ProposalScope, ProposalState, ScheduleDay, ScheduleItem, TodayProgress } from './types.ts';
+import type { ChildSchedule, MemberRole, OwnerTransfer, Proposal, ProposalKind, ProposalScope, ProposalState, ScheduleDay, ScheduleItem, TodayProgress } from './types.ts';
 
 type Obj = Record<string, unknown>;
 const asObj = (v: unknown): Obj => (typeof v === 'object' && v !== null ? (v as Obj) : {});
@@ -90,5 +90,23 @@ export function toProposal(raw: unknown): Proposal {
     appliedVersionId: asStr(o.applied_version_id),
     appliedAt: asStr(o.applied_at),
     canDecide: o.can_decide === true,
+  };
+}
+
+const T_STATES: OwnerTransfer['state'][] = ['CHO', 'DONG_Y', 'TU_CHOI', 'HUY', 'HET_HAN'];
+
+export function toOwnerTransfer(raw: unknown): OwnerTransfer {
+  const o = asObj(raw);
+  const st = String(o.state ?? '');
+  return {
+    id: String(o.id ?? ''),
+    state: (T_STATES.includes(st as OwnerTransfer['state']) ? st : 'HUY') as OwnerTransfer['state'],
+    fromMemberId: String(o.from_member_id ?? ''),
+    fromCallName: String(o.from_call_name ?? ''),
+    toMemberId: String(o.to_member_id ?? ''),
+    toCallName: String(o.to_call_name ?? ''),
+    createdAt: String(o.created_at ?? ''),
+    expiresAt: String(o.expires_at ?? ''),
+    decidedAt: asStr(o.decided_at),
   };
 }
