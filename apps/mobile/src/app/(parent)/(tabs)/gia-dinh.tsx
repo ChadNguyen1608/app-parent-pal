@@ -1,6 +1,8 @@
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C, RADIUS } from '@/ui/theme';
 
 import { PLAN_RULES, childLicenseLine, planLines, tierLabel } from '@/data/plan';
 import type { Child } from '@/data/types';
@@ -85,6 +87,6 @@ export default function GiaDinh() {
 }
 
 const s = StyleSheet.create({
-  card: { borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 8 },
+  card: { borderWidth: 1, borderColor: C.border, borderRadius: RADIUS.card, backgroundColor: C.surface, padding: 14, gap: 8 },
   name: { fontSize: 20, fontWeight: '700' },
 });

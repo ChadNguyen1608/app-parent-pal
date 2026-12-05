@@ -1,6 +1,8 @@
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C, RADIUS } from '@/ui/theme';
 
 import type { Adult, GuardianInvite } from '@/data/types';
 import { useApp } from '@/state/app';
@@ -140,7 +142,7 @@ export default function NguoiLon() {
 }
 
 const s = StyleSheet.create({
-  card: { borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 8 },
+  card: { borderWidth: 1, borderColor: C.border, borderRadius: RADIUS.card, backgroundColor: C.surface, padding: 14, gap: 8 },
   name: { fontSize: 20, fontWeight: '700' },
   code: { fontSize: 40, fontWeight: '700', letterSpacing: 8, textAlign: 'center' },
 });

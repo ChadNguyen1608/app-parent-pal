@@ -1,6 +1,8 @@
 import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '@/ui/Text';
+import { C, RADIUS } from '@/ui/theme';
 
 import { PLAN_RULES, childLicenseLine, coolingDown, cooldownLine, planLines, poolLicenses, tierLabel } from '@/data/plan';
 import { useApp } from '@/state/app';
@@ -80,6 +82,6 @@ export default function License() {
 }
 
 const s = StyleSheet.create({
-  card: { borderWidth: 1, borderColor: '#C9CED6', borderRadius: 12, padding: 14, gap: 8 },
+  card: { borderWidth: 1, borderColor: C.border, borderRadius: RADIUS.card, backgroundColor: C.surface, padding: 14, gap: 8 },
   name: { fontSize: 20, fontWeight: '700' },
 });

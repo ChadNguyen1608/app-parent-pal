@@ -1,6 +1,7 @@
 import { Redirect, Stack } from 'expo-router';
 
 import { useApp } from '@/state/app';
+import { STACK_OPTIONS } from '@/ui/nav-style';
 import { Btn, Center, H1, P } from '@/ui/kit';
 import { APP_VARIANT } from '@/variant';
 import { t } from '@/content/cau-chu';
@@ -29,7 +30,7 @@ export default function ChildLayout() {
     );
   }
   return (
-    <Stack>
+    <Stack screenOptions={STACK_OPTIONS}>
       <Stack.Protected guard={childStage === 'unpaired'}>
         <Stack.Screen name="chao" options={{ title: 'Parent-Pal' }} />
         <Stack.Screen name="ma-ghep" options={{ title: t('ca02.tieu_de_man') }} />
