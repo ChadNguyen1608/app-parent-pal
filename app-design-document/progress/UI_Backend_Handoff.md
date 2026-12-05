@@ -22,6 +22,8 @@ Chưa có số D-xx. Phiên chính ghi vào `Owner_Decision_Log_20261115.md` n�
 
 ## 2. Việc cho phiên chính
 
+> **06/12/2026:** BE-01 đến BE-06 đã làm xong. Hàm, cách nối và thay đổi so với bảng dưới (UI-Q5, "Disconnected" ở BE-04): xem `progress/Backend_UI_Handoff_BE01-06.md`. BE-07 chưa làm.
+
 | Mã | Việc | Màn dùng | Yêu cầu chính | Căn cứ |
 |---|---|---|---|---|
 | BE-01 | Đọc lịch của một con theo ngày và theo tuần | Trang của con, tab Lịch; ô Kế hoạch | Vào: `childId`, khoảng ngày (giờ VN). Ra: danh sách khối (giờ bắt đầu, giờ kết thúc, tên hoạt động, nhóm hoạt động, ai làm). Owner và Guardian đọc được (D-86); máy con đọc lịch của chính mình. Đã có `schedule_inputs`, `schedule_commit_apply`, `plan_set` phía máy chủ nhưng app chưa có hàm đọc lịch đã chốt. | MVP module F04-G01-M01, F04-G04-M01 |
