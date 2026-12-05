@@ -139,7 +139,7 @@ export default function TrangChu() {
         a11y: t('pa001.nhan_doc.mo_con', { name: c.callName }),
         star,
         starA11y: star === 'none' ? undefined : t(star === 'subscribed' ? 'pa001.nhan_doc.sao_subscribed' : 'pa001.nhan_doc.sao_free', { name: c.callName }),
-        onPress: () => router.push({ pathname: '/(parent)/con/[childId]', params: { childId: c.id } }),
+        onPress: () => router.push({ pathname: '/(parent)/(tabs)/trang-chu/con/[childId]', params: { childId: c.id } }),
         remove: isOwner ? { label: t('pa001.nhan_doc.go', { name: c.callName }), run: () => setConfirm({ kind: 'child', child: c }) } : undefined,
       });
     } else if (i < childMax) {

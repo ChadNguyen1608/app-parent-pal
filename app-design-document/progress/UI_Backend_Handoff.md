@@ -56,3 +56,15 @@ Phiên UI dựng lối vào, bấm vào mở màn "chưa có". Chưa cần backe
 | Lịch của con | thay PA-11 Lịch tuần | |
 | Kế hoạch | PA-05 Lên kế hoạch | |
 | Báo cáo | PA-21 Tuần qua | |
+
+## 5. Dữ liệu giao diện đang chờ (bản giả lập)
+
+Trang của con (`apps/mobile/src/app/(parent)/(tabs)/trang-chu/con/[childId].tsx`) đọc qua `apps/mobile/src/data/mock-ui.ts`. Khi có hàm thật, phiên chính thay ba hàm dưới đây bằng lời gọi `Api` (giữ hình dạng dữ liệu hoặc báo phiên UI đổi màn), rồi xóa dữ liệu mẫu.
+
+| Hàm tạm | Thay bằng | Hình dạng giao diện cần |
+|---|---|---|
+| `previewDay(childId)` | BE-01 + BE-02 | `{ done, total, items: [{ id, time "HH:MM", title }] }` cho hôm nay (giờ VN) |
+| `previewProposals(childId, name)` | BE-03 (danh sách) | `[{ id, childId, title, detail, status: CHO_DUYET \| DA_DUYET \| TU_CHOI }]` |
+| `previewDecide(id, approve)` | BE-03 (Duyệt/Từ chối) | trả trạng thái mới; lỗi khi đề xuất đã xử lý hoặc không còn quyền |
+
+Bản thật (không bật giả lập) các hàm trên trả `null`: màn hiện "Chưa có lịch hôm nay", "Chưa có đề xuất nào", không có dữ liệu giả.

@@ -18,6 +18,7 @@ const SCAN_DIRS = ['app', 'ui', 'data', 'state', 'types', 'lab', 'content'];
 const EXCEPT_FILES: Record<string, string> = {
   'content/cau-chu.ts': 'chính là bảng câu chữ',
   'data/mock.ts': 'máy chủ giả lập: lời của máy chủ (hint) và đoạn Pal giả, không phải câu chữ của app',
+  'data/mock-ui.ts': 'dữ liệu mẫu chỉ chạy ở bản giả lập (lịch, đề xuất chờ hàm BE-01..BE-03), không phải câu chữ của app',
   'lab/tests.ts': 'phòng đo nhắc giờ nội bộ, chỉ ghi nhật ký đo; không phải câu chữ sản phẩm',
   'lab/notification-log.ts': 'nhật ký đo nội bộ (như lab/tests.ts)',
 };
