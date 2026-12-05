@@ -267,11 +267,11 @@ test('license_assign, license_release (D-77): gửi đúng tham số; RATE_LIMIT
 
 test('my_family_state (máy con, D-79): quyền theo Child License; thiếu trường thì coi là không có quyền đó', async () => {
   const mk = (data: unknown) => createSupabaseApi(fakeClient({ my_family_state: { data } }).client);
-  const sub = { ok: true, state: 'HOAT_DONG', frozen: false, child_tier: 'SUBSCRIBED', can_view_schedule: true, can_checkin: true, can_alert: true, can_mark_done: true, can_report: true, can_reminders: true, can_ai: true };
-  assert.deepEqual(await mk(sub).myFamilyState(), { frozen: false, childTier: 'SUBSCRIBED', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: true, canReport: true, canReminders: true, canAi: true });
-  const free = { ...sub, child_tier: 'FREE', can_mark_done: false, can_report: false, can_reminders: false, can_ai: false };
-  assert.deepEqual(await mk(free).myFamilyState(), { frozen: false, childTier: 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: false, canReport: false, canReminders: false, canAi: false });
-  assert.deepEqual(await mk({ ok: true, state: 'DONG_BANG', frozen: true }).myFamilyState(), { frozen: true, childTier: 'FREE', canViewSchedule: false, canCheckin: false, canAlert: false, canMarkDone: false, canReport: false, canReminders: false, canAi: false });
+  const sub = { ok: true, state: 'HOAT_DONG', frozen: false, child_tier: 'SUBSCRIBED', can_view_schedule: true, can_checkin: true, can_alert: true, can_mark_done: true, can_report: true, can_reminders: true, can_ai: true, can_propose: true };
+  assert.deepEqual(await mk(sub).myFamilyState(), { frozen: false, childTier: 'SUBSCRIBED', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: true, canReport: true, canReminders: true, canAi: true, canPropose: true });
+  const free = { ...sub, child_tier: 'FREE', can_mark_done: false, can_report: false, can_reminders: false, can_ai: false, can_propose: false };
+  assert.deepEqual(await mk(free).myFamilyState(), { frozen: false, childTier: 'FREE', canViewSchedule: true, canCheckin: true, canAlert: true, canMarkDone: false, canReport: false, canReminders: false, canAi: false, canPropose: false });
+  assert.deepEqual(await mk({ ok: true, state: 'DONG_BANG', frozen: true }).myFamilyState(), { frozen: true, childTier: 'FREE', canViewSchedule: false, canCheckin: false, canAlert: false, canMarkDone: false, canReport: false, canReminders: false, canAi: false, canPropose: false });
   await assert.rejects(mk({ frozen: false, child_tier: 'FREE' }).myFamilyState(), (e: unknown) => e instanceof ApiError);
 });
 
