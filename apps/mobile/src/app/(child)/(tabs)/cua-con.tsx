@@ -8,7 +8,7 @@ import { t } from '@/content/cau-chu';
 export default function CuaCon() {
   const router = useRouter();
   return (
-    <Screen big>
+    <Screen big top>
       <H1>{t('ca_cuacon.tieu_de.cua_con')}</H1>
       <Btn big kind="secondary" label={t('ca_cuacon.nut.nhung_gi_bo_me_thay')} onPress={() => router.push('/(child)/bo-me-thay')} />
       <Btn big kind="secondary" label={t('ca_cuacon.nut.cai_dat')} onPress={() => router.push('/(child)/cai-dat')} />

@@ -430,9 +430,10 @@ const BANG = {
   "cangoi.tieu_de_man": { vi: "Cần gói dịch vụ", man: "PA:can-goi", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
   // PA:tab
-  "pa_tab.tieu_de.lich_tuan": { vi: "Lịch tuần", man: "PA:tab", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
-  "pa_tab.tieu_de.len_ke_hoach": { vi: "Lên kế hoạch", man: "PA:tab", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
-  "pa_tab.tieu_de.tuan_qua": { vi: "Tuần qua", man: "PA:tab", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
+  "pa_tab.tieu_de.trang_chu": { vi: "Trang chủ", man: "PA:tab", trang_thai: "tam", ghi_chu: "HF-01 (05/12/2026), câu chữ hand-off; chờ duyệt." },
+  "pa_tab.tieu_de.thong_tin": { vi: "Thông tin", man: "PA:tab", trang_thai: "tam", ghi_chu: "HF-01 (05/12/2026), câu chữ hand-off; chờ duyệt." },
+  "pa_tab.tieu_de.ai_tro_ly": { vi: "AI Trợ lý", man: "PA:tab", trang_thai: "tam", ghi_chu: "HF-01 (05/12/2026), câu chữ hand-off; chờ duyệt." },
+  "pa_tab.tieu_de.ca_nhan": { vi: "Cá nhân", man: "PA:tab", trang_thai: "tam", ghi_chu: "HF-01 (05/12/2026), câu chữ hand-off; chờ duyệt." },
   "pa_tab.tieu_de.gia_dinh": { vi: "Gia đình", man: "PA:tab", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
   // PA-03
@@ -456,10 +457,6 @@ const BANG = {
   "pa03.nut.dat_hoac_doi_ma_pin": { vi: "Đặt hoặc đổi mã PIN", man: "PA-03", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "pa03.nut.phien_dang_nhap": { vi: "Phiên đăng nhập", man: "PA-03", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
-  // PA-11
-  "pa11.tieu_de.lich_tuan": { vi: "Lịch tuần", man: "PA-11", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
-  "pa11.ghi_chu.giu_cho_pa_11_chua": { vi: "Giữ chỗ (PA-11). Chưa có nội dung.", man: "PA-11", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
-
   // PA-21
   "pa21.tieu_de.tuan_qua": { vi: "Tuần qua", man: "PA-21", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
   "pa21.ghi_chu.giu_cho_pa_21_pa": { vi: "Giữ chỗ (PA-21, PA-25). Chưa có nội dung.", man: "PA-21", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
@@ -467,7 +464,6 @@ const BANG = {
   // PA-05
   "pa05.tieu_de.len_ke_hoach": { vi: "Lên kế hoạch", man: "PA-05", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
   "pa05.ghi_chu.giu_cho_pa_05_pa": { vi: "Giữ chỗ (PA-05, PA-07, PA-09...). Chưa có nội dung.", man: "PA-05", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
-  "pa05.nut.tro_chuyen_voi_pal": { vi: "Trò chuyện với Pal", man: "PA-05", trang_thai: "tam", ghi_chu: "Màn giữ chỗ." },
 
   // CA-01
   "ca01.tieu_de.chao_con": { vi: "Chào con", man: "CA-01", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
@@ -578,6 +574,7 @@ const BANG = {
   "ca_tab.tieu_de.cua_con": { vi: "Của con", man: "CA:tab", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
 
   // CHUNG
+  "chung.chua_co.tinh_nang_dang_lam": { vi: "Tính năng này đang được làm. Bạn quay lại sau nhé.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Màn chưa có (UI-Q2, hand-off backend mục 3); câu mới, chờ duyệt." },
   "goc.tieu_de.chua_cau_hinh": { vi: "Chưa cấu hình", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "goc.doan.thieu_expo_public_supabase_url": { vi: "Thiếu EXPO_PUBLIC_SUPABASE_URL và EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY. Xem apps/mobile/.env.example. Muốn xem giao diện khi chưa có máy chủ, đặt EXPO_PUBLIC_API_MOCK=1.", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },
   "goi_can.nut.dung_thu_ngay": { vi: "Dùng thử {trialDays} ngày", man: "CHUNG", trang_thai: "tam", ghi_chu: "Câu chữ tạm trong mã, chưa có bản duyệt." },

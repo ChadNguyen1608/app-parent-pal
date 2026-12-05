@@ -5,9 +5,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Text } from './Text';
 import { C, FONT, RADIUS, SPACE } from './theme';
 
-export function Placeholder({ title, note, children }: { title: string; note: string; children?: ReactNode }) {
+export function Placeholder({ title, note, children, top }: { title: string; note: string; children?: ReactNode; top?: boolean }) {
   return (
-    <SafeAreaView style={styles.root} edges={['bottom', 'left', 'right']}>
+    <SafeAreaView style={styles.root} edges={top ? ['top', 'left', 'right'] : ['bottom', 'left', 'right']}>
       <View style={styles.box}>
         <Text style={styles.title} accessibilityRole="header">{title}</Text>
         <View style={styles.card}>

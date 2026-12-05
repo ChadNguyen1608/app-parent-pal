@@ -28,7 +28,7 @@ export default function Screen() {
     }, [api, childId]),
   );
   return (
-    <Placeholder title={t('ca04.tieu_de.hom_nay')} note={t('ca04.ghi_chu.giu_cho_ca_04_chua')}>
+    <Placeholder title={t('ca04.tieu_de.hom_nay')} note={t('ca04.ghi_chu.giu_cho_ca_04_chua')} top>
       {canAlert ? <Btn big kind="secondary" label={t('ca04.nut.bao_bo_me_ngay')} onPress={() => router.push('/(child)/bao-bo-me')} /> : null}
     </Placeholder>
   );

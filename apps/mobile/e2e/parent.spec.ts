@@ -154,7 +154,7 @@ test('thỏa thuận (D-76): không đồng ý thì không đi tiếp, chỉ đ�
   await expect(page.getByRole('heading', { name: 'Thỏa thuận sử dụng' }).last()).toBeVisible();
 });
 
-test('tham gia FamilySpace (D-86): nhập tên và mã mời 6 số, vào với vai Guardian; không có tab Lên kế hoạch, không quản lý gói, PIN', async ({ page }) => {
+test('tham gia FamilySpace (D-86): nhập tên và mã mời 6 số, vào với vai Guardian; không có tab AI Trợ lý, không quản lý gói, PIN', async ({ page }) => {
   await dangNhap(page);
   await page.getByRole('button', { name: 'Tham gia FamilySpace đã có' }).click();
   await expect(page.getByRole('heading', { name: 'Tham gia FamilySpace đã có' })).toBeVisible();
@@ -167,7 +167,7 @@ test('tham gia FamilySpace (D-86): nhập tên và mã mời 6 số, vào với 
   await page.getByRole('button', { name: 'Tham gia', exact: true }).click();
   await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await expect(page.getByText(/Bạn là Guardian của gia đình này/).filter({ visible: true })).toBeVisible();
-  await expect(page.getByRole('tab', { name: /Lên kế hoạch$/ })).toHaveCount(0);
+  await expect(page.getByRole('tab', { name: /AI Trợ lý$/ })).toHaveCount(0);
   await expect(page.getByRole('button', { name: /PIN/ }).filter({ visible: true })).toHaveCount(0);
   await expect(page.getByRole('button', { name: /Thông báo của con/ }).filter({ visible: true }).first()).toBeVisible();
 });
@@ -228,8 +228,7 @@ test('Trò chuyện với Pal: lời giới thiệu, hỏi một câu, lượt g
   await dangNhap(page);
   await themCon(page);
   await page.getByRole('button', { name: 'Lưu' }).click();
-  await page.getByRole('tab', { name: /Lên kế hoạch$/ }).click();
-  await page.getByRole('button', { name: 'Trò chuyện với Pal' }).click();
+  await page.getByRole('tab', { name: /AI Trợ lý$/ }).click();
   await expect(page.getByRole('heading', { name: 'Trò chuyện với Pal' })).toBeVisible();
   await expect(page.getByText(/không phải tư vấn tâm lý và không thay thế việc khám bệnh/)).toBeVisible();
   await expect(page.getByText('Hôm nay bạn còn 20 lượt hỏi Pal.')).toBeVisible();
@@ -327,7 +326,7 @@ test('đồng ý mặc định (D-73): thêm con là vào app ngay; Cài đặt 
   await page.getByRole('button', { name: 'Lưu' }).click();
   // Không có màn đồng ý: thẳng vào khung chính.
   await vaoAppNgay(page);
-  await page.getByRole('tab', { name: /Gia đình$/ }).click();
+  await page.getByRole('tab', { name: /Cá nhân$/ }).click();
   await page.getByRole('button', { name: 'Cài đặt dữ liệu' }).click();
   await expect(page.getByRole('switch', { name: 'Lưu thông tin sức khỏe của con' })).toBeChecked();
   await expect(page.getByRole('switch', { name: 'Cho con báo bố mẹ ngay' })).toBeChecked();
@@ -392,11 +391,13 @@ test('sức khỏe của con (D-66, D-73): vào là thấy danh sách, thêm ghi
 
   // Tắt lưu sức khỏe ở Cài đặt dữ liệu thì vào lại màn này chỉ thấy đường tới Cài đặt (không có nút đồng ý).
   await page.goBack();
+  await page.getByRole('tab', { name: /Cá nhân$/ }).click();
   await page.getByRole('button', { name: 'Cài đặt dữ liệu' }).click();
   await page.getByRole('switch', { name: 'Lưu thông tin sức khỏe của con' }).click();
   await page.getByRole('button', { name: 'Tắt', exact: true }).click();
   await expect(page.getByRole('switch', { name: 'Lưu thông tin sức khỏe của con' })).not.toBeChecked();
   await page.goBack();
+  await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await page.getByRole('button', { name: 'Sức khỏe của Bin' }).click();
   await expect(page.getByRole('button', { name: 'Mở cài đặt dữ liệu' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Thêm ghi chú' })).toHaveCount(0);
@@ -425,11 +426,13 @@ test('tắt MD-CONBAO ở Cài đặt dữ liệu: tab Gia đình không còn l�
   await vaoAppNgay(page);
   await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await expect(page.getByRole('button', { name: /Thông báo của con/ })).toBeVisible();
+  await page.getByRole('tab', { name: /Cá nhân$/ }).click();
   await page.getByRole('button', { name: 'Cài đặt dữ liệu' }).click();
   await page.getByRole('switch', { name: 'Cho con báo bố mẹ ngay' }).click();
   await page.getByRole('button', { name: 'Tắt', exact: true }).click();
   await expect(page.getByRole('switch', { name: 'Cho con báo bố mẹ ngay' })).not.toBeChecked();
   await page.goBack();
+  await page.getByRole('tab', { name: /Gia đình$/ }).click();
   await expect(page.getByRole('button', { name: 'Sức khỏe của Bin' })).toBeVisible();
   await expect(page.getByRole('button', { name: /Thông báo của con/ })).toHaveCount(0);
 });
@@ -439,7 +442,7 @@ test('xóa dữ liệu một con (từ Cài đặt dữ liệu): gõ XÓA, hai l
   await themCon(page);
   await page.getByRole('button', { name: 'Lưu' }).click();
   await vaoAppNgay(page);
-  await page.getByRole('tab', { name: /Gia đình$/ }).click();
+  await page.getByRole('tab', { name: /Cá nhân$/ }).click();
   await page.getByRole('button', { name: 'Cài đặt dữ liệu' }).click();
   await page.getByRole('button', { name: 'Xóa dữ liệu của Bin' }).click();
   await expect(page.getByRole('heading', { name: 'Xóa tài khoản' }).last()).toBeVisible();
@@ -470,7 +473,7 @@ test('xóa dữ liệu cả gia đình (từ Cài đặt dữ liệu): chọn s�
   await themCon(page);
   await page.getByRole('button', { name: 'Lưu' }).click();
   await vaoAppNgay(page);
-  await page.getByRole('tab', { name: /Gia đình$/ }).click();
+  await page.getByRole('tab', { name: /Cá nhân$/ }).click();
   await page.getByRole('button', { name: 'Cài đặt dữ liệu' }).click();
   await page.getByRole('button', { name: 'Xóa dữ liệu của cả gia đình' }).click();
   await page.getByRole('textbox', { name: 'Gõ XÓA để xác nhận' }).fill('XÓA');
@@ -487,7 +490,7 @@ test('xuất dữ liệu: máy chủ báo chưa mở ở bản thử', async ({ 
   await themCon(page);
   await page.getByRole('button', { name: 'Lưu' }).click();
   await vaoAppNgay(page);
-  await page.getByRole('tab', { name: /Gia đình$/ }).click();
+  await page.getByRole('tab', { name: /Cá nhân$/ }).click();
   await page.getByRole('button', { name: 'Dữ liệu của gia đình' }).click();
   await page.getByRole('button', { name: 'Yêu cầu xuất dữ liệu' }).click();
   await page.getByRole('button', { name: 'Gửi yêu cầu xuất' }).click();
