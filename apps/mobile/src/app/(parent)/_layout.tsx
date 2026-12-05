@@ -53,6 +53,7 @@ export default function ParentLayout() {
         <Stack.Screen name="pal" options={{ title: t('pa22.tieu_de_man') }} />
         <Stack.Screen name="ke-hoach" options={{ title: t('pa05.tieu_de.len_ke_hoach') }} />
         <Stack.Screen name="bao-cao" options={{ title: t('pa21.tieu_de.tuan_qua') }} />
+        <Stack.Screen name="con/[childId]" options={{ title: '' }} />
         <Stack.Screen name="nguoi-lon" options={{ title: t('nguoilon.tieu_de_man') }} />
       </Stack.Protected>
     </Stack>
