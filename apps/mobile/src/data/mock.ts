@@ -52,6 +52,7 @@ import type {
   SessionInfo,
   SpaceInfo,
   MarkBy,
+  OwnerTransfer,
   Proposal,
   ScheduleDay,
   ScheduleItem,
@@ -160,6 +161,8 @@ export type MockApi = Api & {
   setTermsVersion(v: string): void;
   /** D-86: thêm một Guardian giả vào gia đình của Owner. */
   mockAddGuardian(callName: string): void;
+  /** BE-06: Guardian đồng ý yêu cầu chuyển Owner đang chờ (người dùng giả lập thành Guardian). */
+  mockAcceptOwnerTransfer(): void;
 };
 
 export function createMockApi(opts: MockOptions = {}): MockApi {
@@ -296,7 +299,8 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
   ];
   const checks = new Map<string, string>();
   const proposals: Proposal[] = [];
-  const removed = new Map<string, string>();   // BE-04: con đã gỡ -> giờ gỡ
+  const removed = new Map<string, string>();
+  let transfer: OwnerTransfer | null = null;   // BE-06: chỉ giả lập phía Owner gửi; mockAcceptOwnerTransfer mô phỏng Guardian đồng ý   // BE-04: con đã gỡ -> giờ gỡ
   /** Guardian duyệt khi gói không phải FREE (BE-03). */
   const canDecide = () => !session?.isAnonymous && (role === 'PRIMARY' || (role === 'SUPPORTER' && tierNow() !== 'FREE'));
   const findProposal = (pid: string): Proposal => {
@@ -701,6 +705,47 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       if (done && !checks.has(k)) checks.set(k, new Date(now()).toISOString());
       if (!done) checks.delete(k);
       return mockProgress(childId);
+    },
+
+    async ownerTransferRequest(toMemberId) {
+      noKid();
+      needLogin();
+      primaryOnly('Chỉ Owner chuyển quyền Owner.');
+      writable();
+      await pause();
+      const g = guardians.find((x) => x.memberId === toMemberId);
+      if (!g) fail('VALIDATION', 'BE-06', 'Chỉ chuyển được cho Guardian đang tham gia gia đình.');
+      if (transfer?.state === 'CHO' && transfer.toMemberId === toMemberId) return transfer;
+      transfer = { id: id('transfer'), state: 'CHO', fromMemberId: 'mem-me', fromCallName: household?.memberCallName ?? '', toMemberId, toCallName: g.callName,
+        createdAt: new Date(now()).toISOString(), expiresAt: new Date(now() + 72 * 3_600_000).toISOString(), decidedAt: null };
+      return transfer;
+    },
+
+    async ownerTransferCancel() {
+      noKid();
+      primaryOnly('Chỉ Owner hủy yêu cầu chuyển Owner.');
+      await pause();
+      if (transfer?.state === 'CHO') transfer = { ...transfer, state: 'HUY', decidedAt: new Date(now()).toISOString() };
+    },
+
+    async ownerTransferPending() {
+      noKid();
+      needLogin();
+      await pause();
+      return transfer?.state === 'CHO' && role === 'PRIMARY' ? { transfer, direction: 'OUT' as const } : null;
+    },
+
+    async ownerTransferRespond() {
+      noKid();
+      await pause();
+      fail('NOT_FOUND', 'BE-06', 'Không tìm thấy.');
+    },
+
+    /** Chỉ giả lập: Guardian đồng ý yêu cầu đang chờ -> người dùng giả lập thành Guardian. */
+    mockAcceptOwnerTransfer() {
+      if (transfer?.state !== 'CHO') return;
+      transfer = { ...transfer, state: 'DONG_Y', decidedAt: new Date(now()).toISOString() };
+      role = 'SUPPORTER';
     },
 
     async childRemove(childId, confirm) {

@@ -399,6 +399,9 @@
     },
     "child_proposals": {
       "spec": "BE-03 (D-88): đề xuất của con; đọc ghi qua app.proposal_*; không vai nào đọc trực tiếp; xóa khi purge con/hộ"
+    },
+    "owner_transfers": {
+      "spec": "BE-06 (D-88): yêu cầu chuyển Owner; đọc ghi qua app.owner_transfer_*; không vai nào đọc trực tiếp; xóa khi purge hộ"
     }
   },
   "app_functions": {
@@ -651,7 +654,20 @@
     ],
     "child_restore": [
       "authenticated"
-    ]
+    ],
+    "owner_transfer_request": [
+      "authenticated"
+    ],
+    "owner_transfer_cancel": [
+      "authenticated"
+    ],
+    "owner_transfer_pending": [
+      "authenticated"
+    ],
+    "owner_transfer_respond": [
+      "authenticated"
+    ],
+    "tg_owner_transfer_member": []
   },
   "app_internal_functions": {
     "_doc": "Hàm phụ trợ của chính sách RLS, nằm schema app_internal (không mở API, T1.8-b). Vai được EXECUTE (ngoài service_role). Chính sách chạy với quyền người gọi nên authenticated cần EXECUTE; anon không có gì. Hàm mới phải khai ở đây.",
