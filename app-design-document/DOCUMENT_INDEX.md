@@ -51,6 +51,10 @@ Nguồn nhập bước 1–2 là các bản Markdown xuất đã lưu trên máy
 - [13.1 Tech Spec nấc 1](13_Tech_Spec/Tech_Spec_13_1_MVP_Step1.md) — mô hình dữ liệu, RLS, API, test.
 - [15.1 Kế hoạch dev nấc 1](15_Dev_Planning/Dev_Plan_15_1_MVP_Step1.md) — đợt 0–6, cổng G-1..G-11, việc của chủ sản phẩm OW-01..10.
 
+## Build và deploy
+
+- [Handoff build và deploy](build-document/guide-handoff-build-deploy.md) — nháp AI 05/12/2026: build APK trên máy, kiểm trước PR, deploy Supabase, bẫy đã gặp.
+
 ## Hồ sơ hỗ trợ (progress)
 
 - [Chấm điểm 3.3 và tự kiểm toán](progress/phase-3-scoring/README.md) — REVIEW, MVP chưa chọn.
