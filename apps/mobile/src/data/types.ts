@@ -201,6 +201,30 @@ export type PairQr = { payload: string; expiresAt: string | null; ttlMinutes: nu
 export type GuardianInvite = { kind: 'QR' | 'CODE'; payload: string | null; code: string | null; expiresAt: string | null; ttlMinutes: number };
 /** Người lớn đang tham gia gia đình (Owner hoặc Guardian). */
 export type Adult = { memberId: string; callName: string; role: MemberRole; isSelf: boolean };
+
+/** BE-01: ai bấm Xong cho một khối. CHILD: máy con ("Con bấm Xong", "Ảnh"); PARENT: Owner ("Bố mẹ xác nhận"); null: không tính việc. */
+export type MarkBy = 'CHILD' | 'PARENT' | null;
+/** BE-01: một khối của lịch đã chốt trong một ngày. key = "HH:MM|tên khối", dùng cho taskCheck. */
+export type ScheduleItem = {
+  key: string;
+  start: string;
+  end: string;
+  title: string;
+  tasks: string[];
+  group: string | null;
+  kind: string | null;
+  confirm: string | null;
+  markBy: MarkBy;
+  /** Khối có tính vào "Đã xong x/y" không. */
+  counts: boolean;
+  done: boolean;
+  doneAt: string | null;
+};
+export type ScheduleDay = { date: string; weekday: string; exception: boolean; done: number; total: number; items: ScheduleItem[] };
+/** BE-01: lịch đã chốt trong khoảng ngày. hasSchedule=false: con chưa có lịch, days rỗng. today: ngày hôm nay theo giờ Việt Nam. */
+export type ChildSchedule = { childId: string; hasSchedule: boolean; versionId: string | null; rev: number | null; today: string; days: ScheduleDay[] };
+/** BE-02: tiến độ hôm nay, chỉ x/y (không phần trăm, không điểm; UI-Q6). */
+export type TodayProgress = { childId: string; hasSchedule: boolean; date: string; done: number; total: number };
 /** D-80, DEV-02: một máy đang ghép của con (để Owner chọn máy cần gỡ). */
 /** D-83 (mục 6): tên mẫu máy, không phải tên máy do người dùng đặt (hay chứa tên thật của trẻ). */
 export type ChildDevice = {
@@ -291,6 +315,14 @@ export interface Api {
   pushUnregister(token: string): Promise<void>;
   /** T3.5: nhờ máy chủ gửi các thông báo đẩy đang chờ của gia đình mình (Edge Function notify-dispatch). Không ném lỗi. */
   notifyKick(): Promise<void>;
+  /** BE-01: lịch đã chốt của con theo ngày (from = to = hôm nay khi bỏ trống) hoặc theo tuần; tối đa 42 ngày.
+   *  Owner, Guardian có quyền xem lịch, và máy con (lịch của chính mình). Hộ khác hoặc không có quyền: NOT_FOUND. */
+  childSchedule(childId: string, from?: string, to?: string): Promise<ChildSchedule>;
+  /** BE-02: "Đã xong x/y" của hôm nay. */
+  childTodayProgress(childId: string): Promise<TodayProgress>;
+  /** BE-02: bấm Xong (done=true) hoặc Hoàn tác (done=false) một khối của hôm nay. Máy con: khối markBy CHILD; Owner: khối markBy PARENT.
+   *  Sai người bấm: FORBIDDEN; khối không có hôm nay: NOT_FOUND; gia đình tạm dừng: FROZEN. Gọi lặp an toàn. Trả tiến độ mới. */
+  taskCheck(childId: string, key: string, done: boolean): Promise<TodayProgress>;
   /** D-80, DEV-02: máy đang ghép của con. Chỉ Owner. */
   childDevices(childId: string): Promise<ChildDevices>;
   pinSet(pin: string): Promise<void>;

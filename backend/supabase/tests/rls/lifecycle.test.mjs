@@ -200,6 +200,7 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
       assert.equal(run(QL, `select app.child_setting_set('${NA}', 'ai_chat_enabled', false)`, s).ok, true);   // tắt = thu hẹp
     },
     my_child_settings: (s) => FROZEN(run(DEV_NA, `select app.my_child_settings()`, s)),
+    task_check: (s) => FROZEN(run(DEV_NA, `select app.task_check('${NA}', '19:00|Làm bài tập', true)`, s)),   // BE-02: tạm dừng thì chưa bấm Xong
     pal_record_turn: (s) => FROZEN(run(QL, `select app.pal_record_turn(null, null, '40000000-0000-4000-8000-0000000000f1', 'u', 'a', '{}', false, null, null, null, :'sig')`,
       { setup: `${s.setup} select private.pal_record_sign(private.pal_record_message('-', '-', '40000000-0000-4000-8000-0000000000f1', 'u', 'a', '', false, null, null, null)) as sig \\gset` })),
   };
@@ -230,6 +231,8 @@ describe('LC-FROZEN: hộ đóng băng - mọi hàm ghi trả FROZEN trừ danh 
     push_register: ['token thông báo của chính máy, không phải dữ liệu của hộ (T3.5)', (s) => assert.equal(J(run(QL, `select app.push_register('fcm-token-gia-0001:APA91b_test')`, s)).ok, true)],
     push_unregister: ['chỉ thu hẹp: gỡ token của chính mình', (s) => assert.equal(J(run(QL, `select app.push_unregister('fcm-token-gia-0001:APA91b_test')`, s)).ok, true)],
     notify_scope: ['chỉ đọc', (s) => assert.equal(run(QL, `select app.notify_scope()`, s).ok, true)],
+    child_schedule: ['chỉ đọc lịch đã chốt (BE-01)', (s) => assert.equal(run(QL, `select app.child_schedule('${NA}')`, s).ok, true)],
+    child_today_progress: ['chỉ đọc (BE-02)', (s) => assert.equal(run(DEV_NA, `select app.child_today_progress('${NA}')`, s).ok, true)],
     member_invite: ['tính năng tắt', (s) => rejected(run(QL, `select app.member_invite('SUPPORTER')`, s), 'FEATURE_OFF', 'PT403')],
   };
 

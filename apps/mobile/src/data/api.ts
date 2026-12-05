@@ -7,6 +7,7 @@ import { effectiveCodes, PURPOSE_CONBAO, PURPOSE_LICH, PURPOSE_SUCKHOE } from '.
 import { t } from '../content/cau-chu.ts';
 import { ApiError, FALLBACK_MESSAGES, apiErrorFromFailure, toApiError } from './errors.ts';
 import { deviceHash } from './device-hash.ts';
+import { toProgress, toSchedule } from './schedule.ts';
 import type {
   Api,
   AlertKind,
@@ -489,6 +490,20 @@ export function createSupabaseApi(client: SupabaseClient, now: () => number = ()
       } catch {
         // gửi đẩy là việc phụ: lỗi thì lần sau gửi lại, không làm hỏng thao tác chính
       }
+    },
+
+    async childSchedule(childId, from, to) {
+      const o = await rpcOk('child_schedule', { p_child: childId, p_from: from ?? null, p_to: to ?? from ?? null });
+      return toSchedule(o);
+    },
+
+    async childTodayProgress(childId) {
+      return toProgress(await rpcOk('child_today_progress', { p_child: childId }));
+    },
+
+    async taskCheck(childId, key, done) {
+      const o = await rpcOk('task_check', { p_child: childId, p_block_key: key, p_done: done });
+      return toProgress(asObj(o.progress));
     },
 
     async childDevices(childId) {
