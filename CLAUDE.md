@@ -57,6 +57,7 @@ Mục lục và quy ước đặt tên: `documents/README.md`.
 | `agent-design-document/spec-quy-tac-tra-loi-cua-pal.md` | Bộ quy tắc Pal dùng khi trả lời (an toàn AT-, LH-02, gợi ý hoạt động, tra mạng, quyền riêng tư); agent `pal-agent` dựng prompt và lớp kiểm từ file này |
 | `documents/pal/spec-quy-thoi-gian-va-tab-cua-con.md` | Đặc tả quỹ thời gian, hoạt động cố định, giai đoạn tạm thời, tab của con |
 | `documents/pal/ref-tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
+| `app-design-document/build-document/guide-handoff-build-deploy.md` | Bàn giao build APK, kiểm trước PR, deploy Supabase. **Đọc trước khi build hay deploy** |
 | `prototype/` | Bản thử "Pal – Lập lịch cho con" (`index.html`) |
 | `documents/app/spec-phuong-an-a-app-android.md` | **Đặc tả dựng app Android phương án A** (công nghệ, ràng buộc, các bước, điều kiện đạt) |
 | `documents/app/ref-nhat-ky-test.md` | Nhật ký test trên máy thật |
