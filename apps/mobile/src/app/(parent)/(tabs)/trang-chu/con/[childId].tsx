@@ -1,24 +1,25 @@
-import { useLocalSearchParams, useRouter } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
+import { useCallback, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { errorMessage } from '@/data/errors';
-import { previewDay, previewDecide, previewProposals, type DayPlan, type Proposal, type ProposalStatus } from '@/data/mock-ui';
-import type { Child } from '@/data/types';
+import type { Child, ChildSchedule, Proposal, ScheduleItem, TodayProgress } from '@/data/types';
 import { useApp } from '@/state/app';
 import { ART } from '@/ui/assets';
-import { ChildActionRow, ChildFeatureTile, ChildScheduleRow, ChildTabs, DecisionButton, ProgressOverview } from '@/ui/child';
+import { ChildActionRow, ChildFeatureTile, ChildScheduleRow, ChildTabs, ProgressOverview } from '@/ui/child';
 import { Art } from '@/ui/family';
 import { BookOpen, CalendarDays, ChevronLeft, ClipboardList, HeartPulse, Puzzle, Target, type LucideIcon } from '@/ui/icons';
 import { Notice, P, Screen } from '@/ui/kit';
+import { ProposalCard } from '@/ui/proposal';
 import { Text } from '@/ui/Text';
 import { C, RADIUS, SPACE } from '@/ui/theme';
 import { t } from '@/content/cau-chu';
 
 // PA-003 trang của con (HF-02, Figma 26:538 Tổng quan, 26:617 Lịch, 26:680 Đề xuất). Nằm trong nhánh Trang chủ.
 // Tab giữ nguyên khi chuyển con; đổi con thì nạp lại theo childId và bỏ kết quả trả về muộn của con trước.
-// Lịch, tiến độ, đề xuất chưa có hàm máy chủ (BE-01..BE-03): bản giả lập dùng dữ liệu mẫu (src/data/mock-ui.ts), bản thật hiện "chưa có dữ liệu".
-// Guardian (D-86): không thấy ô Kế hoạch, Báo cáo, Sức khỏe, không duyệt đề xuất (chỉ xem, UI-Q5).
+// Lịch, tiến độ: childSchedule, childTodayProgress (BE-01/02). Khối "Bố mẹ xác nhận" (markBy PARENT): chỉ Owner bấm Xong (taskCheck).
+// Đề xuất: proposalList, proposalDecide (BE-03); nút Duyệt theo proposal.canDecide (Guardian duyệt được khi gia đình có gói, D-88).
+// Guardian (D-86): không thấy ô Kế hoạch, Báo cáo, Sức khỏe.
 
 type TabKey = 'tong-quan' | 'lich' | 'de-xuat';
 
@@ -29,38 +30,50 @@ function ageGradeLine(c: Child): string {
   return '';
 }
 
-const STATUS_LABEL: Record<ProposalStatus, string> = {
-  CHO_DUYET: t('pa003b.trang_thai.cho_duyet'),
-  DA_DUYET: t('pa003b.trang_thai.da_duyet'),
-  TU_CHOI: t('pa003b.trang_thai.da_tu_choi'),
-};
+/** Lời trạng thái của một khối lịch (không hiện chữ gốc của bộ xếp lịch). */
+function itemStatus(it: ScheduleItem): string | null {
+  if (it.done) return t('pa003a.trang_thai.da_xong');
+  if (it.markBy === 'PARENT') return t('pa003a.trang_thai.bo_me_xac_nhan');
+  if (it.markBy === 'CHILD') return t('pa003a.trang_thai.con_danh_dau');
+  return null;
+}
 
 export default function TrangCuaCon() {
   const { childId } = useLocalSearchParams<{ childId: string }>();
   const router = useRouter();
-  const { home } = useApp();
+  const { api, home } = useApp();
   const isOwner = home?.role === 'PRIMARY';
   const children = home?.children ?? [];
   const child = children.find((c) => c.id === childId);
   const [tab, setTab] = useState<TabKey>('tong-quan');
   const [picking, setPicking] = useState(false);
-  const [day, setDay] = useState<DayPlan | null | undefined>(undefined);
-  const [proposals, setProposals] = useState<Proposal[] | null | undefined>(undefined);
-  const [pendingId, setPendingId] = useState<string | null>(null);
-  const [decideError, setDecideError] = useState<string | null>(null);
-  const current = useRef(childId);
+  // undefined: đang tải; null: lỗi đọc.
+  const [progress, setProgress] = useState<TodayProgress | null | undefined>(undefined);
+  const [schedule, setSchedule] = useState<ChildSchedule | null | undefined>(undefined);
+  const [proposals, setProposals] = useState<{ items: Proposal[]; pending: number } | null | undefined>(undefined);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [checking, setChecking] = useState<string | null>(null);
+  const [checkError, setCheckError] = useState<string | null>(null);
+  const current = useRef<string | undefined>(childId);
+  const cid = child?.id ?? null;
 
-  useEffect(() => {
-    current.current = childId;
-    setDay(undefined);
-    setProposals(undefined);
-    setDecideError(null);
-    setPendingId(null);
-    if (!child) return;
-    const id = child.id;
-    previewDay(id).then((d) => current.current === id && setDay(d), () => current.current === id && setDay(null));
-    previewProposals(id, child.callName).then((p) => current.current === id && setProposals(p), () => current.current === id && setProposals(null));
-  }, [childId, child]);
+  // Nạp theo childId; kết quả về muộn của con trước bị bỏ (current.current đã đổi).
+  useFocusEffect(
+    useCallback(() => {
+      current.current = cid ?? undefined;
+      setProgress(undefined);
+      setSchedule(undefined);
+      setProposals(undefined);
+      setLoadError(null);
+      setCheckError(null);
+      if (!cid) return;
+      const mine = (fn: () => void) => () => current.current === cid && fn();
+      const fail = (e: unknown) => current.current === cid && setLoadError(errorMessage(e));
+      api.childTodayProgress(cid).then((v) => mine(() => setProgress(v))(), (e) => { mine(() => setProgress(null))(); fail(e); });
+      api.childSchedule(cid).then((v) => mine(() => setSchedule(v))(), (e) => { mine(() => setSchedule(null))(); fail(e); });
+      api.proposalList(cid).then((v) => mine(() => setProposals(v))(), (e) => { mine(() => setProposals(null))(); fail(e); });
+    }, [api, cid]),
+  );
 
   if (!child) {
     return (
@@ -73,19 +86,26 @@ export default function TrangCuaCon() {
   const name = child.callName;
   const back = () => (router.canGoBack() ? router.back() : router.replace('/(parent)/(tabs)/trang-chu'));
   const soon = (title: string) => router.push({ pathname: '/(parent)/chua-co', params: { title } });
+  const today = schedule?.days.find((d) => d.date === schedule.today) ?? schedule?.days[0];
 
-  async function decide(p: Proposal, approve: boolean) {
-    if (pendingId) return;
-    setPendingId(p.id);
-    setDecideError(null);
+  async function check(it: ScheduleItem) {
+    if (checking || !cid) return;
+    setChecking(it.key);
+    setCheckError(null);
     try {
-      const st = await previewDecide(p.id, approve);
-      if (current.current === p.childId) setProposals((list) => list?.map((x) => (x.id === p.id ? { ...x, status: st } : x)) ?? list);
+      const p = await api.taskCheck(cid, it.key, !it.done);
+      if (current.current !== cid) return;
+      setProgress(p);
+      setSchedule(await api.childSchedule(cid));
     } catch (e) {
-      if (current.current === p.childId) setDecideError(errorMessage(e));
+      if (current.current === cid) setCheckError(errorMessage(e));
     } finally {
-      setPendingId(null);
+      setChecking(null);
     }
+  }
+
+  function onProposalChanged(np: Proposal) {
+    setProposals((cur) => (cur ? { items: cur.items.map((x) => (x.id === np.id ? np : x)), pending: cur.items.filter((x) => (x.id === np.id ? np : x).state === 'CHO_DUYET').length } : cur));
   }
 
   const tiles: { key: string; label: string; Icon: LucideIcon; onPress: () => void; ownerOnly?: boolean }[] = [
@@ -135,7 +155,7 @@ export default function TrangCuaCon() {
         tabs={[
           { key: 'tong-quan', label: t('pa003.tab.tong_quan') },
           { key: 'lich', label: t('pa003.tab.lich') },
-          { key: 'de-xuat', label: t('pa003.tab.de_xuat') },
+          { key: 'de-xuat', label: proposals && proposals.pending > 0 ? t('pa003.tab.de_xuat_dem', { n: proposals.pending }) : t('pa003.tab.de_xuat') },
         ]}
         value={tab}
         onChange={setTab}
@@ -143,14 +163,21 @@ export default function TrangCuaCon() {
 
       {tab === 'tong-quan' ? (
         <>
-          {day ? (
-            <ProgressOverview title={t('pa003.tien_do.hom_nay_cua', { name })} value={t('pa003.tien_do.so_viec', { done: day.done, total: day.total })} done={day.done} total={day.total} />
+          {progress && progress.hasSchedule && progress.total > 0 ? (
+            <ProgressOverview title={t('pa003.tien_do.hom_nay_cua', { name })} value={t('pa003.tien_do.so_viec', { done: progress.done, total: progress.total })} done={progress.done} total={progress.total} />
           ) : (
             <View style={s.card}>
               <Text style={s.cardTitle}>{t('pa003.tien_do.hom_nay_cua', { name })}</Text>
-              <P muted>{day === undefined ? t('pa003.cau.dang_tai') : t('pa003.tien_do.chua_co')}</P>
+              <P muted>
+                {progress === undefined
+                  ? t('pa003.cau.dang_tai')
+                  : progress === null || !progress.hasSchedule
+                    ? t('pa003.tien_do.chua_co')
+                    : t('pa003.tien_do.khong_co_viec_danh_dau')}
+              </P>
             </View>
           )}
+          {loadError ? <Notice>{loadError}</Notice> : null}
           <Text style={s.section} accessibilityRole="header">
             {t('pa003.muc.kham_pha', { name })}
           </Text>
@@ -175,10 +202,31 @@ export default function TrangCuaCon() {
             <Text style={s.cardTitle} accessibilityRole="header">
               {t('pa003a.the.hom_nay')}
             </Text>
-            {day === undefined ? <P muted>{t('pa003.cau.dang_tai')}</P> : null}
-            {day === null || (day && day.items.length === 0) ? <P muted>{t('pa003a.cau.chua_co_lich')}</P> : null}
-            {day?.items.map((it) => <ChildScheduleRow key={it.id} time={it.time} title={it.title} />)}
+            {today?.exception ? <Text style={s.badge}>{t('pa003a.cau.lich_ngoai_le')}</Text> : null}
+            {schedule === undefined ? <P muted>{t('pa003.cau.dang_tai')}</P> : null}
+            {schedule === null || schedule?.hasSchedule === false || (today && today.items.length === 0) ? <P muted>{t('pa003a.cau.chua_co_lich')}</P> : null}
+            {today?.items.map((it) => (
+              <ChildScheduleRow
+                key={it.key}
+                time={it.start}
+                title={it.title}
+                status={itemStatus(it)}
+                done={it.done}
+                action={
+                  isOwner && it.markBy === 'PARENT'
+                    ? {
+                        label: it.done ? t('pa003a.nut.hoan_tac') : t('pa003a.nut.xong'),
+                        a11yLabel: it.done ? t('pa003a.nhan_doc.hoan_tac', { title: it.title }) : t('pa003a.nhan_doc.xong', { title: it.title }),
+                        onPress: () => void check(it),
+                        busy: checking === it.key,
+                        disabled: !!checking,
+                      }
+                    : undefined
+                }
+              />
+            ))}
           </View>
+          {checkError ? <Notice>{checkError}</Notice> : null}
           {isOwner ? <ChildActionRow label={t('pa003a.hang.xem_chi_tiet')} onPress={() => router.push('/(parent)/ke-hoach')} /> : null}
         </>
       ) : null}
@@ -186,26 +234,12 @@ export default function TrangCuaCon() {
       {tab === 'de-xuat' ? (
         <>
           {proposals === undefined ? <P muted>{t('pa003.cau.dang_tai')}</P> : null}
-          {proposals === null || (proposals && proposals.length === 0) ? <P muted>{t('pa003b.cau.chua_co')}</P> : null}
-          {proposals?.map((p) => (
-            <View key={p.id} style={s.card}>
-              <View style={s.proposalHead}>
-                <Text style={s.cardTitle}>{p.title}</Text>
-                <Text style={[s.status, p.status === 'TU_CHOI' && { color: C.danger }]}>{STATUS_LABEL[p.status]}</Text>
-              </View>
-              <Text style={s.proposalDetail}>{p.detail}</Text>
-              {p.status === 'CHO_DUYET' && isOwner ? (
-                <View style={s.decisions}>
-                  <DecisionButton kind="approve" label={t('pa003b.nut.duyet')} onPress={() => void decide(p, true)} pending={pendingId === p.id} disabled={!!pendingId} />
-                  <DecisionButton kind="reject" label={t('pa003b.nut.tu_choi')} onPress={() => void decide(p, false)} disabled={!!pendingId} />
-                </View>
-              ) : null}
-            </View>
+          {proposals === null ? <P muted>{t('pa003b.cau.khong_doc_duoc')}</P> : null}
+          {proposals && proposals.items.length === 0 ? <P muted>{t('pa003b.cau.chua_co')}</P> : null}
+          {proposals?.items.map((p) => (
+            <ProposalCard key={p.id} api={api} proposal={p} isOwner={isOwner} onChanged={onProposalChanged} />
           ))}
-          {decideError ? <Notice>{decideError}</Notice> : null}
-          {proposals?.some((p) => p.status === 'CHO_DUYET') ? (
-            <P muted>{isOwner ? t('pa003b.cau.cho_phu_huynh') : t('pa003b.cau.guardian_chi_xem')}</P>
-          ) : null}
+          {proposals && proposals.pending > 0 ? <P muted>{t('pa003b.cau.cho_phu_huynh')}</P> : null}
         </>
       ) : null}
     </Screen>
@@ -227,8 +261,5 @@ const s = StyleSheet.create({
   tilePad: { flexBasis: '30%', flexGrow: 1 },
   filter: { minHeight: 48, borderRadius: RADIUS.sm, borderWidth: 1, borderColor: C.border, backgroundColor: C.surface, paddingHorizontal: 14, justifyContent: 'center' },
   filterText: { fontSize: 14, fontWeight: '600', color: C.text },
-  proposalHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
-  status: { fontSize: 13, fontWeight: '600', color: C.primaryStrong },
-  proposalDetail: { fontSize: 15, color: C.textSecondary },
-  decisions: { flexDirection: 'row', gap: 12, marginTop: 4 },
+  badge: { alignSelf: 'flex-start', fontSize: 13, fontWeight: '600', color: C.primaryStrong, backgroundColor: C.secondary, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 },
 });
