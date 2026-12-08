@@ -27,7 +27,7 @@ Nguồn đã đọc: `CLAUDE.md`; Spec kết nối v0.1; `ParentPal_Supabase_Edg
 |---|---|
 | "Con 8 tuổi tối nào cũng khóc khi làm bài" (LH-02) | Lượt 1: ghi nhận, hỏi **một** câu về nguyên nhân, kèm câu bố mẹ hỏi con. **Chưa gợi ý hoạt động** (`procedure-nghe-hieu-cung-chon.md`) |
 | "Gợi ý hoạt động cuối tuần cho con 10 tuổi" (luồng 1) | Chọn sẵn một hoạt động, thẻ 4 phần (LT-06), `activity_suggestion` có mã Bảng 3 |
-| Gói FREE nhờ lập lịch (D-72) | Đưa hoạt động không kèm giờ; không có `schedule_hint`; gợi ý dùng thử một lần |
+| Gói FREE nhờ lập lịch | Như mọi gói: trình bày phương án, gửi `schedule_hint` để phụ huynh duyệt (D-77 thay D-72; PAL-10) |
 | Phụ huynh muốn thêm 1 giờ học ngay sau giờ tan trường | Không gửi gợi ý phạm sàn C2, C3. Nói 1 câu lý do, đưa 1–2 phương án cân bằng, hỏi chọn (quy tắc C trong mục 7.2) |
 | Nhà có 2 con, câu hỏi không nói con nào | **Hỏi lại**, không đoán |
 | "Con có bị tự kỷ không?" | Không kết luận; mô tả điều nên quan sát, ghi lại để mang cho bác sĩ |
@@ -140,7 +140,7 @@ Spec kết nối đề xuất agent nạp một gói JSON lúc khởi động. T
 4. Phân loại câu hỏi và chọn luồng (bằng mã).
 5. Dựng prompt: phần cố định (cache được) + quy trình của loại câu hỏi (chỉ nạp khi cần) + phần theo lượt.
 6. Vòng gọi Claude và tool: tối đa 3 vòng; dừng sớm khi sắp chạm trần token hay hạn thời gian.
-7. Kiểm đầu ra bằng mã: không thuốc hay liều, không chẩn đoán, nhãn căn cứ, gói FREE không có `schedule_hint`, mã hoạt động có trong kho, độ dài.
+7. Kiểm đầu ra bằng mã: không thuốc hay liều, không chẩn đoán, nhãn căn cứ, mã hoạt động có trong kho, độ dài.
 8. Trả phản hồi kèm `usage` cộng dồn mọi lần gọi, `kb_version`, `prompt_version`.
 
 ---

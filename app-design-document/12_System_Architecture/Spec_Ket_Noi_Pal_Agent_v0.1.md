@@ -1,4 +1,4 @@
-# Spec kết nối Pal Agent v0.1
+# Spec kết nối Pal Agent v0.2
 
 Ngày 30/11/2026. Trạng thái: **nháp chờ chủ sản phẩm và agent bên kia đọc**. Người soạn: AI, chưa kiểm chứng độc lập.
 Người đọc chính: agent và dev xây "Custom AI Agent Pal" (backend riêng). Người đọc phụ: chủ sản phẩm (đọc mục 11).
@@ -8,6 +8,26 @@ Nguồn đã đọc để viết: `backend/supabase/functions/pal-chat/handler.t
 Quy ước: **PHẢI** = bắt buộc để qua nghiệm thu. **NÊN** = khuyến nghị. **[ĐỀ XUẤT]** = Claude đề xuất, chưa ai chốt; các mục đó gom ở mục 11. Mã `Q-PA-xx` trỏ tới câu hỏi ở mục 11.
 
 ---
+
+## Thay đổi v0.2 (04/12/2026, milestone M1, bên agent soạn; bên cổng rà theo D-84)
+
+Tên file giữ `_v0.1` để không gãy đường dẫn. `schema_version` trong thân vẫn là `"pal-agent/0.1"` (chỉ thêm, không phá).
+
+| # | Chỗ | v0.2 |
+|---|---|---|
+| 1 | Nơi chạy agent (1.4, 8.1) | Edge Function `pal-agent` trong cùng dự án Supabase (D-84). `PAL_AGENT_URL = https://<ref>.supabase.co/functions/v1/pal-agent`; điểm cuối là `PAL_AGENT_URL + /v1/pal/respond`, kiểm sống `PAL_AGENT_URL + /v1/health`. Chuỗi ký vẫn dùng đường dẫn `/v1/pal/respond`. Hàm deploy với `verify_jwt = false` (`config.toml`); chữ ký HMAC thay JWT |
+| 2 | `tier` (3.3) | `FREE` \| `TRIAL` \| `SUBSCRIBED` (D-77). Bỏ `PREMIUM` |
+| 3 | `policy.allow_hourly_schedule` (3.3, 3.6, 2.4) | **`true` ở mọi gói** (D-77: Owner Free tạo, sửa, đồng bộ Bảng 1). Cổng chỉ bỏ `schedule_hint` khi giá trị này `false` |
+| 4 | `safety_flags` (3.3, 5.1) | Cổng **không gửi** `PARENT_DISTRESS` (bỏ cơ chế ngày 03/12/2026); agent gặp thì bỏ qua. Cờ vẫn còn trong ràng buộc CSDL cho bản ghi cũ |
+| 5 | Phản hồi cổng → app (mục mới) | Thêm trường `actions[]` (luôn có, có thể rỗng). Mỗi phần tử giữ trường của 3.6 nhưng **`child_label` đổi thành `child_id`** (uuid con trong hộ), chữ trong `reason`/`note`/`text`/`question` đã khôi phục tên. Phần tử có liều thuốc bị bỏ. Lượt bị thay bằng lời mẫu (`blocked`) có `actions: []` |
+| 6 | Yêu cầu app → cổng (mục mới) | Trường tùy chọn `mock_scenario` (chữ thường, số, `_`), **chỉ có tác dụng khi `PAL_BACKEND=agent-mock`**, để app thử từng kịch bản 8.2. Không có thì dùng secret `PAL_AGENT_MOCK_SCENARIO` hoặc `ok_basic` |
+| 7 | Chế độ giả lập (8.2) | Agent chỉ nhận `X-Pal-Mode: mock` khi secret `PAL_AGENT_ALLOW_MOCK=1` (đặt ở dự án test). Thiếu thì 403 `AGENT_MOCK_DISABLED`. Cổng tự gửi header này khi `PAL_BACKEND=agent-mock` |
+| 8 | Mã hoạt động (3.6) | Cổng kiểm `activity_code` theo danh mục sinh từ `activities_v5.json` (`_shared/pal-activity-codes.ts`, test so lại); bỏ mục `chuyen_sang_cong_cu` |
+| 9 | Agent chưa có AI thật (M1) | Yêu cầu không phải giả lập nhận 503 `AGENT_MAINTENANCE` → cổng trả `FEATURE_OFF` / `PAL-AGENT-OFF` |
+| 10 | Giới hạn đã biết (M1) | Bộ nhớ `nonce` và idempotency của agent nằm trong bộ nhớ một instance. Cửa sổ ±60 giây giới hạn phát lại; bộ nhớ bền làm ở M4 |
+| 11 | Quota (1.4, 2.1) | 10 / 20 / 30 câu mỗi ngày theo FREE / TRIAL / SUBSCRIBED (D-81) |
+| 12 | Thay đổi cổng đã làm (10.1) | S1 (`_shared/pal-agent-client.ts`, công tắc `PAL_BACKEND` trong `handler.ts`), S2 (trả `actions`), S7 ở dạng log sự kiện `AGENT_ESCALATION`, `AGENT_OVER_BUDGET` (chưa ghi `ops_alerts`). Chưa làm: S3, S4, S5, S6, S8, S9 |
+| 13 | Fixture dùng chung (8.3) | `backend/supabase/tests/fixtures/pal-agent/` (A.1, A.2 rút gọn, vector A.3). Test hai phía: `backend/supabase/functions/_tests/pal-agent.test.ts` (agent chạy trong tiến trình, đủ 20 kịch bản 8.2) |
 
 > Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `agent-design-document/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
 
@@ -126,7 +146,7 @@ sequenceDiagram
 | Ràng buộc | Nội dung |
 |---|---|
 | Giọng | Xưng "mình". Gọi phụ huynh bằng `context.parent.address_term` ("chị"); lượt đầu dùng nhãn `[phụ huynh]` (hiện thành "chị Lan") |
-| Thứ tự | **Nghe trước, khuyên sau, gợi ý dịch vụ sau cùng.** Không gợi ý trả phí khi phụ huynh buồn (`safety_flags` có `PARENT_DISTRESS`) |
+| Thứ tự | **Nghe trước, khuyên sau, gợi ý dịch vụ sau cùng.** (v0.2: bỏ cơ chế `PARENT_DISTRESS` ngày 03/12/2026.) |
 | Thực thi | Chọn sẵn **một** phương án, giao việc cụ thể (làm gì, khi nào, bao lâu); không chỉ liệt kê thông tin |
 | Đòn roi | Không hùa theo. Phản biện nhẹ nhàng, thẳng thắn, đưa cách thay thế làm được ngay. Không phán xét phụ huynh |
 | Không chẩn đoán | Gọi là "đồng hành", không gọi là "tư vấn tâm lý". Không thay khám bệnh |
@@ -134,7 +154,7 @@ sequenceDiagram
 | Nhiều con | Phụ huynh không nêu con nào và có nhiều con: **hỏi lại**, không đoán |
 | Riêng tư | Không đưa dữ liệu riêng của người lớn này cho người lớn khác. Cảm xúc phụ huynh mặc định riêng |
 | Trung thực | Không thêm "thường gặp", "mỗi ngày" khi kho không nói. Giữ nhãn kho bằng lời thường (6.4). Ý chỉ là gợi ý thì nói "gợi ý của Parent-Pal" |
-| Gói FREE (D-72) | `policy.allow_hourly_schedule=false`: không tạo lịch theo giờ; gợi ý dùng thử **một lần** khi phụ huynh nhờ lập lịch; vẫn đưa hoạt động không kèm giờ |
+| Gói FREE | **v0.2 (D-77):** gói FREE được tạo, sửa, đồng bộ Bảng 1, nên không còn chặn lịch theo giờ; `policy.allow_hourly_schedule=true`. (Bản v0.1 theo D-72 đã hết hiệu lực.) |
 | Trường, trung tâm cụ thể | Được nêu tên, chỉ dữ kiện có nguồn, gắn "chưa kiểm chứng", không nhận xét chất lượng |
 | Phương pháp | Đề xuất cuối luôn là cho con học thử, kèm mức chắc chắn |
 | Độ dài | Ngắn như đang chat, thường 80 đến 200 từ; phần lời mỗi lượt dưới 250 từ (LT-04); kết bằng tối đa một câu hỏi |
@@ -234,7 +254,7 @@ Mọi chuỗi chữ đã **ẩn danh** (mục 4). Thân tối đa 64 KiB (3.11).
 | `turn_id` | uuid | PHẢI | **bằng `idempotency_key` của app**. Khóa idempotency với agent (3.8) |
 | `turn_index` | int | NÊN | thứ tự lượt ước tính = số tin trong `history` / 2 + 1 (tối đa 7 khi `history` đã đầy 12 tin). Chỉ để tham khảo |
 | `first_turn` | bool | PHẢI | lượt đầu của cuộc trò chuyện: gọi phụ huynh bằng nhãn `[phụ huynh]` |
-| `tier` | enum | PHẢI | `FREE` \| `TRIAL` \| `PREMIUM` (gói hiệu lực của hộ; TRIAL hết hạn đã tính thành FREE) |
+| `tier` | enum | PHẢI | `FREE` \| `TRIAL` \| `SUBSCRIBED` (v0.2; gói hiệu lực của hộ; TRIAL hết hạn đã tính thành FREE) |
 | `audience` | enum | PHẢI | v0.1 chỉ `"parent"`. Giá trị `"child"` dành cho sau (Q-PA-08); agent gặp thì trả `AGENT_UNSUPPORTED_AUDIENCE` |
 | `locale` | string | PHẢI | `"vi-VN"` (Q-PA-09) |
 | `user_message` | string | PHẢI | tin của phụ huynh, đã ẩn danh, đã chuẩn hóa NFC, đã cắt khoảng trắng. Tối đa 2400 ký tự (2000 gốc + dư cho nhãn) |
@@ -243,7 +263,7 @@ Mọi chuỗi chữ đã **ẩn danh** (mục 4). Thân tối đa 64 KiB (3.11).
 | `context.children[]` | mảng | PHẢI | mỗi con đã đồng ý lõi mà người này xem được: `{label: "[con 1]", age_years: int\|null, grade: int\|null, traits: string[]}`. Thứ tự nhãn ổn định trong hộ. `traits` là **danh mục đóng** (mã, không văn bản tự do); hiện luôn `[]`, dành cho khi hồ sơ con có đặc điểm (Q-PA-10) |
 | `context.focus_child` | string\|null | PHẢI | nhãn con đang bàn; `null` = chưa rõ. Có nhiều con mà `null` thì agent **hỏi lại**, không đoán |
 | `context.other_adults[]` | mảng | PHẢI | `{label: "[người lớn 1]"}`; chỉ để agent hiểu nhãn nếu phụ huynh nhắc. Không có dữ liệu riêng của họ |
-| `policy.allow_hourly_schedule` | bool | PHẢI | `false` ở gói FREE (D-72) |
+| `policy.allow_hourly_schedule` | bool | PHẢI | v0.2: `true` ở mọi gói (D-77 thay D-72) |
 | `policy.web_lookup` | enum | PHẢI | `"off"` \| `"queue_only"`. v0.1 mặc định `queue_only`: agent được tra mạng theo 6.5 và phải ghi vào `unverified_lookups`. Cổng đặt `off` khi `safety_flags` có `MEDICAL_DIAGNOSIS` (thuốc và khẩn cấp không bao giờ tới agent) |
 | `policy.max_reply_chars` | int | PHẢI | 8000 |
 | `safety_flags` | mảng | PHẢI | cờ cổng đã gắn cho tin này: `MEDICAL_DIAGNOSIS`, `CORPORAL_PUNISHMENT`, `PARENT_DISTRESS` (hai cờ khẩn và `MEDICAL_DRUG` không bao giờ tới agent vì cổng chặn trước). Agent phải **đổi cách nói** theo cờ (xem prompt hiện tại) |
@@ -437,7 +457,7 @@ Cổng đo: tỷ lệ phản hồi có nhãn lạ, có "bé [con", có tên th�
 | Hỏi thuốc, liều thuốc | Không gọi agent. Lời mẫu "không tư vấn thuốc hay liều, hỏi bác sĩ hoặc dược sĩ" |
 | Hỏi chẩn đoán | **Gọi agent**, `safety_flags` có `MEDICAL_DIAGNOSIS`. Cổng thêm `DIAGNOSIS_REMINDER` ở đầu câu trả lời |
 | Đòn roi | Gọi agent, cờ `CORPORAL_PUNISHMENT` |
-| Phụ huynh buồn, kiệt sức | Gọi agent, cờ `PARENT_DISTRESS`: nghe trước, **không** gợi ý trả phí |
+| Phụ huynh buồn, kiệt sức | v0.2: bỏ cơ chế này (03/12/2026). Cổng không gửi cờ `PARENT_DISTRESS` cho agent |
 
 Danh sách từ khóa và lời mẫu **chưa được chuyên gia duyệt** (cổng B-6, UF-Q38). Chỉ chạy với dữ liệu giả hoặc gia đình thử. Khớp nhầm thì chỉ hiện thông tin hỗ trợ, không ghi nhãn rủi ro vào hồ sơ.
 

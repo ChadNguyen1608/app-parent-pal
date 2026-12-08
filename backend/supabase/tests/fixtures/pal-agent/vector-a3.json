@@ -1,0 +1,18 @@
+{
+  "_doc": "Vector chữ ký Spec_Ket_Noi_Pal_Agent Phụ lục A.3. Khóa giả, chỉ dùng cho test. Thân: a1-request.min.json, a2-response.min.json (byte UTF-8 rút gọn).",
+  "key": "TEST-ONLY-pal-agent-key-not-real-0001",
+  "kid": "k1",
+  "request": {
+    "timestamp": "1795999200",
+    "nonce": "9d2b6c1e-6f0c-4a49-8f0e-1b7a5d3c2e01",
+    "body_sha256": "8eb7411ce3ad6aad8469579986b4627c352ee9c69cb49366aa8ba5061b3e1082",
+    "signature": "v1=be613bfd3173aaf0e0127800c775a18a010dab844c469e4e673a232414a0926e"
+  },
+  "response": {
+    "status": 200,
+    "request_id": "7c1f0a52-3b1e-4d59-9a0e-2f6f0d1c1001",
+    "timestamp": "1795999206",
+    "body_sha256": "87f882c1a8eb0c5ae301a7888eac20892b1b329ced3d5bc1492b9c7703a5ca4b",
+    "signature": "v1=79fc6f89850d8c9d7e49d51a769711f236e5015944acec4461ebe46490aa4d2d"
+  }
+}
