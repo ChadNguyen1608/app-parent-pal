@@ -119,10 +119,14 @@ test('Trang chủ (HF-01): lời chào theo cách gọi, 6 ô, sao gói, ô con 
   await expect(page.getByLabel(/đang khóa/)).toHaveCount(0);
   await shot(page, 'pa001-trang-chu');
 
-  // Gỡ con chưa làm (BE-04): chỉ báo, không gọi máy chủ.
+  // Gỡ con (BE-04): hai bước xác nhận; thêm lại từ ô Thêm (BE-05).
   await page.getByRole('button', { name: 'Gỡ Bin khỏi gia đình' }).click();
-  await expect(page.getByText(/Gỡ Bin khỏi gia đình đang được làm/)).toBeVisible();
-  await page.getByRole('button', { name: 'Thôi' }).click();
+  await expect(page.getByText(/Hồ sơ, cài đặt và lịch của con vẫn được giữ/)).toBeVisible();
+  await page.getByRole('button', { name: 'Gỡ Bin', exact: true }).click();
+  await page.getByRole('button', { name: 'Tôi chắc chắn, gỡ Bin' }).click();
+  // Bin là con duy nhất: gỡ xong app về bước Thêm con, có nút thêm lại (giữ hồ sơ).
+  await expect(page.getByRole('heading', { name: 'Thêm con' }).last()).toBeVisible();
+  await page.getByRole('button', { name: 'Thêm lại Bin' }).click();
   await expect(page.getByRole('button', { name: 'Xem trang của Bin' })).toBeVisible();
 
   await page.getByRole('button', { name: /^Bin đang dùng bản Free/ }).click();

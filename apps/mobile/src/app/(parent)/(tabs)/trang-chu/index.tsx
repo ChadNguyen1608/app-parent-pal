@@ -2,11 +2,11 @@ import { useFocusEffect, useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 
-import type { Adult, Child } from '@/data/types';
+import type { Adult, Child, RemovedChild } from '@/data/types';
 import { useApp } from '@/state/app';
 import { ART } from '@/ui/assets';
 import { Art, FamilySeat, InformationCard, LicenseLegend, LicenseStar, SEAT_GAP, type SeatKind, type StarState } from '@/ui/family';
-import { Btn, Notice, Screen } from '@/ui/kit';
+import { Btn, Notice, P, Screen } from '@/ui/kit';
 import { Text } from '@/ui/Text';
 import { C, RADIUS, SPACE } from '@/ui/theme';
 import { useAction } from '@/ui/useAction';
@@ -16,7 +16,7 @@ import { t } from '@/content/cau-chu';
 // 6 ô (UI-Q3): Owner, Guardian, Con 1, Con 2, Con 3, Guardian 2; hàng ô cuộn ngang khi không đủ chỗ.
 // Sao gói (UI-Q4): chỉ ô Owner và ô con; Guardian không quản lý gói nên không thấy sao (D-86). Bấm sao mở màn license
 // (cấp, chuyển, trả về Pool, cooldown do máy chủ quyết; không tự mua).
-// Gỡ (−): Guardian dùng app.guardian_remove; gỡ con chờ BE-04 nên chỉ báo "đang làm".
+// Gỡ (−): Guardian dùng guardianRemove; con dùng childRemove sau hai bước xác nhận (BE-04). Ô "Thêm" của con: danh sách con đã gỡ để thêm lại (childrenRemoved, childRestore, BE-05).
 
 type Seat = {
   key: string;
@@ -32,7 +32,7 @@ type Seat = {
   remove?: { label: string; run: () => void };
 };
 
-type Confirm = { kind: 'guardian'; adult: Adult } | { kind: 'child'; child: Child } | { kind: 'addChild' };
+type Confirm = { kind: 'guardian'; adult: Adult } | { kind: 'child'; child: Child; step: 1 | 2 } | { kind: 'addChild'; removed: RemovedChild[] | null | undefined };
 
 export default function TrangChu() {
   const router = useRouter();
@@ -40,6 +40,7 @@ export default function TrangChu() {
   const [adults, setAdults] = useState<Adult[] | null>(null);
   const [unseen, setUnseen] = useState(0);
   const [confirm, setConfirm] = useState<Confirm | null>(null);
+  const [done, setDone] = useState<string | null>(null);
   const act = useAction();
   const isOwner = home?.role === 'PRIMARY';
 
@@ -59,6 +60,39 @@ export default function TrangChu() {
       setConfirm(null);
     }, [api, refreshHome, refreshPlan, reloadAdults]),
   );
+
+  async function removeChild(c: Child) {
+    const ok = await act.run(async () => {
+      await api.childRemove(c.id, true);
+    });
+    if (ok) {
+      setConfirm(null);
+      setDone(t('pa001.cau.da_go_con', { name: c.callName }));
+      await Promise.all([refreshHome().catch(() => undefined), refreshPlan().catch(() => undefined)]);
+    }
+  }
+
+  async function openAdd() {
+    setDone(null);
+    setConfirm({ kind: 'addChild', removed: undefined });
+    try {
+      const r = await api.childrenRemoved();
+      setConfirm((cur) => (cur?.kind === 'addChild' ? { kind: 'addChild', removed: r.items } : cur));
+    } catch {
+      setConfirm((cur) => (cur?.kind === 'addChild' ? { kind: 'addChild', removed: null } : cur));
+    }
+  }
+
+  async function restore(rc: RemovedChild) {
+    const ok = await act.run(async () => {
+      await api.childRestore(rc.childId);
+    });
+    if (ok) {
+      setConfirm(null);
+      setDone(t('pa001.cau.da_them_lai', { name: rc.callName }));
+      await Promise.all([refreshHome().catch(() => undefined), refreshPlan().catch(() => undefined)]);
+    }
+  }
 
   async function removeGuardian(a: Adult) {
     const ok = await act.run(() => api.guardianRemove(a.memberId));
@@ -140,7 +174,7 @@ export default function TrangChu() {
         star,
         starA11y: star === 'none' ? undefined : t(star === 'subscribed' ? 'pa001.nhan_doc.sao_subscribed' : 'pa001.nhan_doc.sao_free', { name: c.callName }),
         onPress: () => router.push({ pathname: '/(parent)/(tabs)/trang-chu/con/[childId]', params: { childId: c.id } }),
-        remove: isOwner ? { label: t('pa001.nhan_doc.go', { name: c.callName }), run: () => setConfirm({ kind: 'child', child: c }) } : undefined,
+        remove: isOwner ? { label: t('pa001.nhan_doc.go', { name: c.callName }), run: () => { setDone(null); setConfirm({ kind: 'child', child: c, step: 1 }); } } : undefined,
       });
     } else if (i < childMax) {
       seats.push({
@@ -150,7 +184,7 @@ export default function TrangChu() {
         role,
         a11y: t('pa001.nhan_doc.them_con'),
         star: isOwner ? 'free' : 'none',
-        onPress: isOwner ? () => setConfirm({ kind: 'addChild' }) : undefined,
+        onPress: isOwner ? () => void openAdd() : undefined,
         disabled: !isOwner,
       });
     } else {
@@ -201,16 +235,37 @@ export default function TrangChu() {
       ) : null}
       {confirm?.kind === 'child' ? (
         <View style={s.confirm}>
-          <Notice kind="info">{t('pa001.cau.go_con_dang_lam', { name: confirm.child.callName })}</Notice>
-          <Btn kind="secondary" label={t('nguoilon.nut.thoi')} onPress={() => setConfirm(null)} />
+          {confirm.step === 1 ? (
+            <>
+              <Notice kind="info">{t('pa001.cau.go_con_giai_thich', { name: confirm.child.callName })}</Notice>
+              <P muted>{t('pa001.cau.go_khac_xoa')}</P>
+              <Btn kind="danger" label={t('pa001.nut.go_con', { name: confirm.child.callName })} onPress={() => setConfirm({ ...confirm, step: 2 })} />
+            </>
+          ) : (
+            <>
+              <Notice kind="info">{t('pa001.cau.go_con_lan_hai', { name: confirm.child.callName })}</Notice>
+              <Btn kind="danger" label={t('pa001.nut.go_con_chac_chan', { name: confirm.child.callName })} onPress={() => void removeChild(confirm.child)} busy={act.busy} />
+            </>
+          )}
+          <Btn kind="secondary" label={t('nguoilon.nut.thoi')} onPress={() => setConfirm(null)} disabled={act.busy} />
         </View>
       ) : null}
       {confirm?.kind === 'addChild' ? (
         <View style={s.confirm}>
+          {confirm.removed === undefined ? <P muted>{t('pa003.cau.dang_tai')}</P> : null}
+          {confirm.removed && confirm.removed.length > 0 ? (
+            <>
+              <P>{t('pa001.cau.them_lai_giai_thich')}</P>
+              {confirm.removed.map((rc) => (
+                <Btn key={rc.childId} label={t('pa001.nut.them_lai', { name: rc.callName })} onPress={() => void restore(rc)} busy={act.busy} />
+              ))}
+            </>
+          ) : null}
           <Notice kind="info">{t('pa001.cau.them_con_dang_lam')}</Notice>
-          <Btn kind="secondary" label={t('nguoilon.nut.thoi')} onPress={() => setConfirm(null)} />
+          <Btn kind="secondary" label={t('nguoilon.nut.thoi')} onPress={() => setConfirm(null)} disabled={act.busy} />
         </View>
       ) : null}
+      {done ? <Notice kind="info">{done}</Notice> : null}
       {act.error ? <Notice>{act.error}</Notice> : null}
 
       {isOwner ? <LicenseLegend subscribed={t('pa001.chu_giai.subscribed')} free={t('pa001.chu_giai.free')} /> : null}

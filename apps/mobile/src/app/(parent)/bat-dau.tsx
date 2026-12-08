@@ -1,7 +1,8 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { View } from 'react-native';
 
 import { toApiError } from '@/data/errors';
+import type { RemovedChild } from '@/data/types';
 import { uuidv4 } from '@/data/uuid';
 import { checkCallName, parseGrade } from '@/data/validate';
 import { useApp } from '@/state/app';
@@ -28,6 +29,17 @@ export default function BatDau() {
   const [errors, setErrors] = useState<Record<string, string | null>>({});
   const key = useRef(uuidv4());
   const fam = useAction();
+  // BE-05: gia đình đã có nhưng mọi con đều đã gỡ: cho thêm lại con cũ (giữ hồ sơ) ngay tại bước Thêm con.
+  const [removed, setRemoved] = useState<RemovedChild[]>([]);
+  const restoreAct = useAction();
+  useEffect(() => {
+    if (!home || home.role !== 'PRIMARY') return;
+    let alive = true;
+    api.childrenRemoved().then((r) => alive && setRemoved(r.items), () => undefined);
+    return () => {
+      alive = false;
+    };
+  }, [api, home]);
   const kid = useAction();
 
   async function createFamily() {
@@ -114,6 +126,24 @@ export default function BatDau() {
         </Notice>
       ))}
       <H1>{t('pa04.tieu_de.them_con')}</H1>
+      {removed.length > 0 ? (
+        <>
+          <P>{t('pa001.cau.them_lai_giai_thich')}</P>
+          {removed.map((rc) => (
+            <Btn
+              key={rc.childId}
+              kind="secondary"
+              label={t('pa001.nut.them_lai', { name: rc.callName })}
+              busy={restoreAct.busy}
+              onPress={() => void restoreAct.run(async () => {
+                await api.childRestore(rc.childId);
+                await refreshHome();
+              })}
+            />
+          ))}
+          {restoreAct.error ? <Notice>{restoreAct.error}</Notice> : null}
+        </>
+      ) : null}
       <P>{t('pa04.doan.chi_can_vai_thong_tin')}</P>
       <Field label={t('pa04.nhan.ten_goi_cua_con')} value={childName} onChangeText={setChildName} autoCapitalize="words" error={errors.childName} />
       <Field
