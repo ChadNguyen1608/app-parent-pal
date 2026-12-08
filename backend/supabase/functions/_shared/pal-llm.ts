@@ -8,11 +8,13 @@ export const ANTHROPIC_URL = 'https://api.anthropic.com/v1/messages';
 export interface LlmMessage { role: 'user' | 'assistant'; content: string }
 export interface LlmResult { text: string; input_tokens: number; output_tokens: number; model: string }
 
-export function buildRequest(model: string, system: string, messages: LlmMessage[], maxTokens: number) {
+export type SystemInput = string | Array<{ type: 'text'; text: string; cache_control?: { type: 'ephemeral' } }>;
+
+export function buildRequest(model: string, system: SystemInput, messages: LlmMessage[], maxTokens: number) {
   return { model, max_tokens: maxTokens, system, messages };
 }
 
-export async function callClaude(fetchImpl: typeof fetch, apiKey: string, model: string, system: string, messages: LlmMessage[], maxTokens: number): Promise<LlmResult> {
+export async function callClaude(fetchImpl: typeof fetch, apiKey: string, model: string, system: SystemInput, messages: LlmMessage[], maxTokens: number): Promise<LlmResult> {
   let res: Response;
   try {
     res = await fetchImpl(ANTHROPIC_URL, {
@@ -29,7 +31,10 @@ export async function callClaude(fetchImpl: typeof fetch, apiKey: string, model:
   let j: any;
   try { j = await res.json(); } catch { throw new ApiError('INTERNAL', 'PAL-UPSTREAM', 'Pal chưa trả lời được, thử lại sau nhé.'); }
   const text = Array.isArray(j?.content) ? j.content.filter((b: any) => b?.type === 'text' && typeof b.text === 'string').map((b: any) => b.text).join('').trim() : '';
-  const i = j?.usage?.input_tokens, o = j?.usage?.output_tokens;
+  // Token vào gồm cả phần đọc/ghi bộ đệm prompt (cache), để hạn mức và chi phí không bị đếm thiếu.
+  const u = j?.usage ?? {};
+  const i = Number.isInteger(u.input_tokens) ? u.input_tokens + (u.cache_read_input_tokens ?? 0) + (u.cache_creation_input_tokens ?? 0) : u.input_tokens;
+  const o = u.output_tokens;
   if (!text || !Number.isInteger(i) || !Number.isInteger(o)) throw new ApiError('INTERNAL', 'PAL-UPSTREAM', 'Pal chưa trả lời được, thử lại sau nhé.');
   return { text, input_tokens: i, output_tokens: o, model: typeof j.model === 'string' && j.model ? j.model.slice(0, 80) : model };
 }
