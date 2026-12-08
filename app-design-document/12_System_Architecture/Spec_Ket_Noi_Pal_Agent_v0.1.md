@@ -28,6 +28,7 @@ Tên file giữ `_v0.1` để không gãy đường dẫn. `schema_version` tron
 | 11 | Quota (1.4, 2.1) | 10 / 20 / 30 câu mỗi ngày theo FREE / TRIAL / SUBSCRIBED (D-81) |
 | 12 | Thay đổi cổng đã làm (10.1) | S1 (`_shared/pal-agent-client.ts`, công tắc `PAL_BACKEND` trong `handler.ts`), S2 (trả `actions`), S7 ở dạng log sự kiện `AGENT_ESCALATION`, `AGENT_OVER_BUDGET` (chưa ghi `ops_alerts`). Chưa làm: S3, S4, S5, S6, S8, S9 |
 | 13 | Fixture dùng chung (8.3) | `backend/supabase/tests/fixtures/pal-agent/` (A.1, A.2 rút gọn, vector A.3). Test hai phía: `backend/supabase/functions/_tests/pal-agent.test.ts` (agent chạy trong tiến trình, đủ 20 kịch bản 8.2) |
+| 14 | Phản hồi agent (3.4) | Agent thêm trường `prompt_version` (chỉ để dò lỗi; cổng bỏ qua). Model mặc định của agent `claude-haiku-5-5` (Q-PA-07), đổi bằng secret `PAL_AGENT_MODEL`. Agent cần secret `ANTHROPIC_API_KEY`; thiếu thì trả `AGENT_MAINTENANCE` |
 
 > Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `agent-design-document/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
 

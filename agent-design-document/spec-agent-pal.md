@@ -132,6 +132,15 @@ Spec kết nối đề xuất agent nạp một gói JSON lúc khởi động. T
 
 ---
 
+### 5.4 Bản 1 đã làm (04/12/2026): gói kho trong hàm, chưa dùng Postgres
+
+Đổi so với 5.2 cho bản 1, vì hai lý do: (1) nội dung kho hiện đều nằm trong repo công khai, (2) cách Postgres cần thêm migration, một tài khoản CSDL riêng có mật khẩu và một bước nạp dữ liệu do người có quyền chạy. Bản 1 làm như sau:
+
+- `scripts/build-pal-kb.mjs` dựng `pal-agent/kb/kb.json` (khoảng 2.000 đoạn, 3,5 MB) và `manifest.json` (`kb_version`, băm). CI chạy `--check` để gói luôn khớp nội dung.
+- Agent tìm ngay trong bộ nhớ (`pal-agent/kb.ts`): lọc tuổi và loại trước, xếp hạng BM25 trên âm tiết đã bỏ dấu. Lần đầu dựng chỉ mục khoảng 0,5 giây CPU mỗi instance, dưới trần 2 giây.
+- Agent vẫn **không** đọc dữ liệu gia đình và không có khóa CSDL nào.
+- Chuyển sang schema `kb` trong Postgres (5.2) khi: chủ sản phẩm cho nạp nội dung chỉ có ở project (không được đưa vào repo công khai), hoặc kho lớn tới mức chạm trần CPU.
+
 ## 6. Một lượt trong `pal-agent`
 
 1. Kiểm chữ ký, thời gian, nonce, schema, `audience`. Sai thì trả lỗi, không gọi model.

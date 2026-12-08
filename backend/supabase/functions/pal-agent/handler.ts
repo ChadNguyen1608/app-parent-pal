@@ -3,7 +3,8 @@
 //   GET  .../v1/health        kiểm sống, không ký, không trả gì nhạy cảm
 //   POST .../v1/pal/respond   yêu cầu có chữ ký HMAC; agent kiểm chữ ký, giờ, nonce, schema, audience, idempotency
 // Secret (Supabase): PAL_AGENT_KEY_ID, PAL_AGENT_KEY (bắt buộc); PAL_AGENT_KEY_ID_PREV, PAL_AGENT_KEY_PREV (khi xoay khóa);
-//   PAL_AGENT_ALLOW_MOCK=1 cho phép chế độ giả lập (chỉ dự án test; production không đặt).
+//   PAL_AGENT_ALLOW_MOCK=1 cho phép chế độ giả lập (chỉ dự án test; production không đặt);
+//   ANTHROPIC_API_KEY (thiếu thì trả AGENT_MAINTENANCE), PAL_AGENT_MODEL (mặc định claude-haiku-5-5, Q-PA-07).
 // Hàm phải deploy với verify_jwt = false (config.toml): lời gọi đến từ cổng, chữ ký HMAC thay JWT.
 // Log: chỉ request_id, mã sự kiện, mã lỗi. KHÔNG ghi thân yêu cầu hay phản hồi.
 // Giới hạn đã biết (M1): bộ nhớ nonce và idempotency nằm trong bộ nhớ của một instance. Cửa sổ ±60 giây giới hạn việc phát lại;
@@ -12,7 +13,8 @@ import {
   AGENT_PATH, AGENT_SCHEMA, CLOCK_SKEW_S, IDEMPOTENCY_TTL_MS, MAX_REQUEST_BYTES, NONCE_TTL_MS,
   checkRequest, sha256Hex, signRequest, signResponse, verifySignature, type AgentRequest,
 } from '../_shared/pal-agent-protocol.ts';
-import { MOCK_KB_VERSION, mockRespond, type MockResult } from './mock.ts';
+import { mockRespond, type MockResult } from './mock.ts';
+import { KB_VERSION } from './kb.ts';
 
 export type Env = (k: string) => string | undefined;
 export type Responder = (req: AgentRequest, ctx: { env: Env; now: () => number }) => Promise<MockResult>;
@@ -65,7 +67,7 @@ export async function handleAgent(req: Request, env: Env, st: AgentState, respon
   const url = new URL(req.url);
   const nowS = Math.floor(st.now() / 1000);
   if (req.method === 'GET' && url.pathname.endsWith('/v1/health')) {
-    return new Response(JSON.stringify({ status: 'ok', schema_version: AGENT_SCHEMA, kb_version: MOCK_KB_VERSION }),
+    return new Response(JSON.stringify({ status: 'ok', schema_version: AGENT_SCHEMA, kb_version: KB_VERSION }),
       { status: 200, headers: { 'content-type': 'application/json; charset=utf-8' } });
   }
   if (req.method !== 'POST' || !url.pathname.endsWith(AGENT_PATH)) {
