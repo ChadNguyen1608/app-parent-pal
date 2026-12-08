@@ -331,6 +331,14 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
     const counted = items.filter((i) => i.counts);
     return { date, weekday: WEEKDAYS[new Date(`${date}T00:00:00Z`).getUTCDay()], exception: false, done: counted.filter((i) => i.done).length, total: counted.length, items };
   };
+  /** Bản web (demoAlert): một đề xuất mẫu đang chờ để thử màn của bố mẹ (hai app giả lập không thấy nhau). */
+  const demoProposal = (childId: string) => {
+    proposals.unshift({
+      id: id('prop'), childId, kind: 'KHAC', scope: 'NGAY', dateFrom: vnDate(now()), dateTo: null, activityId: null, activityName: null, blockKey: null,
+      note: 'Con muốn đọc sách lúc 20:30 thay vì 20:00.', state: 'CHO_DUYET', createdAt: new Date(now() - 15 * 60_000).toISOString(), decidedAt: null,
+      decidedByCallName: null, decidedByRole: null, comment: null, appliedVersionId: null, appliedAt: null, canDecide: false,
+    });
+  };
   const mockProgress = (childId: string): TodayProgress => {
     const d = mockDay(childId, vnDate(now()));
     return { childId, hasSchedule: true, date: d.date, done: d.done, total: d.total };
@@ -475,6 +483,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       const m = states(childId);
       if (opts.defaultConsent !== false) for (const code of [PURPOSE_LICH, PURPOSE_SUCKHOE, PURPOSE_CONBAO]) m.set(code, { state: 'DANG_BAT', activeSince: new Date(now()).toISOString() });
       if (opts.defaultConsent !== false && opts.demoAlert) alerts.push({ id: id('alert'), childId, kind: 'KHONG_KHOE', createdAt: new Date(now() - 5 * 60_000).toISOString(), seenAt: null, key: null });
+      if (opts.demoAlert) demoProposal(childId);
       return { childId };
     },
 
@@ -638,6 +647,7 @@ export function createMockApi(opts: MockOptions = {}): MockApi {
       const m = states(childId);
       for (const code of [PURPOSE_LICH, PURPOSE_SUCKHOE, PURPOSE_CONBAO]) m.set(code, { state: 'DANG_BAT', activeSince: new Date(now()).toISOString() });
       alerts.push({ id: id('alert'), childId, kind: 'DON_SOM', createdAt: new Date(now() - 10 * 60_000).toISOString(), seenAt: null, key: null });
+      demoProposal(childId);
     },
 
     async guardianRemove(memberId) {

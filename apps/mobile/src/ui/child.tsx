@@ -70,13 +70,45 @@ export function ProgressOverview({ title, value, done, total }: { title: string;
   );
 }
 
-export function ChildScheduleRow({ time, title }: { time: string; title: string }) {
+/** Dòng lịch: giờ, tên khối, trạng thái (Đã xong / Bố mẹ xác nhận / Con đánh dấu). action: nút Xong/Hoàn tác (Owner, khối markBy PARENT). */
+export function ChildScheduleRow({
+  time,
+  title,
+  status,
+  done,
+  action,
+}: {
+  time: string;
+  title: string;
+  status?: string | null;
+  done?: boolean;
+  action?: { label: string; a11yLabel: string; onPress: () => void; busy?: boolean; disabled?: boolean };
+}) {
   return (
     <View style={s.schedRow}>
-      <View style={s.timePill}>
+      <View style={[s.timePill, done && { backgroundColor: C.soft }]}>
         <Text style={s.timeText}>{time}</Text>
       </View>
-      <Text style={s.schedTitle}>{title}</Text>
+      <View style={s.schedBody}>
+        <Text style={[s.schedTitle, done && { color: C.textSecondary }]}>{title}</Text>
+        {status ? <Text style={[s.schedStatus, done && { color: C.primaryStrong }]}>{status}</Text> : null}
+      </View>
+      {action ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={action.a11yLabel}
+          accessibilityState={{ disabled: !!(action.disabled || action.busy), busy: !!action.busy }}
+          disabled={action.disabled || action.busy}
+          onPress={action.onPress}
+          style={[s.checkBtn, done ? { backgroundColor: C.surface, borderWidth: 1, borderColor: C.border } : { backgroundColor: C.primary }, action.disabled && !action.busy && { opacity: 0.6 }]}
+        >
+          {action.busy ? (
+            <ActivityIndicator color={done ? C.primaryStrong : C.onPrimary} />
+          ) : (
+            <Text style={[s.checkText, { color: done ? C.primaryStrong : C.onPrimary }]}>{action.label}</Text>
+          )}
+        </Pressable>
+      ) : null}
     </View>
   );
 }
@@ -143,7 +175,11 @@ const s = StyleSheet.create({
   schedRow: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 44 },
   timePill: { backgroundColor: C.secondary, borderRadius: 8, paddingHorizontal: 10, paddingVertical: 8, minWidth: 64, alignItems: 'center' },
   timeText: { fontSize: 15, fontWeight: '500', color: C.primaryStrong },
-  schedTitle: { fontSize: 16, fontWeight: '600', color: C.text, flexShrink: 1 },
+  schedBody: { flex: 1, gap: 2 },
+  schedTitle: { fontSize: 16, fontWeight: '600', color: C.text },
+  schedStatus: { fontSize: 13, color: C.textSecondary },
+  checkBtn: { minHeight: TOUCH.min, minWidth: 76, borderRadius: RADIUS.sm, paddingHorizontal: 12, alignItems: 'center', justifyContent: 'center' },
+  checkText: { fontSize: 14, fontWeight: '600' },
   decision: { flex: 1, minHeight: TOUCH.min, borderRadius: RADIUS.sm, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 12 },
   decisionText: { fontSize: 15, fontWeight: '600' },
 });

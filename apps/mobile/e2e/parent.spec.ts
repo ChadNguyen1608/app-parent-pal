@@ -132,8 +132,8 @@ test('Trang chủ (HF-01): lời chào theo cách gọi, 6 ô, sao gói, ô con 
   await expect(page.getByRole('heading', { name: 'Bin', exact: true })).toBeVisible();
 });
 
-// PA-003 trang của con (HF-02): ba tab, tab giữ nguyên; lịch, tiến độ, đề xuất là dữ liệu mẫu của bản giả lập (BE-01..BE-03).
-test('trang của con (HF-02): Tổng quan x/y việc, 6 ô, Lịch hôm nay, Đề xuất Duyệt; ô chưa có mở màn đang làm', async ({ page }) => {
+// PA-003 trang của con (HF-02): ba tab; lịch, tiến độ, đề xuất từ Api (BE-01..BE-03), bản giả lập có lịch mẫu và một đề xuất mẫu.
+test('trang của con (HF-02): Tổng quan Đã xong x/y, 6 ô, Lịch hôm nay và Xong của bố mẹ, Đề xuất Duyệt; hàng chờ ở Kế hoạch', async ({ page }) => {
   await dangNhap(page, 'SUBSCRIBED');
   await themCon(page);
   await page.getByRole('button', { name: 'Lưu' }).click();
@@ -142,7 +142,7 @@ test('trang của con (HF-02): Tổng quan x/y việc, 6 ô, Lịch hôm nay, Đ
   await expect(page.getByRole('heading', { name: 'Bin', exact: true })).toBeVisible();
   await expect(page.getByText('Lớp 3')).toBeVisible();
   await expect(page.getByText('Chuyển con: Bin')).toBeVisible();
-  await expect(page.getByText('3/4 việc')).toBeVisible();
+  await expect(page.getByText('Đã xong 0/4')).toBeVisible();
   await expect(page.getByText('Khám phá cùng Bin')).toBeVisible();
   for (const o of ['Mục tiêu', 'Kế hoạch', 'Báo cáo', 'Sức khỏe', 'Kỹ năng', 'Học tập']) await expect(page.getByRole('button', { name: o, exact: true })).toBeVisible();
   await shot(page, 'pa003-tong-quan');
@@ -151,17 +151,29 @@ test('trang của con (HF-02): Tổng quan x/y việc, 6 ô, Lịch hôm nay, Đ
   await expect(page.getByText(/Tính năng này đang được làm/).last()).toBeVisible();
   await page.goBack();
 
+  // Hàng chờ chung ở Kế hoạch (UI-Q5).
+  await page.getByRole('button', { name: 'Kế hoạch', exact: true }).click();
+  await expect(page.getByText('Mong muốn khác · Bin')).toBeVisible();
+  await page.goBack();
+
+  // Lịch hôm nay: khối "Bố mẹ xác nhận" Owner bấm Xong, tiến độ tăng.
   await page.getByRole('tab', { name: 'Lịch' }).click();
   await expect(page.getByText('Đọc sách')).toBeVisible();
   await expect(page.getByText('20:00')).toBeVisible();
   await shot(page, 'pa003-lich');
+  await page.getByRole('button', { name: 'Đánh dấu Xong: Bố mẹ ký sổ' }).click();
+  await expect(page.getByRole('button', { name: 'Hoàn tác: Bố mẹ ký sổ' })).toBeVisible();
+  await page.getByRole('tab', { name: 'Tổng quan' }).click();
+  await expect(page.getByText('Đã xong 1/4')).toBeVisible();
 
-  await page.getByRole('tab', { name: 'Đề xuất' }).click();
-  await expect(page.getByText('Bin đề xuất chuyển sang 20:30.')).toBeVisible();
+  await page.getByRole('tab', { name: /^Đề xuất/ }).click();
+  await expect(page.getByText('Con ghi: Con muốn đọc sách lúc 20:30 thay vì 20:00.')).toBeVisible();
   await expect(page.getByText('Chờ duyệt')).toBeVisible();
   await shot(page, 'pa003-de-xuat');
+  await page.getByRole('textbox', { name: 'Lời nhắn cho con (không bắt buộc)' }).fill('Được con nhé');
   await page.getByRole('button', { name: 'Duyệt', exact: true }).click();
-  await expect(page.getByText('Đã duyệt')).toBeVisible();
+  await expect(page.getByText('Đã duyệt', { exact: true })).toBeVisible();
+  await expect(page.getByText('Lời nhắn: Được con nhé')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Duyệt', exact: true })).toHaveCount(0);
 
   await page.getByRole('button', { name: 'Quay lại Trang chủ' }).click();
