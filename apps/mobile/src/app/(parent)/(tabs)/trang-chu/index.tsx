@@ -41,6 +41,8 @@ export default function TrangChu() {
   const [unseen, setUnseen] = useState(0);
   const [confirm, setConfirm] = useState<Confirm | null>(null);
   const [done, setDone] = useState<string | null>(null);
+  // BE-06: Guardian được mời nhận quyền Owner thì Trang chủ nhắc, mở màn Người lớn để trả lời.
+  const [inviteFrom, setInviteFrom] = useState<string | null>(null);
   const act = useAction();
   const isOwner = home?.role === 'PRIMARY';
 
@@ -58,6 +60,10 @@ export default function TrangChu() {
         .then((a) => setUnseen(a.filter((x) => x.seenAt === null).length))
         .catch(() => setUnseen(0));
       setConfirm(null);
+      void api
+        .ownerTransferPending()
+        .then((p) => setInviteFrom(p && p.direction === 'IN' && p.transfer.state === 'CHO' ? p.transfer.fromCallName : null))
+        .catch(() => setInviteFrom(null));
     }, [api, refreshHome, refreshPlan, reloadAdults]),
   );
 
@@ -204,6 +210,12 @@ export default function TrangChu() {
         <Art source={ART.familyHero} style={s.heroArt} />
       </View>
 
+      {inviteFrom ? (
+        <View style={s.confirm}>
+          <Notice kind="info">{t('chuyen_owner.cau.co_loi_moi', { from: inviteFrom })}</Notice>
+          <Btn label={t('chuyen_owner.nut.xem_loi_moi')} onPress={() => router.push('/(parent)/nguoi-lon')} />
+        </View>
+      ) : null}
       <Text style={s.section} accessibilityRole="header">
         {t('pa001.muc.gia_dinh')}
       </Text>
