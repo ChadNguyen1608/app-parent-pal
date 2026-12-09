@@ -6,7 +6,7 @@ Repo này chứa **tài liệu** của Parent-Pal (thư mục `documents/`) và 
 
 **Phương án A (app Expo cho 5 tính năng: nhắc giờ, vùng GPS, ghi âm, chụp ảnh, thông báo đẩy) tạm dừng từ 15/11/2026** (D-31). Mã trong `mobile/`, `supabase/` giữ để tham khảo, không dựng tiếp. Spec cũ: `documents/app/spec-phuong-an-a-app-android.md`.
 
-Đang làm **nấc 1 của MVP (A-lite E1)**: phụ huynh điền biểu mẫu, thuật toán xếp lịch (không AI), lịch đồng bộ sang app của con (D-16). Tài liệu thiết kế ở `app-design-document/` (mục lục `app-design-document/DOCUMENT_INDEX.md`); quyết định ở `app-design-document/progress/Owner_Decision_Log_20261115.md`.
+Đang làm **nấc 1 của MVP (A-lite E1)**: phụ huynh điền biểu mẫu, thuật toán xếp lịch (không AI), lịch đồng bộ sang app của con (D-16). Tài liệu thiết kế ở `app-design-document/` (mục lục `app-design-document/README.md`: 4 nhóm product-design-document, Database-design-document, agent-design-document, build-document); quyết định ở `app-design-document/product-design-document/Owner_Decision_Log_20261115.md`.
 
 - Mỗi bước một nhánh, một PR. Không đẩy thẳng lên `main`.
 - Claude tự merge PR khi CI đạt và đã tự kiểm. PR đụng tới thiết kế sản phẩm (luồng, câu chữ hiển thị, quy tắc nghiệp vụ, dữ liệu thu thập, quyền riêng tư) thì trao đổi với chủ sản phẩm trước khi merge (D-62).
@@ -22,7 +22,7 @@ Repo này chứa **tài liệu** của Parent-Pal (thư mục `documents/`) và 
 App đồng hành nuôi con cho phụ huynh trẻ ở Việt Nam. Trung tâm là **Pal**, một người bạn trò chuyện có trí nhớ, giúp phụ huynh **thực thi** việc nuôi dạy con (kế hoạch, nhắc lịch, trò chơi, sách, thực đơn), không chỉ liệt kê thông tin.
 
 - Pal xưng "mình", gọi phụ huynh theo cách họ chọn khi làm quen ("chị Lan" lần đầu, sau đó "chị").
-- Nguyên tắc trò chuyện: **nghe trước, khuyên sau, gợi ý dịch vụ sau cùng**. (Từ 03/12/2026 bỏ cơ chế "phụ huynh đang buồn" / `PARENT_DISTRESS`, xem `agent-design-document/spec-agent-pal.md` mục 2.)
+- Nguyên tắc trò chuyện: **nghe trước, khuyên sau, gợi ý dịch vụ sau cùng**. (Từ 03/12/2026 bỏ cơ chế "phụ huynh đang buồn" / `PARENT_DISTRESS`, xem `app-design-document/agent-design-document/spec-agent-pal.md` mục 2.)
 - Pal không hùa theo khi phụ huynh muốn dùng đòn roi: phản biện nhẹ nhàng, thẳng thắn.
 - Pal không chẩn đoán. Gọi là "đồng hành", không gọi là "tư vấn tâm lý". App không thay thế khám bệnh.
 
@@ -53,8 +53,8 @@ Mục lục và quy ước đặt tên: `documents/README.md`.
 | `documents/knowledge/procedures/` | Thủ tục hành chính, xếp theo lĩnh vực (không theo tuổi); gồm các chương trình, chính sách hỗ trợ của Nhà nước cho trẻ và gia đình (tiêm chủng mở rộng, bảo hiểm y tế, học phí, hỗ trợ học tập, trợ cấp, bảo vệ trẻ em) |
 | `documents/pal/guide-cach-pal-tra-loi.md` | Cách Pal trả lời câu hỏi lập kế hoạch |
 | `documents/pal/spec-quy-tac-lap-lich.md` | **Quy tắc lập lịch của Pal, nguồn chuẩn.** Đổi quy tắc thì sửa ở đây trước, rồi mới sửa skill `lap-lich-sinh-hoat-tre` và mã app. Bản thử `prototype/index.html` giữ nguyên từ 15/11/2026 |
-| `agent-design-document/spec-agent-pal.md` | Spec agent Pal (`pal-agent`): nhiệm vụ, kiến trúc trên Supabase, kho kiến thức, prompt, chi phí, quyết định 03/12/2026. Hợp đồng kết nối chuẩn ở `app-design-document/12_System_Architecture/Spec_Ket_Noi_Pal_Agent_v0.1.md` |
-| `agent-design-document/spec-quy-tac-tra-loi-cua-pal.md` | Bộ quy tắc Pal dùng khi trả lời (an toàn AT-, LH-02, gợi ý hoạt động, tra mạng, quyền riêng tư); agent `pal-agent` dựng prompt và lớp kiểm từ file này |
+| `app-design-document/agent-design-document/spec-agent-pal.md` | Spec agent Pal (`pal-agent`): nhiệm vụ, kiến trúc trên Supabase, kho kiến thức, prompt, chi phí, quyết định 03/12/2026. Hợp đồng kết nối chuẩn ở `app-design-document/agent-design-document/Spec_Ket_Noi_Pal_Agent_v0.1.md` |
+| `app-design-document/agent-design-document/spec-quy-tac-tra-loi-cua-pal.md` | Bộ quy tắc Pal dùng khi trả lời (an toàn AT-, LH-02, gợi ý hoạt động, tra mạng, quyền riêng tư); agent `pal-agent` dựng prompt và lớp kiểm từ file này |
 | `documents/pal/spec-quy-thoi-gian-va-tab-cua-con.md` | Đặc tả quỹ thời gian, hoạt động cố định, giai đoạn tạm thời, tab của con |
 | `documents/pal/ref-tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
 | `app-design-document/build-document/guide-handoff-build-deploy.md` | Bàn giao build APK, kiểm trước PR, deploy Supabase. **Đọc trước khi build hay deploy** |
@@ -69,7 +69,7 @@ Quy tắc khi sửa tài liệu:
 - Không điểm tổng, không so sánh trẻ với trẻ khác; tín hiệu an toàn luôn được ưu tiên.
 - Mọi ý trong lớp bằng chứng có mã nguồn; ý không có nguồn gắn nhãn `đề xuất nội bộ`; lời khuyên suy từ một cơ chế có nguồn nhưng chưa được kiểm trực tiếp gắn nhãn `suy từ lý thuyết` (bản đồ §2 mục 3a: trỏ tới cơ chế trong `foundations/`, Pal nói rõ "chưa có nghiên cứu kiểm trực tiếp", không dùng cho an toàn, sức khỏe, thuốc); lời khuyên mượn từ nhóm tuổi kề bên gắn nhãn `áp tuổi liền kề`; nguồn thứ cấp đánh dấu ○.
 - Nội dung do AI soạn ghi `người soạn: AI` và không được tự chuyển sang "đã duyệt".
-- **Nguồn trả lời** (bản đồ §1.1): Pal tìm trong kho chuẩn trước. Từ 15/11/2026, theo OD-05 (sổ quyết định `app-design-document/progress/Owner_Decision_Log_20261115.md`, D-05): **chỉ câu hỏi giáo dục, đào tạo** (kể cả trường, trung tâm học) mới được tra trên mạng khi kho chưa có. Khi đó Pal báo cho phụ huynh trước, rồi đưa thông tin tra trên mạng kèm nguồn, gắn nhãn **chưa kiểm chứng**, và ghi vào `documents/knowledge/ref-hang-doi-kiem-chung.md` để tìm bổ sung và duyệt. Loại câu hỏi khác (thủ tục, cơ sở dịch vụ, giá…) chờ chính sách riêng; trong lúc chờ, Pal báo kho chưa có và chỉ nơi tra chính thức, không tra mạng thay. Không tra mạng cho chẩn đoán, thuốc, tình huống khẩn.
+- **Nguồn trả lời** (bản đồ §1.1): Pal tìm trong kho chuẩn trước. Từ 15/11/2026, theo OD-05 (sổ quyết định `app-design-document/product-design-document/Owner_Decision_Log_20261115.md`, D-05): **chỉ câu hỏi giáo dục, đào tạo** (kể cả trường, trung tâm học) mới được tra trên mạng khi kho chưa có. Khi đó Pal báo cho phụ huynh trước, rồi đưa thông tin tra trên mạng kèm nguồn, gắn nhãn **chưa kiểm chứng**, và ghi vào `documents/knowledge/ref-hang-doi-kiem-chung.md` để tìm bổ sung và duyệt. Loại câu hỏi khác (thủ tục, cơ sở dịch vụ, giá…) chờ chính sách riêng; trong lúc chờ, Pal báo kho chưa có và chỉ nơi tra chính thức, không tra mạng thay. Không tra mạng cho chẩn đoán, thuốc, tình huống khẩn.
 - **Phương pháp** (bản đồ §1.3): Pal dựa vào bài phương pháp để tư vấn có hợp với con không, sửa hiểu lầm có nguồn, không kết luận chắc chắn; **đề xuất cuối luôn là cho con học thử** (mọi phương pháp), ngay trước đó nói rõ nghiên cứu nói gì, giúp được gì, mức chắc chắn.
 - **Trường, trung tâm cụ thể:** được nêu tên, chỉ đưa dữ kiện từ nguồn, gắn nhãn chưa kiểm chứng; **không nhận xét** chất lượng nếu kho chưa có.
 - **Agent:** chỉ tạo agent (tìm nguồn, kiểm chứng) khi chủ sản phẩm cho phép. Không có agent thì Claude tự tìm, tự mở lại nguồn và ghi "chưa kiểm chứng độc lập".

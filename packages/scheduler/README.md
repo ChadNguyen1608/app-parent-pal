@@ -1,7 +1,7 @@
 # packages/scheduler
 
 Bộ xếp lịch tất định của nấc 1 (A-lite E1), không AI, không phụ thuộc package ngoài. TypeScript thuần, chạy bằng `node --experimental-strip-types` (Node ≥ 22.6).
-Chuyển từ spike v2 `app-design-document/progress/spike-e1-scheduler/` (task T0.3), sửa múi giờ và ngày (T0.4), thêm `kind` có cấu trúc (B-11) và xu hướng mệt theo loại ngày (D-37).
+Chuyển từ spike v2 `app-design-document/progress/spike-e1-scheduler/` (đã dọn ngày 10/12/2026, xem lịch sử git) (task T0.3), sửa múi giờ và ngày (T0.4), thêm `kind` có cấu trúc (B-11) và xu hướng mệt theo loại ngày (D-37).
 Quy tắc nguồn: `documents/pal/spec-quy-tac-lap-lich.md`; nghiệp vụ: Business Logic 11.1; thông số: `PARAMS` (nhãn `mac_dinh_chua_kiem_chung`, D-08).
 
 ## Chạy

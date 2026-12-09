@@ -1,9 +1,22 @@
-# Thiết kế sản phẩm ParentBestPal
+# app-design-document: mục lục
 
-Phase 1 đã hoàn tất bước 1–3 ở cấp độ thiết kế. **Bước tiếp theo là Phase 1, bước 4 — User Flow.**
+Từ 10/12/2026 thư mục này chỉ còn 4 nhóm tài liệu. Các thư mục cũ (`01_Product_Vision` … `15_Dev_Planning`, `progress/`, `DOCUMENT_INDEX.md`) đã được dọn; bản có giá trị đã có trong `product-design-document/` hoặc được chuyển như bảng dưới. Muốn xem bản cũ: lịch sử git, commit `6ea22a2` là bản cuối còn đủ.
 
-- [Mục lục tài liệu](DOCUMENT_INDEX.md) dẫn tới Product Vision, User Research và Feature Planning.
-- [Tiến độ thiết kế](progress/PHASE_STATUS.md) ghi trạng thái của cả 12 bước.
-- [Quyết định và tiến trình](progress/README.md) dẫn tới các quyết định, thay đổi kịch bản, backlog nghiên cứu và tài liệu review.
+| Thư mục | Nội dung |
+|---|---|
+| [product-design-document/](product-design-document/) | Thiết kế sản phẩm theo giai đoạn (Phase 01–06), quy trình làm app và agent, **sổ quyết định** [Owner_Decision_Log_20261115.md](product-design-document/Owner_Decision_Log_20261115.md), nghiệp vụ ở `Phase 03 - System Design/08 Business Logic/` |
+| [Database-design-document/](Database-design-document/) | Dữ liệu kho kiến thức và bộ sinh dữ liệu |
+| [agent-design-document/](agent-design-document/) | Spec agent Pal, bộ quy tắc trả lời, trí nhớ; **hợp đồng kết nối** [Spec_Ket_Noi_Pal_Agent_v0.1.md](agent-design-document/Spec_Ket_Noi_Pal_Agent_v0.1.md) và [cách làm việc cổng Pal ↔ agent](agent-design-document/Note_Cach_Lam_Viec_Cong_Pal_Va_Agent.md) |
+| [build-document/](build-document/) | Build, deploy ([guide-handoff-build-deploy.md](build-document/guide-handoff-build-deploy.md)) và hand-off giữa phiên UI và backend ([UI_Backend_Handoff.md](build-document/UI_Backend_Handoff.md), [Backend_UI_Handoff_BE01-06.md](build-document/Backend_UI_Handoff_BE01-06.md)) |
 
-Các tài liệu gốc giữ nguyên tên file, nội dung và trạng thái phê duyệt. Thay đổi baseline cần qua pull request để chủ sản phẩm duyệt. Repository công khai. Chỉ đưa vào Git nội dung phù hợp để công bố.
+## File chuyển chỗ ngày 10/12/2026
+
+| Chỗ cũ | Chỗ mới |
+|---|---|
+| `agent-design-document/` (gốc repo) | `app-design-document/agent-design-document/` |
+| `progress/Owner_Decision_Log_20261115.md` | `product-design-document/Owner_Decision_Log_20261115.md` |
+| `progress/FamilySpace_Business_Logic_V1.0.md`, `Business_Logic_11_1…11_4`, `MVP_Step1_Module_List.md`, `Constraint_Register_Approved_Decisions.md` | `product-design-document/Phase 03 - System Design/08 Business Logic/` |
+| `12_System_Architecture/Spec_Ket_Noi_Pal_Agent_v0.1.md`, `Note_Cach_Lam_Viec_Cong_Pal_Va_Agent.md` | `agent-design-document/` |
+| `progress/UI_Backend_Handoff.md`, `Backend_UI_Handoff_BE01-06.md` | `build-document/` |
+
+Một số tài liệu cũ còn trích dẫn đường dẫn đã xóa (làm nguồn lịch sử); tra các đường dẫn đó trong commit `6ea22a2`.

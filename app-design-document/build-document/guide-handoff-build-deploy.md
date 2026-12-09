@@ -4,7 +4,7 @@
 - Dành cho: agent khác nhận việc build APK, deploy backend.
 - Trạng thái đám mây và máy build ghi ở đây có thể đã cũ. Kiểm lại trước khi làm.
 
-Đọc trước: `CLAUDE.md`, `apps/mobile/README.md`, `backend/supabase/README.md`, `app-design-document/12_System_Architecture/Note_Cach_Lam_Viec_Cong_Pal_Va_Agent.md`. Quyết định sản phẩm: `app-design-document/progress/Owner_Decision_Log_20261115.md` (mã `D-xx`).
+Đọc trước: `CLAUDE.md`, `apps/mobile/README.md`, `backend/supabase/README.md`, `app-design-document/agent-design-document/Note_Cach_Lam_Viec_Cong_Pal_Va_Agent.md`. Quyết định sản phẩm: `app-design-document/product-design-document/Owner_Decision_Log_20261115.md` (mã `D-xx`).
 
 ## 1. Quy tắc bắt buộc
 

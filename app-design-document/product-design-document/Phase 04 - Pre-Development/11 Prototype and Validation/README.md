@@ -32,7 +32,7 @@ Một trang HTML duy nhất (`index.html`), chạy dưới dạng artifact trên
 
 ## Khác biệt với spec quy tắc từ 15/11/2026
 
-Theo quyết định D-14 (`app-design-document/progress/Owner_Decision_Log_20261115.md`), `index.html` **giữ nguyên** làm mốc cũ, không sửa theo các quyết định mới. Khi chuyển sang app, chỗ nào dưới đây khác thì theo `documents/pal/spec-quy-tac-lap-lich.md`.
+Theo quyết định D-14 (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`), `index.html` **giữ nguyên** làm mốc cũ, không sửa theo các quyết định mới. Khi chuyển sang app, chỗ nào dưới đây khác thì theo `documents/pal/spec-quy-tac-lap-lich.md`.
 
 | Chỗ trong bản thử | Spec từ 15/11/2026 | Quy tắc, quyết định |
 |---|---|---|

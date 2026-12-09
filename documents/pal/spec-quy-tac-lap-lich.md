@@ -2,10 +2,10 @@
 
 Cập nhật: 15/11/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
 
-**Thay đổi 15/11/2026** theo sổ quyết định của chủ sản phẩm (`app-design-document/progress/Owner_Decision_Log_20261115.md`): C2, C3, D6, ngưỡng màu Ngủ, G3, H1, J2, J5, J6, L2, L3, L5, N2, N3, P. Bản thử `prototype/index.html` **giữ nguyên** làm mốc cũ (D-14); chỗ nào bản thử khác file này thì theo file này, danh sách ở `prototype/README.md`.
+**Thay đổi 15/11/2026** theo sổ quyết định của chủ sản phẩm (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`): C2, C3, D6, ngưỡng màu Ngủ, G3, H1, J2, J5, J6, L2, L3, L5, N2, N3, P. Bản thử `prototype/index.html` **giữ nguyên** làm mốc cũ (D-14); chỗ nào bản thử khác file này thì theo file này, danh sách ở `prototype/README.md`.
 
 **Cách dùng file này.** Đây là nơi duy nhất ghi quy tắc. Khi đổi một quy tắc, sửa ở đây trước, rồi mới sửa ở:
-- App (A-lite E1): bộ xếp lịch và bộ kiểm tra theo `app-design-document/progress/Business_Logic_11_1_Scheduling_E1_DRAFT.md`; thông số mặc định ở `app-design-document/progress/spike-e1-scheduler/out/params.json` (nhãn "mặc định chưa kiểm chứng", D-08).
+- App (A-lite E1): bộ xếp lịch và bộ kiểm tra theo `app-design-document/product-design-document/Phase 03 - System Design/08 Business Logic/Business_Logic_11_1_Scheduling_E1_DRAFT.md`; thông số mặc định ở `app-design-document/progress/spike-e1-scheduler/out/params.json` (nhãn "mặc định chưa kiểm chứng", D-08).
 - App bản thử (`prototype/index.html`): từ 15/11/2026 không sửa nữa (D-14); chỉ cập nhật danh sách khác biệt trong `prototype/README.md`.
 - Skill `lap-lich-sinh-hoat-tre`.
 - Các tài liệu khác (spec, guide) chỉ dẫn về đây, không chép lại quy tắc.

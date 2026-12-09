@@ -1,0 +1,289 @@
+PARENTPAL — UI COPY HANDOFF
+HF-01 & HF-02 | Tiếng Việt | UTF-8
+
+Nội dung dưới đây là câu chữ trực tiếp để đưa vào UI. Không cần truy cập Figma để lấy text. Giữ nguyên dấu tiếng Việt và dấu câu. Tên mục đánh số và ghi chú không phải text hiển thị.
+
+============================================================
+HF-01 — PA-001 — TRANG CHỦ
+============================================================
+
+[Header]
+ParentPal
+Chào bố/mẹ!
+Chọn trẻ để xem dữ liệu riêng
+
+[FamilySpace]
+Gia đình của bạn
+
+Seat 1:
+B
+Bố
+Owner
+
+Seat 2:
+M
+Mẹ
+Guardian
+
+Seat 3:
+M
+Minh
+Child 1
+
+Seat 4:
+Thêm
+Child 2
+
+Seat 5:
+Khóa
+Child 3
+
+[Chú giải license]
+Subscribed
+Free
+
+[Thông báo chung]
+Thông báo chung
+Có cập nhật từ gia đình
+Xem thông tin mới nhất
+
+[Bottom Navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+HF-02 — PA-003 — TỔNG QUAN
+============================================================
+
+[Header]
+Minh
+8 tuổi · Lớp 3
+Chuyển trẻ: Minh ▾
+
+[Child tabs]
+Tổng quan
+Lịch
+Đề xuất
+
+[Tiến độ]
+Hôm nay của Minh
+75%
+
+[Nhóm chức năng]
+Khám phá cùng Minh
+Mục tiêu
+Kế hoạch
+Báo cáo
+Sức khỏe
+Kỹ năng
+Học tập
+
+[Thông tin chia sẻ]
+Thông tin được chia sẻ
+
+[Bottom Navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+HF-02 — PA-003-A — LỊCH
+============================================================
+
+[Header]
+Minh
+8 tuổi · Lớp 3
+Chuyển trẻ: Minh ▾
+
+[Child tabs]
+Tổng quan
+Lịch
+Đề xuất
+
+[Bộ lọc]
+Tuần này ▾
+
+[Kế hoạch của trẻ]
+Hôm nay
+07:00
+Đi học
+17:00
+Vận động
+20:00
+Đọc sách
+
+[Điều hướng]
+Xem chi tiết kế hoạch
+
+[Bottom Navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+HF-02 — PA-003-B — ĐỀ XUẤT
+============================================================
+
+[Header]
+Minh
+8 tuổi · Lớp 3
+Chuyển trẻ: Minh ▾
+
+[Child tabs]
+Tổng quan
+Lịch
+Đề xuất
+
+[Proposal card]
+Đổi giờ đọc sách
+Chờ duyệt
+Minh đề xuất chuyển sang 20:30.
+Duyệt
+Từ chối
+
+[Thông tin bổ sung]
+Đề xuất đang chờ phụ huynh duyệt
+
+[Bottom Navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+GHI CHÚ CHO UI DEV AGENT — KHÔNG HIỂN THỊ TRÊN UI
+============================================================
+- B, M, M là chữ cái avatar mẫu. Bố, Mẹ, Minh, tuổi, lớp, 75%, giờ và nội dung hoạt động, nội dung đề xuất là mock data; khi nối dữ liệu thật phải thay bằng dữ liệu tương ứng, không hardcode.
+- Các mẫu câu động: Chuyển trẻ: {childName}; {age} tuổi · Lớp {grade}; Hôm nay của {childName}; Khám phá cùng {childName}.
+- Nội dung thông báo và đề xuất mẫu được giữ nguyên để dựng bản thử nghiệm; khi có dữ liệu thật lấy nội dung phù hợp theo quyền truy cập.
+- Owner, Guardian, Child 1, Child 2, Child 3, Subscribed, Free được giữ nguyên như thiết kế; không tự dịch trong đợt bàn giao này.
+- Ký hiệu ▾, ‹, ›, +, −, ★, 🔒 và các glyph chức năng là icon/điều khiển, không phải nội dung văn bản cần dịch. Dùng icon component phù hợp. 9:41 và ••• là status bar mock, không hardcode vào app.
+- Bottom Navigation: Trang chủ = House; Thông tin = biểu đồ cột; AI Trợ lý = Sparkles; Gia đình = Users; Cá nhân = UserRound. Không dùng cùng icon cho Thông tin và AI Trợ lý.
+- HF-01 đã được duyệt; HF-02 là bản review. Không bổ sung câu chữ loading/empty/error/offline chưa được duyệt.
+- Nguồn: các text layer đã trích xuất trong đợt FB-008. File chứa nội dung trực tiếp, không phụ thuộc link tham chiếu.
+PARENTPAL — HF-03 UI COPY | PA-005 | REVIEW v0.2
+Ngày 05/12/2026 | UTF-8 | Nội dung hiển thị trực tiếp, không phải link tham chiếu.
+
+============================================================
+PA-005-A — HỎI NHANH
+PA-005-B — KẾ HOẠCH NGẮN HẠN
+PA-005-C — LỘ TRÌNH DÀI HẠN
+============================================================
+Ba trạng thái sử dụng cùng bộ câu chữ; mỗi màn hình chỉ khác mode được chọn.
+
+[Header]
+ParentPal AI
+Chọn một trong ba chế độ hỗ trợ
+
+[Child context]
+Đối tượng: Minh ▾
+
+[Mode switch]
+Chế độ hỗ trợ
+Hỏi nhanh
+Tư vấn
+Kế hoạch
+ngắn hạn
+Lộ trình
+dài hạn
+
+[Question field]
+Nhập câu hỏi…
+
+[Primary action]
+Gửi câu hỏi
+
+[Bottom navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+PA-005-D — HỘI THOẠI SAU KHI GỬI CÂU HỎI
+============================================================
+
+[Header]
+ParentPal AI
+Đối tượng: Minh · Hỏi nhanh
+
+[User message — mock data]
+Bạn
+Minh hay mất tập trung khi làm bài tập về nhà. Tôi nên hỗ trợ con như thế nào?
+
+[AI message — mock data]
+ParentPal AI
+Bạn có thể bắt đầu bằng việc tìm hiểu khi nào Minh dễ mất tập trung và điều gì khiến con khó tiếp tục.
+
+• Thử chia bài tập thành từng phần nhỏ.
+• Cho Minh nghỉ ngắn khi thấy mệt.
+• Cùng con chọn một cách phù hợp và quan sát kết quả.
+
+Bạn muốn chia sẻ thêm về thói quen làm bài của Minh không?
+
+[Advisory note]
+AI đưa ra gợi ý để bạn cân nhắc.
+
+[Composer]
+Nhập câu hỏi…
+Gửi
+
+[Bottom navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+PA-005-E — AI BỊ KHÓA DO THIẾU QUYỀN SỬ DỤNG
+============================================================
+
+[Header]
+ParentPal AI
+
+[Locked entitlement card]
+AI Trợ lý chưa khả dụng
+Tài khoản của bạn chưa có gói đăng ký phù hợp để sử dụng AI Trợ lý.
+Xem gói đăng ký hoặc liên hệ người quản lý gia đình để được hỗ trợ.
+
+[CTA]
+Xem gói đăng ký
+
+[Disabled mode switch]
+Chế độ hỗ trợ
+Hỏi nhanh
+Tư vấn
+Kế hoạch
+ngắn hạn
+Lộ trình
+dài hạn
+
+[Disabled send action]
+Gửi câu hỏi
+
+[Bottom navigation]
+Trang chủ
+Thông tin
+AI Trợ lý
+Gia đình
+Cá nhân
+
+============================================================
+GHI CHÚ TRIỂN KHAI — KHÔNG HIỂN THỊ
+============================================================
+- Minh là tên mock. Dùng mẫu động Đối tượng: {childName} và Đối tượng: {childName} · {modeLabel}; hiển thị dữ liệu đúng quyền. Không dùng tên trẻ cho AI Trial tư vấn chung.
+- Nội dung user/AI message là fixture để dựng và kiểm thử, không phải câu trả lời hardcode của AI.
+- Ba mode: Hỏi nhanh (Tư vấn), Kế hoạch ngắn hạn, Lộ trình dài hạn. Label đầy đủ dùng trong header hội thoại. Đây là 3 mode của cùng AI interface.
+- 9:41, •••, ‹, ›, ▾ và sparkle là OS mock hoặc icon điều khiển, không phải text localization. Dùng icon thật; icon Thông tin là biểu đồ cột, AI Trợ lý là sparkle. Tab AI active trên 5 màn hình.
+- AI Locked chỉ dùng khi quyền AI tương ứng không có và không còn Trial hợp lệ; xác minh gating theo Business Logic. Trial còn hiệu lực phải dùng luồng chung riêng, không ghi Child Profile.
+- Các câu chữ mới PA-005-D/E là Review v0.2 do thiết kế đề xuất, chưa xác nhận duyệt riêng. Loading, streaming, lỗi, trial, offline và modal chưa có copy được duyệt; không tự gán final.

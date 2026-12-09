@@ -1,5 +1,7 @@
 # Tiến độ tài liệu thiết kế Parent Pal
 
+> **10/12/2026:** các đường dẫn `app-design-document/0x_…`, `progress/…` trong bảng dưới trỏ tới bản cũ đã dọn khỏi repo (xem `app-design-document/README.md`); bảng giữ làm lịch sử đối chiếu.
+
 Cập nhật 02/12/2026. Phân loại theo **App Development Master Workflow v0.1 — Draft** (bản tải xuống có tên `App-Development-Master-Workflow.md`, dự án tham chiếu Parent Pal). Bản workflow dùng để đối chiếu nằm ngoài repo.
 
 ## Đối chiếu với main khi mở pull request
