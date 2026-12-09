@@ -1,5 +1,14 @@
 # Mục lục tài liệu thiết kế
 
+## Bốn nhóm tài liệu
+
+| Nhóm | Ở đâu | Nội dung |
+|---|---|---|
+| Thiết kế sản phẩm | [product-design-document/](product-design-document/PROGRESS.md) | Bản sao các tài liệu sản phẩm xếp theo phase của App Development Master Workflow (chép ngày 02/12/2026). Bản gốc vẫn ở các mục 1–15 và `progress/` bên dưới; tài liệu thêm sau 02/12 chỉ có ở bản gốc |
+| Thiết kế dữ liệu | [Database-design-document/](Database-design-document/README.md) | Bảng 1–4, bảng ưu tiên kỹ năng, chuyên đề, quy tắc trả lời theo 3 luồng; Excel duyệt và JSON cho AI |
+| Agent Pal | [agent-design-document/](../agent-design-document/README.md) (ở gốc repo) | Spec agent Pal, quy tắc trả lời, trí nhớ |
+| Build và deploy | [build-document/](build-document/guide-handoff-build-deploy.md) | Build APK, kiểm trước PR, deploy Supabase |
+
 ## 1. Product Vision
 
 - [Product Vision](01_Product_Vision/01_Product_Vision.md) — bản làm việc ghi nhận các quyết định đến 06/11/2026, cùng giả thuyết và câu hỏi còn mở.
