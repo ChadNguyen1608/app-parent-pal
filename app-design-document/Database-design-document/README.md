@@ -73,4 +73,4 @@ Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên �
 - Bước kiểm tra data: nguồn còn thiếu ở Bảng 2, 3, 4; 8 dữ kiện du học trong hàng đợi CK-; chuyển nguồn NG-663..672 vào kho nguồn.
 - Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04 chưa có bài luyện; TQ-02, TQ-04, DS-01, DS-03, GT-01 chưa có hoạt động Gốc.
 - Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, mở rộng TAM-02, GT-02).
-- Các spec liên quan chưa đưa vào thư mục này (đang ở project Parent-Pal trên claude.ai): `spec-khung-du-lieu-theo-lop-agent.md`, `spec-dau-hieu-an-toan.md`, `spec-quy-tac-chon-hoat-dong.md`, `spec-can-doi-va-bmi.md`. Quy tắc lập lịch chuẩn: `documents/pal/spec-quy-tac-lap-lich.md`.
+- Các spec liên quan chưa đưa vào thư mục này (đang ở project Parent-Pal trên claude.ai): `spec-khung-du-lieu-theo-lop-agent.md`, `spec-dau-hieu-an-toan.md`, `spec-quy-tac-chon-hoat-dong.md`, `spec-can-doi-va-bmi.md`. Quy tắc lập lịch chuẩn: `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md`.

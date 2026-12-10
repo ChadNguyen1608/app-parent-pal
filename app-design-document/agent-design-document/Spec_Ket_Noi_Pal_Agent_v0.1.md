@@ -3,7 +3,7 @@
 Ngày 30/11/2026. Trạng thái: **nháp chờ chủ sản phẩm và agent bên kia đọc**. Người soạn: AI, chưa kiểm chứng độc lập.
 Người đọc chính: agent và dev xây "Custom AI Agent Pal" (backend riêng). Người đọc phụ: chủ sản phẩm (đọc mục 11).
 
-Nguồn đã đọc để viết: `backend/supabase/functions/pal-chat/handler.ts`, `_shared/pal-{anon,safety,llm,prompt,core}.ts`, `_shared/api.ts`, migration `20261119200000_pal_tu_van_d69.sql` và `20261128200000_pal_my_plan_luot_hoi.sql`, mục "D-69, D-71" của `backend/supabase/README.md`, `Database-design-document/` (README, `spec-luong-tu-van.md`, thư mục `ai-data-gen/`), `documents/pal/guide-cach-pal-tra-loi.md`, `CLAUDE.md` phần Sản phẩm, Owner_Decision_Log (D-72, D-75, D-76).
+Nguồn đã đọc để viết: `backend/supabase/functions/pal-chat/handler.ts`, `_shared/pal-{anon,safety,llm,prompt,core}.ts`, `_shared/api.ts`, migration `20261119200000_pal_tu_van_d69.sql` và `20261128200000_pal_my_plan_luot_hoi.sql`, mục "D-69, D-71" của `backend/supabase/README.md`, `Database-design-document/` (README, `spec-luong-tu-van.md`, thư mục `ai-data-gen/`), `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`, `CLAUDE.md` phần Sản phẩm, Owner_Decision_Log (D-72, D-75, D-76).
 
 Quy ước: **PHẢI** = bắt buộc để qua nghiệm thu. **NÊN** = khuyến nghị. **[ĐỀ XUẤT]** = Claude đề xuất, chưa ai chốt; các mục đó gom ở mục 11. Mã `Q-PA-xx` trỏ tới câu hỏi ở mục 11.
 
@@ -497,7 +497,7 @@ Từ khóa của cổng bỏ sót được (cách nói lạ, ẩn dụ, lỗi ch
 ## 6. Kho kiến thức
 
 ### 6.1. Hiện trạng
-Cổng nhúng sẵn một phần nháp (`_shared/knowledge/pal-knowledge.ts`, sinh bằng `scripts/sync-pal-knowledge.mjs` từ `documents/knowledge/by-age`: đoạn "Ở tuổi này con cần gì" của 14 bài) vào system prompt. Không tìm vector, không có nguồn `NG-xxx`. Khi chuyển sang agent, **agent sở hữu** việc chọn và đưa kiến thức; phần nhúng ở cổng sẽ ngừng dùng ở chế độ `agent`.
+Cổng nhúng sẵn một phần nháp (`_shared/knowledge/pal-knowledge.ts`, sinh bằng `scripts/sync-pal-knowledge.mjs` từ `app-design-document/Database-design-document/knowledge/by-age`: đoạn "Ở tuổi này con cần gì" của 14 bài) vào system prompt. Không tìm vector, không có nguồn `NG-xxx`. Khi chuyển sang agent, **agent sở hữu** việc chọn và đưa kiến thức; phần nhúng ở cổng sẽ ngừng dùng ở chế độ `agent`.
 
 ### 6.2. Agent đọc từ đâu [ĐỀ XUẤT, Q-PA-04]
 
@@ -505,7 +505,7 @@ Cổng nhúng sẵn một phần nháp (`_shared/knowledge/pal-knowledge.ts`, si
 
 | Mục | Đề xuất |
 |---|---|
-| Nguồn trong repo | `app-design-document/Database-design-document/ai-data-gen/*.json` (Bảng 1 `elements`, Bảng 2 `b02`, Bảng 3 `activities_v5`, `chu_de_v5`, `sit_tam_v5`, Bảng 4 `methods_v5`, `tools_v5`, `bl_v5`, ưu tiên kỹ năng `ut_v1`, mục tiêu luồng 3 `targets_v3`, chuyên đề `cde01_du_hoc`) và `documents/knowledge/` (bài theo tuổi, nền, mùa, phương pháp, thủ tục) cùng `ref-kho-nguon.md` (mã `NG-xxx`) |
+| Nguồn trong repo | `app-design-document/Database-design-document/ai-data-gen/*.json` (Bảng 1 `elements`, Bảng 2 `b02`, Bảng 3 `activities_v5`, `chu_de_v5`, `sit_tam_v5`, Bảng 4 `methods_v5`, `tools_v5`, `bl_v5`, ưu tiên kỹ năng `ut_v1`, mục tiêu luồng 3 `targets_v3`, chuyên đề `cde01_du_hoc`) và `app-design-document/Database-design-document/knowledge/` (bài theo tuổi, nền, mùa, phương pháp, thủ tục) cùng `ref-kho-nguon.md` (mã `NG-xxx`) |
 | Gói | Một tệp nén + `manifest.json`: `{kb_version, built_at, git_commit, files: [{path, sha256, status, author}]}` |
 | `kb_version` | `kb-YYYY-MM-DD.n` (vd `kb-2026-11-29.1`) |
 | Phát hành | Script build trong repo (sẽ viết ở bước 5 mục 10.2); gói đặt ở nơi hai bên thống nhất (Q-PA-04). Agent kiểm `sha256` trước khi nạp |
@@ -537,7 +537,7 @@ Agent **không** tự chuyển nhãn sang "đã duyệt" (X8). Trạng thái `da
 - Chỉ khi kho chưa có và `policy.web_lookup = "queue_only"`.
 - **Truy vấn tra mạng không chứa nhãn, tên, tuổi chính xác, trường, địa chỉ** của gia đình. Chỉ nội dung chung ("lịch tiêm chủng trẻ 18 tháng tại Việt Nam").
 - Không dùng cho chẩn đoán, thuốc, khẩn cấp.
-- Mỗi kết quả dùng được ghi vào `unverified_lookups[]`: `{topic, query_generic, url, site_name, retrieved_at, summary_used}` để chủ sản phẩm đưa vào `documents/knowledge/ref-hang-doi-kiem-chung.md` tìm bổ sung và duyệt. Cổng lưu mục này ở bảng riêng (10.1); **không** ghi vào repo công khai tự động.
+- Mỗi kết quả dùng được ghi vào `unverified_lookups[]`: `{topic, query_generic, url, site_name, retrieved_at, summary_used}` để chủ sản phẩm đưa vào `app-design-document/Database-design-document/knowledge/ref-hang-doi-kiem-chung.md` tìm bổ sung và duyệt. Cổng lưu mục này ở bảng riêng (10.1); **không** ghi vào repo công khai tự động.
 - Nội dung tra mạng bị gắn "chưa kiểm chứng" trong câu trả lời. Khi nêu trường hay trung tâm cụ thể: chỉ dữ kiện, không nhận xét chất lượng.
 
 ---
@@ -710,7 +710,7 @@ Mỗi thay đổi một nhánh, một PR, theo `CLAUDE.md`. Không đẩy thẳn
 | 8 | Chạy thử với gia đình thử (đã đồng ý), gói TRIAL, giới hạn 10 hộ; chủ sản phẩm xem token, độ trễ, cảnh báo hằng ngày | Chủ sản phẩm | 2 tuần số liệu |
 | 9 | Chủ sản phẩm duyệt chi phí và bật `PAL_BACKEND=agent` cho mọi người; `claude` giữ làm dự phòng 30 ngày | Chủ sản phẩm | Phát hành |
 
-Bước 8, 9 và mọi việc phát sinh chi phí hoặc tạo tài khoản: **hỏi chủ sản phẩm trước** (`CLAUDE.md`). Ghi kết quả test trên máy thật vào `documents/app/ref-nhat-ky-test.md`.
+Bước 8, 9 và mọi việc phát sinh chi phí hoặc tạo tài khoản: **hỏi chủ sản phẩm trước** (`CLAUDE.md`). Ghi kết quả test trên máy thật vào `app-design-document/product-design-document/Phase 06 - Testing and QA/20 Device and Compatibility Testing/ref-nhat-ky-test.md`.
 
 ### 10.3. Tiêu chí nghiệm thu
 
@@ -744,7 +744,7 @@ Cột "Trả lời của chủ sản phẩm" ghi theo trả lời của chủ s�
 | Q-PA-01 | Hội thoại với Pal **lưu ở đâu**? | A) Chỉ ở CSDL Supabase (hiện nay, `pal_messages`, RLS riêng). B) Chỉ ở agent. C) Cả hai, agent lưu bản đã ẩn danh | **A.** Giữ một nơi, có RLS theo người viết, có `purge_household`/`purge_child`. Agent không lưu nội dung (chỉ bộ đệm idempotency 15 phút). Nếu cần trí nhớ dài hạn thì xem Q-PA-12 || **Duyệt A** (03/12/2026). Agent chỉ giữ bộ đệm idempotency 15 phút, bản đã ẩn danh |
 | Q-PA-02 | Agent có được **đọc CSDL** Supabase không? | A) Không; mọi dữ liệu do cổng gửi trong yêu cầu. B) Chỉ đọc qua API đọc-chỉ do cổng cấp, theo từng hộ, khóa riêng giới hạn. C) Đọc trực tiếp bằng `service_role` | **A** cho v0.1. **B** nếu sau này cần (ví dụ tra hồ sơ chuyên đề đang bật); khi đó viết spec riêng. **C: không**, vì `service_role` bỏ qua RLS và khóa ở nơi ngoài Supabase || **Duyệt A** (03/12/2026), thêm: agent được đọc kho kiến thức (schema `kb`, không có dữ liệu gia đình) qua RPC đọc-chỉ |
 | Q-PA-03 | **Stream** hay trả một lần? | A) Một lần. B) SSE từ agent tới cổng, cổng gom. C) SSE cả tới app | **A** cho v0.1. Cổng cần đủ câu trả lời để khôi phục nhãn, kiểm liều thuốc, ghi lượt có chữ ký. Câu trả lời ngắn. Làm C sau khi có giao diện app và có cách kiểm an toàn theo đoạn || **Duyệt A** (03/12/2026) |
-| Q-PA-04 | **Ai giữ prompt và kho kiến thức** (bản chuẩn, quyền sửa)? | A) Repo Parent-Pal giữ chuẩn; agent đọc gói có phiên bản; agent chỉ sửa cách trình bày prompt. B) Agent giữ prompt và kho; repo chỉ nhận bản sao. C) Prompt ở agent, kho ở repo | **C.** Quy tắc sản phẩm (`CLAUDE.md`, `documents/pal/`) và kho (`documents/knowledge/`, `Database-design-document/ai-data-gen/`) vẫn ở repo, có duyệt. Agent giữ **câu chữ prompt** và cách dùng công cụ, nhưng phải qua bộ kiểm hành vi (8.3). Đổi quy tắc: sửa repo trước || **Duyệt C** (03/12/2026) |
+| Q-PA-04 | **Ai giữ prompt và kho kiến thức** (bản chuẩn, quyền sửa)? | A) Repo Parent-Pal giữ chuẩn; agent đọc gói có phiên bản; agent chỉ sửa cách trình bày prompt. B) Agent giữ prompt và kho; repo chỉ nhận bản sao. C) Prompt ở agent, kho ở repo | **C.** Quy tắc sản phẩm (`CLAUDE.md`, `documents/pal/`) và kho (`app-design-document/Database-design-document/knowledge/`, `Database-design-document/ai-data-gen/`) vẫn ở repo, có duyệt. Agent giữ **câu chữ prompt** và cách dùng công cụ, nhưng phải qua bộ kiểm hành vi (8.3). Đổi quy tắc: sửa repo trước || **Duyệt C** (03/12/2026) |
 | Q-PA-05 | Agent có được **đề xuất lịch dạng dữ liệu** cho bộ xếp lịch không (`actions.schedule_hint`)? | A) Không; chỉ lời. B) Có, chỉ gợi ý; bộ xếp lịch tạo lịch sau khi phụ huynh bấm. C) Có, và tự tạo lịch | **B.** Bộ xếp lịch là thuật toán đã có sàn giờ ngủ, tải, quỹ thời gian (`spec-quy-tac-lap-lich.md` là nguồn chuẩn); không để AI tự tạo lịch. Gói FREE không có `schedule_hint` (D-72). **C: không** || **Duyệt B** (03/12/2026) |
 | Q-PA-06 | **Thời hạn lưu hội thoại AI** (V1.0 chưa chốt): giữ bao lâu, ai xóa được? | A) Giữ tới khi hộ yêu cầu xóa hoặc xóa hộ/con (như hiện nay). B) Tự xóa sau N ngày (N = 90? 180? 365?). C) Giữ N ngày nhưng cho phụ huynh xóa từng cuộc | **C** với N = 180 ngày làm giá trị khởi đầu, **chỉ là đề xuất**; chờ chuyên gia pháp lý (Legal_Question_Pack, thời hạn lưu H4). Giai đoạn test vẫn lưu toàn bộ (D-71). Agent không lưu nội dung nên không có lịch xóa riêng || **Duyệt C** (03/12/2026): giai đoạn test giữ toàn bộ (D-71); N = 180 ngày là giá trị khởi đầu, chờ ý kiến pháp lý |
 | Q-PA-07 | **Model**: dùng model nào, ai chọn, đổi thế nào? | A) Cổng chọn (`PAL_MODEL`), gửi cho agent. B) Agent chọn, báo lại `model`. C) Agent chọn theo bước (phân loại nhẹ, trả lời chính nặng) và báo `by_model` | **C.** Agent chọn model theo bước để tối ưu chi phí, nhưng chỉ trong **danh sách cho phép** do chủ sản phẩm duyệt; `model` chính và `usage.by_model` phải khai đủ. Mặc định model chính hiện tại `claude-sonnet-5-5` || **Dùng Haiku** (03/12/2026): model chính `claude-haiku-5-5`. Tra mạng dùng Gemini (Flash-Lite hoặc 3.8 Flash) có Grounding with Google Search, gói trả phí. Đổi model khác phải có số đo chất lượng và chi phí từ bộ kiểm thử |

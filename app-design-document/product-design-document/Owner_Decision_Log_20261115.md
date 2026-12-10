@@ -63,7 +63,7 @@ Trả lời của chủ sản phẩm cho các câu hỏi gộp từ User Flow đ
 | Mã | Câu hỏi | Quyết định |
 |---|---|---|
 | D-14 | Có sửa `prototype/index.html` theo quyết định mới không? | **Không.** Giữ nguyên làm mốc cũ; ghi danh sách khác biệt trong `prototype/README.md` |
-| D-15 | Có sửa spec chuẩn và skill cho khớp D-02, D-03, D-06, D-09, D-10 không? | **Có.** Sửa `documents/pal/spec-quy-tac-lap-lich.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, CLAUDE.md, rồi skill `lap-lich-sinh-hoat-tre` |
+| D-15 | Có sửa spec chuẩn và skill cho khớp D-02, D-03, D-06, D-09, D-10 không? | **Có.** Sửa `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, CLAUDE.md, rồi skill `lap-lich-sinh-hoat-tre` |
 | D-16 | Chọn phương án MVP nào? | **PA-3**: A-lite E1 (phụ huynh điền biểu mẫu, thuật toán xếp lịch, không AI, lịch đồng bộ sang app của con), rồi lên Plan A có Pal. Thực địa của PA-1 chạy trước hoặc song song. Chủ sản phẩm đã được giải thích E1 có thuật toán xếp lịch, không phải "phụ huynh nhập gì hiện nấy" |
 | D-17 | Chi tiền cho luật sư, thực địa, chuyên gia thẩm định? | **Chưa**, vì đang test nội bộ |
 | D-18 | Ngoại lệ D-01 có áp cho A-lite E1 không; có phải xong FR-01 trước khi thử không? | **Có** cho cả hai |
@@ -80,7 +80,7 @@ Trả lời của chủ sản phẩm cho các câu hỏi gộp từ User Flow đ
 | D-30 | Con nói về tự hại hoặc bấm nút "Con cần giúp đỡ" thì có báo bố mẹ không? | **Không tự ý báo.** App **gợi ý con báo bố mẹ**, có nút gửi sẵn; con không muốn báo bố mẹ thì có thể chọn người lớn khác con tin. Chỉ gửi khi con bấm. Bổ sung cho D-26 |
 | D-29 | Câu hỏi pháp lý mới | Thêm vào `progress/Legal_Question_Pack.md`: rút đồng ý từng phần, thời hạn xóa, đóng băng tài khoản và giữ dữ liệu |
 
-| D-31 | Plan A (app Expo cho 5 tính năng trong `mobile/`, `supabase/`) | **Dừng Plan A**, dồn sức cho nấc 1 (A-lite E1). Mã hiện có giữ nguyên trong repo để tham khảo, không dựng tiếp. Spec `documents/app/spec-phuong-an-a-app-android.md` chuyển trạng thái tạm dừng |
+| D-31 | Plan A (app Expo cho 5 tính năng trong `mobile/`, `supabase/`) | **Dừng Plan A**, dồn sức cho nấc 1 (A-lite E1). Mã hiện có giữ nguyên trong repo để tham khảo, không dựng tiếp. Spec `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md` chuyển trạng thái tạm dừng |
 | D-32 | Agent phụ | Dùng mô hình Sonnet 5.5 cho các agent phụ |
 
 

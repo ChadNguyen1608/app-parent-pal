@@ -118,7 +118,7 @@ powershell -File F:\03.Project\app-parent-pal\scripts\build-local.ps1
 - Có cả máy thật và giả lập thì thêm `-s <serial>` (xem `adb devices`).
 - Gỡ app hoặc `-wipe-data` làm mất dữ liệu: hỏi chủ sản phẩm trước.
 - Cáp USB của máy test hay lỏng; `adb` có thể treo.
-- Ghi kết quả test máy thật vào `documents/app/ref-nhat-ky-test.md`.
+- Ghi kết quả test máy thật vào `app-design-document/product-design-document/Phase 06 - Testing and QA/20 Device and Compatibility Testing/ref-nhat-ky-test.md`.
 - `scripts/test-loop.ps1` và `mobile/.maestro/` viết cho **Plan A cũ** (`vn.parentpal.app`), chưa dùng được cho `apps/mobile`.
 
 ### 4.5 EAS (đám mây)

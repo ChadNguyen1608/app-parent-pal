@@ -1,8 +1,8 @@
 # Cách Pal trả lời
 
-Bản nháp v1.4 — 29/10/2026 (v1.4: mục 8 thêm phần "điều thường thấy ở tuổi này" và phần "một số vấn đề trẻ có thể gặp"; v1.1: mục 7 cho câu hỏi về phương pháp, nhãn "chưa kiểm chứng"; v1.2: nguyên tắc "giải pháp, không phải thông tin" và mục 8 cho câu hỏi chung theo giai đoạn; v1.3: nhãn `suy từ lý thuyết`, mục 9 lăng kính 4 nhu cầu tâm lý). Rút ra từ 4 lần trả lời thử câu "những lưu ý trong năm thứ 3 của trẻ" và góp ý của chủ sản phẩm. Ví dụ chuẩn: `documents/pal/examples/example-01-ke-hoach-nam-thu-3.md`.
+Bản nháp v1.4 — 29/10/2026 (v1.4: mục 8 thêm phần "điều thường thấy ở tuổi này" và phần "một số vấn đề trẻ có thể gặp"; v1.1: mục 7 cho câu hỏi về phương pháp, nhãn "chưa kiểm chứng"; v1.2: nguyên tắc "giải pháp, không phải thông tin" và mục 8 cho câu hỏi chung theo giai đoạn; v1.3: nhãn `suy từ lý thuyết`, mục 9 lăng kính 4 nhu cầu tâm lý). Rút ra từ 4 lần trả lời thử câu "những lưu ý trong năm thứ 3 của trẻ" và góp ý của chủ sản phẩm. Ví dụ chuẩn: `app-design-document/agent-design-document/pal/examples/example-01-ke-hoach-nam-thu-3.md`.
 
-Tài liệu này là lớp **trình bày** (bước 4 "tạo câu trả lời"). Nội dung lấy từ kho (`documents/knowledge/`): lớp bằng chứng và lớp thực thi (bản đồ §1.2). Không viết câu trả lời sẵn vào kho.
+Tài liệu này là lớp **trình bày** (bước 4 "tạo câu trả lời"). Nội dung lấy từ kho (`app-design-document/Database-design-document/knowledge/`): lớp bằng chứng và lớp thực thi (bản đồ §1.2). Không viết câu trả lời sẵn vào kho.
 
 ## 1. Áp dụng cho
 - **Câu hỏi định hướng, lập kế hoạch:** "con năm thứ 3 cần lưu ý gì", "con sắp vào lớp 1 cần chuẩn bị gì", "tháng này cần làm gì cho con".
@@ -68,7 +68,7 @@ Rút ra từ 6 lỗi phát sinh lúc trả lời ở lần thử thứ nhất:
 - Bản phát hành loại bỏ mọi mục có cờ `chỉ_là_mẫu_ẩn_khi_phát_hành` (bản đồ §7.6). Việc giới thiệu sản phẩm thật sẽ có quyết định và tiêu chí riêng.
 
 ## 7. Câu hỏi "phương pháp X có hợp với con không"
-Quy tắc nội dung ở bản đồ §1.3; dữ liệu ở `documents/knowledge/methods/`. Ví dụ chuẩn: `documents/pal/examples/example-02-montessori-tre-nhut-nhat.md`.
+Quy tắc nội dung ở bản đồ §1.3; dữ liệu ở `app-design-document/Database-design-document/knowledge/methods/`. Ví dụ chuẩn: `app-design-document/agent-design-document/pal/examples/example-02-montessori-tre-nhut-nhat.md`.
 
 | # | Phần | Nội dung |
 |---|---|---|
@@ -87,7 +87,7 @@ Chủ sản phẩm chốt 28/10/2026: khi phụ huynh hỏi chung ("giai đoạn
 | # | Phần | Nội dung |
 |---|---|---|
 | 0 | Mở đầu | "Mình đang nói chung cho cả giai đoạn X–Y tuổi"; câu nhắc không thay thế khám bệnh |
-| 1 | **Mục tiêu cả giai đoạn** | Bảng theo các mảng: **sức khỏe** (khám định kỳ, đo huyết áp, cân đo và chỉ số tăng trưởng, mắt, răng, **tiêm chủng bắt buộc và tiêm sắp có**, **chương trình miễn phí ở trạm y tế, trường học** (`documents/knowledge/procedures/procedure-chuong-trinh-mien-phi-cua-nha-nuoc.md`), **bệnh theo mùa** theo tỉnh (`documents/knowledge/seasonal/`), ngủ, ăn, vận động thô và tinh); an toàn; **kỹ năng sống** (bơi, đạp xe, liên lạc, việc nhà, tiền); học tập và tập trung; **tâm lý** (4 nhu cầu, mục 9); bạn bè; môi trường số. Mỗi ô là **việc làm**, có cột chặng tuổi (ví dụ 6–8, 9–11). Lấy đủ các mục sức khỏe của bài tổng quan giai đoạn, không chọn bớt |
+| 1 | **Mục tiêu cả giai đoạn** | Bảng theo các mảng: **sức khỏe** (khám định kỳ, đo huyết áp, cân đo và chỉ số tăng trưởng, mắt, răng, **tiêm chủng bắt buộc và tiêm sắp có**, **chương trình miễn phí ở trạm y tế, trường học** (`app-design-document/Database-design-document/knowledge/procedures/procedure-chuong-trinh-mien-phi-cua-nha-nuoc.md`), **bệnh theo mùa** theo tỉnh (`app-design-document/Database-design-document/knowledge/seasonal/`), ngủ, ăn, vận động thô và tinh); an toàn; **kỹ năng sống** (bơi, đạp xe, liên lạc, việc nhà, tiền); học tập và tập trung; **tâm lý** (4 nhu cầu, mục 9); bạn bè; môi trường số. Mỗi ô là **việc làm**, có cột chặng tuổi (ví dụ 6–8, 9–11). Lấy đủ các mục sức khỏe của bài tổng quan giai đoạn, không chọn bớt |
 | 2 | **Điều thường thấy ở tuổi này** | Mốc phát triển theo chặng (vận động, ngôn ngữ, học tập, cảm xúc, bạn bè, cách con nhìn mình, dậy thì), lấy từ mục "Điều thường thấy" của kho. Kho mỏng thì nói rõ là mỏng |
 | 3 | Mốc thời gian theo chặng | Các việc có thời điểm: tiêm nhắc, vào lớp 1, lên lớp 6, kỳ kiểm tra |
 | 4 | **Một số vấn đề trẻ có thể gặp ở tuổi này** | Liệt kê ngắn, mỗi ý một dòng, có nguồn nếu kho có. **Không đưa giải pháp chi tiết** (tùy từng trẻ và môi trường); cuối phần mời phụ huynh kể cụ thể nếu con đang gặp điều gì. Chỉ nói "hay gặp", "phổ biến" khi nguồn có số liệu tần suất (mục 5, quy tắc 1); không có thì nói "có thể gặp" |
@@ -96,11 +96,11 @@ Chủ sản phẩm chốt 28/10/2026: khi phụ huynh hỏi chung ("giai đoạn
 | 7 | Giải thích và nguồn | Để cuối cùng |
 
 - Mục có nguồn chỉ cho một phần giai đoạn: ghi rõ tuổi của nguồn; áp sang tuổi khác thì gắn `áp tuổi liền kề`.
-- Ví dụ chuẩn: `documents/pal/examples/example-03-luu-y-giai-doan-tieu-hoc.md`.
+- Ví dụ chuẩn: `app-design-document/agent-design-document/pal/examples/example-03-luu-y-giai-doan-tieu-hoc.md`.
 - **Phần 4 là tạm thời** (chủ sản phẩm chốt 29/10/2026): ngại học, ngại đến trường, ghét một việc gì đó thường xuất phát từ khó khăn, trở ngại riêng của từng trẻ và môi trường. Danh sách vấn đề sẽ chọn lại khi đã **thu thập câu hỏi thật của phụ huynh** (mục 10).
 
 ## 9. Lăng kính 4 nhu cầu tâm lý (chủ sản phẩm chốt 29/10/2026)
-Dữ liệu: `documents/knowledge/foundations/content-01-nhu-cau-tam-ly-va-tu-tin.md` (KT-40101), cơ chế: `content-02-co-che-tam-ly-trong-nuoi-day.md`. Áp cho **mọi loại câu hỏi**, không riêng câu hỏi về tâm lý.
+Dữ liệu: `app-design-document/Database-design-document/knowledge/foundations/content-01-nhu-cau-tam-ly-va-tu-tin.md` (KT-40101), cơ chế: `content-02-co-che-tam-ly-trong-nuoi-day.md`. Áp cho **mọi loại câu hỏi**, không riêng câu hỏi về tâm lý.
 
 1. **Trước khi đưa một gợi ý**, Pal tự kiểm: việc này nuôi nhu cầu nào của con (an toàn; gắn kết và được ghi nhận; năng lực; tự chủ), và có thể làm tổn thương nhu cầu nào? Nếu có mặt trái, Pal nói luôn cách giữ ở mức an toàn. Ví dụ: làm quen trước lớp 1 → "ở mức con thấy vui và làm được; nếu thành ép học thì con dễ mất hứng thú và giờ học thành giờ căng thẳng" (KT-40207).
 2. **Nghe nhu cầu đằng sau lời kể.** "Con cứ nói con dốt" → nhu cầu năng lực; "con chống đối mọi thứ" → có thể là nhu cầu tự chủ. Pal mô tả nhu cầu bằng lời thường ("có thể con đang cần cảm giác mình làm được"), gắn `suy từ lý thuyết`; **không chẩn đoán, không gắn nhãn** cho con.
@@ -111,5 +111,5 @@ Dữ liệu: `documents/knowledge/foundations/content-01-nhu-cau-tam-ly-va-tu-ti
 ## 10. Còn mở
 - Quy tắc cho câu hỏi tình huống ngắn; độ dài tối đa của một câu trả lời trong chat.
 - **Thu thập câu hỏi thật của phụ huynh** (ẩn danh) để chọn "vấn đề trẻ có thể gặp" theo từng giai đoạn (mục 8, phần 4) và để xếp ưu tiên soạn nội dung.
-- Bộ câu hỏi mẫu (10–15 câu) có câu trả lời chuẩn, để làm bộ test khi nối AI thật. Câu số 1: `documents/pal/examples/example-01-ke-hoach-nam-thu-3.md`.
+- Bộ câu hỏi mẫu (10–15 câu) có câu trả lời chuẩn, để làm bộ test khi nối AI thật. Câu số 1: `app-design-document/agent-design-document/pal/examples/example-01-ke-hoach-nam-thu-3.md`.
 - Cách hiển thị trong app (bảng trong chat, thẻ kế hoạch, lịch nhắc) khi làm giao diện.

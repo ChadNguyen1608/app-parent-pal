@@ -16,7 +16,7 @@
 |---|---|---|
 | 1 | Sổ quyết định 15/11/2026 (`product-design-document/Owner_Decision_Log_20261115.md`) | D-xx |
 | 2 | Sổ ràng buộc `Constraint_Register_Approved_Decisions.md` (CRG) và các sổ APPROVED mà nó dẫn | CL-OD-xx (Consent Ledger), PBA-OD-xx (Purpose-bound Access), AP-OD-xx, CP-07, CAP-x, C-xx, OC-xx, REM-LB, REM-HRW, E-D04, B02 (bản REVIEW, chưa duyệt) |
-| 3 | `documents/pal/spec-quy-tac-lap-lich.md` (QT), `spec-quy-thoi-gian-va-tab-cua-con.md` (TAB) | QT L2, N3 |
+| 3 | `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md` (QT), `spec-quy-thoi-gian-va-tab-cua-con.md` (TAB) | QT L2, N3 |
 | 4 | User Flow 04.1 (UF1) và 04.2 (UF2) | G6, G7, G9; PA-xx, CA-xx; UF-Qxx |
 | 5 | BL 11.1, BL 11.2 | BR-xxx, BR-FAM-xxx |
 | 6 | `progress/Legal_Question_Pack.md` | LQ-xx |

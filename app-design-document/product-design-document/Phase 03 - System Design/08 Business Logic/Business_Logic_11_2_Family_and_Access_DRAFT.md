@@ -16,7 +16,7 @@
 |---|---|---|
 | 1 | Sổ quyết định 15/11/2026 (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`) | D-xx, OD-Ax |
 | 2 | Các sổ quyết định `*_APPROVED.md` qua sổ ràng buộc `Constraint_Register_Approved_Decisions.md` (CRG) | AP-OD-xx (Access Policy), P5-OD-xx, P5-R-FC, CL-OD-xx (Consent Ledger), B01-MS-OD-xx (Mode State), B01-CR-OD-xx, B01-PS-OD-xx, B01C-OD-xx, PBA-OD-xx (Purpose-bound Access), FR01-x, OD-03, REM-HRW, CAP-x, C-xx, OC-xx |
-| 3 | `documents/pal/spec-quy-tac-lap-lich.md` (QT), `spec-quy-thoi-gian-va-tab-cua-con.md` (TAB) | QT + mã (J, K, L, N), TAB §x |
+| 3 | `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md` (QT), `spec-quy-thoi-gian-va-tab-cua-con.md` (TAB) | QT + mã (J, K, L, N), TAB §x |
 | 4 | User Flow `04_User_Flow/User_Flow_04_1_Scheduling_Loop.md` (UF1) và `User_Flow_04_2_Remaining_Flows.md` (UF2) | F1…F5, G1…G10, PA-xx, CA-xx, UF-Qxx |
 | 5 | BL 11.1 | BR-xxx, EC-xx |
 | 6 | `progress/Legal_Question_Pack.md` | LQ-xx |
