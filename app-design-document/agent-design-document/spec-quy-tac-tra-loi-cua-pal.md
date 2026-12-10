@@ -217,13 +217,17 @@ Mức: 🔴 **Khẩn** (nguy hiểm tính mạng, an toàn ngay lúc này) · �
 ## 6. Gợi ý hoạt động
 
 ### 6.1 Thứ tự xét của bộ chọn (tool gợi ý)
-1. **Tuổi.**
-2. **Điểm khớp mục tiêu:** trụ cột Gốc 70, các Nhánh chia đều 30, ngưỡng 30. Ưu tiên yếu tố nhóm A, B theo bảng UT (LT-12).
-3. **Sức khỏe** (S6, S7, chỉ theo lời phụ huynh kể): `han_che_van_dong` chỉ giữ hoạt động nhẹ; `chan_thuong:<vùng>` bỏ hoạt động có vùng đó trong cột `vung_chiu_tai`; `can_nang_cao` để sau môn bật nhảy, chạy đường dài, đối kháng mạnh, cộng điểm môn ít va đập.
-4. **Chế độ trông** (R4–R6).
-5. **Cân đối** (mục Q).
-6. Kèm cảnh báo chấn thương mức cao (S4) và loại câu lạc bộ nếu cần cơ sở chuyên.
-7. Mỗi hoạt động bị loại kèm **lý do một câu** (R7, LT-09).
+
+Theo `spec-thuat-toan-goi-y-va-xep-lich-v0.md` v0.4 (10/12/2026, mục 4; hiện ở project Parent-Pal trên claude.ai). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
+
+1. **Lớp cứng:** dấu hiệu an toàn; chấn thương đúng vùng chịu tải (S6, S7, chỉ theo lời phụ huynh kể: `chan_thuong:<vùng>` bỏ hoạt động có vùng đó trong cột `vung_chiu_tai`); quy định pháp lý; hình thức bị khuyến cáo không dùng cho trẻ. Chỉ lớp này mới loại hẳn.
+2. **Tuổi theo biến thể:** `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không hạ hạng mà đổi biến thể, thêm điều kiện. `han_che_van_dong` chỉ giữ biến thể nhẹ; `can_nang_cao` ưu tiên môn ít va đập, để sau môn bật nhảy, chạy đường dài, đối kháng mạnh.
+3. **Chế độ trông** (R4–R6): chọn biến thể hợp khung giờ (tự chơi / với anh chị em, bạn / có người trông / có người chơi cùng) thay vì bỏ hoạt động.
+4. **Độ xám:** từ hoạt động và nét con thích, rải gợi ý qua 5–7 cấp tương đồng, có thể sang trụ cột khác; không lấy top theo độ giống. Chưa có sở thích: tháng đầu nếm thử mỗi lĩnh vực một chút.
+5. **Dải theo từng yếu tố** (chi phí, môi trường, thời gian đi đến cơ sở): `hop` / `hop_neu_dieu_chinh` / `can_nhac` / `chua_hop_luc_nay`. Thử biến thể trước, rồi kết luận theo yếu tố kém nhất còn lại. `chua_hop_luc_nay` không vào menu, chuyển sang danh sách "để sau".
+6. **Ưu tiên kỹ năng:** yếu tố nhóm A, B theo bảng UT (LT-12); kỹ năng nhóm B theo đợt giáo trình của học kỳ (UT-R03).
+7. **Đầu ra:** menu 4–6 hoạt động [MĐ], rải qua ít nhất 3 cấp tương đồng và 2 nhóm hoạt động. Thứ tự hiển thị: con muốn → dùng được nếp sẵn có → tải thấp hơn → ít tốn kém. Mỗi mục có một câu lý do; mỗi hoạt động bị loại kèm **lý do một câu** (R7, LT-09). Kèm cảnh báo chấn thương mức cao (S4) và loại câu lạc bộ nếu cần cơ sở chuyên.
+8. **Khi kho chưa có dữ liệu** cho bước 2, 4, 5 (nét hoạt động, bảng biến thể: HO-01, HO-04): dùng trường hiện có (`age_min`, `age_max`, `participants`, `can_nguoi_choi_cung`, `supervision`, `cost_level`, `location`) và nói rõ đây là gợi ý sơ bộ.
 
 ### 6.2 Cân đối (QT-CD-01) [MĐ]
 
