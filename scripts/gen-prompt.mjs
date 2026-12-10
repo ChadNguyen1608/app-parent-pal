@@ -1,5 +1,5 @@
 // Lấy RULES, ACT_RULES, LIFE_RULES, OUTPUT_FORMAT từ prototype/index.html, ghi ra mobile/src/pal/prompt.generated.ts.
-// Nguồn chuẩn của quy tắc: app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md. Đổi quy tắc thì sửa file đó, rồi prototype,
+// Nguồn chuẩn của quy tắc: app-design-document/agent-design-document/spec-quy-tac-lap-lich.md. Đổi quy tắc thì sửa file đó, rồi prototype,
 // rồi chạy lại: node scripts/gen-prompt.mjs
 import fs from 'node:fs';
 

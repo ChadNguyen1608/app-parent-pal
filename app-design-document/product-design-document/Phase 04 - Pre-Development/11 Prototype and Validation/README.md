@@ -3,7 +3,7 @@
 Một trang HTML duy nhất (`index.html`), chạy dưới dạng artifact trên claude.ai. Dùng để thử tính năng lập kế hoạch và thời khóa biểu cho trẻ 6–15 tuổi.
 
 - **Trạng thái:** bản thử nghiệm, chưa phải app phát hành. Người viết: AI (Claude), theo trao đổi với chủ sản phẩm.
-- **Quy tắc Pal dùng:** `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md` (nguồn chuẩn). Đặc tả giao diện: `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/spec-quy-thoi-gian-va-tab-cua-con.md`. Khi đổi quy tắc, sửa file quy tắc trước rồi mới sửa prompt trong `index.html`.
+- **Quy tắc Pal dùng:** `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md` (nguồn chuẩn). Đặc tả giao diện: `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/spec-quy-thoi-gian-va-tab-cua-con.md`. Khi đổi quy tắc, sửa file quy tắc trước rồi mới sửa prompt trong `index.html`.
 
 ## Có gì
 
@@ -32,7 +32,7 @@ Một trang HTML duy nhất (`index.html`), chạy dưới dạng artifact trên
 
 ## Khác biệt với spec quy tắc từ 15/11/2026
 
-Theo quyết định D-14 (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`), `index.html` **giữ nguyên** làm mốc cũ, không sửa theo các quyết định mới. Khi chuyển sang app, chỗ nào dưới đây khác thì theo `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md`.
+Theo quyết định D-14 (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`), `index.html` **giữ nguyên** làm mốc cũ, không sửa theo các quyết định mới. Khi chuyển sang app, chỗ nào dưới đây khác thì theo `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md`.
 
 | Chỗ trong bản thử | Spec từ 15/11/2026 | Quy tắc, quyết định |
 |---|---|---|

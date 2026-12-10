@@ -1,7 +1,7 @@
 # Ví dụ 02: "Con tôi khá nghịch ngợm và nhút nhát, Montessori có phù hợp không? Trường nào ở Hà Nội 3–5 triệu/tháng có phương pháp này?"
 
 - **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt · **Ngày:** 28/10/2026
-- **Áp dụng:** `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` mục 7; bản đồ §1.1 (thông tin chưa kiểm chứng), §1.3 (tư vấn phương pháp).
+- **Áp dụng:** `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` mục 7; bản đồ §1.1 (thông tin chưa kiểm chứng), §1.3 (tư vấn phương pháp).
 - **Dữ liệu dùng:** `app-design-document/Database-design-document/knowledge/methods/content-01-montessori.md`; khí chất: `app-design-document/Database-design-document/knowledge/by-age/age-00-06-early-childhood/content-00-tong-quan-0-6-tuoi.md` mục 4.7.
 - **Phần trường học:** tra mạng ngày 28/10/2026, ghi vào `app-design-document/Database-design-document/knowledge/ref-hang-doi-kiem-chung.md` (CK-001, CK-002).
 

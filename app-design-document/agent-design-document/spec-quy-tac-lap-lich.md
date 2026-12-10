@@ -21,7 +21,7 @@ Cập nhật: 11/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill 
 - Skill `lap-lich-sinh-hoat-tre`.
 - Các tài liệu khác (spec, guide) chỉ dẫn về đây, không chép lại quy tắc.
 
-**File này và thuật toán.** File này ghi quy tắc. Cách chạy (lớp gợi ý, lớp xếp lịch, khoảng trống, thùng tải, thứ tự ưu tiên, vòng đời hoạt động, kiểm thử) ở `spec-thuat-toan-goi-y-va-xep-lich.md`. Đầu vào: `app-design-document/Database-design-document/knowledge/procedure-dau-vao-goi-y-xep-lich.md`.
+**File này và thuật toán.** File này ghi quy tắc. Cách chạy (lớp gợi ý, lớp xếp lịch, khoảng trống, thùng tải, thứ tự ưu tiên, vòng đời hoạt động, kiểm thử) ở `spec-thuat-toan-goi-y-va-xep-lich.md`. Đầu vào: `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md`.
 
 **Mức căn cứ** ghi sau mỗi quy tắc:
 - **[NC]**: có nghiên cứu hoặc khuyến nghị của tổ chức chuyên môn (nguồn ở cuối file).

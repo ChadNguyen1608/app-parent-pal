@@ -4,7 +4,7 @@
 - **Tuổi áp dụng:** chủ yếu mầm non (khoảng 3–6 tuổi); có cả lớp nhà trẻ và tiểu học
 - **Người soạn:** AI (Claude) · **Trạng thái:** nháp · **Ngày tra cứu:** 28/10/2026 · **Hạn rà soát:** 10/2027
 - **Quy trình:** 3 agent tìm nguồn, 1 agent khác mở lại và chấm từng nhận định (bản đồ §8). Chỉ dùng nhận định "khớp", hoặc "khớp một phần" đã sửa theo ghi chú.
-- Mẫu bài: bản đồ §7.9. Cách Pal dùng bài này: bản đồ §1.3, `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` mục 7.
+- Mẫu bài: bản đồ §7.9. Cách Pal dùng bài này: bản đồ §1.3, `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` mục 7.
 
 ## Tóm tắt cho Pal
 

@@ -228,8 +228,8 @@ Tổng số bản sao: 152.
 
 | Nguồn (đường dẫn từ gốc repo) | Bản sao |
 | --- | --- |
-| [app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md](../../documents/pal/spec-quy-tac-lap-lich.md) | [spec-quy-tac-lap-lich.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/spec-quy-tac-lap-lich.md) |
-| [app-design-document/agent-design-document/pal/ref-tai-va-phuc-hoi-trong-ngay.md](../../documents/pal/ref-tai-va-phuc-hoi-trong-ngay.md) | [ref-tai-va-phuc-hoi-trong-ngay.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/ref-tai-va-phuc-hoi-trong-ngay.md) |
+| [app-design-document/agent-design-document/spec-quy-tac-lap-lich.md](../../documents/pal/spec-quy-tac-lap-lich.md) | [spec-quy-tac-lap-lich.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/spec-quy-tac-lap-lich.md) |
+| [app-design-document/agent-design-document/ref-tai-va-phuc-hoi-trong-ngay.md](../../documents/pal/ref-tai-va-phuc-hoi-trong-ngay.md) | [ref-tai-va-phuc-hoi-trong-ngay.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/ref-tai-va-phuc-hoi-trong-ngay.md) |
 
 ### Phase 04 - Pre-Development / 11 Prototype and Validation
 
@@ -248,7 +248,7 @@ Tổng số bản sao: 152.
 
 | Nguồn (đường dẫn từ gốc repo) | Bản sao |
 | --- | --- |
-| [app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md](../../documents/pal/guide-cach-pal-tra-loi.md) | [guide-cach-pal-tra-loi.md](Phase%2005%20-%20Development/16%20AI%20Agent%20and%20Integrations/guide-cach-pal-tra-loi.md) |
+| [app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md](../../documents/pal/guide-cach-pal-tra-loi.md) | [guide-cach-pal-tra-loi.md](Phase%2005%20-%20Development/16%20AI%20Agent%20and%20Integrations/guide-cach-pal-tra-loi.md) |
 
 ### Phase 06 - Testing and QA / 19 End-to-End and Automated Testing
 
