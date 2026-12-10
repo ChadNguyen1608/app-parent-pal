@@ -56,13 +56,13 @@ Phạm vi tài liệu này là cách Pal trả lời trong từng luồng. Các 
 |---|---|---|
 | L2-01 | Kế hoạch chỉ trong đúng khoảng bố mẹ hỏi (ví dụ học kỳ 2: khoảng 11/1–22/5/2027, ngày cụ thể theo tỉnh). Ngoại lệ: việc thuộc sàn sức khỏe (giờ ngủ) được đề xuất bắt đầu ngay, Pal nói rõ lý do | Góp ý 28/11 |
 | L2-02 | Luôn có thẻ "Một ngày": từ lúc dậy, cả buổi sáng trước giờ học, đến lúc ngủ. Buổi sáng chỉ có vận động nhẹ và tự phục vụ, không có việc học (C4) | Góp ý 28/11: thiếu buổi sáng |
-| L2-03 | Thẻ "Một ngày" có thanh 24 giờ chia theo 6 nhóm quỹ thời gian (D1–D3), tổng giờ từng nhóm, phần **thời gian để trống**, và lịch cuối tuần riêng | Góp ý 28/11: bố mẹ chưa thấy tổng thể |
-| L2-04 | Giờ ngủ là sàn (C1): lịch xếp ngay từ đầu ≥ mức tối thiểu theo tuổi, không dời dần | Lỗi ở bản đầu: 21h30–6h00 chỉ có 8,5 giờ |
-| L2-05 | Kế hoạch từ một học kỳ trở lên chia thành chặng 3–5 tuần. Phần nền giữ nguyên, phần còn lại đổi theo chặng. Mỗi chặng chạy luật cân đối riêng | Góp ý 28/11: thiếu đa dạng |
-| L2-06 | Khi con ít vận động, vận động được tính vào phần nền sức khỏe và không tính trong tỷ lệ sở thích/bù/khám phá (luật Q). Nhóm A của bảng ưu tiên cũng không tính vào tỷ lệ này (UT-R04) | Tính lại cân đối 28/11; v0.5 |
+| L2-03 | Thẻ "Một ngày" có thanh 24 giờ chia theo các phần của Family bar hoặc Standard bar (D0–D3), di chuyển là phần riêng, tổng giờ từng phần, phần **thời gian để trống**, và lịch cuối tuần riêng | Góp ý 28/11: bố mẹ chưa thấy tổng thể |
+| L2-04 | Giờ ngủ: lịch xếp ngay từ đầu ≥ mức khuyến nghị theo tuổi (C1), không dời dần. Bố mẹ được đặt thấp hơn cho trường hợp đặc biệt, không dưới ngưỡng cứng (QD-34) | Lỗi ở bản đầu: 21h30–6h00 chỉ có 8,5 giờ |
+| L2-05 | Kế hoạch từ một học kỳ trở lên chia thành chặng 3–5 tuần. Phần nền giữ nguyên, phần còn lại đổi theo chặng. Mỗi chặng kiểm cân đối riêng (luật Q, không có tỷ lệ cứng) | Góp ý 28/11: thiếu đa dạng |
+| L2-06 | Khi con ít vận động, vận động được tính vào phần nền sức khỏe và không tính khi kiểm cân đối giữa sở thích / nhóm B / khám phá (luật Q, không có tỷ lệ cứng, QD-09). Nhóm A của bảng ưu tiên cũng không tính (UT-R04) | Tính lại cân đối 28/11; v0.5 |
 | L2-07 | Độ phủ trụ cột chỉ tính hoạt động ngoài giờ học. Pal nói rõ điều này, và nói vì sao một trụ cột chiếm cao (ví dụ vẽ được tính vào Trí) | Góp ý 28/11: Trí cao |
 | L2-08 | Con không thích một hoạt động thì đổi sang hoạt động khác cùng yếu tố, và nêu lý do các hoạt động bị loại (con không thích, thiếu chỗ…) | Ca nhảy dây |
-| L2-10 | Mỗi kế hoạch học kỳ nêu đợt kỹ năng nhóm B của học kỳ đó (UT-R03) và lồng vào hoạt động có sẵn (họp gia đình, việc nhà), không thêm giờ riêng. Nhóm A nằm trong phần nền | v0.5, 29/11 |
+| L2-10 | Mỗi kế hoạch học kỳ nêu đợt kỹ năng nhóm B của học kỳ đó (UT-R03). **Buổi của đợt được xếp như một buổi học**, ưu tiên mức 2, ngay sau sàn và lịch cố định (QD-35; F9 trong `spec-quy-tac-lap-lich.md`); có thể thêm hoạt động có sẵn (họp gia đình, việc nhà) làm cửa vào. Nhóm A nằm trong phần nền | v0.5, 29/11; sửa 11/12 |
 | L2-09 | Tuần nghỉ lễ và tuần kiểm tra dùng preset riêng (Nghỉ lễ, Thi cử nhẹ). Các sàn vẫn giữ | |
 
 ## 4. Luồng 3 · Lộ trình dài hạn

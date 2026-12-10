@@ -17,17 +17,17 @@ Thanh dưới có 3 tab:
 
 ## 1. Nguyên tắc chung
 
-1. **Pal là người tư vấn, không chỉ làm theo yêu cầu.** Nguyên tắc cân bằng được ưu tiên hơn yêu cầu của phụ huynh. Khi yêu cầu lệch nguyên tắc, Pal khuyến cáo **đúng một lần**, ngay lúc phụ huynh chọn, rồi tôn trọng lựa chọn đó.
+1. **Pal là người tư vấn, không chỉ làm theo yêu cầu.** Pal không tự đề xuất phương án lệch nguyên tắc cân bằng, nhưng **bố mẹ chốt lịch cuối cùng** (QD-11). Khi yêu cầu lệch nguyên tắc, Pal khuyến cáo **đúng một lần**, ngay lúc phụ huynh chọn, rồi tôn trọng lựa chọn đó.
 2. **Ba lớp quyết định:**
 
 | Lớp | Ai quyết | Nội dung |
 |---|---|---|
-| Sàn cố định | Không ai chỉnh | Ngủ không dưới mức tối thiểu theo tuổi; sau giờ học có ít nhất 15 phút chơi tự do; nghỉ 3–5 phút giữa hai khối học; không bỏ bữa; không phạt thể chất; không dùng đồ ăn để thưởng hay phạt |
-| Quỹ thời gian | Bố mẹ chỉnh; con được đề xuất | 6 nhóm hoạt động, hai cột: ngày đi học và cuối tuần. Bố mẹ nhập **một con số** (giờ) cho 3 nhóm, cộng mức tối đa cho màn hình. Pal được xê dịch ±30 phút khi xếp lịch |
-| Thứ tự trong ngày | Pal | Nghỉ phục hồi trước khi học, không có hai khối tải cao liền nhau, chia phiên học theo độ tập trung, khoảng cách bữa, khối nhẹ trước giờ ngủ. Pal tự sửa lỗi thứ tự, không hỏi lại phụ huynh |
+| Sàn | Công cụ tự động xếp lịch giữ; bố mẹ sửa tay thì chỉ có dòng trạng thái. **Ngưỡng cứng giờ ngủ** và lớp an toàn: không ai vượt | Ngủ đủ mức khuyến nghị theo tuổi, không dưới ngưỡng cứng (tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ); sau giờ học có ít nhất 15 phút chơi tự do, tính sau khi trừ di chuyển; hai khối học thuần nghỉ 15–30 phút, di chuyển không tính là nghỉ; không bỏ bữa; không phạt thể chất; không dùng đồ ăn để thưởng hay phạt. Chi tiết: mục C của `spec-quy-tac-lap-lich.md` |
+| Quỹ thời gian | Tài khoản subscribe: bố mẹ chỉnh **Family bar**; con được đề xuất. Không subscribe: Standard bar do app quy định, chỉ để hiện dòng trạng thái | Family bar là **tỷ lệ** học tập / rèn luyện-phát triển / thư giãn, cộng giờ ngủ và mức tối đa màn hình, hai cột ngày đi học và cuối tuần; app quy ra giờ. Ăn uống, vệ sinh và di chuyển nằm ngoài tỷ lệ. Công cụ được xê dịch ±30 phút khi xếp lịch (mục D của `spec-quy-tac-lap-lich.md`). Bảng 6 nhóm ở mục 2 là cách hiển thị trên thanh 24 giờ |
+| Thứ tự trong ngày | Pal | Nghỉ phục hồi trước khi học, thùng tải theo hỗn hợp của từng khối (F2, F3), thứ tự ưu tiên khi các khối tranh nhau (F9), không lấp mọi khoảng hở (F8), chia phiên học theo độ tập trung, khoảng cách bữa, khối nhẹ trước giờ ngủ. Pal tự sửa lỗi thứ tự, không hỏi lại phụ huynh |
 
 3. **Màu cảnh báo chỉ hiện ở bảng quỹ thời gian.** Lịch chi tiết không có màu. Cảnh báo là **một dòng chữ có biểu tượng, nằm ngay dưới ô nhập**, gồm số hiện tại, mốc tham khảo và nguồn. Mốc chưa có nguồn thì ghi "mặc định của Pal". Không dùng hộp thoại bật lên.
-4. **Trần mềm:** dòng cảnh báo đỏ có nút "Giữ mức này" (trừ ô Ngủ: không có nút, lịch luôn xếp ngủ ≥ mức tối thiểu; D-02). Khi bố mẹ bấm, ô vẫn màu đỏ, dòng chữ đổi thành "bố mẹ đã xác nhận", và Pal không nhắc lại.
+4. **Trần mềm:** dòng cảnh báo đỏ có nút "Giữ mức này" (trừ ô Ngủ: không có nút; ô không nhận số dưới ngưỡng cứng; từ ngưỡng cứng đến dưới mức khuyến nghị thì lịch xếp theo số bố mẹ đặt; D-02, QD-34). Khi bố mẹ bấm, ô vẫn màu đỏ, dòng chữ đổi thành "bố mẹ đã xác nhận", và Pal không nhắc lại.
 5. **Tín hiệu mới từ con không tính là nhắc lại.** Ví dụ: con báo "Rất mệt" nhiều ngày liền, báo đói, than không có thời gian chơi. Pal báo bố mẹ theo **xu hướng**, không chép nguyên văn lời con, kèm một đề xuất cụ thể. Riêng mệt: chỉ tổng hợp trong báo cáo cuối tuần, không báo lẻ tẻ (D-03; quy tắc L2).
 
 ## 2. Quỹ thời gian: 6 nhóm
@@ -52,8 +52,8 @@ Thanh dưới có 3 tab:
 | Học thêm và tập luyện ngoài trường | Cố định, lấy từ **khung Hoạt động của con** (giờ học + đi lại); không nhập tay |
 | Học và rèn luyện ở nhà | Bố mẹ nhập số giờ. **Không chấm màu** |
 | Ăn uống, vệ sinh, việc cá nhân | Bố mẹ nhập số giờ |
-| Ngủ | Bố mẹ nhập số giờ (không thấp hơn mức tối thiểu theo tuổi) |
-| Chơi tự do, vận động vui, nghỉ ngơi | **App tự tính**: 24 giờ trừ các nhóm trên, cộng một nửa giờ ăn |
+| Ngủ | Bố mẹ nhập số giờ (không thấp hơn ngưỡng cứng; dưới mức khuyến nghị thì hiện cam hoặc đỏ) |
+| Chơi tự do, vận động vui, nghỉ ngơi | **App tự tính**: 24 giờ trừ các nhóm trên. Giờ ăn không cộng vào nghỉ (ăn uống nằm ngoài tỷ lệ, QD-34); di chuyển không tính là nghỉ |
 | ↳ Màn hình giải trí | Bố mẹ nhập mức tối đa |
 
 - Pal xê dịch ±30 phút quanh số bố mẹ nhập. Giờ ngủ không được thấp hơn số đã nhập quá 30 phút.
@@ -66,7 +66,7 @@ Xem bảng ngưỡng ở mục D của `spec-quy-tac-lap-lich.md`. Màu xét the
 
 ### 2.3 Khung Hoạt động của con
 
-- Mỗi thẻ gồm: tên, loại, các thứ trong tuần, giờ, thời lượng, đi lại, địa điểm, ghi chú. Đầu khung có dải T2…CN, cuối khung có tổng giờ mỗi tuần.
+- Mỗi thẻ gồm: tên, loại, các thứ trong tuần, giờ, thời lượng, đi lại, địa điểm, ghi chú. Thẻ có địa điểm ngoài nhà thì **đi lại là bắt buộc**, hỏi ngay khi tạo thẻ (khoảng phút và cách đi); chưa có thì khoảng hở trước và sau thẻ bị khóa, không coi là thời gian trống (QD-32). Đầu khung có dải T2…CN, cuối khung có tổng giờ mỗi tuần.
 - Pal tạo thẻ khi bố mẹ kể trong trò chuyện. Thẻ vừa tạo có viền xanh và nhãn "● Pal vừa ghi".
 - Bố mẹ tự sửa, xóa hoặc thêm được. Sau khi tự sửa, khung hiện "Lịch tuần chưa cập nhật" kèm nút "Nhờ Pal cập nhật lịch".
 

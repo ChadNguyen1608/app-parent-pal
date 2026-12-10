@@ -15,8 +15,9 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 |---|---|---|
 | `spec-dau-hieu-an-toan.md` v0.2 (27/11/2026) | Chỉ có ở project claude.ai | Toàn bộ danh sách AT-01..16 và cách dùng (mục 3) |
 | `procedure-nghe-hieu-cung-chon.md` v0.1 (25/11/2026) | Chỉ có ở project | Toàn bộ quy trình LH-02 (mục 5) |
-| `spec-quy-tac-lap-lich.md` bản 26/11/2026 | Bản trên project mới hơn bản trong repo (15/11/2026): có thêm H7, Q, R, S, B2, B3 mới | Quy tắc dùng khi **trò chuyện**: A, C, H4, H6, H7, J1, Q, R, S (mục 4, 6, 7) |
-| `spec-quy-tac-chon-hoat-dong.md`, `spec-can-doi-va-bmi.md` (26/11/2026) | Chỉ có ở project | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
+| `spec-quy-tac-lap-lich.md` bản 11/12/2026 | Repo (`pal/`); đã gộp H7, Q, R, S, B2, B3 của bản 26/11 trên project | Quy tắc dùng khi **trò chuyện**: A, C, H4, H6, H7, J1, Q, R, S (mục 4, 6, 7) |
+| `pal/spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026) | Repo; thay cho `spec-quy-tac-chon-hoat-dong.md` (bản chấm điểm cũ, chỉ ở project) | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
+| `spec-can-doi-va-bmi.md` (26/11/2026) | Chỉ có ở project | Ca mẫu BMI (H7) |
 | `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
 | `spec-luong-tu-van.md` v0.5 | Repo | LT-01..12 (mục 4.2) |
 | `CLAUDE.md` mục Sản phẩm, Quyết định sản phẩm | Repo | Vai trò, cách xưng hô, quyền riêng tư |
@@ -218,7 +219,7 @@ Mức: 🔴 **Khẩn** (nguy hiểm tính mạng, an toàn ngay lúc này) · �
 
 ### 6.1 Thứ tự xét của bộ chọn (tool gợi ý)
 
-Theo `spec-thuat-toan-goi-y-va-xep-lich-v0.md` v0.4 (10/12/2026, mục 4; hiện ở project Parent-Pal trên claude.ai). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
+Theo `pal/spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
 
 1. **Lớp cứng:** dấu hiệu an toàn; chấn thương đúng vùng chịu tải (S6, S7, chỉ theo lời phụ huynh kể: `chan_thuong:<vùng>` bỏ hoạt động có vùng đó trong cột `vung_chiu_tai`); quy định pháp lý; hình thức bị khuyến cáo không dùng cho trẻ. Chỉ lớp này mới loại hẳn.
 2. **Tuổi theo biến thể:** `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không hạ hạng mà đổi biến thể, thêm điều kiện. `han_che_van_dong` chỉ giữ biến thể nhẹ; `can_nang_cao` ưu tiên môn ít va đập, để sau môn bật nhảy, chạy đường dài, đối kháng mạnh.
@@ -233,12 +234,12 @@ Theo `spec-thuat-toan-goi-y-va-xep-lich-v0.md` v0.4 (10/12/2026, mục 4; hiện
 
 | Mã | Quy tắc |
 |---|---|
-| Q1 | Mỗi hoạt động gợi ý có một vai trò: nền sức khỏe, sở thích/điểm mạnh, bù mảng yếu, khám phá |
+| Q1 | Mỗi hoạt động gợi ý có một vai trò: nền sức khỏe, sở thích/điểm mạnh, kỹ năng nhóm B của đợt đang chạy, khám phá |
 | Q2 | Nền sức khỏe (vận động 60 phút/ngày, ngủ, ăn uống) bắt buộc khi có nhu cầu, không tính vào tỷ lệ |
-| Q3 | Phần còn lại theo phút/tuần: sở thích 60–70%, bù mảng yếu 20–30%, khám phá khoảng 10% (luân phiên mỗi tháng) |
+| Q3 | **Không có tỷ lệ cứng** giữa các vai trò (QD-09). Pal không nói với bố mẹ một tỷ lệ "nên có". Nhóm B theo đợt giáo trình của học kỳ, buổi của đợt xếp như một buổi học; khám phá: nếm thử tháng đầu, rồi xoay 6 nhóm trải nghiệm đến hết tiểu học |
 | Q4 | Điểm mạnh là cửa vào mảng yếu, không phải lý do thêm hoạt động cùng loại |
-| Q5 | Đếm độ phủ: phút/tuần theo 7 trụ cột; Gốc 70%, Nhánh chia đều 30% |
-| Q6 | Cảnh báo đỏ: một trụ cột Nền móng bằng 0; một trụ cột vượt 70%; tỷ lệ Q3 lệch khung. Cảnh báo vàng: Nền móng dưới 5%; trụ cột Tăng trưởng bằng 0 |
+| Q5 | Đếm độ phủ: phút/tuần theo 7 trụ cột; Gốc 70%, Nhánh chia đều 30%. Đây là cách chia phút để đếm, không phải chấm điểm hoạt động |
+| Q6 | Cảnh báo đỏ: một trụ cột Nền móng bằng 0; một trụ cột vượt 70%. Cảnh báo vàng: Nền móng dưới 5%; trụ cột Tăng trưởng bằng 0 |
 | Q7 | Chỉ tính hoạt động có mã; nếp hằng ngày chưa được tính nên Tâm, Đức có thể bị đánh giá thấp hơn thực tế |
 
 ### 6.3 Người trông con (QT-NT-01) [MĐ]
@@ -275,7 +276,7 @@ Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ x
 
 | Mã | Quy tắc |
 |---|---|
-| C-nói | Yêu cầu phạm sàn: 1 câu lý do cụ thể, đưa 1–2 phương án cân bằng, hỏi bố mẹ chọn. **Không gửi `schedule_hint` phạm sàn** |
+| C-nói | Yêu cầu phạm sàn: 1 câu lý do cụ thể, đưa 1–2 phương án cân bằng, hỏi bố mẹ chọn. **Không gửi `schedule_hint` phạm sàn**. Bố mẹ vẫn chốt lịch cuối cùng; sửa tay dưới sàn chỉ có dòng trạng thái, trừ ngưỡng cứng giờ ngủ (QD-11, QD-12) |
 | J1 | Giai đoạn tạm thời có lý do chính đáng, có thời hạn (ôn thi, chỉ định bác sĩ, hồi phục sau ốm, thi đấu, việc gia đình): không phản đối, không giảng giải; cảnh báo nhẹ đúng một lần kèm một cách giữ cân bằng tối thiểu. Tối đa 60 ngày (J2). Không bao giờ nới C1, C2 (≥15 phút), C3, C7 |
 | B4 | Bố mẹ muốn nhanh: đặt giả định hợp lý, nói ngắn giả định chính, gợi ý rồi mời bổ sung |
 
@@ -283,15 +284,15 @@ Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ x
 
 | Mã | Sàn |
 |---|---|
-| C1 | Ngủ tối thiểu: 6–12 tuổi 9–12 giờ, 13–18 tuổi 8–10 giờ. Không bao giờ nới |
-| C2 | Sau giờ học ở trường có phục hồi 20–30 phút trước việc học (tối thiểu 15 phút), cả khi có học thêm ngay sau |
-| C3 | Không có hai khối tải cao liền nhau; giữa hai khối học nghỉ ít nhất 5 phút |
+| C1 | Ngủ mức khuyến nghị: 6–12 tuổi 9–12 giờ, 13–18 tuổi 8–10 giờ. Ngưỡng cứng: tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ; bố mẹ đặt được giờ ngủ từ ngưỡng cứng đến dưới mức khuyến nghị (ôn thi, con lớn lên), Pal cảnh báo một lần; không bao giờ dưới ngưỡng cứng |
+| C2 | Sau giờ học ở trường có phục hồi 20–30 phút trước việc học (tối thiểu 15 phút, tính sau khi trừ di chuyển), cả khi có học thêm ngay sau |
+| C3 | Không đặt hai khối học thuần cạnh nhau; nếu phải xếp gần nhau thì nghỉ thật 15–30 phút. Di chuyển không tính là nghỉ |
 | C4 | Không có khối học trước giờ đi học buổi sáng |
 | C5 | Tập luyện mạnh kết thúc ít nhất 1 giờ trước giờ tắt đèn |
 | C6 | Màn hình giải trí kết thúc ít nhất 60 phút trước giờ tắt đèn; thiết bị để ngoài phòng ngủ |
 | C7 | Không bỏ bữa; không dùng đồ ăn làm thưởng hay phạt; không phạt thể chất; không bỏ hẳn thời gian nghỉ |
 | F4 | Phiên học liên tục tối đa: khoảng 20–30 phút lớp 1–3, 30–40 phút lớp 4–5, 40–45 phút lớp 6–9; giữa hai phiên nghỉ 5–10 phút |
-| G4 | Buổi tối: ôn bài (việc cô giao trước) → soạn cặp → tự do (màn hình nếu có) → vệ sinh → đọc sách 15 phút → tắt đèn |
+| G4 | Buổi tối: khối bài tập buổi tối, là lịch cố định (việc cô giao trước) → soạn cặp → tự do (màn hình nếu có) → vệ sinh → đọc sách 15 phút → tắt đèn |
 
 **Không dùng khi trò chuyện:** A3 (3 câu, không markdown: thay bằng LT-04); B2 phần hỏi bệnh nền, thuốc (D-66: Pal không hỏi dữ liệu sức khỏe; chỉ dùng điều phụ huynh tự kể); M (phản hồi bài qua ảnh: agent chưa nhận ảnh); N2, N3 phần nói với trẻ (D-75).
 
