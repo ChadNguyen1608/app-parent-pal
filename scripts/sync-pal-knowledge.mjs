@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// D-69: chép một TẬP NHỎ từ documents/knowledge vào Edge Function pal-chat (Deno chỉ nạp mã trong supabase/functions/).
+// D-69: chép một TẬP NHỎ từ app-design-document/Database-design-document/knowledge vào Edge Function pal-chat (Deno chỉ nạp mã trong supabase/functions/).
 // Lấy mục "Ở tuổi này con cần gì (tóm tắt)" của từng file chặng tuổi, ghi vào backend/supabase/functions/_shared/knowledge/pal-knowledge.ts.
 // Nội dung là NHÁP, người soạn AI, CHƯA DUYỆT (CLAUDE.md "Nội dung do AI soạn ... không được tự chuyển sang đã duyệt").
 // Bản đầu KHÔNG tìm kiếm vector: pal-chat chọn đoạn theo tuổi của con. TODO: kho đầy đủ (cả bài từng nhóm), tìm theo chủ đề, nguồn NG-xxx.
@@ -10,7 +10,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const BY_AGE = 'documents/knowledge/by-age';
+const BY_AGE = 'app-design-document/Database-design-document/knowledge/by-age';
 // [thư mục, file, tuổi nhỏ nhất, tuổi lớn nhất (số tuổi tròn của hồ sơ con), nhãn]
 const FILES = [
   ['age-00-06-early-childhood', 'content-01-so-sinh-0-1-thang.md', 0, 0, '0–1 tháng'],
@@ -43,7 +43,7 @@ const bands = FILES.map(([dir, f, min, max, label]) => {
   return { file: rel, label, minAge: min, maxAge: max, text: section(readFileSync(join(ROOT, rel), 'utf8'), rel) };
 });
 
-const out = `// SINH TỰ ĐỘNG bởi scripts/sync-pal-knowledge.mjs từ documents/knowledge/by-age. KHÔNG SỬA TAY: sửa tài liệu rồi chạy lại script.
+const out = `// SINH TỰ ĐỘNG bởi scripts/sync-pal-knowledge.mjs từ app-design-document/Database-design-document/knowledge/by-age. KHÔNG SỬA TAY: sửa tài liệu rồi chạy lại script.
 // NHÁP, người soạn: AI, CHƯA DUYỆT. Chỉ là tóm tắt "Ở tuổi này con cần gì" theo chặng tuổi; chưa phải kho đầy đủ.
 export const PAL_KNOWLEDGE_LABEL = 'nháp, người soạn AI, chưa duyệt';
 export interface KnowledgeBand { file: string; label: string; minAge: number; maxAge: number; text: string }

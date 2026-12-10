@@ -55,7 +55,7 @@ Bản thử Expo cũ (đồng hành trò chuyện, trước 28/10/2026) nằm �
 - **Lớp an toàn chạy trước AI.** Tin nhắn khẩn chỉ trả thông tin hỗ trợ (111, 113, 115), không gọi Claude.
 - **Quyền truy cập dữ liệu:** dù chỉ có một mã gia đình, vẫn bật Postgres RLS theo `family_id` ngay từ đầu (khóa anon của Supabase là công khai). Cấu trúc bảng chừa chỗ cho phạm vi riêng và cả nhà của phương án B.
 - **Dữ liệu trẻ:** chỉ lưu sự kiện vào/ra vùng, không lưu chuỗi toạ độ. Ảnh và ghi âm có hạn xóa (mặc định 30 ngày, đề xuất nội bộ). Gia đình test ký phiếu đồng ý trước khi cài (chủ sản phẩm lo).
-- **Quy tắc của Pal:** nguồn chuẩn là `documents/pal/spec-quy-tac-lap-lich.md`. Đổi quy tắc thì sửa file đó trước, rồi mới sửa prompt trong `mobile/src/pal/`, `prototype/index.html` và skill `lap-lich-sinh-hoat-tre`.
+- **Quy tắc của Pal:** nguồn chuẩn là `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md`. Đổi quy tắc thì sửa file đó trước, rồi mới sửa prompt trong `mobile/src/pal/`, `prototype/index.html` và skill `lap-lich-sinh-hoat-tre`.
 - **Không popup.** Cảnh báo hiện một lần, nằm trong trang (giống bản thử web). Mỗi cảnh báo ghi rõ lý do hoặc mốc tham khảo.
 - **Agent:** chỉ tạo agent khi chủ sản phẩm cho phép.
 
@@ -74,11 +74,11 @@ Bản thử Expo cũ (đồng hành trò chuyện, trước 28/10/2026) nằm �
 | `sample.json(...)`, `TOOLS` | Gọi `pal-chat`; giữ 4 tool của bản thử: `luu_ho_so`, `cap_nhat_tong_quan`, `cap_nhat_ngay`, `xoa_ngoai_le` |
 | `localStorage`, `db` của artifact | SQLite trên máy + bảng Supabase |
 
-Ba tab giữ tên: 🧭 Lên kế hoạch, 🗓️ Lịch tuần, 🧒 Của con. Đặc tả giao diện: `documents/pal/spec-quy-thoi-gian-va-tab-cua-con.md`.
+Ba tab giữ tên: 🧭 Lên kế hoạch, 🗓️ Lịch tuần, 🧒 Của con. Đặc tả giao diện: `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/spec-quy-thoi-gian-va-tab-cua-con.md`.
 
 ## 6. Các bước và điều kiện đạt
 
-Mỗi bước là một nhánh và một PR. Xong bước nào thì build APK, cài lên máy thật, ghi kết quả vào `documents/app/ref-nhat-ky-test.md`.
+Mỗi bước là một nhánh và một PR. Xong bước nào thì build APK, cài lên máy thật, ghi kết quả vào `app-design-document/product-design-document/Phase 06 - Testing and QA/20 Device and Compatibility Testing/ref-nhat-ky-test.md`.
 
 | Bước | Việc | Đạt khi |
 |---|---|---|

@@ -1,4 +1,4 @@
-// System prompt của Pal (tiếng Việt) theo CLAUDE.md và documents/pal/guide-cach-pal-tra-loi.md. Người soạn: AI, chưa kiểm chứng độc lập.
+// System prompt của Pal (tiếng Việt) theo CLAUDE.md và app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md. Người soạn: AI, chưa kiểm chứng độc lập.
 // Câu chữ cần chủ sản phẩm duyệt. Prompt KHÔNG chứa tên thật: chỉ nhãn ([phụ huynh], [con 1]), tuổi, lớp.
 import { PAL_KNOWLEDGE, PAL_KNOWLEDGE_LABEL } from './knowledge/pal-knowledge.ts';
 import type { SafetyFlag } from './pal-safety.ts';

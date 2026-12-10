@@ -115,7 +115,7 @@ Hợp đồng chuẩn là Spec kết nối mục 3–5. Thay đổi so với Spe
 
 ### 5.1 Vì sao đổi so với Spec kết nối 6.2
 
-Spec kết nối đề xuất agent nạp một gói JSON lúc khởi động. Trên Edge Runtime, kho hiện khoảng 3,4 MB (508 KB JSON ở `ai-data-gen/`, 2,9 MB ở `documents/knowledge/`, 63 file md). Phân tích và tìm toàn bộ trong hàm dễ chạm trần CPU 2 giây. Prompt dựng agent bản 1.1 (mục 5.2) cũng đã chọn tìm toàn văn bằng Postgres.
+Spec kết nối đề xuất agent nạp một gói JSON lúc khởi động. Trên Edge Runtime, kho hiện khoảng 3,4 MB (508 KB JSON ở `ai-data-gen/`, 2,9 MB ở `app-design-document/Database-design-document/knowledge/`, 63 file md). Phân tích và tìm toàn bộ trong hàm dễ chạm trần CPU 2 giây. Prompt dựng agent bản 1.1 (mục 5.2) cũng đã chọn tìm toàn văn bằng Postgres.
 
 ### 5.2 Đề xuất
 

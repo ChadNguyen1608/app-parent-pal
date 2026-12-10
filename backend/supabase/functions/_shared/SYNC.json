@@ -1,12 +1,12 @@
 {
   "_doc": "SINH TỰ ĐỘNG bởi scripts/sync-shared.mjs. Băm sha256 từng file nguồn.",
-  "engine_hash": "b509413cb95230779cb65e0b312990434b0c4d5970424829fe8ea4c4fd70ac82",
+  "engine_hash": "68f42720172076ac6a8ef284a8c7d78c6c94891fa9c4481a13ee683daa7def8e",
   "sources": {
     "packages/scheduler/src/fatigue.ts": "2177f6b4f42c36b397c8a8801ed1861ceb6a62e14874cbf686e425c3c5ec978b",
     "packages/scheduler/src/index.ts": "f4c73331f386decfa0eb58588bd768b08cb84cdeaccfff634db253b5340c93a9",
     "packages/scheduler/src/phase.ts": "08bcb7fa7abd32e58a589f0afec1054cc7cb081594d2023b72674bc1deea13bc",
     "packages/scheduler/src/profiles.ts": "d4392ca218233c5a015ee54b9472d0671868b34bb5e5af3e89df64d137f94acf",
-    "packages/scheduler/src/rules.ts": "1a054157ba37f8c0d9cff474e3d7b429326327a61a748c4a7695d8538aa7000d",
+    "packages/scheduler/src/rules.ts": "61676a56ad6f5257387fbfa0cf6415aaaf7cc7a3b49596773436579c898f9cba",
     "packages/scheduler/src/scheduler.ts": "b138a50f38dc4482de0a54b4bfcd002202a3e46f2332106ef6958450f26adf2c",
     "packages/scheduler/src/validators.ts": "090be06f25d378cac044786e0595045a7682388268f20c93da7052cfd6aa5a55",
     "packages/domain/src/errors.ts": "26d34f46bd5ddfdcd21c49b3fcd286a32d2429e7986cc08a1e749e1415ca6a9e",

@@ -1,4 +1,4 @@
-// Bảng quy tắc máy đọc được, trích từ documents/pal/spec-quy-tac-lap-lich.md (03/11/2026)
+// Bảng quy tắc máy đọc được, trích từ app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md (03/11/2026)
 // và Feature_3_2_L4_P6_Balanced_Planning_Owner_Decision_Log_APPROVED.md.
 // người soạn: AI, chưa kiểm chứng độc lập.
 //

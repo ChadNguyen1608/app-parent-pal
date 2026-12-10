@@ -1,6 +1,6 @@
 # Parent-Pal mobile (phương án A)
 
-App Expo (SDK 58, TypeScript, expo-router, development build). Đặc tả: `documents/app/spec-phuong-an-a-app-android.md`.
+App Expo (SDK 58, TypeScript, expo-router, development build). Đặc tả: `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md`.
 
 Bước 1: màn **Phòng thử** (`src/lab/`) có 5 nút thử nhanh và nhật ký sự kiện (giờ hẹn, giờ thật, độ lệch, % pin) lưu trong SQLite trên máy.
 

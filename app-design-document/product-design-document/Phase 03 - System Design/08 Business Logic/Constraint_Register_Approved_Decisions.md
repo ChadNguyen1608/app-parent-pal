@@ -2,7 +2,7 @@
 
 - **Người soạn:** AI (Claude), chưa kiểm chứng độc lập. Không có agent phụ.
 - **Ngày:** 14/11/2026.
-- **Nguồn đọc:** toàn bộ 24 file có chữ `APPROVED` trong `documents/app-design-document/` (19 file `_APPROVED.md` và 5 file `_APPROVED_PROPOSAL.md`), cùng `Feature_3_2_L4_Owner_Decision_Register_INDEX.md`, `Feature_3_2_L4_Claude_Final_Report_Author_Remediation_Register_20261114_REVIEW.md`. Đối chiếu với `phase-3-scoring-audit/03_A_Lite_Workflow_Validation.md` và `07_Proposed_Change_Register.md`. Tham chiếu phụ: `documents/app/spec-phuong-an-a-app-android.md` (Plan A, chủ sản phẩm chốt 04/11), `CLAUDE.md`, `Feature_3_2_L4_Independent_Review_9aa4c8a_Disposition_REVIEW.md`.
+- **Nguồn đọc:** toàn bộ 24 file có chữ `APPROVED` trong `app-design-document/product-design-document/Phase 01 - Product Discovery/03 Feature Planning/3.2 L4 Evidence/` (19 file `_APPROVED.md` và 5 file `_APPROVED_PROPOSAL.md`), cùng `Feature_3_2_L4_Owner_Decision_Register_INDEX.md`, `Feature_3_2_L4_Claude_Final_Report_Author_Remediation_Register_20261114_REVIEW.md`. Đối chiếu với `phase-3-scoring-audit/03_A_Lite_Workflow_Validation.md` và `07_Proposed_Change_Register.md`. Tham chiếu phụ: `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md` (Plan A, chủ sản phẩm chốt 04/11), `CLAUDE.md`, `Feature_3_2_L4_Independent_Review_9aa4c8a_Disposition_REVIEW.md`.
 - **Phạm vi:** chỉ ghi lại và đối chiếu. File này không sửa quyết định nào, cũng không đổi Feature ID.
 - **Cách đọc số dòng:** `file:L<n>` là số dòng của file gốc, đếm bằng `nl -ba` trên bản đọc ngày 14/11/2026.
 
@@ -17,7 +17,7 @@
 | Trạng thái mơ hồ (§5) | 9 (S-01 … S-09) |
 | Cổng chặn phát hành hoặc chặn dùng dữ liệu thật (§6) | 7 |
 
-**Viết tắt tên file** (mọi file đều nằm trong `documents/app-design-document/`):
+**Viết tắt tên file** (mọi file đều nằm trong `app-design-document/product-design-document/Phase 01 - Product Discovery/03 Feature Planning/3.2 L4 Evidence/`):
 
 | Mã | File |
 |---|---|
@@ -45,7 +45,7 @@
 | REM | `Feature_3_2_L4_Claude_Final_Report_Author_Remediation_Register_20261114_REVIEW.md` |
 | A3 | `phase-3-scoring-audit/03_A_Lite_Workflow_Validation.md` |
 | A7 | `phase-3-scoring-audit/07_Proposed_Change_Register.md` |
-| PLA | `documents/app/spec-phuong-an-a-app-android.md` |
+| PLA | `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md` |
 
 **Loại ràng buộc:** permission (quyền), data (dữ liệu), safety (an toàn), legal (pháp lý), AI, UX, scope (phạm vi). Một dòng có thể thuộc nhiều loại; loại đầu tiên là loại chính.
 

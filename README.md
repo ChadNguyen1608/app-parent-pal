@@ -6,16 +6,16 @@ Repo này hiện **chỉ chứa tài liệu**. Code bản thử (Expo, AI giả 
 
 ## Tài liệu
 
-Mục lục đầy đủ và quy ước đặt tên: `documents/README.md`.
+Mục lục đầy đủ và quy ước đặt tên: `app-design-document/Database-design-document/knowledge/README.md`.
 
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `documents/knowledge/spec-ban-do-kien-thuc.md` | Bản đồ bộ kiến thức (đặc tả cấu trúc dữ liệu kiến thức) |
-| `documents/knowledge/ref-kho-nguon.md` | Kho nguồn có mã |
-| `documents/knowledge/by-age/age-00-06-early-childhood/` | Nội dung nháp cho trẻ 0–6 tuổi |
-| `documents/knowledge/procedures/` | Thủ tục hành chính, xếp theo lĩnh vực |
-| `documents/pal/guide-cach-pal-tra-loi.md` | Hướng dẫn cách Pal trả lời |
-| `documents/pal/examples/` | Ví dụ câu trả lời chuẩn |
+| `app-design-document/Database-design-document/knowledge/spec-ban-do-kien-thuc.md` | Bản đồ bộ kiến thức (đặc tả cấu trúc dữ liệu kiến thức) |
+| `app-design-document/Database-design-document/knowledge/ref-kho-nguon.md` | Kho nguồn có mã |
+| `app-design-document/Database-design-document/knowledge/by-age/age-00-06-early-childhood/` | Nội dung nháp cho trẻ 0–6 tuổi |
+| `app-design-document/Database-design-document/knowledge/procedures/` | Thủ tục hành chính, xếp theo lĩnh vực |
+| `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` | Hướng dẫn cách Pal trả lời |
+| `app-design-document/agent-design-document/pal/examples/` | Ví dụ câu trả lời chuẩn |
 
 Mọi nội dung hiện ở trạng thái **nháp, người soạn: AI**, chưa qua chuyên gia duyệt.

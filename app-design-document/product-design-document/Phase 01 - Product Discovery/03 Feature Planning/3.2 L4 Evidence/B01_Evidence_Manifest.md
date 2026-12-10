@@ -28,7 +28,7 @@ Repo `app-parent-pal` là public, nên ZIP **không** được đặt ở đây.
 | F04-G01-M01 Plan Structure | `B01_F04-G01-M01.zip` | `2f8ab24792c529fea6a6c7aaa4f76b3d17992e3db9229be10f4c7e67c5ad3ef5` | 650000 | 84 | `f554b0743588be04902362db1dc9a88252b36fd9` | `71fcbd9` | `Feature_3_2_L4_B01_Plan_Structure_Owner_Decision_Log_APPROVED.md` | VERIFIED | CONDITIONAL_GO |
 | F04-G06-M01 Change Requests | `B01_F04-G06-M01.zip` | `e6dbb1196ef9b8ec1eaf3da4adb45b429e43f95355063acf2ca775f853376722` | 644488 | 83 | `919146877d567450fde1e801d05d01804e123c6c` | `db77e3d` | `Feature_3_2_L4_B01_Change_Requests_Owner_Decision_Log_APPROVED.md` | VERIFIED | CONDITIONAL_GO |
 
-Commit nguồn là commit của `app-parent-pal` mà từng run L4 đọc. Owner Decision Log nằm trong `documents/app-design-document/`; danh mục chung ở `Feature_3_2_L4_Owner_Decision_Register_INDEX.md`.
+Commit nguồn là commit của `app-parent-pal` mà từng run L4 đọc. Owner Decision Log nằm trong `app-design-document/product-design-document/Phase 01 - Product Discovery/03 Feature Planning/3.2 L4 Evidence/`; danh mục chung ở `Feature_3_2_L4_Owner_Decision_Register_INDEX.md`.
 
 ## 3. Cách kiểm định (VERIFIED)
 

@@ -1,5 +1,5 @@
 // Chuyển từ prototype/index.html (checkDayK, judge, defaultBudget, fixedDay, actualDay...).
-// Giữ nguyên hành vi và câu chữ. Quy tắc chuẩn: documents/pal/spec-quy-tac-lap-lich.md.
+// Giữ nguyên hành vi và câu chữ. Quy tắc chuẩn: app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md.
 import { DAYS, type Block, type Budget, type Day, type GroupKey, type PalState } from './types.ts';
 import { fmtMin, hm, toMin } from './time.ts';
 

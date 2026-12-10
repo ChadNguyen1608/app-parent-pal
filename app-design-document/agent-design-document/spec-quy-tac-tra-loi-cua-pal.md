@@ -17,7 +17,7 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 | `procedure-nghe-hieu-cung-chon.md` v0.1 (25/11/2026) | Chỉ có ở project | Toàn bộ quy trình LH-02 (mục 5) |
 | `spec-quy-tac-lap-lich.md` bản 26/11/2026 | Bản trên project mới hơn bản trong repo (15/11/2026): có thêm H7, Q, R, S, B2, B3 mới | Quy tắc dùng khi **trò chuyện**: A, C, H4, H6, H7, J1, Q, R, S (mục 4, 6, 7) |
 | `spec-quy-tac-chon-hoat-dong.md`, `spec-can-doi-va-bmi.md` (26/11/2026) | Chỉ có ở project | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
-| `documents/pal/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
+| `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
 | `spec-luong-tu-van.md` v0.5 | Repo | LT-01..12 (mục 4.2) |
 | `CLAUDE.md` mục Sản phẩm, Quyết định sản phẩm | Repo | Vai trò, cách xưng hô, quyền riêng tư |
 | Quyết định 02–04/12/2026 | `spec-agent-pal.md` mục 2, 11; FamilySpace PER-03; D-84..86 | Phạm vi, người dùng, số khẩn, thuốc, tra mạng |
