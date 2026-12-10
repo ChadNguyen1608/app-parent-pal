@@ -5,7 +5,7 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 ## 0. File này là gì
 
 - Đây là **bộ quy tắc Pal dùng khi trả lời một câu hỏi** của phụ huynh. Agent `pal-agent` dựng từ file này: system prompt, quy trình theo loại câu hỏi, lớp an toàn, luật của tool gợi ý, bộ kiểm đầu ra.
-- File **không** chứa quy trình dựng agent (xem `app-design-document/product-design-document/Agent-Development-Master-Workflow.md`), không chứa hợp đồng kết nối (xem `Spec_Ket_Noi_Pal_Agent_v0.1.md`), không chứa kiến trúc (xem `app-design-document/agent-design-document/spec-agent-pal.md`).
+- File **không** chứa quy trình dựng agent (xem `app-design-document/product-design-document/Agent-Development-Master-Workflow.md`), không chứa hợp đồng kết nối (xem `spec-ket-noi-pal-agent.md`), không chứa kiến trúc (xem `app-design-document/agent-design-document/pal/spec-agent-pal.md`).
 - Kho kiến thức (mẩu KT-, hoạt động, nguyên nhân NN-, nguồn NG-) là **dữ liệu để tra**, không nằm ở đây.
 - Mỗi quy tắc giữ **mã gốc** để dò về nguồn. Quy tắc mới đặt mã `PAL-xx`.
 
@@ -16,9 +16,9 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 | `spec-dau-hieu-an-toan.md` v0.2 (27/11/2026) | Chỉ có ở project claude.ai | Toàn bộ danh sách AT-01..16 và cách dùng (mục 3) |
 | `procedure-nghe-hieu-cung-chon.md` v0.1 (25/11/2026) | Chỉ có ở project | Toàn bộ quy trình LH-02 (mục 5) |
 | `spec-quy-tac-lap-lich.md` bản 11/12/2026 | Repo (`pal/`); đã gộp H7, Q, R, S, B2, B3 của bản 26/11 trên project | Quy tắc dùng khi **trò chuyện**: A, C, H4, H6, H7, J1, Q, R, S (mục 4, 6, 7) |
-| `pal/spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026) | Repo; thay cho `spec-quy-tac-chon-hoat-dong.md` (bản chấm điểm cũ, chỉ ở project) | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
+| `spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026) | Repo; thay cho `spec-quy-tac-chon-hoat-dong.md` (bản chấm điểm cũ, chỉ ở project) | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
 | `spec-can-doi-va-bmi.md` (26/11/2026) | Chỉ có ở project | Ca mẫu BMI (H7) |
-| `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
+| `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
 | `spec-luong-tu-van.md` v0.5 | Repo | LT-01..12 (mục 4.2) |
 | `CLAUDE.md` mục Sản phẩm, Quyết định sản phẩm | Repo | Vai trò, cách xưng hô, quyền riêng tư |
 | Quyết định 02–04/12/2026 | `spec-agent-pal.md` mục 2, 11; FamilySpace PER-03; D-84..86 | Phạm vi, người dùng, số khẩn, thuốc, tra mạng |
@@ -219,7 +219,7 @@ Mức: 🔴 **Khẩn** (nguy hiểm tính mạng, an toàn ngay lúc này) · �
 
 ### 6.1 Thứ tự xét của bộ chọn (tool gợi ý)
 
-Theo `pal/spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
+Theo `spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
 
 1. **Lớp cứng:** dấu hiệu an toàn; chấn thương đúng vùng chịu tải (S6, S7, chỉ theo lời phụ huynh kể: `chan_thuong:<vùng>` bỏ hoạt động có vùng đó trong cột `vung_chiu_tai`); quy định pháp lý; hình thức bị khuyến cáo không dùng cho trẻ. Chỉ lớp này mới loại hẳn.
 2. **Tuổi theo biến thể:** `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không hạ hạng mà đổi biến thể, thêm điều kiện. `han_che_van_dong` chỉ giữ biến thể nhẹ; `can_nang_cao` ưu tiên môn ít va đập, để sau môn bật nhảy, chạy đường dài, đối kháng mạnh.

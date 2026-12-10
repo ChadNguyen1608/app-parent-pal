@@ -16,7 +16,7 @@
 |---|---|---|
 | 1 | Sổ quyết định 15/11/2026 (`product-design-document/Owner_Decision_Log_20261115.md`) | D-xx |
 | 2 | Sổ ràng buộc `Constraint_Register_Approved_Decisions.md` (CRG) và sổ APPROVED mà nó dẫn | OD-03a/b, E-D04, E-D02, PkD-P2, REM-HRW, CP-17, B01-MS-OD, B01-CR-OD, B01C-OD |
-| 3 | `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md` (QT), `spec-quy-thoi-gian-va-tab-cua-con.md` (TAB), `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md` (PA, đã tạm dừng theo D-31, chỉ lấy phần kỹ thuật nhắc giờ) | QT G3, K4, L1…L3, N1…N3; TAB §1.5, §4; PA §6, §7 |
+| 3 | `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md` (QT), `spec-quy-thoi-gian-va-tab-cua-con.md` (TAB), `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md` (PA, đã tạm dừng theo D-31, chỉ lấy phần kỹ thuật nhắc giờ) | QT G3, K4, L1…L3, N1…N3; TAB §1.5, §4; PA §6, §7 |
 | 4 | User Flow 04.1 (UF1) và 04.2 (UF2) | F4, F5-B, G1, G3, G8; PA-xx, CA-xx; UF-Qxx |
 | 5 | BL 11.1, 11.2, 11.3 | BR-xxx, BR-FAM-xxx, BR-CON-xxx |
 

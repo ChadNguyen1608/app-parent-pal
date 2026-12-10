@@ -16,7 +16,7 @@
 |---|---|---|
 | 1 | Sổ quyết định 15/11/2026 (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`) | D-xx, OD-Ax |
 | 2 | Các sổ quyết định `*_APPROVED.md` (P6-BP, B01 CR, B01 Mode State, B01 Plan Structure, B01 Consolidation, P5, Access Policy) qua sổ ràng buộc `app-design-document/product-design-document/Phase 03 - System Design/08 Business Logic/Constraint_Register_Approved_Decisions.md` | P6-BP-OD-xx, B01-CR-OD-xx, B01-MS-OD-xx, B01-PS-OD-xx, B01C-OD-xx, P5-OD-xx, AP-OD-xx |
-| 3 | `app-design-document/agent-design-document/pal/spec-quy-tac-lap-lich.md` (nguồn chuẩn quy tắc) | QT + mã quy tắc (C1, D6, J2…) |
+| 3 | `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md` (nguồn chuẩn quy tắc) | QT + mã quy tắc (C1, D6, J2…) |
 | 4 | `spec-quy-thoi-gian-va-tab-cua-con.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` | TAB §x, NT-xx |
 | 5 | `prototype/index.html` (hành vi chuẩn để chuyển sang app) | PROTO |
 | 6 | User Flow đợt 1 (`app-design-document/04_User_Flow/User_Flow_04_1_Scheduling_Loop.md`), 03.2 inventory, 03.4 use case | UF, 3.2, UC-xxx |
