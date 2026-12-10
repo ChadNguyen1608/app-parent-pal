@@ -6,7 +6,7 @@
 - **Dùng cho:** AI Pal. Trước khi gợi ý cho khoảng trống hoặc đưa bản đề xuất lịch, Pal dùng file này để kiểm đầu vào đã đủ chưa, hỏi phần còn thiếu, và ghi giả định cho phần dùng mặc định.
 - **Nguồn chuẩn duy nhất** cho danh sách đầu vào. `spec-thuat-toan-goi-y-va-xep-lich.md` mục 3 chỉ tóm tắt và trỏ về đây.
 - **Căn cứ:** `spec-thuat-toan-goi-y-va-xep-lich.md` (v0.5), `spec-luong-tu-van.md` (LT-01 đến LT-12), `spec-quy-tac-lap-lich.md` (R2, G1, G3, G4, C2), `spec-quy-thoi-gian-va-tab-cua-con.md` (mục 2.3), `ref-tai-va-phuc-hoi-trong-ngay.md` mục 4.2, `spec-dau-hieu-an-toan.md`.
-- **Vị trí các file trỏ tới:** `spec-luong-tu-van.md` ở `app-design-document/Database-design-document/`; `spec-quy-tac-lap-lich.md`, `spec-thuat-toan-goi-y-va-xep-lich.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` cùng thư mục với file này (`app-design-document/agent-design-document/`); `spec-quy-thoi-gian-va-tab-cua-con.md` ở `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/`. `handoff-du-lieu-thuat-toan-goi-y-xep-lich.md` (mã HO-) và `spec-dau-hieu-an-toan.md` hiện ở project Parent-Pal trên claude.ai.
+- **Vị trí các file trỏ tới:** `spec-luong-tu-van.md` ở `app-design-document/Database-design-document/`; `spec-quy-tac-lap-lich.md`, `spec-thuat-toan-goi-y-va-xep-lich.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` cùng thư mục với file này (`app-design-document/agent-design-document/`); `spec-quy-thoi-gian-va-tab-cua-con.md` ở `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/`. `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (mã HO-) và `spec-dau-hieu-an-toan.md` hiện ở project Parent-Pal trên claude.ai.
 
 ---
 
@@ -159,7 +159,7 @@ Với bố mẹ, Pal nói:
 
 ## 6. Trường phụ thuộc dữ liệu kho chưa có
 
-Các trường sau hỏi được ngay, nhưng chỉ dùng hết tác dụng khi dữ liệu trong `handoff-du-lieu-thuat-toan-goi-y-xep-lich.md` xong:
+Các trường sau hỏi được ngay, nhưng chỉ dùng hết tác dụng khi dữ liệu trong `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` xong:
 
 | Trường | Cần dữ liệu |
 |---|---|

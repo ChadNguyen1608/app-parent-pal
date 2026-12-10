@@ -15,7 +15,7 @@ Thư mục có hai phần:
 | `procedure-dau-vao-goi-y-xep-lich.md` | Danh sách đầu vào (mã DV-), mặc định khi thiếu, câu hỏi mẫu, thứ tự hỏi, khối kiểm trước khi chạy |
 | `ref-tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
 
-Chỉ ở project Parent-Pal trên claude.ai: `handoff-du-lieu-thuat-toan-goi-y-xep-lich.md` (dữ liệu cần bổ sung, mã HO-).
+Chỉ ở project Parent-Pal trên claude.ai: `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (dữ liệu cần bổ sung cho thuật toán, mã HO-) và `handoff-hoan-thien-kho-du-lieu-v3.md` (việc của kho dữ liệu, mã KD-). Bản cũ đã xóa; file mới có số phiên bản trong tên.
 
 ## Pal trả lời (`pal/`)
 
