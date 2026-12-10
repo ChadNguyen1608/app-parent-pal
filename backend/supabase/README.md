@@ -428,7 +428,7 @@ Migration `20261119100000_d68_goi_dich_vu.sql`. **D-72 (mục sau) sửa lại c
 
 > **Đã thay bởi D-77 đến D-81 (mục "D-77 đến D-81" bên dưới).** Giữ làm lịch sử; bảng và hàm nêu ở đây đã bỏ.
 
-Migration `20261119150000_d72_goi_chi_tiet.sql` (sửa D-68 ở trên). Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/progress/Owner_Decision_Log_20261115.md` D-72.
+Migration `20261119150000_d72_goi_chi_tiet.sql` (sửa D-68 ở trên). Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/product-design-document/Owner_Decision_Log_20261115.md` D-72.
 
 | Gói | Nhập thông tin con (`profile_save`), hỏi Pal | Xem trước (`schedule-preview`) và tạo lịch (`schedule_commit_apply`) | Máy con |
 |---|---|---|---|
@@ -458,7 +458,7 @@ Migration `20261119150000_d72_goi_chi_tiet.sql` (sửa D-68 ở trên). Người
 
 > **Đã thay bởi D-77 đến D-81 (mục "D-77 đến D-81" bên dưới).** Giữ làm lịch sử; bảng và hàm nêu ở đây đã bỏ.
 
-Migration `20261128100000_d74_dung_thu_khoa_ghep_may.sql` (sửa D-68, D-72). Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/progress/Owner_Decision_Log_20261115.md` (D-74). Đã có sẵn từ D-72 và không đổi: đã dùng thử thì không dùng thử lại (`trial_claims`, `had_premium`).
+Migration `20261128100000_d74_dung_thu_khoa_ghep_may.sql` (sửa D-68, D-72). Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/product-design-document/Owner_Decision_Log_20261115.md` (D-74). Đã có sẵn từ D-72 và không đổi: đã dùng thử thì không dùng thử lại (`trial_claims`, `had_premium`).
 
 - **Khóa**: `household_plans.device_keys` (int, mặc định 1, 0..50) là số khóa của PREMIUM, chủ sản phẩm đặt qua `app.plan_set(..., p_device_keys)` (null = giữ nguyên). TRIAL luôn dùng tham số `trial_device_keys` = 1 (DA_CHOT), FREE = 0. `trial_days` = 7 chuyển sang DA_CHOT.
 - **Đã dùng** (`private.device_keys_used`): liên kết `HIEU_LUC` + yêu cầu `CHO_XAC_NHAN_MAY_CON` còn trong `pair_accept_window_minutes` của các con chưa ẩn. `CHO_XAC_MINH` không tính (không có đường lên HIEU_LUC).
@@ -478,7 +478,7 @@ Migration `20261128100000_d74_dung_thu_khoa_ghep_may.sql` (sửa D-68, D-72). Ng
 
 ## D-77 đến D-81: FamilySpace giai đoạn 1 (30/11/2026)
 
-Migration `20261130200000_d81_bang_setting_chung.sql`, `20261130210000_d77_familyspace_license.sql`, `20261130220000_d77_purge_household_license.sql`. Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/progress/Owner_Decision_Log_20261115.md` (D-77 đến D-81); nghiệp vụ chuẩn: `app-design-document/progress/FamilySpace_Business_Logic_V1.0.md`. **Thay D-68, D-72, D-74 ở mọi điểm mâu thuẫn** (ba mục trên giữ làm lịch sử; bảng `household_plans`, `device_keys`, `my_plan`, `plan_set`, `DEVICE_KEY_LIMIT` đã bỏ). Giai đoạn 1 chưa làm: Guardian, QR một lần, bảng phụ Frozen, chuyển Owner, Journal.
+Migration `20261130200000_d81_bang_setting_chung.sql`, `20261130210000_d77_familyspace_license.sql`, `20261130220000_d77_purge_household_license.sql`. Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: `app-design-document/product-design-document/Owner_Decision_Log_20261115.md` (D-77 đến D-81); nghiệp vụ chuẩn: `app-design-document/product-design-document/Phase 03 - System Design/08 Business Logic/FamilySpace_Business_Logic_V1.0.md`. **Thay D-68, D-72, D-74 ở mọi điểm mâu thuẫn** (ba mục trên giữ làm lịch sử; bảng `household_plans`, `device_keys`, `my_plan`, `plan_set`, `DEVICE_KEY_LIMIT` đã bỏ). Giai đoạn 1 chưa làm: Guardian, QR một lần, bảng phụ Frozen, chuyển Owner, Journal.
 
 ### Bảng setting chung (D-81)
 
@@ -518,7 +518,7 @@ Migration `20261130200000_d81_bang_setting_chung.sql`, `20261130210000_d77_famil
 
 ## D-76: thỏa thuận người dùng khi đăng ký
 
-Migration `20261128300000_d76_thoa_thuan_dieu_khoan.sql`. Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: D-76 trong `app-design-document/progress/Owner_Decision_Log_20261115.md`.
+Migration `20261128300000_d76_thoa_thuan_dieu_khoan.sql`. Người soạn: AI, chưa kiểm chứng độc lập. Quyết định gốc: D-76 trong `app-design-document/product-design-document/Owner_Decision_Log_20261115.md`.
 
 - `private.terms_version` (một dòng): phiên bản Điều khoản hiện hành, giá trị đầu `2026-11-28-nhap` (`CHUA_CHOT`). Đổi phiên bản = sửa dòng này bằng quản trị; mọi người dùng được hỏi đồng ý lại một lần.
 - `app.terms_acceptances` (`user_id`, `terms_version`, `accepted_at`, duy nhất theo cặp user + phiên bản): chỉ-thêm (trigger chặn sửa, xóa, truncate; riêng `purge_household` được xóa, qua `app.tg_append_only`). Không khóa ngoại tới `auth.users`. Người dùng không đọc hay ghi trực tiếp.

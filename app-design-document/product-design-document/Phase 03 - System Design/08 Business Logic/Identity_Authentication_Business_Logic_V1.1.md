@@ -3,7 +3,7 @@
 - Phiên bản: 1.1 (soạn lại 03/12/2026, thay bản trong commit `92006fb` đã hoàn tác)
 - Phase 03 – System Design · Step 08 – Business Logic
 - Người soạn: AI. Trạng thái: **chủ sản phẩm đã duyệt** các quyết định ở mục 8 (03/12/2026). Mục còn ghi [ĐỀ XUẤT] chưa chốt.
-- Quyết định: D-85 trong `app-design-document/progress/Owner_Decision_Log_20261115.md`.
+- Quyết định: D-85 trong `app-design-document/product-design-document/Owner_Decision_Log_20261115.md`.
 
 ## 1. Phạm vi
 
