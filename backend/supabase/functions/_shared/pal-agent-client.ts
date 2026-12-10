@@ -1,4 +1,4 @@
-// Phía cổng: gọi agent pal-agent (Spec_Ket_Noi_Pal_Agent v0.2: 3.2 ký, 3.8 idempotency, 3.10 thử lại, Phụ lục B ánh xạ lỗi).
+// Phía cổng: gọi agent pal-agent (spec-ket-noi-pal-agent v0.2: 3.2 ký, 3.8 idempotency, 3.10 thử lại, Phụ lục B ánh xạ lỗi).
 // Người soạn: AI, chưa kiểm chứng độc lập. `fetchImpl`, giờ, nonce được tiêm vào để test không cần mạng.
 import { ApiError } from './api.ts';
 import {

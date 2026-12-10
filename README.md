@@ -15,7 +15,7 @@ Mục lục đầy đủ và quy ước đặt tên: `app-design-document/Databa
 | `app-design-document/Database-design-document/knowledge/ref-kho-nguon.md` | Kho nguồn có mã |
 | `app-design-document/Database-design-document/knowledge/by-age/age-00-06-early-childhood/` | Nội dung nháp cho trẻ 0–6 tuổi |
 | `app-design-document/Database-design-document/knowledge/procedures/` | Thủ tục hành chính, xếp theo lĩnh vực |
-| `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` | Hướng dẫn cách Pal trả lời |
+| `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` | Hướng dẫn cách Pal trả lời |
 | `app-design-document/agent-design-document/pal/examples/` | Ví dụ câu trả lời chuẩn |
 
 Mọi nội dung hiện ở trạng thái **nháp, người soạn: AI**, chưa qua chuyên gia duyệt.

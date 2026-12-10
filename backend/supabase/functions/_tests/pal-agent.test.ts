@@ -1,4 +1,4 @@
-// Test hợp đồng hai phía cổng pal-chat <-> agent pal-agent (Spec_Ket_Noi_Pal_Agent v0.2, mục 8.2, 8.3, 10.3).
+// Test hợp đồng hai phía cổng pal-chat <-> agent pal-agent (spec-ket-noi-pal-agent v0.2, mục 8.2, 8.3, 10.3).
 // Agent chạy NGAY TRONG TIẾN TRÌNH: fetch giả của cổng chuyển yêu cầu vào handleAgent. Không gọi mạng, không gọi Claude.
 // Chạy: deno test --allow-read backend/supabase/functions/_tests/pal-agent.test.ts
 import { assert, assertEquals } from './assert.ts';
