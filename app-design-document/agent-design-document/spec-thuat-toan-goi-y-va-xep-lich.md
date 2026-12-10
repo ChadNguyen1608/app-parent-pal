@@ -7,7 +7,7 @@
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **Vị trí:** `app-design-document/agent-design-document/`, cạnh `spec-quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `spec-thuat-toan-goi-y-va-xep-lich-v0.md`.
-- **Đầu vào:** `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu và kiến thức cần bổ sung:** `handoff-du-lieu-thuat-toan-goi-y-xep-lich.md` (mã HO-, chỉ ở project Parent-Pal).
+- **Đầu vào:** `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu và kiến thức cần bổ sung:** `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (mã HO-, chỉ ở project Parent-Pal).
 - **Nguồn:** trao đổi ngày 09–11/12/2026 về tài liệu "ParentPal — Adaptive Development & Multi-Strategy Development Engine" v0.1, đối chiếu với `spec-quy-tac-lap-lich.md`, `spec-bang-uu-tien-ky-nang.md`, `spec-luong-tu-van.md`, `ref-tai-va-phuc-hoi-trong-ngay.md`, `spec-bang-03-04-v5.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, và các file chỉ có ở project: `spec-ma-tran-lien-ket.md`, `spec-bang-03-v2-va-clb.md`.
 - **Quan hệ với spec quy tắc:** `spec-quy-tac-lap-lich.md` là nguồn chuẩn của quy tắc; file này mô tả cách chạy. Hai file khác nhau thì theo `spec-quy-tac-lap-lich.md` và ghi lại để sửa. Con số chưa có nguồn ghi [MĐ] (mặc định nội bộ).
 
