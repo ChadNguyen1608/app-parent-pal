@@ -3,7 +3,7 @@
 Ngày 30/11/2026. Trạng thái: **nháp chờ chủ sản phẩm và agent bên kia đọc**. Người soạn: AI, chưa kiểm chứng độc lập.
 Người đọc chính: agent và dev xây "Custom AI Agent Pal" (backend riêng). Người đọc phụ: chủ sản phẩm (đọc mục 11).
 
-Nguồn đã đọc để viết: `backend/supabase/functions/pal-chat/handler.ts`, `_shared/pal-{anon,safety,llm,prompt,core}.ts`, `_shared/api.ts`, migration `20261119200000_pal_tu_van_d69.sql` và `20261128200000_pal_my_plan_luot_hoi.sql`, mục "D-69, D-71" của `backend/supabase/README.md`, `Database-design-document/` (README, `spec-luong-tu-van.md`, thư mục `ai-data-gen/`), `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`, `CLAUDE.md` phần Sản phẩm, Owner_Decision_Log (D-72, D-75, D-76).
+Nguồn đã đọc để viết: `backend/supabase/functions/pal-chat/handler.ts`, `_shared/pal-{anon,safety,llm,prompt,core}.ts`, `_shared/api.ts`, migration `20261119200000_pal_tu_van_d69.sql` và `20261128200000_pal_my_plan_luot_hoi.sql`, mục "D-69, D-71" của `backend/supabase/README.md`, `Database-design-document/` (README, `spec-luong-tu-van.md`, thư mục `ai-data-gen/`), `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md`, `CLAUDE.md` phần Sản phẩm, Owner_Decision_Log (D-72, D-75, D-76).
 
 Quy ước: **PHẢI** = bắt buộc để qua nghiệm thu. **NÊN** = khuyến nghị. **[ĐỀ XUẤT]** = Claude đề xuất, chưa ai chốt; các mục đó gom ở mục 11. Mã `Q-PA-xx` trỏ tới câu hỏi ở mục 11.
 
@@ -29,7 +29,7 @@ Tên file giữ `_v0.1` để không gãy đường dẫn. `schema_version` tron
 | 12 | Thay đổi cổng đã làm (10.1) | S1 (`_shared/pal-agent-client.ts`, công tắc `PAL_BACKEND` trong `handler.ts`), S2 (trả `actions`), S7 ở dạng log sự kiện `AGENT_ESCALATION`, `AGENT_OVER_BUDGET` (chưa ghi `ops_alerts`). Chưa làm: S3, S4, S5, S6, S8, S9 |
 | 13 | Fixture dùng chung (8.3) | `backend/supabase/tests/fixtures/pal-agent/` (A.1, A.2 rút gọn, vector A.3). Test hai phía: `backend/supabase/functions/_tests/pal-agent.test.ts` (agent chạy trong tiến trình, đủ 20 kịch bản 8.2) |
 
-> Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `app-design-document/agent-design-document/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
+> Ghi chú (03/12/2026): chủ sản phẩm đã trả lời các câu Q-PA (dùng đề xuất ở mục 11) và chốt agent chạy là Edge Function `pal-agent` trong dự án hiện có, bỏ cờ `PARENT_DISTRESS`, quota 10/20/30, kho kiến thức tra qua Postgres. Chi tiết và chỗ khác bản này: `app-design-document/agent-design-document/pal/spec-agent-pal.md` mục 2, 4. Bản v0.2 của spec này sẽ sửa theo ở milestone M1.
 
 > Ghi chú (03/12/2026, D-85): bỏ Guest. Người lớn phải đăng nhập email + OTP và thuộc một FamilySpace mới dùng được Pal; không có lượt Pal ngoài FamilySpace. Hợp đồng không cần thêm giá trị `tier` mới.
 

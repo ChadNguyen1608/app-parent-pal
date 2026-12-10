@@ -1,6 +1,6 @@
 # Kho kiến thức Parent-Pal và quy ước đặt tên tài liệu
 
-Mục lục chung: [app-design-document/README.md](../../README.md). Từ 10/12/2026 thư mục `documents/` ở gốc repo đã dọn; kho kiến thức chuyển về đây, các file cách Pal làm việc chuyển về `agent-design-document/pal/` và `product-design-document/`.
+Mục lục chung: [app-design-document/README.md](../../README.md). Từ 10/12/2026 thư mục `documents/` ở gốc repo đã dọn; kho kiến thức chuyển về đây, các file cách Pal làm việc chuyển về `agent-design-document/` (từ 11/12/2026: thuật toán ở gốc thư mục, Pal trả lời ở `pal/`).
 
 ## Cấu trúc
 
@@ -11,21 +11,22 @@ app-design-document/
 │   ├── ref-kho-nguon.md                  Kho nguồn có mã NG-xxx
 │   ├── ref-hang-doi-kiem-chung.md        Thông tin tra mạng chờ tìm bổ sung, duyệt
 │   ├── ref-muc-quan-tam-tim-kiem.md      Mức quan tâm tìm kiếm các phương pháp (Google Trends)
-│   ├── procedure-dau-vao-goi-y-xep-lich.md  Kiểm đầu vào cho gợi ý hoạt động và xếp lịch (mã DV-)
 │   ├── by-age/                           Nội dung theo giai đoạn tuổi (0–6, 6–11, 11–15, 15–18)
 │   ├── foundations/                      Kiến thức nền: cơ chế tâm lý, nhu cầu tâm lý của trẻ
 │   ├── seasonal/                         Nội dung theo mùa
 │   ├── soft-skills/                      Kỹ năng mềm và giáo trình theo cấp học
 │   ├── methods/                          Phương pháp giáo dục và chăm sóc
 │   └── procedures/                       Thủ tục hành chính, theo lĩnh vực
-├── agent-design-document/pal/            Cách Pal làm việc
+├── agent-design-document/                Thuật toán gợi ý và xếp lịch (mục lục: README.md trong thư mục)
 │   ├── spec-quy-tac-lap-lich.md          Quy tắc lập lịch của Pal (nguồn chuẩn)
+│   ├── spec-thuat-toan-goi-y-va-xep-lich.md  Thuật toán gợi ý hoạt động và xếp lịch
+│   ├── procedure-dau-vao-goi-y-xep-lich.md   Kiểm đầu vào cho gợi ý và xếp lịch (mã DV-)
 │   ├── ref-tai-va-phuc-hoi-trong-ngay.md Căn cứ về tải và phục hồi (NT-01 đến NT-09)
-│   └── examples/                         Ví dụ câu trả lời chuẩn
+│   └── pal/                              Pal trả lời: spec agent, quy tắc trả lời, cách trả lời, trí nhớ, hợp đồng kết nối
+│       └── examples/                     Ví dụ câu trả lời chuẩn
 └── product-design-document/
     ├── Phase 02 …/06 UX Design/spec-quy-thoi-gian-va-tab-cua-con.md
     ├── Phase 04 …/11 Prototype and Validation/spec-phuong-an-a-app-android.md
-    ├── Phase 05 …/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md
     └── Phase 06 …/ guide-test-tu-dong.md, ref-nhat-ky-test.md
 ```
 

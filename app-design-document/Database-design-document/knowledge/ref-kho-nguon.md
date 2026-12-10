@@ -626,7 +626,7 @@ Ba agent tìm nguồn (haiku, được chủ sản phẩm cho phép) tìm theo 3
 
 ## 17. Tải và phục hồi trong ngày (thêm 3/11/2026)
 
-Claude tự tìm, dùng cho `app-design-document/agent-design-document/pal/ref-tai-va-phuc-hoi-trong-ngay.md`. Một agent kiểm chứng khác mở lại từng nguồn và chấm 51 nhận định: 40 khớp, 10 khớp một phần (nội dung đã sửa theo ghi chú), 0 sai, 1 không kiểm được (đã bỏ nhận định). Agent kiểm chứng cũng là AI, nên vẫn **chưa kiểm chứng độc lập** bởi người. PubMed, PMC chặn truy cập tự động; một số nguồn đọc qua bản lưu khác. Cột "Kiểm chứng" ghi điểm tin cậy (1–5) và kết luận **K** khớp, **KP** khớp một phần, **KTT** không kiểm được. Nguồn đã có mã được dùng lại: NG-025, NG-101, NG-393.
+Claude tự tìm, dùng cho `app-design-document/agent-design-document/ref-tai-va-phuc-hoi-trong-ngay.md`. Một agent kiểm chứng khác mở lại từng nguồn và chấm 51 nhận định: 40 khớp, 10 khớp một phần (nội dung đã sửa theo ghi chú), 0 sai, 1 không kiểm được (đã bỏ nhận định). Agent kiểm chứng cũng là AI, nên vẫn **chưa kiểm chứng độc lập** bởi người. PubMed, PMC chặn truy cập tự động; một số nguồn đọc qua bản lưu khác. Cột "Kiểm chứng" ghi điểm tin cậy (1–5) và kết luận **K** khớp, **KP** khớp một phần, **KTT** không kiểm được. Nguồn đã có mã được dùng lại: NG-025, NG-101, NG-393.
 
 | Mã | Nguồn | Tổ chức, năm | Bậc | Loại | Kiểm chứng | Trạng thái, ghi chú | Link |
 |---|---|---|---|---|---|---|---|

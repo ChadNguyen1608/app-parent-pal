@@ -32,7 +32,7 @@ Lịch sử thay đổi:
 - **v5.8 (28/10):** đổi toàn bộ thư mục và tên file sang tiếng Anh có tiền tố theo loại (`app-design-document/Database-design-document/knowledge/README.md`); tách thủ tục hành chính ra `app-design-document/Database-design-document/knowledge/procedures/`, xếp theo lĩnh vực thay vì theo tuổi (§1.1).
 - **v5.7 (28/10):** đổi tên file thành `spec-ban-do-kien-thuc.md` và chuyển vào thư mục `documents/`; repo chỉ còn tài liệu (code bản thử đã gỡ).
 - **v5.6 (28/10):** mục tiêu của gia đình chỉ làm tăng số gợi ý ở mảng tương ứng (ví dụ 2 → 3–5 sách khoa học), không bớt mảng khác; thêm bảng cấu hình số gợi ý (§7.7).
-- **v5.5 (28/10):** tách kho thành **lớp bằng chứng** và **lớp thực thi** (§1.2); thêm danh mục thực thi (§7.6), mục tiêu và danh sách của gia đình (§7.7), chi phí và ước tính chi phí (§7.8). Cách Pal trả lời viết riêng ở `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`.
+- **v5.5 (28/10):** tách kho thành **lớp bằng chứng** và **lớp thực thi** (§1.2); thêm danh mục thực thi (§7.6), mục tiêu và danh sách của gia đình (§7.7), chi phí và ước tính chi phí (§7.8). Cách Pal trả lời viết riêng ở `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md`.
 
 > Bản chính lưu trong repo tại `app-design-document/Database-design-document/knowledge/spec-ban-do-kien-thuc.md`; project Parent-Pal giữ bản sao `claude/spec-ban-do-kien-thuc.md`. Đổi tên từ `ban-do-chu-de-kien-thuc-1-6-tuoi.md` ngày 27/10/2026 vì nội dung đã phủ toàn bộ trục tuổi.
 
@@ -92,7 +92,7 @@ Pal trả lời từ hai loại nguồn:
 | **Lớp thực thi** | Danh mục cụ thể để **làm**: trò chơi, hoạt động, món ăn, thực đơn, sách, cơ sở dịch vụ, sản phẩm (§7.6) | Mỗi mục **liên kết tới khuyến nghị** mà nó phục vụ; **qua quy tắc an toàn** của lớp bằng chứng (ví dụ không có thức ăn dễ hóc cho trẻ dưới 4 tuổi); biên tập viên hoặc chuyên gia duyệt |
 
 - Từng mục của lớp thực thi không cần một bài nghiên cứu riêng, nhưng **không được trái** với lớp bằng chứng.
-- Pal dùng lớp thực thi để **giao việc cụ thể**, chọn sẵn một phương án; chỉ đưa phương án khác khi phụ huynh yêu cầu (`app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`).
+- Pal dùng lớp thực thi để **giao việc cụ thể**, chọn sẵn một phương án; chỉ đưa phương án khác khi phụ huynh yêu cầu (`app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md`).
 - Trên lớp thực thi có **danh sách của từng gia đình**: những mục Pal chọn cho riêng một con, theo tuổi, hoàn cảnh và mục tiêu (§7.7).
 
 ### 1.3 Tư vấn "phương pháp X có hợp với con không" (người dùng chốt 28/10/2026)
@@ -121,7 +121,7 @@ Phụ huynh hay hiểu sai về phương pháp (ví dụ nghĩ một phương ph
 3. **Nhãn mức chắc chắn:** `đồng thuận mạnh` / `khuyến nghị chính thức, bằng chứng vừa` / `bằng chứng hạn chế` / `các nguồn khác nhau`. Ý nào do người soạn tự đề xuất, không có nguồn, thì gắn nhãn `đề xuất nội bộ`.
 3a. **Nhãn `suy từ lý thuyết`** (người dùng chốt 29/10/2026): lời khuyên suy ra từ một **cơ chế có nguồn**, nhưng chưa có nghiên cứu kiểm trực tiếp chính lời khuyên đó. Nằm giữa "có nguồn trực tiếp" và `đề xuất nội bộ` (không có nguồn nào). Quy tắc:
    1. Phải trỏ tới một cơ chế cụ thể trong lớp kiến thức nền (`app-design-document/Database-design-document/knowledge/foundations/`), kèm mã nguồn của cơ chế, và một câu nói rõ bước suy luận.
-   2. Câu trả lời của Pal luôn kèm một câu kiểu "chưa có nghiên cứu kiểm trực tiếp việc này" (cách nói: `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`, mục 5).
+   2. Câu trả lời của Pal luôn kèm một câu kiểu "chưa có nghiên cứu kiểm trực tiếp việc này" (cách nói: `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md`, mục 5).
    3. Có nghiên cứu trực tiếp nói ngược lại thì nghiên cứu trực tiếp thắng; lời khuyên suy luận phải sửa.
    4. **Không dùng** cho Nền (an toàn), sức khỏe, thuốc, tình huống khẩn: các phần này bắt buộc có nguồn trực tiếp.
    5. Mục nào gắn nhãn này cũng vào hàng đợi kiểm chứng (`app-design-document/Database-design-document/knowledge/ref-hang-doi-kiem-chung.md`) để tìm nghiên cứu trực tiếp.
@@ -490,7 +490,7 @@ Trường riêng theo loại:
 ### 7.7 Mục tiêu và danh sách của gia đình
 **Mục tiêu** (người dùng chốt 28/10/2026):
 - Danh sách mục tiêu cố định giúp phụ huynh có **cái nhìn tổng quan** về những khả năng có thể phát triển cho con; mỗi mục tiêu tương ứng một số nhãn kỹ năng.
-- Pal **hỏi phụ huynh về nguyện vọng và khả năng** (tài chính, thời gian, người chăm, không gian), rồi đưa ra **một thiết kế phù hợp nhất kèm cảnh báo**. Cách hỏi và cách trình bày: `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`.
+- Pal **hỏi phụ huynh về nguyện vọng và khả năng** (tài chính, thời gian, người chăm, không gian), rồi đưa ra **một thiết kế phù hợp nhất kèm cảnh báo**. Cách hỏi và cách trình bày: `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md`.
 - **Bố mẹ tự thống nhất với nhau.** Pal chỉ nhận ý kiến cuối cùng; phần tư vấn tổng thể đã được đưa ra trước đó.
 
 **Phần nền và phần theo mục tiêu:**

@@ -150,7 +150,7 @@ Ghi chú về bảng:
 
 - **Đi theo giáo trình**, không đưa cả 23 kỹ năng: `content-04-giao-trinh-luyen-tap-theo-cap-hoc.md`.
 - **Nghe trước:** phụ huynh kể chuyện cụ thể thì Pal nghe, hỏi rõ, rồi mới gợi ý kỹ năng và 1–2 bài.
-- **Chọn sẵn một bài** cho phụ huynh, chỉ đưa bài khác khi được hỏi (`app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md`).
+- **Chọn sẵn một bài** cho phụ huynh, chỉ đưa bài khác khi được hỏi (`app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md`).
 - **Nói mức bằng chứng** của bài bằng một câu.
 - **Không chấm điểm** kỹ năng, không xếp mức, không so với trẻ khác. Không chấm điểm tự tin, lòng tự trọng (KT-40104).
 - **4 nhu cầu tâm lý:** mỗi bài nuôi nhu cầu nào (an toàn, gắn kết, năng lực, tự chủ); bài nào ép buộc thì làm tổn thương nhu cầu tự chủ.

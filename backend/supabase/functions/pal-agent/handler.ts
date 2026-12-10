@@ -1,4 +1,4 @@
-// Agent Pal (pal-agent): điểm cuối máy-với-máy, CHỈ cổng pal-chat gọi (Spec_Ket_Noi_Pal_Agent v0.2, mục 3; D-84).
+// Agent Pal (pal-agent): điểm cuối máy-với-máy, CHỈ cổng pal-chat gọi (spec-ket-noi-pal-agent v0.2, mục 3; D-84).
 // Người soạn: AI, chưa kiểm chứng độc lập.
 //   GET  .../v1/health        kiểm sống, không ký, không trả gì nhạy cảm
 //   POST .../v1/pal/respond   yêu cầu có chữ ký HMAC; agent kiểm chữ ký, giờ, nonce, schema, audience, idempotency

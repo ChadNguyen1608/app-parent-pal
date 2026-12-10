@@ -1,4 +1,4 @@
-// Giao thức cổng pal-chat <-> agent pal-agent (Spec_Ket_Noi_Pal_Agent v0.2, mục 3). Người soạn: AI, chưa kiểm chứng độc lập.
+// Giao thức cổng pal-chat <-> agent pal-agent (spec-ket-noi-pal-agent v0.2, mục 3). Người soạn: AI, chưa kiểm chứng độc lập.
 // Dùng chung cho HAI phía: ký và kiểm chữ ký HMAC, kiểm hình dạng yêu cầu/phản hồi, lọc `actions`.
 // Không đọc biến môi trường, không gọi mạng: mọi thứ nhận qua tham số để test được.
 import { PAL_ACTIVITY_CODES } from './pal-activity-codes.ts';

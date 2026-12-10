@@ -2,7 +2,7 @@
 
 Ngày 03/12/2026. Người soạn: AI, chưa kiểm chứng độc lập. Trạng thái: **chờ chủ sản phẩm duyệt** (D-62: kiến trúc, câu chữ của Pal, quy tắc an toàn là thiết kế sản phẩm).
 
-Tài liệu này là milestone M0 của kế hoạch dựng agent Pal (Gate G1 của `app-design-document/product-design-document/Agent-Development-Master-Workflow.md`). Nó **không chép lại** hợp đồng kết nối: hợp đồng chuẩn là `app-design-document/agent-design-document/Spec_Ket_Noi_Pal_Agent_v0.1.md` (gọi tắt **Spec kết nối**). Ở đây chỉ ghi: agent làm gì, dựng thế nào trên Supabase, những gì đã chốt ngày 03/12/2026, và những chỗ khác Spec kết nối.
+Tài liệu này là milestone M0 của kế hoạch dựng agent Pal (Gate G1 của `app-design-document/product-design-document/Agent-Development-Master-Workflow.md`). Nó **không chép lại** hợp đồng kết nối: hợp đồng chuẩn là `app-design-document/agent-design-document/pal/spec-ket-noi-pal-agent.md` (gọi tắt **Spec kết nối**). Ở đây chỉ ghi: agent làm gì, dựng thế nào trên Supabase, những gì đã chốt ngày 03/12/2026, và những chỗ khác Spec kết nối.
 
 Nguồn đã đọc: `CLAUDE.md`; Spec kết nối v0.1; `ParentPal_Supabase_Edge_Function_Architecture_Notes.md` (ghi chú kiến trúc 03/12/2026, chủ sản phẩm gửi, chưa có trong repo); `FamilySpace_Business_Logic_V1.0`; `spec-luong-tu-van.md` v0.5; `spec-quy-tac-lap-lich.md`; mã `backend/supabase/functions/pal-chat/`, `_shared/pal-*.ts`; migration D-81 (`20261130200000_d81_bang_setting_chung.sql`); giới hạn Edge Functions của Supabase (https://supabase.com/docs/guides/functions/limits, xem ngày 03/12/2026).
 

@@ -2,7 +2,7 @@
 
 - Ngày: 03/12/2026. Quyết định: D-84 trong `app-design-document/product-design-document/Owner_Decision_Log_20261115.md`.
 - Người soạn: AI (Claude, agent dựng backend và app). Chủ sản phẩm đã duyệt 3 điểm ở mục 3.
-- Đọc cùng: `Spec_Ket_Noi_Pal_Agent_v0.1.md` (hợp đồng kết nối), `app-design-document/agent-design-document/spec-agent-pal.md` (spec agent), kế hoạch agent `claude/plan-dung-agent-pal.md` (project Parent-Pal trên claude.ai).
+- Đọc cùng: `spec-ket-noi-pal-agent.md` (hợp đồng kết nối), `app-design-document/agent-design-document/pal/spec-agent-pal.md` (spec agent), kế hoạch agent `claude/plan-dung-agent-pal.md` (project Parent-Pal trên claude.ai).
 
 ## 1. Hai bên là ai
 
@@ -36,7 +36,7 @@ App (chỉ gọi pal-chat, không giữ khóa)
   - `backend/supabase/functions/pal-chat/`, `backend/supabase/functions/_shared/`;
   - `backend/supabase/migrations/` (kể cả schema `kb` mới);
   - `backend/supabase/tests/`, `policy-matrix.json`;
-  - hợp đồng kết nối (`Spec_Ket_Noi_Pal_Agent_v*.md`).
+  - hợp đồng kết nối (`spec-ket-noi-pal-agent.md`).
 - Lý do: các phần này dính tới DB, quyền, lượt hỏi, token và bộ test bảo mật mà bên cổng đang giữ.
 - Bên agent tự quyết và tự merge (khi CI đạt) phần chỉ nằm trong `backend/supabase/functions/pal-agent/` và tài liệu của agent, nếu PR không đổi thiết kế sản phẩm (D-62).
 
@@ -59,7 +59,7 @@ App (chỉ gọi pal-chat, không giữ khóa)
 ## 4. Quy tắc làm chung
 
 1. **Mỗi bước một nhánh, một PR**, không đẩy thẳng lên `main` (CLAUDE.md). Tên nhánh: bên cổng `nac1/...`, bên agent đặt tiền tố riêng (ví dụ `pal/...`) để dễ nhận.
-2. **Hợp đồng kết nối là nguồn chuẩn.** Đổi trường nào trong yêu cầu hoặc câu trả lời giữa cổng và agent thì sửa `Spec_Ket_Noi_Pal_Agent` (lên số phiên bản) trong cùng PR, kèm test hợp đồng ở cả hai phía.
+2. **Hợp đồng kết nối là nguồn chuẩn.** Đổi trường nào trong yêu cầu hoặc câu trả lời giữa cổng và agent thì sửa `spec-ket-noi-pal-agent.md` (lên số phiên bản) trong cùng PR, kèm test hợp đồng ở cả hai phía.
 3. **Migration không sửa file cũ.** Thêm file mới có thời điểm lớn hơn file mới nhất trên `main`. Trước khi mở PR, rebase lên `main` để không trùng thời điểm với migration của bên kia.
 4. **Test phải đạt trước khi merge:** `scripts/db-test.sh` (bộ test DB và RLS), test Deno của Edge Function, test app. PR thêm hàm `app.*` mới phải thêm hàm đó vào `policy-matrix.json` và có test quyền.
 5. **Câu chữ hiển thị cho người dùng** (lời từ chối, nhãn "chưa kiểm chứng", lời mẫu an toàn) cần chủ sản phẩm duyệt (D-62). Câu chữ của app nằm trong `apps/mobile/src/content/cau-chu.ts`; câu chữ trong prompt và đầu ra của agent nằm bên `pal-agent`.

@@ -1,7 +1,7 @@
 # Tổng quan các phương pháp giáo dục và chăm sóc
 
 - **Nhãn:** `phương_pháp` · **Người soạn:** AI (Claude) · **Trạng thái:** nháp · **Ngày tra cứu:** 28/10/2026 · **Hạn rà soát:** 10/2027
-- **Mẫu bài:** bản đồ §7.9. **Cách Pal tư vấn "có hợp với con không":** bản đồ §1.3; `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` mục 7.
+- **Mẫu bài:** bản đồ §7.9. **Cách Pal tư vấn "có hợp với con không":** bản đồ §1.3; `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` mục 7.
 - **Quy trình soạn:** 2 đợt; mỗi đợt 3 agent tìm nguồn theo nhóm, 3 agent khác mở lại từng nguồn, chấm độ tin cậy và mức khớp; chỉ dùng nhận định đạt (bản đồ §8). Nguồn: `ref-kho-nguon.md` mục 8 (NG-119 đến NG-173) và mục 9 (NG-174 đến NG-226).
 - **Mức quan tâm tìm kiếm** (Google Trends) và thứ tự ưu tiên: `app-design-document/Database-design-document/knowledge/ref-muc-quan-tam-tim-kiem.md`.
 

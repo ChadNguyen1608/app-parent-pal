@@ -1,7 +1,7 @@
 # Ví dụ 03: "Giai đoạn cấp 1, có gì cần lưu ý khi nuôi dạy trẻ?"
 
 - **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt · **Ngày:** 29/10/2026 (bản 3)
-- **Áp dụng:** `app-design-document/product-design-document/Phase 05 - Development/16 AI Agent and Integrations/guide-cach-pal-tra-loi.md` mục 2 (giải pháp, không phải thông tin), mục 8 (câu hỏi chung theo giai đoạn, v1.4), mục 9 (lăng kính 4 nhu cầu tâm lý).
+- **Áp dụng:** `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` mục 2 (giải pháp, không phải thông tin), mục 8 (câu hỏi chung theo giai đoạn, v1.4), mục 9 (lăng kính 4 nhu cầu tâm lý).
 - **Dữ liệu:** `app-design-document/Database-design-document/knowledge/by-age/age-06-11-primary-school/`; `app-design-document/Database-design-document/knowledge/foundations/`; `app-design-document/Database-design-document/knowledge/methods/content-14-toan-tu-duy.md`, `content-15-tien-tieu-hoc.md`; `app-design-document/Database-design-document/knowledge/procedures/`.
 - **Các bản trước:**
   - Bản 1 (28/10) bị chủ sản phẩm nhận xét: thiếu kỹ năng sống, vận động tinh; nhiều câu là thông tin, chưa phải giải pháp.
