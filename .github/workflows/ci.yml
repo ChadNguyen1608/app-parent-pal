@@ -18,6 +18,8 @@ jobs:
           node-version: '22'
       - name: Quét bí mật
         run: node scripts/scan-secrets.mjs
+      - name: Kiểm đường dẫn checkout được trên Windows
+        run: node scripts/check-windows-paths.mjs
       - name: Kiểm backend/supabase/functions/_shared khớp packages/ (T0.5)
         run: node scripts/sync-shared.mjs --check
       - name: Test các package (nấc 1)
