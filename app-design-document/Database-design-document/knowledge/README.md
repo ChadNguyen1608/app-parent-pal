@@ -11,6 +11,7 @@ app-design-document/
 │   ├── ref-kho-nguon.md                  Kho nguồn có mã NG-xxx
 │   ├── ref-hang-doi-kiem-chung.md        Thông tin tra mạng chờ tìm bổ sung, duyệt
 │   ├── ref-muc-quan-tam-tim-kiem.md      Mức quan tâm tìm kiếm các phương pháp (Google Trends)
+│   ├── procedure-dau-vao-goi-y-xep-lich.md  Kiểm đầu vào cho gợi ý hoạt động và xếp lịch (mã DV-)
 │   ├── by-age/                           Nội dung theo giai đoạn tuổi (0–6, 6–11, 11–15, 15–18)
 │   ├── foundations/                      Kiến thức nền: cơ chế tâm lý, nhu cầu tâm lý của trẻ
 │   ├── seasonal/                         Nội dung theo mùa
@@ -41,7 +42,7 @@ app-design-document/
 | `guide-` | Hướng dẫn cách làm | `guide-cach-pal-tra-loi.md` |
 | `ref-` | Tài liệu tham chiếu, tra cứu | `ref-kho-nguon.md` |
 | `content-` | Nội dung kiến thức (lớp bằng chứng) | `content-05-nha-tre-2-3-tuoi.md` |
-| `procedure-` | Thủ tục hành chính | `procedure-nhap-hoc.md` |
+| `procedure-` | Thủ tục hành chính; quy trình Pal làm theo | `procedure-nhap-hoc.md`, `procedure-dau-vao-goi-y-xep-lich.md` |
 | `example-` | Ví dụ câu trả lời chuẩn | `example-01-ke-hoach-nam-thu-3.md` |
 
 - **Thư mục giai đoạn tuổi:** `age-<từ>-<đến>-<tên giai đoạn>`, tuổi viết 2 chữ số để sắp xếp đúng. Dự kiến: `age-00-06-early-childhood`, `age-06-11-primary-school`, `age-11-15-lower-secondary`, `age-15-18-upper-secondary`, `age-18-24-young-adult`; thêm `pre-pregnancy` và `pregnancy` cho hai giai đoạn trước sinh.
