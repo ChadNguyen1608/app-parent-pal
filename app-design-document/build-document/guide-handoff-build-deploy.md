@@ -57,7 +57,7 @@ Không có `gh`: đẩy nhánh rồi đưa chủ sản phẩm link `https://gith
 git -C F:\03.Project\app-parent-pal fetch origin
 ```
 
-**Đang chặn (06/12):** `main` mới nhất không lấy về được trên Windows. Git báo `error: invalid path 'apps/mobile/src/app/(parent)/(tabs)/trang-chu/con/[childId].tsx'` vì `con` là tên dành riêng của Windows. Chừng nào thư mục này chưa đổi tên (sửa cả đường dẫn `router.push` trong `trang-chu/index.tsx`), không build được bản mới nhất trên máy này. Không đặt tên file, thư mục là `con`, `aux`, `nul`, `prn`, `com1`..`com9`, `lpt1`..`lpt9`. CI chạy Linux nên không bắt được lỗi này.
+**Đã gỡ (10/12):** từ 06/12, `main` không lấy về được trên Windows vì thư mục `trang-chu/con/` (`con` là tên dành riêng của Windows; Git báo `error: invalid path`). Thư mục đã đổi thành `trang-chu/con-cai/`, route `router.push` trong `trang-chu/index.tsx` sửa theo. Bản clone hỏng từ trước: xóa rồi clone lại, hoặc chạy `git fetch origin` rồi `git reset --hard origin/main`. Không đặt tên file, thư mục là `con`, `aux`, `nul`, `prn`, `com1`..`com9`, `lpt1`..`lpt9`; CI có bước `scripts/check-windows-paths.mjs` chặn các tên này.
 
 2. `apps/mobile/.env` (đã bị `.gitignore`), mẫu ở `.env.example`:
 

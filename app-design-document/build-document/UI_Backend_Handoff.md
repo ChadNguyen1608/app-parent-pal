@@ -61,7 +61,7 @@ Phiên UI dựng lối vào, bấm vào mở màn "chưa có". Chưa cần backe
 
 ## 5. Dữ liệu giao diện đang chờ (bản giả lập)
 
-Trang của con (`apps/mobile/src/app/(parent)/(tabs)/trang-chu/con/[childId].tsx`) đọc qua `apps/mobile/src/data/mock-ui.ts`. Khi có hàm thật, phiên chính thay ba hàm dưới đây bằng lời gọi `Api` (giữ hình dạng dữ liệu hoặc báo phiên UI đổi màn), rồi xóa dữ liệu mẫu.
+Trang của con (`apps/mobile/src/app/(parent)/(tabs)/trang-chu/con-cai/[childId].tsx`) đọc qua `apps/mobile/src/data/mock-ui.ts`. Khi có hàm thật, phiên chính thay ba hàm dưới đây bằng lời gọi `Api` (giữ hình dạng dữ liệu hoặc báo phiên UI đổi màn), rồi xóa dữ liệu mẫu.
 
 | Hàm tạm | Thay bằng | Hình dạng giao diện cần |
 |---|---|---|
