@@ -1,0 +1,172 @@
+# Quy trình kiểm đầu vào cho gợi ý hoạt động và xếp lịch
+
+- **Ngày:** 09/12/2026 · **Cập nhật:** 10/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
+- **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
+- **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **Dùng cho:** AI Pal. Trước khi gợi ý cho khoảng trống hoặc đưa bản đề xuất lịch, Pal dùng file này để kiểm đầu vào đã đủ chưa, hỏi phần còn thiếu, và ghi giả định cho phần dùng mặc định.
+- **Nguồn chuẩn duy nhất** cho danh sách đầu vào. `spec-thuat-toan-goi-y-va-xep-lich-v0.md` mục 3 chỉ tóm tắt và trỏ về đây.
+- **Căn cứ:** `spec-thuat-toan-goi-y-va-xep-lich-v0.md` (v0.4), `spec-luong-tu-van.md` (LT-01 đến LT-12), `spec-quy-tac-lap-lich.md` (R2, G1, G3, G4, C2), `spec-quy-thoi-gian-va-tab-cua-con.md` (mục 2.3), `ref-tai-va-phuc-hoi-trong-ngay.md` mục 4.2, `spec-dau-hieu-an-toan.md`.
+- **Vị trí các file trỏ tới:** `spec-luong-tu-van.md` ở `app-design-document/Database-design-document/`; `spec-quy-tac-lap-lich.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` ở `app-design-document/agent-design-document/pal/`; `spec-quy-thoi-gian-va-tab-cua-con.md` ở `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/`. `spec-thuat-toan-goi-y-va-xep-lich-v0.md`, `handoff-du-lieu-thuat-toan-goi-y-xep-lich.md` (mã HO-) và `spec-dau-hieu-an-toan.md` hiện ở project Parent-Pal trên claude.ai.
+
+---
+
+## 1. Quy tắc hỏi
+
+| Mã | Quy tắc |
+|---|---|
+| DV-R01 | Rà dấu hiệu an toàn trước mọi thứ (LT-01). Có dấu hiệu đỏ thì dừng việc thu thập đầu vào. |
+| DV-R02 | **Đọc hồ sơ trước, chỉ hỏi phần còn thiếu** (LT-02). Không hỏi lại điều đã có. |
+| DV-R03 | Mỗi lượt tối đa **3 câu có nút bấm**, hoặc **1 câu** để bố mẹ tự viết (LT-02). |
+| DV-R04 | **Hỏi đúng lúc cần**, không hỏi hết một lần. Chỉ hỏi các trường mà tính năng đang dùng thật sự cần (mục 2). |
+| DV-R05 | Trường có mặc định mà chưa hỏi được: dùng mặc định và **ghi rõ là giả định** để bố mẹ sửa (LT-03). |
+| DV-R06 | Không hỏi thu nhập (L3-02). Ngân sách chỉ hỏi theo mức chi cho hoạt động. |
+| DV-R07 | Không gợi ý chuyên đề khi bố mẹ chưa nhắc (LT-11). Không hỏi về chuyên đề. |
+| DV-R08 | Ghi **nguồn** của từng trường: con nói / bố mẹ nói / bố mẹ quan sát / Pal suy ra / mặc định. |
+| DV-R09 | Lời con kể (hỏi thăm, câu phụ) không chép nguyên văn cho bố mẹ, trừ khi có dấu hiệu nguy hiểm; Pal chỉ báo xu hướng (ref tải và phục hồi, mục 4.2). |
+| DV-R10 | Câu hỏi về sức khỏe dùng từ trung tính, luôn có nút "Không có gì cần lưu ý". |
+| DV-R11 | **Hỏi di chuyển ngay khi có lịch ngoài nhà mới.** Khi bố mẹ thêm một lớp học thêm, CLB, hay bất kỳ hoạt động nào ở địa điểm khác, Pal hỏi luôn trong cùng lượt: đi từ đâu đến, mất khoảng bao lâu, đi bằng gì, ai đưa. Không chờ đến lúc xếp lịch. |
+| DV-R12 | **Khoảng hở chưa rõ thì không phải thời gian trống.** Giữa hai khối ở hai địa điểm khác nhau mà chưa có thời gian di chuyển, khoảng hở bị khóa: Pal không gợi ý, không xếp gì vào, và hiện dòng trạng thái để hỏi bố mẹ. Ví dụ: tan học 16:00, học tiếng Anh 16:30 ở trung tâm; 30 phút này chưa phải thời gian trống. |
+
+---
+
+## 2. Mức đủ theo tính năng
+
+Trước khi chạy, Pal xác định tính năng đang dùng và kiểm đúng các trường "bắt buộc" của tính năng đó.
+
+| Tính năng | Bắt buộc (không có thì hỏi trước khi chạy) | Dùng mặc định được (ghi giả định) |
+|---|---|---|
+| **Gợi ý cho một khoảng trống** | DV-A01, DV-A04, DV-B02 (của khoảng đó), DV-C07 (con đang ở đâu); nếu khoảng nằm giữa hai địa điểm: DV-B05 của đoạn đó | DV-A02, DV-A05, DV-A06, DV-A09, DV-A12, DV-B03, DV-B06, DV-B07, DV-D01 |
+| **Đề xuất lịch tự động** (subscribe) | Như trên, cộng DV-A03, DV-B01, DV-B02 (cả tuần), DV-C01, DV-C05 | DV-B04, DV-B09, DV-B10, DV-B11, DV-C03, DV-C06 |
+| ↳ khi có hoạt động ngoài nhà | DV-C02 đủ giờ bắt đầu, giờ kết thúc, địa điểm; DV-B04; DV-B05 cho từng đoạn đường | — (không giả định thời gian di chuyển bằng 0; đoạn thiếu thì khóa theo DV-R12) |
+| ↳ nhà nhiều con | DV-B01 cho từng con, DV-B04 | — |
+| **Dòng trạng thái cho lịch bố mẹ tự xếp** | Lịch bố mẹ đã xếp, DV-A01 | Standard bar theo tuổi |
+| **Đề xuất lịch khi có thay đổi đột xuất** | DV-D02 | Lịch đã duyệt của ngày đó |
+| **Gợi ý chuyển giai đoạn hoạt động** | DV-A08, DV-D03 | — |
+| **Hè** | DV-E01 | DV-E02, DV-E03 theo hướng đã chọn |
+
+Kết quả kiểm có 3 mức:
+- **Đủ:** chạy.
+- **Đủ với giả định:** chạy, kèm danh sách giả định ở cuối câu trả lời.
+- **Thiếu:** không chạy phần bị thiếu; hỏi các trường bắt buộc còn thiếu theo thứ tự ở mục 4. Các khoảng hở bị khóa (DV-R12) vẫn khóa cho đến khi có câu trả lời.
+
+---
+
+## 3. Danh sách trường
+
+Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = đề xuất lịch · **T** = dòng trạng thái · **Đ** = thay đổi đột xuất · **H** = hè.
+
+### 3.1 Hồ sơ con (A)
+
+| Mã | Trường | Giá trị | Cần cho | Mặc định khi thiếu | Câu hỏi mẫu (nút) | Ai trả lời | Kiểm hợp lệ |
+|---|---|---|---|---|---|---|---|
+| DV-A01 | Ngày sinh hoặc tuổi | ngày / số | G L T | — (bắt buộc) | "Con năm nay mấy tuổi?" | Bố mẹ | 0–18 tuổi; trên 18 dùng luồng người lớn |
+| DV-A02 | Lớp, năm học | MN, lớp 1–12 | G L | Suy từ tuổi, ghi giả định | "Con đang học lớp mấy?" | Bố mẹ | Khớp tuổi ±1 năm; lệch thì hỏi lại |
+| DV-A03 | Tỉnh, thành | danh sách | L | Lịch năm học chung của Bộ, ghi giả định | "Con học ở tỉnh, thành nào?" | Bố mẹ | — |
+| DV-A04 | Sức khỏe cần lưu ý khi vận động | `khong` / `han_che_van_dong` / `chan_thuong:<vùng>` / `can_nang_cao` / khác | G | — (hỏi một lần) | "Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động vận động không?" [Không có gì cần lưu ý] [Đang chấn thương] [Bác sĩ dặn hạn chế vận động] [Khác] | Bố mẹ | Chấn thương phải có vùng; hỏi thêm một câu nếu thiếu |
+| DV-A05 | Hoạt động con thích | 0–3 hoạt động | G | Trống → nếm thử tháng đầu | "Con đang thích làm gì nhất lúc rảnh?" | Con hoặc bố mẹ | Ánh xạ được vào kho; không ánh xạ được thì ghi hàng chờ |
+| DV-A06 | Nét con thích ở hoạt động đó | danh sách nét (HO-01) | G | Nét chính của hoạt động | "Con thích nhất điều gì khi chơi cờ?" [Suy nghĩ, tính nước] [Thắng, thi đấu] [Được ngồi với bố mẹ] [Không rõ] | Con (trẻ ≥ 6) hoặc bố mẹ | — |
+| DV-A07 | Hoạt động con không thích hoặc đã bỏ | danh sách, kèm lý do nếu có | G | Trống | Không hỏi chủ động; ghi khi bố mẹ hoặc con nói | Con / bố mẹ | Một lần không thích không loại cả lĩnh vực |
+| DV-A08 | Hoạt động đang chạy | mã, biến thể, giai đoạn, số buổi đã làm | G L | Trống | Hỏi khi bố mẹ nhắc một hoạt động con đang theo: "Con theo hoạt động này được bao lâu rồi?" | Bố mẹ | Giai đoạn phải có trong kho (HO-09) |
+| DV-A09 | Ưu tiên kỹ năng lớp gia đình | mã UT, mức, học kỳ | G | Mức hệ thống (bảng UT) | Không hỏi chủ động; ghi khi bố mẹ nêu mong muốn cho con | Bố mẹ | Nhóm A chỉ được nâng (UT-R02) |
+| DV-A10 | Chuyên đề kích hoạt | mã CDE | G | Không có | **Không hỏi** (LT-11) | Bố mẹ tự nhắc | — |
+| DV-A11 | Điều chỉnh cách dẫn theo tuổi | sớm / theo lớp / muộn | G | Theo lớp | Không hỏi chủ động | Bố mẹ | — |
+| DV-A12 | Đợt nhóm B của học kỳ | mã đợt giáo trình | G L | Gợi ý theo UT-R03 | "Học kỳ này bố mẹ muốn con tập thêm kỹ năng nào?" kèm 2–3 đợt gợi ý | Bố mẹ | Mỗi học kỳ ít nhất một đợt (UT-R03); đợt có buổi được xếp như một buổi học (QD-35) |
+
+### 3.2 Hồ sơ gia đình (B)
+
+| Mã | Trường | Giá trị | Cần cho | Mặc định khi thiếu | Câu hỏi mẫu (nút) | Ai trả lời | Kiểm hợp lệ |
+|---|---|---|---|---|---|---|---|
+| DV-B01 | Các con trong gia đình | liên kết hồ sơ | L | Một con | "Nhà mình có mấy con cần xếp lịch cùng?" | Bố mẹ | Mỗi con đủ DV-A01 |
+| DV-B02 | Chế độ trông theo khung giờ | `bo_me` / `nguoi_trong` / `tu_o_nha`, theo ngày đi học và cuối tuần | G L | — (bắt buộc cho khung đang xét) | R2: "Khung giờ này con ở với ai?" [Bố mẹ] [Người trông: ông bà, người giúp việc, anh chị lớn] [Con tự ở nhà] | Bố mẹ | Không đánh giá lựa chọn (R1) |
+| DV-B03 | Khu chơi an toàn gần nhà | có / không | G | Không | R2: "Gần nhà có khu vui chơi an toàn mà con tự ra chơi được không?" | Bố mẹ | — |
+| DV-B04 | Người đưa đón, phương tiện | theo ngày, theo đoạn đường | L | Bố mẹ, xe máy; ghi giả định | "Ai đưa con đến lớp tiếng Anh, đi bằng gì?" [Bố/mẹ đèo] [Ông bà đưa] [Xe đưa đón] [Con tự đi bộ/đạp xe] | Bố mẹ | Trẻ dưới 12 tuổi tự đạp xe ngoài đường: hỏi lại có người lớn đi cùng không (G2) |
+| DV-B05 | Thời gian di chuyển theo từng đoạn | đoạn (từ đâu → đến đâu) → phút, kể cả chờ đón | L G | **Không có mặc định.** Đoạn thiếu thì khoảng hở bị khóa (DV-R12) | Hỏi theo DV-R11: "Từ trường đến lớp tiếng Anh mất khoảng bao lâu, tính cả lúc chờ đón?" [Dưới 10 phút] [10–20 phút] [20–40 phút] [Trên 40 phút] | Bố mẹ | Chọn mức thì Pal dùng **cận trên** của mức; bố mẹ sửa được thành số cụ thể |
+| DV-B06 | Mức chi cho hoạt động | `co_san` / `ton_it` / `co_the_chi_lop_hoc` | G | `ton_it`; ghi giả định | "Với hoạt động ngoài giờ, bố mẹ muốn Pal gợi ý loại nào?" [Có sẵn ở nhà] [Tốn ít] [Có thể đăng ký lớp] | Bố mẹ | Không hỏi thu nhập |
+| DV-B07 | Môi trường, dụng cụ có sẵn | danh sách | G | Cơ bản (trong nhà, giấy bút) | "Nhà mình có sẵn chỗ hoặc đồ nào sau đây?" [Sân, công viên gần] [Xe đạp] [Bàn cờ, board game] [Dụng cụ vẽ] | Bố mẹ | — |
+| DV-B08 | Loại tài khoản | subscribe / không | L T | Hệ thống tự biết | — | — | — |
+| DV-B09 | Family bar | tỷ lệ học tập / rèn luyện-phát triển / thư giãn; **giờ ngủ** nằm trong Family bar | L | Standard bar theo tuổi | Không hỏi; bố mẹ chỉnh trong cài đặt | Bố mẹ | Giờ ngủ **không nhận số dưới ngưỡng cứng**: tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ. Từ ngưỡng cứng đến dưới mức khuyến nghị (C1): nhận, kèm dòng trạng thái cam / đỏ (QD-34) |
+| DV-B10 | Preset đang dùng | Bình thường / Thi cử / Nghỉ lễ / Hè | L | Suy từ lịch năm học; ghi giả định | "Tuần sau con có kiểm tra không?" (chỉ hỏi gần mùa kiểm tra) | Bố mẹ | — |
+| DV-B11 | Khung bố mẹ chơi cùng được | khung giờ | L | Buổi tối sau bữa ăn; ghi giả định | "Bố mẹ thường rảnh chơi với con lúc nào?" | Bố mẹ | Mỗi con 10–15 phút/ngày |
+
+### 3.3 Lịch cố định (C)
+
+| Mã | Trường | Giá trị | Cần cho | Mặc định khi thiếu | Cách thu | Kiểm hợp lệ |
+|---|---|---|---|---|---|---|
+| DV-C01 | Thời khóa biểu ở trường | giờ vào, giờ tan theo ngày; học một hay hai buổi; **giờ con thực sự ra khỏi trường** nếu khác giờ tan (bán trú, chờ đón) | L | — (bắt buộc) | Ảnh thời khóa biểu hoặc nhập tay; hỏi thêm "Con thường được đón lúc mấy giờ?" | Mỗi ngày đi học có giờ vào và giờ ra |
+| DV-C02 | Học thêm, CLB, hoạt động ngoài nhà | tên, ngày trong tuần, **giờ bắt đầu, giờ kết thúc**, địa điểm, khóa (từ ngày đến ngày), **đi lại** | L | Không có | "Con có đi học thêm hay CLB nào không?" Khi có: hỏi ngay DV-B04, DV-B05 cho đoạn đến và đoạn về (DV-R11) | Có giờ kết thúc; có địa điểm thì phải có DV-B05 |
+| DV-C03 | Kỳ kiểm tra, nghỉ lễ, sự kiện gia đình | ngày | L | Lịch năm học của tỉnh (DV-A03) | Tự lấy; bố mẹ bổ sung | — |
+| DV-C04 | Việc cô giao có hạn | việc, hạn | L Đ | Không có | Con chụp sổ khi về nhà (G3) | Được làm trong khối bài tập buổi tối (DV-C06) |
+| DV-C05 | Giờ ngủ, giờ dậy hiện tại | giờ | L | Tính từ giờ vào học (G1) | "Con thường đi ngủ và dậy lúc mấy giờ?" | Kiểm với mức khuyến nghị (C1) và ngưỡng cứng (DV-B09); dưới C1 thì dòng trạng thái, không chặn; dưới ngưỡng cứng thì hỏi lại |
+| DV-C06 | Khối bài tập buổi tối | giờ bắt đầu, thời lượng, theo ngày | L | Theo G4: sau bữa tối, độ dài theo F4 và cấp học; ghi giả định | "Con thường làm bài tập lúc mấy giờ, khoảng bao lâu?" | Là lịch cố định hằng ngày (mức ưu tiên 1, QD-35); có phục hồi trước khối |
+| DV-C07 | Con đang ở đâu trong mỗi khoảng trống | ở nhà / gần trường / gần lớp học thêm / trên đường / nơi khác | G | Suy từ địa điểm của khối trước và khối sau; ghi giả định | Không hỏi riêng; chỉ hỏi khi không suy được ("Lúc 17:00–17:40 con ở đâu?") | Dùng cho yếu tố địa điểm khi lấp khoảng trống (spec 5.11) |
+
+### 3.4 Tín hiệu trong ngày (D)
+
+| Mã | Tín hiệu | Ai báo | Cần cho | Ghi chú |
+|---|---|---|---|---|
+| DV-D01 | Hỏi thăm sau giờ học: Ổn / Hơi mệt / Rất mệt | Con | G L | Không bắt buộc; con không trả lời thì không hỏi lại; mặc định Ổn. Dùng cho yếu tố độ căng khi lấp khoảng trống |
+| DV-D02 | Thay đổi đột xuất: ốm, mưa, lớp nghỉ, về sớm, về muộn | Bố mẹ hoặc con | Đ | Ghi: cái gì đổi, từ giờ nào, áp cho con nào |
+| DV-D03 | Xong một buổi; quan sát mục tiêu giai đoạn | Con bấm / bố mẹ xác nhận (F1) | G L | Quan sát, không chấm điểm (L3-04) |
+| DV-D04 | Sổ trải nghiệm: con có tự nhắc đến không, có muốn làm tiếp không, khi khó thì làm gì, con kể gì | Bố mẹ | G | L3-07 |
+| DV-D05 | Thời gian di chuyển thực tế khác với đã khai | Bố mẹ hoặc con | L | Ví dụ "hôm nay kẹt xe, mất 40 phút". Lặp lại 3 lần cùng chiều thì Pal hỏi có muốn sửa DV-B05 không |
+
+### 3.5 Hè (E)
+
+| Mã | Trường | Cần cho | Câu hỏi mẫu | Ghi chú |
+|---|---|---|---|---|
+| DV-E01 | Hướng hè theo tháng | H | "Hè này con chủ yếu sẽ…?" [Học ở trung tâm, CLB hè] [Ở nhà] [Về quê với ông bà] [Kết hợp] | Hỏi một lần đầu hè, có thể chọn theo từng tháng |
+| DV-E02 | Về quê: người trông, môi trường, thời gian | H | "Ở quê con ở với ai, khoảng bao lâu?" | Chế độ `nguoi_trong`; hỏi thêm về sông, ao gần nhà để kèm lưu ý an toàn |
+| DV-E03 | Trung tâm, CLB hè: tên, giờ, đưa đón | H | Như DV-C02 | Kèm danh sách điều nên hỏi (R8); hỏi di chuyển theo DV-R11 |
+
+---
+
+## 4. Thứ tự hỏi khi bắt đầu
+
+Mỗi lượt tối đa 3 câu có nút. Dừng ngay khi đủ cho tính năng bố mẹ đang cần.
+
+| Lượt | Câu hỏi | Đủ cho |
+|---|---|---|
+| 1 | DV-A01 (hoặc DV-A02) · DV-A05 · DV-A04 | Gợi ý cho khoảng bố mẹ đang hỏi (nếu biết chế độ trông và nơi con ở) |
+| 2 | DV-B02 cho khoảng đang xét · DV-B03 · DV-A06 | Gợi ý đầy đủ, có nét con thích |
+| 3 (nếu cần lịch) | DV-C01 (ảnh, giờ đón) · DV-C02 · DV-A03 | Khung lịch tuần |
+| 3b (ngay khi DV-C02 có lịch ngoài nhà) | DV-B05 đoạn đến · DV-B05 đoạn về · DV-B04 | Di chuyển, khoảng nghỉ; mở khóa các khoảng hở |
+| 4 (nếu cần lịch) | DV-B02 các khung còn lại · DV-C05 · DV-C06 | Đề xuất lịch |
+| Sau | DV-B06, DV-B07, DV-B11, DV-A12 | Hỏi dần khi gợi ý cần đến; trước đó dùng mặc định |
+
+Nhà nhiều con: làm lượt 1 cho từng con trước, rồi hỏi chung các trường gia đình.
+
+---
+
+## 5. Kiểm trước khi chạy
+
+Pal trả về một khối kiểm (không hiện nguyên cho bố mẹ):
+
+```
+tinh_nang: goi_y_khoang_trong | de_xuat_lich | dong_trang_thai | thay_doi_dot_xuat | chuyen_giai_doan | he
+ket_qua: du | du_voi_gia_dinh | thieu
+thieu: [DV-…]                      # trường bắt buộc còn thiếu
+khoang_bi_khoa: [{tu: "16:00 trường", den: "16:30 trung tâm TA", ly_do: "chưa có DV-B05"}]
+cau_hoi_tiep: [DV-…]               # tối đa 3, theo thứ tự mục 4
+gia_dinh: [{truong: DV-…, gia_tri: …, ly_do: "chưa hỏi"}]
+```
+
+Với bố mẹ, Pal nói:
+- **Thiếu:** "Để gợi ý cho khung giờ này, Pal cần biết thêm…" kèm các câu hỏi.
+- **Có khoảng bị khóa:** "Từ 16:00 đến 16:30 Pal chưa xếp gì, vì chưa biết con đi từ trường đến lớp tiếng Anh mất bao lâu." kèm câu hỏi DV-B05.
+- **Đủ với giả định:** chạy, cuối câu trả lời ghi một dòng "Pal đang giả định: … (bố mẹ sửa được)".
+
+---
+
+## 6. Trường phụ thuộc dữ liệu kho chưa có
+
+Các trường sau hỏi được ngay, nhưng chỉ dùng hết tác dụng khi dữ liệu trong `handoff-du-lieu-thuat-toan-goi-y-xep-lich.md` xong:
+
+| Trường | Cần dữ liệu |
+|---|---|
+| DV-A06 nét con thích | HO-01 nét đặc điểm |
+| DV-A08 hoạt động đang chạy | HO-09 giai đoạn, mục tiêu, thời lượng |
+| DV-A12 đợt nhóm B | Giáo trình kỹ năng mềm (thời lượng, nhịp buổi) |
+| DV-B05 di chuyển | HO-17 bảng di chuyển |
+| DV-B09 Family bar | HO-08, HO-15 |
+| DV-C07 nơi con ở | HO-04 (biến thể theo địa điểm, hoạt động mang theo được) |
+| DV-E01 đến DV-E03 | HO-21 dữ liệu hè |
