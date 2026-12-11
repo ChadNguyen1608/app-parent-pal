@@ -1,0 +1,617 @@
+[
+ {
+  "code": "CLB-01",
+  "ten": "CLB thể thao có huấn luyện viên",
+  "hoat_dong": [
+   "HD01-04",
+   "HD01-10",
+   "HD01-05",
+   "HD01-11",
+   "HD01-07",
+   "HD01-13",
+   "HD01-14",
+   "HD01-18",
+   "HD01-19",
+   "HD01-20"
+  ],
+  "noi_to_chuc": [
+   "CLB, trung tâm huấn luyện thể thao",
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm văn hóa, thể thao phường/xã",
+   "Trung tâm, CLB tư nhân"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 6,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "60–90 phút mỗi buổi, 2–3 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 0–3 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Sân bãi, đồ bảo hộ phù hợp môn",
+   "Có khởi động, hạ nhiệt trong mỗi buổi",
+   "Huấn luyện viên xử lý chấn thương ban đầu thế nào"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-658",
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-02",
+  "ten": "Lớp bơi",
+  "hoat_dong": [
+   "HD01-06"
+  ],
+  "noi_to_chuc": [
+   "CLB, trung tâm huấn luyện thể thao",
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân",
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 4,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "45–60 phút mỗi buổi, 2–3 buổi mỗi tuần; khóa khoảng 10–15 buổi",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 3–3 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Có nhân viên cứu hộ trực suốt buổi",
+   "Bao nhiêu trẻ trên một huấn luyện viên dưới nước",
+   "Chia nhóm theo trình độ"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659",
+   "NG-207"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-03",
+  "ten": "Lớp, CLB cờ",
+  "hoat_dong": [
+   "HD02-03"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm văn hóa, thể thao phường/xã",
+   "Trung tâm, CLB tư nhân",
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 5,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "60–90 phút mỗi buổi, 1–2 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–1 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Chia lớp theo trình độ",
+   "Có giải đấu không, có bắt buộc thi không"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-04",
+  "ten": "Lớp mỹ thuật",
+  "hoat_dong": [
+   "HD03-03",
+   "HD03-05",
+   "HD03-06"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 4,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "60–90 phút mỗi buổi, 1–2 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–1 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Giáo viên có chấm \"đẹp/xấu\" hay khuyến khích tự do",
+   "Vật liệu an toàn cho trẻ"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-05",
+  "ten": "Lớp nhạc cụ, thanh nhạc",
+  "hoat_dong": [
+   "HD03-01",
+   "HD03-02"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 5,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "30–60 phút mỗi buổi, 1–2 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–2 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Có bắt thi chứng chỉ không; con có thể học vui không cần thi"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-06",
+  "ten": "Lớp múa, nhảy hiện đại, nhảy đường phố",
+  "hoat_dong": [
+   "HD03-09",
+   "HD03-10"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 5,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "60–90 phút mỗi buổi, 2 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–2 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Không ép uốn dẻo quá sức",
+   "Sàn tập phù hợp"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-07",
+  "ten": "Lớp kịch, dẫn chương trình, nói trước đám đông",
+  "hoat_dong": [
+   "HD03-08",
+   "HD02-07"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 7,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "60–90 phút mỗi buổi, 1–2 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–1 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Trẻ nhút nhát được bắt đầu từ vai nhỏ, không bị ép diễn một mình"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-08",
+  "ten": "Lập trình, robotics",
+  "hoat_dong": [
+   "HD04-02",
+   "HD04-06"
+  ],
+  "noi_to_chuc": [
+   "Trung tâm, CLB tư nhân",
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 6,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "90–120 phút mỗi buổi, 1–2 buổi mỗi tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–2 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Tỷ lệ thời gian làm sản phẩm thật so với ngồi máy",
+   "Có nghỉ mắt giữa buổi",
+   "Có bắt mua bộ kit riêng không"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-09",
+  "ten": "Kỹ năng sống, hướng đạo, sơ cứu",
+  "hoat_dong": [
+   "HD06-03",
+   "HD06-04",
+   "HD05-06"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân",
+   "Trung tâm văn hóa, thể thao phường/xã"
+  ],
+  "hinh_thuc": [
+   "dinh_ky",
+   "he"
+  ],
+  "tuoi_tu": 6,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "Buổi lẻ 2–3 giờ hoặc khóa cuối tuần",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–2 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Hoạt động ngoài trời có khảo sát an toàn",
+   "Không dùng hình phạt thể chất kiểu \"quân đội\""
+  ],
+  "luu_y_phap_ly": "Cơ sở tổ chức giáo dục kỹ năng sống, hoạt động ngoài giờ chính khóa phải theo quy định quản lý của Bộ GD&ĐT (Thông tư 04/2014/TT-BGDĐT; mới đọc bản tóm tắt).",
+  "nguon": [
+   "NG-513",
+   "NG-549"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-10",
+  "ten": "Thiện nguyện, sinh hoạt Đội, hè ở địa phương",
+  "hoat_dong": [
+   "HD06-07",
+   "HD06-08"
+  ],
+  "noi_to_chuc": [
+   "Trung tâm văn hóa, thể thao phường/xã",
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "he",
+   "dinh_ky"
+  ],
+  "tuoi_tu": 6,
+  "tuoi_den": 18,
+  "thoi_gian_mau": "Theo đợt, buổi sáng hoặc chiều cuối tuần và hè",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–1 (thang 0–3 của Bảng 3).",
+  "can_dua_don": false,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Ai phụ trách nhóm, giờ giấc cụ thể"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-11",
+  "ten": "CLB hè bán trú (cả ngày, có ăn)",
+  "hoat_dong": [
+   "HD01-03",
+   "HD03-08",
+   "HD03-03",
+   "HD02-08",
+   "HD06-04",
+   "HD01-06"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm, CLB tư nhân",
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "he_ban_tru"
+  ],
+  "tuoi_tu": 6,
+  "tuoi_den": 14,
+  "thoi_gian_mau": "Khoảng 8:00–16:00, theo tuần hoặc theo tháng",
+  "chi_phi_tham_khao": "Ví dụ tại TP.HCM hè 2026: lớp kỹ năng bán trú ở Nhà Thiếu nhi khoảng 6,8 triệu đồng/tháng (8h–16h, gồm ăn trưa, ăn xế); trung tâm văn hóa 1,6–2,4 triệu đồng/tuần; đưa đón thêm khoảng 2 triệu đồng/tháng trong bán kính 10 km. Giá thay đổi theo nơi.",
+  "can_dua_don": true,
+  "la_noi_trong_tre": true,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Lịch một ngày có giờ nghỉ trưa, có hoạt động vận động và tĩnh xen kẽ",
+   "Thực đơn, nơi nấu; có hỏi dị ứng không",
+   "Hạn chế hoạt động ngoài trời lúc nắng nóng, có đủ nước uống",
+   "Có học văn hóa trước chương trình không",
+   "Đi bơi, đi tham quan: tỷ lệ người lớn và cứu hộ"
+  ],
+  "luu_y_phap_ly": "Hè: không dạy thêm văn hóa cho học sinh tiểu học, trừ bồi dưỡng nghệ thuật, thể dục thể thao, kỹ năng sống (theo Thông tư 29/2024, nguồn hỏi đáp). Hà Nội 2026: hoạt động hè ở trường theo nguyên tắc tự nguyện, không dạy trước chương trình.",
+  "nguon": [
+   "NG-658",
+   "NG-661",
+   "NG-662"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-12",
+  "ten": "Quản lý học sinh hè tại trường (thường tháng 8)",
+  "hoat_dong": [
+   "HD02-01",
+   "HD01-03",
+   "HD03-03"
+  ],
+  "noi_to_chuc": [
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "he_ban_tru"
+  ],
+  "tuoi_tu": 6,
+  "tuoi_den": 11,
+  "thoi_gian_mau": "Ví dụ: chỉ tháng 8, chọn buổi sáng, buổi chiều hoặc không tham gia",
+  "chi_phi_tham_khao": "Ví dụ một trường tiểu học ở Hà Nội hè 2026: 15.000 đồng/tiết, tiền ăn 35.000 đồng/ngày, trông giữ khoảng hơn 200.000 đồng/tháng; tự nguyện.",
+  "can_dua_don": false,
+  "la_noi_trong_tre": true,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Con làm gì trong buổi: có học trước chương trình không",
+   "Có đúng tự nguyện không, có bị gây áp lực đăng ký không"
+  ],
+  "luu_y_phap_ly": "Hà Nội 2026: tự nguyện, không dạy thêm, không dạy trước chương trình.",
+  "nguon": [
+   "NG-660",
+   "NG-661"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-13",
+  "ten": "Trại hè nội trú ngắn ngày",
+  "hoat_dong": [
+   "HD06-03",
+   "HD06-01",
+   "HD01-03"
+  ],
+  "noi_to_chuc": [
+   "Trung tâm, CLB tư nhân",
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trường học (công lập, tư thục)"
+  ],
+  "hinh_thuc": [
+   "noi_tru"
+  ],
+  "tuoi_tu": 8,
+  "tuoi_den": 17,
+  "thoi_gian_mau": "Ở lại nhiều ngày theo đợt",
+  "chi_phi_tham_khao": "Ví dụ hè 2026: trại tiếng Anh nội trú 12–24 triệu đồng cho 13–26 ngày (trường tư); có chương trình nước ngoài 120–150 triệu đồng chưa gồm vé máy bay.",
+  "can_dua_don": false,
+  "la_noi_trong_tre": true,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Con đã từng ngủ xa nhà chưa; có muốn đi không",
+   "Quy định dùng điện thoại, liên lạc với bố mẹ",
+   "Người phụ trách ban đêm",
+   "Hoạt động dưới nước, leo núi: cứu hộ, bảo hộ"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-658"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "thoi_gian_mau",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ },
+ {
+  "code": "CLB-14",
+  "ten": "Lớp năng khiếu hè ở Nhà/Cung thiếu nhi, trung tâm thanh thiếu nhi",
+  "hoat_dong": [
+   "HD01-06",
+   "HD01-07",
+   "HD01-04",
+   "HD02-03",
+   "HD03-03",
+   "HD03-09",
+   "HD03-01",
+   "HD04-06"
+  ],
+  "noi_to_chuc": [
+   "Nhà/Cung thiếu nhi, Trung tâm hoạt động thanh thiếu nhi",
+   "Trung tâm văn hóa, thể thao phường/xã"
+  ],
+  "hinh_thuc": [
+   "he"
+  ],
+  "tuoi_tu": 5,
+  "tuoi_den": 15,
+  "thoi_gian_mau": "Theo buổi, vài buổi mỗi tuần trong hè",
+  "chi_phi_tham_khao": "Chưa có giá tham khảo có nguồn. Mức chi phí của các hoạt động trong nhóm: 1–3 (thang 0–3 của Bảng 3).",
+  "can_dua_don": true,
+  "la_noi_trong_tre": false,
+  "can_kiem_tra": [
+   "Cơ sở có giấy phép hoặc thuộc đơn vị nào quản lý",
+   "Mấy người lớn trông bao nhiêu trẻ",
+   "Ai là người dạy, có kinh nghiệm với trẻ cùng tuổi không",
+   "Có cho phụ huynh dự giờ, học thử không",
+   "Xử lý thế nào khi con ốm, con bị thương; có liên lạc phụ huynh ngay không",
+   "Lịch lớp có trùng giờ bố mẹ đi làm không (cần người đưa đón)"
+  ],
+  "luu_y_phap_ly": "",
+  "nguon": [
+   "NG-659"
+  ],
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "chi_phi_tham_khao",
+   "tuoi_den",
+   "tuoi_tu"
+  ]
+ }
+]

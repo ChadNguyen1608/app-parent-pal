@@ -63,7 +63,7 @@ def load(name):
 
 
 DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
-                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json']}
+                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json']}
 DIRTY = set()
 
 
@@ -868,6 +868,33 @@ whole('hoat_dong_de_xuat', 'Hoạt động đề xuất', 'Mã đề xuất', 4)
 whole('can_kiem', 'Cần kiểm', 'Dữ kiện trong cẩm nang', 3)
 whole('quy_tac_pal', 'Quy tắc Pal', '#', 2, single=True)
 whole('nguon', 'Nguồn', 'Mã', 4)
+
+# ================================================================ Bảng CLB (loại câu lạc bộ, lớp, trung tâm)
+CL = DATA['clb_v1.json']
+rows, L = open_sheet('cau-truc-bang-clb.xlsx', 'CLB', 'Mã')
+HINH_THUC = {'dinh_ky', 'he', 'he_ban_tru', 'noi_tru'}
+
+
+def hd_list(v, r, row, col):
+    codes = codes_in(v)
+    bad = [c for c in codes if c not in {a['code'] for a in A}]
+    if bad:
+        ERR.append(f'{where(L, row, col)}: không có hoạt động mã {bad}')
+        return None
+    return [('hoat_dong', codes)]
+
+
+sync('clb_v1.json', CL, 'code', rows, L, {
+    'Tên': T('ten'), 'Hoạt động': hd_list, 'Nơi tổ chức': LST('noi_to_chuc'), 'Hình thức': CODES('hinh_thuc', HINH_THUC, 1),
+    'Tuổi từ': INT('tuoi_tu'), 'Tuổi đến': INT('tuoi_den'), 'Thời gian mẫu': T('thoi_gian_mau'), 'Chi phí tham khảo': T('chi_phi_tham_khao'),
+    'Cần đưa đón': BOOL('can_dua_don'), 'Là nơi trông trẻ': BOOL('la_noi_trong_tre'),
+    'Cần kiểm tra': lambda v, r, row, col: [('can_kiem_tra', split(v, '\n'))], 'Lưu ý pháp lý': T('luu_y_phap_ly'),
+    'Nguồn': LST('nguon', ', ')},
+    new_record=lambda k: {'code': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('clb_v1.json', 'cau-truc-bang-clb.xlsx', 'CLB', 'Mã', {
+    'Tên': 'ten', 'Hoạt động': 'hoat_dong', 'Nơi tổ chức': 'noi_to_chuc', 'Hình thức': 'hinh_thuc', 'Tuổi từ': 'tuoi_tu',
+    'Tuổi đến': 'tuoi_den', 'Thời gian mẫu': 'thoi_gian_mau', 'Chi phí tham khảo': 'chi_phi_tham_khao', 'Cần đưa đón': 'can_dua_don',
+    'Là nơi trông trẻ': 'la_noi_trong_tre', 'Cần kiểm tra': 'can_kiem_tra', 'Lưu ý pháp lý': 'luu_y_phap_ly', 'Nguồn': 'nguon'})
 
 # ================================================================ Mục tiêu luồng 3 (mốc kỹ năng theo cấp học, D-90)
 def targets_sheet():
