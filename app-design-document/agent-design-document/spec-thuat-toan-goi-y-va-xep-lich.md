@@ -1,11 +1,11 @@
 # Thuật toán gợi ý hoạt động và xếp lịch · v0.5
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 11/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 39 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 11/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 40 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `procedure-dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
-- **v0.5 (11/12):** thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
+- **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **Vị trí:** `app-design-document/agent-design-document/`, cạnh `spec-quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `spec-thuat-toan-goi-y-va-xep-lich-v0.md`.
 - **Đầu vào:** `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu và kiến thức cần bổ sung:** `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (mã HO-, chỉ ở project Parent-Pal).
 - **Nguồn:** trao đổi ngày 09–11/12/2026 về tài liệu "ParentPal — Adaptive Development & Multi-Strategy Development Engine" v0.1, đối chiếu với `spec-quy-tac-lap-lich.md`, `spec-bang-uu-tien-ky-nang.md`, `spec-luong-tu-van.md`, `ref-tai-va-phuc-hoi-trong-ngay.md`, `spec-bang-03-04-v5.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, và các file chỉ có ở project: `spec-ma-tran-lien-ket.md`, `spec-bang-03-v2-va-clb.md`.
@@ -137,6 +137,7 @@ Bốn mức `hop` / `hop_neu_dieu_chinh` / `can_nhac` / `chua_hop_luc_nay` cho m
 - **Nhóm B** là 10 kỹ năng "ưu tiên rèn luyện" trong bảng ưu tiên kỹ năng (UT-B01 đến UT-B10). Mỗi học kỳ có ít nhất một **đợt nhóm B** (UT-R03), ví dụ TH-B2 Giao tiếp, 8 tuần.
 - **Buổi của đợt nhóm B được xếp như một buổi học**, ở mức ưu tiên 2 (5.12): đây là hoạt động rèn luyện, có độ căng và cần khung đủ dài để triển khai. Thời lượng và nhịp lấy từ giáo trình của đợt.
 - Ngoài buổi chính, menu ở các khoảng trống khác có thể có thêm một hoạt động làm cửa vào cho kỹ năng của đợt, ở cấp độ xám "vừa" so với sở thích của con (không bắt buộc).
+- **Chọn kỹ năng trọng tâm** theo UT-R01: hệ thống (bảng UT) → chuyên đề (UTN) → gia đình (mục tiêu bố mẹ, tình huống đã xác nhận nguyên nhân); lớp sau ghi đè lớp trước. "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 chưa được bố mẹ xác nhận (D-90); không dùng thang cấp, không chấm điểm.
 - Học kỳ chưa có đợt: Pal gợi ý bố mẹ chọn một đợt theo UT-R03 (DV-A12). Đợt kết thúc thì không còn xếp buổi nhóm B cho kỹ năng đó; kỹ năng không bị loại.
 
 ### 4.6 Menu cho khoảng trống (QD-22)
@@ -318,7 +319,7 @@ Mỗi hoạt động (hoặc biến thể) có **lộ trình nhiều giai đoạ
 | Thời lượng mỗi buổi | tối thiểu – thường – tối đa, theo cấp học [MĐ]; ví dụ lớp 1–3: 20 – 30 – 45 phút |
 | Chuẩn bị, dọn dẹp | ví dụ 5 phút bày và 5 phút cất bàn cờ |
 | Số buổi tối thiểu | 3 buổi |
-| Cách nhận biết xong | Mục tiêu quan sát (L3-04): bố mẹ hoặc con xác nhận, không chấm điểm |
+| Cách nhận biết xong | Mục tiêu quan sát (L3-04): bố mẹ hoặc con xác nhận, không chấm điểm. Thể chất và hoạt động chiều sâu dài hạn: mốc kỹ năng của môn (ví dụ bơi: nổi được → 25 m → đủ kiểu; võ: cấp đai), lộ trình có thể kéo dài nhiều năm (D-90) |
 | Giai đoạn tiếp theo | Giai đoạn 2: chơi trọn ván, tự giải thế cờ đơn giản |
 
 **Pal chỉ gợi ý đổi** khi có một trong ba điều kiện:
@@ -440,6 +441,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-37 | (11/12) Bỏ hẳn nhãn tải một giá trị (F2 cũ: cao / vừa / thấp / phục hồi), thay bằng hỗn hợp (phương án A). Dữ liệu kho được dựng lại theo phương án này |
 | QD-38 | (11/12) J6 giữ nguyên: hết giai đoạn tạm thời thì tự về lịch trước giai đoạn; không trái QD-25 vì bố mẹ đã duyệt ngày kết thúc |
 | QD-39 | (11/12, D-89) Thông tin sức khỏe của con chỉ nhận từ bố mẹ (khai trong hồ sơ hoặc kể trực tiếp); không nội suy từ bất kỳ dữ liệu nào khác. BMI chỉ để gợi ý hỏi bác sĩ, không tự đặt cờ |
+| QD-40 | (11/12, D-90) Bỏ thang 4 cấp; kỹ năng và hoạt động đánh giá bằng mốc mục tiêu do bố mẹ xác nhận (bảng mục tiêu luồng 3; lộ trình giai đoạn). Thể chất, hoạt động chiều sâu theo mốc kỹ năng của môn |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 

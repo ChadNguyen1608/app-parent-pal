@@ -83,7 +83,7 @@ Mầm non: nhóm A bắt buộc (trừ UT-A05 tiền: khi có nhu cầu). Mọi 
 |---|---|
 | UT-R01 | Thứ tự xác định mức cuối: hệ thống (bảng UT) → chuyên đề nếu đang kích hoạt (UTN) → gia đình (hồ sơ định hướng, Bảng 06). Lớp sau ghi đè lớp trước. |
 | UT-R02 | Nhóm A chỉ được nâng (sớm hơn, mốc cao hơn), không lớp nào được hạ hay bỏ. |
-| UT-R03 | Mỗi học kỳ có ít nhất một đợt nhóm B. Chọn đợt có yếu tố "Ưu tiên cao" chưa đạt trước, rồi đến "Ưu tiên tiếp theo". Buổi của đợt đang chạy được xếp lịch như một buổi học, ưu tiên mức 2 (QD-29, QD-35; F9 trong `spec-quy-tac-lap-lich.md`). |
+| UT-R03 | Mỗi học kỳ có ít nhất một đợt nhóm B. Chọn đợt có yếu tố "Ưu tiên cao" chưa đạt trước, rồi đến "Ưu tiên tiếp theo". "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 (`targets_v3.json`) chưa được bố mẹ xác nhận, hoặc con chưa học đợt đó (D-90). Buổi của đợt đang chạy được xếp lịch như một buổi học, ưu tiên mức 2 (QD-29, QD-35; F9 trong `spec-quy-tac-lap-lich.md`). |
 | UT-R04 | Nhóm A rèn trong nếp hằng ngày, không tính khi kiểm cân đối của luật Q (luật Q không còn tỷ lệ cứng, QD-09) (giống phần nền). |
 | UT-R05 | Nhóm C chỉ vào kế hoạch khi bố mẹ hoặc con nêu nhu cầu, có tình huống cụ thể, hoặc chuyên đề nâng mức. |
 | UT-R06 | Nhóm D không xếp hạng, không đặt đợt riêng; Pal nêu nó đi kèm trong đợt hoặc việc nhà có liên quan. |

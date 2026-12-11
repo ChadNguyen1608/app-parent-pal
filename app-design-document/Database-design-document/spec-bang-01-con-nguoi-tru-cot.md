@@ -66,12 +66,11 @@ Tầng (2)
 | `khong_gom` | Những gì không thuộc trụ cột này, và nó nằm ở đâu (mã) |
 | `muc_tieu_dau_ra` | Khi trụ cột hoàn thiện, người đó hành xử thế nào |
 | `thach_thuc_so_ai` | Những gì đang tấn công trụ cột này. Bảng 03 và 04 dùng trường này để chọn cách hóa giải |
-| `thang_4_cap` | Để sau. Chỉ liệt kê nguồn hiện có (mục 7) |
 | `canh_bao` | Sàng lọc nhanh, chia 3 mức (mục 2.3) |
 | `nguon`, `nhan_bang_chung` | |
 
 ### 2.2 Cấp yếu tố
-`ma` · `ten` · `tru_cot` · `dinh_nghia` · `gom` · `khong_gom` · `nhan` (⚑ 🌐 🔧) · `lien_quan` · `dung_cong_cu` · `khung_tuoi` · `thang_4_cap` *(để sau)* · `canh_bao` *(để sau, mặc định dùng của trụ cột)* · `nguon` · `nhan_bang_chung`
+`ma` · `ten` · `tru_cot` · `dinh_nghia` · `gom` · `khong_gom` · `nhan` (⚑ 🌐 🔧) · `lien_quan` · `dung_cong_cu` · `khung_tuoi` · `canh_bao` *(để sau, mặc định dùng của trụ cột)* · `nguon` · `nhan_bang_chung`
 
 ### 2.3 Ba mức cảnh báo
 Mục này là **sàng lọc nhanh**, không phải chẩn đoán.
@@ -413,31 +412,13 @@ Nhãn: ⚑ An toàn · 🌐 Số/AI · 🔧 Năng lực công cụ.
 
 ---
 
-## 7. Thang 4 cấp: nguồn hiện có (để sau)
+## 7. Thang 4 cấp: đã bỏ (11/12/2026, D-90)
 
-Khung tuổi giữ nguyên: Cấp 1 (6–10) · Cấp 2 (11–15) · Cấp 3 (16–22) · Cấp 4 (Trưởng thành). Chưa có giai đoạn 0–6.
+Không dùng thang 4 cấp theo khung tuổi (Cấp 1 6–10 · Cấp 2 11–15 · Cấp 3 16–22 · Cấp 4 trưởng thành) để mô tả hay đánh giá yếu tố. Cột `levels` đã xóa khỏi Excel Bảng 01 (sheet Yếu tố, Trụ cột, Quy ước, Hướng dẫn).
 
-| Yếu tố | Nguồn hiện có | Trạng thái |
-|---|---|---|
-| THAN-01…05 | `[CN 2.1]` và `[T1 P3]` | Có **2 bản khác chữ**, cần chọn một |
-| TAM-01…05 | `[CN 3.1]` và `[T2 P3]` | Có 2 bản khác chữ, cần chọn một |
-| DUC-01…05 | `[CN 4.1]` và `[T3 P3]` | Có 2 bản khác chữ, cần chọn một |
-| TQ-01 | `[KNL #4]` | Có |
-| TQ-02 | `[KNL #16]` | Có |
-| TQ-03 | `[KNL #5]` (phần thời gian) | Cần bỏ phần năng lượng |
-| TQ-04 | `[KNL #20]` | Có |
-| TD-01 Tò mò | — | **Viết mới** |
-| TD-02 Ngôn ngữ | — | **Viết mới** |
-| TD-03…07 | `[KNL #6, 7, 8, 9, 10]` | Có |
-| GT-01…04 | `[KNL #11…14]` | Có |
-| GT-05 | `[KNL #15]` | Cần bỏ phần trách nhiệm |
-| DS-01, 02, 03 | `[KNL #17, 18, 19]` | Có |
-| DS-04 Tự lập | — | **Viết mới** |
-| DS-05, 06 | `[KNL #21, 22]` | Có |
-| DS-07 | `[KNL #23]` | Cần bỏ phần văn hóa số (đã sang Đức) |
-| DS-08 Cân bằng số | — | **Viết mới** |
-
-Tổng kết: 32 yếu tố có sẵn thang đo (trong đó 15 yếu tố Nền móng cần chọn 1 trong 2 bản) · 3 yếu tố cần sửa (TQ-03, GT-05, DS-07) · 4 yếu tố viết mới (TD-01, TD-02, DS-04, DS-08).
+Thay bằng **mốc mục tiêu**, quan sát được hoặc đo được, bố mẹ xác nhận, không chấm điểm:
+- **Mốc của kỹ năng theo cấp học**: bảng mục tiêu luồng 3 (`ai-data-gen/targets_v3.json`; `spec-luong-tu-van.md` L3-04, L3-14). Một kỹ năng là "chưa đạt" khi mốc của cấp học hiện tại chưa được bố mẹ xác nhận (UT-R03).
+- **Mốc của hoạt động**: lộ trình giai đoạn của từng hoạt động (`agent-design-document/spec-thuat-toan-goi-y-va-xep-lich.md` mục 6). Thể chất và hoạt động chiều sâu dài hạn dùng mốc kỹ năng của chính môn đó (ví dụ bơi: nổi được → 25 m → đủ kiểu), không theo tuổi.
 
 ---
 
@@ -455,6 +436,7 @@ Các bảng 02–06 trong spec v2 cần đổi mã theo bảng này.
 | TD-03 Hệ thống & logic | TD-05 | |
 | TD-04 Giải quyết vấn đề | TD-06 | |
 | TD-05 Tự học | TD-07 | |
+| *(mới, 24/11/2026)* | TD-08 Cảm thụ thẩm mỹ & nghệ thuật | Thêm sau bản này; chi tiết trong Excel v5 |
 | TT-01…05 (Tương tác) | GT-01…05 | Đổi tiền tố |
 | TQ-01 Kỷ luật | TQ-01 | |
 | TQ-02 Mục tiêu, kế hoạch & thời gian | TQ-02 + TQ-03 | Tách đôi |
@@ -477,6 +459,6 @@ Nhãn ⚑ An toàn sau khi đổi mã: **THAN-05, TAM-01, DS-07**.
 |---|---|
 | 1 | Duyệt cách chia yếu tố giữa TT-01 (tự chủ bên trong: kỷ luật, kế hoạch, thời gian, kiên trì) và TT-04 (hành động ra bên ngoài: quyết định, dự án, thích nghi) |
 | 2 | Duyệt định nghĩa, mục tiêu đầu ra, thách thức số của 4 trụ cột Thực thi (viết mới) |
-| 3 | Chọn bản thang đo chuẩn cho 15 yếu tố Nền móng (Cẩm nang hay file trụ cột) |
+| 3 | ~~Chọn bản thang đo chuẩn cho 15 yếu tố Nền móng~~: không cần, thang 4 cấp đã bỏ (mục 7, D-90) |
 | 4 | Tìm nguồn cho các cảnh báo 🟠 🔴 đang ghi "cần nguồn" (ưu tiên lấy từ kho nguồn sẵn có của project) |
 | 5 | Sau khi duyệt: cập nhật mã trong spec v2 (Bảng 02–06) theo mục 8 |
