@@ -7,8 +7,9 @@ Cách dùng (chạy từ bất kỳ đâu):
     python3 excel-to-json.py --excel <thư mục>   # đọc Excel ở thư mục khác (để thử)
 
 Nguyên tắc:
-- Excel là bản chuẩn cho các cột người duyệt sửa. JSON giữ thêm các trường kỹ thuật không có trong Excel
-  (thời lượng, chi phí, chỗ cần, tải...). Script chỉ cập nhật trường tương ứng với cột Excel, giữ nguyên trường khác.
+- Excel là bản chuẩn cho các cột người duyệt sửa. JSON có thể giữ thêm trường kỹ thuật không có trong Excel;
+  script chỉ cập nhật trường tương ứng với cột Excel, giữ nguyên trường khác. Trường xếp lịch của Bảng 3
+  (thời lượng, tần suất, khung giờ, chi phí, địa điểm, an toàn) nằm ở sheet "Xếp lịch" từ 11/12/2026.
 - Bản ghi khớp theo mã (cột "Mã"/"code"). Mã không bao giờ đánh số lại.
   * Dòng có mã mới trong Excel  -> thêm bản ghi mới, báo các trường kỹ thuật còn thiếu.
   * Mã có trong JSON mà không có trong Excel -> giữ nguyên, chỉ cảnh báo (không xóa).
@@ -402,6 +403,57 @@ sync('activities_v5.json', A, 'code', rows, L, {
                           'trang_thai': 'moi_nhap'})
 comments(rows, L)
 fill_all()
+
+# Sheet "Xếp lịch": các trường thuật toán dùng để xếp lịch và lọc (trước 11/12/2026 chỉ có trong JSON).
+rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch', 'Mã')
+
+
+def INT(field):
+    def f(v, r, row, col):
+        s = txt(v)
+        if not s:
+            return [(field, None)]
+        if not re.fullmatch(r'\d+', s):
+            ERR.append(f'{where(L, row, col)}: phải là số nguyên, đang là "{s}"')
+            return None
+        return [(field, int(s))]
+    return f
+
+
+def BOOL(field):
+    def f(v, r, row, col):
+        s = txt(v).lower()
+        if s not in ('có', 'không', ''):
+            ERR.append(f'{where(L, row, col)}: ghi "có" hoặc "không", đang là "{txt(v)}"')
+            return None
+        return [(field, s == 'có')]
+    return f
+
+
+def chan_thuong(v, r, row, col):
+    s = txt(v)
+    if not s:
+        return [('canh_bao_chan_thuong', None)]
+    m = re.match(r'^(vua|cao)\s*:\s*(.+)$', s, re.S)
+    if not m:
+        ERR.append(f'{where(L, row, col)}: dạng "mức: nội dung", mức là vua hoặc cao')
+        return None
+    return [('canh_bao_chan_thuong', {'muc': m.group(1), 'noi_dung': m.group(2).strip()})]
+
+
+sync('activities_v5.json', A, 'code', rows, L, {
+    'Nhóm': T('group_name'),
+    'Phút mỗi buổi: ít nhất': INT('s_min'), 'Phút mỗi buổi: nhiều nhất': INT('s_max'),
+    'Buổi mỗi tuần: ít nhất': INT('w_min'), 'Buổi mỗi tuần: nhiều nhất': INT('w_max'),
+    'Buổi mỗi tháng': T('per_month'), 'Ghi chú thời lượng': T('session_text'), 'Ghi chú tần suất': T('freq_note'),
+    'Khung giờ': T('tod'), 'Khối lịch': T('khoi_lich'), 'Tải': T('tai'), 'Cường độ': T('intensity'),
+    'Có huấn luyện viên': BOOL('coach'), 'Người tham gia': T('participants'), 'Cần người chơi cùng': T('can_nguoi_choi_cung'),
+    'Giám sát': T('supervision'), 'Vai trò người lớn': T('adult'), 'Địa điểm': T('location'), 'Chỗ cần': INT('space'),
+    'Dụng cụ': T('equipment'), 'Phụ thuộc thời tiết': BOOL('weather'), 'Mức chi phí': INT('cost_level'),
+    'Ghi chú chi phí': T('cost_note'), 'Bản ngắn 5–10 phút': T('bien_the_ngan'),
+    'Chuyển tiếp (khởi động, hạ nhiệt)': T('transition'), 'Hợp với trẻ': T('fit'), 'Sản phẩm tạo ra': T('output'),
+    'Chống chỉ định': T('contra'), 'Cảnh báo chấn thương': chan_thuong, 'Vùng chịu tải': LST('vung_chiu_tai', ', '),
+    'Ít va đập': BOOL('it_va_dap'), 'Nguồn': LST('nguon', ', ')})
 
 SIT = DATA['sit_tam_v5.json']
 rows, Ls = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Tình huống', 'Mã')
