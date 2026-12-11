@@ -89,6 +89,43 @@ def open_sheet(fname, prefix, first_header):
     return [], {}
 
 
+RED_RGB = 'FFC7CE'  # ô tô đỏ = giá trị AI tự suy, chưa duyệt
+RED = defaultdict(lambda: defaultdict(set))   # RED[bảng JSON][mã] = {trường có ô đỏ}
+RED_TABLES = set()
+
+
+def red_cells(table, fname, prefix, first_header, fields):
+    """Đọc màu ô: ô tô đỏ ghi tên trường vào RED[table][mã]. fields: {cột Excel: tên trường JSON}."""
+    RED_TABLES.add(table)
+    wb = load_workbook(os.path.join(XL, fname))
+    ws = next((s for s in wb.worksheets if nfc(s.title).startswith(prefix)), None)
+    if ws is None:
+        return
+    hdr = None
+    for row in ws.iter_rows():
+        if hdr is None:
+            if txt(row[0].value) == first_header:
+                hdr = [txt(c.value) for c in row]
+            continue
+        key = txt(row[0].value)
+        if not key:
+            continue
+        for c, h in zip(row, hdr):
+            rgb = (c.fill.fgColor.rgb or '') if c.fill and c.fill.fill_type == 'solid' else ''
+            if h in fields and isinstance(rgb, str) and rgb.upper().endswith(RED_RGB):
+                RED[table][key].add(fields[h])
+
+
+def apply_red():
+    """Ghi trường ai_suy_ra (danh sách trường còn chờ duyệt) theo màu ô."""
+    for table in sorted(RED_TABLES):
+        for rec in DATA[table]:
+            k = rec.get('code') or rec.get('ma')
+            new = sorted(RED[table].get(k, set()))
+            if (rec.get('ai_suy_ra') or []) != new and not (rec.get('trang_thai') == 'chuyen_sang_cong_cu' and not new):
+                apply(table, k, rec, 'ai_suy_ra', new, {'sheet': 'màu ô'}, '-', 'ô đỏ')
+
+
 def where(loc, row, col):
     return f'{loc["file"]} / {loc["sheet"]} / dòng {row} / cột "{col}"'
 
@@ -482,7 +519,14 @@ sync('activities_v5.json', A, 'code', rows, L, {
     'Ghi chú chi phí': T('cost_note'), 'Bản ngắn 5–10 phút': T('bien_the_ngan'),
     'Chuyển tiếp (khởi động, hạ nhiệt)': T('transition'), 'Hợp với trẻ': T('fit'), 'Sản phẩm tạo ra': T('output'),
     'Chống chỉ định': T('contra'), 'Cảnh báo chấn thương': chan_thuong, 'Vùng chịu tải': LST('vung_chiu_tai', ', '),
-    'Ít va đập': BOOL('it_va_dap'), 'Nguồn': LST('nguon', ', ')})
+    'Ít va đập': BOOL('it_va_dap'), 'Điều kiện tránh': LST('dieu_kien_tranh', ', '), 'Nguồn': LST('nguon', ', ')})
+red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch', 'Mã', {
+    'Phút mỗi buổi: ít nhất': 's_min', 'Phút mỗi buổi: nhiều nhất': 's_max', 'Buổi mỗi tuần: ít nhất': 'w_min',
+    'Buổi mỗi tuần: nhiều nhất': 'w_max', 'Buổi mỗi tháng: ít nhất': 'per_month_min', 'Buổi mỗi tháng: nhiều nhất': 'per_month_max',
+    'Khung giờ': 'tod', 'Loại ngày': 'loai_ngay', 'Khối lịch': 'khoi_lich', 'Cường độ': 'intensity', 'Địa điểm': 'location',
+    'Chỗ cần (m²)': 'space', 'Dùng màn hình': 'dung_man_hinh', 'Mức chi phí': 'cost_level', 'Bản ngắn 5–10 phút': 'bien_the_ngan',
+    'Chống chỉ định': 'contra', 'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai',
+    'Ít va đập': 'it_va_dap', 'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
 for a in A:  # E6: tập có huấn luyện viên tính vào Học thêm
     if a.get('coach') and a.get('khoi_lich') != 'hoc_them' and a.get('trang_thai') != 'chuyen_sang_cong_cu':
         WARN.append(f'activities_v5.json {a["code"]}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
@@ -770,6 +814,8 @@ whole('hoat_dong_de_xuat', 'Hoạt động đề xuất', 'Mã đề xuất', 4)
 whole('can_kiem', 'Cần kiểm', 'Dữ kiện trong cẩm nang', 3)
 whole('quy_tac_pal', 'Quy tắc Pal', '#', 2, single=True)
 whole('nguon', 'Nguồn', 'Mã', 4)
+
+apply_red()
 
 # ================================================================ báo cáo
 print(f'== Thay đổi: {len(CHG)}')

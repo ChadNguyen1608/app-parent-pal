@@ -64,7 +64,13 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [
+   "can_nang_cao"
+  ],
+  "ai_suy_ra": [
+   "dieu_kien_tranh"
+  ]
  },
  {
   "code": "HD01-02",
@@ -107,7 +113,10 @@
   "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Dễ ngã, trẹo cổ chân khi đứng một chân hoặc đi trên đường hẹp; tập trên mặt phẳng, không trơn, có người đứng gần với trẻ nhỏ."
+  },
   "it_va_dap": true,
   "bien_the_ngan": null,
   "nguon": [],
@@ -127,7 +136,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD01-03",
@@ -147,7 +160,7 @@
   "tod": "chieu",
   "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, trong_nha",
-  "space": null,
+  "space": 6,
   "weather": true,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -171,7 +184,10 @@
   "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Va chạm và ngã khi chạy đuổi, kéo co; chọn sân phẳng, dọn vật cứng, không xô đẩy mạnh."
+  },
   "it_va_dap": false,
   "bien_the_ngan": null,
   "nguon": [],
@@ -196,7 +212,12 @@
   "yeu_to_qua_bai_luyen": [
    "GT-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong",
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD01-04",
@@ -266,7 +287,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-10",
@@ -337,7 +360,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-05",
@@ -405,7 +430,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-11",
@@ -425,7 +452,7 @@
   "tod": "sang, chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "trong_nha, co_so_chuyen",
-  "space": null,
+  "space": 6,
   "weather": false,
   "participants": "hai_nguoi",
   "supervision": "khong_can",
@@ -449,7 +476,10 @@
   "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Động tác lặp lại tải lên cổ tay và vai; khởi động, nghỉ giữa các ván, không tập quá dài khi mới bắt đầu."
+  },
   "it_va_dap": true,
   "bien_the_ngan": null,
   "nguon": [],
@@ -470,7 +500,12 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong",
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD01-06",
@@ -539,7 +574,13 @@
   "quy_tac_an_toan": [
    "Trẻ nhỏ luôn trong tầm với tay của người lớn biết bơi; phao không thay người trông; chỉ bơi nơi có cứu hộ, không bơi ao hồ, sông suối."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [
+   "dang_om"
+  ],
+  "ai_suy_ra": [
+   "dieu_kien_tranh"
+  ]
  },
  {
   "code": "HD01-07",
@@ -610,7 +651,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-08",
@@ -686,7 +729,9 @@
   "quy_tac_an_toan": [
    "Tránh nắng nóng giữa trưa, mang nước; tránh giờ không khí ô nhiễm nặng."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-12",
@@ -755,7 +800,9 @@
   "quy_tac_an_toan": [
    "Luôn đội mũ bảo hiểm; trẻ dưới 12 tuổi chỉ đạp ở khu an toàn (công viên, đường nội bộ) hoặc có người lớn đi cùng (G2)."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-09",
@@ -817,7 +864,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-01",
@@ -900,7 +949,9 @@
    "TD-07"
   ],
   "ten_cu": "Đọc sách tương tác & thảo luận sâu",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-02",
@@ -994,7 +1045,9 @@
    "TQ-03",
    "TQ-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-03",
@@ -1062,7 +1115,9 @@
   "yeu_to_qua_bai_luyen": [
    "TQ-01"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-04",
@@ -1131,7 +1186,9 @@
    "DS-03",
    "TQ-01"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-10",
@@ -1192,7 +1249,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-05",
@@ -1212,7 +1271,7 @@
   "tod": "sang, chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
-  "space": null,
+  "space": 2,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "nguoi_lon_kem_sat",
@@ -1267,7 +1326,11 @@
   "quy_tac_an_toan": [
    "Không dùng hóa chất tẩy rửa, lửa, điện lưới; người lớn chuẩn bị và trông khi làm thí nghiệm."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-06",
@@ -1346,7 +1409,9 @@
    "DUC-04",
    "TD-03"
   ],
-  "dung_man_hinh": "mot_phan"
+  "dung_man_hinh": "mot_phan",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-07",
@@ -1366,7 +1431,7 @@
   "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
-  "space": null,
+  "space": 3,
   "weather": false,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -1414,7 +1479,11 @@
   "yeu_to_qua_bai_luyen": [
    "DUC-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-08",
@@ -1431,10 +1500,10 @@
   "per_month_max": 2,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha, ngoai_troi",
-  "space": null,
+  "space": 3,
   "weather": false,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -1474,7 +1543,12 @@
   "chu_de": [],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space",
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-09",
@@ -1491,7 +1565,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "sang, chieu",
+  "tod": "sang, chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
@@ -1540,7 +1614,11 @@
   "yeu_to_qua_bai_luyen": [
    "TQ-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD03-01",
@@ -1603,7 +1681,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD03-02",
@@ -1623,7 +1703,7 @@
   "tod": "sang, chieu",
   "loai_ngay": "ca_tuan",
   "location": "trong_nha, ngoai_troi",
-  "space": null,
+  "space": 3,
   "weather": false,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -1647,11 +1727,17 @@
   "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
-  "it_va_dap": false,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Âm lượng lớn kéo dài có thể ảnh hưởng thính giác; giữ âm lượng vừa phải, nghỉ giữa các đoạn gõ."
+  },
+  "it_va_dap": true,
   "bien_the_ngan": null,
   "nguon": [],
-  "vung_chiu_tai": [],
+  "vung_chiu_tai": [
+   "co_tay",
+   "vai"
+  ],
   "trang_thai": "v1",
   "to_chuc": "Tập thể (đội, lớp, cả nhà)",
   "tinh_chat": "Luyện kỹ năng lặp lại",
@@ -1665,7 +1751,14 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong",
+   "it_va_dap",
+   "space",
+   "vung_chiu_tai"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD03-03",
@@ -1734,7 +1827,9 @@
    "DUC-04",
    "TD-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD03-04",
@@ -1754,7 +1849,7 @@
   "tod": "sang, chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "nguoi_lon_gan",
@@ -1800,7 +1895,11 @@
   "quy_tac_an_toan": [
    "Xin phép trước khi chụp người khác; không đăng ảnh người lạ, trẻ em khác."
   ],
-  "dung_man_hinh": "mot_phan"
+  "dung_man_hinh": "mot_phan",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD03-05",
@@ -1862,7 +1961,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD03-06",
@@ -1924,7 +2025,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD03-07",
@@ -1991,7 +2094,9 @@
   "yeu_to_qua_bai_luyen": [
    "TD-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD03-08",
@@ -2011,7 +2116,7 @@
   "tod": "chieu",
   "loai_ngay": "ca_tuan",
   "location": "trong_nha",
-  "space": null,
+  "space": 6,
   "weather": false,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -2036,8 +2141,11 @@
   "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
-  "it_va_dap": false,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Ngã, va chạm khi diễn có di chuyển; dọn sân khấu, không diễn cảnh nhào lộn khi chưa được hướng dẫn."
+  },
+  "it_va_dap": true,
   "bien_the_ngan": null,
   "nguon": [],
   "vung_chiu_tai": [],
@@ -2070,7 +2178,13 @@
    "TAM-04",
    "TD-06"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong",
+   "it_va_dap",
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD03-09",
@@ -2115,7 +2229,10 @@
   "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Tải lên cổ chân, gối khi bật nhảy, xoay; khởi động, giãn cơ, tăng độ khó dần."
+  },
   "it_va_dap": true,
   "bien_the_ngan": null,
   "nguon": [],
@@ -2136,7 +2253,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-01",
@@ -2204,7 +2325,9 @@
    "TD-04",
    "TD-06"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD04-02",
@@ -2224,7 +2347,7 @@
   "tod": "chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, co_so_chuyen",
-  "space": null,
+  "space": 2,
   "weather": false,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -2270,7 +2393,11 @@
   "quy_tac_an_toan": [
    "Chỉ dùng pin nhỏ và bộ mạch học tập; không nối vào điện lưới; giữ pin cúc áo, nam châm nhỏ xa trẻ dưới 3 tuổi."
   ],
-  "dung_man_hinh": "mot_phan"
+  "dung_man_hinh": "mot_phan",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-03",
@@ -2332,7 +2459,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD04-04",
@@ -2352,7 +2481,7 @@
   "tod": "sang, chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
-  "space": null,
+  "space": 3,
   "weather": false,
   "participants": "hai_nguoi",
   "supervision": "nguoi_lon_kem_sat",
@@ -2406,7 +2535,11 @@
    "Dụng cụ cắt, khoan chỉ dùng khi người lớn ở bên; đeo kính bảo hộ."
   ],
   "ten_cu": "Mộc mini & bảo trì, sửa chữa đồ gia dụng",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-05",
@@ -2423,10 +2556,10 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
-  "space": null,
+  "space": 3,
   "weather": false,
   "participants": "hai_nguoi",
   "supervision": "nguoi_lon_gan",
@@ -2468,7 +2601,12 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space",
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-06",
@@ -2488,7 +2626,7 @@
   "tod": "chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, co_so_chuyen",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -2531,7 +2669,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "chinh"
+  "dung_man_hinh": "chinh",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-07",
@@ -2551,7 +2693,7 @@
   "tod": "chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -2605,7 +2747,11 @@
   "quy_tac_an_toan": [
    "Không đăng ảnh, video có thể nhận ra con hoặc người khác khi chưa xin phép; tính vào quỹ màn hình."
   ],
-  "dung_man_hinh": "chinh"
+  "dung_man_hinh": "chinh",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-08",
@@ -2625,7 +2771,7 @@
   "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "hai_nguoi",
   "supervision": "nguoi_lon_gan",
@@ -2672,7 +2818,11 @@
   "quy_tac_an_toan": [
    "Kiểm tra tuổi tối thiểu của từng công cụ AI; trẻ nhỏ dùng khi có người lớn ngồi cùng; không nhập tên, địa chỉ, ảnh, trường học."
   ],
-  "dung_man_hinh": "chinh"
+  "dung_man_hinh": "chinh",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD04-09",
@@ -2692,7 +2842,7 @@
   "tod": "toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "hai_nguoi",
   "supervision": "nguoi_lon_gan",
@@ -2741,7 +2891,11 @@
   "yeu_to_qua_bai_luyen": [
    "DS-07"
   ],
-  "dung_man_hinh": "chinh"
+  "dung_man_hinh": "chinh",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-01",
@@ -2761,7 +2915,7 @@
   "tod": "toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 2,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -2810,7 +2964,11 @@
    "GT-05",
    "TQ-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-02",
@@ -2830,7 +2988,7 @@
   "tod": "sang, chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 3,
   "weather": false,
   "participants": "hai_nguoi",
   "supervision": "nguoi_lon_kem_sat",
@@ -2883,7 +3041,11 @@
    "Theo tuổi: mầm non rửa rau, trộn, nhặt; tiểu học dùng dao an toàn khi có người lớn bên cạnh; thiếu niên dùng bếp khi người lớn ở nhà.",
    "Không để trẻ đứng gần dầu nóng, nước sôi; quay cán nồi vào trong."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-03",
@@ -2903,7 +3065,7 @@
   "tod": "toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -2954,7 +3116,11 @@
   "yeu_to_qua_bai_luyen": [
    "DS-05"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-04",
@@ -3020,7 +3186,9 @@
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
   "ten_cu": "Đi siêu thị theo ngân sách & đọc nhãn thực phẩm",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-05",
@@ -3040,7 +3208,7 @@
   "tod": "sang, chieu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
-  "space": null,
+  "space": 2,
   "weather": false,
   "participants": "nhom",
   "supervision": "nguoi_lon_gan",
@@ -3084,7 +3252,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-06",
@@ -3149,7 +3321,9 @@
    "Tập đi cùng nhiều lần trước khi để con đi một mình; quy tắc qua đường nơi nhiều xe máy."
   ],
   "ten_cu": "Tự giao dịch & tìm đường nơi công cộng",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-07",
@@ -3169,7 +3343,7 @@
   "tod": "toi, truoc_ngu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "nhom",
   "supervision": "khong_can",
@@ -3215,7 +3389,11 @@
   "yeu_to_qua_bai_luyen": [
    "GT-01"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-08",
@@ -3235,7 +3413,7 @@
   "tod": "toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -3297,7 +3475,11 @@
    "TQ-02",
    "TQ-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-01",
@@ -3341,11 +3523,17 @@
   "khoi_lich_ghi_chu": "ngoài trời",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Nắng nóng, côn trùng, trẹo chân trên đường gồ ghề; đội mũ, mang nước, đi giày."
+  },
   "it_va_dap": true,
   "bien_the_ngan": null,
   "nguon": [],
-  "vung_chiu_tai": [],
+  "vung_chiu_tai": [
+   "co_chan",
+   "goi"
+  ],
   "trang_thai": "v1",
   "to_chuc": "Nhóm nhỏ (2–4 người)",
   "tinh_chat": "Khám phá mở",
@@ -3361,7 +3549,12 @@
    "Chỉ đi ở công viên, vườn, khu rừng có quản lý; chống muỗi, mang nước, báo người nhà; không đi rừng không có người dẫn."
   ],
   "ten_cu": "Tắm rừng & đi bộ giác quan",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong",
+   "vung_chiu_tai"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-02",
@@ -3381,7 +3574,7 @@
   "tod": "toi, sang",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
-  "space": null,
+  "space": 1,
   "weather": true,
   "participants": "hai_nguoi",
   "supervision": "nguoi_lon_gan",
@@ -3423,7 +3616,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-03",
@@ -3474,7 +3671,11 @@
   "it_va_dap": false,
   "bien_the_ngan": null,
   "nguon": [],
-  "vung_chiu_tai": [],
+  "vung_chiu_tai": [
+   "co_chan",
+   "goi",
+   "lung"
+  ],
   "trang_thai": "v1",
   "to_chuc": "Tập thể (đội, lớp, cả nhà)",
   "tinh_chat": "Luyện kỹ năng lặp lại",
@@ -3491,7 +3692,11 @@
   "quy_tac_an_toan": [
    "Người lớn có kinh nghiệm đi cùng; xem dự báo thời tiết; không lội suối khi mưa; lửa do người lớn nhóm và trông."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "vung_chiu_tai"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-04",
@@ -3511,7 +3716,7 @@
   "tod": "sang, chieu",
   "loai_ngay": "ca_tuan",
   "location": "trong_nha, ngoai_troi",
-  "space": null,
+  "space": 4,
   "weather": false,
   "participants": "nhom",
   "supervision": "huan_luyen_vien",
@@ -3553,7 +3758,11 @@
   "chu_de": [],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-05",
@@ -3573,7 +3782,7 @@
   "tod": "sang",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
-  "space": null,
+  "space": 2,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -3616,7 +3825,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-06",
@@ -3633,10 +3846,10 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": "Duy trì suốt đời vật nuôi",
-  "tod": "sang, chieu",
+  "tod": "sang, chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
-  "space": null,
+  "space": 2,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "nguoi_lon_gan",
@@ -3680,7 +3893,15 @@
    "Trẻ nhỏ chỉ tiếp xúc khi có người lớn bên cạnh; không trêu thú đang ăn, không chạm thú lạ; rửa tay sau khi chơi.",
    "Thú nuôi cần tiêm phòng; bị cắn hoặc cào thì rửa sạch vết thương và đưa con đi khám ngay (cần nguồn chính thức về phòng dại, CK)."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "dieu_kien_tranh",
+   "space",
+   "tod"
+  ],
+  "dieu_kien_tranh": [
+   "di_ung_long_dong_vat"
+  ]
  },
  {
   "code": "HD06-07",
@@ -3756,7 +3977,9 @@
   "quy_tac_an_toan": [
    "Tham gia qua tổ chức hoặc nhà trường có kiểm chứng; không chụp, đăng ảnh người được giúp; không tự quyên tiền qua mạng; người lớn đi cùng."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD06-08",
@@ -3776,7 +3999,7 @@
   "tod": "sang, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
-  "space": null,
+  "space": 1,
   "weather": false,
   "participants": "mot_minh",
   "supervision": "khong_can",
@@ -3819,7 +4042,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "space"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-09",
@@ -3891,7 +4118,9 @@
   "quy_tac_an_toan": [
    "Người thân biết và đồng ý; nơi tiếp nhận đáng tin; lần đầu có người lớn đi cùng; tránh môi trường nguy hiểm (công trường, xưởng máy)."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-13",
@@ -3962,7 +4191,9 @@
   "quy_tac_an_toan": [
    "Mũ bảo hiểm và bảo hộ cổ tay, gối, khuỷu là bắt buộc; không trượt ở đường có xe."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-14",
@@ -4033,7 +4264,9 @@
   "quy_tac_an_toan": [
    "Bắt đầu với trọng lượng cơ thể và dụng cụ nhẹ; có huấn luyện viên hoặc người lớn biết tập; ưu tiên kỹ thuật hơn mức tạ; không dùng thực phẩm chức năng."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-15",
@@ -4101,7 +4334,9 @@
   "quy_tac_an_toan": [
    "Chọn đường có vỉa hè, đủ sáng; tránh giờ không khí ô nhiễm nặng."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-16",
@@ -4144,7 +4379,10 @@
   "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Va vào đồ đạc, trượt trên sàn trơn khi vận động trong nhà; dọn chỗ, đi chân trần hoặc giày đế bám."
+  },
   "it_va_dap": false,
   "bien_the_ngan": "10 phút nhảy theo 2 bài nhạc con chọn",
   "nguon": [],
@@ -4165,7 +4403,11 @@
   "chu_de": [],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD01-17",
@@ -4236,7 +4478,9 @@
   "yeu_to_qua_bai_luyen": [
    "TAM-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-11",
@@ -4311,7 +4555,9 @@
    "GT-01",
    "TAM-02"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-12",
@@ -4329,7 +4575,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": 2,
@@ -4374,7 +4620,11 @@
   "yeu_to_qua_bai_luyen": [
    "GT-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-13",
@@ -4433,7 +4683,9 @@
   "chu_de": [],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-09",
@@ -4484,7 +4736,9 @@
   "chuyen_sang": "CC-07",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-10",
@@ -4557,7 +4811,9 @@
    "GT-02",
    "TAM-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-11",
@@ -4622,7 +4878,9 @@
   "yeu_to_qua_bai_luyen": [
    "TQ-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-12",
@@ -4708,7 +4966,9 @@
    "TAM-03",
    "TD-06"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-13",
@@ -4772,7 +5032,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-14",
@@ -4836,7 +5098,9 @@
   "quy_tac_an_toan": [
    "Mục tiêu là nề nếp và tự phục vụ; không dạy chữ, dạy số trước chương trình lớp 1 (NG-238)."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-15",
@@ -4905,7 +5169,9 @@
   "yeu_to_qua_bai_luyen": [
    "TQ-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-16",
@@ -4970,7 +5236,9 @@
   "quy_tac_an_toan": [
    "Chỉ thực phẩm không cần nấu và dụng cụ không sắc; việc cần bếp, lò vi sóng chuyển sang HD05-02."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-17",
@@ -5025,7 +5293,9 @@
   "chuyen_sang": "CC-39",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-18",
@@ -5093,7 +5363,9 @@
    "Không ép ăn, không dùng đồ ăn làm phần thưởng hay hình phạt (C7)."
   ],
   "ten_cu": "Bữa ăn gia đình \"đĩa nhiều màu\"",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-19",
@@ -5160,7 +5432,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD06-10",
@@ -5231,7 +5505,9 @@
    "DUC-03",
    "DUC-05"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-18",
@@ -5302,7 +5578,9 @@
   "quy_tac_an_toan": [
    "Khởi động kỹ; kiểm tra xà và mặt đất; không tập động tác ở độ cao khi không có người ở bên."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD01-19",
@@ -5345,7 +5623,10 @@
   "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Tải lên cổ chân, gối khi tâng và bật; khởi động khớp, chơi trên mặt sân phẳng."
+  },
   "it_va_dap": true,
   "bien_the_ngan": "10 phút tâng cầu đếm số lần",
   "nguon": [],
@@ -5366,7 +5647,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD01-20",
@@ -5437,7 +5722,9 @@
   "quy_tac_an_toan": [
    "Huấn luyện viên làm mẫu và đỡ; chỉ tập trên sàn đệm ở lớp."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD03-10",
@@ -5508,7 +5795,9 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-14",
@@ -5526,7 +5815,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -5605,7 +5894,11 @@
   "quy_tac_an_toan": [
    "Không dạy vượt tuổi; trẻ mầm non không học bài theo kiểu ôn thi; tính vào quỹ học ở nhà (D5), chia phiên (F4)."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-15",
@@ -5648,7 +5941,10 @@
   "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
-  "canh_bao_chan_thuong": null,
+  "canh_bao_chan_thuong": {
+   "muc": "vua",
+   "noi_dung": "Va chạm, ngã khi chạy rồi dừng đột ngột; chơi ở chỗ rộng, không có vật cản."
+  },
   "it_va_dap": false,
   "bien_the_ngan": null,
   "nguon": [
@@ -5656,7 +5952,9 @@
    "NG-524"
   ],
   "trang_thai": "moi_v4",
-  "vung_chiu_tai": [],
+  "vung_chiu_tai": [
+   "co_chan"
+  ],
   "to_chuc": "Nhóm nhỏ (2–4 người)",
   "tinh_chat": "Luyện kỹ năng lặp lại",
   "dong_tinh": "Động",
@@ -5678,7 +5976,12 @@
    "TAM-03",
    "TQ-01"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "canh_bao_chan_thuong",
+   "vung_chiu_tai"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-16",
@@ -5696,7 +5999,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -5745,7 +6048,11 @@
   "yeu_to_qua_bai_luyen": [
    "GT-02"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-17",
@@ -5763,7 +6070,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -5811,7 +6118,11 @@
   "yeu_to_qua_bai_luyen": [
    "GT-02"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-18",
@@ -5829,7 +6140,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -5879,7 +6190,11 @@
   "yeu_to_qua_bai_luyen": [
    "TD-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-19",
@@ -5897,7 +6212,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 1,
@@ -5945,7 +6260,11 @@
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
   "ten_cu": "Toán trong đời sống: đếm, đo, tính tiền, nấu theo công thức",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-20",
@@ -6007,7 +6326,9 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-21",
@@ -6025,7 +6346,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 1,
@@ -6069,7 +6390,11 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-22",
@@ -6087,7 +6412,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6132,7 +6457,11 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-23",
@@ -6150,7 +6479,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6194,7 +6523,11 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-20",
@@ -6212,7 +6545,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6273,7 +6606,11 @@
    "Không ai đóng vai kẻ xâm hại, không đụng chạm thật khi tập; không dọa, không \"thử\" con bằng người lạ giả.",
    "Nói rõ: con kể thì bố mẹ tin, không trách; bí mật làm con khó chịu thì không phải giữ."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-21",
@@ -6342,7 +6679,9 @@
   "yeu_to_qua_bai_luyen": [
    "GT-04"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-22",
@@ -6412,7 +6751,9 @@
    "TD-04"
   ],
   "ten_cu": "Con làm chủ một việc của gia đình (bữa tối, bảng nhắc việc, dự án nhỏ)",
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD05-23",
@@ -6430,7 +6771,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6484,7 +6825,11 @@
    "DS-05",
    "GT-03"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD05-24",
@@ -6502,7 +6847,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "toi, truoc_ngu",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6551,7 +6896,11 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD06-11",
@@ -6616,7 +6965,9 @@
   "yeu_to_qua_bai_luyen": [
    "GT-05"
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD06-12",
@@ -6693,7 +7044,9 @@
   "quy_tac_an_toan": [
    "Đi theo nhóm có người lớn; xin phép tổ dân phố, ban quản lý trước; trẻ không tự gõ cửa nhà người lạ; kiến nghị gửi qua kênh chính thức."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD06-13",
@@ -6762,7 +7115,9 @@
   "quy_tac_an_toan": [
    "Người lớn sắp xếp cuộc phỏng vấn và ngồi cùng; hỏi với sự tôn trọng, không chụp ảnh khi chưa được phép."
   ],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "dieu_kien_tranh": [],
+  "ai_suy_ra": []
  },
  {
   "code": "HD02-24",
@@ -6780,7 +7135,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6830,7 +7185,11 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-25",
@@ -6848,7 +7207,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6897,7 +7256,11 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-26",
@@ -6915,7 +7278,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -6960,7 +7323,11 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  },
  {
   "code": "HD02-27",
@@ -6978,7 +7345,7 @@
   "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "chieu",
+  "tod": "chieu, toi",
   "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
@@ -7022,6 +7389,10 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "dung_man_hinh": "khong"
+  "dung_man_hinh": "khong",
+  "ai_suy_ra": [
+   "tod"
+  ],
+  "dieu_kien_tranh": []
  }
 ]
