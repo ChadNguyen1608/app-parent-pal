@@ -436,6 +436,7 @@ Các bảng 02–06 trong spec v2 cần đổi mã theo bảng này.
 | TD-03 Hệ thống & logic | TD-05 | |
 | TD-04 Giải quyết vấn đề | TD-06 | |
 | TD-05 Tự học | TD-07 | |
+| *(mới, 24/11/2026)* | TD-08 Cảm thụ thẩm mỹ & nghệ thuật | Thêm sau bản này; chi tiết trong Excel v5 |
 | TT-01…05 (Tương tác) | GT-01…05 | Đổi tiền tố |
 | TQ-01 Kỷ luật | TQ-01 | |
 | TQ-02 Mục tiêu, kế hoạch & thời gian | TQ-02 + TQ-03 | Tách đôi |
