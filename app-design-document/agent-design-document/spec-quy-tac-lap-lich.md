@@ -2,7 +2,7 @@
 
 Cập nhật: 11/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
 
-**Thay đổi 11/12/2026** theo thuật toán gợi ý và xếp lịch v0.5 (`spec-thuat-toan-goi-y-va-xep-lich.md`, cùng thư mục; quyết định QD-01 đến QD-39 của chủ sản phẩm, 09–11/12/2026):
+**Thay đổi 11/12/2026** theo thuật toán gợi ý và xếp lịch v0.5 (`spec-thuat-toan-goi-y-va-xep-lich.md`, cùng thư mục; quyết định QD-01 đến QD-40 của chủ sản phẩm, 09–11/12/2026):
 - Sàn là ràng buộc của công cụ tự động xếp lịch; bố mẹ sửa tay thì chỉ hiện dòng trạng thái, trừ ngưỡng cứng giờ ngủ (A1, mở đầu mục C).
 - C1: thêm ngưỡng cứng giờ ngủ theo cấp học và vùng du di; ô Ngủ nhận số dưới mức khuyến nghị (thay phần "lịch luôn xếp ngủ ≥ sàn" của D-02). C2, C6: vùng du di. C3: hai khối học thuần nghỉ 15–30′; di chuyển không tính là nghỉ.
 - D: Standard bar và Family bar (tỷ lệ, chỉ tài khoản subscribe); ăn uống và vệ sinh nằm ngoài tỷ lệ.
