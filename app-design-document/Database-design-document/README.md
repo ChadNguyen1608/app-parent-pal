@@ -10,11 +10,12 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 |---|---|---|---|---|---|
 | 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 40 yếu tố | `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (v5) | `spec-bang-01-con-nguoi-tru-cot.md` (nội dung cũ hơn Excel, hệ mã vẫn đúng) | `ai-data-gen/elements.json` | Mã đóng băng |
 | 2 | Bảng 2 · Môi trường & Chủ thể: MT-01..06, 22 điểm kiểm tra, CT-01..09, tham số bối cảnh | `human-review-table/cau-truc-bang-02-moi-truong-chu-the.xlsx` | `spec-bang-02-moi-truong-chu-the.md` | `ai-data-gen/b02.json` | v2, chờ duyệt AT-15, AT-16 |
-| 3 | Bảng 3 · Hoạt động: 101 HĐ, chủ đề môn học, tình huống làm bối cảnh | `human-review-table/cau-truc-bang-03-hoat-dong.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/activities_v5.json`, `ai-data-gen/chu_de_v5.json`, `ai-data-gen/sit_tam_v5.json` | v5 |
+| 3 | Bảng 3 · Hoạt động: 104 HĐ (sheet Hoạt động, Xếp lịch, Hỗn hợp & nét), chủ đề môn học, tình huống làm bối cảnh | `human-review-table/cau-truc-bang-03-hoat-dong.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/activities_v5.json`, `ai-data-gen/chu_de_v5.json`, `ai-data-gen/sit_tam_v5.json` | v5 |
 | 4 | Bảng 4 · Phương pháp: 23 MH, 52 dụng cụ – kỹ thuật, 174 bài luyện | `human-review-table/cau-truc-bang-04-phuong-phap.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/methods_v5.json`, `ai-data-gen/tools_v5.json`, `ai-data-gen/bl_v5.json` | v5 |
 | 5 | Bảng ưu tiên kỹ năng (UT-, UTN-) | `human-review-table/cau-truc-bang-uu-tien-ky-nang.xlsx` | `spec-bang-uu-tien-ky-nang.md` | `ai-data-gen/ut_v1.json` | v1.1, đã duyệt 29/11 |
 | 6 | Bảng chuyên đề (CDE-, LC-, CM-, YC-, PL-) · chuyên đề đầu tiên CDE-01 Du học | `human-review-table/chuyen-de-01-du-hoc.xlsx` | `spec-chuyen-de.md`, `content-chuyen-de-du-hoc.md` | `ai-data-gen/cde01_du_hoc.json` | Cấu trúc v0.2; nội dung du học nháp, 8 dữ kiện chờ kiểm chứng |
-| 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | `cau-truc-muc-tieu-luong-3.xlsx` (mốc mục tiêu) | `spec-luong-tu-van.md` | `ai-data-gen/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
+| 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | `human-review-table/cau-truc-muc-tieu-luong-3.xlsx` (mốc mục tiêu) | `spec-luong-tu-van.md` | `ai-data-gen/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
+| 8 | Bảng CLB: 14 loại câu lạc bộ, lớp, trung tâm (năm học, hè, bán trú, nội trú) | `human-review-table/cau-truc-bang-clb.xlsx` | (sheet Đọc trước) | `ai-data-gen/clb_v1.json` | Nháp; ô đỏ chờ duyệt; 5 mã nguồn NG-658…662 chờ vào kho nguồn |
 
 Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Người", "Cấu Trúc - Bảng 2 - Môi Trường & Chủ Thể", "Cấu Trúc - Bảng 3 - Hoạt Động", "Cấu Trúc - Bảng 4 - Phương Pháp", "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT)", "Chuyên đề - Du học (CDE-01)". Trên repo dùng tên không dấu, chữ thường, nối gạch ngang theo quy ước của repo.
 
