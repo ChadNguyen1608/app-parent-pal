@@ -69,7 +69,40 @@
    "can_nang_cao"
   ],
   "ai_suy_ra": [
-   "dieu_kien_tranh"
+   "cam_xuc",
+   "dieu_kien_tranh",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 15,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
   ]
  },
  {
@@ -138,9 +171,40 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "canh_bao_chan_thuong"
+   "cam_xuc",
+   "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 20,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD01-03",
@@ -214,10 +278,46 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "canh_bao_chan_thuong",
-   "space"
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 25,
+  "hon_hop_giai_tri": 65,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao",
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro",
+   "co_thang_thua",
+   "doi_khang"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "nhom"
+  ]
  },
  {
   "code": "HD01-04",
@@ -289,7 +389,44 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 70,
+  "hon_hop_giai_tri": 25,
+  "hon_hop_nghi": 5,
+  "loai_tai": "the_chat",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 15,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "chien_thuat",
+   "doi_khang",
+   "co_luat_ro",
+   "co_thang_thua"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "doi_khang"
+  ]
  },
  {
   "code": "HD01-10",
@@ -362,7 +499,44 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 70,
+  "hon_hop_giai_tri": 25,
+  "hon_hop_nghi": 5,
+  "loai_tai": "the_chat",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 15,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "chien_thuat",
+   "doi_khang",
+   "co_luat_ro",
+   "co_thang_thua"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "chien_thuat"
+  ]
  },
  {
   "code": "HD01-05",
@@ -432,7 +606,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doi_khang",
+   "co_luat_ro",
+   "co_thang_thua"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "doi_khang"
+  ]
  },
  {
   "code": "HD01-11",
@@ -502,10 +712,46 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "canh_bao_chan_thuong",
-   "space"
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 5,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doi_khang",
+   "co_luat_ro",
+   "co_thang_thua",
+   "chien_thuat"
+  ],
+  "net_chinh": [
+   "doi_khang",
+   "van_dong"
+  ]
  },
  {
   "code": "HD01-06",
@@ -579,7 +825,40 @@
    "dang_om"
   ],
   "ai_suy_ra": [
-   "dieu_kien_tranh"
+   "cam_xuc",
+   "dieu_kien_tranh",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 70,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 15,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
   ]
  },
  {
@@ -653,7 +932,42 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 75,
+  "hon_hop_giai_tri": 15,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doi_khang",
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "doi_khang"
+  ]
  },
  {
   "code": "HD01-08",
@@ -731,7 +1045,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 20,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "ngoai_troi"
+  ]
  },
  {
   "code": "HD01-12",
@@ -802,7 +1148,40 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 15,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "the_thao",
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "ngoai_troi"
+  ]
  },
  {
   "code": "HD01-09",
@@ -866,7 +1245,39 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 50,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "luyen_lap",
+   "tinh"
+  ]
  },
  {
   "code": "HD02-01",
@@ -951,7 +1362,37 @@
   "ten_cu": "Đọc sách tương tác & thảo luận sâu",
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 20,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [],
+  "net_chinh": [
+   "tinh",
+   "kham_pha"
+  ]
  },
  {
   "code": "HD02-02",
@@ -1047,7 +1488,37 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 30,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "tinh",
+   "mot_minh"
+  ]
  },
  {
   "code": "HD02-03",
@@ -1117,7 +1588,43 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "chien_thuat",
+   "doi_khang",
+   "co_luat_ro",
+   "co_thang_thua",
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "chien_thuat",
+   "doi_khang"
+  ]
  },
  {
   "code": "HD02-04",
@@ -1188,7 +1695,42 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "chien_thuat",
+   "co_luat_ro",
+   "co_thang_thua",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "chien_thuat",
+   "nhom"
+  ]
  },
  {
   "code": "HD02-10",
@@ -1251,7 +1793,41 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "mot_minh",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD02-05",
@@ -1328,9 +1904,43 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe",
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "kham_pha",
+   "san_pham"
+  ]
  },
  {
   "code": "HD02-06",
@@ -1411,7 +2021,38 @@
   ],
   "dung_man_hinh": "mot_phan",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD02-07",
@@ -1481,9 +2122,45 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 65,
+  "hon_hop_giai_tri": 25,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doi_khang",
+   "co_luat_ro",
+   "doc_y_nguoi_khac",
+   "co_thang_thua"
+  ],
+  "net_chinh": [
+   "doi_khang",
+   "nhom"
+  ]
  },
  {
   "code": "HD02-08",
@@ -1545,10 +2222,42 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
    "space",
-   "tod"
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 55,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro",
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "kham_pha",
+   "nhom"
+  ]
  },
  {
   "code": "HD02-09",
@@ -1616,9 +2325,42 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD03-01",
@@ -1683,7 +2425,41 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 70,
+  "hon_hop_giai_tri": 25,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "luyen_lap",
+   "cam_thu_tham_my"
+  ]
  },
  {
   "code": "HD03-02",
@@ -1753,12 +2529,46 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
    "it_va_dap",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
    "space",
+   "van_dong_nhe",
    "vung_chiu_tai"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 55,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": true,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my",
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "nhom",
+   "cam_thu_tham_my"
+  ]
  },
  {
   "code": "HD03-03",
@@ -1829,7 +2639,41 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 25,
+  "hon_hop_giai_tri": 60,
+  "hon_hop_nghi": 15,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "cam_thu_tham_my"
+  ]
  },
  {
   "code": "HD03-04",
@@ -1897,9 +2741,42 @@
   ],
   "dung_man_hinh": "mot_phan",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 60,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "cam_thu_tham_my",
+   "kham_pha"
+  ]
  },
  {
   "code": "HD03-05",
@@ -1963,7 +2840,40 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 60,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD03-06",
@@ -2027,7 +2937,42 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 55,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my",
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD03-07",
@@ -2096,7 +3041,41 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "mot_minh"
+  ]
  },
  {
   "code": "HD03-08",
@@ -2180,11 +3159,44 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
    "it_va_dap",
-   "space"
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 55,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": true,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "nhom",
+   "doc_y_nguoi_khac"
+  ]
  },
  {
   "code": "HD03-09",
@@ -2255,9 +3267,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "canh_bao_chan_thuong"
+   "cam_xuc",
+   "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 15,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat",
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "cam_thu_tham_my"
+  ]
  },
  {
   "code": "HD04-01",
@@ -2327,7 +3373,40 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 55,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD04-02",
@@ -2395,9 +3474,43 @@
   ],
   "dung_man_hinh": "mot_phan",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach",
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD04-03",
@@ -2461,7 +3574,41 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD04-04",
@@ -2537,9 +3684,42 @@
   "ten_cu": "Mộc mini & bảo trì, sửa chữa đồ gia dụng",
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe",
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD04-05",
@@ -2603,10 +3783,44 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
    "space",
-   "tod"
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro",
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "lap_ke_hoach",
+   "co_luat_ro"
+  ]
  },
  {
   "code": "HD04-06",
@@ -2671,9 +3885,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "chinh",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "lap_ke_hoach",
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD04-07",
@@ -2749,9 +3997,43 @@
   ],
   "dung_man_hinh": "chinh",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe",
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "cam_thu_tham_my"
+  ]
  },
  {
   "code": "HD04-08",
@@ -2820,9 +4102,39 @@
   ],
   "dung_man_hinh": "chinh",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 65,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD04-09",
@@ -2893,9 +4205,41 @@
   ],
   "dung_man_hinh": "chinh",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 70,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-01",
@@ -2966,9 +4310,39 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-02",
@@ -3043,9 +4417,40 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cham_soc",
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD05-03",
@@ -3118,9 +4523,41 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 20,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD05-04",
@@ -3188,7 +4625,41 @@
   "ten_cu": "Đi siêu thị theo ngân sách & đọc nhãn thực phẩm",
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "lap_ke_hoach",
+   "kham_pha"
+  ]
  },
  {
   "code": "HD05-05",
@@ -3254,9 +4725,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 5,
+  "loai_tai": "dau_oc",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "san_pham",
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD05-06",
@@ -3323,7 +4828,39 @@
   "ten_cu": "Tự giao dịch & tìm đường nơi công cộng",
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 20,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "kham_pha",
+   "mot_minh"
+  ]
  },
  {
   "code": "HD05-07",
@@ -3391,9 +4928,37 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 0,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 60,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "nhom"
+  ]
  },
  {
   "code": "HD05-08",
@@ -3477,9 +5042,39 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 20,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD06-01",
@@ -3551,10 +5146,43 @@
   "ten_cu": "Tắm rừng & đi bộ giác quan",
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe",
    "vung_chiu_tai"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 25,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 5,
+  "phuong_an_mua": "HD01-16",
+  "nhom_trai_nghiem": [
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "ngoai_troi",
+   "kham_pha"
+  ]
  },
  {
   "code": "HD06-02",
@@ -3618,9 +5246,41 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": "HD02-05",
+  "nhom_trai_nghiem": [
+   "thien_nhien",
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [],
+  "net_chinh": [
+   "kham_pha",
+   "ngoai_troi"
+  ]
  },
  {
   "code": "HD06-03",
@@ -3694,9 +5354,43 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe",
    "vung_chiu_tai"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 15,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 15,
+  "phuong_an_mua": "HD02-08",
+  "nhom_trai_nghiem": [
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach",
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "ngoai_troi",
+   "nhom"
+  ]
  },
  {
   "code": "HD06-04",
@@ -3760,9 +5454,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 75,
+  "hon_hop_giai_tri": 15,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "co_luat_ro",
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "luyen_lap",
+   "cham_soc"
+  ]
  },
  {
   "code": "HD06-05",
@@ -3827,9 +5555,42 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 25,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "cham_soc",
+   "ngoai_troi"
+  ]
  },
  {
   "code": "HD06-06",
@@ -3895,12 +5656,44 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "dieu_kien_tranh",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
    "space",
-   "tod"
+   "tod",
+   "van_dong_nhe"
   ],
   "dieu_kien_tranh": [
    "di_ung_long_dong_vat"
+  ],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 25,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "cham_soc"
   ]
  },
  {
@@ -3979,7 +5772,42 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 20,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cham_soc",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "cham_soc",
+   "nhom"
+  ]
  },
  {
   "code": "HD06-08",
@@ -4044,9 +5872,42 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "space"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "space",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 20,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "thien_nhien",
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD06-09",
@@ -4120,7 +5981,38 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD01-13",
@@ -4193,7 +6085,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD01-14",
@@ -4266,7 +6190,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 80,
+  "hon_hop_giai_tri": 10,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 15,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD01-15",
@@ -4336,7 +6292,37 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 10,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 40,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "nhom"
+  ]
  },
  {
   "code": "HD01-16",
@@ -4405,9 +6391,41 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "canh_bao_chan_thuong"
+   "cam_xuc",
+   "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 15,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "van_dong"
+  ]
  },
  {
   "code": "HD01-17",
@@ -4480,7 +6498,37 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 10,
+  "hon_hop_giai_tri": 10,
+  "hon_hop_nghi": 80,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "tinh",
+   "mot_minh"
+  ]
  },
  {
   "code": "HD02-11",
@@ -4557,7 +6605,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 20,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "doc_y_nguoi_khac",
+   "tinh"
+  ]
  },
  {
   "code": "HD02-12",
@@ -4622,9 +6702,40 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 60,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "nhom"
+  ]
  },
  {
   "code": "HD02-13",
@@ -4685,7 +6796,36 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 15,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD05-09",
@@ -4813,7 +6953,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 15,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 50,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "tinh",
+   "nhom"
+  ]
  },
  {
   "code": "HD05-11",
@@ -4880,7 +7052,36 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 10,
+  "hon_hop_giai_tri": 70,
+  "hon_hop_nghi": 20,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD05-12",
@@ -4968,7 +7169,40 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "nhom",
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD05-13",
@@ -5034,7 +7268,38 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-14",
@@ -5100,7 +7365,38 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 60,
+  "hon_hop_giai_tri": 25,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-15",
@@ -5171,7 +7467,38 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-16",
@@ -5238,7 +7565,38 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD05-17",
@@ -5365,7 +7723,36 @@
   "ten_cu": "Bữa ăn gia đình \"đĩa nhiều màu\"",
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 5,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 60,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "nhom"
+  ]
  },
  {
   "code": "HD05-19",
@@ -5434,7 +7821,38 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD06-10",
@@ -5507,7 +7925,41 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 25,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 30,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cham_soc",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "cham_soc"
+  ]
  },
  {
   "code": "HD01-18",
@@ -5580,7 +8032,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 65,
+  "hon_hop_giai_tri": 25,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD01-19",
@@ -5649,9 +8133,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "canh_bao_chan_thuong"
+   "cam_xuc",
+   "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "co_luat_ro",
+   "co_thang_thua"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "nhom"
+  ]
  },
  {
   "code": "HD01-20",
@@ -5724,7 +8242,39 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 70,
+  "hon_hop_giai_tri": 20,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 15,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "van_dong",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD03-10",
@@ -5797,7 +8347,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 10,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat",
+   "the_thao"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cam_thu_tham_my",
+   "doi_khang"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "cam_thu_tham_my"
+  ]
  },
  {
   "code": "HD02-14",
@@ -5896,9 +8482,40 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 80,
+  "hon_hop_giai_tri": 5,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "luyen_lap",
+   "mot_minh"
+  ]
  },
  {
   "code": "HD02-15",
@@ -5978,10 +8595,41 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
+   "cam_xuc",
    "canh_bao_chan_thuong",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe",
    "vung_chiu_tai"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 25,
+  "hon_hop_giai_tri": 65,
+  "hon_hop_nghi": 10,
+  "loai_tai": "the_chat",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 5,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "van_dong",
+   "co_luat_ro"
+  ]
  },
  {
   "code": "HD02-16",
@@ -6050,9 +8698,39 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": true,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_thuat"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD02-17",
@@ -6120,9 +8798,39 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 20,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "san_pham"
+  ]
  },
  {
   "code": "HD02-18",
@@ -6192,9 +8900,38 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 30,
+  "hon_hop_giai_tri": 60,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "kham_pha",
+   "nhom"
+  ]
  },
  {
   "code": "HD02-19",
@@ -6262,9 +8999,41 @@
   "ten_cu": "Toán trong đời sống: đếm, đo, tính tiền, nấu theo công thức",
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD02-20",
@@ -6328,7 +9097,40 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 35,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 20,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD02-21",
@@ -6392,9 +9194,43 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "khoa_hoc_cong_nghe",
+   "thien_nhien"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "kham_pha",
+   "lap_ke_hoach"
+  ]
  },
  {
   "code": "HD02-22",
@@ -6459,9 +9295,37 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 45,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD02-23",
@@ -6525,9 +9389,38 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 75,
+  "hon_hop_giai_tri": 10,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [],
+  "net_chinh": [
+   "luyen_lap",
+   "mot_minh"
+  ]
  },
  {
   "code": "HD05-20",
@@ -6608,9 +9501,39 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-21",
@@ -6681,7 +9604,40 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 40,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 10,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "nghe_kinh_doanh"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "nhom"
+  ]
  },
  {
   "code": "HD05-22",
@@ -6753,7 +9709,39 @@
   "ten_cu": "Con làm chủ một việc của gia đình (bữa tối, bảng nhắc việc, dự án nhỏ)",
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 20,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "cham_soc",
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD05-23",
@@ -6827,9 +9815,40 @@
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "net_chinh": [
+   "lap_ke_hoach",
+   "nhom"
+  ]
  },
  {
   "code": "HD05-24",
@@ -6898,9 +9917,38 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 5,
+  "hon_hop_giai_tri": 15,
+  "hon_hop_nghi": 80,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [],
+  "net_chinh": [
+   "tinh",
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD06-11",
@@ -6967,7 +10015,42 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 45,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 15,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "cham_soc",
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "cham_soc",
+   "nhom"
+  ]
  },
  {
   "code": "HD06-12",
@@ -7046,7 +10129,42 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 35,
+  "hon_hop_nghi": 15,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": true,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "lap_ke_hoach",
+   "cham_soc"
+  ],
+  "net_chinh": [
+   "nhom",
+   "san_pham"
+  ]
  },
  {
   "code": "HD06-13",
@@ -7117,7 +10235,40 @@
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
-  "ai_suy_ra": []
+  "ai_suy_ra": [
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "van_dong_nhe"
+  ],
+  "hon_hop_ren_luyen": 55,
+  "hon_hop_giai_tri": 30,
+  "hon_hop_nghi": 15,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "doc_y_nguoi_khac"
+  ]
  },
  {
   "code": "HD02-24",
@@ -7187,9 +10338,39 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 75,
+  "hon_hop_giai_tri": 15,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD02-25",
@@ -7258,9 +10439,39 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 75,
+  "hon_hop_giai_tri": 15,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "khong",
+  "net": [
+   "co_luat_ro"
+  ],
+  "net_chinh": [
+   "luyen_lap"
+  ]
  },
  {
   "code": "HD02-26",
@@ -7325,9 +10536,39 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 50,
+  "hon_hop_giai_tri": 40,
+  "hon_hop_nghi": 10,
+  "loai_tai": "dau_oc",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": true,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [],
+  "lam_chung_anh_chi_em": "giao_vai",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "kham_pha"
+  ]
  },
  {
   "code": "HD02-27",
@@ -7391,8 +10632,41 @@
   "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
-   "tod"
+   "cam_xuc",
+   "hon_hop_giai_tri",
+   "hon_hop_nghi",
+   "hon_hop_ren_luyen",
+   "lam_chung_anh_chi_em",
+   "loai_tai",
+   "mang_theo_duoc",
+   "net",
+   "net_chinh",
+   "nhom_trai_nghiem",
+   "phuong_an_mua",
+   "phut_tam_sau",
+   "tod",
+   "van_dong_nhe"
   ],
-  "dieu_kien_tranh": []
+  "dieu_kien_tranh": [],
+  "hon_hop_ren_luyen": 15,
+  "hon_hop_giai_tri": 50,
+  "hon_hop_nghi": 35,
+  "loai_tai": "nhe",
+  "cam_xuc": false,
+  "van_dong_nhe": false,
+  "mang_theo_duoc": false,
+  "phut_tam_sau": 0,
+  "phuong_an_mua": null,
+  "nhom_trai_nghiem": [
+   "cong_dong"
+  ],
+  "lam_chung_anh_chi_em": "duoc",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "net_chinh": [
+   "nhom",
+   "doc_y_nguoi_khac"
+  ]
  }
 ]
