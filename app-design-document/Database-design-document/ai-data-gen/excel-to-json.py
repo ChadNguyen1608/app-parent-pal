@@ -531,6 +531,51 @@ for a in A:  # E6: tập có huấn luyện viên tính vào Học thêm
     if a.get('coach') and a.get('khoi_lich') != 'hoc_them' and a.get('trang_thai') != 'chuyen_sang_cong_cu':
         WARN.append(f'activities_v5.json {a["code"]}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
 
+# Sheet "Hỗn hợp & nét": dữ liệu cho thuật toán (handoff thuật toán v2: HO-01, HO-04, HO-06, HO-10, HO-20).
+rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp', 'Mã')
+NET_MOI = {'chien_thuat', 'doi_khang', 'doc_y_nguoi_khac', 'co_luat_ro', 'co_thang_thua', 'lap_ke_hoach', 'cam_thu_tham_my', 'cham_soc'}
+NET_SUY = {'van_dong', 'tinh', 'mot_minh', 'nhom', 'san_pham', 'kham_pha', 'luyen_lap', 'ngoai_troi'}
+NHOM_TN = {'the_thao', 'nghe_thuat', 'khoa_hoc_cong_nghe', 'thien_nhien', 'cong_dong', 'nghe_kinh_doanh'}
+LOAI_TAI = {'dau_oc': 'đầu óc', 'the_chat': 'thể chất', 'nhe': 'nhẹ'}
+LAM_CHUNG = {'duoc': 'được', 'giao_vai': 'giao vai', 'khong': 'không'}
+
+
+def CODES(field, allowed, lo=0, hi=99):
+    def f(v, r, row, col):
+        xs = split(v, ', ')
+        bad = [x for x in xs if x not in allowed]
+        if bad or not lo <= len(xs) <= hi:
+            ERR.append(f'{where(L, row, col)}: giá trị {bad or xs} không hợp lệ; chỉ nhận {", ".join(sorted(allowed))}'
+                       + (f', từ {lo} đến {hi} mục' if lo or hi < 99 else ''))
+            return None
+        return [(field, xs)]
+    return f
+
+
+def hd_ref(v, r, row, col):
+    s = txt(v)
+    if s and s not in {a['code'] for a in A}:
+        ERR.append(f'{where(L, row, col)}: không có hoạt động mã "{s}"')
+        return None
+    return [('phuong_an_mua', s or None)]
+
+
+sync('activities_v5.json', A, 'code', rows, L, {
+    'Rèn luyện %': INT('hon_hop_ren_luyen'), 'Giải trí %': INT('hon_hop_giai_tri'), 'Nghỉ %': INT('hon_hop_nghi'),
+    'Loại tải': ENUM('loai_tai', LOAI_TAI), 'Có cảm xúc mạnh': BOOL('cam_xuc'), 'Vận động nhẹ': BOOL('van_dong_nhe'),
+    'Mang theo được': BOOL('mang_theo_duoc'), 'Phút tắm sau': INT('phut_tam_sau'), 'Phương án ngày mưa': hd_ref,
+    'Nhóm trải nghiệm': CODES('nhom_trai_nghiem', NHOM_TN), 'Làm chung anh chị em': ENUM('lam_chung_anh_chi_em', LAM_CHUNG),
+    'Nét': CODES('net', NET_MOI), 'Nét chính': CODES('net_chinh', NET_MOI | NET_SUY, 1, 2)})
+red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp', 'Mã', {
+    'Rèn luyện %': 'hon_hop_ren_luyen', 'Giải trí %': 'hon_hop_giai_tri', 'Nghỉ %': 'hon_hop_nghi', 'Loại tải': 'loai_tai',
+    'Có cảm xúc mạnh': 'cam_xuc', 'Vận động nhẹ': 'van_dong_nhe', 'Mang theo được': 'mang_theo_duoc', 'Phút tắm sau': 'phut_tam_sau',
+    'Phương án ngày mưa': 'phuong_an_mua', 'Nhóm trải nghiệm': 'nhom_trai_nghiem', 'Làm chung anh chị em': 'lam_chung_anh_chi_em',
+    'Nét': 'net', 'Nét chính': 'net_chinh'})
+for a in A:  # hỗn hợp: đủ ba phần, tổng 100
+    hh = [a.get(k) for k in ('hon_hop_ren_luyen', 'hon_hop_giai_tri', 'hon_hop_nghi')]
+    if a.get('trang_thai') != 'chuyen_sang_cong_cu' and any(x is not None for x in hh) and (None in hh or sum(hh) != 100):
+        ERR.append(f'activities_v5.json {a["code"]}: hỗn hợp rèn luyện / giải trí / nghỉ phải đủ ba số, tổng 100 (đang là {hh})')
+
 SIT = DATA['sit_tam_v5.json']
 rows, Ls = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Tình huống', 'Mã')
 LK_SIT = Lookup('tình huống')
