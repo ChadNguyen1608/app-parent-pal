@@ -9,6 +9,7 @@ Cập nhật: 11/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill 
 - E1: thời gian di chuyển bắt buộc; E7: thay đổi đột xuất là đề xuất để bố mẹ duyệt.
 - F2, F3: bỏ nhãn tải một giá trị, thay bằng hỗn hợp và thùng tải (QD-37, phương án A). F8–F11 mới: khoảng trống dùng được, thứ tự ưu tiên, vòng đời hoạt động, nhà nhiều con.
 - G4: khối bài tập buổi tối là lịch cố định. L3: mọi chỉnh sửa của con qua bố mẹ duyệt. O: sửa `ngu`, `cao_lien`, thêm `khoa_di_chuyen`. Q: bỏ tỷ lệ cứng, ô "bù" thay bằng nhóm B theo đợt.
+- S6, S7, B3: thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (D-89, QD-39).
 - J6 giữ nguyên: về lịch trước giai đoạn là việc bố mẹ đã duyệt khi chọn ngày kết thúc, không trái nguyên tắc "app không tự đổi lịch" (QD-38).
 
 **Thay đổi 26/11/2026** theo quyết định của chủ sản phẩm: thêm H7 (BMI theo tuổi), mục Q (cân đối hoạt động), mục R (người trông con), mục S (thông tin sức khỏe và chấn thương); B2, B3 thêm người trông theo khung giờ và tình trạng vận động. (Bản này trước đây chỉ có trên project Parent-Pal, đưa vào repo ngày 11/12/2026.)
@@ -49,7 +50,7 @@ Căn cứ chi tiết về tải và phục hồi: `ref-tai-va-phuc-hoi-trong-nga
 |---|---|
 | B1 | Bắt buộc: tuổi/lớp, giờ vào học và tan học, bán trú hay không. |
 | B2 | Hỏi trước khi lập lịch (tối đa 2 câu ngắn mỗi lượt): sức khỏe (bệnh nền, dị ứng, thuốc, hạn chế vận động, **chấn thương đang có**); thể lực và lúc hay mệt; giấc ngủ; tính cách (phản ứng khi đổi lịch, dễ nản, cần yên tĩnh hay chạy nhảy, tập trung lâu không); môn mạnh và môn khó; thời khóa biểu; **hoạt động ngoài giờ hiện tại**; giờ đi lại; mục tiêu của bố mẹ; **nơi ở (tỉnh/thành)**; **ăn uống ở trường** (giờ ăn trưa, bữa phụ chiều, con hay kêu đói lúc nào); **khung giờ không có bố mẹ thì con ở với ai** (mục R); **thời gian di chuyển** của từng lịch ngoài nhà, hỏi ngay khi bố mẹ thêm lịch đó (E1). Danh sách đầy đủ: `procedure-dau-vao-goi-y-xep-lich.md`. |
-| B3 | Ghi đúng lời bố mẹ vào hồ sơ. Các trường: tuoi_lop, gio_hoc, noi_o, an_uong, hoc_them, suc_khoe, the_luc, giac_ngu, tinh_cach, hoc_tap, so_thich, khong_thich, muc_tieu_bo_me, **che_do_trong** (theo khung giờ: `bo_me` / `nguoi_trong` / `tu_o_nha`), **khu_an_toan** (có khu vui chơi an toàn con tự ra được không), **suc_khoe_van_dong** (`can_nang_cao` theo bác sĩ, `han_che_van_dong` theo bác sĩ, `chan_thuong:<vùng>`). |
+| B3 | Ghi đúng lời bố mẹ vào hồ sơ. Các trường: tuoi_lop, gio_hoc, noi_o, an_uong, hoc_them, suc_khoe, the_luc, giac_ngu, tinh_cach, hoc_tap, so_thich, khong_thich, muc_tieu_bo_me, **che_do_trong** (theo khung giờ: `bo_me` / `nguoi_trong` / `tu_o_nha`), **khu_an_toan** (có khu vui chơi an toàn con tự ra được không), **suc_khoe_van_dong** (`can_nang_cao` theo bác sĩ, `han_che_van_dong` theo bác sĩ, `chan_thuong:<vùng>`). Trường sức khỏe **chỉ ghi theo lời bố mẹ** (khai trong hồ sơ hoặc kể trực tiếp); không suy ra từ lời con, hỏi thăm, hoạt động hay số đo (D-89). |
 | B4 | Bố mẹ muốn nhanh thì đặt giả định hợp lý, nói ngắn giả định chính, lập lịch rồi mời bổ sung. |
 | B5 | Lịch phải phản ánh hồ sơ, và khi trả lời nêu 1 điều đã chỉnh theo con. Ví dụ: hen hoặc dị ứng thì khởi động kỹ, tránh nắng gắt; con nhanh mệt thì phục hồi dài hơn; con dễ nản thì mở đầu bằng việc dễ; con khó chịu khi đổi lịch thì nhắc trước 5 phút mỗi lần chuyển khối. |
 
@@ -280,8 +281,8 @@ Theo QD-09: giữ khung các vai trò, **bỏ tỷ lệ cứng**; ô "bù mảng
 | S3 | Câu trả lời về dinh dưỡng, sức khỏe có số liệu (BMI, muối, đường, nước…) luôn **kèm một dòng gợi ý hỏi bác sĩ** khi con có dấu hiệu bất thường hoặc bố mẹ lo. | Chủ sản phẩm 26/11 |
 | S4 | **Môn dễ chấn thương hoặc cần kỹ thuật** (gym, cầu lông, patin, parkour, bóng đá, võ…) chỉ kèm **cảnh báo**, không chuyển chuyên gia, không tư vấn kỹ thuật. Cảnh báo lấy từ cột `canh_bao_chan_thuong` của Bảng 03, tối đa 2 câu. | Chủ sản phẩm 26/11 |
 | S5 | Cảnh báo mức `cao`: nói khi giới thiệu môn. Mức `vua`: nói khi bố mẹ hỏi chi tiết hoặc con có tiền sử chấn thương. | [MĐ] |
-| S6 | Hồ sơ có `han_che_van_dong` (bác sĩ dặn): chỉ giữ hoạt động nhẹ. Có `chan_thuong:<vùng>`: bỏ hoạt động có vùng đó trong cột `vung_chiu_tai` hoặc `contra`. Theo đúng lời bác sĩ mà bố mẹ kể lại. | H6 |
-| S7 | Hồ sơ có `can_nang_cao` (theo bác sĩ hoặc BMI H7): bắt đầu bằng môn **ít va đập** (bơi, đạp xe, đi bộ, cầu lông…); môn bật nhảy nhiều, chạy đường dài, đối kháng mạnh để sau khi con đã quen vận động. Không nói về cân nặng với con. | [MĐ]; H6 |
+| S6 | Hồ sơ có `han_che_van_dong` (bác sĩ dặn): chỉ giữ hoạt động nhẹ. Có `chan_thuong:<vùng>`: bỏ hoạt động có vùng đó trong cột `vung_chiu_tai` hoặc `contra`. Theo đúng lời bác sĩ mà bố mẹ kể lại. Cờ sức khỏe **chỉ đặt theo lời bố mẹ**, không nội suy; con báo đau thì Pal gợi ý con nói với bố mẹ (D-89). | H6; D-89 |
+| S7 | Hồ sơ có `can_nang_cao` (bố mẹ cho biết, theo bác sĩ; BMI H7 chỉ để gợi ý hỏi bác sĩ, không tự đặt cờ, D-89): bắt đầu bằng môn **ít va đập** (bơi, đạp xe, đi bộ, cầu lông…); môn bật nhảy nhiều, chạy đường dài, đối kháng mạnh để sau khi con đã quen vận động. Không nói về cân nặng với con. | [MĐ]; H6 |
 
 ## Nguồn
 
