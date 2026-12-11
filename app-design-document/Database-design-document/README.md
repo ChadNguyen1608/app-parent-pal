@@ -14,7 +14,7 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 | 4 | Bảng 4 · Phương pháp: 23 MH, 52 dụng cụ – kỹ thuật, 174 bài luyện | `human-review-table/cau-truc-bang-04-phuong-phap.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/methods_v5.json`, `ai-data-gen/tools_v5.json`, `ai-data-gen/bl_v5.json` | v5 |
 | 5 | Bảng ưu tiên kỹ năng (UT-, UTN-) | `human-review-table/cau-truc-bang-uu-tien-ky-nang.xlsx` | `spec-bang-uu-tien-ky-nang.md` | `ai-data-gen/ut_v1.json` | v1.1, đã duyệt 29/11 |
 | 6 | Bảng chuyên đề (CDE-, LC-, CM-, YC-, PL-) · chuyên đề đầu tiên CDE-01 Du học | `human-review-table/chuyen-de-01-du-hoc.xlsx` | `spec-chuyen-de.md`, `content-chuyen-de-du-hoc.md` | `ai-data-gen/cde01_du_hoc.json` | Cấu trúc v0.2; nội dung du học nháp, 8 dữ kiện chờ kiểm chứng |
-| 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | (không có Excel) | `spec-luong-tu-van.md` | `ai-data-gen/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
+| 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | `cau-truc-muc-tieu-luong-3.xlsx` (mốc mục tiêu) | `spec-luong-tu-van.md` | `ai-data-gen/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
 
 Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Người", "Cấu Trúc - Bảng 2 - Môi Trường & Chủ Thể", "Cấu Trúc - Bảng 3 - Hoạt Động", "Cấu Trúc - Bảng 4 - Phương Pháp", "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT)", "Chuyên đề - Du học (CDE-01)". Trên repo dùng tên không dấu, chữ thường, nối gạch ngang theo quy ước của repo.
 
@@ -49,7 +49,6 @@ Script không làm:
 - Không sửa Excel. Đổi tên ở một sheet thì các sheet khác vẫn hiện tên cũ cho tới khi sửa tay.
 - Bỏ qua các cột tính sẵn: số bài luyện, số hoạt động dùng, "Dùng trong…", "Chủ thể chính", độ phủ, lỗ hổng dữ liệu, số hoạt động bị khóa.
 - Bảng 1: chỉ đồng bộ tên và trụ cột. Các cột định nghĩa, gồm, không gồm, cảnh báo trong Excel còn lẫn ghi chú nguồn (ví dụ "Bản HC 23/11") nên chưa chuyển sang JSON.
-- `targets_v3.json` (bảng mục tiêu luồng 3) chưa có file Excel.
 
 ## 3. Các bảng nối với nhau thế nào
 
