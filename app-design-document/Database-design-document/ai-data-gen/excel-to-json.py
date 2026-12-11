@@ -63,7 +63,7 @@ def load(name):
 
 
 DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
-                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json']}
+                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json']}
 DIRTY = set()
 
 
@@ -868,6 +868,43 @@ whole('hoat_dong_de_xuat', 'Hoạt động đề xuất', 'Mã đề xuất', 4)
 whole('can_kiem', 'Cần kiểm', 'Dữ kiện trong cẩm nang', 3)
 whole('quy_tac_pal', 'Quy tắc Pal', '#', 2, single=True)
 whole('nguon', 'Nguồn', 'Mã', 4)
+
+# ================================================================ Mục tiêu luồng 3 (mốc kỹ năng theo cấp học, D-90)
+def targets_sheet():
+    fname = 'cau-truc-muc-tieu-luong-3.xlsx'
+    wb = load_workbook(os.path.join(XL, fname))
+    ws = next((s for s in wb.worksheets if nfc(s.title).startswith('Mốc')), None)
+    if ws is None:
+        ERR.append(f'{fname}: không thấy sheet "Mốc"')
+        return
+    hdr, new = None, []
+    for row in ws.iter_rows():
+        vals = [txt(c.value) for c in row]
+        if hdr is None:
+            if vals and vals[0] == 'Nhóm':
+                hdr = vals
+            continue
+        if not any(vals):
+            continue
+        if len(vals) < 14 or not vals[1].startswith('UT-'):
+            ERR.append(f'{fname} / {ws.title} / dòng {row[0].row}: cột "Mã UT" phải là mã UT-')
+            continue
+        red = [hdr[j] for j, c in enumerate(row[:14]) if c.fill and c.fill.fill_type == 'solid'
+               and isinstance(c.fill.fgColor.rgb, str) and c.fill.fgColor.rgb.upper().endswith(RED_RGB)]
+        new.append(vals[:14] + [red])
+    old = DATA['targets_v3.json']
+    norm = lambda rows: [[x if i == 14 else (x or '') for i, x in enumerate(r + [[]] * (15 - len(r)))] for r in rows]
+    if norm(old) != norm(new):
+        for i in range(max(len(old), len(new))):
+            a = norm(old)[i] if i < len(old) else None
+            b = norm(new)[i] if i < len(new) else None
+            if a != b:
+                CHG.append(f'targets_v3.json dòng {i + 1}: {short(a)} → {short(b)}')
+        DATA['targets_v3.json'][:] = new
+        DIRTY.add('targets_v3.json')
+
+
+targets_sheet()
 
 apply_red()
 

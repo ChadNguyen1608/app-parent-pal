@@ -14,7 +14,7 @@ Lịch sử phiên bản:
   - Thêm **Bảng Ưu tiên kỹ năng (UT)**, lưu riêng, không ghi vào Bảng 3/4 (`spec-bang-uu-tien-ky-nang.md`). Chủ sản phẩm duyệt 29/11.
   - Bảng mục tiêu luồng 3 xếp theo nhóm A/B/C/D thay vì dàn đều 7 trụ cột (L3-04, L3-14 sửa; thêm L3-17, L3-18).
   - L3-15: mỗi học kỳ ít nhất một đợt nhóm B, ưu tiên ★ chưa đạt.
-  - Bảng mục tiêu v3: 28 dòng (`targets_v3.json`).
+  - Bảng mục tiêu v3: 34 dòng (`targets_v3.json`, duyệt ở `human-review-table/cau-truc-muc-tieu-luong-3.xlsx`; 6 dòng thêm ngày 11/12/2026 cho DS-08, DS-07, DS-02, TD-05, TD-08, DUC-05, AI soạn, chờ duyệt).
 
 Phạm vi tài liệu này là cách Pal trả lời trong từng luồng. Các tài liệu liên quan:
 - Quy tắc lập lịch chi tiết: `spec-quy-tac-lap-lich.md`.
