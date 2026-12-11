@@ -38,6 +38,7 @@ Cần Python 3.9 trở lên và thư viện `openpyxl`. Chạy xong, đưa cả 
 
 Script làm gì:
 - Khớp bản ghi theo **mã**. Chỉ cập nhật trường tương ứng với cột Excel. Trường chỉ có trong JSON thì giữ nguyên. Trường xếp lịch của Bảng 3 (thời lượng, tần suất, khung giờ, chi phí, địa điểm, an toàn) sửa ở sheet "Xếp lịch" của Excel Bảng 3 (từ 11/12/2026).
+- **Ô tô đỏ** (nền FFC7CE) là giá trị AI tự suy, chưa có người duyệt. Người duyệt kiểm, sửa nếu cần, rồi bỏ màu đỏ. Script đọc màu để ghi trường `ai_suy_ra` (danh sách trường còn chờ duyệt) trong JSON.
 - Ô ghi bằng **tên** (yếu tố, phương pháp, dụng cụ, hoạt động) được đổi về mã. Ghi mã thay cho tên cũng được. Tên không tìm thấy hoặc trùng nhiều mã thì báo **lỗi kèm file, sheet, dòng, cột** và **không ghi file nào**.
 - Đổi tên một mục: tên cũ được giữ ở trường `ten_cu`, nên các sheet khác còn ghi tên cũ vẫn tra được.
 - Dòng có **mã mới**: thêm bản ghi, báo các trường còn thiếu để bổ sung. Mã có trong JSON mà không có trong Excel: **giữ nguyên**, chỉ cảnh báo (không xóa, vì mã không bao giờ bỏ).
