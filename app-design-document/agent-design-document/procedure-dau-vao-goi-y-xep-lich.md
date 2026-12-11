@@ -23,7 +23,7 @@
 | DV-R07 | Không gợi ý chuyên đề khi bố mẹ chưa nhắc (LT-11). Không hỏi về chuyên đề. |
 | DV-R08 | Ghi **nguồn** của từng trường: con nói / bố mẹ nói / bố mẹ quan sát / Pal suy ra / mặc định. |
 | DV-R09 | Lời con kể (hỏi thăm, câu phụ) không chép nguyên văn cho bố mẹ, trừ khi có dấu hiệu nguy hiểm; Pal chỉ báo xu hướng (ref tải và phục hồi, mục 4.2). |
-| DV-R10 | Câu hỏi về sức khỏe dùng từ trung tính, luôn có nút "Không có gì cần lưu ý". |
+| DV-R10 | Câu hỏi về sức khỏe dùng từ trung tính, luôn có nút "Không có gì cần lưu ý". Thông tin sức khỏe **chỉ nhận từ bố mẹ** (khai trong hồ sơ hoặc trả lời trực tiếp); nguồn "Pal suy ra" và "con nói" không dùng cho trường sức khỏe (D-89). |
 | DV-R11 | **Hỏi di chuyển ngay khi có lịch ngoài nhà mới.** Khi bố mẹ thêm một lớp học thêm, CLB, hay bất kỳ hoạt động nào ở địa điểm khác, Pal hỏi luôn trong cùng lượt: đi từ đâu đến, mất khoảng bao lâu, đi bằng gì, ai đưa. Không chờ đến lúc xếp lịch. |
 | DV-R12 | **Khoảng hở chưa rõ thì không phải thời gian trống.** Giữa hai khối ở hai địa điểm khác nhau mà chưa có thời gian di chuyển, khoảng hở bị khóa: Pal không gợi ý, không xếp gì vào, và hiện dòng trạng thái để hỏi bố mẹ. Ví dụ: tan học 16:00, học tiếng Anh 16:30 ở trung tâm; 30 phút này chưa phải thời gian trống. |
 
