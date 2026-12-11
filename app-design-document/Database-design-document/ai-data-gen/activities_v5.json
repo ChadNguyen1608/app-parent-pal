@@ -10,10 +10,12 @@
   "s_max": 20,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, giua_gio, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha, ngoai_troi",
   "space": 5,
   "weather": false,
@@ -34,7 +36,8 @@
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -60,7 +63,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-02",
@@ -73,10 +77,12 @@
   "s_max": 20,
   "w_min": 3,
   "w_max": 4,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha, ngoai_troi",
   "space": 5,
   "weather": false,
@@ -97,7 +103,8 @@
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -119,7 +126,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-03",
@@ -132,10 +140,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, trong_nha",
   "space": null,
   "weather": true,
@@ -157,7 +167,8 @@
    "DUC-04 Tôn trọng & Công bằng (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -184,7 +195,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-04",
@@ -197,10 +209,12 @@
   "s_max": 90,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, co_so_chuyen",
   "space": null,
   "weather": true,
@@ -224,7 +238,8 @@
    "DUC-04 Tôn trọng & Công bằng (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Học thêm",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -250,7 +265,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-10",
@@ -263,10 +279,12 @@
   "s_max": 90,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, co_so_chuyen",
   "space": null,
   "weather": true,
@@ -290,7 +308,8 @@
    "DUC-04 Tôn trọng & Công bằng (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Học thêm",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -317,7 +336,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-05",
@@ -330,10 +350,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "trong_nha, ngoai_troi",
   "space": null,
   "weather": true,
@@ -355,7 +377,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -381,7 +404,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-11",
@@ -394,10 +418,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "trong_nha, co_so_chuyen",
   "space": null,
   "weather": false,
@@ -419,7 +445,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -442,7 +469,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-06",
@@ -455,10 +483,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "co_so_chuyen",
   "space": null,
   "weather": true,
@@ -479,7 +509,8 @@
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)"
   ],
-  "khoi_lich": "Học thêm",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -507,7 +538,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Trẻ nhỏ luôn trong tầm với tay của người lớn biết bơi; phao không thay người trông; chỉ bơi nơi có cứu hộ, không bơi ao hồ, sông suối."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-07",
@@ -520,10 +552,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "co_so_chuyen, trong_nha",
   "space": null,
   "weather": false,
@@ -547,7 +581,8 @@
    "TAM-02 Tự nhận thức nội tâm (Nhánh)",
    "DUC-04 Tôn trọng & Công bằng (Nhánh)"
   ],
-  "khoi_lich": "Học thêm",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -574,7 +609,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-08",
@@ -587,10 +623,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi",
   "space": null,
   "weather": true,
@@ -611,7 +649,8 @@
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -646,7 +685,8 @@
   ],
   "quy_tac_an_toan": [
    "Tránh nắng nóng giữa trưa, mang nước; tránh giờ không khí ô nhiễm nặng."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-12",
@@ -659,10 +699,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi",
   "space": null,
   "weather": true,
@@ -683,7 +725,8 @@
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -711,7 +754,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Luôn đội mũ bảo hiểm; trẻ dưới 12 tuổi chỉ đạp ở khu an toàn (công viên, đường nội bộ) hoặc có người lớn đi cùng (G2)."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-09",
@@ -724,10 +768,12 @@
   "s_max": 30,
   "w_min": 5,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "giua_gio, toi, truoc_ngu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": 2,
   "weather": false,
@@ -749,7 +795,8 @@
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -769,7 +816,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-01",
@@ -782,10 +830,12 @@
   "s_max": 45,
   "w_min": 5,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi, truoc_ngu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -808,7 +858,8 @@
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "TAM-02 Tự nhận thức nội tâm (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -848,7 +899,8 @@
    "TD-06",
    "TD-07"
   ],
-  "ten_cu": "Đọc sách tương tác & thảo luận sâu"
+  "ten_cu": "Đọc sách tương tác & thảo luận sâu",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-02",
@@ -861,10 +913,12 @@
   "s_max": 30,
   "w_min": 3,
   "w_max": 4,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": 2,
   "weather": false,
@@ -886,7 +940,8 @@
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "TD-04 Tư duy sáng tạo (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -938,7 +993,8 @@
    "TD-06",
    "TQ-03",
    "TQ-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-03",
@@ -951,10 +1007,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -977,7 +1035,8 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
    "DUC-04 Tôn trọng & Công bằng (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -1002,7 +1061,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TQ-01"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-04",
@@ -1015,10 +1075,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 3,
   "weather": false,
@@ -1041,7 +1103,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -1067,7 +1130,8 @@
   "yeu_to_qua_bai_luyen": [
    "DS-03",
    "TQ-01"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-10",
@@ -1080,10 +1144,12 @@
   "s_max": 30,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "giua_gio, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -1104,7 +1170,8 @@
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "TD-06 Phân tích & Giải quyết vấn đề (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1124,7 +1191,8 @@
    "CD-TOAN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-05",
@@ -1137,10 +1205,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -1162,7 +1232,8 @@
    "TD-07 Kỹ năng tự học (Nhánh)",
    "DUC-01 Trung thực & Chính trực (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1195,7 +1266,8 @@
   ],
   "quy_tac_an_toan": [
    "Không dùng hóa chất tẩy rửa, lửa, điện lưới; người lớn chuẩn bị và trông khi làm thí nghiệm."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-06",
@@ -1208,10 +1280,12 @@
   "s_max": 30,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -1233,7 +1307,8 @@
    "TD-05 Tư duy hệ thống & Logic (Phụ)",
    "DUC-01 Trung thực & Chính trực (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -1270,7 +1345,8 @@
    "DUC-03",
    "DUC-04",
    "TD-03"
-  ]
+  ],
+  "dung_man_hinh": "mot_phan"
  },
  {
   "code": "HD02-07",
@@ -1283,10 +1359,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": null,
   "weather": false,
@@ -1309,7 +1387,8 @@
    "GT-04 Đàm phán & Giải quyết xung đột (Nhánh)",
    "DUC-04 Tôn trọng & Công bằng (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -1334,7 +1413,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "DUC-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-08",
@@ -1347,10 +1427,12 @@
   "s_max": 90,
   "w_min": null,
   "w_max": null,
-  "per_month": "1–2",
+  "per_month_min": 1,
+  "per_month_max": 2,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -1372,7 +1454,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -1390,7 +1473,8 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-09",
@@ -1403,10 +1487,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -1428,7 +1514,8 @@
    "TQ-02 Thiết lập mục tiêu & Lập kế hoạch (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1452,7 +1539,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TQ-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-01",
@@ -1465,10 +1553,12 @@
   "s_max": 30,
   "w_min": 4,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 3,
   "weather": false,
@@ -1491,7 +1581,8 @@
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
    "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)"
   ],
-  "khoi_lich": "Học thêm",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "cao",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1511,7 +1602,8 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-02",
@@ -1524,10 +1616,12 @@
   "s_max": 45,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "trong_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -1549,7 +1643,8 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
    "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -1569,7 +1664,8 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-03",
@@ -1582,10 +1678,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -1608,7 +1706,8 @@
    "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)",
    "THAN-04 Hệ thần kinh & Giác quan (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1634,7 +1733,8 @@
   "yeu_to_qua_bai_luyen": [
    "DUC-04",
    "TD-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-04",
@@ -1647,10 +1747,12 @@
   "s_max": 45,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -1673,7 +1775,8 @@
    "TD-01 Tò mò (Nhánh)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1696,7 +1799,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Xin phép trước khi chụp người khác; không đăng ảnh người lạ, trẻ em khác."
-  ]
+  ],
+  "dung_man_hinh": "mot_phan"
  },
  {
   "code": "HD03-05",
@@ -1709,10 +1813,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, co_so_chuyen",
   "space": 3,
   "weather": false,
@@ -1734,7 +1840,8 @@
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
    "TD-04 Tư duy sáng tạo (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1754,7 +1861,8 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-06",
@@ -1767,10 +1875,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -1792,7 +1902,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1812,7 +1923,8 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-07",
@@ -1825,10 +1937,12 @@
   "s_max": 40,
   "w_min": 2,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -1850,7 +1964,8 @@
    "TAM-02 Tự nhận thức nội tâm (Nhánh)",
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -1875,7 +1990,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TD-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-08",
@@ -1888,10 +2004,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "trong_nha",
   "space": null,
   "weather": false,
@@ -1914,7 +2032,8 @@
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)",
    "TAM-02 Tự nhận thức nội tâm (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -1950,7 +2069,8 @@
    "DUC-03",
    "TAM-04",
    "TD-06"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-09",
@@ -1963,10 +2083,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": 5,
   "weather": false,
@@ -1989,7 +2111,8 @@
    "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)",
    "TAM-02 Tự nhận thức nội tâm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (vận động vui, F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2012,7 +2135,8 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD04-01",
@@ -2025,10 +2149,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 3,
   "weather": false,
@@ -2050,7 +2176,8 @@
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2076,7 +2203,8 @@
   "yeu_to_qua_bai_luyen": [
    "TD-04",
    "TD-06"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD04-02",
@@ -2089,10 +2217,12 @@
   "s_max": 90,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, co_so_chuyen",
   "space": null,
   "weather": false,
@@ -2114,7 +2244,8 @@
    "TD-06 Phân tích & Giải quyết vấn đề (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -2138,7 +2269,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Chỉ dùng pin nhỏ và bộ mạch học tập; không nối vào điện lưới; giữ pin cúc áo, nam châm nhỏ xa trẻ dưới 3 tuổi."
-  ]
+  ],
+  "dung_man_hinh": "mot_phan"
  },
  {
   "code": "HD04-03",
@@ -2151,10 +2283,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -2176,7 +2310,8 @@
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "TD-04 Tư duy sáng tạo (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2196,7 +2331,8 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD04-04",
@@ -2209,10 +2345,12 @@
   "s_max": 60,
   "w_min": null,
   "w_max": null,
-  "per_month": "2–4",
+  "per_month_min": 2,
+  "per_month_max": 4,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -2234,7 +2372,8 @@
    "THAN-05 Sinh tồn & Bảo vệ cơ thể (Nhánh)",
    "TD-05 Tư duy hệ thống & Logic (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": {
@@ -2266,7 +2405,8 @@
    "Rút điện trước khi chạm vào đồ gia dụng; trẻ không tự mở thiết bị cắm điện 220V hay có pin lithium.",
    "Dụng cụ cắt, khoan chỉ dùng khi người lớn ở bên; đeo kính bảo hộ."
   ],
-  "ten_cu": "Mộc mini & bảo trì, sửa chữa đồ gia dụng"
+  "ten_cu": "Mộc mini & bảo trì, sửa chữa đồ gia dụng",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD04-05",
@@ -2279,10 +2419,12 @@
   "s_max": 30,
   "w_min": 2,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -2304,7 +2446,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "TQ-02 Thiết lập mục tiêu & Lập kế hoạch (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ (hoạt động trí tuệ)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "hoạt động trí tuệ",
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -2324,7 +2467,8 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD04-06",
@@ -2337,10 +2481,12 @@
   "s_max": 60,
   "w_min": 2,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, co_so_chuyen",
   "space": null,
   "weather": false,
@@ -2363,7 +2509,8 @@
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Màn hình có mục đích",
+  "khoi_lich": "man_hinh_co_muc_dich",
+  "khoi_lich_ghi_chu": null,
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2383,7 +2530,8 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "chinh"
  },
  {
   "code": "HD04-07",
@@ -2396,10 +2544,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2422,7 +2572,8 @@
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "DS-02 Quản lý dự án & Nguồn lực (Nhánh)"
   ],
-  "khoi_lich": "Màn hình có mục đích",
+  "khoi_lich": "man_hinh_co_muc_dich",
+  "khoi_lich_ghi_chu": null,
   "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2453,7 +2604,8 @@
   ],
   "quy_tac_an_toan": [
    "Không đăng ảnh, video có thể nhận ra con hoặc người khác khi chưa xin phép; tính vào quỹ màn hình."
-  ]
+  ],
+  "dung_man_hinh": "chinh"
  },
  {
   "code": "HD04-08",
@@ -2466,10 +2618,12 @@
   "s_max": 30,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2491,7 +2645,8 @@
    "DUC-01 Trung thực & Chính trực (Nhánh)",
    "TD-07 Kỹ năng tự học (Nhánh)"
   ],
-  "khoi_lich": "Màn hình có mục đích",
+  "khoi_lich": "man_hinh_co_muc_dich",
+  "khoi_lich_ghi_chu": null,
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -2516,7 +2671,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Kiểm tra tuổi tối thiểu của từng công cụ AI; trẻ nhỏ dùng khi có người lớn ngồi cùng; không nhập tên, địa chỉ, ảnh, trường học."
-  ]
+  ],
+  "dung_man_hinh": "chinh"
  },
  {
   "code": "HD04-09",
@@ -2529,10 +2685,12 @@
   "s_max": 30,
   "w_min": null,
   "w_max": null,
-  "per_month": "1",
+  "per_month_min": 1,
+  "per_month_max": 1,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2554,7 +2712,8 @@
    "TD-03 Tư duy phản biện (Nhánh)",
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Màn hình có mục đích",
+  "khoi_lich": "man_hinh_co_muc_dich",
+  "khoi_lich_ghi_chu": null,
   "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -2581,7 +2740,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "DS-07"
-  ]
+  ],
+  "dung_man_hinh": "chinh"
  },
  {
   "code": "HD05-01",
@@ -2594,10 +2754,12 @@
   "s_max": 20,
   "w_min": 7,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2612,14 +2774,15 @@
   "transition": "Gắn vào khung giờ cố định (ví dụ 10 phút dọn góc học tập trước khi tắt đèn ngủ).",
   "adult": "Làm cùng con 1–2 tuần đầu, sau đó lùi lại để hệ quả tự nhiên vận hành.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-04 Tự lập sinh hoạt (Gốc)",
    "DUC-02 Trách nhiệm & Nghĩa vụ (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TD-05 Tư duy hệ thống & Logic (Phụ)"
   ],
-  "khoi_lich": "Việc nhà (chỉ khi bố mẹ yêu cầu, G10)",
+  "khoi_lich": "viec_nha",
+  "khoi_lich_ghi_chu": "chỉ khi bố mẹ yêu cầu (G10)",
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2646,7 +2809,8 @@
    "GT-03",
    "GT-05",
    "TQ-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-02",
@@ -2659,10 +2823,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2677,7 +2843,7 @@
   "transition": "Rửa tay và dọn bếp ngay sau khi nấu xong.",
   "adult": "Dưới 10 tuổi: giám sát an toàn chặt chẽ. Trẻ lớn: đóng vai phụ bếp.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-04 Tự lập sinh hoạt (Gốc)",
    "THAN-01 Dinh dưỡng & Chuyển hóa (Nhánh)",
@@ -2685,7 +2851,8 @@
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)",
    "THAN-05 Sinh tồn & Bảo vệ cơ thể (Phụ)"
   ],
-  "khoi_lich": "Việc nhà (chỉ khi bố mẹ yêu cầu, G10)",
+  "khoi_lich": "viec_nha",
+  "khoi_lich_ghi_chu": "chỉ khi bố mẹ yêu cầu (G10)",
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -2715,7 +2882,8 @@
   "quy_tac_an_toan": [
    "Theo tuổi: mầm non rửa rau, trộn, nhặt; tiểu học dùng dao an toàn khi có người lớn bên cạnh; thiếu niên dùng bếp khi người lớn ở nhà.",
    "Không để trẻ đứng gần dầu nóng, nước sôi; quay cán nồi vào trong."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-03",
@@ -2728,10 +2896,12 @@
   "s_max": 10,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2746,14 +2916,15 @@
   "transition": "Làm trong buổi họp gia đình tối Chủ nhật.",
   "adult": "Tôn trọng quyền tự quyết của trẻ với tiền trong hũ Chi tiêu, kể cả khi trẻ mua nhầm đồ nhanh hỏng.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-05 Quản lý tài chính cá nhân (Gốc)",
    "DS-01 Ra quyết định (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2782,7 +2953,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "DS-05"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-04",
@@ -2795,10 +2967,12 @@
   "s_max": 45,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": null,
   "weather": false,
@@ -2813,14 +2987,15 @@
   "transition": "5 phút thống nhất ngân sách và danh sách trước khi vào cửa hàng.",
   "adult": "Đi cùng và quan sát; để trẻ tự tính tiền tại quầy.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-05 Quản lý tài chính cá nhân (Gốc)",
    "THAN-01 Dinh dưỡng & Chuyển hóa (Nhánh)",
    "TD-03 Tư duy phản biện (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -2844,7 +3019,8 @@
   ],
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "ten_cu": "Đi siêu thị theo ngân sách & đọc nhãn thực phẩm"
+  "ten_cu": "Đi siêu thị theo ngân sách & đọc nhãn thực phẩm",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-05",
@@ -2853,14 +3029,16 @@
   "age_min": 4,
   "age_max": null,
   "intensity": "nhe",
-  "s_min": null,
-  "s_max": null,
-  "w_min": null,
-  "w_max": null,
-  "per_month": null,
-  "session_text": "Theo dự án",
+  "s_min": 30,
+  "s_max": 60,
+  "w_min": 1,
+  "w_max": 2,
+  "per_month_min": null,
+  "per_month_max": null,
+  "session_text": "Theo dự án; 30–60 phút mỗi buổi, 1–2 buổi mỗi tuần [MĐ]",
   "freq_note": "Mỗi dự án 2–4 tuần",
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": null,
   "weather": false,
@@ -2875,7 +3053,7 @@
   "transition": "Họp tổng kết 15 phút: điều gì thành công, điều gì chưa.",
   "adult": "Cho vay vốn nhỏ có hoàn trả thay vì cho không; không chào mời hộ con.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-02 Quản lý dự án & Nguồn lực (Gốc)",
    "DS-05 Quản lý tài chính cá nhân (Nhánh)",
@@ -2883,7 +3061,8 @@
    "GT-04 Đàm phán & Giải quyết xung đột (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -2904,7 +3083,8 @@
    "CD-TOAN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-06",
@@ -2917,10 +3097,12 @@
   "s_max": 30,
   "w_min": null,
   "w_max": null,
-  "per_month": "1–2",
+  "per_month_min": 1,
+  "per_month_max": 2,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": null,
   "weather": false,
@@ -2935,14 +3117,15 @@
   "transition": "Nhắc lại quy tắc an toàn cá nhân trước khi trẻ tự giao dịch.",
   "adult": "Đứng quan sát ở khoảng cách an toàn (5–10 m), chỉ hỗ trợ khi trẻ thật sự bế tắc.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-04 Tự lập sinh hoạt (Gốc)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)",
    "THAN-05 Sinh tồn & Bảo vệ cơ thể (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -2965,7 +3148,8 @@
    "Chỉ quãng ngắn, quen thuộc; con có số điện thoại bố mẹ và điểm hẹn; biết làm gì khi lạc.",
    "Tập đi cùng nhiều lần trước khi để con đi một mình; quy tắc qua đường nơi nhiều xe máy."
   ],
-  "ten_cu": "Tự giao dịch & tìm đường nơi công cộng"
+  "ten_cu": "Tự giao dịch & tìm đường nơi công cộng",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-07",
@@ -2974,14 +3158,16 @@
   "age_min": 2,
   "age_max": null,
   "intensity": "nhe",
-  "s_min": null,
-  "s_max": null,
+  "s_min": 60,
+  "s_max": 60,
   "w_min": 7,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": "60 phút trước ngủ và giờ ăn",
   "freq_note": null,
   "tod": "toi, truoc_ngu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -2996,13 +3182,14 @@
   "transition": "Cài chuông \"giờ tắt màn hình\" cố định mỗi tối.",
   "adult": "Bố mẹ cất điện thoại vào trạm sạc cùng giờ với con.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "DS-08 Cân bằng số (Digital Wellbeing) (Gốc)",
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -3027,7 +3214,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-01"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-08",
@@ -3040,10 +3228,12 @@
   "s_max": 15,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -3058,14 +3248,15 @@
   "transition": "Làm vào khung giờ cố định tối Chủ nhật.",
   "adult": "Làm cố vấn đặt câu hỏi (\"Con dự kiến việc này mất bao lâu?\") thay vì áp đặt lịch.",
   "output": null,
-  "group_name": "Sinh hoạt đời sống & Tài chính",
+  "group_name": "Đời sống & Tài chính",
   "targets": [
    "TQ-03 Quản lý thời gian (Gốc)",
    "TQ-02 Thiết lập mục tiêu & Lập kế hoạch (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -3105,7 +3296,8 @@
    "TAM-04",
    "TQ-02",
    "TQ-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-01",
@@ -3118,10 +3310,12 @@
   "s_max": 90,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi",
   "space": null,
   "weather": true,
@@ -3143,7 +3337,8 @@
    "DS-08 Cân bằng số (Digital Wellbeing) (Nhánh)",
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (ngoài trời)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "ngoài trời",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -3165,7 +3360,8 @@
   "quy_tac_an_toan": [
    "Chỉ đi ở công viên, vườn, khu rừng có quản lý; chống muỗi, mang nước, báo người nhà; không đi rừng không có người dẫn."
   ],
-  "ten_cu": "Tắm rừng & đi bộ giác quan"
+  "ten_cu": "Tắm rừng & đi bộ giác quan",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-02",
@@ -3178,10 +3374,12 @@
   "s_max": 40,
   "w_min": null,
   "w_max": null,
-  "per_month": "2–3",
+  "per_month_min": 2,
+  "per_month_max": 3,
   "session_text": null,
   "freq_note": null,
   "tod": "toi, sang",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": null,
   "weather": true,
@@ -3203,7 +3401,8 @@
    "TD-05 Tư duy hệ thống & Logic (Nhánh)",
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -3223,7 +3422,8 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-03",
@@ -3232,14 +3432,16 @@
   "age_min": 4,
   "age_max": null,
   "intensity": "vua",
-  "s_min": null,
+  "s_min": 240,
   "s_max": null,
   "w_min": null,
   "w_max": null,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": 1,
   "session_text": "Nửa ngày – 2 ngày",
   "freq_note": "1 lần/tháng hoặc 1 lần/quý",
   "tod": "sang, chieu, toi",
+  "loai_ngay": "cuoi_tuan",
   "location": "ngoai_troi",
   "space": null,
   "weather": true,
@@ -3261,7 +3463,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ (ngoài trời)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "ngoài trời",
   "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -3287,7 +3490,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Người lớn có kinh nghiệm đi cùng; xem dự báo thời tiết; không lội suối khi mưa; lửa do người lớn nhóm và trông."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-04",
@@ -3300,10 +3504,12 @@
   "s_max": 60,
   "w_min": null,
   "w_max": null,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": "Học theo khóa; ôn lại mỗi 3–6 tháng",
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "trong_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -3325,7 +3531,8 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)"
   ],
-  "khoi_lich": "Học thêm",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -3345,7 +3552,8 @@
   ],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-05",
@@ -3358,10 +3566,12 @@
   "s_max": 15,
   "w_min": 7,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": "Duy trì liên tục theo vụ",
   "tod": "sang",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": null,
   "weather": false,
@@ -3383,7 +3593,8 @@
    "THAN-01 Dinh dưỡng & Chuyển hóa (Nhánh)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -3404,7 +3615,8 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-06",
@@ -3417,10 +3629,12 @@
   "s_max": 20,
   "w_min": 7,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": "Duy trì suốt đời vật nuôi",
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": null,
   "weather": false,
@@ -3442,7 +3656,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TAM-01 Sự gắn bó & An toàn tâm lý (Phụ)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -3464,7 +3679,8 @@
   "quy_tac_an_toan": [
    "Trẻ nhỏ chỉ tiếp xúc khi có người lớn bên cạnh; không trêu thú đang ăn, không chạm thú lạ; rửa tay sau khi chơi.",
    "Thú nuôi cần tiêm phòng; bị cắn hoặc cào thì rửa sạch vết thương và đưa con đi khám ngay (cần nguồn chính thức về phòng dại, CK)."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-07",
@@ -3477,10 +3693,12 @@
   "s_max": 240,
   "w_min": null,
   "w_max": null,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": "1–2 lần/học kỳ",
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": null,
   "weather": false,
@@ -3503,7 +3721,8 @@
    "GT-01 Lắng nghe thấu cảm (Nhánh)",
    "DUC-04 Tôn trọng & Công bằng (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -3536,7 +3755,8 @@
   ],
   "quy_tac_an_toan": [
    "Tham gia qua tổ chức hoặc nhà trường có kiểm chứng; không chụp, đăng ảnh người được giúp; không tự quyên tiền qua mạng; người lớn đi cùng."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-08",
@@ -3549,10 +3769,12 @@
   "s_max": 10,
   "w_min": 7,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": "Duy trì thành thói quen",
   "tod": "sang, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": null,
   "weather": false,
@@ -3574,7 +3796,8 @@
    "DS-04 Tự lập sinh hoạt (Nhánh)",
    "DUC-05 Mục đích sống & Cống hiến (Ikigai) (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -3595,7 +3818,8 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-09",
@@ -3608,10 +3832,12 @@
   "s_max": 240,
   "w_min": null,
   "w_max": null,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": "1–2 lần/học kỳ; kiến tập 16+: 1–3 ngày",
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": null,
   "weather": false,
@@ -3634,7 +3860,8 @@
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "TQ-02 Thiết lập mục tiêu & Lập kế hoạch (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -3663,7 +3890,8 @@
   ],
   "quy_tac_an_toan": [
    "Người thân biết và đồng ý; nơi tiếp nhận đáng tin; lần đầu có người lớn đi cùng; tránh môi trường nguy hiểm (công trường, xưởng máy)."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-13",
@@ -3677,10 +3905,12 @@
   "s_max": 45,
   "w_min": 1,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, co_so_chuyen",
   "space": 2,
   "weather": false,
@@ -3700,7 +3930,8 @@
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -3730,7 +3961,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Mũ bảo hiểm và bảo hộ cổ tay, gối, khuỷu là bắt buộc; không trượt ở đường có xe."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-14",
@@ -3744,10 +3976,12 @@
   "s_max": 45,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "co_so_chuyen, o_nha",
   "space": 2,
   "weather": false,
@@ -3767,7 +4001,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -3797,7 +4032,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Bắt đầu với trọng lượng cơ thể và dụng cụ nhẹ; có huấn luyện viên hoặc người lớn biết tập; ưu tiên kỹ thuật hơn mức tạ; không dùng thực phẩm chức năng."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-15",
@@ -3811,10 +4047,12 @@
   "s_max": 30,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi",
   "space": 2,
   "weather": false,
@@ -3834,7 +4072,8 @@
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Vận động vui (F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -3861,7 +4100,8 @@
   ],
   "quy_tac_an_toan": [
    "Chọn đường có vỉa hè, đủ sáng; tránh giờ không khí ô nhiễm nặng."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-16",
@@ -3875,10 +4115,12 @@
   "s_max": 20,
   "w_min": 1,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": 2,
   "weather": false,
@@ -3898,7 +4140,8 @@
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)"
   ],
-  "khoi_lich": "Vận động vui (F6)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "vận động vui (F6)",
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -3921,7 +4164,8 @@
   ],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-17",
@@ -3935,10 +4179,12 @@
   "s_max": 10,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -3958,7 +4204,8 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -3988,7 +4235,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TAM-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-11",
@@ -4002,10 +4250,12 @@
   "s_max": 20,
   "w_min": 2,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4025,7 +4275,8 @@
    "TD-02 Ngôn ngữ & Đọc hiểu (Nhánh)",
    "GT-01 Lắng nghe thấu cảm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -4059,7 +4310,8 @@
    "DUC-04",
    "GT-01",
    "TAM-02"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-12",
@@ -4073,10 +4325,12 @@
   "s_max": 40,
   "w_min": 1,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": 2,
   "weather": false,
@@ -4096,7 +4350,8 @@
    "DUC-04 Tôn trọng & Công bằng (Nhánh)",
    "GT-04 Đàm phán & Giải quyết xung đột (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -4118,7 +4373,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-13",
@@ -4132,10 +4388,12 @@
   "s_max": 30,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "cuoi_tuan",
+  "tod": "sang, chieu",
+  "loai_ngay": "cuoi_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 2,
   "weather": false,
@@ -4155,7 +4413,8 @@
    "TD-01 Tò mò (Nhánh)",
    "DS-03 Thích nghi & Linh hoạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4173,13 +4432,14 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-09",
   "name": "Góc bình yên & nhiệt kế cảm xúc",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 4,
   "age_max": null,
   "intensity": "nhe",
@@ -4187,10 +4447,12 @@
   "s_max": 15,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4209,7 +4471,8 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Gốc)",
    "TAM-02 Tự nhận thức nội tâm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4220,13 +4483,14 @@
   "vung_chiu_tai": [],
   "chuyen_sang": "CC-07",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-10",
   "name": "Trò chuyện cuối ngày: \"3 điều tốt hôm nay\"",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 4,
   "age_max": null,
   "intensity": "nhe",
@@ -4234,10 +4498,12 @@
   "s_max": 10,
   "w_min": 5,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4257,7 +4523,8 @@
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Trước giờ ngủ (tải thấp)",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": "trước giờ ngủ, tải thấp",
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -4289,13 +4556,14 @@
    "GT-01",
    "GT-02",
    "TAM-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-11",
   "name": "Giờ chơi đặc biệt 10–15 phút do con dẫn",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 2,
   "age_max": null,
   "intensity": "nhe",
@@ -4303,10 +4571,12 @@
   "s_max": 15,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4326,7 +4596,8 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -4350,13 +4621,14 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TQ-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-12",
   "name": "Họp gia đình hằng tuần",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 5,
   "age_max": null,
   "intensity": "nhe",
@@ -4364,10 +4636,12 @@
   "s_max": 20,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "cuoi_tuan",
+  "tod": "toi",
+  "loai_ngay": "cuoi_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4387,7 +4661,8 @@
    "GT-04 Đàm phán & Giải quyết xung đột (Nhánh)",
    "TQ-02 Thiết lập mục tiêu & Lập kế hoạch (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -4432,13 +4707,14 @@
    "GT-04",
    "TAM-03",
    "TD-06"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-13",
   "name": "Thực hành giữ cam kết hằng tuần",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 6,
   "age_max": null,
   "intensity": "nhe",
@@ -4446,10 +4722,12 @@
   "s_max": 10,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4469,7 +4747,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "DUC-02 Trách nhiệm & Nghĩa vụ (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4492,13 +4771,14 @@
    "CD-GDCD"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-14",
   "name": "Tập nề nếp lớp học tại nhà (chuẩn bị vào lớp 1)",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 5,
   "age_max": 7,
   "intensity": "nhe",
@@ -4506,10 +4786,12 @@
   "s_max": 15,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4529,7 +4811,8 @@
    "DS-04 Tự lập sinh hoạt (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4552,13 +4835,14 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Mục tiêu là nề nếp và tự phục vụ; không dạy chữ, dạy số trước chương trình lớp 1 (NG-238)."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-15",
   "name": "Tự phục vụ bản thân theo tuổi",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 3,
   "age_max": null,
   "intensity": "nhe",
@@ -4566,10 +4850,12 @@
   "s_max": 15,
   "w_min": 5,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4589,7 +4875,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "DUC-02 Trách nhiệm & Nghĩa vụ (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4617,13 +4904,14 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TQ-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-16",
   "name": "Tự chuẩn bị bữa phụ lành mạnh",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 6,
   "age_max": null,
   "intensity": "nhe",
@@ -4631,10 +4919,12 @@
   "s_max": 15,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4654,7 +4944,8 @@
    "DS-04 Tự lập sinh hoạt (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4678,13 +4969,14 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Chỉ thực phẩm không cần nấu và dụng cụ không sắc; việc cần bếp, lò vi sóng chuyển sang HD05-02."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-17",
   "name": "Bình nước của con",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 4,
   "age_max": null,
   "intensity": "nhe",
@@ -4692,10 +4984,12 @@
   "s_max": 5,
   "w_min": 5,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "sang, chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha",
   "space": 2,
   "weather": false,
@@ -4715,7 +5009,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "DS-04 Tự lập sinh hoạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4729,13 +5024,14 @@
   "vung_chiu_tai": [],
   "chuyen_sang": "CC-39",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-18",
   "name": "Bữa cơm gia đình",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 3,
   "age_max": null,
   "intensity": "nhe",
@@ -4743,10 +5039,12 @@
   "s_max": 30,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 2,
   "weather": false,
@@ -4766,7 +5064,8 @@
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -4793,13 +5092,14 @@
   "quy_tac_an_toan": [
    "Không ép ăn, không dùng đồ ăn làm phần thưởng hay hình phạt (C7)."
   ],
-  "ten_cu": "Bữa ăn gia đình \"đĩa nhiều màu\""
+  "ten_cu": "Bữa ăn gia đình \"đĩa nhiều màu\"",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-19",
   "name": "Đọc nhãn đồ uống cùng con",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 8,
   "age_max": null,
   "intensity": "nhe",
@@ -4807,10 +5107,12 @@
   "s_max": 20,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
-  "tod": "cuoi_tuan",
+  "tod": "sang, chieu",
+  "loai_ngay": "cuoi_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 2,
   "weather": false,
@@ -4830,7 +5132,8 @@
    "TD-03 Tư duy phản biện (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -4856,7 +5159,8 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-10",
@@ -4870,10 +5174,12 @@
   "s_max": 10,
   "w_min": 3,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu, toi",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 2,
   "weather": false,
@@ -4893,7 +5199,8 @@
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -4923,7 +5230,8 @@
   "yeu_to_qua_bai_luyen": [
    "DUC-03",
    "DUC-05"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-18",
@@ -4937,10 +5245,12 @@
   "s_max": 40,
   "w_min": 2,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, noi_cong_cong, o_nha",
   "space": 2,
   "weather": false,
@@ -4960,7 +5270,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -4990,7 +5301,8 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Khởi động kỹ; kiểm tra xà và mặt đất; không tập động tác ở độ cao khi không có người ở bên."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-19",
@@ -5004,10 +5316,12 @@
   "s_max": 30,
   "w_min": 2,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "ngoai_troi, trong_nha, noi_cong_cong",
   "space": 2,
   "weather": false,
@@ -5027,7 +5341,8 @@
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -5050,7 +5365,8 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD01-20",
@@ -5064,10 +5380,12 @@
   "s_max": 90,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "co_so_chuyen",
   "space": 2,
   "weather": false,
@@ -5087,7 +5405,8 @@
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "hoc_them",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
@@ -5117,13 +5436,14 @@
   "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Huấn luyện viên làm mẫu và đỡ; chỉ tập trên sàn đệm ở lớp."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD03-10",
   "name": "Nhảy đường phố (hip hop, breaking, nhảy cover theo nhóm)",
   "group": "HD03",
-  "group_name": "Nghệ thuật",
+  "group_name": "Nghệ thuật & Sáng tạo",
   "age_min": 7,
   "age_max": null,
   "intensity": "vua",
@@ -5131,10 +5451,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, trong_nha, co_so_chuyen",
   "space": 2,
   "weather": false,
@@ -5155,7 +5477,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
@@ -5184,7 +5507,8 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-14",
@@ -5198,10 +5522,12 @@
   "s_max": 30,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5221,7 +5547,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TQ-03 Quản lý thời gian (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -5277,7 +5604,8 @@
   ],
   "quy_tac_an_toan": [
    "Không dạy vượt tuổi; trẻ mầm non không học bài theo kiểu ôn thi; tính vào quỹ học ở nhà (D5), chia phiên (F4)."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-15",
@@ -5291,10 +5619,12 @@
   "s_max": 15,
   "w_min": 2,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, ngoai_troi",
   "space": 1,
   "weather": false,
@@ -5314,7 +5644,8 @@
    "DS-03 Thích nghi & Linh hoạt (Nhánh)",
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -5346,7 +5677,8 @@
    "DS-03",
    "TAM-03",
    "TQ-01"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-16",
@@ -5360,10 +5692,12 @@
   "s_max": 20,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5383,7 +5717,8 @@
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)",
    "TD-02 Ngôn ngữ & Đọc hiểu (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -5409,7 +5744,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-02"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-17",
@@ -5423,10 +5759,12 @@
   "s_max": 20,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5446,7 +5784,8 @@
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)",
    "TD-02 Ngôn ngữ & Đọc hiểu (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -5471,7 +5810,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-02"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-18",
@@ -5485,10 +5825,12 @@
   "s_max": 20,
   "w_min": 1,
   "w_max": 3,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5507,7 +5849,8 @@
    "TD-04 Tư duy sáng tạo (Gốc)",
    "TD-01 Tò mò (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -5535,7 +5878,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "TD-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-19",
@@ -5549,10 +5893,12 @@
   "s_max": 20,
   "w_min": 2,
   "w_max": 4,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 1,
   "weather": false,
@@ -5572,7 +5918,8 @@
    "DS-05 Quản lý tài chính cá nhân (Nhánh)",
    "TD-06 Phân tích & Giải quyết vấn đề (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -5597,7 +5944,8 @@
   "tu_bai_luyen": "",
   "bai_luyen": [],
   "yeu_to_qua_bai_luyen": [],
-  "ten_cu": "Toán trong đời sống: đếm, đo, tính tiền, nấu theo công thức"
+  "ten_cu": "Toán trong đời sống: đếm, đo, tính tiền, nấu theo công thức",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-20",
@@ -5611,10 +5959,12 @@
   "s_max": 180,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": 1,
   "weather": false,
@@ -5634,7 +5984,8 @@
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "DUC-04 Tôn trọng & Công bằng (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -5655,7 +6006,8 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-21",
@@ -5669,10 +6021,12 @@
   "s_max": 45,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 1,
   "weather": false,
@@ -5692,7 +6046,8 @@
    "TD-05 Tư duy hệ thống & Logic (Nhánh)",
    "DS-04 Tự lập sinh hoạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -5713,7 +6068,8 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-22",
@@ -5727,10 +6083,12 @@
   "s_max": 20,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5749,7 +6107,8 @@
    "TD-02 Ngôn ngữ & Đọc hiểu (Gốc)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -5772,7 +6131,8 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-23",
@@ -5786,10 +6146,12 @@
   "s_max": 15,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5809,7 +6171,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TD-02 Ngôn ngữ & Đọc hiểu (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -5830,13 +6193,14 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-20",
   "name": "Tập tự bảo vệ cơ thể qua đóng vai",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 3,
   "age_max": null,
   "intensity": "nhe",
@@ -5844,10 +6208,12 @@
   "s_max": 15,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5867,7 +6233,8 @@
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -5905,13 +6272,14 @@
   "quy_tac_an_toan": [
    "Không ai đóng vai kẻ xâm hại, không đụng chạm thật khi tập; không dọa, không \"thử\" con bằng người lạ giả.",
    "Nói rõ: con kể thì bố mẹ tin, không trách; bí mật làm con khó chịu thì không phải giữ."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-21",
   "name": "Chợ đồ chơi & đổi đồ",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 4,
   "age_max": null,
   "intensity": "nhe",
@@ -5919,10 +6287,12 @@
   "s_max": 40,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -5942,7 +6312,8 @@
    "DS-05 Quản lý tài chính cá nhân (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -5970,13 +6341,14 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-04"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-22",
   "name": "Con làm chủ một việc của gia đình (bảng nhắc việc, dự án nhỏ)",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 10,
   "age_max": null,
   "intensity": "nhe",
@@ -5984,10 +6356,12 @@
   "s_max": 90,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6007,7 +6381,8 @@
    "DS-02 Quản lý dự án & Nguồn lực (Nhánh)",
    "DUC-02 Trách nhiệm & Nghĩa vụ (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -6036,13 +6411,14 @@
    "GT-05",
    "TD-04"
   ],
-  "ten_cu": "Con làm chủ một việc của gia đình (bữa tối, bảng nhắc việc, dự án nhỏ)"
+  "ten_cu": "Con làm chủ một việc của gia đình (bữa tối, bảng nhắc việc, dự án nhỏ)",
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-23",
   "name": "Lên kế hoạch chuyến đi, cuối tuần của gia đình",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 8,
   "age_max": null,
   "intensity": "nhe",
@@ -6050,10 +6426,12 @@
   "s_max": 40,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6073,7 +6451,8 @@
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "DS-05 Quản lý tài chính cá nhân (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -6104,13 +6483,14 @@
    "DS-03",
    "DS-05",
    "GT-03"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD05-24",
   "name": "Nghi thức chuẩn bị đi ngủ",
   "group": "HD05",
-  "group_name": "Đời sống",
+  "group_name": "Đời sống & Tài chính",
   "age_min": 2,
   "age_max": null,
   "intensity": "nhe",
@@ -6118,10 +6498,12 @@
   "s_max": 30,
   "w_min": 7,
   "w_max": 7,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6141,7 +6523,8 @@
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
    "DS-08 Cân bằng số (Digital Wellbeing) (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -6167,7 +6550,8 @@
   "chu_de": [],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-11",
@@ -6181,10 +6565,12 @@
   "s_max": 45,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha, noi_cong_cong",
   "space": 1,
   "weather": false,
@@ -6204,7 +6590,8 @@
    "DUC-03 Lòng trắc ẩn & Thấu cảm xã hội (Nhánh)",
    "GT-01 Lắng nghe thấu cảm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -6228,7 +6615,8 @@
   ],
   "yeu_to_qua_bai_luyen": [
    "GT-05"
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-12",
@@ -6242,10 +6630,12 @@
   "s_max": 120,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": 1,
   "weather": false,
@@ -6265,7 +6655,8 @@
    "GT-05 Dẫn dắt (Nhánh)",
    "DS-02 Quản lý dự án & Nguồn lực (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -6301,7 +6692,8 @@
   ],
   "quy_tac_an_toan": [
    "Đi theo nhóm có người lớn; xin phép tổ dân phố, ban quản lý trước; trẻ không tự gõ cửa nhà người lạ; kiến nghị gửi qua kênh chính thức."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD06-13",
@@ -6315,10 +6707,12 @@
   "s_max": 60,
   "w_min": 1,
   "w_max": 1,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "noi_cong_cong",
   "space": 1,
   "weather": false,
@@ -6338,7 +6732,8 @@
    "GT-01 Lắng nghe thấu cảm (Nhánh)",
    "TD-01 Tò mò (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -6366,7 +6761,8 @@
   ],
   "quy_tac_an_toan": [
    "Người lớn sắp xếp cuộc phỏng vấn và ngồi cùng; hỏi với sự tôn trọng, không chụp ảnh khi chưa được phép."
-  ]
+  ],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-24",
@@ -6380,10 +6776,12 @@
   "s_max": 15,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6402,7 +6800,8 @@
    "TD-02 Ngôn ngữ & Đọc hiểu (Gốc)",
    "TQ-01 Kỷ luật bản thân (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -6430,7 +6829,8 @@
    "Chỉ dùng cho học sinh lớp 1 trở lên theo nhịp ở trường; không dạy trước chương trình cho trẻ mầm non (NG-238)."
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-25",
@@ -6444,10 +6844,12 @@
   "s_max": 10,
   "w_min": 3,
   "w_max": 5,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6467,7 +6869,8 @@
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
@@ -6493,7 +6896,8 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-26",
@@ -6507,10 +6911,12 @@
   "s_max": 15,
   "w_min": 2,
   "w_max": 4,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6529,7 +6935,8 @@
    "TD-02 Ngôn ngữ & Đọc hiểu (Gốc)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
@@ -6552,7 +6959,8 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  },
  {
   "code": "HD02-27",
@@ -6566,10 +6974,12 @@
   "s_max": 30,
   "w_min": 1,
   "w_max": 2,
-  "per_month": null,
+  "per_month_min": null,
+  "per_month_max": null,
   "session_text": null,
   "freq_note": null,
   "tod": "chieu",
+  "loai_ngay": "ca_tuan",
   "location": "o_nha",
   "space": 1,
   "weather": false,
@@ -6589,7 +6999,8 @@
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)",
    "GT-01 Lắng nghe thấu cảm (Nhánh)"
   ],
-  "khoi_lich": "Chơi và nghỉ",
+  "khoi_lich": "choi_va_nghi",
+  "khoi_lich_ghi_chu": null,
   "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
@@ -6610,6 +7021,7 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": []
+  "yeu_to_qua_bai_luyen": [],
+  "dung_man_hinh": "khong"
  }
 ]

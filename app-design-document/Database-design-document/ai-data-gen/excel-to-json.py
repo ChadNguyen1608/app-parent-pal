@@ -430,6 +430,34 @@ def BOOL(field):
     return f
 
 
+def ENUM(field, labels):
+    """Ô ghi nhãn tiếng Việt; JSON lưu mã. labels: {mã: nhãn}."""
+    back = {nfc(lb).lower(): code for code, lb in labels.items()}
+
+    def f(v, r, row, col):
+        s = txt(v).lower()
+        if s not in back:
+            ERR.append(f'{where(L, row, col)}: chỉ nhận {" / ".join(labels.values())}, đang là "{txt(v)}"')
+            return None
+        return [(field, back[s])]
+    return f
+
+
+KHOI_LICH = {'hoc_them': 'Học thêm', 'choi_va_nghi': 'Chơi và nghỉ', 'man_hinh_co_muc_dich': 'Màn hình có mục đích', 'viec_nha': 'Việc nhà'}
+LOAI_NGAY = {'ca_tuan': 'cả tuần', 'cuoi_tuan': 'cuối tuần'}
+MAN_HINH = {'khong': 'không', 'mot_phan': 'một phần', 'chinh': 'chính'}
+TOD = {'sang', 'giua_gio', 'chieu', 'toi', 'truoc_ngu'}
+
+
+def khung_gio(v, r, row, col):
+    s = txt(v)
+    bad = [x for x in split(s, ', ') if x not in TOD]
+    if bad:
+        ERR.append(f'{where(L, row, col)}: khung giờ không hợp lệ {bad}; chỉ nhận {", ".join(sorted(TOD))}')
+        return None
+    return [('tod', s)]
+
+
 def chan_thuong(v, r, row, col):
     s = txt(v)
     if not s:
@@ -445,15 +473,19 @@ sync('activities_v5.json', A, 'code', rows, L, {
     'Nhóm': T('group_name'),
     'Phút mỗi buổi: ít nhất': INT('s_min'), 'Phút mỗi buổi: nhiều nhất': INT('s_max'),
     'Buổi mỗi tuần: ít nhất': INT('w_min'), 'Buổi mỗi tuần: nhiều nhất': INT('w_max'),
-    'Buổi mỗi tháng': T('per_month'), 'Ghi chú thời lượng': T('session_text'), 'Ghi chú tần suất': T('freq_note'),
-    'Khung giờ': T('tod'), 'Khối lịch': T('khoi_lich'), 'Tải': T('tai'), 'Cường độ': T('intensity'),
+    'Buổi mỗi tháng: ít nhất': INT('per_month_min'), 'Buổi mỗi tháng: nhiều nhất': INT('per_month_max'), 'Ghi chú thời lượng': T('session_text'), 'Ghi chú tần suất': T('freq_note'),
+    'Khung giờ': khung_gio, 'Loại ngày': ENUM('loai_ngay', LOAI_NGAY), 'Khối lịch': ENUM('khoi_lich', KHOI_LICH),
+    'Khối lịch: ghi chú': T('khoi_lich_ghi_chu'), 'Tải': T('tai'), 'Cường độ': T('intensity'),
     'Có huấn luyện viên': BOOL('coach'), 'Người tham gia': T('participants'), 'Cần người chơi cùng': T('can_nguoi_choi_cung'),
-    'Giám sát': T('supervision'), 'Vai trò người lớn': T('adult'), 'Địa điểm': T('location'), 'Chỗ cần': INT('space'),
+    'Giám sát': T('supervision'), 'Vai trò người lớn': T('adult'), 'Địa điểm': T('location'), 'Chỗ cần (m²)': INT('space'), 'Dùng màn hình': ENUM('dung_man_hinh', MAN_HINH),
     'Dụng cụ': T('equipment'), 'Phụ thuộc thời tiết': BOOL('weather'), 'Mức chi phí': INT('cost_level'),
     'Ghi chú chi phí': T('cost_note'), 'Bản ngắn 5–10 phút': T('bien_the_ngan'),
     'Chuyển tiếp (khởi động, hạ nhiệt)': T('transition'), 'Hợp với trẻ': T('fit'), 'Sản phẩm tạo ra': T('output'),
     'Chống chỉ định': T('contra'), 'Cảnh báo chấn thương': chan_thuong, 'Vùng chịu tải': LST('vung_chiu_tai', ', '),
     'Ít va đập': BOOL('it_va_dap'), 'Nguồn': LST('nguon', ', ')})
+for a in A:  # E6: tập có huấn luyện viên tính vào Học thêm
+    if a.get('coach') and a.get('khoi_lich') != 'hoc_them' and a.get('trang_thai') != 'chuyen_sang_cong_cu':
+        WARN.append(f'activities_v5.json {a["code"]}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
 
 SIT = DATA['sit_tam_v5.json']
 rows, Ls = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Tình huống', 'Mã')
