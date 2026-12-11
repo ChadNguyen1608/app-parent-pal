@@ -521,12 +521,21 @@ sync('activities_v5.json', A, 'code', rows, L, {
     'Chống chỉ định': T('contra'), 'Cảnh báo chấn thương': chan_thuong, 'Vùng chịu tải': LST('vung_chiu_tai', ', '),
     'Ít va đập': BOOL('it_va_dap'), 'Điều kiện tránh': LST('dieu_kien_tranh', ', '), 'Nguồn': LST('nguon', ', ')})
 red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch', 'Mã', {
-    'Phút mỗi buổi: ít nhất': 's_min', 'Phút mỗi buổi: nhiều nhất': 's_max', 'Buổi mỗi tuần: ít nhất': 'w_min',
+    'Nhóm': 'group_name', 'Phút mỗi buổi: ít nhất': 's_min', 'Phút mỗi buổi: nhiều nhất': 's_max', 'Buổi mỗi tuần: ít nhất': 'w_min',
     'Buổi mỗi tuần: nhiều nhất': 'w_max', 'Buổi mỗi tháng: ít nhất': 'per_month_min', 'Buổi mỗi tháng: nhiều nhất': 'per_month_max',
-    'Khung giờ': 'tod', 'Loại ngày': 'loai_ngay', 'Khối lịch': 'khoi_lich', 'Cường độ': 'intensity', 'Địa điểm': 'location',
-    'Chỗ cần (m²)': 'space', 'Dùng màn hình': 'dung_man_hinh', 'Mức chi phí': 'cost_level', 'Bản ngắn 5–10 phút': 'bien_the_ngan',
-    'Chống chỉ định': 'contra', 'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai',
-    'Ít va đập': 'it_va_dap', 'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
+    'Ghi chú thời lượng': 'session_text', 'Ghi chú tần suất': 'freq_note', 'Khung giờ': 'tod', 'Loại ngày': 'loai_ngay',
+    'Khối lịch': 'khoi_lich', 'Khối lịch: ghi chú': 'khoi_lich_ghi_chu', 'Tải': 'tai', 'Cường độ': 'intensity', 'Có huấn luyện viên': 'coach',
+    'Người tham gia': 'participants', 'Cần người chơi cùng': 'can_nguoi_choi_cung', 'Giám sát': 'supervision', 'Vai trò người lớn': 'adult',
+    'Địa điểm': 'location', 'Chỗ cần (m²)': 'space', 'Dùng màn hình': 'dung_man_hinh', 'Dụng cụ': 'equipment',
+    'Phụ thuộc thời tiết': 'weather', 'Mức chi phí': 'cost_level', 'Ghi chú chi phí': 'cost_note', 'Bản ngắn 5–10 phút': 'bien_the_ngan',
+    'Chuyển tiếp (khởi động, hạ nhiệt)': 'transition', 'Hợp với trẻ': 'fit', 'Sản phẩm tạo ra': 'output', 'Chống chỉ định': 'contra',
+    'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai', 'Ít va đập': 'it_va_dap',
+    'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
+red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã', {
+    'Hoạt động': 'name', 'Tuổi': 'age_min', 'Mục tiêu chính': 'targets', 'Mục tiêu phụ': 'targets', 'Tổ chức': 'to_chuc',
+    'Tính chất': 'tinh_chat', 'Động/Tĩnh': 'dong_tinh', 'Phương pháp chính': 'mh_chinh', 'Phương pháp phụ': 'mh_phu',
+    'Hướng dẫn triển khai': 'huong_dan_trien_khai', 'Quy tắc an toàn': 'quy_tac_an_toan', 'Dụng cụ – kỹ thuật': 'cong_cu_kem',
+    'Chủ đề môn học': 'chu_de'})
 for a in A:  # E6: tập có huấn luyện viên tính vào Học thêm
     if a.get('coach') and a.get('khoi_lich') != 'hoc_them' and a.get('trang_thai') != 'chuyen_sang_cong_cu':
         WARN.append(f'activities_v5.json {a["code"]}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
