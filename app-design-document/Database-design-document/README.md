@@ -15,7 +15,7 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 | 5 | Bảng ưu tiên kỹ năng (UT-, UTN-) | `human-review-table/cau-truc-bang-uu-tien-ky-nang.xlsx` | `spec-bang-uu-tien-ky-nang.md` | `ai-data-gen/ut_v1.json` | v1.1, đã duyệt 29/11 |
 | 6 | Bảng chuyên đề (CDE-, LC-, CM-, YC-, PL-) · chuyên đề đầu tiên CDE-01 Du học | `human-review-table/chuyen-de-01-du-hoc.xlsx` | `spec-chuyen-de.md`, `content-chuyen-de-du-hoc.md` | `ai-data-gen/cde01_du_hoc.json` | Cấu trúc v0.2; nội dung du học nháp, 8 dữ kiện chờ kiểm chứng |
 | 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | `human-review-table/cau-truc-muc-tieu-luong-3.xlsx` (mốc mục tiêu) | `spec-luong-tu-van.md` | `ai-data-gen/targets_v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
-| 8 | Bảng CLB: 14 loại câu lạc bộ, lớp, trung tâm (năm học, hè, bán trú, nội trú) | `human-review-table/cau-truc-bang-clb.xlsx` | (sheet Đọc trước) | `ai-data-gen/clb_v1.json` | Nháp; ô đỏ chờ duyệt; 5 mã nguồn NG-658…662 chờ vào kho nguồn |
+| 8 | Bảng CLB: 14 loại câu lạc bộ, lớp, trung tâm (năm học, hè, bán trú, nội trú) | `human-review-table/cau-truc-bang-clb.xlsx` | (sheet Đọc trước) | `ai-data-gen/clb_v1.json` | Nháp; ô đỏ chờ duyệt; nguồn NG-658…662 đã vào kho nguồn (mục 20) |
 
 Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Người", "Cấu Trúc - Bảng 2 - Môi Trường & Chủ Thể", "Cấu Trúc - Bảng 3 - Hoạt Động", "Cấu Trúc - Bảng 4 - Phương Pháp", "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT)", "Chuyên đề - Du học (CDE-01)". Trên repo dùng tên không dấu, chữ thường, nối gạch ngang theo quy ước của repo.
 
@@ -71,7 +71,7 @@ Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên �
 - Nội dung do AI soạn ghi `người soạn: AI`, không tự chuyển sang "đã duyệt".
 
 ## 5. Việc còn mở
-- Bước kiểm tra data: nguồn còn thiếu ở Bảng 2, 3, 4; 8 dữ kiện du học trong hàng đợi CK-; chuyển nguồn NG-663..672 vào kho nguồn.
-- Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04 chưa có bài luyện; TQ-02, TQ-04, DS-01, DS-03, GT-01 chưa có hoạt động Gốc.
+- Bước kiểm tra data: nguồn còn thiếu ở Bảng 3, 4; 8 dữ kiện du học trong hàng đợi CK-. Nguồn NG-652..690 đã vào kho nguồn mục 20 (11/12/2026). Bảng 2 vẫn dùng mã tạm N1…N10; bảng đổi sang NG- ở mục 20, chưa sửa trong `b02.json`.
+- Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04 chưa có bài luyện. Cả 40 yếu tố đã có hoạt động Gốc (PR #118).
 - Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, mở rộng TAM-02, GT-02).
 - Các spec liên quan chưa đưa vào thư mục này (đang ở project Parent-Pal trên claude.ai): `spec-khung-du-lieu-theo-lop-agent.md`, `spec-dau-hieu-an-toan.md`, `spec-can-doi-va-bmi.md`. Quy tắc lập lịch chuẩn: `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md`; thuật toán gợi ý và xếp lịch: `app-design-document/agent-design-document/spec-thuat-toan-goi-y-va-xep-lich.md` (thay `spec-quy-tac-chon-hoat-dong.md`, bản chấm điểm cũ).
