@@ -24,6 +24,12 @@ jobs:
         run: node scripts/sync-shared.mjs --check
       - name: Test các package (nấc 1)
         run: npm test
+      - name: Kho dữ liệu - Excel và JSON khớp nhau (excel-to-json)
+        run: |
+          pip install --quiet openpyxl
+          python3 app-design-document/Database-design-document/ai-data-gen/excel-to-json.py
+      - name: Kho dữ liệu - liên kết mã, mã nguồn, độ phủ (KD-09)
+        run: python3 app-design-document/Database-design-document/ai-data-gen/kb-audit.py
 
   edge-functions:
     # Bộ xếp lịch chạy trong Deno cho cùng đầu ra với Node; test profile-save, schedule-preview, schedule-commit với CSDL giả (T0.5, T3.2).
