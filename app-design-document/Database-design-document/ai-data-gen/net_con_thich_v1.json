@@ -1,0 +1,1162 @@
+[
+ {
+  "ma": "NCT-HD01-06-1",
+  "ma_hd": "HD01-06",
+  "thu_tu": 1,
+  "cau_bo_me": "Được vận động, nghịch nước",
+  "cau_con": "Con thích được nghịch nước, vận động",
+  "net": [
+   "van_dong"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-06-2",
+  "ma_hd": "HD01-06",
+  "thu_tu": 2,
+  "cau_bo_me": "Tiến bộ qua từng mốc",
+  "cau_con": "Con thích bơi được xa hơn lần trước",
+  "net": [
+   "luyen_lap"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-06-3",
+  "ma_hd": "HD01-06",
+  "thu_tu": 3,
+  "cau_bo_me": "Được đi bể cùng bố mẹ",
+  "cau_con": "Con thích đi bơi với bố mẹ",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD01-06:choi",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-11-1",
+  "ma_hd": "HD01-11",
+  "thu_tu": 1,
+  "cau_bo_me": "Đối đầu, thắng thua",
+  "cau_con": "Con thích đấu với người khác",
+  "net": [
+   "doi_khang",
+   "co_thang_thua"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-11-2",
+  "ma_hd": "HD01-11",
+  "thu_tu": 2,
+  "cau_bo_me": "Đánh bóng nhanh, phản xạ",
+  "cau_con": "Con thích đỡ bóng nhanh",
+  "net": [
+   "van_dong"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-11-3",
+  "ma_hd": "HD01-11",
+  "thu_tu": 3,
+  "cau_bo_me": "Tính đường bóng",
+  "cau_con": "Con thích nghĩ cách đặt bóng",
+  "net": [
+   "chien_thuat"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-11-4",
+  "ma_hd": "HD01-11",
+  "thu_tu": 4,
+  "cau_bo_me": "Được chơi với bố mẹ, anh chị",
+  "cau_con": "Con thích chơi cùng người nhà",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD01-11:choi",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-05-1",
+  "ma_hd": "HD01-05",
+  "thu_tu": 1,
+  "cau_bo_me": "Đối đầu, thắng thua",
+  "cau_con": "Con thích đấu với người khác",
+  "net": [
+   "doi_khang",
+   "co_thang_thua"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-05-2",
+  "ma_hd": "HD01-05",
+  "thu_tu": 2,
+  "cau_bo_me": "Chạy nhảy ngoài trời",
+  "cau_con": "Con thích chạy ngoài sân",
+  "net": [
+   "van_dong",
+   "ngoai_troi"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-05-3",
+  "ma_hd": "HD01-05",
+  "thu_tu": 3,
+  "cau_bo_me": "Được chơi với người nhà",
+  "cau_con": "Con thích chơi cùng người nhà",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD01-05:choi",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-19-1",
+  "ma_hd": "HD01-19",
+  "thu_tu": 1,
+  "cau_bo_me": "Chơi cùng nhóm bạn",
+  "cau_con": "Con thích chơi với bạn",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-19-2",
+  "ma_hd": "HD01-19",
+  "thu_tu": 2,
+  "cau_bo_me": "Tự lập kỷ lục tâng cầu",
+  "cau_con": "Con thích tâng được nhiều hơn lần trước",
+  "net": [
+   "luyen_lap"
+  ],
+  "bien_the": "HD01-19:tang",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-19-3",
+  "ma_hd": "HD01-19",
+  "thu_tu": 3,
+  "cau_bo_me": "Vận động",
+  "cau_con": "Con thích chạy nhảy",
+  "net": [
+   "van_dong"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-14-1",
+  "ma_hd": "HD01-14",
+  "thu_tu": 1,
+  "cau_bo_me": "Thấy mình khỏe lên",
+  "cau_con": "Con thích thấy mình khỏe hơn",
+  "net": [
+   "luyen_lap"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-14-2",
+  "ma_hd": "HD01-14",
+  "thu_tu": 2,
+  "cau_bo_me": "Vận động mạnh",
+  "cau_con": "Con thích tập ra mồ hôi",
+  "net": [
+   "van_dong"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-14-3",
+  "ma_hd": "HD01-14",
+  "thu_tu": 3,
+  "cau_bo_me": "Tự đặt mục tiêu",
+  "cau_con": "Con thích tự đặt mục tiêu tập",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-16-1",
+  "ma_hd": "HD01-16",
+  "thu_tu": 1,
+  "cau_bo_me": "Được nhảy nhót, xả năng lượng",
+  "cau_con": "Con thích nhảy nhót",
+  "net": [
+   "van_dong"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-16-2",
+  "ma_hd": "HD01-16",
+  "thu_tu": 2,
+  "cau_bo_me": "Trò có luật vui",
+  "cau_con": "Con thích trò có luật như sàn dung nham",
+  "net": [
+   "co_luat_ro"
+  ],
+  "bien_the": "HD01-16:dung_nham",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-16-3",
+  "ma_hd": "HD01-16",
+  "thu_tu": 3,
+  "cau_bo_me": "Chơi với anh chị em",
+  "cau_con": "Con thích chơi với anh chị em",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD01-16:dung_nham",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-15-1",
+  "ma_hd": "HD01-15",
+  "thu_tu": 1,
+  "cau_bo_me": "Ở cạnh cả nhà",
+  "cau_con": "Con thích đi cùng cả nhà",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-15-2",
+  "ma_hd": "HD01-15",
+  "thu_tu": 2,
+  "cau_bo_me": "Ngắm đường phố, khám phá",
+  "cau_con": "Con thích nhìn ngắm, tìm đồ",
+  "net": [
+   "kham_pha",
+   "ngoai_troi"
+  ],
+  "bien_the": "HD01-15:nhiem_vu",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD01-15-3",
+  "ma_hd": "HD01-15",
+  "thu_tu": 3,
+  "cau_bo_me": "Được trò chuyện",
+  "cau_con": "Con thích kể chuyện khi đi",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-03-1",
+  "ma_hd": "HD02-03",
+  "thu_tu": 1,
+  "cau_bo_me": "Suy nghĩ, tính nước đi",
+  "cau_con": "Con thích nghĩ nước đi",
+  "net": [
+   "chien_thuat",
+   "lap_ke_hoach"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-03-2",
+  "ma_hd": "HD02-03",
+  "thu_tu": 2,
+  "cau_bo_me": "Đối đầu, thắng thua",
+  "cau_con": "Con thích thắng ván cờ",
+  "net": [
+   "doi_khang",
+   "co_thang_thua"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-03-3",
+  "ma_hd": "HD02-03",
+  "thu_tu": 3,
+  "cau_bo_me": "Giải đố một mình",
+  "cau_con": "Con thích tự giải thế cờ",
+  "net": [
+   "mot_minh"
+  ],
+  "bien_the": "HD02-03:the_co",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-03-4",
+  "ma_hd": "HD02-03",
+  "thu_tu": 4,
+  "cau_bo_me": "Ngồi chơi cạnh bố mẹ, ông bà",
+  "cau_con": "Con thích chơi cờ với người nhà",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD02-03:tuong",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-04-1",
+  "ma_hd": "HD02-04",
+  "thu_tu": 1,
+  "cau_bo_me": "Tính chiến thuật",
+  "cau_con": "Con thích nghĩ cách thắng",
+  "net": [
+   "chien_thuat"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-04-2",
+  "ma_hd": "HD02-04",
+  "thu_tu": 2,
+  "cau_bo_me": "Đoán ý người khác",
+  "cau_con": "Con thích đoán bạn sắp làm gì",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-04-3",
+  "ma_hd": "HD02-04",
+  "thu_tu": 3,
+  "cau_bo_me": "Cả nhà quây quần",
+  "cau_con": "Con thích cả nhà cùng chơi",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD02-04:hop_tac",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-10-1",
+  "ma_hd": "HD02-10",
+  "thu_tu": 1,
+  "cau_bo_me": "Tự giải đố một mình",
+  "cau_con": "Con thích tự giải câu đố",
+  "net": [
+   "mot_minh"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-10-2",
+  "ma_hd": "HD02-10",
+  "thu_tu": 2,
+  "cau_bo_me": "Vượt mức khó hơn",
+  "cau_con": "Con thích câu khó hơn lần trước",
+  "net": [
+   "luyen_lap"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-10-3",
+  "ma_hd": "HD02-10",
+  "thu_tu": 3,
+  "cau_bo_me": "Có luật rõ ràng",
+  "cau_con": "Con thích trò có luật rõ",
+  "net": [
+   "co_luat_ro"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-11-1",
+  "ma_hd": "HD02-11",
+  "thu_tu": 1,
+  "cau_bo_me": "Nghe bố mẹ đọc, ngồi cạnh bố mẹ",
+  "cau_con": "Con thích nghe bố mẹ đọc",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD02-11:doc_cung",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-11-2",
+  "ma_hd": "HD02-11",
+  "thu_tu": 2,
+  "cau_bo_me": "Đoán nhân vật nghĩ gì",
+  "cau_con": "Con thích đoán nhân vật cảm thấy gì",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD02-11-3",
+  "ma_hd": "HD02-11",
+  "thu_tu": 3,
+  "cau_bo_me": "Đọc truyện một mình",
+  "cau_con": "Con thích tự đọc",
+  "net": [
+   "mot_minh",
+   "tinh"
+  ],
+  "bien_the": "HD02-11:tu_doc",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-03-1",
+  "ma_hd": "HD03-03",
+  "thu_tu": 1,
+  "cau_bo_me": "Tạo ra tác phẩm",
+  "cau_con": "Con thích vẽ xong một bức tranh",
+  "net": [
+   "san_pham"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-03-2",
+  "ma_hd": "HD03-03",
+  "thu_tu": 2,
+  "cau_bo_me": "Màu sắc, cái đẹp",
+  "cau_con": "Con thích màu và hình đẹp",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-03-3",
+  "ma_hd": "HD03-03",
+  "thu_tu": 3,
+  "cau_bo_me": "Ngồi yên một mình",
+  "cau_con": "Con thích ngồi vẽ một mình",
+  "net": [
+   "mot_minh",
+   "tinh"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-03-4",
+  "ma_hd": "HD03-03",
+  "thu_tu": 4,
+  "cau_bo_me": "Học kỹ thuật vẽ",
+  "cau_con": "Con muốn học vẽ đẹp hơn",
+  "net": [
+   "luyen_lap"
+  ],
+  "bien_the": "HD03-03:lop",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-06-1",
+  "ma_hd": "HD03-06",
+  "thu_tu": 1,
+  "cau_bo_me": "Khéo tay, tỉ mỉ",
+  "cau_con": "Con thích làm đồ tỉ mỉ",
+  "net": [
+   "luyen_lap"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-06-2",
+  "ma_hd": "HD03-06",
+  "thu_tu": 2,
+  "cau_bo_me": "Làm ra đồ dùng, quà tặng",
+  "cau_con": "Con thích làm quà tặng",
+  "net": [
+   "san_pham"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-06-3",
+  "ma_hd": "HD03-06",
+  "thu_tu": 3,
+  "cau_bo_me": "Hình đẹp, màu đẹp",
+  "cau_con": "Con thích hình và màu đẹp",
+  "net": [
+   "cam_thu_tham_my"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-10-1",
+  "ma_hd": "HD03-10",
+  "thu_tu": 1,
+  "cau_bo_me": "Nhảy theo nhạc",
+  "cau_con": "Con thích nhảy theo nhạc",
+  "net": [
+   "van_dong",
+   "cam_thu_tham_my"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-10-2",
+  "ma_hd": "HD03-10",
+  "thu_tu": 2,
+  "cau_bo_me": "Tập cùng nhóm bạn",
+  "cau_con": "Con thích tập với bạn",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD03-10-3",
+  "ma_hd": "HD03-10",
+  "thu_tu": 3,
+  "cau_bo_me": "Biểu diễn, đấu nhảy",
+  "cau_con": "Con thích biểu diễn",
+  "net": [
+   "doi_khang"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD04-06-1",
+  "ma_hd": "HD04-06",
+  "thu_tu": 1,
+  "cau_bo_me": "Làm ra trò chơi của mình",
+  "cau_con": "Con thích tự làm trò chơi",
+  "net": [
+   "san_pham"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD04-06-2",
+  "ma_hd": "HD04-06",
+  "thu_tu": 2,
+  "cau_bo_me": "Tìm lỗi, tính từng bước",
+  "cau_con": "Con thích nghĩ từng bước cho máy chạy",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD04-06-3",
+  "ma_hd": "HD04-06",
+  "thu_tu": 3,
+  "cau_bo_me": "Dùng máy tính",
+  "cau_con": "Con thích dùng máy tính",
+  "net": [
+   "mot_minh"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD04-01-1",
+  "ma_hd": "HD04-01",
+  "thu_tu": 1,
+  "cau_bo_me": "Lắp ra mô hình",
+  "cau_con": "Con thích lắp ra đồ của mình",
+  "net": [
+   "san_pham"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD04-01-2",
+  "ma_hd": "HD04-01",
+  "thu_tu": 2,
+  "cau_bo_me": "Giải bài toán lắp ghép",
+  "cau_con": "Con thích lắp sao cho chắc, cho chạy",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD04-01-3",
+  "ma_hd": "HD04-01",
+  "thu_tu": 3,
+  "cau_bo_me": "Lắp cùng bố mẹ",
+  "cau_con": "Con thích lắp với bố mẹ",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD04-01:thu_thach",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD05-16-1",
+  "ma_hd": "HD05-16",
+  "thu_tu": 1,
+  "cau_bo_me": "Tự làm, tự lo",
+  "cau_con": "Con thích tự làm đồ ăn",
+  "net": [
+   "san_pham"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD05-16-2",
+  "ma_hd": "HD05-16",
+  "thu_tu": 2,
+  "cau_bo_me": "Chăm lo cho người khác",
+  "cau_con": "Con thích làm cho cả nhà ăn",
+  "net": [
+   "cham_soc"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD05-16-3",
+  "ma_hd": "HD05-16",
+  "thu_tu": 3,
+  "cau_bo_me": "Vào bếp cùng bố mẹ",
+  "cau_con": "Con thích nấu với bố mẹ",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD05-16:co_bep",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD05-12-1",
+  "ma_hd": "HD05-12",
+  "thu_tu": 1,
+  "cau_bo_me": "Được nói ý kiến",
+  "cau_con": "Con thích được nói ý của mình",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD05-12-2",
+  "ma_hd": "HD05-12",
+  "thu_tu": 2,
+  "cau_bo_me": "Lên kế hoạch",
+  "cau_con": "Con thích lên kế hoạch cho tuần",
+  "net": [
+   "lap_ke_hoach"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD05-12-3",
+  "ma_hd": "HD05-12",
+  "thu_tu": 3,
+  "cau_bo_me": "Cả nhà quây quần",
+  "cau_con": "Con thích cả nhà ngồi cùng",
+  "net": [
+   "nhom"
+  ],
+  "bien_the": "HD05-12:bua_toi",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD06-05-1",
+  "ma_hd": "HD06-05",
+  "thu_tu": 1,
+  "cau_bo_me": "Chăm sóc cây",
+  "cau_con": "Con thích chăm cây",
+  "net": [
+   "cham_soc"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD06-05-2",
+  "ma_hd": "HD06-05",
+  "thu_tu": 2,
+  "cau_bo_me": "Ngoài trời, đất cát",
+  "cau_con": "Con thích ra ngoài trời",
+  "net": [
+   "ngoai_troi"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD06-05-3",
+  "ma_hd": "HD06-05",
+  "thu_tu": 3,
+  "cau_bo_me": "Theo dõi cây lớn",
+  "cau_con": "Con thích xem cây lớn từng ngày",
+  "net": [
+   "kham_pha"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD06-10-1",
+  "ma_hd": "HD06-10",
+  "thu_tu": 1,
+  "cau_bo_me": "Giúp đỡ người khác",
+  "cau_con": "Con thích giúp người khác",
+  "net": [
+   "cham_soc"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD06-10-2",
+  "ma_hd": "HD06-10",
+  "thu_tu": 2,
+  "cau_bo_me": "Đoán người khác cần gì",
+  "cau_con": "Con thích đoán người khác cần gì",
+  "net": [
+   "doc_y_nguoi_khac"
+  ],
+  "bien_the": null,
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ },
+ {
+  "ma": "NCT-HD06-10-3",
+  "ma_hd": "HD06-10",
+  "thu_tu": 3,
+  "cau_bo_me": "Làm việc ở nơi công cộng",
+  "cau_con": "Con thích làm việc tốt ngoài khu phố",
+  "net": [
+   "ngoai_troi"
+  ],
+  "bien_the": "HD06-10:cong_dong",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "bien_the",
+   "cau_bo_me",
+   "cau_con",
+   "net",
+   "thu_tu"
+  ]
+ }
+]
