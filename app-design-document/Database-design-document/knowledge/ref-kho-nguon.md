@@ -794,7 +794,7 @@ Gộp các mã đang được dữ liệu dùng nhưng chưa có trong kho, và 
 
 - **NG-652 đến NG-662** lấy từ `ref-kho-nguon-2.md` (bản trên project Parent-Pal, 26/11/2026), giữ nguyên mã và nghĩa. Bản đó còn dùng NG-631 đến NG-651 cho nguồn dinh dưỡng, **trùng mã** với mục 17–19 ở trên (nghĩa khác). Các mã trùng chỉ dùng trong `content-dinh-duong-dot-1.md` (chưa có trong repo). Khi đưa nội dung đó vào repo phải cấp mã mới, không dùng lại NG-631 đến NG-651.
 - **NG-663 đến NG-672** lấy từ bảng "Nguồn tạm" của `content-chuyen-de-du-hoc.md`.
-- **NG-673 trở đi:** Claude tìm và mở trang ngày 11/12/2026; **chưa kiểm chứng độc lập**. Mã "bản sao" là bản lưu ngoài trang của tổ chức gốc.
+- **NG-673 đến NG-685, NG-691, NG-692:** Claude tìm và mở trang ngày 11/12/2026; **chưa kiểm chứng độc lập**. Mã "bản sao" là bản lưu ngoài trang của tổ chức gốc.
 - Nguồn tạm N1…N10 của Bảng 2 đổi sang mã NG- (N1 → NG-076, N2 → NG-079, N3 → NG-028, N5 → NG-011 đã có; N4, N6, N7, N9, N10 cấp mã mới dưới đây). N8, N11 không dùng (theo spec Bảng 2).
 
 | Mã | Nguồn | Tổ chức, năm | Bậc | Loại | Trạng thái, ghi chú | Link |
@@ -838,6 +838,8 @@ Gộp các mã đang được dữ liệu dùng nhưng chưa có trong kho, và 
 | NG-688 | Is Your Child Ready to Stay Home Alone? | AAP / healthychildren.org, 2023 | 2 | TL | Nguồn tạm N7 của Bảng 2; chưa mở lại | https://www.healthychildren.org/English/ages-stages/gradeschool/Pages/Is-Your-Child-Ready-to-Stay-Home-Alone.aspx |
 | NG-689 | Preparing older children for a new baby | Raising Children Network (Úc), 2023 | 2* | TL | Nguồn tạm N9 của Bảng 2; chưa mở lại | https://raisingchildren.net.au/newborns/family-life/siblings/preparing-older-children |
 | NG-690 | Policy guidance on AI for children | UNICEF, 2021 | 1 | HD | Nguồn tạm N10 của Bảng 2; chưa mở lại | https://www.unicef.org/globalinsight/reports/policy-guidance-ai-children |
+| NG-691 | Learn to Swim Framework, Stages 1–7 (Expected Standards) | Swim England | 2* | HD | Chuẩn dạy bơi quốc gia Anh, trẻ khoảng 4–11 tuổi, 7 giai đoạn có mục tiêu đầu ra; giai đoạn 7 gồm 25 m mỗi kiểu bơi và 50 m không dừng. Dùng cho mốc giai đoạn của HD01-06 (bảng giai đoạn, D-90) | https://swimming.org/learntoswim/asa-learn-to-swim-awards-1-7 |
+| NG-692 | Quyết định 2993/QĐ-BGDĐT phê duyệt chương trình và tài liệu hướng dẫn dạy bơi an toàn cho học sinh | Bộ GD&ĐT, 2025 (qua báo SGGP, Đại biểu Nhân dân) | VN | VB | Chương trình dạy bơi an toàn chính thức đầu tiên, theo QĐ 1717/QĐ-TTg; có kiểm tra cuối khóa, cấp giấy chứng nhận biết bơi an toàn. Chưa đọc văn bản gốc ○ | https://www.sggp.org.vn/bo-gd-dt-ban-hanh-chuong-trinh-day-boi-an-toan-post821112.html |
 
 ## Những gì đã tìm mà không thấy (27/10/2026)
 - Văn bản Việt Nam quy định chuẩn tăng trưởng trẻ em.
