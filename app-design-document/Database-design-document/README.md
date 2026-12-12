@@ -18,6 +18,8 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 | 8 | Bảng CLB: 14 loại câu lạc bộ, lớp, trung tâm (năm học, hè, bán trú, nội trú) | `human-review-table/cau-truc-bang-clb.xlsx` | (sheet Đọc trước) | `ai-data-gen/clb_v1.json` | Nháp; ô đỏ chờ duyệt; nguồn NG-658…662 đã vào kho nguồn (mục 20) |
 | 9 | Biến thể, giai đoạn, cấp tương đồng, nét con thích (thuật toán HO-02, 03, 04, 05, 09, 20): 20 hoạt động thí điểm, 51 biến thể, 52 giai đoạn, 7 cấp, 63 nút DV-A06 | `human-review-table/cau-truc-bang-bien-the-giai-doan.xlsx` | (sheet Đọc trước); handoff thuật toán v2 | `ai-data-gen/bien_the_v1.json`, `giai_doan_v1.json`, `cap_tuong_dong_v1.json`, `net_con_thich_v1.json` | Nháp 12/12; toàn bộ ô đỏ chờ duyệt; câu chữ hiển thị chờ chủ sản phẩm (D-62) |
 
+**Kiểm tự động (CI, KD-09):** mỗi PR chạy `ai-data-gen/excel-to-json.py` (Excel và JSON phải khớp) và `ai-data-gen/kb-audit.py`. Bộ kiểm báo lỗi khi có mã tham chiếu không tồn tại, khi một mã NG- chưa có trong `knowledge/ref-kho-nguon.md`, khi mã trùng trong một bảng, hoặc khi mã hoạt động đề xuất của chuyên đề trùng với hoạt động đang có. Mỗi lần chạy, bộ kiểm in báo cáo độ phủ.
+
 Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Người", "Cấu Trúc - Bảng 2 - Môi Trường & Chủ Thể", "Cấu Trúc - Bảng 3 - Hoạt Động", "Cấu Trúc - Bảng 4 - Phương Pháp", "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT)", "Chuyên đề - Du học (CDE-01)". Trên repo dùng tên không dấu, chữ thường, nối gạch ngang theo quy ước của repo.
 
 Bảng 3 và Bảng 4 được tách từ file chung `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo; nội dung giữ nguyên. Hai trang làm việc của vòng phản biện ("Phản biện & xử lý", "So sánh 19 câu v4→v5") không đưa lên.
