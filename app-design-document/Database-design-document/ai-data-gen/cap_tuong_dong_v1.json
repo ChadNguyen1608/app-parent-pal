@@ -1,0 +1,114 @@
+[
+ {
+  "ma": "CTD-1",
+  "cap": 1,
+  "ten": "Cùng hoạt động, khác biến thể",
+  "dinh_nghia": "Cùng một hoạt động Bảng 3, chỉ khác cách chơi, nơi chơi hoặc người chơi cùng.",
+  "luat": "ma_hd giống nhau; ma_bien_the khác nhau",
+  "cau_mau": "Vẫn là {goc}, nhưng {moi} nên con thử được ngay.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ },
+ {
+  "ma": "CTD-2",
+  "cap": 2,
+  "ten": "Cùng nhóm, cùng nét chính",
+  "dinh_nghia": "Cùng nhóm hoạt động (HD01…HD06) và có ít nhất một nét chính chung.",
+  "luat": "group giống nhau; net_chinh giao nhau ≥ 1",
+  "cau_mau": "{moi} cũng là {nhom}, có điều con thích ở {goc}: {net}.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ },
+ {
+  "ma": "CTD-3",
+  "cap": 3,
+  "ten": "Cùng nét chính, khác nhóm",
+  "dinh_nghia": "Khác nhóm hoạt động nhưng chung ít nhất một nét chính.",
+  "luat": "group khác nhau; net_chinh giao nhau ≥ 1",
+  "cau_mau": "{moi} khác hẳn {goc}, nhưng vẫn có {net} mà con thích.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ },
+ {
+  "ma": "CTD-4",
+  "cap": 4,
+  "ten": "Chung từ 2 nét, khác trụ cột",
+  "dinh_nghia": "Không chung nét chính, nhưng chung từ 2 nét (nét mới và nét suy ra) và yếu tố Gốc thuộc trụ cột khác.",
+  "luat": "tập nét đầy đủ giao nhau ≥ 2; trụ cột của yếu tố Gốc khác nhau",
+  "cau_mau": "{moi} rèn một mặt khác của con, vẫn giống {goc} ở chỗ {net}.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ },
+ {
+  "ma": "CTD-5",
+  "cap": 5,
+  "ten": "Chung 1 nét",
+  "dinh_nghia": "Chỉ chung một nét trong tập nét đầy đủ.",
+  "luat": "tập nét đầy đủ giao nhau = 1 (hoặc ≥ 2 nhưng cùng trụ cột)",
+  "cau_mau": "{moi} có một điểm giống {goc}: {net}. Thử xem con có thích không.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ },
+ {
+  "ma": "CTD-6",
+  "cap": 6,
+  "ten": "Chung kiểu tổ chức",
+  "dinh_nghia": "Không chung nét, nhưng cùng kiểu tổ chức (cá nhân, nhóm nhỏ, cặp cha mẹ – con, tập thể).",
+  "luat": "tập nét đầy đủ không giao nhau; to_chuc giống nhau",
+  "cau_mau": "{moi} cũng chơi {to_chuc} như {goc}, nhưng là một kiểu hoàn toàn mới.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ },
+ {
+  "ma": "CTD-7",
+  "cap": 7,
+  "ten": "Không chung nét (thuần khám phá)",
+  "dinh_nghia": "Không chung nét, không chung kiểu tổ chức.",
+  "luat": "không thỏa cấp nào ở trên",
+  "cau_mau": "{moi} là thứ rất khác, để con nếm thử một điều mới.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "cap",
+   "cau_mau",
+   "dinh_nghia",
+   "luat",
+   "ten"
+  ]
+ }
+]
