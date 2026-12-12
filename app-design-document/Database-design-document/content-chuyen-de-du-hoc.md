@@ -293,8 +293,8 @@
 | Học bổng: "nguồn rất dồi dào", điểm 8.5/10 cho học bổng cao | Kinh nghiệm thực tế, không phải quy định; Pal nói là "thường gặp theo kinh nghiệm tư vấn" | ghi nhãn |
 | Tên trường cụ thể (RMIT, BUV, Fulbright) và học bổng (Chevening, MEXT…) | Chỉ là ví dụ dữ kiện; Pal không nhận xét, không xếp hạng | ghi nhãn |
 
-## Nguồn tạm
-Các nguồn dưới đây chuyển vào `ref-kho-nguon-2.md` ở bước kiểm tra data. Khoảng mã NG-663 đến NG-672 đã giữ cho chuyên đề này.
+## Nguồn
+Đã chuyển vào `knowledge/ref-kho-nguon.md` mục 20 ngày 11/12/2026 (NG-663 đến NG-672). Bảng dưới giữ để tra nhanh.
 
 | Mã | Nguồn | Loại | Đường dẫn |
 |---|---|---|---|
