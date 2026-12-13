@@ -116,8 +116,8 @@
    ],
    "can_nguon": "AAP khuyên không để thiết bị trong phòng ngủ và tắt màn hình trước ngủ, không nêu số phút; \"1 giờ\" là gợi ý của Parent-Pal.",
    "nguon": [
-    "N2",
-    "N1"
+    "NG-079",
+    "NG-025"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -172,7 +172,7 @@
    "phuong_phap": [],
    "can_nguon": "",
    "nguon": [
-    "N3"
+    "NG-028"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -290,7 +290,7 @@
    ],
    "can_nguon": "",
    "nguon": [
-    "N6"
+    "NG-687"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -321,7 +321,7 @@
    ],
    "can_nguon": "Số luật (3–5) là khuyến nghị thực hành.",
    "nguon": [
-    "N4"
+    "NG-686"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -354,7 +354,7 @@
    ],
    "can_nguon": "",
    "nguon": [
-    "N4"
+    "NG-686"
    ],
    "ma_AT": "AT-04 khi có đòn roi gây thương tích; AT-03 khi con kể bị xâm hại",
    "ghi_chu": ""
@@ -376,7 +376,7 @@
    "phuong_phap": [],
    "can_nguon": "WHO 2020 chỉ khuyến nghị hỗ trợ sức khỏe tâm thần của mẹ; áp cho người chăm sóc khác là gợi ý của Parent-Pal.",
    "nguon": [
-    "N5"
+    "NG-011"
    ],
    "ma_AT": "AT-16 (đề xuất)",
    "ghi_chu": ""
@@ -405,7 +405,7 @@
     "MH-11"
    ],
    "nguon": [
-    "N7"
+    "NG-688"
    ],
    "can_nguon": "AAP không nêu tuổi cố định; chưa có quy định tuổi của Việt Nam.",
    "ghi_chu": ""
@@ -484,8 +484,8 @@
    "phuong_phap": [],
    "can_nguon": "",
    "nguon": [
-    "N1",
-    "N3"
+    "NG-025",
+    "NG-028"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -513,7 +513,7 @@
    "phuong_phap": [],
    "can_nguon": "",
    "nguon": [
-    "N2"
+    "NG-079"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -542,7 +542,7 @@
    "phuong_phap": [],
    "can_nguon": "UNICEF viết cho nhà làm chính sách; lời khuyên cho cha mẹ là gợi ý của Parent-Pal.",
    "nguon": [
-    "N10"
+    "NG-690"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -571,7 +571,7 @@
    "can_nguon": "",
    "ma_AT": "AT-06 (người lạ trên mạng)",
    "nguon": [
-    "N10"
+    "NG-690"
    ],
    "ghi_chu": ""
   },
@@ -648,7 +648,7 @@
    ],
    "can_nguon": "Chi tiết theo từng biến cố làm ở phần tình huống.",
    "nguon": [
-    "N9"
+    "NG-689"
    ],
    "ma_AT": "",
    "ghi_chu": ""
@@ -1124,15 +1124,15 @@
   ]
  ],
  "nguon": {
-  "N1": "AASM/AAP 2016 – giờ ngủ theo tuổi",
-  "N2": "AAP 2024 – kế hoạch dùng màn hình gia đình",
-  "N3": "WHO 2020 – vận động thể lực",
-  "N4": "WHO 2021 – bạo lực với trẻ em",
-  "N5": "WHO 2020 – cải thiện phát triển trẻ thơ",
-  "N6": "Raising Children Network 2023 – trẻ kén ăn",
-  "N7": "AAP 2023 – trẻ ở nhà một mình",
-  "N9": "Raising Children Network 2023 – chuẩn bị cho con khi có em bé",
-  "N10": "UNICEF 2021 – hướng dẫn chính sách AI cho trẻ em"
+  "NG-025": "AASM/AAP 2016 – giờ ngủ theo tuổi",
+  "NG-079": "AAP 2024 – kế hoạch dùng màn hình gia đình",
+  "NG-028": "WHO 2020 – vận động thể lực",
+  "NG-686": "WHO 2021 – bạo lực với trẻ em",
+  "NG-011": "WHO 2020 – cải thiện phát triển trẻ thơ",
+  "NG-687": "Raising Children Network 2023 – trẻ kén ăn",
+  "NG-688": "AAP 2023 – trẻ ở nhà một mình",
+  "NG-689": "Raising Children Network 2023 – chuẩn bị cho con khi có em bé",
+  "NG-690": "UNICEF 2021 – hướng dẫn chính sách AI cho trẻ em"
  },
  "phan_bien_khong_ap": [
   [

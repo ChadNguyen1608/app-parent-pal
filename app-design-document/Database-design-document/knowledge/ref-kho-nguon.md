@@ -795,7 +795,7 @@ Gộp các mã đang được dữ liệu dùng nhưng chưa có trong kho, và 
 - **NG-652 đến NG-662** lấy từ `ref-kho-nguon-2.md` (bản trên project Parent-Pal, 26/11/2026), giữ nguyên mã và nghĩa. Bản đó còn dùng NG-631 đến NG-651 cho nguồn dinh dưỡng, **trùng mã** với mục 17–19 ở trên (nghĩa khác). Các mã trùng chỉ dùng trong `content-dinh-duong-dot-1.md` (chưa có trong repo). Khi đưa nội dung đó vào repo phải cấp mã mới, không dùng lại NG-631 đến NG-651.
 - **NG-663 đến NG-672** lấy từ bảng "Nguồn tạm" của `content-chuyen-de-du-hoc.md`.
 - **NG-673 đến NG-685, NG-691, NG-692:** Claude tìm và mở trang ngày 11/12/2026; **chưa kiểm chứng độc lập**. Mã "bản sao" là bản lưu ngoài trang của tổ chức gốc.
-- Nguồn tạm N1…N10 của Bảng 2 đổi sang mã NG- (N1 → NG-076, N2 → NG-079, N3 → NG-028, N5 → NG-011 đã có; N4, N6, N7, N9, N10 cấp mã mới dưới đây). N8, N11 không dùng (theo spec Bảng 2).
+- Nguồn tạm N1…N10 của Bảng 2 đổi sang mã NG- (N1 → NG-025, N2 → NG-079, N3 → NG-028, N5 → NG-011 đã có; N4, N6, N7, N9, N10 cấp mã mới dưới đây). N8, N11 không dùng (theo spec Bảng 2).
 
 | Mã | Nguồn | Tổ chức, năm | Bậc | Loại | Trạng thái, ghi chú | Link |
 |---|---|---|---|---|---|---|
