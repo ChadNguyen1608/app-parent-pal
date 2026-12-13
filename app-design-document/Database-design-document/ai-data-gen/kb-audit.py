@@ -80,6 +80,8 @@ for f in sorted(glob.glob(os.path.join(HERE, '*.json'))):
 for b in BT:
     if b.get('ma_hd') not in REG['HD']:
         ERR.append(f'bien_the_v1.json {b["ma"]}: không có hoạt động {b.get("ma_hd")}')
+    if b.get('thu_co_dieu_kien_tu') is not None and not (b.get('dieu_kien_thu') or '').strip():
+        ERR.append(f'bien_the_v1.json {b["ma"]}: có tuổi thử có điều kiện mà ô điều kiện trống')
 BTK, GDK = {b['ma'] for b in BT}, {g['ma'] for g in GD}
 for g in GD:
     if g.get('ma_bien_the') not in BTK:

@@ -983,6 +983,22 @@ def ref_in(field, allowed, label, many=False):
     return f
 
 
+def opt_codes(field, allowed, hi=99):
+    """Ô trống = lấy của gốc (None); "không" = danh sách rỗng."""
+    def f(v, r, row, col):
+        s = txt(v)
+        if not s:
+            return [(field, None)]
+        if s == 'không':
+            return [(field, [])]
+        return CODES(field, allowed, 1, hi)(v, r, row, col)
+    return f
+
+
+def opt_tod(v, r, row, col):
+    return [('tod', None)] if not txt(v) else khung_gio(v, r, row, col)
+
+
 rows, L = open_sheet(FB, 'Biến thể', 'Mã')
 BT_MAP = {'Hoạt động gốc': 'ma_hd', 'Tên biến thể': 'ten', 'Mặc định': 'mac_dinh', 'Mô tả': 'mo_ta', 'Người tham gia': 'participants',
           'Cần người chơi cùng': 'can_nguoi_choi_cung', 'Giám sát': 'supervision', 'Có huấn luyện viên': 'coach', 'Khối lịch': 'khoi_lich',
@@ -990,7 +1006,11 @@ BT_MAP = {'Hoạt động gốc': 'ma_hd', 'Tên biến thể': 'ten', 'Mặc đ
           'Giải trí %': 'hon_hop_giai_tri', 'Nghỉ %': 'hon_hop_nghi', 'Dùng màn hình': 'dung_man_hinh', 'Mang theo được': 'mang_theo_duoc',
           'Tuổi phù hợp từ': 'tuoi_tu', 'Tuổi phù hợp đến': 'tuoi_den', 'Thử có điều kiện từ': 'thu_co_dieu_kien_tu', 'Điều kiện thử': 'dieu_kien_thu',
           'Điều kiện an toàn': 'dieu_kien_an_toan', 'Làm chung anh chị em': 'lam_chung_anh_chi_em', 'Chênh tuổi tối đa (năm)': 'chenh_tuoi_toi_da',
-          'Giao vai theo tuổi': 'giao_vai', 'Một người lớn trông hai con': 'mot_nguoi_lon_hai_con', 'Nguồn': 'nguon'}
+          'Giao vai theo tuổi': 'giao_vai', 'Một người lớn trông hai con': 'mot_nguoi_lon_hai_con', 'Nguồn': 'nguon',
+          'Loại tải': 'loai_tai', 'Có cảm xúc mạnh': 'cam_xuc', 'Cường độ': 'intensity', 'Vận động nhẹ': 'van_dong_nhe',
+          'Buổi/tuần ít nhất': 'w_min', 'Buổi/tuần nhiều nhất': 'w_max', 'Phút tắm sau': 'phut_tam_sau', 'Nét': 'net',
+          'Nét chính': 'net_chinh', 'Là nếp hằng ngày': 'la_nep', 'Phương án ngày mưa': 'phuong_an_mua', 'Khung giờ': 'tod',
+          'Loại ngày': 'loai_ngay'}
 sync('bien_the_v1.json', BT, 'ma', rows, L, {
     'Hoạt động gốc': ref_in('ma_hd', lambda: HD_LIVE, 'hoạt động'), 'Tên biến thể': T('ten'), 'Mặc định': BOOL('mac_dinh'),
     'Mô tả': T('mo_ta'), 'Người tham gia': opt_set('participants', PARTI), 'Cần người chơi cùng': opt_set('can_nguoi_choi_cung', CANCUNG),
@@ -1001,7 +1021,13 @@ sync('bien_the_v1.json', BT, 'ma', rows, L, {
     'Tuổi phù hợp từ': INT('tuoi_tu'), 'Tuổi phù hợp đến': INT('tuoi_den'), 'Thử có điều kiện từ': INT('thu_co_dieu_kien_tu'),
     'Điều kiện thử': T('dieu_kien_thu'), 'Điều kiện an toàn': T('dieu_kien_an_toan'),
     'Làm chung anh chị em': opt_enum('lam_chung_anh_chi_em', LAM_CHUNG), 'Chênh tuổi tối đa (năm)': INT('chenh_tuoi_toi_da'),
-    'Giao vai theo tuổi': T('giao_vai'), 'Một người lớn trông hai con': T('mot_nguoi_lon_hai_con'), 'Nguồn': T('nguon')},
+    'Giao vai theo tuổi': T('giao_vai'), 'Một người lớn trông hai con': T('mot_nguoi_lon_hai_con'), 'Nguồn': T('nguon'),
+    'Loại tải': opt_enum('loai_tai', LOAI_TAI), 'Có cảm xúc mạnh': opt_bool('cam_xuc'),
+    'Cường độ': opt_set('intensity', {'nhe', 'vua', 'manh'}), 'Vận động nhẹ': opt_bool('van_dong_nhe'),
+    'Buổi/tuần ít nhất': INT('w_min'), 'Buổi/tuần nhiều nhất': INT('w_max'), 'Phút tắm sau': INT('phut_tam_sau'),
+    'Nét': opt_codes('net', NET_MOI), 'Nét chính': opt_codes('net_chinh', NET_MOI | NET_SUY, 2),
+    'Là nếp hằng ngày': opt_bool('la_nep'), 'Phương án ngày mưa': ref_in('phuong_an_mua', lambda: HD_LIVE, 'hoạt động'),
+    'Khung giờ': opt_tod, 'Loại ngày': opt_enum('loai_ngay', LOAI_NGAY)},
     new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
 red_cells('bien_the_v1.json', FB, 'Biến thể', 'Mã', {k: v for k, v in BT_MAP.items() if v != 'ma_hd'})
 AGE = {a['code']: a for a in A}
@@ -1021,6 +1047,38 @@ for hd in sorted({b.get('ma_hd') for b in BT}):
     n = sum(1 for b in BT if b.get('ma_hd') == hd and b.get('mac_dinh'))
     if n != 1:
         ERR.append(f'bien_the_v1.json {hd}: cần đúng một biến thể "Mặc định = có" (đang có {n})')
+
+
+def eff(b, f):
+    """Giá trị đã ghép: biến thể → hoạt động gốc."""
+    return b[f] if b.get(f) is not None else (AGE.get(b.get('ma_hd')) or {}).get(f)
+
+
+GD_BY = {}
+for g in GD:
+    GD_BY.setdefault(g.get('ma_bien_the'), []).append(g)
+for b in BT:  # KA-03: cảnh báo, không chặn
+    k = b['ma']
+    if (eff(b, 'hon_hop_ren_luyen') or 0) >= 60 and eff(b, 'loai_tai') == 'nhe':
+        WARN.append(f'bien_the_v1.json {k}: rèn luyện ≥ 60% mà loại tải là nhẹ')
+    if b.get('coach') and b.get('cam_xuc') is None:
+        WARN.append(f'bien_the_v1.json {k}: có huấn luyện viên mà ô "Có cảm xúc mạnh" để trống')
+    if b.get('participants') == 'mot_minh' and b.get('net') is None and 'doi_khang' in (eff(b, 'net') or []):
+        WARN.append(f'bien_the_v1.json {k}: một mình mà nét (lấy từ gốc) còn đối kháng')
+    for g in GD_BY.get(k, []):
+        lo, hi = eff(b, 'w_min'), eff(b, 'w_max')
+        if None not in (lo, hi, g.get('nhip_mac_dinh')) and not lo <= g['nhip_mac_dinh'] <= hi:
+            WARN.append(f'giai_doan_v1.json {g["ma"]}: nhịp {g["nhip_mac_dinh"]} buổi/tuần nằm ngoài {lo}–{hi} của biến thể')
+# KA-04: tuổi theo biến thể, tự tính vào hoạt động (giữ nguyên age_min, age_max)
+AUTO = {'sheet': 'tự tính từ sheet Biến thể'}
+for a in A:
+    vs = [b for b in BT if b.get('ma_hd') == a['code']]
+    if not vs:
+        continue
+    lo = [b['thu_co_dieu_kien_tu'] if b.get('thu_co_dieu_kien_tu') is not None else eff(b, 'tuoi_tu') if b.get('tuoi_tu') is not None else a.get('age_min') for b in vs]
+    hi = [b['tuoi_den'] if b.get('tuoi_den') is not None else a.get('age_max') for b in vs]
+    apply('activities_v5.json', a['code'], a, 'tuoi_nho_nhat_bien_the', min(lo), AUTO, '-', 'Tuổi phù hợp từ / Thử có điều kiện từ')
+    apply('activities_v5.json', a['code'], a, 'tuoi_lon_nhat_bien_the', None if None in hi else max(hi), AUTO, '-', 'Tuổi phù hợp đến')
 
 rows, L = open_sheet(FB, 'Giai đoạn', 'Mã')
 GD_MAP = {'Biến thể': 'ma_bien_the', 'Thứ tự': 'thu_tu', 'Tên giai đoạn': 'ten', 'Mục tiêu': 'muc_tieu', 'Cách nhận biết xong': 'cach_nhan_biet_xong',
