@@ -992,15 +992,19 @@
    "gia_tri": "Rất chật (dưới 3 m² trống); nhà còn lại: không khóa",
    "khoa": "Hoạt động cần nhiều chỗ trong nhà (space ≥ 3 m²).",
    "uu_tien": "Hoạt động ở nhà cần ít chỗ (space ≤ 2).",
-   "so_khoa": 4,
-   "so_uu": 77,
+   "so_khoa": 12,
+   "so_uu": 67,
    "vi_du_khoa": [
-    "Board game chiến thuật (Catan, Splendor…)",
-    "Chơi nhạc cụ cá nhân (piano, guitar, ukulele, sáo)",
-    "Múa, nhảy & chuyển động biểu cảm",
-    "Lắp ráp mô hình & kết cấu cơ học (Lego, gỗ, giấy cứng)"
+    "HD01-01",
+    "HD01-02",
+    "HD02-04",
+    "HD02-07",
+    "HD02-08"
    ],
-   "hanh_dong": "khóa"
+   "hanh_dong": "khóa",
+   "dk_khoa": "location chứa o_nha ; space >= 3",
+   "dk_uu_tien": "location chứa o_nha ; space <= 2",
+   "so_ha_uu_tien": 0
   },
   {
    "nhom": "Sân, công viên gần nhà",
@@ -1008,15 +1012,19 @@
    "gia_tri": "Không có",
    "khoa": "Hoạt động chỉ làm được ngoài trời (không có cách làm trong nhà, cơ sở chuyên). Không khóa việc gắn vào sinh hoạt (đi bộ sau bữa tối quanh nhà).",
    "uu_tien": "Hoạt động trong nhà và nơi công cộng gần nhà.",
-   "so_khoa": 4,
-   "so_uu": 84,
+   "so_khoa": 5,
+   "so_uu": 94,
    "vi_du_khoa": [
-    "Chạy bộ sức bền",
-    "Đạp xe sức bền",
-    "Đi bộ giác quan ở công viên, vườn, khu rừng có quản lý",
-    "Cắm trại thực địa & kỹ năng hướng đạo"
+    "HD01-08",
+    "HD01-12",
+    "HD06-01",
+    "HD06-03",
+    "HD01-15"
    ],
-   "hanh_dong": "khóa"
+   "hanh_dong": "khóa",
+   "dk_khoa": "location không chứa o_nha|trong_nha|noi_cong_cong|co_so_chuyen ; khoi_lich != viec_nha",
+   "dk_uu_tien": "location chứa o_nha|trong_nha|noi_cong_cong",
+   "so_ha_uu_tien": 0
   },
   {
    "nhom": "Sân, công viên gần nhà",
@@ -1027,7 +1035,9 @@
    "so_khoa": 0,
    "so_uu": 25,
    "vi_du_khoa": [],
-   "hanh_dong": "khóa"
+   "hanh_dong": "khóa",
+   "dk_uu_tien": "location chứa ngoai_troi",
+   "so_ha_uu_tien": 0
   },
   {
    "nhom": "Thời gian của bố mẹ",
@@ -1035,17 +1045,19 @@
    "gia_tri": "Rất bận (10–15 phút mỗi ngày)",
    "khoa": "Dời sang cuối tuần (không bỏ): hoạt động cần người lớn chơi cùng hoặc kèm sát, buổi trên 15 phút. Không dời việc gắn vào sinh hoạt sẵn có (bữa cơm, đi bộ sau bữa tối).",
    "uu_tien": "Hoạt động người lớn làm cùng 10–15 phút (giờ chơi con dẫn, trò chuyện cuối ngày) và hoạt động con tự chơi.",
-   "so_khoa": 13,
-   "so_uu": 57,
+   "so_khoa": 15,
+   "so_uu": 91,
    "vi_du_khoa": [
-    "Đạp xe sức bền",
-    "Thí nghiệm khoa học & quan sát tự nhiên",
-    "Mộc mini & sửa đồ đơn giản (không dùng điện)",
-    "Lập trình không máy tính (unplugged coding)",
-    "Học tập & sáng tạo cùng AI có kiểm chứng",
-    "Diễn tập an toàn mạng & quản lý dấu chân số"
+    "HD01-12",
+    "HD02-05",
+    "HD04-04",
+    "HD04-05",
+    "HD04-08"
    ],
-   "hanh_dong": "dời sang cuối tuần"
+   "hanh_dong": "dời sang cuối tuần",
+   "dk_khoa": "can_nguoi_choi_cung = nguoi_lon ; s_min > 15 ; khoi_lich != viec_nha || supervision = nguoi_lon_kem_sat ; s_min > 15 ; khoi_lich != viec_nha",
+   "dk_uu_tien": "can_nguoi_choi_cung = khong|ai_cung_duoc || s_min <= 15",
+   "so_ha_uu_tien": 0
   },
   {
    "nhom": "Thời gian của bố mẹ",
@@ -1054,9 +1066,11 @@
    "khoa": "Không khóa.",
    "uu_tien": "Hoạt động làm cùng con (bếp, đi chợ, dã ngoại).",
    "so_khoa": 0,
-   "so_uu": 26,
+   "so_uu": 27,
    "vi_du_khoa": [],
-   "hanh_dong": "khóa"
+   "hanh_dong": "khóa",
+   "dk_uu_tien": "can_nguoi_choi_cung = nguoi_lon",
+   "so_ha_uu_tien": 0
   },
   {
    "nhom": "Ngân sách",
@@ -1065,12 +1079,16 @@
    "khoa": "Khóa: chi phí mức 3. Mức 2: hạ ưu tiên, Pal gợi ý cách làm rẻ (sân công cộng, mượn đồ, lớp miễn phí dịp hè).",
    "uu_tien": "Hoạt động mức chi phí 0.",
    "so_khoa": 2,
-   "so_uu": 38,
+   "so_uu": 41,
    "vi_du_khoa": [
-    "Tập sức mạnh & phòng gym cho thiếu niên",
-    "Parkour cơ bản (lớp có huấn luyện viên)"
+    "HD01-14",
+    "HD01-20"
    ],
-   "hanh_dong": "khóa mức 3, hạ ưu tiên mức 2"
+   "hanh_dong": "khóa mức 3, hạ ưu tiên mức 2",
+   "dk_khoa": "cost_level = 3",
+   "dk_ha_uu_tien": "cost_level = 2",
+   "dk_uu_tien": "cost_level = 0",
+   "so_ha_uu_tien": 16
   },
   {
    "nhom": "Ngân sách",
@@ -1078,13 +1096,12 @@
    "gia_tri": "Vừa phải",
    "khoa": "Hạ ưu tiên chi phí mức 3; Pal hỏi lại nếu bố mẹ muốn.",
    "uu_tien": "—",
-   "so_khoa": 2,
+   "so_khoa": 0,
    "so_uu": 0,
-   "vi_du_khoa": [
-    "Tập sức mạnh & phòng gym cho thiếu niên",
-    "Parkour cơ bản (lớp có huấn luyện viên)"
-   ],
-   "hanh_dong": "hạ ưu tiên"
+   "vi_du_khoa": [],
+   "hanh_dong": "hạ ưu tiên",
+   "dk_ha_uu_tien": "cost_level = 3",
+   "so_ha_uu_tien": 2
   },
   {
    "nhom": "Người trông con (bố mẹ chọn, Pal chỉ hỏi để biết)",
@@ -1092,10 +1109,18 @@
    "gia_tri": "Bố mẹ / Ông bà, người giúp việc / Con tự ở nhà / CLB hè bán trú",
    "khoa": "Theo quy tắc R (spec lập lịch): tự ở nhà chỉ còn hoạt động không cần người chơi cùng và ở trong nhà; có người trông thì ưu tiên tự chơi, trong nhà trừ khi có khu an toàn.",
    "uu_tien": "Có ông bà: thêm hoạt động gắn kết thế hệ và gửi kèm câu mẫu CT-03. Có người giúp việc: gửi kèm danh sách dặn dò CT-06.",
-   "so_khoa": null,
-   "so_uu": null,
-   "vi_du_khoa": [],
-   "hanh_dong": "khóa"
+   "so_khoa": 76,
+   "so_uu": 0,
+   "vi_du_khoa": [
+    "HD01-02",
+    "HD01-03",
+    "HD01-04",
+    "HD01-10",
+    "HD01-05"
+   ],
+   "hanh_dong": "khóa",
+   "dk_khoa": "can_nguoi_choi_cung != khong || supervision != khong_can || location không chứa o_nha",
+   "so_ha_uu_tien": 0
   },
   {
    "nhom": "Ngoại lệ",
@@ -1106,7 +1131,8 @@
    "hanh_dong": "",
    "so_khoa": null,
    "so_uu": null,
-   "vi_du_khoa": []
+   "vi_du_khoa": [],
+   "dk_khoa": "ma = HD01-06|HD06-04"
   }
  ],
  "tinh_khi_chuyen_sang_tinh_huong": [
