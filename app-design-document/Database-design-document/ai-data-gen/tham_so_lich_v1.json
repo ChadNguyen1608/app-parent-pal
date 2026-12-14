@@ -1,0 +1,271 @@
+[
+ {
+  "ma": "TS-01",
+  "tham_so": "Giờ ngủ khuyến nghị",
+  "nhom_tuoi": "6–12 tuổi",
+  "gia_tri": "9–12 giờ/đêm",
+  "khoang": "—",
+  "quy_tac": "C1",
+  "nguon": "NG-025, NG-676",
+  "muc_can_cu": "Có nguồn",
+  "ghi_chu": "AASM 2016 (AAP chấp thuận); NSF 2015 cho 6–13 tuổi 9–11 giờ.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-02",
+  "tham_so": "Giờ ngủ khuyến nghị",
+  "nhom_tuoi": "13–18 tuổi",
+  "gia_tri": "8–10 giờ/đêm",
+  "khoang": "—",
+  "quy_tac": "C1",
+  "nguon": "NG-025, NG-676",
+  "muc_can_cu": "Có nguồn",
+  "ghi_chu": "NSF 2015 cho 14–17 tuổi 8–10 giờ.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-03",
+  "tham_so": "Ngưỡng cứng giờ ngủ",
+  "nhom_tuoi": "Tiểu học",
+  "gia_tri": "8 giờ",
+  "khoang": "Không đi dưới",
+  "quy_tac": "C1, QD-34",
+  "nguon": "NG-676",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Tham khảo mức \"không khuyến nghị\" của NSF 2015 (chưa đọc bảng đầy đủ). Chuyên gia nhi xem trước khi phát hành.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-04",
+  "tham_so": "Ngưỡng cứng giờ ngủ",
+  "nhom_tuoi": "THCS",
+  "gia_tri": "7 giờ",
+  "khoang": "Không đi dưới",
+  "quy_tac": "C1, QD-34",
+  "nguon": "NG-676, NG-678",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Thử nghiệm 14–17 tuổi ngủ 6,5 giờ trên giường: tâm trạng, điều hòa cảm xúc kém hơn (NG-678).",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-05",
+  "tham_so": "Ngưỡng cứng giờ ngủ",
+  "nhom_tuoi": "THPT",
+  "gia_tri": "6 giờ",
+  "khoang": "Không đi dưới",
+  "quy_tac": "C1, QD-34",
+  "nguon": "NG-676, NG-677, NG-679",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "7 đêm ngủ 5 giờ làm giảm chú ý, trí nhớ làm việc; chưa hồi sau 2 đêm ngủ bù (NG-677). Áp mùa ôn thi cần chuyên gia nhi duyệt.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-06",
+  "tham_so": "Vùng du di giờ ngủ",
+  "nhom_tuoi": "Tiểu học, THCS",
+  "gia_tri": "45 phút dưới mức khuyến nghị",
+  "khoang": "Tối đa 2 đêm/tuần, không liền nhau; không dưới ngưỡng cứng",
+  "quy_tac": "C1",
+  "nguon": "NG-677, NG-679",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Nguồn chỉ cho thấy thiếu ngủ nhiều đêm có hại và khó bù; con số 45 phút, 2 đêm là mặc định đề xuất.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-07",
+  "tham_so": "Vùng du di giờ ngủ",
+  "nhom_tuoi": "THPT",
+  "gia_tri": "30 phút dưới mức khuyến nghị",
+  "khoang": "Như TS-06; không áp khi bố mẹ đã đặt dưới mức khuyến nghị",
+  "quy_tac": "C1",
+  "nguon": "NG-677, NG-679",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Như TS-06.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-08",
+  "tham_so": "Vận động mỗi ngày",
+  "nhom_tuoi": "5–17 tuổi",
+  "gia_tri": "60 phút, cường độ vừa đến mạnh",
+  "khoang": "Nền sức khỏe, không tính vào tỷ lệ Family bar",
+  "quy_tac": "Q2",
+  "nguon": "NG-028",
+  "muc_can_cu": "Có nguồn",
+  "ghi_chu": "WHO 2020.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-09",
+  "tham_so": "Khối phục hồi sau giờ học",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "20–30 phút",
+  "khoang": "Tối thiểu 15 phút, tính sau khi trừ di chuyển",
+  "quy_tac": "C2",
+  "nguon": "NG-509, NG-510, NG-511, NG-512",
+  "muc_can_cu": "Suy từ nguồn",
+  "ghi_chu": "Nguồn cho thấy mệt đầu óc tích lũy và nghỉ giúp hồi (NT-01); thời lượng là [MĐ].",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-10",
+  "tham_so": "Nghỉ giữa hai khối học thuần",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "15–30 phút nghỉ thật",
+  "khoang": "Di chuyển không tính là nghỉ",
+  "quy_tac": "C3, QD-18",
+  "nguon": "NG-510",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Căn cứ NT-09; con số là mặc định để chỉnh.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-11",
+  "tham_so": "Màn hình giải trí trước giờ ngủ",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "Kết thúc ≥ 60 phút trước giờ tắt đèn; thiết bị ngoài phòng ngủ",
+  "khoang": "Ít nhất 45 phút",
+  "quy_tac": "C6",
+  "nguon": "NG-522, NG-523, NG-524, NG-525, NG-079",
+  "muc_can_cu": "Suy từ nguồn",
+  "ghi_chu": "AAP khuyên tắt màn hình trước ngủ và không để thiết bị trong phòng ngủ, không nêu số phút (NT-06).",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-12",
+  "tham_so": "Chơi tự do không lấp",
+  "nhom_tuoi": "Ngày đi học",
+  "gia_tri": "30–45 phút",
+  "khoang": "Cuối tuần 2 giờ",
+  "quy_tac": "F8",
+  "nguon": "NG-675, NG-014",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "AAP Power of Play nêu giá trị của chơi tự do, không nêu số phút.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-13",
+  "tham_so": "Hoạt động có cấu trúc Pal đề xuất thêm mỗi ngày đi học",
+  "nhom_tuoi": "Tiểu học / THCS / THPT",
+  "gia_tri": "1 / 1–2 / 2",
+  "khoang": "Không cắt dưới thời lượng tối thiểu",
+  "quy_tac": "F8",
+  "nguon": "",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Chưa có nguồn.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu"
+  ]
+ },
+ {
+  "ma": "TS-14",
+  "tham_so": "Mốc khoảng trống",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "< 15′ chỉ chuyển tiếp; 15–30′ ngắn, tự do; 30–45′ thêm hoạt động có cấu trúc ngắn; > 45′ mới có thể chất",
+  "khoang": "Đệm chuyển tiếp 5–10 phút",
+  "quy_tac": "F8",
+  "nguon": "",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Chưa có nguồn.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu"
+  ]
+ },
+ {
+  "ma": "TS-15",
+  "tham_so": "Cách dẫn gợi ý theo lứa tuổi",
+  "nhom_tuoi": "Theo spec thuật toán 4.0",
+  "gia_tri": "Theo bảng QD-21",
+  "khoang": "Mốc chuyển sớm, muộn theo từng con",
+  "quy_tac": "Spec thuật toán 4.0, QD-21",
+  "nguon": "NG-674, NG-257",
+  "muc_can_cu": "Suy từ nguồn",
+  "ghi_chu": "NAEYC DAP chỉ phủ 0–8 tuổi; SDT là cơ chế chung. Mốc chuyển cụ thể là [MĐ].",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu",
+   "nguon"
+  ]
+ },
+ {
+  "ma": "TS-16",
+  "tham_so": "Tỷ lệ học tập / rèn luyện-phát triển / thư giãn (Family bar)",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "Theo D0–D6",
+  "khoang": "—",
+  "quy_tac": "D0–D6",
+  "nguon": "",
+  "muc_can_cu": "Chưa có nguồn",
+  "ghi_chu": "Đã tìm, chưa thấy nguồn khuyến nghị tỷ lệ này.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "muc_can_cu"
+  ]
+ }
+]
