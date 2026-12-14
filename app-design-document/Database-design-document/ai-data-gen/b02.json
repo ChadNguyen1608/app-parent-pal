@@ -263,10 +263,10 @@
    ],
    "an_toan": true,
    "ma_AT": "AT-09 khi có tai nạn",
-   "can_uu_tien": "Con ngồi xe máy không đội mũ bảo hiểm hoặc mũ không vừa; ngồi trước người lái.",
-   "co_the_tot_hon": "Có mũ nhưng lúc đội lúc không, quai chưa cài.",
-   "dang_tot": "Luôn đội mũ vừa cỡ đầu, cài quai; con biết quy tắc qua đường theo tuổi.",
-   "goi_y": "Mua mũ đúng cỡ đầu con, để ở chỗ dễ lấy cạnh cửa; cài quai trước khi lên xe.",
+   "can_uu_tien": "Con ngồi xe máy không đội mũ bảo hiểm hoặc mũ không vừa.",
+   "co_the_tot_hon": "Có mũ nhưng lúc đội lúc không, quai chưa cài; con ngồi phía trước người lái.",
+   "dang_tot": "Luôn đội mũ vừa cỡ đầu, cài quai; con ngồi phía sau người lái; con biết quy tắc qua đường theo tuổi.",
+   "goi_y": "Mua mũ đúng cỡ đầu con, để ở chỗ dễ lấy cạnh cửa; cài quai trước khi lên xe. Khuyến khích con luôn ngồi phía sau người lái, kể cả quãng đường ngắn.",
    "hoat_dong": [
     "HD01-12"
    ],
@@ -278,7 +278,7 @@
     "NG-683"
    ],
    "can_nguon": "Đã đối chiếu: trẻ từ 6 tuổi ngồi xe máy phải đội mũ (NĐ 168/2024); trẻ dưới 6 tuổi được khuyến khích dây đai hoặc ghế; trẻ dưới 10 tuổi và dưới 1,35 m không ngồi hàng ghế trước ô tô (từ 1/1/2026). Chưa đọc văn bản gốc.",
-   "ghi_chu": ""
+   "ghi_chu": "Ngồi phía sau: đề xuất nội bộ (chủ sản phẩm 14/12). Luật không cấm trẻ nhỏ ngồi phía trước, nên Pal khuyến khích, không nói là bắt buộc."
   },
   {
    "ma": "MT02-1",
