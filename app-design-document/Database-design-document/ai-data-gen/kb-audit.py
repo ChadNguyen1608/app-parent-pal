@@ -157,6 +157,9 @@ lack = [r[1] for r in TG if r[0] in ('A', 'B') and not all((r[i] or '').strip() 
 print(f'  Dòng mốc nhóm A, B thiếu mốc ở một cấp học (targets_v3.json): {lack or "không có"}')
 if BT:
     print(f'  Bảng biến thể: {len(BT)} biến thể cho {len({b["ma_hd"] for b in BT})} hoạt động; giai đoạn: {len(GD)}')
+    co_gd = {g.get('ma_bien_the') for g in GD}
+    thieu = [b['ma'] for b in BT if b['ma'] not in co_gd]
+    print(f'  Biến thể chưa có giai đoạn: {len(thieu)}' + (f' (ví dụ {", ".join(thieu[:5])})' if thieu else ''))
 
 if WARN:
     print(f'== Cảnh báo: {len(WARN)}')

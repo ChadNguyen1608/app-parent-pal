@@ -1230,6 +1230,12 @@ for b in BT:  # QD-41 mốc tìm hiểu; QD-43 nếp hằng ngày
         ERR.append(f'bien_the_v1.json {k}: mốc tìm hiểu {m} phải nhỏ hơn tổng số buổi của giai đoạn 1 ({g1["nhip_mac_dinh"]} × {g1["thoi_luong_du_kien"]})')
     if (eff(b, 's_max') or 99) <= 15 and (eff(b, 'w_min') or 0) >= 3 and b.get('la_nep') is None:
         WARN.append(f'bien_the_v1.json {k}: ngắn và lặp nhiều lần mỗi tuần, có phải nếp hằng ngày không (ô "Là nếp hằng ngày" trống)')
+    # KA-08: tổng một buổi = s_min + chuẩn bị + dọn dẹp + tắm (dọn dẹp không gồm tắm; chưa tính đi lại).
+    # Biến thể không phải học thêm mà tổng > 90 phút thì chỉ xếp cuối tuần.
+    for g in GD_BY.get(k, []):
+        tong = (eff(b, 's_min') or 0) + (g.get('thoi_gian_chuan_bi') or 0) + (g.get('thoi_gian_don_dep') or 0) + (eff(b, 'phut_tam_sau') or 0)
+        if tong > 90 and eff(b, 'khoi_lich') != 'hoc_them' and eff(b, 'loai_ngay') != 'cuoi_tuan':
+            ERR.append(f'giai_doan_v1.json {g["ma"]}: tổng một buổi {tong} phút > 90 mà loại ngày không phải cuối tuần (KA-08)')
 
 # ================================================================ Tham số xếp lịch và nguồn (KD-08: HO-15, HO-16, HO-18)
 FTS = 'cau-truc-tham-so-lich.xlsx'
