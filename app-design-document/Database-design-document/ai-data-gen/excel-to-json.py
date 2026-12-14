@@ -714,9 +714,90 @@ def kd(x):
     return f'{m}#{occ[m]}'
 
 
+# Điều kiện máy đọc trên cột Bảng 3 (KD-03, 14/12/2026). Cú pháp:
+#   nhóm || nhóm   (HOẶC);  trong nhóm: vế ; vế  (VÀ);  vế = "trường phép giá_trị", giá_trị "a|b" = một trong.
+#   phép: = != >= <= > < chứa "không chứa". Trường danh sách (location, tod) so theo từng mục.
+DK_OPS = ['không chứa', 'chứa', '>=', '<=', '!=', '=', '>', '<']
+DK_FIELDS = {'location', 'space', 'cost_level', 'can_nguoi_choi_cung', 'supervision', 's_min', 's_max', 'khoi_lich',
+             'participants', 'intensity', 'tod', 'loai_ngay', 'dung_man_hinh', 'coach', 'ma'}
+
+
+def dk_parse(s):
+    out = []
+    for g in [x.strip() for x in (s or '').split('||') if x.strip()]:
+        grp = []
+        for c in [x.strip() for x in g.split(';') if x.strip()]:
+            op = next((o for o in DK_OPS if f' {o} ' in f' {c} '), None)
+            if not op:
+                raise ValueError(f'vế "{c}" thiếu phép so sánh')
+            f, v = [x.strip() for x in c.split(f' {op} ', 1)]
+            if f not in DK_FIELDS:
+                raise ValueError(f'trường "{f}" không có; chỉ nhận {", ".join(sorted(DK_FIELDS))}')
+            grp.append((f, op, v.split('|')))
+        out.append(grp)
+    return out
+
+
+def dk_val(a, f):
+    if f == 'ma':
+        return [a['code']]
+    v = a.get(f)
+    if f in ('location', 'tod'):
+        return [x.strip() for x in (v or '').split(',') if x.strip()]
+    return v
+
+
+def dk_match(a, parsed):
+    def one(f, op, vs):
+        v = dk_val(a, f)
+        if op in ('chứa', 'không chứa'):
+            hit = any(x in (v or []) for x in vs)
+            return hit if op == 'chứa' else not hit
+        if isinstance(v, list):
+            v = ', '.join(v)
+        if op in ('=', '!='):
+            hit = str(v).lower() in [x.lower() for x in vs] if v is not None else 'none' in [x.lower() for x in vs]
+            return hit if op == '=' else not hit
+        if v is None:
+            return False
+        n = float(vs[0])
+        return {'>=': v >= n, '<=': v <= n, '>': v > n, '<': v < n}[op]
+    return any(all(one(*c) for c in g) for g in parsed)
+
+
+def dk_col(field):
+    def f(v, r, row, col):
+        s = txt(v)
+        try:
+            dk_parse(s)
+        except ValueError as e:
+            ERR.append(f'{where(L, row, col)}: {e}')
+            return None
+        return [(field, s or None)]
+    return f
+
+
+DK_COLS = {'Điều kiện khóa / dời (máy đọc)': 'dk_khoa', 'Điều kiện hạ ưu tiên (máy đọc)': 'dk_ha_uu_tien',
+           'Điều kiện ưu tiên (máy đọc)': 'dk_uu_tien'}
 sync('b02.json', B2['tham_so'], '__k', rows, L, {
-    'Câu hỏi': T('nhom'), 'Giá trị': T('gia_tri'), 'Hành động': T('hanh_dong'), 'Luật': T('khoa'), 'Luật ưu tiên': T('uu_tien')},
+    'Câu hỏi': T('nhom'), 'Giá trị': T('gia_tri'), 'Hành động': T('hanh_dong'), 'Luật': T('khoa'), 'Luật ưu tiên': T('uu_tien'),
+    **{h: dk_col(f) for h, f in DK_COLS.items()}},
     key_of=kd, new_record=lambda k: {'ma': k.split('#')[0], '__k': k})
+# Bộ đếm trong repo: số hoạt động bị khóa / dời, hạ ưu tiên, được ưu tiên (ngoại lệ AN_TOAN không bao giờ bị khóa)
+LIVE_A = [a for a in DATA['activities_v5.json'] if a.get('trang_thai') != 'chuyen_sang_cong_cu']
+NGOAI_LE = set()
+for p in B2['tham_so']:
+    if p['ma'] == 'AN_TOAN' and p.get('dk_khoa'):
+        NGOAI_LE = {a['code'] for a in LIVE_A if dk_match(a, dk_parse(p['dk_khoa']))}
+AUTO2 = {'sheet': 'tự đếm từ điều kiện máy đọc'}
+for p in B2['tham_so']:
+    if p['ma'] == 'AN_TOAN' or not (p.get('dk_khoa') or p.get('dk_uu_tien') or p.get('dk_ha_uu_tien')):
+        continue
+    kh = [a for a in LIVE_A if p.get('dk_khoa') and dk_match(a, dk_parse(p['dk_khoa'])) and a['code'] not in NGOAI_LE]
+    ha = [a for a in LIVE_A if p.get('dk_ha_uu_tien') and dk_match(a, dk_parse(p['dk_ha_uu_tien'])) and a['code'] not in NGOAI_LE]
+    uu = [a for a in LIVE_A if p.get('dk_uu_tien') and dk_match(a, dk_parse(p['dk_uu_tien']))]
+    for f, v in [('so_khoa', len(kh)), ('so_ha_uu_tien', len(ha)), ('so_uu', len(uu)), ('vi_du_khoa', [a['code'] for a in kh[:5]])]:
+        apply('b02.json', p['__k'], p, f, v, AUTO2, '-', f)
 for p in B2['tham_so']:
     p.pop('__k', None)
 comments(rows, L)
