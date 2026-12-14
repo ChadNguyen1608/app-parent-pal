@@ -2097,7 +2097,9 @@
   "w_min": null,
   "w_max": null,
   "phut_tam_sau": null,
-  "net": null,
+  "net": [
+   "cam_thu_tham_my"
+  ],
   "net_chinh": null,
   "la_nep": null,
   "phuong_an_mua": null,
@@ -2113,6 +2115,7 @@
    "mac_dinh",
    "mo_ta",
    "moc_tim_hieu",
+   "net",
    "ten"
   ]
  },
