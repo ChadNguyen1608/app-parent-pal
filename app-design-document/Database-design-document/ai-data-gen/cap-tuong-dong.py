@@ -45,7 +45,7 @@ def ghep(b):
 
 
 def nets(v):
-    s = set(v.get('net') or [])
+    s = set(v.get('net') or []) | set(v.get('net_chinh') or [])  # nét chính luôn là nét của hoạt động
     for f, val, n in NET_SUY_RA:
         x = v.get(f)
         if f == 'location':
