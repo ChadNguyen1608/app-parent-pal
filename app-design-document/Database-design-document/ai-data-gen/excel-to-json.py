@@ -381,9 +381,13 @@ def how(v, r, row, col):
     return [] if same(old, txt(v)) else [('how', txt(v))]
 
 
+TOOL_COLS = {'Phương pháp': 'models', 'Ai dùng': 'who', 'Lúc dùng': 'tod', 'Thời lượng': 'dur', 'Tần suất': 'freq',
+             'Tình huống': 'sit', 'Hoạt động dùng kèm': 'acts', 'Chống chỉ định, lưu ý': 'contra', 'Ở Việt Nam': 'vn',
+             'Bằng chứng': 'ev', 'Tránh khi (tình huống)': 'avoid', 'Ghi chú': 'note'}
 sync('tools_v5.json', TO, 'code', rows, L, {
     'Tên': RENAME(), 'Tên cũ': ten_cu, 'Loại': loai, 'Cách dùng': how, 'Lưu ý theo tuổi': T('luu_y'),
-    'Tuổi': T('age'), 'Nguồn': nguon('nguon', 'chưa ghi nguồn')})
+    'Tuổi': T('age'), 'Nguồn': nguon('nguon', 'chưa ghi nguồn'), **{h: T(f) for h, f in TOOL_COLS.items()}})
+red_cells('tools_v5.json', 'cau-truc-bang-04-phuong-phap.xlsx', 'Dụng cụ', 'Mã', {'Tuổi': 'age', **TOOL_COLS})
 comments(rows, L)
 fill_all()
 
