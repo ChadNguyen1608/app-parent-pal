@@ -642,7 +642,9 @@
   "net_chinh": [
    "van_dong",
    "doi_khang"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 5,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-11",
@@ -751,7 +753,9 @@
   "net_chinh": [
    "doi_khang",
    "van_dong"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 6,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-06",
@@ -857,9 +861,10 @@
    "co_luat_ro"
   ],
   "net_chinh": [
-   "van_dong",
-   "luyen_lap"
-  ]
+   "van_dong"
+  ],
+  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-07",
@@ -1624,7 +1629,9 @@
   "net_chinh": [
    "chien_thuat",
    "doi_khang"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 5,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD02-04",
@@ -1729,8 +1736,10 @@
   ],
   "net_chinh": [
    "chien_thuat",
-   "nhom"
-  ]
+   "doc_y_nguoi_khac"
+  ],
+  "tuoi_nho_nhat_bien_the": 4,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD02-10",
@@ -1825,9 +1834,10 @@
    "co_luat_ro"
   ],
   "net_chinh": [
-   "mot_minh",
-   "luyen_lap"
-  ]
+   "lap_ke_hoach"
+  ],
+  "tuoi_nho_nhat_bien_the": 4,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD02-05",
@@ -2673,7 +2683,9 @@
   "net_chinh": [
    "san_pham",
    "cam_thu_tham_my"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 2,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD03-04",
@@ -2971,8 +2983,10 @@
   ],
   "net_chinh": [
    "san_pham",
-   "luyen_lap"
-  ]
+   "cam_thu_tham_my"
+  ],
+  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD03-07",
@@ -3406,7 +3420,9 @@
   ],
   "net_chinh": [
    "san_pham"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 2,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD04-02",
@@ -3921,7 +3937,9 @@
   "net_chinh": [
    "san_pham",
    "lap_ke_hoach"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 5,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD04-07",
@@ -5592,7 +5610,9 @@
   "net_chinh": [
    "cham_soc",
    "ngoai_troi"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD06-06",
@@ -6222,9 +6242,10 @@
   "lam_chung_anh_chi_em": "khong",
   "net": [],
   "net_chinh": [
-   "van_dong",
-   "luyen_lap"
-  ]
+   "van_dong"
+  ],
+  "tuoi_nho_nhat_bien_the": 5,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-15",
@@ -6323,8 +6344,10 @@
   "net": [],
   "net_chinh": [
    "van_dong",
-   "nhom"
-  ]
+   "ngoai_troi"
+  ],
+  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-16",
@@ -6427,7 +6450,9 @@
   ],
   "net_chinh": [
    "van_dong"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-17",
@@ -6637,9 +6662,10 @@
    "doc_y_nguoi_khac"
   ],
   "net_chinh": [
-   "doc_y_nguoi_khac",
-   "tinh"
-  ]
+   "doc_y_nguoi_khac"
+  ],
+  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD02-12",
@@ -7202,9 +7228,11 @@
    "doc_y_nguoi_khac"
   ],
   "net_chinh": [
-   "nhom",
-   "lap_ke_hoach"
-  ]
+   "lap_ke_hoach",
+   "doc_y_nguoi_khac"
+  ],
+  "tuoi_nho_nhat_bien_the": 4,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD05-13",
@@ -7598,7 +7626,9 @@
   ],
   "net_chinh": [
    "san_pham"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 6,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD05-17",
@@ -7961,7 +7991,9 @@
   ],
   "net_chinh": [
    "cham_soc"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 4,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-18",
@@ -8170,8 +8202,10 @@
   ],
   "net_chinh": [
    "van_dong",
-   "nhom"
-  ]
+   "co_thang_thua"
+  ],
+  "tuoi_nho_nhat_bien_the": 6,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD01-20",
@@ -8385,7 +8419,9 @@
   "net_chinh": [
    "van_dong",
    "cam_thu_tham_my"
-  ]
+  ],
+  "tuoi_nho_nhat_bien_the": 7,
+  "tuoi_lon_nhat_bien_the": null
  },
  {
   "code": "HD02-14",

@@ -63,7 +63,8 @@ def load(name):
 
 
 DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
-                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json', 'tham_so_lich_v1.json']}
+                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json',
+                             'bien_the_v1.json', 'giai_doan_v1.json', 'cap_tuong_dong_v1.json', 'net_con_thich_v1.json', 'tham_so_lich_v1.json']}
 DIRTY = set()
 
 
@@ -1020,6 +1021,215 @@ def targets_sheet():
 
 
 targets_sheet()
+
+# ================================================================ Biến thể, giai đoạn, cấp tương đồng, nét con thích (KD-08; HO-02, 03, 04, 05, 09, 20)
+FB = 'cau-truc-bang-bien-the-giai-doan.xlsx'
+BT, GD, CT, NC = (DATA[n] for n in ('bien_the_v1.json', 'giai_doan_v1.json', 'cap_tuong_dong_v1.json', 'net_con_thich_v1.json'))
+HD_LIVE = {a['code'] for a in A if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
+PARTI, CANCUNG = {'mot_minh', 'hai_nguoi', 'nhom'}, {'khong', 'nguoi_lon', 'ai_cung_duoc'}
+GIAMSAT = {'khong_can', 'nguoi_lon_gan', 'nguoi_lon_kem_sat', 'huan_luyen_vien'}
+DIADIEM = {'o_nha', 'trong_nha', 'ngoai_troi', 'noi_cong_cong', 'co_so_chuyen'}
+CHU_KY = {'buoi': 'buổi', 'tuan': 'tuần', 'thang': 'tháng', 'khoa': 'khóa'}
+
+
+def OPT(fn):
+    """Ô trống = giống hoạt động gốc (None)."""
+    def f(v, r, row, col):
+        return [(fn.__field__, None)] if not txt(v) else fn(v, r, row, col)
+    return f
+
+
+def opt_enum(field, labels):
+    g = ENUM(field, labels); g.__field__ = field
+    return OPT(g)
+
+
+def opt_bool(field):
+    g = BOOL(field); g.__field__ = field
+    return OPT(g)
+
+
+def opt_set(field, allowed, many=False):
+    def f(v, r, row, col):
+        xs = split(v, ', ')
+        bad = [x for x in xs if x not in allowed]
+        if bad or (xs and not many and len(xs) > 1):
+            ERR.append(f'{where(L, row, col)}: giá trị {bad or xs} không hợp lệ; chỉ nhận {", ".join(sorted(allowed))}')
+            return None
+        return [(field, ', '.join(xs) or None)]
+    return f
+
+
+def ref_in(field, allowed, label, many=False):
+    def f(v, r, row, col):
+        xs = split(v, ', ')
+        bad = [x for x in xs if x not in allowed()]
+        if bad:
+            ERR.append(f'{where(L, row, col)}: không có {label} {bad}')
+            return None
+        return [(field, xs if many else (xs[0] if xs else None))]
+    return f
+
+
+def opt_codes(field, allowed, hi=99):
+    """Ô trống = lấy của gốc (None); "không" = danh sách rỗng."""
+    def f(v, r, row, col):
+        s = txt(v)
+        if not s:
+            return [(field, None)]
+        if s == 'không':
+            return [(field, [])]
+        return CODES(field, allowed, 1, hi)(v, r, row, col)
+    return f
+
+
+def opt_tod(v, r, row, col):
+    return [('tod', None)] if not txt(v) else khung_gio(v, r, row, col)
+
+
+rows, L = open_sheet(FB, 'Biến thể', 'Mã')
+BT_MAP = {'Hoạt động gốc': 'ma_hd', 'Tên biến thể': 'ten', 'Mặc định': 'mac_dinh', 'Mô tả': 'mo_ta', 'Người tham gia': 'participants',
+          'Cần người chơi cùng': 'can_nguoi_choi_cung', 'Giám sát': 'supervision', 'Có huấn luyện viên': 'coach', 'Khối lịch': 'khoi_lich',
+          'Địa điểm': 'location', 'Phút ít nhất': 's_min', 'Phút nhiều nhất': 's_max', 'Rèn luyện %': 'hon_hop_ren_luyen',
+          'Giải trí %': 'hon_hop_giai_tri', 'Nghỉ %': 'hon_hop_nghi', 'Dùng màn hình': 'dung_man_hinh', 'Mang theo được': 'mang_theo_duoc',
+          'Tuổi phù hợp từ': 'tuoi_tu', 'Tuổi phù hợp đến': 'tuoi_den', 'Thử có điều kiện từ': 'thu_co_dieu_kien_tu', 'Điều kiện thử': 'dieu_kien_thu',
+          'Điều kiện an toàn': 'dieu_kien_an_toan', 'Làm chung anh chị em': 'lam_chung_anh_chi_em', 'Chênh tuổi tối đa (năm)': 'chenh_tuoi_toi_da',
+          'Giao vai theo tuổi': 'giao_vai', 'Một người lớn trông hai con': 'mot_nguoi_lon_hai_con', 'Nguồn': 'nguon',
+          'Loại tải': 'loai_tai', 'Có cảm xúc mạnh': 'cam_xuc', 'Cường độ': 'intensity', 'Vận động nhẹ': 'van_dong_nhe',
+          'Buổi/tuần ít nhất': 'w_min', 'Buổi/tuần nhiều nhất': 'w_max', 'Phút tắm sau': 'phut_tam_sau', 'Nét': 'net',
+          'Nét chính': 'net_chinh', 'Là nếp hằng ngày': 'la_nep', 'Phương án ngày mưa': 'phuong_an_mua', 'Khung giờ': 'tod',
+          'Loại ngày': 'loai_ngay', 'Mốc tìm hiểu (buổi)': 'moc_tim_hieu'}
+sync('bien_the_v1.json', BT, 'ma', rows, L, {
+    'Hoạt động gốc': ref_in('ma_hd', lambda: HD_LIVE, 'hoạt động'), 'Tên biến thể': T('ten'), 'Mặc định': BOOL('mac_dinh'),
+    'Mô tả': T('mo_ta'), 'Người tham gia': opt_set('participants', PARTI), 'Cần người chơi cùng': opt_set('can_nguoi_choi_cung', CANCUNG),
+    'Giám sát': opt_set('supervision', GIAMSAT), 'Có huấn luyện viên': opt_bool('coach'), 'Khối lịch': opt_enum('khoi_lich', KHOI_LICH),
+    'Địa điểm': opt_set('location', DIADIEM, many=True), 'Phút ít nhất': INT('s_min'), 'Phút nhiều nhất': INT('s_max'),
+    'Rèn luyện %': INT('hon_hop_ren_luyen'), 'Giải trí %': INT('hon_hop_giai_tri'), 'Nghỉ %': INT('hon_hop_nghi'),
+    'Dùng màn hình': opt_enum('dung_man_hinh', MAN_HINH), 'Mang theo được': opt_bool('mang_theo_duoc'),
+    'Tuổi phù hợp từ': INT('tuoi_tu'), 'Tuổi phù hợp đến': INT('tuoi_den'), 'Thử có điều kiện từ': INT('thu_co_dieu_kien_tu'),
+    'Điều kiện thử': T('dieu_kien_thu'), 'Điều kiện an toàn': T('dieu_kien_an_toan'),
+    'Làm chung anh chị em': opt_enum('lam_chung_anh_chi_em', LAM_CHUNG), 'Chênh tuổi tối đa (năm)': INT('chenh_tuoi_toi_da'),
+    'Giao vai theo tuổi': T('giao_vai'), 'Một người lớn trông hai con': T('mot_nguoi_lon_hai_con'), 'Nguồn': T('nguon'),
+    'Loại tải': opt_enum('loai_tai', LOAI_TAI), 'Có cảm xúc mạnh': opt_bool('cam_xuc'),
+    'Cường độ': opt_set('intensity', {'nhe', 'vua', 'manh'}), 'Vận động nhẹ': opt_bool('van_dong_nhe'),
+    'Buổi/tuần ít nhất': INT('w_min'), 'Buổi/tuần nhiều nhất': INT('w_max'), 'Phút tắm sau': INT('phut_tam_sau'),
+    'Nét': opt_codes('net', NET_MOI), 'Nét chính': opt_codes('net_chinh', NET_MOI | NET_SUY, 2),
+    'Là nếp hằng ngày': opt_bool('la_nep'), 'Phương án ngày mưa': ref_in('phuong_an_mua', lambda: HD_LIVE, 'hoạt động'),
+    'Khung giờ': opt_tod, 'Loại ngày': opt_enum('loai_ngay', LOAI_NGAY), 'Mốc tìm hiểu (buổi)': INT('moc_tim_hieu')},
+    new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('bien_the_v1.json', FB, 'Biến thể', 'Mã', {k: v for k, v in BT_MAP.items() if v != 'ma_hd'})
+AGE = {a['code']: a for a in A}
+for b in BT:
+    a, k = AGE.get(b.get('ma_hd')) or {}, b['ma']
+    if not k.startswith(f'{b.get("ma_hd")}:'):
+        ERR.append(f'bien_the_v1.json {k}: mã biến thể phải bắt đầu bằng "{b.get("ma_hd")}:"')
+    if b.get('thu_co_dieu_kien_tu') is not None and (b.get('thu_co_dieu_kien_tu') >= (b.get('tuoi_tu') or a.get('age_min') or 99) or not b.get('dieu_kien_thu')):
+        ERR.append(f'bien_the_v1.json {k}: "Thử có điều kiện từ" phải nhỏ hơn tuổi phù hợp và có ghi điều kiện thử')
+    hh = [b.get(x) for x in ('hon_hop_ren_luyen', 'hon_hop_giai_tri', 'hon_hop_nghi')]
+    if any(x is not None for x in hh) and (None in hh or sum(hh) != 100):
+        ERR.append(f'bien_the_v1.json {k}: hỗn hợp phải đủ ba số, tổng 100 (đang là {hh})')
+    coach = b['coach'] if b.get('coach') is not None else a.get('coach')
+    if coach and (b.get('khoi_lich') or a.get('khoi_lich')) != 'hoc_them':
+        WARN.append(f'bien_the_v1.json {k}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
+for hd in sorted({b.get('ma_hd') for b in BT}):
+    n = sum(1 for b in BT if b.get('ma_hd') == hd and b.get('mac_dinh'))
+    if n != 1:
+        ERR.append(f'bien_the_v1.json {hd}: cần đúng một biến thể "Mặc định = có" (đang có {n})')
+
+
+def eff(b, f):
+    """Giá trị đã ghép: biến thể → hoạt động gốc."""
+    return b[f] if b.get(f) is not None else (AGE.get(b.get('ma_hd')) or {}).get(f)
+
+
+GD_BY = {}
+for g in GD:
+    GD_BY.setdefault(g.get('ma_bien_the'), []).append(g)
+for b in BT:  # KA-03: cảnh báo, không chặn
+    k = b['ma']
+    if (eff(b, 'hon_hop_ren_luyen') or 0) >= 60 and eff(b, 'loai_tai') == 'nhe':
+        WARN.append(f'bien_the_v1.json {k}: rèn luyện ≥ 60% mà loại tải là nhẹ')
+    if b.get('coach') and b.get('cam_xuc') is None:
+        WARN.append(f'bien_the_v1.json {k}: có huấn luyện viên mà ô "Có cảm xúc mạnh" để trống')
+    if b.get('participants') == 'mot_minh' and b.get('net') is None and 'doi_khang' in (eff(b, 'net') or []):
+        WARN.append(f'bien_the_v1.json {k}: một mình mà nét (lấy từ gốc) còn đối kháng')
+    for g in GD_BY.get(k, []):
+        lo, hi = eff(b, 'w_min'), eff(b, 'w_max')
+        if None not in (lo, hi, g.get('nhip_mac_dinh')) and not lo <= g['nhip_mac_dinh'] <= hi:
+            WARN.append(f'giai_doan_v1.json {g["ma"]}: nhịp {g["nhip_mac_dinh"]} buổi/tuần nằm ngoài {lo}–{hi} của biến thể')
+# KA-04: tuổi theo biến thể, tự tính vào hoạt động (giữ nguyên age_min, age_max)
+AUTO = {'sheet': 'tự tính từ sheet Biến thể'}
+for a in A:
+    vs = [b for b in BT if b.get('ma_hd') == a['code']]
+    if not vs:
+        continue
+    lo = [b['thu_co_dieu_kien_tu'] if b.get('thu_co_dieu_kien_tu') is not None else eff(b, 'tuoi_tu') if b.get('tuoi_tu') is not None else a.get('age_min') for b in vs]
+    hi = [b['tuoi_den'] if b.get('tuoi_den') is not None else a.get('age_max') for b in vs]
+    apply('activities_v5.json', a['code'], a, 'tuoi_nho_nhat_bien_the', min(lo), AUTO, '-', 'Tuổi phù hợp từ / Thử có điều kiện từ')
+    apply('activities_v5.json', a['code'], a, 'tuoi_lon_nhat_bien_the', None if None in hi else max(hi), AUTO, '-', 'Tuổi phù hợp đến')
+
+rows, L = open_sheet(FB, 'Giai đoạn', 'Mã')
+GD_MAP = {'Biến thể': 'ma_bien_the', 'Thứ tự': 'thu_tu', 'Tên giai đoạn': 'ten', 'Mục tiêu': 'muc_tieu', 'Cách nhận biết xong': 'cach_nhan_biet_xong',
+          'Nhịp (buổi/tuần)': 'nhip_mac_dinh', 'Thời lượng dự kiến (tuần)': 'thoi_luong_du_kien', 'Phút buổi tiểu học': 'phut_th',
+          'Phút buổi THCS': 'phut_thcs', 'Phút buổi THPT': 'phut_thpt', 'Chuẩn bị (phút)': 'thoi_gian_chuan_bi', 'Dọn dẹp (phút)': 'thoi_gian_don_dep',
+          'Chu kỳ thay đổi': 'chu_ky_thay_doi', 'Giai đoạn tiếp': 'giai_doan_tiep', 'Nguồn': 'nguon'}
+
+
+def phut(field):
+    def f(v, r, row, col):
+        s = txt(v).replace('-', '–')
+        if s and not re.fullmatch(r'\d+–\d+–\d+', s):
+            ERR.append(f'{where(L, row, col)}: ghi dạng "ít nhất–thường–nhiều nhất", ví dụ 20–30–45')
+            return None
+        return [(field, s or None)]
+    return f
+
+
+sync('giai_doan_v1.json', GD, 'ma', rows, L, {
+    'Biến thể': ref_in('ma_bien_the', lambda: {b['ma'] for b in BT}, 'biến thể'), 'Thứ tự': INT('thu_tu'), 'Tên giai đoạn': T('ten'),
+    'Mục tiêu': T('muc_tieu'), 'Cách nhận biết xong': T('cach_nhan_biet_xong'), 'Nhịp (buổi/tuần)': INT('nhip_mac_dinh'),
+    'Thời lượng dự kiến (tuần)': INT('thoi_luong_du_kien'), 'Phút buổi tiểu học': phut('phut_th'), 'Phút buổi THCS': phut('phut_thcs'),
+    'Phút buổi THPT': phut('phut_thpt'), 'Chuẩn bị (phút)': INT('thoi_gian_chuan_bi'), 'Dọn dẹp (phút)': INT('thoi_gian_don_dep'),
+    'Chu kỳ thay đổi': ENUM('chu_ky_thay_doi', CHU_KY),
+    'Giai đoạn tiếp': ref_in('giai_doan_tiep', lambda: {g['ma'] for g in GD}, 'giai đoạn'), 'Nguồn': T('nguon')},
+    new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('giai_doan_v1.json', FB, 'Giai đoạn', 'Mã', {k: v for k, v in GD_MAP.items() if v != 'ma_bien_the'})
+for g in GD:
+    if not g['ma'].startswith(f'{g.get("ma_bien_the")}#'):
+        ERR.append(f'giai_doan_v1.json {g["ma"]}: mã giai đoạn phải bắt đầu bằng "{g.get("ma_bien_the")}#"')
+    if not g.get('cach_nhan_biet_xong'):
+        ERR.append(f'giai_doan_v1.json {g["ma"]}: thiếu "Cách nhận biết xong" (D-90)')
+
+rows, L = open_sheet(FB, 'Cấp tương đồng', 'Mã')
+CT_MAP = {'Cấp': 'cap', 'Tên': 'ten', 'Định nghĩa': 'dinh_nghia', 'Luật (máy đọc)': 'luat', 'Câu mẫu Pal': 'cau_mau'}
+sync('cap_tuong_dong_v1.json', CT, 'ma', rows, L, {
+    'Cấp': INT('cap'), 'Tên': T('ten'), 'Định nghĩa': T('dinh_nghia'), 'Luật (máy đọc)': T('luat'), 'Câu mẫu Pal': T('cau_mau')},
+    new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('cap_tuong_dong_v1.json', FB, 'Cấp tương đồng', 'Mã', CT_MAP)
+
+rows, L = open_sheet(FB, 'Nét con thích', 'Mã')
+NC_MAP = {'Thứ tự': 'thu_tu', 'Nút cho bố mẹ': 'cau_bo_me', 'Nút cho con': 'cau_con', 'Nét': 'net', 'Biến thể gợi ý': 'bien_the',
+          'Người cùng chơi': 'nguoi_cung_choi'}
+NGUOI_CUNG = {'bo_me', 'anh_chi_em', 'ban', 'mot_minh'}
+sync('net_con_thich_v1.json', NC, 'ma', rows, L, {
+    'Hoạt động': ref_in('ma_hd', lambda: HD_LIVE, 'hoạt động'), 'Thứ tự': INT('thu_tu'), 'Nút cho bố mẹ': T('cau_bo_me'),
+    'Nút cho con': T('cau_con'), 'Nét': lambda v, r, row, col: [('net', [])] if txt(v) in ('', 'không') else CODES('net', NET_MOI | NET_SUY, 1, 3)(v, r, row, col),
+    'Người cùng chơi': opt_set('nguoi_cung_choi', NGUOI_CUNG),
+    'Biến thể gợi ý': ref_in('bien_the', lambda: {b['ma'] for b in BT}, 'biến thể')},
+    new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('net_con_thich_v1.json', FB, 'Nét con thích', 'Mã', NC_MAP)
+for x in NC:  # QD-42: mỗi nút có nét hoặc người cùng chơi
+    if not x.get('net') and not x.get('nguoi_cung_choi'):
+        ERR.append(f'net_con_thich_v1.json {x["ma"]}: cần ít nhất Nét hoặc Người cùng chơi')
+for b in BT:  # QD-41 mốc tìm hiểu; QD-43 nếp hằng ngày
+    k, m = b['ma'], b.get('moc_tim_hieu')
+    if m is None or not 2 <= m <= 6:
+        ERR.append(f'bien_the_v1.json {k}: "Mốc tìm hiểu (buổi)" phải từ 2 đến 6')
+    g1 = next((g for g in GD if g.get('ma') == f'{k}#1'), None)
+    if m and g1 and g1.get('nhip_mac_dinh') and g1.get('thoi_luong_du_kien') and m >= g1['nhip_mac_dinh'] * g1['thoi_luong_du_kien']:
+        ERR.append(f'bien_the_v1.json {k}: mốc tìm hiểu {m} phải nhỏ hơn tổng số buổi của giai đoạn 1 ({g1["nhip_mac_dinh"]} × {g1["thoi_luong_du_kien"]})')
+    if (eff(b, 's_max') or 99) <= 15 and (eff(b, 'w_min') or 0) >= 3 and b.get('la_nep') is None:
+        WARN.append(f'bien_the_v1.json {k}: ngắn và lặp nhiều lần mỗi tuần, có phải nếp hằng ngày không (ô "Là nếp hằng ngày" trống)')
 
 # ================================================================ Tham số xếp lịch và nguồn (KD-08: HO-15, HO-16, HO-18)
 FTS = 'cau-truc-tham-so-lich.xlsx'
