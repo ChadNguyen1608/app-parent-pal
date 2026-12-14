@@ -64,7 +64,7 @@ def load(name):
 
 DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
                              'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json',
-                             'bien_the_v1.json', 'giai_doan_v1.json', 'cap_tuong_dong_v1.json', 'net_con_thich_v1.json']}
+                             'bien_the_v1.json', 'giai_doan_v1.json', 'cap_tuong_dong_v1.json', 'net_con_thich_v1.json', 'tham_so_lich_v1.json']}
 DIRTY = set()
 
 
@@ -382,9 +382,13 @@ def how(v, r, row, col):
     return [] if same(old, txt(v)) else [('how', txt(v))]
 
 
+TOOL_COLS = {'Phương pháp': 'models', 'Ai dùng': 'who', 'Lúc dùng': 'tod', 'Thời lượng': 'dur', 'Tần suất': 'freq',
+             'Tình huống': 'sit', 'Hoạt động dùng kèm': 'acts', 'Chống chỉ định, lưu ý': 'contra', 'Ở Việt Nam': 'vn',
+             'Bằng chứng': 'ev', 'Tránh khi (tình huống)': 'avoid', 'Ghi chú': 'note'}
 sync('tools_v5.json', TO, 'code', rows, L, {
     'Tên': RENAME(), 'Tên cũ': ten_cu, 'Loại': loai, 'Cách dùng': how, 'Lưu ý theo tuổi': T('luu_y'),
-    'Tuổi': T('age'), 'Nguồn': nguon('nguon', 'chưa ghi nguồn')})
+    'Tuổi': T('age'), 'Nguồn': nguon('nguon', 'chưa ghi nguồn'), **{h: T(f) for h, f in TOOL_COLS.items()}})
+red_cells('tools_v5.json', 'cau-truc-bang-04-phuong-phap.xlsx', 'Dụng cụ', 'Mã', {'Tuổi': 'age', **TOOL_COLS})
 comments(rows, L)
 fill_all()
 
@@ -663,6 +667,9 @@ for lk in (LK_ALIVE, LK_T, LK_M):
 NGN = Lookup('nguồn')
 for k, v in B2['nguon'].items():
     NGN.add(k, v)
+for x in open_sheet(F2, 'Nguồn', 'Mã')[0]:  # nguồn mới thêm ở sheet "Nguồn" dùng được ngay ở 02B
+    if txt(x.get('Mã')):
+        NGN.add(txt(x.get('Mã')), txt(x.get('Nguồn')))
 
 rows, L = open_sheet(F2, '02B', 'Mã')
 sync('b02.json', B2['diem_kiem_tra'], 'ma', rows, L, {
@@ -711,9 +718,90 @@ def kd(x):
     return f'{m}#{occ[m]}'
 
 
+# Điều kiện máy đọc trên cột Bảng 3 (KD-03, 14/12/2026). Cú pháp:
+#   nhóm || nhóm   (HOẶC);  trong nhóm: vế ; vế  (VÀ);  vế = "trường phép giá_trị", giá_trị "a|b" = một trong.
+#   phép: = != >= <= > < chứa "không chứa". Trường danh sách (location, tod) so theo từng mục.
+DK_OPS = ['không chứa', 'chứa', '>=', '<=', '!=', '=', '>', '<']
+DK_FIELDS = {'location', 'space', 'cost_level', 'can_nguoi_choi_cung', 'supervision', 's_min', 's_max', 'khoi_lich',
+             'participants', 'intensity', 'tod', 'loai_ngay', 'dung_man_hinh', 'coach', 'ma'}
+
+
+def dk_parse(s):
+    out = []
+    for g in [x.strip() for x in (s or '').split('||') if x.strip()]:
+        grp = []
+        for c in [x.strip() for x in g.split(';') if x.strip()]:
+            op = next((o for o in DK_OPS if f' {o} ' in f' {c} '), None)
+            if not op:
+                raise ValueError(f'vế "{c}" thiếu phép so sánh')
+            f, v = [x.strip() for x in c.split(f' {op} ', 1)]
+            if f not in DK_FIELDS:
+                raise ValueError(f'trường "{f}" không có; chỉ nhận {", ".join(sorted(DK_FIELDS))}')
+            grp.append((f, op, v.split('|')))
+        out.append(grp)
+    return out
+
+
+def dk_val(a, f):
+    if f == 'ma':
+        return [a['code']]
+    v = a.get(f)
+    if f in ('location', 'tod'):
+        return [x.strip() for x in (v or '').split(',') if x.strip()]
+    return v
+
+
+def dk_match(a, parsed):
+    def one(f, op, vs):
+        v = dk_val(a, f)
+        if op in ('chứa', 'không chứa'):
+            hit = any(x in (v or []) for x in vs)
+            return hit if op == 'chứa' else not hit
+        if isinstance(v, list):
+            v = ', '.join(v)
+        if op in ('=', '!='):
+            hit = str(v).lower() in [x.lower() for x in vs] if v is not None else 'none' in [x.lower() for x in vs]
+            return hit if op == '=' else not hit
+        if v is None:
+            return False
+        n = float(vs[0])
+        return {'>=': v >= n, '<=': v <= n, '>': v > n, '<': v < n}[op]
+    return any(all(one(*c) for c in g) for g in parsed)
+
+
+def dk_col(field):
+    def f(v, r, row, col):
+        s = txt(v)
+        try:
+            dk_parse(s)
+        except ValueError as e:
+            ERR.append(f'{where(L, row, col)}: {e}')
+            return None
+        return [(field, s or None)]
+    return f
+
+
+DK_COLS = {'Điều kiện khóa / dời (máy đọc)': 'dk_khoa', 'Điều kiện hạ ưu tiên (máy đọc)': 'dk_ha_uu_tien',
+           'Điều kiện ưu tiên (máy đọc)': 'dk_uu_tien'}
 sync('b02.json', B2['tham_so'], '__k', rows, L, {
-    'Câu hỏi': T('nhom'), 'Giá trị': T('gia_tri'), 'Hành động': T('hanh_dong'), 'Luật': T('khoa'), 'Luật ưu tiên': T('uu_tien')},
+    'Câu hỏi': T('nhom'), 'Giá trị': T('gia_tri'), 'Hành động': T('hanh_dong'), 'Luật': T('khoa'), 'Luật ưu tiên': T('uu_tien'),
+    **{h: dk_col(f) for h, f in DK_COLS.items()}},
     key_of=kd, new_record=lambda k: {'ma': k.split('#')[0], '__k': k})
+# Bộ đếm trong repo: số hoạt động bị khóa / dời, hạ ưu tiên, được ưu tiên (ngoại lệ AN_TOAN không bao giờ bị khóa)
+LIVE_A = [a for a in DATA['activities_v5.json'] if a.get('trang_thai') != 'chuyen_sang_cong_cu']
+NGOAI_LE = set()
+for p in B2['tham_so']:
+    if p['ma'] == 'AN_TOAN' and p.get('dk_khoa'):
+        NGOAI_LE = {a['code'] for a in LIVE_A if dk_match(a, dk_parse(p['dk_khoa']))}
+AUTO2 = {'sheet': 'tự đếm từ điều kiện máy đọc'}
+for p in B2['tham_so']:
+    if p['ma'] == 'AN_TOAN' or not (p.get('dk_khoa') or p.get('dk_uu_tien') or p.get('dk_ha_uu_tien')):
+        continue
+    kh = [a for a in LIVE_A if p.get('dk_khoa') and dk_match(a, dk_parse(p['dk_khoa'])) and a['code'] not in NGOAI_LE]
+    ha = [a for a in LIVE_A if p.get('dk_ha_uu_tien') and dk_match(a, dk_parse(p['dk_ha_uu_tien'])) and a['code'] not in NGOAI_LE]
+    uu = [a for a in LIVE_A if p.get('dk_uu_tien') and dk_match(a, dk_parse(p['dk_uu_tien']))]
+    for f, v in [('so_khoa', len(kh)), ('so_ha_uu_tien', len(ha)), ('so_uu', len(uu)), ('vi_du_khoa', [a['code'] for a in kh[:5]])]:
+        apply('b02.json', p['__k'], p, f, v, AUTO2, '-', f)
 for p in B2['tham_so']:
     p.pop('__k', None)
 comments(rows, L)
@@ -1127,6 +1215,27 @@ sync('net_con_thich_v1.json', NC, 'ma', rows, L, {
     'Biến thể gợi ý': ref_in('bien_the', lambda: {b['ma'] for b in BT}, 'biến thể')},
     new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
 red_cells('net_con_thich_v1.json', FB, 'Nét con thích', 'Mã', NC_MAP)
+
+# ================================================================ Tham số xếp lịch và nguồn (KD-08: HO-15, HO-16, HO-18)
+FTS = 'cau-truc-tham-so-lich.xlsx'
+TS = DATA['tham_so_lich_v1.json']
+TS_MAP = {'Tham số': 'tham_so', 'Nhóm tuổi, cấp học': 'nhom_tuoi', 'Giá trị mặc định': 'gia_tri',
+          'Khoảng chấp nhận, vùng du di': 'khoang', 'Quy tắc (spec lập lịch)': 'quy_tac', 'Nguồn': 'nguon',
+          'Mức căn cứ': 'muc_can_cu', 'Ghi chú': 'ghi_chu'}
+MUC = {'Có nguồn', 'Suy từ nguồn', '[MĐ]', 'Chưa có nguồn'}
+
+
+def muc(v, r, row, col):
+    if txt(v) not in MUC:
+        ERR.append(f'{where(L, row, col)}: chỉ nhận {", ".join(sorted(MUC))}')
+        return None
+    return [('muc_can_cu', txt(v))]
+
+
+rows, L = open_sheet(FTS, 'Tham số', 'Mã')
+sync('tham_so_lich_v1.json', TS, 'ma', rows, L, {**{h: T(f) for h, f in TS_MAP.items() if f != 'muc_can_cu'}, 'Mức căn cứ': muc},
+     new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('tham_so_lich_v1.json', FTS, 'Tham số', 'Mã', TS_MAP)
 
 apply_red()
 
