@@ -63,7 +63,7 @@ def load(name):
 
 
 DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
-                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json']}
+                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json', 'tham_so_lich_v1.json']}
 DIRTY = set()
 
 
@@ -1020,6 +1020,27 @@ def targets_sheet():
 
 
 targets_sheet()
+
+# ================================================================ Tham số xếp lịch và nguồn (KD-08: HO-15, HO-16, HO-18)
+FTS = 'cau-truc-tham-so-lich.xlsx'
+TS = DATA['tham_so_lich_v1.json']
+TS_MAP = {'Tham số': 'tham_so', 'Nhóm tuổi, cấp học': 'nhom_tuoi', 'Giá trị mặc định': 'gia_tri',
+          'Khoảng chấp nhận, vùng du di': 'khoang', 'Quy tắc (spec lập lịch)': 'quy_tac', 'Nguồn': 'nguon',
+          'Mức căn cứ': 'muc_can_cu', 'Ghi chú': 'ghi_chu'}
+MUC = {'Có nguồn', 'Suy từ nguồn', '[MĐ]', 'Chưa có nguồn'}
+
+
+def muc(v, r, row, col):
+    if txt(v) not in MUC:
+        ERR.append(f'{where(L, row, col)}: chỉ nhận {", ".join(sorted(MUC))}')
+        return None
+    return [('muc_can_cu', txt(v))]
+
+
+rows, L = open_sheet(FTS, 'Tham số', 'Mã')
+sync('tham_so_lich_v1.json', TS, 'ma', rows, L, {**{h: T(f) for h, f in TS_MAP.items() if f != 'muc_can_cu'}, 'Mức căn cứ': muc},
+     new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
+red_cells('tham_so_lich_v1.json', FTS, 'Tham số', 'Mã', TS_MAP)
 
 apply_red()
 
