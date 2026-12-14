@@ -194,9 +194,13 @@
    ],
    "dung_cu": [],
    "phuong_phap": [],
-   "can_nguon": "Cần nguồn chính thức (danh sách an toàn trong nhà theo tuổi).",
+   "can_nguon": "Có nguồn: AAP (đuối nước, ổ điện), tiêu chí ngôi nhà an toàn của Việt Nam. Danh sách theo tuổi chi tiết chưa có nguồn của Bộ Y tế.",
    "ma_AT": "AT-15 (đề xuất); AT-09 khi có triệu chứng cấp",
-   "nguon": [],
+   "nguon": [
+    "NG-696",
+    "NG-697",
+    "NG-695"
+   ],
    "ghi_chu": ""
   },
   {
@@ -217,8 +221,13 @@
    ],
    "dung_cu": [],
    "phuong_phap": [],
-   "nguon": [],
-   "can_nguon": "Cần nguồn chính thức (WHO, Bộ Y tế).",
+   "nguon": [
+    "NG-698",
+    "NG-681",
+    "NG-699",
+    "NG-695"
+   ],
+   "can_nguon": "Có nguồn AAP (ngộ độc, pin cúc áo, nam châm). Số khẩn cấp ở Việt Nam là 115; chưa có tài liệu Bộ Y tế.",
    "ghi_chu": ""
   },
   {
@@ -237,8 +246,12 @@
    "hoat_dong": [],
    "dung_cu": [],
    "phuong_phap": [],
-   "nguon": [],
-   "can_nguon": "Cần nguồn mới (nguồn tìm được là AAP 2001).",
+   "nguon": [
+    "NG-682",
+    "NG-697",
+    "NG-695"
+   ],
+   "can_nguon": "Có nguồn mới thay AAP 2001: chắn cửa sổ, lưới không giữ được trẻ, không kê đồ cạnh cửa sổ.",
    "ghi_chu": ""
   },
   {
@@ -259,8 +272,12 @@
    ],
    "dung_cu": [],
    "phuong_phap": [],
-   "nguon": [],
-   "can_nguon": "Cần đối chiếu quy định giao thông hiện hành về mũ bảo hiểm cho trẻ.",
+   "nguon": [
+    "NG-694",
+    "NG-693",
+    "NG-683"
+   ],
+   "can_nguon": "Đã đối chiếu: trẻ từ 6 tuổi ngồi xe máy phải đội mũ (NĐ 168/2024); trẻ dưới 6 tuổi được khuyến khích dây đai hoặc ghế; trẻ dưới 10 tuổi và dưới 1,35 m không ngồi hàng ghế trước ô tô (từ 1/1/2026). Chưa đọc văn bản gốc.",
    "ghi_chu": ""
   },
   {
@@ -1158,7 +1175,17 @@
   "NG-687": "Raising Children Network 2023 – trẻ kén ăn",
   "NG-688": "AAP 2023 – trẻ ở nhà một mình",
   "NG-689": "Raising Children Network 2023 – chuẩn bị cho con khi có em bé",
-  "NG-690": "UNICEF 2021 – hướng dẫn chính sách AI cho trẻ em"
+  "NG-690": "UNICEF 2021 – hướng dẫn chính sách AI cho trẻ em",
+  "NG-693": "Luật TTATGT đường bộ 2024 – chỗ ngồi của trẻ trên xe",
+  "NG-694": "Nghị định 168/2024 – mũ bảo hiểm cho trẻ từ 6 tuổi",
+  "NG-695": "Bộ LĐ-TB&XH 2011 – tiêu chí ngôi nhà an toàn",
+  "NG-696": "AAP – phòng đuối nước cho trẻ nhỏ",
+  "NG-697": "AAP – an toàn trong nhà cho gia đình có trẻ nhỏ",
+  "NG-698": "AAP – phòng ngộ độc",
+  "NG-699": "AAP – nam châm mạnh",
+  "NG-681": "AAP – pin cúc áo",
+  "NG-682": "Nationwide Children's – phòng ngã từ cửa sổ",
+  "NG-683": "AAP – mũ bảo hiểm khi đạp xe"
  },
  "phan_bien_khong_ap": [
   [

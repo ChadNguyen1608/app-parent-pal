@@ -666,6 +666,9 @@ for lk in (LK_ALIVE, LK_T, LK_M):
 NGN = Lookup('nguồn')
 for k, v in B2['nguon'].items():
     NGN.add(k, v)
+for x in open_sheet(F2, 'Nguồn', 'Mã')[0]:  # nguồn mới thêm ở sheet "Nguồn" dùng được ngay ở 02B
+    if txt(x.get('Mã')):
+        NGN.add(txt(x.get('Mã')), txt(x.get('Nguồn')))
 
 rows, L = open_sheet(F2, '02B', 'Mã')
 sync('b02.json', B2['diem_kiem_tra'], 'ma', rows, L, {
