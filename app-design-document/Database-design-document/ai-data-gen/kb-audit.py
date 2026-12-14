@@ -95,22 +95,21 @@ for a in LIVE:
     if a.get('phuong_an_mua') and a['phuong_an_mua'] not in REG['HD']:
         ERR.append(f'activities_v5.json {a["code"]}: phương án ngày mưa {a["phuong_an_mua"]} không tồn tại')
 
-# QD-42: nét chính chỉ chứa nét nội dung. Lỗi với hoạt động thí điểm (có biến thể) và với biến thể; cảnh báo với phần còn lại.
+# QD-42: nét chính chỉ chứa nét nội dung (lỗi với mọi hoạt động và biến thể, từ 14/12).
 NET_HINH_THUC = {'co_luat_ro', 'luyen_lap', 'tinh', 'mot_minh', 'nhom'}
-THI_DIEM = {b['ma_hd'] for b in BT}
-con_lai = []
 for a in LIVE:
     bad = sorted(set(a.get('net_chinh') or []) & NET_HINH_THUC)
-    if bad and a['code'] in THI_DIEM:
+    if bad:
         ERR.append(f'activities_v5.json {a["code"]}: nét chính có nét hình thức {bad} (QD-42)')
-    elif bad:
-        con_lai.append(a['code'])
 for b in BT:
     bad = sorted(set(b.get('net_chinh') or []) & NET_HINH_THUC)
     if bad:
         ERR.append(f'bien_the_v1.json {b["ma"]}: nét chính có nét hình thức {bad} (QD-42)')
-if con_lai:
-    WARN.append(f'{len(con_lai)} hoạt động ngoài thí điểm còn nét hình thức trong nét chính (QD-42, sửa ở PR sau)')
+# Mỗi hoạt động đang dùng có đúng một biến thể mặc định
+for a in LIVE:
+    md = [b for b in BT if b['ma_hd'] == a['code'] and b.get('mac_dinh')]
+    if BT and len(md) != 1:
+        ERR.append(f'activities_v5.json {a["code"]}: cần đúng 1 biến thể mặc định, đang có {len(md)}')
 
 # Mã nguồn NG-
 src = open(os.path.join(ROOT, 'knowledge', 'ref-kho-nguon.md'), encoding='utf-8').read()
