@@ -9,6 +9,7 @@
    "van_dong"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -27,6 +28,7 @@
    "luyen_lap"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -41,16 +43,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Được đi bể cùng bố mẹ",
   "cau_con": "Con thích đi bơi với bố mẹ",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD01-06:choi",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -65,6 +67,7 @@
    "co_thang_thua"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -83,6 +86,7 @@
    "van_dong"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -101,6 +105,7 @@
    "chien_thuat"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -115,16 +120,16 @@
   "thu_tu": 4,
   "cau_bo_me": "Được chơi với bố mẹ, anh chị",
   "cau_con": "Con thích chơi cùng người nhà",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD01-11:choi",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -139,6 +144,7 @@
    "co_thang_thua"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -158,6 +164,7 @@
    "ngoai_troi"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -172,16 +179,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Được chơi với người nhà",
   "cau_con": "Con thích chơi cùng người nhà",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD01-05:choi",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -195,11 +202,13 @@
    "nhom"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": "ban",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -213,6 +222,7 @@
    "luyen_lap"
   ],
   "bien_the": "HD01-19:tang",
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
@@ -232,6 +242,7 @@
    "van_dong"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -250,6 +261,7 @@
    "luyen_lap"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -268,6 +280,7 @@
    "van_dong"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -286,6 +299,7 @@
    "lap_ke_hoach"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -304,6 +318,7 @@
    "van_dong"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -322,6 +337,7 @@
    "co_luat_ro"
   ],
   "bien_the": "HD01-16:dung_nham",
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
@@ -337,16 +353,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Chơi với anh chị em",
   "cau_con": "Con thích chơi với anh chị em",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD01-16:dung_nham",
+  "nguoi_cung_choi": "anh_chi_em",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -356,15 +372,15 @@
   "thu_tu": 1,
   "cau_bo_me": "Ở cạnh cả nhà",
   "cau_con": "Con thích đi cùng cả nhà",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": null,
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -379,6 +395,7 @@
    "ngoai_troi"
   ],
   "bien_the": "HD01-15:nhiem_vu",
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
@@ -398,6 +415,7 @@
    "doc_y_nguoi_khac"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -417,6 +435,7 @@
    "lap_ke_hoach"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -436,6 +455,7 @@
    "co_thang_thua"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -450,16 +470,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Giải đố một mình",
   "cau_con": "Con thích tự giải thế cờ",
-  "net": [
-   "mot_minh"
-  ],
+  "net": [],
   "bien_the": "HD02-03:the_co",
+  "nguoi_cung_choi": "mot_minh",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -469,16 +489,16 @@
   "thu_tu": 4,
   "cau_bo_me": "Ngồi chơi cạnh bố mẹ, ông bà",
   "cau_con": "Con thích chơi cờ với người nhà",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD02-03:tuong",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -492,6 +512,7 @@
    "chien_thuat"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -510,6 +531,7 @@
    "doc_y_nguoi_khac"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -524,16 +546,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Cả nhà quây quần",
   "cau_con": "Con thích cả nhà cùng chơi",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD02-04:hop_tac",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -543,15 +565,15 @@
   "thu_tu": 1,
   "cau_bo_me": "Tự giải đố một mình",
   "cau_con": "Con thích tự giải câu đố",
-  "net": [
-   "mot_minh"
-  ],
+  "net": [],
   "bien_the": null,
+  "nguoi_cung_choi": "mot_minh",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -565,6 +587,7 @@
    "luyen_lap"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -583,6 +606,7 @@
    "co_luat_ro"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -597,16 +621,16 @@
   "thu_tu": 1,
   "cau_bo_me": "Nghe bố mẹ đọc, ngồi cạnh bố mẹ",
   "cau_con": "Con thích nghe bố mẹ đọc",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD02-11:doc_cung",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -620,6 +644,7 @@
    "doc_y_nguoi_khac"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -635,16 +660,17 @@
   "cau_bo_me": "Đọc truyện một mình",
   "cau_con": "Con thích tự đọc",
   "net": [
-   "mot_minh",
    "tinh"
   ],
   "bien_the": "HD02-11:tu_doc",
+  "nguoi_cung_choi": "mot_minh",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -658,6 +684,7 @@
    "san_pham"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -676,6 +703,7 @@
    "cam_thu_tham_my"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -691,15 +719,16 @@
   "cau_bo_me": "Ngồi yên một mình",
   "cau_con": "Con thích ngồi vẽ một mình",
   "net": [
-   "mot_minh",
    "tinh"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": "mot_minh",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -713,6 +742,7 @@
    "luyen_lap"
   ],
   "bien_the": "HD03-03:lop",
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
@@ -732,6 +762,7 @@
    "luyen_lap"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -750,6 +781,7 @@
    "san_pham"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -768,6 +800,7 @@
    "cam_thu_tham_my"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -787,6 +820,7 @@
    "cam_thu_tham_my"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -805,11 +839,13 @@
    "nhom"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": "ban",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -823,6 +859,7 @@
    "doi_khang"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -841,6 +878,7 @@
    "san_pham"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -859,6 +897,7 @@
    "lap_ke_hoach"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -873,15 +912,15 @@
   "thu_tu": 3,
   "cau_bo_me": "Dùng máy tính",
   "cau_con": "Con thích dùng máy tính",
-  "net": [
-   "mot_minh"
-  ],
+  "net": [],
   "bien_the": null,
+  "nguoi_cung_choi": "mot_minh",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -895,6 +934,7 @@
    "san_pham"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -913,6 +953,7 @@
    "lap_ke_hoach"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -927,16 +968,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Lắp cùng bố mẹ",
   "cau_con": "Con thích lắp với bố mẹ",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD04-01:thu_thach",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -950,6 +991,7 @@
    "san_pham"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -968,6 +1010,7 @@
    "cham_soc"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -982,16 +1025,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Vào bếp cùng bố mẹ",
   "cau_con": "Con thích nấu với bố mẹ",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD05-16:co_bep",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -1005,6 +1048,7 @@
    "doc_y_nguoi_khac"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1023,6 +1067,7 @@
    "lap_ke_hoach"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1037,16 +1082,16 @@
   "thu_tu": 3,
   "cau_bo_me": "Cả nhà quây quần",
   "cau_con": "Con thích cả nhà ngồi cùng",
-  "net": [
-   "nhom"
-  ],
+  "net": [],
   "bien_the": "HD05-12:bua_toi",
+  "nguoi_cung_choi": "bo_me",
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",
    "cau_bo_me",
    "cau_con",
    "net",
+   "nguoi_cung_choi",
    "thu_tu"
   ]
  },
@@ -1060,6 +1105,7 @@
    "cham_soc"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1078,6 +1124,7 @@
    "ngoai_troi"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1096,6 +1143,7 @@
    "kham_pha"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1114,6 +1162,7 @@
    "cham_soc"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1132,6 +1181,7 @@
    "doc_y_nguoi_khac"
   ],
   "bien_the": null,
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cau_bo_me",
@@ -1150,6 +1200,7 @@
    "ngoai_troi"
   ],
   "bien_the": "HD06-10:cong_dong",
+  "nguoi_cung_choi": null,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "bien_the",

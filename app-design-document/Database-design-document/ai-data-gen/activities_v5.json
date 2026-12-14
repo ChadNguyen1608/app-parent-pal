@@ -861,8 +861,7 @@
    "co_luat_ro"
   ],
   "net_chinh": [
-   "van_dong",
-   "luyen_lap"
+   "van_dong"
   ],
   "tuoi_nho_nhat_bien_the": 3,
   "tuoi_lon_nhat_bien_the": null
@@ -1737,7 +1736,7 @@
   ],
   "net_chinh": [
    "chien_thuat",
-   "nhom"
+   "doc_y_nguoi_khac"
   ],
   "tuoi_nho_nhat_bien_the": 4,
   "tuoi_lon_nhat_bien_the": null
@@ -1835,8 +1834,7 @@
    "co_luat_ro"
   ],
   "net_chinh": [
-   "mot_minh",
-   "luyen_lap"
+   "lap_ke_hoach"
   ],
   "tuoi_nho_nhat_bien_the": 4,
   "tuoi_lon_nhat_bien_the": null
@@ -2985,7 +2983,7 @@
   ],
   "net_chinh": [
    "san_pham",
-   "luyen_lap"
+   "cam_thu_tham_my"
   ],
   "tuoi_nho_nhat_bien_the": 3,
   "tuoi_lon_nhat_bien_the": null
@@ -6244,8 +6242,7 @@
   "lam_chung_anh_chi_em": "khong",
   "net": [],
   "net_chinh": [
-   "van_dong",
-   "luyen_lap"
+   "van_dong"
   ],
   "tuoi_nho_nhat_bien_the": 5,
   "tuoi_lon_nhat_bien_the": null
@@ -6347,7 +6344,7 @@
   "net": [],
   "net_chinh": [
    "van_dong",
-   "nhom"
+   "ngoai_troi"
   ],
   "tuoi_nho_nhat_bien_the": 3,
   "tuoi_lon_nhat_bien_the": null
@@ -6665,8 +6662,7 @@
    "doc_y_nguoi_khac"
   ],
   "net_chinh": [
-   "doc_y_nguoi_khac",
-   "tinh"
+   "doc_y_nguoi_khac"
   ],
   "tuoi_nho_nhat_bien_the": 3,
   "tuoi_lon_nhat_bien_the": null
@@ -7232,8 +7228,8 @@
    "doc_y_nguoi_khac"
   ],
   "net_chinh": [
-   "nhom",
-   "lap_ke_hoach"
+   "lap_ke_hoach",
+   "doc_y_nguoi_khac"
   ],
   "tuoi_nho_nhat_bien_the": 4,
   "tuoi_lon_nhat_bien_the": null
@@ -8206,7 +8202,7 @@
   ],
   "net_chinh": [
    "van_dong",
-   "nhom"
+   "co_thang_thua"
   ],
   "tuoi_nho_nhat_bien_the": 6,
   "tuoi_lon_nhat_bien_the": null

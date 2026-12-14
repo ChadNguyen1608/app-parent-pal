@@ -95,6 +95,23 @@ for a in LIVE:
     if a.get('phuong_an_mua') and a['phuong_an_mua'] not in REG['HD']:
         ERR.append(f'activities_v5.json {a["code"]}: phương án ngày mưa {a["phuong_an_mua"]} không tồn tại')
 
+# QD-42: nét chính chỉ chứa nét nội dung. Lỗi với hoạt động thí điểm (có biến thể) và với biến thể; cảnh báo với phần còn lại.
+NET_HINH_THUC = {'co_luat_ro', 'luyen_lap', 'tinh', 'mot_minh', 'nhom'}
+THI_DIEM = {b['ma_hd'] for b in BT}
+con_lai = []
+for a in LIVE:
+    bad = sorted(set(a.get('net_chinh') or []) & NET_HINH_THUC)
+    if bad and a['code'] in THI_DIEM:
+        ERR.append(f'activities_v5.json {a["code"]}: nét chính có nét hình thức {bad} (QD-42)')
+    elif bad:
+        con_lai.append(a['code'])
+for b in BT:
+    bad = sorted(set(b.get('net_chinh') or []) & NET_HINH_THUC)
+    if bad:
+        ERR.append(f'bien_the_v1.json {b["ma"]}: nét chính có nét hình thức {bad} (QD-42)')
+if con_lai:
+    WARN.append(f'{len(con_lai)} hoạt động ngoài thí điểm còn nét hình thức trong nét chính (QD-42, sửa ở PR sau)')
+
 # Mã nguồn NG-
 src = open(os.path.join(ROOT, 'knowledge', 'ref-kho-nguon.md'), encoding='utf-8').read()
 NG = set(re.findall(r'^\| (NG-\d{3}) ', src, re.M))

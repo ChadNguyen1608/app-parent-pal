@@ -41,6 +41,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -53,6 +54,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "nguon",
    "supervision",
@@ -103,6 +105,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": "cuoi_tuan",
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -119,6 +122,7 @@
    "loai_ngay",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "nguon",
    "participants",
@@ -172,6 +176,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -180,6 +185,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -226,6 +232,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -240,6 +247,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "supervision",
    "ten",
@@ -290,6 +298,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -299,6 +308,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "net",
    "net_chinh",
    "participants",
@@ -351,6 +361,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -359,6 +370,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -405,6 +417,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -419,6 +432,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "supervision",
    "ten",
@@ -469,6 +483,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -480,6 +495,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "net",
    "net_chinh",
    "participants",
@@ -533,6 +549,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -540,6 +557,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -586,6 +604,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -600,6 +619,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "participants",
    "phut_tam_sau",
    "s_max",
@@ -649,6 +669,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -657,6 +678,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "nguon",
    "ten",
    "thu_co_dieu_kien_tu",
@@ -705,6 +727,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -720,6 +743,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "nguon",
    "phut_tam_sau",
@@ -773,6 +797,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -781,6 +806,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -827,6 +853,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -839,6 +866,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "participants",
    "supervision",
@@ -883,17 +911,20 @@
   "phut_tam_sau": null,
   "net": null,
   "net_chinh": null,
-  "la_nep": null,
+  "la_nep": true,
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
    "giao_vai",
+   "la_nep",
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -940,6 +971,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -950,6 +982,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "tuoi_tu"
@@ -997,6 +1030,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1005,6 +1039,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "thu_co_dieu_kien_tu",
@@ -1053,6 +1088,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -1061,6 +1097,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "tuoi_tu"
@@ -1108,6 +1145,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1115,6 +1153,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "tuoi_tu"
@@ -1169,6 +1208,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -1181,6 +1221,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "net",
    "net_chinh",
    "participants",
@@ -1237,6 +1278,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -1245,6 +1287,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "net",
    "participants",
    "s_max",
@@ -1295,6 +1338,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1303,6 +1347,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "thu_co_dieu_kien_tu",
@@ -1358,6 +1403,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1368,6 +1414,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "net",
    "net_chinh",
@@ -1417,6 +1464,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1425,6 +1473,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "ten",
    "tuoi_tu"
   ]
@@ -1471,6 +1520,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1479,6 +1529,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "ten",
    "tuoi_tu"
   ]
@@ -1525,6 +1576,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1532,6 +1584,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "ten",
    "tuoi_tu"
   ]
@@ -1578,6 +1631,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1585,6 +1639,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -1631,6 +1686,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -1638,6 +1694,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "participants",
    "supervision",
    "ten",
@@ -1686,6 +1743,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1693,6 +1751,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -1739,6 +1798,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -1754,6 +1814,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "s_max",
    "s_min",
@@ -1806,6 +1867,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1818,6 +1880,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "s_max",
    "s_min",
    "ten",
@@ -1866,6 +1929,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1874,6 +1938,7 @@
    "mac_dinh",
    "mang_theo_duoc",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "tuoi_tu"
@@ -1921,6 +1986,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1930,6 +1996,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "thu_co_dieu_kien_tu",
@@ -1978,6 +2045,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -1987,6 +2055,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "ten",
    "thu_co_dieu_kien_tu",
    "tuoi_tu"
@@ -2034,6 +2103,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2042,6 +2112,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "ten"
   ]
  },
@@ -2087,6 +2158,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -2102,6 +2174,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "supervision",
    "ten"
@@ -2154,6 +2227,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -2165,6 +2239,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "net",
    "net_chinh",
    "participants",
@@ -2216,6 +2291,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2224,6 +2300,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "ten",
    "thu_co_dieu_kien_tu",
    "tuoi_tu"
@@ -2271,6 +2348,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 4,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "cam_xuc",
@@ -2285,6 +2363,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "s_max",
    "s_min",
@@ -2342,6 +2421,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -2355,6 +2435,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "net",
    "net_chinh",
@@ -2407,6 +2488,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2414,6 +2496,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten",
    "tuoi_tu"
@@ -2461,6 +2544,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2469,6 +2553,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "supervision",
    "ten",
@@ -2518,6 +2603,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -2529,6 +2615,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "participants",
    "ten",
@@ -2573,18 +2660,21 @@
   "phut_tam_sau": null,
   "net": null,
   "net_chinh": null,
-  "la_nep": null,
+  "la_nep": true,
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
    "dieu_kien_an_toan",
    "giao_vai",
+   "la_nep",
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -2631,6 +2721,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2640,6 +2731,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "s_max",
    "s_min",
@@ -2691,6 +2783,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2698,6 +2791,7 @@
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -2740,10 +2834,11 @@
   "phut_tam_sau": null,
   "net": null,
   "net_chinh": null,
-  "la_nep": null,
+  "la_nep": true,
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
@@ -2751,9 +2846,11 @@
    "hon_hop_giai_tri",
    "hon_hop_nghi",
    "hon_hop_ren_luyen",
+   "la_nep",
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "s_max",
    "s_min",
@@ -2799,17 +2896,20 @@
   "phut_tam_sau": null,
   "net": null,
   "net_chinh": null,
-  "la_nep": null,
+  "la_nep": true,
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
    "giao_vai",
+   "la_nep",
    "lam_chung_anh_chi_em",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -2856,6 +2956,7 @@
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": "cuoi_tuan",
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "can_nguoi_choi_cung",
@@ -2870,6 +2971,7 @@
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "participants",
    "s_max",
@@ -2916,18 +3018,21 @@
   "phut_tam_sau": null,
   "net": null,
   "net_chinh": null,
-  "la_nep": null,
+  "la_nep": true,
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
    "giao_vai",
+   "la_nep",
    "lam_chung_anh_chi_em",
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "ten"
   ]
@@ -2970,19 +3075,22 @@
   "phut_tam_sau": null,
   "net": null,
   "net_chinh": null,
-  "la_nep": null,
+  "la_nep": false,
   "phuong_an_mua": null,
   "tod": null,
   "loai_ngay": null,
+  "moc_tim_hieu": 3,
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "chenh_tuoi_toi_da",
    "dieu_kien_an_toan",
    "giao_vai",
+   "la_nep",
    "lam_chung_anh_chi_em",
    "location",
    "mac_dinh",
    "mo_ta",
+   "moc_tim_hieu",
    "mot_nguoi_lon_hai_con",
    "supervision",
    "ten",
