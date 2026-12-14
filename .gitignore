@@ -29,3 +29,7 @@ node_modules/
 *.jks
 backend/supabase/.temp/
 backend/supabase/.branches/
+
+# Python
+__pycache__/
+*.pyc
