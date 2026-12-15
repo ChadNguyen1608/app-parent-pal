@@ -14,6 +14,8 @@ Thư mục có hai phần:
 | `algo.thuat-toan-goi-y-va-xep-lich.md` | Cách thuật toán chạy (v0.6): lớp gợi ý (độ xám, dải, menu), lớp xếp lịch (thùng tải, khoảng trống, thứ tự ưu tiên), vòng đời hoạt động, tình huống đặc biệt, quyết định QD-01..45, tiêu chí và ca kiểm thử |
 | `algo.dau-vao-goi-y-xep-lich.md` | Danh sách đầu vào (mã DV-), mặc định khi thiếu, câu hỏi mẫu, thứ tự hỏi, khối kiểm trước khi chạy |
 | `algo.tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
+| `algo.luong-va-uu-tien.md` | Luồng tư vấn và ưu tiên kỹ năng trong thuật toán: ai làm gì giữa Pal và thuật toán, quy tắc lập kế hoạch luồng 2 (L2-), luồng 3 nối sang lịch, quy tắc ưu tiên (LT-12, UT-R) |
+| `pal/spec-luong-tu-van.md` | Pal trò chuyện theo 3 luồng: phân luồng, quy tắc chung LT-, hồ sơ định hướng và bảng mục tiêu luồng 3, chuyên đề |
 
 Dữ liệu cần cho thuật toán (mã HO-) và cách đọc dữ liệu: Phụ lục A của `algo.thuat-toan-goi-y-va-xep-lich.md`. Chỉ ở project Parent-Pal trên claude.ai: `handoff-hoan-thien-kho-du-lieu-v3.md` (việc của kho dữ liệu, mã KD-).
 
@@ -29,6 +31,6 @@ Dữ liệu cần cho thuật toán (mã HO-) và cách đọc dữ liệu: Ph�
 | `pal/ref-cach-lam-viec-cong-pal-va-agent.md` | Cách làm việc giữa bên cổng và bên agent (D-84) |
 | `pal/examples/` | Ví dụ câu trả lời chuẩn |
 
-Liên quan: `app-design-document/product-design-document/Agent-Development-Master-Workflow.md` (quy trình dựng agent); `app-design-document/Database-design-document/spec-luong-tu-van.md` (3 luồng tư vấn).
+Liên quan: `app-design-document/product-design-document/Agent-Development-Master-Workflow.md` (quy trình dựng agent); `app-design-document/agent-design-document/pal/spec-luong-tu-van.md` (3 luồng tư vấn).
 
 Quy ước: mọi tài liệu do bên agent (dựng AI Pal, thuật toán) soạn đặt trong thư mục này (chủ sản phẩm chốt 04/12/2026 và 11/12/2026).

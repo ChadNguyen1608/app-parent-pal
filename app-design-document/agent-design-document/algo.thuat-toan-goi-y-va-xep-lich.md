@@ -496,10 +496,10 @@ Ranh giới với luồng tư vấn hành vi: câu hỏi hành vi, cảm xúc (L
 |---|---|---|
 | `agent-design-document/algo.quy-tac-lap-lich.md` | A1, B2, B3, C (mở đầu, C1–C7, cột vùng du di), D0–D6, E1, E7, F2–F4, F8–F11, G4, H7, L3, O, P, Q, R, S | Đã áp |
 | `agent-design-document/pal/spec-quy-tac-tra-loi-cua-pal.md` | 6.1 (trỏ file này), 6.2 (Q), bảng sàn | Đã áp |
-| `Database-design-document/spec-luong-tu-van.md` | L2-03, L2-04, L2-05, L2-06, L2-10 | Đã áp |
-| `Database-design-document/spec-bang-uu-tien-ky-nang.md` | UT-R03, UT-R04 | Đã áp |
+| `agent-design-document/algo.luong-va-uu-tien.md` (chuyển từ `spec-luong-tu-van.md` 16/12) | L2-03, L2-04, L2-05, L2-06, L2-10 | Đã áp |
+| `agent-design-document/algo.luong-va-uu-tien.md` (chuyển từ `spec-bang-uu-tien-ky-nang.md` 16/12) | UT-R03, UT-R04 | Đã áp |
 | `product-design-document/.../spec-quy-thoi-gian-va-tab-cua-con.md` | Bảng ba lớp, ô Ngủ, thẻ hoạt động (đi lại bắt buộc) | Đã áp |
-| `Database-design-document/spec-luong-tu-van.md` | L3-06, L3-08 (nối nếm thử, giai đoạn hoạt động với vòng trải nghiệm 4–8 tuần) | Chưa, không xung đột |
+| `agent-design-document/algo.luong-va-uu-tien.md` | L3-06, L3-08 (nối nếm thử, giai đoạn hoạt động với vòng trải nghiệm 4–8 tuần) | Chưa, không xung đột |
 | `agent-design-document/algo.quy-tac-lap-lich.md` | C6, F8, F10, P (QD-41..44, tuổi theo biến thể) | Đã áp 15/12 |
 | `agent-design-document/algo.dau-vao-goi-y-xep-lich.md` | DV-A06 (`nguoi_cung_choi`) | Đã áp 15/12 |
 | `Business_Logic_11_1_Scheduling_E1_DRAFT.md`, `packages/scheduler`, `backend/supabase/functions/_shared/scheduler`, `mobile/src/pal/balance.ts` | Sàn ngủ, đi lại, nghỉ giữa khối học, quỹ, nhãn tải | Chưa; vẫn theo quy tắc 15/11/2026 |
