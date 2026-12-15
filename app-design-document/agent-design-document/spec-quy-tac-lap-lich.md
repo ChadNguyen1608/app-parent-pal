@@ -243,7 +243,7 @@ Code hiện tại (`checkDayK`) mới có 7 mã đầu theo định nghĩa bản
 - Kiểm chứng các mốc [MĐ], ưu tiên: ăn uống và vệ sinh 1h30, chơi và nghỉ 1 giờ, màn hình 1 giờ, học thêm 2 giờ, độ dài phiên học, các điều chỉnh theo mùa, danh sách vùng chịu tải S6, độ đậm hỗn hợp (F2), mốc khoảng trống (F8).
 - Ngưỡng cứng giờ ngủ 8 / 7 / 6 giờ (C1): chuyên gia nhi xem trước khi phát hành.
 - Cập nhật bộ xếp lịch `packages/scheduler` (và bản sao trong `backend/supabase/functions/_shared/scheduler`), Business Logic 11.1 theo thay đổi 11/12/2026.
-- **Đọc tuổi theo biến thể** (14/12/2026, Feedback KA-04, PR #122): code (bộ xếp lịch, bộ gợi ý, Pal) hiện còn đọc `age_min` / `age_max` ở cấp hoạt động. Khi chuyển sang đọc bảng biến thể `bien_the_v1.json`:
+- **Đọc tuổi theo biến thể** (14/12/2026, Feedback KA-04, PR #122): code (bộ xếp lịch, bộ gợi ý, Pal) hiện còn đọc `age_min` / `age_max` ở cấp hoạt động. Khi chuyển sang đọc bảng biến thể `knowledge.bien_the_hoat_dong.v1.json`:
   - lọc tuổi ở cấp biến thể (`tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` kèm `dieu_kien_thu`); `tuoi_nho_nhat_bien_the`, `tuoi_lon_nhat_bien_the` của hoạt động chỉ để lọc nhanh;
   - chọn biến thể theo thứ tự: mặc định nếu ở vùng phù hợp → biến thể khác ở vùng phù hợp → biến thể ở vùng thử có điều kiện, luôn kèm điều kiện. Ví dụ trẻ 9 tuổi muốn tập sức mạnh: chọn bài tập bằng trọng lượng cơ thể (`HD01-14:co_the`), không chọn phòng gym (`HD01-14:gym`);
   - mọi trường khác đọc theo giá trị đã ghép (biến thể → hoạt động gốc);

@@ -28,8 +28,8 @@ A = load('activities_v5.json')
 LIVE = [a for a in A if a.get('trang_thai') != 'chuyen_sang_cong_cu']
 E = load('elements.json')
 UT = load('ut_v1.json')
-BT = load('bien_the_v1.json') or []
-GD = load('giai_doan_v1.json') or []
+BT = load('knowledge.bien_the_hoat_dong.v1.json') or []
+GD = load('knowledge.giai_doan_bien_the.v1.json') or []
 TG = load('targets_v3.json')
 
 REG = {
@@ -57,8 +57,8 @@ PAT = {
 }
 # Mã trùng trong từng bảng
 for name, key in [('activities_v5.json', 'code'), ('methods_v5.json', 'code'), ('tools_v5.json', 'code'), ('bl_v5.json', 'bl'),
-                  ('clb_v1.json', 'code'), ('bien_the_v1.json', 'ma'), ('giai_doan_v1.json', 'ma'),
-                  ('net_con_thich_v1.json', 'ma'), ('cap_tuong_dong_v1.json', 'ma')]:
+                  ('clb_v1.json', 'code'), ('knowledge.bien_the_hoat_dong.v1.json', 'ma'), ('knowledge.giai_doan_bien_the.v1.json', 'ma'),
+                  ('knowledge.net_con_thich.v1.json', 'ma'), ('cap_tuong_dong_v1.json', 'ma')]:
     d = load(name)
     if d:
         dup = [k for k, n in Counter(r.get(key) for r in d).items() if n > 1]
@@ -79,18 +79,18 @@ for f in sorted(glob.glob(os.path.join(HERE, '*.json'))):
             WARN.append(f'{os.path.basename(f)}: {len(miss)} mã SIT- chưa có trong sit_tam_v5.json (bảng tình huống, phần 2)')
 for b in BT:
     if b.get('ma_hd') not in REG['HD']:
-        ERR.append(f'bien_the_v1.json {b["ma"]}: không có hoạt động {b.get("ma_hd")}')
+        ERR.append(f'knowledge.bien_the_hoat_dong.v1.json {b["ma"]}: không có hoạt động {b.get("ma_hd")}')
     if b.get('thu_co_dieu_kien_tu') is not None and not (b.get('dieu_kien_thu') or '').strip():
-        ERR.append(f'bien_the_v1.json {b["ma"]}: có tuổi thử có điều kiện mà ô điều kiện trống')
+        ERR.append(f'knowledge.bien_the_hoat_dong.v1.json {b["ma"]}: có tuổi thử có điều kiện mà ô điều kiện trống')
 BTK, GDK = {b['ma'] for b in BT}, {g['ma'] for g in GD}
 for g in GD:
     if g.get('ma_bien_the') not in BTK:
-        ERR.append(f'giai_doan_v1.json {g["ma"]}: không có biến thể {g.get("ma_bien_the")}')
+        ERR.append(f'knowledge.giai_doan_bien_the.v1.json {g["ma"]}: không có biến thể {g.get("ma_bien_the")}')
     if g.get('giai_doan_tiep') and g['giai_doan_tiep'] not in GDK:
-        ERR.append(f'giai_doan_v1.json {g["ma"]}: không có giai đoạn tiếp {g["giai_doan_tiep"]}')
-for x in load('net_con_thich_v1.json') or []:
+        ERR.append(f'knowledge.giai_doan_bien_the.v1.json {g["ma"]}: không có giai đoạn tiếp {g["giai_doan_tiep"]}')
+for x in load('knowledge.net_con_thich.v1.json') or []:
     if x.get('bien_the') and x['bien_the'] not in BTK:
-        ERR.append(f'net_con_thich_v1.json {x["ma"]}: không có biến thể {x["bien_the"]}')
+        ERR.append(f'knowledge.net_con_thich.v1.json {x["ma"]}: không có biến thể {x["bien_the"]}')
 for a in LIVE:
     if a.get('phuong_an_mua') and a['phuong_an_mua'] not in REG['HD']:
         ERR.append(f'activities_v5.json {a["code"]}: phương án ngày mưa {a["phuong_an_mua"]} không tồn tại')
@@ -104,7 +104,7 @@ for a in LIVE:
 for b in BT:
     bad = sorted(set(b.get('net_chinh') or []) & NET_HINH_THUC)
     if bad:
-        ERR.append(f'bien_the_v1.json {b["ma"]}: nét chính có nét hình thức {bad} (QD-42)')
+        ERR.append(f'knowledge.bien_the_hoat_dong.v1.json {b["ma"]}: nét chính có nét hình thức {bad} (QD-42)')
 # Mỗi hoạt động đang dùng có đúng một biến thể mặc định
 for a in LIVE:
     md = [b for b in BT if b['ma_hd'] == a['code'] and b.get('mac_dinh')]
