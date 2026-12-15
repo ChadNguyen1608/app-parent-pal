@@ -3,7 +3,7 @@
 // theo thứ tự quy tắc (G3, G4, F4, H1, C6) → nếu không vừa thì đi theo "thang sửa" cố định
 // (giảm màn hình → giảm học trong ±30′ → phục hồi 30→20′ → lùi giờ ngủ ≤30′ → phục hồi 15′) →
 // ngoài dung sai thì KHÔNG tự xếp phương án phạm quy tắc mà trả về đánh đổi cho bố mẹ chọn.
-// Mọi con số lấy từ spec-quy-tac-lap-lich.md, ghi mã quy tắc và mức căn cứ ở PARAMS.
+// Mọi con số lấy từ algo.quy-tac-lap-lich.md, ghi mã quy tắc và mức căn cứ ở PARAMS.
 // người soạn: AI, chưa kiểm chứng độc lập.
 
 import * as V from "./validators.ts";

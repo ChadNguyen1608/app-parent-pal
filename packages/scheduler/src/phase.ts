@@ -1,4 +1,4 @@
-// Kiểm tra giai đoạn tạm thời: J2, J4, J5 (spec-quy-tac-lap-lich.md) + P6-BP-OD-01/02 (Decision Log APPROVED).
+// Kiểm tra giai đoạn tạm thời: J2, J4, J5 (algo.quy-tac-lap-lich.md) + P6-BP-OD-01/02 (Decision Log APPROVED).
 // Quy ước ngày (versioned, theo yêu cầu OD-01): ngày dạng YYYY-MM-DD theo giờ địa phương Asia/Ho_Chi_Minh,
 // tu_ngay và den_ngay đều TÍNH CẢ HAI ĐẦU. "Ngày trống hoàn chỉnh" = số ngày nằm hẳn giữa hai giai đoạn.
 // người soạn: AI, chưa kiểm chứng độc lập.

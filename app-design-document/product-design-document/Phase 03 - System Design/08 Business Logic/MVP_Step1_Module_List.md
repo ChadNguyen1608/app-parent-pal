@@ -268,7 +268,7 @@ Ghi chú:
 | D-27 | Đóng băng tài khoản sau 1 tháng không dùng | `F01-G06-M01`, `F01-G01-M01`, `F04-G07-M01` | Không đóng băng nếu người lớn khác còn dùng |
 | D-28, D-29 | Rút đồng ý từng phần chỉ tắt tính năng đó | `F01-G04-M02`, `F01-G06-M01`, các module có tính năng tắt được | Thêm LQ-14, LQ-15 vào LQP |
 | D-31 | Dừng Plan A (app Expo 5 tính năng) | ngoài nấc 1 | `mobile/`, `supabase/` giữ để tham khảo, không dựng tiếp |
-| D-12..D-17, D-32 | Quy trình (PR, prototype giữ nguyên, sửa spec, chọn PA-3, chưa chi tiền, agent) | không phải module | D-15 giao sửa `spec-quy-tac-lap-lich.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, CLAUDE.md, skill |
+| D-12..D-17, D-32 | Quy trình (PR, prototype giữ nguyên, sửa spec, chọn PA-3, chưa chi tiền, agent) | không phải module | D-15 giao sửa `algo.quy-tac-lap-lich.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, CLAUDE.md, skill |
 
 ### 5.1 Trạng thái các thay đổi U-01..U-17 (MVP §4)
 

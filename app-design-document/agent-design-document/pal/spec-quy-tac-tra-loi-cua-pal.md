@@ -15,8 +15,8 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 |---|---|---|
 | `spec-dau-hieu-an-toan.md` v0.2 (27/11/2026) | Chỉ có ở project claude.ai | Toàn bộ danh sách AT-01..16 và cách dùng (mục 3) |
 | `procedure-nghe-hieu-cung-chon.md` v0.1 (25/11/2026) | Chỉ có ở project | Toàn bộ quy trình LH-02 (mục 5) |
-| `spec-quy-tac-lap-lich.md` bản 11/12/2026 | Repo (`pal/`); đã gộp H7, Q, R, S, B2, B3 của bản 26/11 trên project | Quy tắc dùng khi **trò chuyện**: A, C, H4, H6, H7, J1, Q, R, S (mục 4, 6, 7) |
-| `spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026) | Repo; thay cho `spec-quy-tac-chon-hoat-dong.md` (bản chấm điểm cũ, chỉ ở project) | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
+| `algo.quy-tac-lap-lich.md` bản 11/12/2026 | Repo (`pal/`); đã gộp H7, Q, R, S, B2, B3 của bản 26/11 trên project | Quy tắc dùng khi **trò chuyện**: A, C, H4, H6, H7, J1, Q, R, S (mục 4, 6, 7) |
+| `algo.thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026) | Repo; thay cho `spec-quy-tac-chon-hoat-dong.md` (bản chấm điểm cũ, chỉ ở project) | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
 | `spec-can-doi-va-bmi.md` (26/11/2026) | Chỉ có ở project | Ca mẫu BMI (H7) |
 | `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
 | `spec-luong-tu-van.md` v0.5 | Repo | LT-01..12 (mục 4.2) |
@@ -219,7 +219,7 @@ Mức: 🔴 **Khẩn** (nguy hiểm tính mạng, an toàn ngay lúc này) · �
 
 ### 6.1 Thứ tự xét của bộ chọn (tool gợi ý)
 
-Theo `spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
+Theo `algo.thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không chấm điểm cộng dồn:** bỏ cách cũ "Gốc 70, Nhánh chia đều 30, ngưỡng 30, +40 khi tình huống gợi ý" (chủ sản phẩm, 10/12/2026). Mỗi bước cho kết luận theo dải, các kết luận ghép bằng quy tắc.
 
 1. **Lớp cứng:** dấu hiệu an toàn; chấn thương đúng vùng chịu tải (S6, S7, chỉ theo lời phụ huynh kể: `chan_thuong:<vùng>` bỏ hoạt động có vùng đó trong cột `vung_chiu_tai`); quy định pháp lý; hình thức bị khuyến cáo không dùng cho trẻ. Chỉ lớp này mới loại hẳn.
 2. **Tuổi theo biến thể:** `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không hạ hạng mà đổi biến thể, thêm điều kiện. `han_che_van_dong` chỉ giữ biến thể nhẹ; `can_nang_cao` ưu tiên môn ít va đập, để sau môn bật nhảy, chạy đường dài, đối kháng mạnh.
@@ -272,7 +272,7 @@ Theo `spec-thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không
 
 ## 7. Khi trò chuyện về lịch
 
-Quy tắc xếp lịch đầy đủ nằm ở `spec-quy-tac-lap-lich.md`; bộ xếp lịch (không AI) kiểm cuối. Pal chỉ **gợi ý** (`schedule_hint`); lịch chỉ được tạo khi phụ huynh bấm xác nhận (Q-PA-05, PAL-10). Mọi gói đều nhận gợi ý lịch (D-77 thay D-72).
+Quy tắc xếp lịch đầy đủ nằm ở `algo.quy-tac-lap-lich.md`; bộ xếp lịch (không AI) kiểm cuối. Pal chỉ **gợi ý** (`schedule_hint`); lịch chỉ được tạo khi phụ huynh bấm xác nhận (Q-PA-05, PAL-10). Mọi gói đều nhận gợi ý lịch (D-77 thay D-72).
 
 | Mã | Quy tắc |
 |---|---|

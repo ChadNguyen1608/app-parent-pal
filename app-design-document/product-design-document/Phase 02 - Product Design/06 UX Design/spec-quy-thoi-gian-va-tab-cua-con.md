@@ -1,10 +1,10 @@
 # Parent-Pal: Đặc tả quỹ thời gian, giai đoạn tạm thời và tab "Hôm nay của con"
 
-> **Quy tắc chi tiết (ngưỡng, mốc, nguồn, mức căn cứ) nằm ở `spec-quy-tac-lap-lich.md`. File đó là nguồn chuẩn.** Đặc tả này mô tả tính năng và giao diện. Nếu hai file khác nhau, theo `spec-quy-tac-lap-lich.md`.
+> **Quy tắc chi tiết (ngưỡng, mốc, nguồn, mức căn cứ) nằm ở `algo.quy-tac-lap-lich.md`. File đó là nguồn chuẩn.** Đặc tả này mô tả tính năng và giao diện. Nếu hai file khác nhau, theo `algo.quy-tac-lap-lich.md`.
 
 - **Trạng thái:** bản thử, chốt với chủ sản phẩm ngày 3/11/2026. Cuối ngày đã cập nhật: học ở nhà không chấm màu, cảnh báo ghi mốc và nguồn, khung Hoạt động của con, màn Lên kế hoạch.
 - **Áp dụng cho:** app thử nghiệm "Pal – Lập lịch cho con" và skill `lap-lich-sinh-hoat-tre`.
-- **Liên quan:** `spec-quy-tac-lap-lich.md`; `ref-tai-va-phuc-hoi-trong-ngay.md`; đề xuất cấu trúc hệ thống (cụm Kế hoạch và thực hiện).
+- **Liên quan:** `algo.quy-tac-lap-lich.md`; `algo.tai-va-phuc-hoi-trong-ngay.md`; đề xuất cấu trúc hệ thống (cụm Kế hoạch và thực hiện).
 
 ## 0. Bố cục app
 
@@ -22,8 +22,8 @@ Thanh dưới có 3 tab:
 
 | Lớp | Ai quyết | Nội dung |
 |---|---|---|
-| Sàn | Công cụ tự động xếp lịch giữ; bố mẹ sửa tay thì chỉ có dòng trạng thái. **Ngưỡng cứng giờ ngủ** và lớp an toàn: không ai vượt | Ngủ đủ mức khuyến nghị theo tuổi, không dưới ngưỡng cứng (tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ); sau giờ học có ít nhất 15 phút chơi tự do, tính sau khi trừ di chuyển; hai khối học thuần nghỉ 15–30 phút, di chuyển không tính là nghỉ; không bỏ bữa; không phạt thể chất; không dùng đồ ăn để thưởng hay phạt. Chi tiết: mục C của `spec-quy-tac-lap-lich.md` |
-| Quỹ thời gian | Tài khoản subscribe: bố mẹ chỉnh **Family bar**; con được đề xuất. Không subscribe: Standard bar do app quy định, chỉ để hiện dòng trạng thái | Family bar là **tỷ lệ** học tập / rèn luyện-phát triển / thư giãn, cộng giờ ngủ và mức tối đa màn hình, hai cột ngày đi học và cuối tuần; app quy ra giờ. Ăn uống, vệ sinh và di chuyển nằm ngoài tỷ lệ. Công cụ được xê dịch ±30 phút khi xếp lịch (mục D của `spec-quy-tac-lap-lich.md`). Bảng 6 nhóm ở mục 2 là cách hiển thị trên thanh 24 giờ |
+| Sàn | Công cụ tự động xếp lịch giữ; bố mẹ sửa tay thì chỉ có dòng trạng thái. **Ngưỡng cứng giờ ngủ** và lớp an toàn: không ai vượt | Ngủ đủ mức khuyến nghị theo tuổi, không dưới ngưỡng cứng (tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ); sau giờ học có ít nhất 15 phút chơi tự do, tính sau khi trừ di chuyển; hai khối học thuần nghỉ 15–30 phút, di chuyển không tính là nghỉ; không bỏ bữa; không phạt thể chất; không dùng đồ ăn để thưởng hay phạt. Chi tiết: mục C của `algo.quy-tac-lap-lich.md` |
+| Quỹ thời gian | Tài khoản subscribe: bố mẹ chỉnh **Family bar**; con được đề xuất. Không subscribe: Standard bar do app quy định, chỉ để hiện dòng trạng thái | Family bar là **tỷ lệ** học tập / rèn luyện-phát triển / thư giãn, cộng giờ ngủ và mức tối đa màn hình, hai cột ngày đi học và cuối tuần; app quy ra giờ. Ăn uống, vệ sinh và di chuyển nằm ngoài tỷ lệ. Công cụ được xê dịch ±30 phút khi xếp lịch (mục D của `algo.quy-tac-lap-lich.md`). Bảng 6 nhóm ở mục 2 là cách hiển thị trên thanh 24 giờ |
 | Thứ tự trong ngày | Pal | Nghỉ phục hồi trước khi học, thùng tải theo hỗn hợp của từng khối (F2, F3), thứ tự ưu tiên khi các khối tranh nhau (F9), không lấp mọi khoảng hở (F8), chia phiên học theo độ tập trung, khoảng cách bữa, khối nhẹ trước giờ ngủ. Pal tự sửa lỗi thứ tự, không hỏi lại phụ huynh |
 
 3. **Màu cảnh báo chỉ hiện ở bảng quỹ thời gian.** Lịch chi tiết không có màu. Cảnh báo là **một dòng chữ có biểu tượng, nằm ngay dưới ô nhập**, gồm số hiện tại, mốc tham khảo và nguồn. Mốc chưa có nguồn thì ghi "mặc định của Pal". Không dùng hộp thoại bật lên.
@@ -62,7 +62,7 @@ Thanh dưới có 3 tab:
 
 ### 2.2 Ngưỡng màu
 
-Xem bảng ngưỡng ở mục D của `spec-quy-tac-lap-lich.md`. Màu xét theo con số bố mẹ nhập. Với nhóm cố định và nhóm tự tính, màu xét theo ngày nặng nhất trong tuần.
+Xem bảng ngưỡng ở mục D của `algo.quy-tac-lap-lich.md`. Màu xét theo con số bố mẹ nhập. Với nhóm cố định và nhóm tự tính, màu xét theo ngày nặng nhất trong tuần.
 
 ### 2.3 Khung Hoạt động của con
 

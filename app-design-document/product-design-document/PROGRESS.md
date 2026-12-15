@@ -228,8 +228,8 @@ Tổng số bản sao: 152.
 
 | Nguồn (đường dẫn từ gốc repo) | Bản sao |
 | --- | --- |
-| [app-design-document/agent-design-document/spec-quy-tac-lap-lich.md](../../documents/pal/spec-quy-tac-lap-lich.md) | [spec-quy-tac-lap-lich.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/spec-quy-tac-lap-lich.md) |
-| [app-design-document/agent-design-document/ref-tai-va-phuc-hoi-trong-ngay.md](../../documents/pal/ref-tai-va-phuc-hoi-trong-ngay.md) | [ref-tai-va-phuc-hoi-trong-ngay.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/ref-tai-va-phuc-hoi-trong-ngay.md) |
+| [app-design-document/agent-design-document/algo.quy-tac-lap-lich.md](../../documents/pal/algo.quy-tac-lap-lich.md) | [algo.quy-tac-lap-lich.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/algo.quy-tac-lap-lich.md) |
+| [app-design-document/agent-design-document/algo.tai-va-phuc-hoi-trong-ngay.md](../../documents/pal/algo.tai-va-phuc-hoi-trong-ngay.md) | [algo.tai-va-phuc-hoi-trong-ngay.md](Phase%2003%20-%20System%20Design/08%20Business%20Logic/algo.tai-va-phuc-hoi-trong-ngay.md) |
 
 ### Phase 04 - Pre-Development / 11 Prototype and Validation
 

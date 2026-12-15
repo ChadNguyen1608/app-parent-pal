@@ -418,7 +418,7 @@ Không dùng thang 4 cấp theo khung tuổi (Cấp 1 6–10 · Cấp 2 11–15 
 
 Thay bằng **mốc mục tiêu**, quan sát được hoặc đo được, bố mẹ xác nhận, không chấm điểm:
 - **Mốc của kỹ năng theo cấp học**: bảng mục tiêu luồng 3 (`ai-data-gen/knowledge.muc_tieu_luong_3.v3.json`; `spec-luong-tu-van.md` L3-04, L3-14). Một kỹ năng là "chưa đạt" khi mốc của cấp học hiện tại chưa được bố mẹ xác nhận (UT-R03).
-- **Mốc của hoạt động**: lộ trình giai đoạn của từng hoạt động (`agent-design-document/spec-thuat-toan-goi-y-va-xep-lich.md` mục 6). Thể chất và hoạt động chiều sâu dài hạn dùng mốc kỹ năng của chính môn đó (ví dụ bơi: nổi được → 25 m → đủ kiểu), không theo tuổi.
+- **Mốc của hoạt động**: lộ trình giai đoạn của từng hoạt động (`agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` mục 6). Thể chất và hoạt động chiều sâu dài hạn dùng mốc kỹ năng của chính môn đó (ví dụ bơi: nổi được → 25 m → đủ kiểu), không theo tuổi.
 
 ---
 
