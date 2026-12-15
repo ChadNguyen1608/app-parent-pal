@@ -122,7 +122,7 @@ Chỉ loại khi gặp: dấu hiệu an toàn, chấn thương đúng vùng ch�
 
 Ba vùng `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không hạ hạng hoạt động mà **đổi biến thể và thêm điều kiện** (ví dụ tập sức mạnh cho trẻ 8–12 tuổi: trọng lượng cơ thể, dây kháng lực, có người chỉnh kỹ thuật).
 
-**Đọc theo biến thể** (bảng `bien_the_v1.json`; mỗi hoạt động có đúng 1 biến thể mặc định):
+**Đọc theo biến thể** (bảng `knowledge.bien_the_hoat_dong.v1.json`; mỗi hoạt động có đúng 1 biến thể mặc định):
 - Mọi trường đọc theo giá trị đã ghép: biến thể trước, ô trống lấy của hoạt động gốc. `net`, `net_chinh` ghi đè cả tập.
 - Tuổi lọc ở cấp biến thể (`tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` kèm `dieu_kien_thu`). Thứ tự chọn: biến thể mặc định nếu ở vùng phù hợp → biến thể khác ở vùng phù hợp → biến thể ở vùng thử có điều kiện, luôn kèm điều kiện.
 - `age_min` của hoạt động giữ nghĩa cũ cho tới khi code đọc biến thể và qua kiểm thử (`spec-quy-tac-lap-lich.md` mục P).

@@ -32,7 +32,7 @@ def load(n):
 
 
 A = {a['code']: a for a in load('activities_v5.json') if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
-BT = load('bien_the_v1.json')
+BT = load('knowledge.bien_the_hoat_dong.v1.json')
 
 
 def ghep(b):
