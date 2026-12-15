@@ -34,8 +34,8 @@ Deno.test('AGENT-SIG: tạo lại đúng vector Phụ lục A.3 (yêu cầu và 
   assertEquals(checkRequest(JSON.parse(new TextDecoder().decode(rq))), null, 'yêu cầu mẫu A.1 hợp lệ');
 });
 
-Deno.test('AGENT-CODES: danh mục mã hoạt động khớp activities_v5.json', async () => {
-  const rows = JSON.parse(await Deno.readTextFile(new URL('../../../../app-design-document/Database-design-document/ai-data-gen/activities_v5.json', here)));
+Deno.test('AGENT-CODES: danh mục mã hoạt động khớp knowledge.hoat_dong.v5.json', async () => {
+  const rows = JSON.parse(await Deno.readTextFile(new URL('../../../../app-design-document/Database-design-document/ai-data-gen/knowledge.hoat_dong.v5.json', here)));
   const want = new Set<string>(rows.filter((r: any) => r.trang_thai !== 'chuyen_sang_cong_cu').map((r: any) => r.code));
   assertEquals([...PAL_ACTIVITY_CODES].sort(), [...want].sort());
 });

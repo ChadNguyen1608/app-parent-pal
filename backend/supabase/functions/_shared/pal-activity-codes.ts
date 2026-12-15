@@ -1,4 +1,4 @@
-// SINH TỪ app-design-document/Database-design-document/ai-data-gen/activities_v5.json (bỏ mục `chuyen_sang_cong_cu`).
+// SINH TỪ app-design-document/Database-design-document/ai-data-gen/knowledge.hoat_dong.v5.json (bỏ mục `chuyen_sang_cong_cu`).
 // Không sửa tay: test pal-agent.test.ts so lại với file JSON. Dùng để cổng bỏ `activity_suggestion` có mã lạ (Spec kết nối 3.6).
 export const PAL_ACTIVITY_CODES: ReadonlySet<string> = new Set([
   'HD01-01', 'HD01-02', 'HD01-03', 'HD01-04', 'HD01-05', 'HD01-06', 'HD01-07', 'HD01-08', 'HD01-09', 'HD01-10',

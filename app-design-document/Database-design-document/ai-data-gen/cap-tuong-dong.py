@@ -31,7 +31,7 @@ def load(n):
     return json.load(open(os.path.join(HERE, n), encoding='utf-8'))
 
 
-A = {a['code']: a for a in load('activities_v5.json') if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
+A = {a['code']: a for a in load('knowledge.hoat_dong.v5.json') if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
 BT = load('knowledge.bien_the_hoat_dong.v1.json')
 
 

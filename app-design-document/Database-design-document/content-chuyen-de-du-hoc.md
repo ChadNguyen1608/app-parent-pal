@@ -2,7 +2,7 @@
 
 - **Nguồn chính:** NG-663, "Cẩm nang du học quốc tế toàn diện" v4. Đây là tài liệu chủ sản phẩm cung cấp ngày 29/11/2026, nhãn `internal`. Một số dữ kiện đã được đối chiếu với nguồn web, ghi rõ ở từng mục.
 - **Trạng thái:** nháp. **Hạn rà soát:** 6/2027. Riêng dữ kiện về chính sách và chi phí rà soát mỗi 6 tháng.
-- **Cấu trúc:** theo `spec-chuyen-de.md`. File duyệt: `Chuyên đề - Du học (CDE-01).xlsx`. Dữ liệu: `cde01_du_hoc.json`.
+- **Cấu trúc:** theo `spec-chuyen-de.md`. File duyệt: `Chuyên đề - Du học (CDE-01).xlsx`. Dữ liệu: `knowledge.chuyen_de_du_hoc.v1.json`.
 - **Dùng ở:** luồng 3 (lộ trình dài hạn). Phần hồ sơ và visa dùng cho LH-07 (thủ tục).
 - **Yếu tố liên quan:** TD-02 Ngôn ngữ & Đọc hiểu, TD-03 Tư duy phản biện, TD-07 Kỹ năng tự học, GT-02 Giao tiếp & Diễn đạt, GT-03 Hợp tác & Làm việc nhóm, DS-03 Thích nghi & Linh hoạt, DS-04 Tự lập sinh hoạt, DS-05 Quản lý tài chính cá nhân, DUC-01 Trung thực & Chính trực, TAM-04 Khả năng phục hồi tâm lý, TQ-02 Thiết lập mục tiêu & Lập kế hoạch
 
