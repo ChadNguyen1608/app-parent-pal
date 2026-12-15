@@ -19,7 +19,7 @@ Bản v0.1 · 04/12/2026 · Người soạn: AI · Trạng thái: **nháp, chờ
 | `algo.thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026) | Repo; thay cho `spec-quy-tac-chon-hoat-dong.md` (bản chấm điểm cũ, chỉ ở project) | Thứ tự xét của bộ chọn hoạt động (mục 6.1) |
 | `spec-can-doi-va-bmi.md` (26/11/2026) | Chỉ có ở project | Ca mẫu BMI (H7) |
 | `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` v1.4 | Repo | Nguyên tắc chính, quy tắc trung thực, lăng kính 4 nhu cầu (mục 4) |
-| `spec-luong-tu-van.md` v0.5 | Repo | LT-01..12 (mục 4.2) |
+| `pal/spec-luong-tu-van.md` v0.5 | Repo | LT-01..11 (mục 4.2); LT-12 ở `algo.luong-va-uu-tien.md` |
 | `CLAUDE.md` mục Sản phẩm, Quyết định sản phẩm | Repo | Vai trò, cách xưng hô, quyền riêng tư |
 | Quyết định 02–04/12/2026 | `spec-agent-pal.md` mục 2, 11; FamilySpace PER-03; D-84..86 | Phạm vi, người dùng, số khẩn, thuốc, tra mạng |
 | `rules.txt` (Phương án A, tag `luu-tru/phuong-an-a-pal-chat`) | Lưu trữ | Quy tắc trung thực về hành động (PAL-10, đề xuất) |

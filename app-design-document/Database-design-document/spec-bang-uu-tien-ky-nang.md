@@ -78,19 +78,15 @@ Mầm non: nhóm A bắt buộc (trừ UT-A05 tiền: khi có nhu cầu). Mọi 
 | UTN-008 | CDE-01 | YC-05 | UT-A05 Quản lý tiền của mình | Bắt buộc theo tuổi | THCS | Tài khoản, ngân sách sống xa nhà |
 | UTN-009 | CDE-01 | YC-06 | UT-B09 Thích nghi | Ưu tiên cao | TH | Sống xa nhà ngắn ngày, sốc văn hóa |
 
-## 6. Quy tắc Pal
+## 6. Quy tắc
+
+UT-R01..R06 và UT-R10 (cách thuật toán dùng mức ưu tiên khi chọn hoạt động, xếp đợt) ở `app-design-document/agent-design-document/algo.luong-va-uu-tien.md` mục 4 (16/12/2026). Ở đây còn quy tắc về hiển thị và dữ liệu của bảng:
+
 | Mã tạm | Quy tắc |
 |---|---|
-| UT-R01 | Thứ tự xác định mức cuối: hệ thống (bảng UT) → chuyên đề nếu đang kích hoạt (UTN) → gia đình (hồ sơ định hướng, Bảng 06). Lớp sau ghi đè lớp trước. |
-| UT-R02 | Nhóm A chỉ được nâng (sớm hơn, mốc cao hơn), không lớp nào được hạ hay bỏ. |
-| UT-R03 | Mỗi học kỳ có ít nhất một đợt nhóm B. Chọn đợt có yếu tố "Ưu tiên cao" chưa đạt trước, rồi đến "Ưu tiên tiếp theo". "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 (`knowledge.muc_tieu_luong_3.v3.json`) chưa được bố mẹ xác nhận, hoặc con chưa học đợt đó (D-90). Buổi của đợt đang chạy được xếp lịch như một buổi học, ưu tiên mức 2 (QD-29, QD-35; F9 trong `algo.quy-tac-lap-lich.md`). |
-| UT-R04 | Nhóm A rèn trong nếp hằng ngày, không tính khi kiểm cân đối của luật Q (luật Q không còn tỷ lệ cứng, QD-09) (giống phần nền). |
-| UT-R05 | Nhóm C chỉ vào kế hoạch khi bố mẹ hoặc con nêu nhu cầu, có tình huống cụ thể, hoặc chuyên đề nâng mức. |
-| UT-R06 | Nhóm D không xếp hạng, không đặt đợt riêng; Pal nêu nó đi kèm trong đợt hoặc việc nhà có liên quan. |
 | UT-R07 | Bảng mục tiêu luồng 3 hiện đủ các dòng nhóm A, B và các dòng C đã là Ưu tiên tiếp theo ở cấp sau; các dòng C, D còn lại hiện gọn; nhóm N không hiện, trừ UT-N06 Ngôn ngữ (tiếng Anh) vì là mục tiêu đo được bố mẹ hay hỏi (duyệt 29/11). |
 | UT-R08 | Kiểm độ phủ bắt buộc: mỗi yếu tố trong 40 yếu tố của Bảng 1 phải có ít nhất một dòng UT, và mọi dòng của nó cùng một nhóm. Thiếu, hoặc một yếu tố nằm ở hai nhóm, thì không xuất bản bảng. |
 | UT-R09 | Đổi ưu tiên: không sửa dòng cũ. Đặt trang_thai="het_hieu_luc", thêm phiên bản mới cùng mã UT với hieu_luc_tu mới. Không đánh số lại. |
-| UT-R10 | Lớp gia đình lưu trong hồ sơ của con: mã UT, mức mới, lý do, từ học kỳ nào đến học kỳ nào. Hết hạn thì tự về mức hệ thống. |
 
 ## 7. Kiểm độ phủ (UT-R08)
 40/40 yếu tố của Bảng 1 có dòng UT; mỗi yếu tố chỉ thuộc một nhóm. Yếu tố "đi kèm" không tính. Script `build_ut.py` dừng nếu thiếu hoặc một yếu tố nằm ở hai nhóm.
