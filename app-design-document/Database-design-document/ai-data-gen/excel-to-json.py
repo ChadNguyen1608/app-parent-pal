@@ -549,7 +549,7 @@ for a in A:  # E6: tập có huấn luyện viên tính vào Học thêm
 rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp', 'Mã')
 NET_MOI = {'chien_thuat', 'doi_khang', 'doc_y_nguoi_khac', 'co_luat_ro', 'co_thang_thua', 'lap_ke_hoach', 'cam_thu_tham_my', 'cham_soc'}
 NET_SUY = {'van_dong', 'tinh', 'mot_minh', 'nhom', 'san_pham', 'kham_pha', 'luyen_lap', 'ngoai_troi'}
-NHOM_TN = {'the_thao', 'nghe_thuat', 'khoa_hoc_cong_nghe', 'thien_nhien', 'cong_dong', 'nghe_kinh_doanh'}
+NHOM_TN = {'the_thao', 'nghe_thuat', 'khoa_hoc_cong_nghe', 'thien_nhien', 'cong_dong', 'nghe_kinh_doanh', 'tri_tue'}
 LOAI_TAI = {'dau_oc': 'đầu óc', 'the_chat': 'thể chất', 'nhe': 'nhẹ'}
 LAM_CHUNG = {'duoc': 'được', 'giao_vai': 'giao vai', 'khong': 'không'}
 
