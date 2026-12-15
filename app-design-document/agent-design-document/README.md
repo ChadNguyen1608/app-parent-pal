@@ -11,11 +11,11 @@ Thư mục có hai phần:
 | File | Nội dung |
 |---|---|
 | `spec-quy-tac-lap-lich.md` | **Quy tắc lập lịch, nguồn chuẩn.** Sàn và ngưỡng cứng, Standard bar / Family bar, hoạt động cố định, hỗn hợp và thùng tải, khoảng trống, thứ tự ưu tiên, giai đoạn tạm thời, tab của con, an toàn, cân đối (Q), người trông (R), sức khỏe (S). Đổi quy tắc thì sửa ở đây trước |
-| `spec-thuat-toan-goi-y-va-xep-lich.md` | Cách thuật toán chạy (v0.5): lớp gợi ý (độ xám, dải, menu), lớp xếp lịch (thùng tải, khoảng trống, thứ tự ưu tiên), vòng đời hoạt động, tình huống đặc biệt, quyết định QD-01..40, tiêu chí và ca kiểm thử |
+| `spec-thuat-toan-goi-y-va-xep-lich.md` | Cách thuật toán chạy (v0.6): lớp gợi ý (độ xám, dải, menu), lớp xếp lịch (thùng tải, khoảng trống, thứ tự ưu tiên), vòng đời hoạt động, tình huống đặc biệt, quyết định QD-01..45, tiêu chí và ca kiểm thử |
 | `procedure-dau-vao-goi-y-xep-lich.md` | Danh sách đầu vào (mã DV-), mặc định khi thiếu, câu hỏi mẫu, thứ tự hỏi, khối kiểm trước khi chạy |
 | `ref-tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
 
-Chỉ ở project Parent-Pal trên claude.ai: `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (dữ liệu cần bổ sung cho thuật toán, mã HO-) và `handoff-hoan-thien-kho-du-lieu-v3.md` (việc của kho dữ liệu, mã KD-). Bản cũ đã xóa; file mới có số phiên bản trong tên.
+Chỉ ở project Parent-Pal trên claude.ai: `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md` (dữ liệu cần bổ sung cho thuật toán, mã HO-) và `handoff-hoan-thien-kho-du-lieu-v3.md` (việc của kho dữ liệu, mã KD-). Bản cũ đã xóa; file mới có số phiên bản trong tên.
 
 ## Pal trả lời (`pal/`)
 
