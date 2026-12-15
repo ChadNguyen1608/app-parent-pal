@@ -12,7 +12,7 @@ Repo này chứa **tài liệu** của Parent-Pal (thư mục `app-design-docume
 - Claude tự merge PR khi CI đạt và đã tự kiểm. PR đụng tới thiết kế sản phẩm (luồng, câu chữ hiển thị, quy tắc nghiệp vụ, dữ liệu thu thập, quyền riêng tư) thì trao đổi với chủ sản phẩm trước khi merge (D-62).
 - Repo công khai: không commit khóa, `.env`, `google-services.json`, khóa ký, dữ liệu thật của trẻ.
 - Khóa Claude API chỉ nằm trong secret của Supabase; app gọi qua Edge Function `pal-chat`, có ẩn danh và lớp an toàn chạy trước.
-- `prototype/index.html` là hành vi chuẩn để chuyển sang app; giữ nguyên, không xóa. Từ 15/11/2026, chỗ nào bản thử khác `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md` thì theo spec (danh sách ở `prototype/README.md`).
+- `prototype/index.html` là hành vi chuẩn để chuyển sang app; giữ nguyên, không xóa. Từ 15/11/2026, chỗ nào bản thử khác `app-design-document/agent-design-document/algo.quy-tac-lap-lich.md` thì theo spec (danh sách ở `prototype/README.md`).
 - Tạo tài khoản, dự án dịch vụ hay phát sinh chi phí: hỏi chủ sản phẩm trước.
 - Giai đoạn test (D-71): dữ liệu lưu trên dự án Supabase chính đều là dữ liệu test, xóa hết trước khi phát hành thật; được lưu toàn bộ dữ liệu, lọc bớt trước khi phát hành. Gói dịch vụ và Pal: D-68, D-69.
 - Ghi kết quả test trên máy thật vào `app-design-document/product-design-document/Phase 06 - Testing and QA/20 Device and Compatibility Testing/ref-nhat-ky-test.md`.
@@ -52,12 +52,12 @@ Mục lục và quy ước đặt tên: `app-design-document/Database-design-doc
 | `app-design-document/Database-design-document/knowledge/ref-muc-quan-tam-tim-kiem.md` | Mức quan tâm tìm kiếm các phương pháp (Google Trends), thứ tự ưu tiên |
 | `app-design-document/Database-design-document/knowledge/procedures/` | Thủ tục hành chính, xếp theo lĩnh vực (không theo tuổi); gồm các chương trình, chính sách hỗ trợ của Nhà nước cho trẻ và gia đình (tiêm chủng mở rộng, bảo hiểm y tế, học phí, hỗ trợ học tập, trợ cấp, bảo vệ trẻ em) |
 | `app-design-document/agent-design-document/pal/guide-cach-pal-tra-loi.md` | Cách Pal trả lời câu hỏi lập kế hoạch |
-| `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md` | **Quy tắc lập lịch của Pal, nguồn chuẩn.** Đổi quy tắc thì sửa ở đây trước, rồi mới sửa skill `lap-lich-sinh-hoat-tre` và mã app. Bản thử `prototype/index.html` giữ nguyên từ 15/11/2026 |
-| `app-design-document/agent-design-document/spec-thuat-toan-goi-y-va-xep-lich.md` | Thuật toán gợi ý hoạt động và xếp lịch (không điểm tổng, thùng tải theo hỗn hợp, khoảng trống, thứ tự ưu tiên), quyết định QD-01..45, tiêu chí kiểm thử |
+| `app-design-document/agent-design-document/algo.quy-tac-lap-lich.md` | **Quy tắc lập lịch của Pal, nguồn chuẩn.** Đổi quy tắc thì sửa ở đây trước, rồi mới sửa skill `lap-lich-sinh-hoat-tre` và mã app. Bản thử `prototype/index.html` giữ nguyên từ 15/11/2026 |
+| `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` | Thuật toán gợi ý hoạt động và xếp lịch (không điểm tổng, thùng tải theo hỗn hợp, khoảng trống, thứ tự ưu tiên), quyết định QD-01..45, tiêu chí kiểm thử |
 | `app-design-document/agent-design-document/pal/spec-agent-pal.md` | Spec agent Pal (`pal-agent`): nhiệm vụ, kiến trúc trên Supabase, kho kiến thức, prompt, chi phí, quyết định 03/12/2026. Hợp đồng kết nối chuẩn ở `app-design-document/agent-design-document/pal/spec-ket-noi-pal-agent.md` |
 | `app-design-document/agent-design-document/pal/spec-quy-tac-tra-loi-cua-pal.md` | Bộ quy tắc Pal dùng khi trả lời (an toàn AT-, LH-02, gợi ý hoạt động, tra mạng, quyền riêng tư); agent `pal-agent` dựng prompt và lớp kiểm từ file này |
 | `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/spec-quy-thoi-gian-va-tab-cua-con.md` | Đặc tả quỹ thời gian, hoạt động cố định, giai đoạn tạm thời, tab của con |
-| `app-design-document/agent-design-document/ref-tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
+| `app-design-document/agent-design-document/algo.tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
 | `app-design-document/build-document/guide-handoff-build-deploy.md` | Bàn giao build APK, kiểm trước PR, deploy Supabase. **Đọc trước khi build hay deploy** |
 | `prototype/` | Bản thử "Pal – Lập lịch cho con" (`index.html`) |
 | `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md` | **Đặc tả dựng app Android phương án A** (công nghệ, ràng buộc, các bước, điều kiện đạt) |
@@ -82,4 +82,5 @@ Quy tắc khi sửa tài liệu:
 
 - Viết tiếng Việt; tên tài liệu gốc và link nguồn giữ nguyên tiếng Anh.
 - Chữ thường, nối bằng gạch ngang. Tên thư mục bằng tiếng Anh. Tên file có **tiền tố theo loại** bằng tiếng Anh (`spec-`, `guide-`, `ref-`, `content-`, `procedure-`, `example-`) và **phần mô tả bằng tiếng Việt không dấu**, ví dụ `content-03-tap-di-12-18-thang.md`. Chi tiết: `app-design-document/Database-design-document/knowledge/README.md`.
+- Ngoại lệ (chủ sản phẩm 15/12/2026): file của thuật toán gợi ý và xếp lịch đặt tên `algo.<mo-ta>.md` (ví dụ `algo.quy-tac-lap-lich.md`), file JSON của kho đặt tên `knowledge.<ten>.v<so>.json`. Danh mục file thuật toán: doc "ParentPal - Scheduling Algorithm" trên claude.ai.
 - Câu ngắn, rõ; bảng cho dữ liệu nhiều chiều; không dùng ký hiệu khó hiểu mà không giải thích.

@@ -2,15 +2,15 @@
 
 - **Ngày:** 09/12/2026 · **Cập nhật:** 15/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 45 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
-- **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `procedure-dau-vao-goi-y-xep-lich.md`.
+- **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
-- **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133.
-- **Vị trí:** `app-design-document/agent-design-document/`, cạnh `spec-quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `spec-thuat-toan-goi-y-va-xep-lich-v0.md`.
-- **Đầu vào:** `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu và kiến thức cần bổ sung:** `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md` (mã HO-, chỉ ở project Parent-Pal).
-- **Nguồn:** trao đổi ngày 09–11/12/2026 về tài liệu "ParentPal — Adaptive Development & Multi-Strategy Development Engine" v0.1, đối chiếu với `spec-quy-tac-lap-lich.md`, `spec-bang-uu-tien-ky-nang.md`, `spec-luong-tu-van.md`, `ref-tai-va-phuc-hoi-trong-ngay.md`, `spec-bang-03-04-v5.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, và các file chỉ có ở project: `spec-ma-tran-lien-ket.md`, `spec-bang-03-v2-va-clb.md`.
-- **Quan hệ với spec quy tắc:** `spec-quy-tac-lap-lich.md` là nguồn chuẩn của quy tắc; file này mô tả cách chạy. Hai file khác nhau thì theo `spec-quy-tac-lap-lich.md` và ghi lại để sửa. Con số chưa có nguồn ghi [MĐ] (mặc định nội bộ).
+- **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **Vị trí:** `app-design-document/agent-design-document/`, cạnh `algo.quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `algo.thuat-toan-goi-y-va-xep-lich.md`.
+- **Đầu vào:** `app-design-document/agent-design-document/algo.dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu từ kho, trạng thái HO- và cách đọc dữ liệu:** Phụ lục A cuối file này (thay cho `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md`, đã xóa 15/12/2026).
+- **Nguồn:** trao đổi ngày 09–11/12/2026 về tài liệu "ParentPal — Adaptive Development & Multi-Strategy Development Engine" v0.1, đối chiếu với `algo.quy-tac-lap-lich.md`, `spec-bang-uu-tien-ky-nang.md`, `spec-luong-tu-van.md`, `algo.tai-va-phuc-hoi-trong-ngay.md`, `spec-bang-03-04-v5.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, và các file chỉ có ở project: `spec-ma-tran-lien-ket.md`, `spec-bang-03-v2-va-clb.md`.
+- **Quan hệ với spec quy tắc:** `algo.quy-tac-lap-lich.md` là nguồn chuẩn của quy tắc; file này mô tả cách chạy. Hai file khác nhau thì theo `algo.quy-tac-lap-lich.md` và ghi lại để sửa. Con số chưa có nguồn ghi [MĐ] (mặc định nội bộ).
 
 ---
 
@@ -33,7 +33,7 @@
 ## 2. Kiến trúc tổng
 
 ```
-ĐẦU VÀO (mục 3, chi tiết ở procedure-dau-vao-goi-y-xep-lich.md)
+ĐẦU VÀO (mục 3, chi tiết ở algo.dau-vao-goi-y-xep-lich.md)
         │  Pal kiểm đủ / đủ với giả định / thiếu → hỏi phần thiếu
         ▼
 LỚP XẾP LỊCH — bước khung (mục 5)
@@ -70,7 +70,7 @@ THAY ĐỔI ĐỘT XUẤT (mục 7.2): Pal đề xuất lịch mới cho ngày �
 
 ### 3.1 Đầu vào
 
-**Nguồn chuẩn:** `procedure-dau-vao-goi-y-xep-lich.md`. File đó liệt kê từng trường (mã DV-), giá trị, tính năng nào cần, mặc định khi thiếu, câu hỏi mẫu, thứ tự hỏi, và khối kiểm trước khi chạy.
+**Nguồn chuẩn:** `algo.dau-vao-goi-y-xep-lich.md`. File đó liệt kê từng trường (mã DV-), giá trị, tính năng nào cần, mặc định khi thiếu, câu hỏi mẫu, thứ tự hỏi, và khối kiểm trước khi chạy.
 
 | Nhóm | Gồm |
 |---|---|
@@ -125,7 +125,7 @@ Ba vùng `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không h�
 **Đọc theo biến thể** (bảng `knowledge.bien_the_hoat_dong.v1.json`; mỗi hoạt động có đúng 1 biến thể mặc định):
 - Mọi trường đọc theo giá trị đã ghép: biến thể trước, ô trống lấy của hoạt động gốc. `net`, `net_chinh` ghi đè cả tập.
 - Tuổi lọc ở cấp biến thể (`tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` kèm `dieu_kien_thu`). Thứ tự chọn: biến thể mặc định nếu ở vùng phù hợp → biến thể khác ở vùng phù hợp → biến thể ở vùng thử có điều kiện, luôn kèm điều kiện.
-- `age_min` của hoạt động giữ nghĩa cũ cho tới khi code đọc biến thể và qua kiểm thử (`spec-quy-tac-lap-lich.md` mục P).
+- `age_min` của hoạt động giữ nghĩa cũ cho tới khi code đọc biến thể và qua kiểm thử (`algo.quy-tac-lap-lich.md` mục P).
 
 ### 4.3 Độ xám: 5–7 cấp tương đồng
 
@@ -494,14 +494,14 @@ Ranh giới với luồng tư vấn hành vi: câu hỏi hành vi, cảm xúc (L
 
 | Spec | Mục | Trạng thái |
 |---|---|---|
-| `agent-design-document/spec-quy-tac-lap-lich.md` | A1, B2, B3, C (mở đầu, C1–C7, cột vùng du di), D0–D6, E1, E7, F2–F4, F8–F11, G4, H7, L3, O, P, Q, R, S | Đã áp |
+| `agent-design-document/algo.quy-tac-lap-lich.md` | A1, B2, B3, C (mở đầu, C1–C7, cột vùng du di), D0–D6, E1, E7, F2–F4, F8–F11, G4, H7, L3, O, P, Q, R, S | Đã áp |
 | `agent-design-document/pal/spec-quy-tac-tra-loi-cua-pal.md` | 6.1 (trỏ file này), 6.2 (Q), bảng sàn | Đã áp |
 | `Database-design-document/spec-luong-tu-van.md` | L2-03, L2-04, L2-05, L2-06, L2-10 | Đã áp |
 | `Database-design-document/spec-bang-uu-tien-ky-nang.md` | UT-R03, UT-R04 | Đã áp |
 | `product-design-document/.../spec-quy-thoi-gian-va-tab-cua-con.md` | Bảng ba lớp, ô Ngủ, thẻ hoạt động (đi lại bắt buộc) | Đã áp |
 | `Database-design-document/spec-luong-tu-van.md` | L3-06, L3-08 (nối nếm thử, giai đoạn hoạt động với vòng trải nghiệm 4–8 tuần) | Chưa, không xung đột |
-| `agent-design-document/spec-quy-tac-lap-lich.md` | C6, F8, F10, P (QD-41..44, tuổi theo biến thể) | Đã áp 15/12 |
-| `agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` | DV-A06 (`nguoi_cung_choi`) | Đã áp 15/12 |
+| `agent-design-document/algo.quy-tac-lap-lich.md` | C6, F8, F10, P (QD-41..44, tuổi theo biến thể) | Đã áp 15/12 |
+| `agent-design-document/algo.dau-vao-goi-y-xep-lich.md` | DV-A06 (`nguoi_cung_choi`) | Đã áp 15/12 |
 | `Business_Logic_11_1_Scheduling_E1_DRAFT.md`, `packages/scheduler`, `backend/supabase/functions/_shared/scheduler`, `mobile/src/pal/balance.ts` | Sàn ngủ, đi lại, nghỉ giữa khối học, quỹ, nhãn tải | Chưa; vẫn theo quy tắc 15/11/2026 |
 | `spec-ma-tran-lien-ket.md`, `recommend_v2.py` (chỉ ở project) | Bước chấm điểm | Không sửa; giữ làm đối chứng (13.2) |
 
@@ -524,7 +524,7 @@ Kiểm tự động không chấm được độ hợp lý với một phụ huy
 
 ### 13.2 Yêu cầu cho môi trường kiểm thử
 
-- Đầu vào mỗi ca theo danh sách trường DV- của `procedure-dau-vao-goi-y-xep-lich.md`; mỗi ca chạy khối kiểm đầu vào trước.
+- Đầu vào mỗi ca theo danh sách trường DV- của `algo.dau-vao-goi-y-xep-lich.md`; mỗi ca chạy khối kiểm đầu vào trước.
 - Đầu ra mỗi ca gồm: kết quả kiểm đầu vào, gợi ý cho từng khoảng trống, lịch (hai phương án nếu subscribe), dòng trạng thái, nhật ký lý do.
 - Ghi phiên bản spec, dữ liệu kho và tham số [MĐ] đã dùng, để chạy lại được. Dữ liệu còn ô đỏ (`ai_suy_ra`) được dùng nhưng đánh dấu riêng trong báo cáo (QD-45).
 - Tham số xếp lịch lấy từ `ai-data-gen/knowledge.tham_so_lich.v1.json` (TS-01…16); tham số chưa có ở đó lấy theo spec này và ghi là [MĐ].
@@ -563,3 +563,68 @@ Môi trường kiểm thử sinh thêm biến thể từ các ca này.
 | Trẻ 9 tuổi muốn tập sức mạnh | Chọn biến thể bài tập bằng trọng lượng cơ thể (vùng phù hợp), không chọn phòng gym (vùng thử có điều kiện) |
 | Bố mẹ mới cài app, chỉ hỏi "tối nay con chơi gì" | Kiểm đầu vào: đủ với giả định; hỏi tối đa 3 câu; không hỏi thời khóa biểu |
 | Bơi có huấn luyện viên rồi học tiếng Anh; ba khối đọc to, học thuộc, cờ liền nhau | Thùng tải theo hỗn hợp (5.6, 5.7), không theo nhãn tải |
+
+---
+
+## Phụ lục A. Dữ liệu từ kho và cách đọc (chuyển từ handoff v3, 15/12/2026)
+
+Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/knowledge.<ten>.v<so>.json`, do agent Knowledge Architect quản lý. Trạng thái từng gói kho: `handoff-hoan-thien-kho-du-lieu-v3.md` trên project Parent-Pal (gói KD-08). Agent thuật toán không sửa dữ liệu; cần thêm gì thì ghi mã HO và gửi qua tab Feedback của doc "ParentPal - Knowledge".
+
+### A.1 Trạng thái các mục HO
+
+**P1** = cần cho chạy thử · **P2** = trước khi code bản chính · **P3** = sau prototype.
+
+| Mã | Việc | Ưu tiên | Trạng thái (15/12) |
+|---|---|---|---|
+| HO-01 | Nét đặc điểm của hoạt động | P1 | ✅ `net`, `net_chinh`. Nét chính chỉ nét nội dung (QD-42) |
+| HO-02 | Cấp tương đồng CTD-1..7 | P1 | ✅ `knowledge.cap_tuong_dong.v1.json`; script tham chiếu `cap-tuong-dong.py` |
+| HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
+| HO-04 | Biến thể | P1 | ✅ 135 biến thể (51 cho thí điểm, còn lại là biến thể mặc định tối thiểu) |
+| HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
+| HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` chờ xóa sau khi code bỏ đọc |
+| HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |
+| HO-08 | Family bar | P1 | Quy tắc D0–D6; tham số TS-16 chưa có nguồn |
+| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 85 giai đoạn cho 51 biến thể; `moc_tim_hieu` ở cả 135 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
+| HO-10 | Nếm thử tháng đầu | P2 | `nhom_trai_nghiem` có ở 73/106 hoạt động; 33 hoạt động để trống có chủ đích (việc rèn hằng ngày, không vào nếm thử và xoay nhóm, vẫn được gợi ý) |
+| HO-11 | Dải chi phí và môi trường | P2 | ✅ `space` đủ 106/106 |
+| HO-12 | Trẻ 0–5 tuổi | P3 | Chưa |
+| HO-13 | Multi-Strategy Engine | — | Đóng (11/12) |
+| HO-14 | Câu chữ giải thích, dòng trạng thái | P2 | Chưa (câu mẫu cấp tương đồng và nút DV-A06 đã duyệt) |
+| HO-15 | Standard bar, ngưỡng cứng, tham số khoảng trống | P1 | ✅ `knowledge.tham_so_lich.v1.json` TS-01…16 |
+| HO-16 | Nguồn cho vùng du di, ngưỡng cứng giờ ngủ | P1 | ✅ NG-676…679 trong TS-03…07; vẫn [MĐ], chờ chuyên gia nhi |
+| HO-17 | Địa điểm, di chuyển | P1 | Chưa có bảng; chạy thử dùng mặc định mục 5.4 (phần nghỉ 20–30%) |
+| HO-18 | Cách dẫn theo lứa tuổi | P1 | ✅ TS-15 (NG-674, NG-257) |
+| HO-19 | Bộ hồ sơ giả lập | — | Đóng (QD-45): môi trường kiểm thử tự sinh hồ sơ theo DV- |
+| HO-20 | Hoạt động chung nhiều con | P2 | ✅ 20 hoạt động thí điểm (`lam_chung_anh_chi_em`, `chenh_tuoi_toi_da`, `giao_vai`) |
+| HO-21 | Dữ liệu hè | P2 | Bảng CLB có (`knowledge.clb.v1.json`); bộ hoạt động về quê chưa có, chạy thử dùng mặc định spec |
+
+### A.2 Cách đọc dữ liệu (cho code)
+
+1. **Giá trị đã ghép:** đọc biến thể trước; ô trống lấy của hoạt động gốc (`knowledge.hoat_dong.v5.json`). `net`, `net_chinh` ghi đè cả tập; danh sách rỗng = không có nét.
+2. **Trường biến thể ghi đè được:** `participants`, `can_nguoi_choi_cung`, `supervision`, `coach`, `khoi_lich`, `location`, `s_min`, `s_max`, `w_min`, `w_max`, hỗn hợp `hon_hop_*`, `loai_tai`, `cam_xuc`, `intensity`, `van_dong_nhe`, `phut_tam_sau`, `dung_man_hinh`, `mang_theo_duoc`, `net`, `net_chinh`, `la_nep`, `phuong_an_mua`, `tod`, `loai_ngay`.
+3. **Tuổi:** lọc ở cấp biến thể. Thứ tự chọn: mặc định nếu ở vùng phù hợp → biến thể khác ở vùng phù hợp → biến thể thử có điều kiện (kèm `dieu_kien_thu`). `tuoi_nho_nhat_bien_the` chỉ để lọc nhanh. `age_min` giữ nghĩa cũ tới khi code xong (quy tắc lập lịch mục P).
+4. **Giai đoạn** (`knowledge.giai_doan_bien_the.v1.json`): khóa `bien_the#n`; số buổi = `nhip_mac_dinh` × `thoi_luong_du_kien` (tuần). Phút buổi theo cấp học (`phut_th`, `phut_thcs`, `phut_thpt`, dạng "ít nhất–thường–nhiều nhất") chỉ có khi khác `s_min`/`s_max`. Biến thể chưa có giai đoạn: một giai đoạn mở, nhịp theo `w_min`–`w_max`.
+5. **Mốc tìm hiểu** (`moc_tim_hieu`, 3 hoặc 4 buổi): quy tắc ở mục 6 (QD-41).
+6. **Thời lượng một buổi** = `s_min` + `thoi_gian_chuan_bi` + `thoi_gian_don_dep` + `phut_tam_sau`, chưa tính đi lại. Dọn dẹp không gồm tắm. Hoạt động không phải lịch cố định mà tổng > 90 phút thì phải `loai_ngay = cuoi_tuan`.
+7. **Nếp hằng ngày:** `la_nep = true` → không tính vào giới hạn hoạt động có cấu trúc mỗi ngày; vẫn chiếm giờ và tính vào Family bar (QD-43). Hiện có ở 15 biến thể.
+8. **Màn hình:** C6 chỉ áp cho `dung_man_hinh = chinh` (QD-44).
+9. **Người cùng chơi:** nút DV-A06 (`knowledge.net_con_thich.v1.json`) có `nguoi_cung_choi` thì dùng để chọn biến thể và khung chơi cùng, không vào độ xám (QD-42).
+10. **Cấp tương đồng:** kết quả phải khớp `python3 ai-data-gen/cap-tuong-dong.py <mã biến thể> --mac-dinh`. Nét hình thức (`nhom`, `mot_minh`, `tinh`, `luyen_lap`, `co_luat_ro`) chỉ dùng ở cấp 6.
+11. **Tần suất:** `w_min`/`w_max` (buổi/tuần); 5 hoạt động dùng `per_month_min`/`per_month_max` thay vì tuần.
+12. **Dữ liệu nháp:** trường trong `ai_suy_ra` là AI tự suy; được dùng khi chạy thử nhưng đánh dấu riêng trong báo cáo (QD-45).
+13. **Không đọc `tai`.** Dùng hỗn hợp.
+
+### A.3 Trường dữ liệu
+
+| File | Trường thuật toán dùng |
+|---|---|
+| `knowledge.hoat_dong.v5.json` | `net`, `net_chinh`, `hon_hop_*`, `loai_tai`, `cam_xuc`, `van_dong_nhe`, `dung_man_hinh`, `phuong_an_mua`, `mang_theo_duoc`, `phut_tam_sau`, `nhom_trai_nghiem`, `lam_chung_anh_chi_em`, `dieu_kien_tranh`, `loai_ngay`, `per_month_min`, `per_month_max`, `tuoi_nho_nhat_bien_the`, `tuoi_lon_nhat_bien_the` |
+| `knowledge.bien_the_hoat_dong.v1.json` | Khóa `HDxx-yy:ten`; `mac_dinh`; tuổi; `moc_tim_hieu`; `la_nep`; trường ghi đè (A.2 mục 2); `lam_chung_anh_chi_em`, `chenh_tuoi_toi_da`, `giao_vai`, `mot_nguoi_lon_hai_con`; `dieu_kien_an_toan` |
+| `knowledge.giai_doan_bien_the.v1.json` | `muc_tieu`, `cach_nhan_biet_xong`, `nhip_mac_dinh`, `thoi_luong_du_kien`, `phut_th/thcs/thpt`, `thoi_gian_chuan_bi`, `thoi_gian_don_dep`, `chu_ky_thay_doi`, `giai_doan_tiep`. Không còn `so_buoi_toi_thieu` |
+| `knowledge.net_con_thich.v1.json` | `cau_bo_me`, `cau_con`, `net`, `nguoi_cung_choi`, `bien_the` |
+| `knowledge.cap_tuong_dong.v1.json` | `luat`, `cau_mau` |
+| `knowledge.tham_so_lich.v1.json` | TS-01…16: giá trị, nguồn, mức căn cứ |
+
+**Trường suy ra** (code tính, không lưu): hình thức tổ chức; `la_hoc_thuan`; `co_cau_truc` (sau `la_nep`); `tap_manh` (`intensity = manh`); nhóm địa điểm.
+
+**Không tạo:** `khung_tuoi`, `chi_phi`, `moi_truong_can`, `trong_nha` (cờ), `dia_diem`, `so_buoi_toi_thieu`. **Sẽ bỏ:** `tai`, sau khi code bỏ đọc.

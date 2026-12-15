@@ -4,7 +4,7 @@
 
 - **Ngày:** 15/11/2026.
 - **Phạm vi:** bộ xếp lịch tuần xác định (E1, không gọi AI) và các module đi cùng nó trong A-lite E1 (OD-A2 chọn E1 trước).
-- **Bản chất:** bản nháp đặc tả nghiệp vụ. Không phải spec chuẩn, không sửa `spec-quy-tac-lap-lich.md` (QT). Chỗ nào khác QT thì ghi ở §11 để sửa QT trước theo quy trình đổi quy tắc.
+- **Bản chất:** bản nháp đặc tả nghiệp vụ. Không phải spec chuẩn, không sửa `algo.quy-tac-lap-lich.md` (QT). Chỗ nào khác QT thì ghi ở §11 để sửa QT trước theo quy trình đổi quy tắc.
 - **Mã chạy kèm:** `app-design-document/progress/spike-e1-scheduler/` (bản copy của spike E1 đã áp D-02, D-08, D-09, D-10). Thay đổi: `spike-e1-scheduler/CHANGES.md`.
 - **Dữ liệu:** chỉ hồ sơ giả lập. Không có dữ liệu trẻ thật. **Cổng pháp lý H4, FR-03 vẫn mở, không coi là PASS** (D-01, CAP-4).
 
@@ -16,8 +16,8 @@
 |---|---|---|
 | 1 | Sổ quyết định 15/11/2026 (`app-design-document/product-design-document/Owner_Decision_Log_20261115.md`) | D-xx, OD-Ax |
 | 2 | Các sổ quyết định `*_APPROVED.md` (P6-BP, B01 CR, B01 Mode State, B01 Plan Structure, B01 Consolidation, P5, Access Policy) qua sổ ràng buộc `app-design-document/product-design-document/Phase 03 - System Design/08 Business Logic/Constraint_Register_Approved_Decisions.md` | P6-BP-OD-xx, B01-CR-OD-xx, B01-MS-OD-xx, B01-PS-OD-xx, B01C-OD-xx, P5-OD-xx, AP-OD-xx |
-| 3 | `app-design-document/agent-design-document/spec-quy-tac-lap-lich.md` (nguồn chuẩn quy tắc) | QT + mã quy tắc (C1, D6, J2…) |
-| 4 | `spec-quy-thoi-gian-va-tab-cua-con.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` | TAB §x, NT-xx |
+| 3 | `app-design-document/agent-design-document/algo.quy-tac-lap-lich.md` (nguồn chuẩn quy tắc) | QT + mã quy tắc (C1, D6, J2…) |
+| 4 | `spec-quy-thoi-gian-va-tab-cua-con.md`, `algo.tai-va-phuc-hoi-trong-ngay.md` | TAB §x, NT-xx |
 | 5 | `prototype/index.html` (hành vi chuẩn để chuyển sang app) | PROTO |
 | 6 | User Flow đợt 1 (`app-design-document/04_User_Flow/User_Flow_04_1_Scheduling_Loop.md`), 03.2 inventory, 03.4 use case | UF, 3.2, UC-xxx |
 

@@ -17,7 +17,7 @@ Lịch sử phiên bản:
   - Bảng mục tiêu v3: 34 dòng (`knowledge.muc_tieu_luong_3.v3.json`, duyệt ở `human-review-table/cau-truc-muc-tieu-luong-3.xlsx`; 6 dòng thêm ngày 11/12/2026 cho DS-08, DS-07, DS-02, TD-05, TD-08, DUC-05, AI soạn, chờ duyệt).
 
 Phạm vi tài liệu này là cách Pal trả lời trong từng luồng. Các tài liệu liên quan:
-- Quy tắc lập lịch chi tiết: `spec-quy-tac-lap-lich.md`.
+- Quy tắc lập lịch chi tiết: `algo.quy-tac-lap-lich.md`.
 - Dấu hiệu an toàn: `spec-dau-hieu-an-toan.md`.
 - Ưu tiên kỹ năng: `spec-bang-uu-tien-ky-nang.md`.
 
@@ -62,7 +62,7 @@ Phạm vi tài liệu này là cách Pal trả lời trong từng luồng. Các 
 | L2-06 | Khi con ít vận động, vận động được tính vào phần nền sức khỏe và không tính khi kiểm cân đối giữa sở thích / nhóm B / khám phá (luật Q, không có tỷ lệ cứng, QD-09). Nhóm A của bảng ưu tiên cũng không tính (UT-R04) | Tính lại cân đối 28/11; v0.5 |
 | L2-07 | Độ phủ trụ cột chỉ tính hoạt động ngoài giờ học. Pal nói rõ điều này, và nói vì sao một trụ cột chiếm cao (ví dụ vẽ được tính vào Trí) | Góp ý 28/11: Trí cao |
 | L2-08 | Con không thích một hoạt động thì đổi sang hoạt động khác cùng yếu tố, và nêu lý do các hoạt động bị loại (con không thích, thiếu chỗ…) | Ca nhảy dây |
-| L2-10 | Mỗi kế hoạch học kỳ nêu đợt kỹ năng nhóm B của học kỳ đó (UT-R03). **Buổi của đợt được xếp như một buổi học**, ưu tiên mức 2, ngay sau sàn và lịch cố định (QD-35; F9 trong `spec-quy-tac-lap-lich.md`); có thể thêm hoạt động có sẵn (họp gia đình, việc nhà) làm cửa vào. Nhóm A nằm trong phần nền | v0.5, 29/11; sửa 11/12 |
+| L2-10 | Mỗi kế hoạch học kỳ nêu đợt kỹ năng nhóm B của học kỳ đó (UT-R03). **Buổi của đợt được xếp như một buổi học**, ưu tiên mức 2, ngay sau sàn và lịch cố định (QD-35; F9 trong `algo.quy-tac-lap-lich.md`); có thể thêm hoạt động có sẵn (họp gia đình, việc nhà) làm cửa vào. Nhóm A nằm trong phần nền | v0.5, 29/11; sửa 11/12 |
 | L2-09 | Tuần nghỉ lễ và tuần kiểm tra dùng preset riêng (Nghỉ lễ, Thi cử nhẹ). Các sàn vẫn giữ | |
 
 ## 4. Luồng 3 · Lộ trình dài hạn

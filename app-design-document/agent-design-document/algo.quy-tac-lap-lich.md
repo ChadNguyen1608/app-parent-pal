@@ -4,7 +4,7 @@ Cập nhật: 15/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill 
 
 **Thay đổi 15/12/2026** theo QD-41..44 (sổ quyết định D-91..94, chủ sản phẩm chốt 14/12): C6 chỉ áp cho màn hình dùng chính; F8 thêm cờ nếp hằng ngày `la_nep` và cách tính thời lượng một buổi; F10 thay "số buổi tối thiểu" bằng mốc tìm hiểu. Mục P thêm việc chờ code đọc tuổi theo biến thể (14/12).
 
-**Thay đổi 11/12/2026** theo thuật toán gợi ý và xếp lịch v0.5 (`spec-thuat-toan-goi-y-va-xep-lich.md`, cùng thư mục; quyết định QD-01 đến QD-40 của chủ sản phẩm, 09–11/12/2026; nay là v0.6, QD-01 đến QD-45):
+**Thay đổi 11/12/2026** theo thuật toán gợi ý và xếp lịch v0.5 (`algo.thuat-toan-goi-y-va-xep-lich.md`, cùng thư mục; quyết định QD-01 đến QD-40 của chủ sản phẩm, 09–11/12/2026; nay là v0.6, QD-01 đến QD-45):
 - Sàn là ràng buộc của công cụ tự động xếp lịch; bố mẹ sửa tay thì chỉ hiện dòng trạng thái, trừ ngưỡng cứng giờ ngủ (A1, mở đầu mục C).
 - C1: thêm ngưỡng cứng giờ ngủ theo cấp học và vùng du di; ô Ngủ nhận số dưới mức khuyến nghị (thay phần "lịch luôn xếp ngủ ≥ sàn" của D-02). C2, C6: vùng du di. C3: hai khối học thuần nghỉ 15–30′; di chuyển không tính là nghỉ.
 - D: Standard bar và Family bar (tỷ lệ, chỉ tài khoản subscribe); ăn uống và vệ sinh nằm ngoài tỷ lệ.
@@ -24,14 +24,14 @@ Cập nhật: 15/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill 
 - Skill `lap-lich-sinh-hoat-tre`.
 - Các tài liệu khác (spec, guide) chỉ dẫn về đây, không chép lại quy tắc.
 
-**File này và thuật toán.** File này ghi quy tắc. Cách chạy (lớp gợi ý, lớp xếp lịch, khoảng trống, thùng tải, thứ tự ưu tiên, vòng đời hoạt động, kiểm thử) ở `spec-thuat-toan-goi-y-va-xep-lich.md`. Đầu vào: `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md`.
+**File này và thuật toán.** File này ghi quy tắc. Cách chạy (lớp gợi ý, lớp xếp lịch, khoảng trống, thùng tải, thứ tự ưu tiên, vòng đời hoạt động, kiểm thử) ở `algo.thuat-toan-goi-y-va-xep-lich.md`. Đầu vào: `app-design-document/agent-design-document/algo.dau-vao-goi-y-xep-lich.md`.
 
 **Mức căn cứ** ghi sau mỗi quy tắc:
 - **[NC]**: có nghiên cứu hoặc khuyến nghị của tổ chức chuyên môn (nguồn ở cuối file).
 - **[NL]**: có nghiên cứu nhưng ở người lớn hoặc chưa trực tiếp cho trẻ.
 - **[MĐ]**: mặc định của Pal, hợp lý nhưng chưa kiểm chứng; chỉnh theo từng trẻ.
 
-Căn cứ chi tiết về tải và phục hồi: `ref-tai-va-phuc-hoi-trong-ngay.md` (NT-01 đến NT-09).
+Căn cứ chi tiết về tải và phục hồi: `algo.tai-va-phuc-hoi-trong-ngay.md` (NT-01 đến NT-09).
 
 ---
 
@@ -51,7 +51,7 @@ Căn cứ chi tiết về tải và phục hồi: `ref-tai-va-phuc-hoi-trong-nga
 | ID | Quy tắc |
 |---|---|
 | B1 | Bắt buộc: tuổi/lớp, giờ vào học và tan học, bán trú hay không. |
-| B2 | Hỏi trước khi lập lịch (tối đa 2 câu ngắn mỗi lượt): sức khỏe (bệnh nền, dị ứng, thuốc, hạn chế vận động, **chấn thương đang có**); thể lực và lúc hay mệt; giấc ngủ; tính cách (phản ứng khi đổi lịch, dễ nản, cần yên tĩnh hay chạy nhảy, tập trung lâu không); môn mạnh và môn khó; thời khóa biểu; **hoạt động ngoài giờ hiện tại**; giờ đi lại; mục tiêu của bố mẹ; **nơi ở (tỉnh/thành)**; **ăn uống ở trường** (giờ ăn trưa, bữa phụ chiều, con hay kêu đói lúc nào); **khung giờ không có bố mẹ thì con ở với ai** (mục R); **thời gian di chuyển** của từng lịch ngoài nhà, hỏi ngay khi bố mẹ thêm lịch đó (E1). Danh sách đầy đủ: `procedure-dau-vao-goi-y-xep-lich.md`. |
+| B2 | Hỏi trước khi lập lịch (tối đa 2 câu ngắn mỗi lượt): sức khỏe (bệnh nền, dị ứng, thuốc, hạn chế vận động, **chấn thương đang có**); thể lực và lúc hay mệt; giấc ngủ; tính cách (phản ứng khi đổi lịch, dễ nản, cần yên tĩnh hay chạy nhảy, tập trung lâu không); môn mạnh và môn khó; thời khóa biểu; **hoạt động ngoài giờ hiện tại**; giờ đi lại; mục tiêu của bố mẹ; **nơi ở (tỉnh/thành)**; **ăn uống ở trường** (giờ ăn trưa, bữa phụ chiều, con hay kêu đói lúc nào); **khung giờ không có bố mẹ thì con ở với ai** (mục R); **thời gian di chuyển** của từng lịch ngoài nhà, hỏi ngay khi bố mẹ thêm lịch đó (E1). Danh sách đầy đủ: `algo.dau-vao-goi-y-xep-lich.md`. |
 | B3 | Ghi đúng lời bố mẹ vào hồ sơ. Các trường: tuoi_lop, gio_hoc, noi_o, an_uong, hoc_them, suc_khoe, the_luc, giac_ngu, tinh_cach, hoc_tap, so_thich, khong_thich, muc_tieu_bo_me, **che_do_trong** (theo khung giờ: `bo_me` / `nguoi_trong` / `tu_o_nha`), **khu_an_toan** (có khu vui chơi an toàn con tự ra được không), **suc_khoe_van_dong** (`can_nang_cao` theo bác sĩ, `han_che_van_dong` theo bác sĩ, `chan_thuong:<vùng>`). Trường sức khỏe **chỉ ghi theo lời bố mẹ** (khai trong hồ sơ hoặc kể trực tiếp); không suy ra từ lời con, hỏi thăm, hoạt động hay số đo (D-89). |
 | B4 | Bố mẹ muốn nhanh thì đặt giả định hợp lý, nói ngắn giả định chính, lập lịch rồi mời bổ sung. |
 | B5 | Lịch phải phản ánh hồ sơ, và khi trả lời nêu 1 điều đã chỉnh theo con. Ví dụ: hen hoặc dị ứng thì khởi động kỹ, tránh nắng gắt; con nhanh mệt thì phục hồi dài hơn; con dễ nản thì mở đầu bằng việc dễ; con khó chịu khi đổi lịch thì nhắc trước 5 phút mỗi lần chuyển khối. |
@@ -301,4 +301,4 @@ Theo QD-09: giữ khung các vai trò, **bỏ tỷ lệ cứng**; ô "bù mảng
 - Trẻ 7–12 tuổi ăn mỗi 4–5 giờ (nguồn phổ thông): https://www.caloriecount.com/calories-welchs-fruit-snacks-i131810
 - Harris Cooper, "10-minute rule" (10 phút × lớp): APA Monitor 2016. https://www.apa.org/monitor/2016/03/homework (chỉ dùng cho quỹ mặc định, không dùng làm trần)
 - WHO Growth Reference 2007, BMI-for-age 5–19 tuổi [NG-082]: https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age ; WHO Child Growth Standards 2006 [NG-038].
-- NT-01 đến NT-09: `ref-tai-va-phuc-hoi-trong-ngay.md`.
+- NT-01 đến NT-09: `algo.tai-va-phuc-hoi-trong-ngay.md`.

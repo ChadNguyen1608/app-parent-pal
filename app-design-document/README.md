@@ -20,7 +20,7 @@ Từ 10/12/2026 thư mục này chỉ còn 4 nhóm tài liệu, và thư mục `
 | `progress/UI_Backend_Handoff.md`, `Backend_UI_Handoff_BE01-06.md` | `build-document/` |
 | `documents/knowledge/` (gốc repo) | `Database-design-document/knowledge/` |
 | `documents/README.md` | `Database-design-document/knowledge/README.md` |
-| `documents/pal/spec-quy-tac-lap-lich.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` | `agent-design-document/` (từ 11/12/2026) |
+| `documents/pal/algo.quy-tac-lap-lich.md`, `algo.tai-va-phuc-hoi-trong-ngay.md` | `agent-design-document/` (từ 11/12/2026) |
 | `documents/pal/examples/` | `agent-design-document/pal/examples/` |
 | `documents/pal/guide-cach-pal-tra-loi.md` | `agent-design-document/pal/` (từ 11/12/2026; trước đó ở Phase 05 của `product-design-document/`) |
 | `spec-quy-thoi-gian-va-tab-cua-con.md`, `documents/app/*` | bản giống hệt đã có trong `product-design-document/` (Phase 02, 04, 06) |

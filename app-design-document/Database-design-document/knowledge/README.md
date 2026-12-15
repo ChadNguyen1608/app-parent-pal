@@ -18,10 +18,10 @@ app-design-document/
 │   ├── methods/                          Phương pháp giáo dục và chăm sóc
 │   └── procedures/                       Thủ tục hành chính, theo lĩnh vực
 ├── agent-design-document/                Thuật toán gợi ý và xếp lịch (mục lục: README.md trong thư mục)
-│   ├── spec-quy-tac-lap-lich.md          Quy tắc lập lịch của Pal (nguồn chuẩn)
-│   ├── spec-thuat-toan-goi-y-va-xep-lich.md  Thuật toán gợi ý hoạt động và xếp lịch
-│   ├── procedure-dau-vao-goi-y-xep-lich.md   Kiểm đầu vào cho gợi ý và xếp lịch (mã DV-)
-│   ├── ref-tai-va-phuc-hoi-trong-ngay.md Căn cứ về tải và phục hồi (NT-01 đến NT-09)
+│   ├── algo.quy-tac-lap-lich.md          Quy tắc lập lịch của Pal (nguồn chuẩn)
+│   ├── algo.thuat-toan-goi-y-va-xep-lich.md  Thuật toán gợi ý hoạt động và xếp lịch
+│   ├── algo.dau-vao-goi-y-xep-lich.md   Kiểm đầu vào cho gợi ý và xếp lịch (mã DV-)
+│   ├── algo.tai-va-phuc-hoi-trong-ngay.md Căn cứ về tải và phục hồi (NT-01 đến NT-09)
 │   └── pal/                              Pal trả lời: spec agent, quy tắc trả lời, cách trả lời, trí nhớ, hợp đồng kết nối
 │       └── examples/                     Ví dụ câu trả lời chuẩn
 └── product-design-document/
@@ -43,7 +43,7 @@ app-design-document/
 | `guide-` | Hướng dẫn cách làm | `guide-cach-pal-tra-loi.md` |
 | `ref-` | Tài liệu tham chiếu, tra cứu | `ref-kho-nguon.md` |
 | `content-` | Nội dung kiến thức (lớp bằng chứng) | `content-05-nha-tre-2-3-tuoi.md` |
-| `procedure-` | Thủ tục hành chính; quy trình Pal làm theo | `procedure-nhap-hoc.md`, `procedure-dau-vao-goi-y-xep-lich.md` |
+| `procedure-` | Thủ tục hành chính; quy trình Pal làm theo | `procedure-nhap-hoc.md`, `algo.dau-vao-goi-y-xep-lich.md` |
 | `example-` | Ví dụ câu trả lời chuẩn | `example-01-ke-hoach-nam-thu-3.md` |
 
 - **Thư mục giai đoạn tuổi:** `age-<từ>-<đến>-<tên giai đoạn>`, tuổi viết 2 chữ số để sắp xếp đúng. Dự kiến: `age-00-06-early-childhood`, `age-06-11-primary-school`, `age-11-15-lower-secondary`, `age-15-18-upper-secondary`, `age-18-24-young-adult`; thêm `pre-pregnancy` và `pregnancy` cho hai giai đoạn trước sinh.
