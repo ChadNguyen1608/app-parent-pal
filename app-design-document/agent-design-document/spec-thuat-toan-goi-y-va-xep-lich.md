@@ -105,12 +105,12 @@ Trẻ nhỏ được dẫn bằng **hoạt động**; càng lớn, trụ cột v
 
 | Giai đoạn | Hoạt động : trụ cột [MĐ] | Cách dẫn | Nhóm B | Trình bày |
 |---|---|---|---|---|
-| Mầm non lớn – lớp 3 | khoảng 80:20 | Nếm thử, 6 nhóm trải nghiệm; độ xám rộng | Chỉ khi bố mẹ chọn đợt; trụ cột chỉ kiểm nền (nhóm A; Thân, Tâm, Đức không bằng 0) | Theo hoạt động |
+| Mầm non lớn – lớp 3 | khoảng 80:20 | Nếm thử, 7 nhóm trải nghiệm; độ xám rộng | Chỉ khi bố mẹ chọn đợt; trụ cột chỉ kiểm nền (nhóm A; Thân, Tâm, Đức không bằng 0) | Theo hoạt động |
 | Lớp 4–5 | khoảng 50:50 | Hoạt động con thích là cửa vào | Có đợt mỗi học kỳ | Hoạt động kèm trụ cột |
 | THCS | khoảng 30:70 | Trụ cột và kỹ năng B dẫn; con đề xuất (7.4) | Có đợt mỗi học kỳ | Theo trụ cột, hoạt động là ví dụ |
 | THPT | — | Mục tiêu, định hướng (chuyên đề, nghề); con đề xuất | Có đợt mỗi học kỳ | Theo mục tiêu |
 
-Hai bên mốc là vùng chuyển. Bố mẹ chỉnh được ở lớp gia đình. Khớp L3-03 (không chọn nghề với trẻ 0–11 tuổi) và L3-06 (xoay 6 nhóm trải nghiệm đến hết tiểu học).
+Hai bên mốc là vùng chuyển. Bố mẹ chỉnh được ở lớp gia đình. Khớp L3-03 (không chọn nghề với trẻ 0–11 tuổi) và L3-06 (xoay 7 nhóm trải nghiệm đến hết tiểu học). Hoạt động để trống `nhom_trai_nghiem` (31 hoạt động: việc rèn hằng ngày, nếp sinh hoạt; chủ sản phẩm 15/12) không vào danh sách nếm thử và không tính khi xoay nhóm, nhưng vẫn được gợi ý như mọi hoạt động khác; HD02-13 "Thử một việc mới mỗi tuần" là chính cách nếm thử.
 
 ### 4.1 Lớp cứng mỏng
 
@@ -134,7 +134,7 @@ Ba vùng `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không h�
 - **Nét nội dung và nét hình thức** (QD-42): cấp 2–5 chỉ xét nét nội dung. 5 nét hình thức (`nhom`, `mot_minh`, `tinh`, `luyen_lap`, `co_luat_ro`) chỉ dùng ở cấp 6, cùng `to_chuc`. `net_chinh` chỉ chứa nét nội dung. Bản tham chiếu của luật: `ai-data-gen/cap-tuong-dong.py`; code phải cho cùng kết quả.
 - **Người cùng chơi** (QD-42): nút trả lời DV-A06 có thể chỉ mang `nguoi_cung_choi` (`bo_me` / `anh_chi_em` / `ban` / `mot_minh`), không mang nét. Chiều này không vào độ xám; dùng để chọn biến thể (5.5) và khung bố mẹ chơi cùng.
 - Menu lấy rải các cấp, **không lấy top theo độ giống**.
-- Hồ sơ chưa có sở thích: tháng đầu dùng danh sách nếm thử, mỗi lĩnh vực một chút (QD-02).
+- Hồ sơ chưa có sở thích: tháng đầu dùng danh sách nếm thử, mỗi nhóm trải nghiệm một chút (QD-02); chỉ lấy hoạt động có `nhom_trai_nghiem` (4.0).
 
 ### 4.4 Dải theo từng yếu tố
 
