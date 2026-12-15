@@ -527,7 +527,7 @@ Kiểm tự động không chấm được độ hợp lý với một phụ huy
 - Đầu vào mỗi ca theo danh sách trường DV- của `procedure-dau-vao-goi-y-xep-lich.md`; mỗi ca chạy khối kiểm đầu vào trước.
 - Đầu ra mỗi ca gồm: kết quả kiểm đầu vào, gợi ý cho từng khoảng trống, lịch (hai phương án nếu subscribe), dòng trạng thái, nhật ký lý do.
 - Ghi phiên bản spec, dữ liệu kho và tham số [MĐ] đã dùng, để chạy lại được. Dữ liệu còn ô đỏ (`ai_suy_ra`) được dùng nhưng đánh dấu riêng trong báo cáo (QD-45).
-- Tham số xếp lịch lấy từ `ai-data-gen/tham_so_lich_v1.json` (TS-01…16); tham số chưa có ở đó lấy theo spec này và ghi là [MĐ].
+- Tham số xếp lịch lấy từ `ai-data-gen/knowledge.tham_so_lich.v1.json` (TS-01…16); tham số chưa có ở đó lấy theo spec này và ghi là [MĐ].
 - Có ca đối chứng chạy bằng `recommend_v2.py` (bản chấm điểm cũ, ở project) để so sánh.
 - Chỉ dùng hồ sơ giả lập; repo công khai, không đưa dữ liệu thật của trẻ.
 - Báo cáo theo từng tiêu chí ở 13.1, kèm danh sách ca hỏng và quy tắc bị vi phạm.

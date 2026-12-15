@@ -22,7 +22,7 @@ Tên file giữ `_v0.1` để không gãy đường dẫn. `schema_version` tron
 | 5 | Phản hồi cổng → app (mục mới) | Thêm trường `actions[]` (luôn có, có thể rỗng). Mỗi phần tử giữ trường của 3.6 nhưng **`child_label` đổi thành `child_id`** (uuid con trong hộ), chữ trong `reason`/`note`/`text`/`question` đã khôi phục tên. Phần tử có liều thuốc bị bỏ. Lượt bị thay bằng lời mẫu (`blocked`) có `actions: []` |
 | 6 | Yêu cầu app → cổng (mục mới) | Trường tùy chọn `mock_scenario` (chữ thường, số, `_`), **chỉ có tác dụng khi `PAL_BACKEND=agent-mock`**, để app thử từng kịch bản 8.2. Không có thì dùng secret `PAL_AGENT_MOCK_SCENARIO` hoặc `ok_basic` |
 | 7 | Chế độ giả lập (8.2) | Agent chỉ nhận `X-Pal-Mode: mock` khi secret `PAL_AGENT_ALLOW_MOCK=1` (đặt ở dự án test). Thiếu thì 403 `AGENT_MOCK_DISABLED`. Cổng tự gửi header này khi `PAL_BACKEND=agent-mock` |
-| 8 | Mã hoạt động (3.6) | Cổng kiểm `activity_code` theo danh mục sinh từ `activities_v5.json` (`_shared/pal-activity-codes.ts`, test so lại); bỏ mục `chuyen_sang_cong_cu` |
+| 8 | Mã hoạt động (3.6) | Cổng kiểm `activity_code` theo danh mục sinh từ `knowledge.hoat_dong.v5.json` (`_shared/pal-activity-codes.ts`, test so lại); bỏ mục `chuyen_sang_cong_cu` |
 | 9 | Agent chưa có AI thật (M1) | Yêu cầu không phải giả lập nhận 503 `AGENT_MAINTENANCE` → cổng trả `FEATURE_OFF` / `PAL-AGENT-OFF` |
 | 10 | Giới hạn đã biết (M1) | Bộ nhớ `nonce` và idempotency của agent nằm trong bộ nhớ một instance. Cửa sổ ±60 giây giới hạn phát lại; bộ nhớ bền làm ở M4 |
 | 11 | Quota (1.4, 2.1) | 10 / 20 / 30 câu mỗi ngày theo FREE / TRIAL / SUBSCRIBED (D-81) |
@@ -318,7 +318,7 @@ Cổng kiểm từng phần tử theo `type`; phần tử sai schema bị **bỏ
 
 | `type` | Trường | Ý nghĩa và ràng buộc |
 |---|---|---|
-| `activity_suggestion` | `child_label`, `activity_code` (mã Bảng 3, vd `HD01-01`), `element_codes[]` (mã Bảng 1, vd `THAN-03`), `duration_min`, `times_per_week`, `reason`, `label_kind` | Hoạt động gợi ý. Mã phải có trong kho (`ai-data-gen/activities_v5.json`); mã lạ bị bỏ. `label_kind` theo 6.4 |
+| `activity_suggestion` | `child_label`, `activity_code` (mã Bảng 3, vd `HD01-01`), `element_codes[]` (mã Bảng 1, vd `THAN-03`), `duration_min`, `times_per_week`, `reason`, `label_kind` | Hoạt động gợi ý. Mã phải có trong kho (`ai-data-gen/knowledge.hoat_dong.v5.json`); mã lạ bị bỏ. `label_kind` theo 6.4 |
 | `schedule_hint` | `child_label`, `scope` (`day` \| `evening_block` \| `week`), `blocks[]` = `{kind, day, start, duration_min}`, `note` | Dữ liệu cho bộ xếp lịch. `kind` thuộc danh mục ô của bộ xếp lịch (`hoc_nha`, `sinh_hoat`, `man_hinh`, `hoc_them`, `choi_nghi`, `the_thao`, `nang_khieu`, `khac`); `day` thuộc `T2..T7, CN`; `start` dạng `HH:MM`. **Chỉ là gợi ý, không phải lịch.** Cổng **bỏ** phần tử này khi `tier = FREE` |
 | `reminder_suggestion` | `child_label`, `text`, `when` (`in_days` hoặc `weekday`+`time`) | Gợi ý nhắc. Chưa tạo nhắc nào cho tới khi phụ huynh bấm |
 | `followup` | `child_label`, `ask_after_days` (1..30), `question` | "Việc đang theo dõi để Pal hỏi lại" (lớp trí nhớ thứ 3 trong `CLAUDE.md`). Chưa lưu cho tới khi Q-PA-12 chốt |
@@ -505,7 +505,7 @@ Cổng nhúng sẵn một phần nháp (`_shared/knowledge/pal-knowledge.ts`, si
 
 | Mục | Đề xuất |
 |---|---|
-| Nguồn trong repo | `app-design-document/Database-design-document/ai-data-gen/*.json` (Bảng 1 `elements`, Bảng 2 `b02`, Bảng 3 `activities_v5`, `chu_de_v5`, `sit_tam_v5`, Bảng 4 `methods_v5`, `tools_v5`, `bl_v5`, ưu tiên kỹ năng `ut_v1`, mục tiêu luồng 3 `targets_v3`, chuyên đề `cde01_du_hoc`) và `app-design-document/Database-design-document/knowledge/` (bài theo tuổi, nền, mùa, phương pháp, thủ tục) cùng `ref-kho-nguon.md` (mã `NG-xxx`) |
+| Nguồn trong repo | `app-design-document/Database-design-document/ai-data-gen/*.json` (Bảng 1 `knowledge.yeu_to`, Bảng 2 `knowledge.moi_truong_chu_the`, Bảng 3 `knowledge.hoat_dong`, `knowledge.chu_de`, `knowledge.tinh_huong_tam`, Bảng 4 `knowledge.phuong_phap`, `knowledge.dung_cu_ky_thuat`, `knowledge.bai_luyen`, ưu tiên kỹ năng `knowledge.uu_tien_ky_nang`, mục tiêu luồng 3 `knowledge.muc_tieu_luong_3`, chuyên đề `knowledge.chuyen_de_du_hoc`) và `app-design-document/Database-design-document/knowledge/` (bài theo tuổi, nền, mùa, phương pháp, thủ tục) cùng `ref-kho-nguon.md` (mã `NG-xxx`) |
 | Gói | Một tệp nén + `manifest.json`: `{kb_version, built_at, git_commit, files: [{path, sha256, status, author}]}` |
 | `kb_version` | `kb-YYYY-MM-DD.n` (vd `kb-2026-11-29.1`) |
 | Phát hành | Script build trong repo (sẽ viết ở bước 5 mục 10.2); gói đặt ở nơi hai bên thống nhất (Q-PA-04). Agent kiểm `sha256` trước khi nạp |

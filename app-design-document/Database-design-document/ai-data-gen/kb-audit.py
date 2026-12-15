@@ -6,7 +6,7 @@ Lỗi (thoát mã 1):
     CLB, UT/UTN, biến thể, giai đoạn;
   - mã nguồn NG- dùng trong .md/.json của Database-design-document mà không có trong knowledge/ref-kho-nguon.md;
   - mã trùng trong một bảng.
-Cảnh báo: mã SIT- chưa có trong sit_tam_v5.json (bảng tình huống làm ở phần 2).
+Cảnh báo: mã SIT- chưa có trong knowledge.tinh_huong_tam.v5.json (bảng tình huống làm ở phần 2).
 Báo cáo độ phủ: in ra mỗi lần chạy, không làm CI đỏ.
 
 Cách chạy: python3 ai-data-gen/kb-audit.py
@@ -24,27 +24,27 @@ def load(n):
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
 
 
-A = load('activities_v5.json')
+A = load('knowledge.hoat_dong.v5.json')
 LIVE = [a for a in A if a.get('trang_thai') != 'chuyen_sang_cong_cu']
-E = load('elements.json')
-UT = load('ut_v1.json')
+E = load('knowledge.yeu_to.v5.json')
+UT = load('knowledge.uu_tien_ky_nang.v1.json')
 BT = load('knowledge.bien_the_hoat_dong.v1.json') or []
 GD = load('knowledge.giai_doan_bien_the.v1.json') or []
-TG = load('targets_v3.json')
+TG = load('knowledge.muc_tieu_luong_3.v3.json')
 
 REG = {
     'HD': {a['code'] for a in A},
-    'MH': {m['code'] for m in load('methods_v5.json')},
-    'CC': {t['code'] for t in load('tools_v5.json')},
-    'BL': {b['bl'] for b in load('bl_v5.json')},
-    'CD': {c['code'] for c in load('chu_de_v5.json')},
+    'MH': {m['code'] for m in load('knowledge.phuong_phap.v5.json')},
+    'CC': {t['code'] for t in load('knowledge.dung_cu_ky_thuat.v5.json')},
+    'BL': {b['bl'] for b in load('knowledge.bai_luyen.v5.json')},
+    'CD': {c['code'] for c in load('knowledge.chu_de.v5.json')},
     'YT': {e['code'] for e in E},
-    'CLB': {c['code'] for c in load('clb_v1.json')},
+    'CLB': {c['code'] for c in load('knowledge.clb.v1.json')},
     'UT': {u['ma_UT'] for u in UT['ut']} | {u.get('ma_UTN') or u.get('ma') for u in UT['utn']},
 }
 # Mã hoạt động đề xuất trong chuyên đề (đã giữ chỗ, chưa vào Bảng 3): hợp lệ, nhưng không được trùng hoạt động đang có.
 DE_XUAT = {}
-for f in glob.glob(os.path.join(HERE, 'cde*.json')):
+for f in glob.glob(os.path.join(HERE, 'knowledge.chuyen_de_*.json')):
     for r in load(os.path.basename(f)).get('hoat_dong_de_xuat', []):
         DE_XUAT[r[0]] = (os.path.basename(f), r[1])
 for k, (f, ten) in sorted(DE_XUAT.items()):
@@ -56,9 +56,9 @@ PAT = {
     'YT': r'\b(?:THAN|TAM|TQ|TD|GT|DS|DUC)-\d\d\b', 'CLB': r'\bCLB-\d\d\b', 'UT': r'\bUTN?-[A-D]?\d{2,3}\b',
 }
 # Mã trùng trong từng bảng
-for name, key in [('activities_v5.json', 'code'), ('methods_v5.json', 'code'), ('tools_v5.json', 'code'), ('bl_v5.json', 'bl'),
-                  ('clb_v1.json', 'code'), ('knowledge.bien_the_hoat_dong.v1.json', 'ma'), ('knowledge.giai_doan_bien_the.v1.json', 'ma'),
-                  ('knowledge.net_con_thich.v1.json', 'ma'), ('cap_tuong_dong_v1.json', 'ma')]:
+for name, key in [('knowledge.hoat_dong.v5.json', 'code'), ('knowledge.phuong_phap.v5.json', 'code'), ('knowledge.dung_cu_ky_thuat.v5.json', 'code'), ('knowledge.bai_luyen.v5.json', 'bl'),
+                  ('knowledge.clb.v1.json', 'code'), ('knowledge.bien_the_hoat_dong.v1.json', 'ma'), ('knowledge.giai_doan_bien_the.v1.json', 'ma'),
+                  ('knowledge.net_con_thich.v1.json', 'ma'), ('knowledge.cap_tuong_dong.v1.json', 'ma')]:
     d = load(name)
     if d:
         dup = [k for k, n in Counter(r.get(key) for r in d).items() if n > 1]
@@ -72,11 +72,11 @@ for f in sorted(glob.glob(os.path.join(HERE, '*.json'))):
         bad = sorted({m for m in re.findall(rx, s) if m not in REG[p]})
         if bad:
             ERR.append(f'{os.path.basename(f)}: mã {p} không tồn tại {bad[:10]}{"…" if len(bad) > 10 else ""}')
-    sit = load('sit_tam_v5.json')
+    sit = load('knowledge.tinh_huong_tam.v5.json')
     if sit is not None:
         miss = sorted(set(re.findall(r'\bSIT-\d\d\b', s)) - {x['code'] for x in sit})
-        if miss and not f.endswith('sit_tam_v5.json'):
-            WARN.append(f'{os.path.basename(f)}: {len(miss)} mã SIT- chưa có trong sit_tam_v5.json (bảng tình huống, phần 2)')
+        if miss and not f.endswith('knowledge.tinh_huong_tam.v5.json'):
+            WARN.append(f'{os.path.basename(f)}: {len(miss)} mã SIT- chưa có trong knowledge.tinh_huong_tam.v5.json (bảng tình huống, phần 2)')
 for b in BT:
     if b.get('ma_hd') not in REG['HD']:
         ERR.append(f'knowledge.bien_the_hoat_dong.v1.json {b["ma"]}: không có hoạt động {b.get("ma_hd")}')
@@ -93,14 +93,14 @@ for x in load('knowledge.net_con_thich.v1.json') or []:
         ERR.append(f'knowledge.net_con_thich.v1.json {x["ma"]}: không có biến thể {x["bien_the"]}')
 for a in LIVE:
     if a.get('phuong_an_mua') and a['phuong_an_mua'] not in REG['HD']:
-        ERR.append(f'activities_v5.json {a["code"]}: phương án ngày mưa {a["phuong_an_mua"]} không tồn tại')
+        ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: phương án ngày mưa {a["phuong_an_mua"]} không tồn tại')
 
 # QD-42: nét chính chỉ chứa nét nội dung (lỗi với mọi hoạt động và biến thể, từ 14/12).
 NET_HINH_THUC = {'co_luat_ro', 'luyen_lap', 'tinh', 'mot_minh', 'nhom'}
 for a in LIVE:
     bad = sorted(set(a.get('net_chinh') or []) & NET_HINH_THUC)
     if bad:
-        ERR.append(f'activities_v5.json {a["code"]}: nét chính có nét hình thức {bad} (QD-42)')
+        ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: nét chính có nét hình thức {bad} (QD-42)')
 for b in BT:
     bad = sorted(set(b.get('net_chinh') or []) & NET_HINH_THUC)
     if bad:
@@ -109,7 +109,7 @@ for b in BT:
 for a in LIVE:
     md = [b for b in BT if b['ma_hd'] == a['code'] and b.get('mac_dinh')]
     if BT and len(md) != 1:
-        ERR.append(f'activities_v5.json {a["code"]}: cần đúng 1 biến thể mặc định, đang có {len(md)}')
+        ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: cần đúng 1 biến thể mặc định, đang có {len(md)}')
 
 # Mã nguồn NG-
 src = open(os.path.join(ROOT, 'knowledge', 'ref-kho-nguon.md'), encoding='utf-8').read()
@@ -153,7 +153,7 @@ print(f'  Ô yếu tố × cấp học chưa có hoạt động Gốc: {len(empt
 one = sorted(e['code'] for e in E if 0 < sum(goc[e['code']].values()) and max(goc[e['code']].values()) == 1)
 print(f'  Yếu tố chỉ có 1 hoạt động Gốc ở mỗi cấp: {len(one)}')
 lack = [r[1] for r in TG if r[0] in ('A', 'B') and not all((r[i] or '').strip() for i in (7, 8, 9))]
-print(f'  Dòng mốc nhóm A, B thiếu mốc ở một cấp học (targets_v3.json): {lack or "không có"}')
+print(f'  Dòng mốc nhóm A, B thiếu mốc ở một cấp học (knowledge.muc_tieu_luong_3.v3.json): {lack or "không có"}')
 if BT:
     print(f'  Bảng biến thể: {len(BT)} biến thể cho {len({b["ma_hd"] for b in BT})} hoạt động; giai đoạn: {len(GD)}')
     co_gd = {g.get('ma_bien_the') for g in GD}

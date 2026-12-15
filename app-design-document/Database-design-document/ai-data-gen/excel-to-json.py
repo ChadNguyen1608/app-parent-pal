@@ -62,9 +62,9 @@ def load(name):
         return json.load(f)
 
 
-DATA = {n: load(n) for n in ['elements.json', 'activities_v5.json', 'methods_v5.json', 'tools_v5.json', 'bl_v5.json',
-                             'chu_de_v5.json', 'sit_tam_v5.json', 'b02.json', 'ut_v1.json', 'cde01_du_hoc.json', 'targets_v3.json', 'clb_v1.json',
-                             'knowledge.bien_the_hoat_dong.v1.json', 'knowledge.giai_doan_bien_the.v1.json', 'cap_tuong_dong_v1.json', 'knowledge.net_con_thich.v1.json', 'tham_so_lich_v1.json']}
+DATA = {n: load(n) for n in ['knowledge.yeu_to.v5.json', 'knowledge.hoat_dong.v5.json', 'knowledge.phuong_phap.v5.json', 'knowledge.dung_cu_ky_thuat.v5.json', 'knowledge.bai_luyen.v5.json',
+                             'knowledge.chu_de.v5.json', 'knowledge.tinh_huong_tam.v5.json', 'knowledge.moi_truong_chu_the.v2.json', 'knowledge.uu_tien_ky_nang.v1.json', 'knowledge.chuyen_de_du_hoc.v1.json', 'knowledge.muc_tieu_luong_3.v3.json', 'knowledge.clb.v1.json',
+                             'knowledge.bien_the_hoat_dong.v1.json', 'knowledge.giai_doan_bien_the.v1.json', 'knowledge.cap_tuong_dong.v1.json', 'knowledge.net_con_thich.v1.json', 'knowledge.tham_so_lich.v1.json']}
 DIRTY = set()
 
 
@@ -307,9 +307,9 @@ def RENAME(field='name'):
 
 
 def fill_all():
-    fill(LK_E, DATA['elements.json']); fill(LK_M, DATA['methods_v5.json']); fill(LK_T, DATA['tools_v5.json'])
-    fill(LK_A, DATA['activities_v5.json'])
-    fill(LK_ALIVE, DATA['activities_v5.json'], keep=lambda r: r.get('trang_thai') != 'chuyen_sang_cong_cu')
+    fill(LK_E, DATA['knowledge.yeu_to.v5.json']); fill(LK_M, DATA['knowledge.phuong_phap.v5.json']); fill(LK_T, DATA['knowledge.dung_cu_ky_thuat.v5.json'])
+    fill(LK_A, DATA['knowledge.hoat_dong.v5.json'])
+    fill(LK_ALIVE, DATA['knowledge.hoat_dong.v5.json'], keep=lambda r: r.get('trang_thai') != 'chuyen_sang_cong_cu')
 
 
 fill_all()
@@ -322,7 +322,7 @@ def ten_cu(v, r, row, col):
 
 
 # ================================================================ Bảng 1
-E = DATA['elements.json']
+E = DATA['knowledge.yeu_to.v5.json']
 rows, L1 = open_sheet('cau-truc-bang-01-con-nguoi.xlsx', 'Trụ cột', 'code')
 PILLAR = {txt(x['code']): txt(x.get('name')) for x in rows if txt(x.get('code'))}
 rows, L = open_sheet('cau-truc-bang-01-con-nguoi.xlsx', 'Yếu tố', 'code')
@@ -341,12 +341,12 @@ def core(v, r, row, col):
 # Cột tên ở Bảng 1 có thể kèm ghi chú tên gọi khác ("CN gọi: …"): bỏ phần ghi chú.
 # Các cột định nghĩa, gồm, không gồm, cảnh báo còn lẫn ghi chú nguồn ("Bản HC 23/11") nên chưa chuyển sang JSON.
 first_line = lambda v, r, row, col: [('name', re.sub(r'\s*CN gọi:.*$', '', txt(v).splitlines()[0]).strip() if txt(v) else '')]
-sync('elements.json', E, 'code', rows, L, {'name': first_line, 'core': core})
+sync('knowledge.yeu_to.v5.json', E, 'code', rows, L, {'name': first_line, 'core': core})
 
 fill_all()
 
 # ================================================================ Bảng 4: phương pháp, dụng cụ (trước Bảng 3 vì Bảng 3 trỏ tới)
-M = DATA['methods_v5.json']
+M = DATA['knowledge.phuong_phap.v5.json']
 rows, L = open_sheet('cau-truc-bang-04-phuong-phap.xlsx', 'Phương pháp', 'Mã')
 
 
@@ -357,13 +357,13 @@ def nguon(field, empty_label):
     return f
 
 
-sync('methods_v5.json', M, 'code', rows, L, {
+sync('knowledge.phuong_phap.v5.json', M, 'code', rows, L, {
     'Phương pháp / Mô hình': RENAME(), 'Cách làm (cơ chế)': T('mech'), 'Mức bằng chứng, giới hạn': T('bang_chung'),
     'Nguồn': nguon('nguon', 'chưa có nguồn trong kho')})
 comments(rows, L)
 fill_all()
 
-TO = DATA['tools_v5.json']
+TO = DATA['knowledge.dung_cu_ky_thuat.v5.json']
 rows, L = open_sheet('cau-truc-bang-04-phuong-phap.xlsx', 'Dụng cụ', 'Mã')
 rows = [x for x in rows if txt(x.get('Loại')) != 'Chuyển từ hoạt động']
 LOAI = {'Dụng cụ': 'dung_cu', 'Kỹ thuật': 'ky_thuat'}
@@ -385,15 +385,15 @@ def how(v, r, row, col):
 TOOL_COLS = {'Phương pháp': 'models', 'Ai dùng': 'who', 'Lúc dùng': 'tod', 'Thời lượng': 'dur', 'Tần suất': 'freq',
              'Tình huống': 'sit', 'Hoạt động dùng kèm': 'acts', 'Chống chỉ định, lưu ý': 'contra', 'Ở Việt Nam': 'vn',
              'Bằng chứng': 'ev', 'Tránh khi (tình huống)': 'avoid', 'Ghi chú': 'note'}
-sync('tools_v5.json', TO, 'code', rows, L, {
+sync('knowledge.dung_cu_ky_thuat.v5.json', TO, 'code', rows, L, {
     'Tên': RENAME(), 'Tên cũ': ten_cu, 'Loại': loai, 'Cách dùng': how, 'Lưu ý theo tuổi': T('luu_y'),
     'Tuổi': T('age'), 'Nguồn': nguon('nguon', 'chưa ghi nguồn'), **{h: T(f) for h, f in TOOL_COLS.items()}})
-red_cells('tools_v5.json', 'cau-truc-bang-04-phuong-phap.xlsx', 'Dụng cụ', 'Mã', {'Tuổi': 'age', **TOOL_COLS})
+red_cells('knowledge.dung_cu_ky_thuat.v5.json', 'cau-truc-bang-04-phuong-phap.xlsx', 'Dụng cụ', 'Mã', {'Tuổi': 'age', **TOOL_COLS})
 comments(rows, L)
 fill_all()
 
 # ================================================================ Bảng 3
-A = DATA['activities_v5.json']
+A = DATA['knowledge.hoat_dong.v5.json']
 rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã')
 
 
@@ -434,7 +434,7 @@ def mh_phu(v, r, row, col):
     return [] if old == codes else [('mh_phu', ', '.join(codes))]
 
 
-sync('activities_v5.json', A, 'code', rows, L, {
+sync('knowledge.hoat_dong.v5.json', A, 'code', rows, L, {
     'Hoạt động': RENAME(), 'Tên cũ': ten_cu, 'Tuổi': tuoi, 'Mục tiêu chính': targets('goc'), 'Mục tiêu phụ': targets('nhanh'),
     'Tổ chức': T('to_chuc'), 'Tính chất': T('tinh_chat'), 'Động/Tĩnh': T('dong_tinh'),
     'Phương pháp chính': REF('mh_chinh', lambda: LK_M, lambda: L, many=False), 'Phương pháp phụ': mh_phu,
@@ -511,7 +511,7 @@ def chan_thuong(v, r, row, col):
     return [('canh_bao_chan_thuong', {'muc': m.group(1), 'noi_dung': m.group(2).strip()})]
 
 
-sync('activities_v5.json', A, 'code', rows, L, {
+sync('knowledge.hoat_dong.v5.json', A, 'code', rows, L, {
     'Nhóm': T('group_name'),
     'Phút mỗi buổi: ít nhất': INT('s_min'), 'Phút mỗi buổi: nhiều nhất': INT('s_max'),
     'Buổi mỗi tuần: ít nhất': INT('w_min'), 'Buổi mỗi tuần: nhiều nhất': INT('w_max'),
@@ -525,7 +525,7 @@ sync('activities_v5.json', A, 'code', rows, L, {
     'Chuyển tiếp (khởi động, hạ nhiệt)': T('transition'), 'Hợp với trẻ': T('fit'), 'Sản phẩm tạo ra': T('output'),
     'Chống chỉ định': T('contra'), 'Cảnh báo chấn thương': chan_thuong, 'Vùng chịu tải': LST('vung_chiu_tai', ', '),
     'Ít va đập': BOOL('it_va_dap'), 'Điều kiện tránh': LST('dieu_kien_tranh', ', '), 'Nguồn': LST('nguon', ', ')})
-red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch', 'Mã', {
+red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch', 'Mã', {
     'Nhóm': 'group_name', 'Phút mỗi buổi: ít nhất': 's_min', 'Phút mỗi buổi: nhiều nhất': 's_max', 'Buổi mỗi tuần: ít nhất': 'w_min',
     'Buổi mỗi tuần: nhiều nhất': 'w_max', 'Buổi mỗi tháng: ít nhất': 'per_month_min', 'Buổi mỗi tháng: nhiều nhất': 'per_month_max',
     'Ghi chú thời lượng': 'session_text', 'Ghi chú tần suất': 'freq_note', 'Khung giờ': 'tod', 'Loại ngày': 'loai_ngay',
@@ -536,14 +536,14 @@ red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch
     'Chuyển tiếp (khởi động, hạ nhiệt)': 'transition', 'Hợp với trẻ': 'fit', 'Sản phẩm tạo ra': 'output', 'Chống chỉ định': 'contra',
     'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai', 'Ít va đập': 'it_va_dap',
     'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
-red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã', {
+red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã', {
     'Hoạt động': 'name', 'Tuổi': 'age_min', 'Mục tiêu chính': 'targets', 'Mục tiêu phụ': 'targets', 'Tổ chức': 'to_chuc',
     'Tính chất': 'tinh_chat', 'Động/Tĩnh': 'dong_tinh', 'Phương pháp chính': 'mh_chinh', 'Phương pháp phụ': 'mh_phu',
     'Hướng dẫn triển khai': 'huong_dan_trien_khai', 'Quy tắc an toàn': 'quy_tac_an_toan', 'Dụng cụ – kỹ thuật': 'cong_cu_kem',
     'Chủ đề môn học': 'chu_de'})
 for a in A:  # E6: tập có huấn luyện viên tính vào Học thêm
     if a.get('coach') and a.get('khoi_lich') != 'hoc_them' and a.get('trang_thai') != 'chuyen_sang_cong_cu':
-        WARN.append(f'activities_v5.json {a["code"]}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
+        WARN.append(f'knowledge.hoat_dong.v5.json {a["code"]}: có huấn luyện viên nhưng khối lịch không phải Học thêm (quy tắc E6)')
 
 # Sheet "Hỗn hợp & nét": dữ liệu cho thuật toán (handoff thuật toán v2: HO-01, HO-04, HO-06, HO-10, HO-20).
 rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp', 'Mã')
@@ -574,13 +574,13 @@ def hd_ref(v, r, row, col):
     return [('phuong_an_mua', s or None)]
 
 
-sync('activities_v5.json', A, 'code', rows, L, {
+sync('knowledge.hoat_dong.v5.json', A, 'code', rows, L, {
     'Rèn luyện %': INT('hon_hop_ren_luyen'), 'Giải trí %': INT('hon_hop_giai_tri'), 'Nghỉ %': INT('hon_hop_nghi'),
     'Loại tải': ENUM('loai_tai', LOAI_TAI), 'Có cảm xúc mạnh': BOOL('cam_xuc'), 'Vận động nhẹ': BOOL('van_dong_nhe'),
     'Mang theo được': BOOL('mang_theo_duoc'), 'Phút tắm sau': INT('phut_tam_sau'), 'Phương án ngày mưa': hd_ref,
     'Nhóm trải nghiệm': CODES('nhom_trai_nghiem', NHOM_TN), 'Làm chung anh chị em': ENUM('lam_chung_anh_chi_em', LAM_CHUNG),
     'Nét': CODES('net', NET_MOI), 'Nét chính': CODES('net_chinh', NET_MOI | NET_SUY, 1, 2)})
-red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp', 'Mã', {
+red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp', 'Mã', {
     'Rèn luyện %': 'hon_hop_ren_luyen', 'Giải trí %': 'hon_hop_giai_tri', 'Nghỉ %': 'hon_hop_nghi', 'Loại tải': 'loai_tai',
     'Có cảm xúc mạnh': 'cam_xuc', 'Vận động nhẹ': 'van_dong_nhe', 'Mang theo được': 'mang_theo_duoc', 'Phút tắm sau': 'phut_tam_sau',
     'Phương án ngày mưa': 'phuong_an_mua', 'Nhóm trải nghiệm': 'nhom_trai_nghiem', 'Làm chung anh chị em': 'lam_chung_anh_chi_em',
@@ -588,26 +588,26 @@ red_cells('activities_v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hỗn hợp'
 for a in A:  # hỗn hợp: đủ ba phần, tổng 100
     hh = [a.get(k) for k in ('hon_hop_ren_luyen', 'hon_hop_giai_tri', 'hon_hop_nghi')]
     if a.get('trang_thai') != 'chuyen_sang_cong_cu' and any(x is not None for x in hh) and (None in hh or sum(hh) != 100):
-        ERR.append(f'activities_v5.json {a["code"]}: hỗn hợp rèn luyện / giải trí / nghỉ phải đủ ba số, tổng 100 (đang là {hh})')
+        ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: hỗn hợp rèn luyện / giải trí / nghỉ phải đủ ba số, tổng 100 (đang là {hh})')
 
-SIT = DATA['sit_tam_v5.json']
+SIT = DATA['knowledge.tinh_huong_tam.v5.json']
 rows, Ls = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Tình huống', 'Mã')
 LK_SIT = Lookup('tình huống')
 for x in rows:
     if txt(x.get('Mã')):
         LK_SIT.add(txt(x['Mã']), txt(x.get('Tình huống')))
 sit_codes = {s['code'] for s in SIT}
-sync('sit_tam_v5.json', SIT, 'code', [x for x in rows if txt(x.get('Mã')) in sit_codes], Ls, {'Tình huống': T('ten')})
+sync('knowledge.tinh_huong_tam.v5.json', SIT, 'code', [x for x in rows if txt(x.get('Mã')) in sit_codes], Ls, {'Tình huống': T('ten')})
 
-CD = DATA['chu_de_v5.json']
+CD = DATA['knowledge.chu_de.v5.json']
 rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Chủ đề', 'Mã')
 fill_all()
-sync('chu_de_v5.json', CD, 'code', rows, L, {
+sync('knowledge.chu_de.v5.json', CD, 'code', rows, L, {
     'Chủ đề': T('ten'), 'Yếu tố': REF('yeu_to', lambda: LK_E, lambda: L),
     'Phương pháp hợp': REF('phuong_phap', lambda: LK_M, lambda: L), 'Hoạt động': REF('hoat_dong', lambda: LK_ALIVE, lambda: L)})
 
 # ================================================================ Bảng 4: bài luyện
-B = DATA['bl_v5.json']
+B = DATA['knowledge.bai_luyen.v5.json']
 rows, L = open_sheet('cau-truc-bang-04-phuong-phap.xlsx', 'Bài luyện', 'Mã')
 CAP = {'Mầm non': 'MN', 'Tiểu học': 'TH', 'THCS': 'THCS', 'THPT': 'THPT'}
 
@@ -644,17 +644,17 @@ def bl_boi_canh(v, r, row, col):
     return [] if c == r.get('boi_canh') else [('boi_canh', c), ('loai_boi_canh', kind)]
 
 
-sync('bl_v5.json', B, 'bl', rows, L, {
+sync('knowledge.bai_luyen.v5.json', B, 'bl', rows, L, {
     'Bài luyện': bl_ten, 'Cấp': bl_cap, 'Kỹ năng': T('ky_nang'), 'Yếu tố': bl_goc, 'Bối cảnh': bl_boi_canh,
     'Phương pháp': REF('mh', lambda: LK_M, lambda: L, many=False), 'Dụng cụ – kỹ thuật': REF('cong_cu', lambda: LK_T, lambda: L),
     'Mục tiêu': T('muc_tieu'), 'Lưu ý tuổi, an toàn': T('luu_y')})
 comments(rows, L)
 
 # ================================================================ Bảng 2
-B2 = DATA['b02.json']
+B2 = DATA['knowledge.moi_truong_chu_the.v2.json']
 F2 = 'cau-truc-bang-02-moi-truong-chu-the.xlsx'
 rows, L = open_sheet(F2, '02A', 'Mã')
-sync('b02.json', B2['moi_truong'], 'ma', rows, L, {'Lớp': T('lop'), 'Thành phần': T('thanh_phan')})
+sync('knowledge.moi_truong_chu_the.v2.json', B2['moi_truong'], 'ma', rows, L, {'Lớp': T('lop'), 'Thành phần': T('thanh_phan')})
 comments(rows, L)
 LK_MT = Lookup('lớp môi trường')
 for m in B2['moi_truong']:
@@ -672,7 +672,7 @@ for x in open_sheet(F2, 'Nguồn', 'Mã')[0]:  # nguồn mới thêm ở sheet "
         NGN.add(txt(x.get('Mã')), txt(x.get('Nguồn')))
 
 rows, L = open_sheet(F2, '02B', 'Mã')
-sync('b02.json', B2['diem_kiem_tra'], 'ma', rows, L, {
+sync('knowledge.moi_truong_chu_the.v2.json', B2['diem_kiem_tra'], 'ma', rows, L, {
     'Lớp': REF('mt', lambda: LK_MT, lambda: L, many=False), 'Điểm kiểm tra': T('diem'),
     'Yếu tố liên quan (Bảng 1)': REF('yeu_to', lambda: LK_E, lambda: L),
     'An toàn': lambda v, r, row, col: [('an_toan', txt(v).lower() == 'có')],
@@ -695,7 +695,7 @@ def cau(v, r, row, col):
     return out
 
 
-sync('b02.json', B2['chu_the'], 'ma', rows, L, {
+sync('knowledge.moi_truong_chu_the.v2.json', B2['chu_the'], 'ma', rows, L, {
     'Chủ thể': T('ten'), 'Thuộc lớp': LST('lop', ', '), 'Vai trò': T('vai_tro'),
     'Nguyên tắc khi tương tác': BUL('nguyen_tac'), 'Lỗi thường gặp (Pal gắn cờ)': BUL('loi'), 'Câu nên tránh → nên nói': cau,
     'Phương pháp ưu tiên': REF('phuong_phap', lambda: LK_ATM, lambda: L), 'Dụng cụ – kỹ thuật': REF('dung_cu', lambda: LK_ATM, lambda: L),
@@ -783,12 +783,12 @@ def dk_col(field):
 
 DK_COLS = {'Điều kiện khóa / dời (máy đọc)': 'dk_khoa', 'Điều kiện hạ ưu tiên (máy đọc)': 'dk_ha_uu_tien',
            'Điều kiện ưu tiên (máy đọc)': 'dk_uu_tien'}
-sync('b02.json', B2['tham_so'], '__k', rows, L, {
+sync('knowledge.moi_truong_chu_the.v2.json', B2['tham_so'], '__k', rows, L, {
     'Câu hỏi': T('nhom'), 'Giá trị': T('gia_tri'), 'Hành động': T('hanh_dong'), 'Luật': T('khoa'), 'Luật ưu tiên': T('uu_tien'),
     **{h: dk_col(f) for h, f in DK_COLS.items()}},
     key_of=kd, new_record=lambda k: {'ma': k.split('#')[0], '__k': k})
 # Bộ đếm trong repo: số hoạt động bị khóa / dời, hạ ưu tiên, được ưu tiên (ngoại lệ AN_TOAN không bao giờ bị khóa)
-LIVE_A = [a for a in DATA['activities_v5.json'] if a.get('trang_thai') != 'chuyen_sang_cong_cu']
+LIVE_A = [a for a in DATA['knowledge.hoat_dong.v5.json'] if a.get('trang_thai') != 'chuyen_sang_cong_cu']
 NGOAI_LE = set()
 for p in B2['tham_so']:
     if p['ma'] == 'AN_TOAN' and p.get('dk_khoa'):
@@ -801,7 +801,7 @@ for p in B2['tham_so']:
     ha = [a for a in LIVE_A if p.get('dk_ha_uu_tien') and dk_match(a, dk_parse(p['dk_ha_uu_tien'])) and a['code'] not in NGOAI_LE]
     uu = [a for a in LIVE_A if p.get('dk_uu_tien') and dk_match(a, dk_parse(p['dk_uu_tien']))]
     for f, v in [('so_khoa', len(kh)), ('so_ha_uu_tien', len(ha)), ('so_uu', len(uu)), ('vi_du_khoa', [a['code'] for a in kh[:5]])]:
-        apply('b02.json', p['__k'], p, f, v, AUTO2, '-', f)
+        apply('knowledge.moi_truong_chu_the.v2.json', p['__k'], p, f, v, AUTO2, '-', f)
 for p in B2['tham_so']:
     p.pop('__k', None)
 comments(rows, L)
@@ -810,12 +810,12 @@ rows, L = open_sheet(F2, 'Nguồn', 'Mã')
 for x in rows:
     k, v = txt(x.get('Mã')), txt(x.get('Nguồn'))
     if k and not same(B2['nguon'].get(k), v):
-        CHG.append(f'b02.json nguon.{k}: {short(B2["nguon"].get(k))} → {short(v)}')
+        CHG.append(f'knowledge.moi_truong_chu_the.v2.json nguon.{k}: {short(B2["nguon"].get(k))} → {short(v)}')
         B2['nguon'][k] = v
-        DIRTY.add('b02.json')
+        DIRTY.add('knowledge.moi_truong_chu_the.v2.json')
 
 # ================================================================ Bảng ưu tiên kỹ năng
-U = DATA['ut_v1.json']
+U = DATA['knowledge.uu_tien_ky_nang.v1.json']
 FU = 'cau-truc-bang-uu-tien-ky-nang.xlsx'
 rows, L = open_sheet(FU, 'Ưu tiên', 'Mã')
 NHOM_INV = {v: k for k, v in U['nhom'].items()}
@@ -873,7 +873,7 @@ ut_map.update({'Dữ liệu đã có': T('du_lieu_co'), 'Tiêu chí đạt': T('
                'Hiệu lực từ': T('hieu_luc_tu'), 'Xem lại': T('xem_lai'), 'Trạng thái': inv('trang_thai', TT, 'trạng thái')})
 for u in U['ut']:
     u['__k'] = f"{u['ma_UT']}#v{u.get('phien_ban', 1)}"
-sync('ut_v1.json', U['ut'], '__k', rows, L, ut_map,
+sync('knowledge.uu_tien_ky_nang.v1.json', U['ut'], '__k', rows, L, ut_map,
      key_of=lambda x: f"{txt(x.get('Mã'))}#v{txt(x.get('Phiên bản')) or 1}" if txt(x.get('Mã')) else '',
      new_record=lambda k: {'ma_UT': k.split('#')[0], 'phien_ban': int(k.split('#v')[1]), '__k': k, 'yeu_to_kem': [],
                            'muc_theo_cap': {}, 'dot_giao_trinh': {}, 'bo_sung_cho_duyet': False})
@@ -881,12 +881,12 @@ for u in U['ut']:
     u.pop('__k', None)
 
 rows, L = open_sheet(FU, 'Nâng mức', 'Mã')
-sync('ut_v1.json', U['utn'], 'ma_UTN', rows, L, {
+sync('knowledge.uu_tien_ky_nang.v1.json', U['utn'], 'ma_UTN', rows, L, {
     'Chuyên đề': lambda v, r, row, col: [('chuyen_de', (re.search(r'CDE-\d+', txt(v)) or [txt(v)])[0])],
     'Mục trong chuyên đề': T('nguon'), 'Kỹ năng (mã UT)': lambda v, r, row, col: [('ma_UT', txt(v).split(' ')[0])],
     'Nâng lên': lambda v, r, row, col: [('nang_len', MUC_INV.get(txt(v), txt(v)))], 'Từ cấp': T('tu_cap'), 'Lý do': T('ly_do')})
 rows, L = open_sheet(FU, 'Quy tắc Pal', 'Mã')
-sync('ut_v1.json', U['quy_tac'], 'ma', rows, L, {'Quy tắc': T('noi_dung')})
+sync('knowledge.uu_tien_ky_nang.v1.json', U['quy_tac'], 'ma', rows, L, {'Quy tắc': T('noi_dung')})
 
 # kiểm độ phủ UT-R08: mỗi yếu tố thuộc ít nhất một dòng UT còn hiệu lực, chỉ một nhóm
 grp = defaultdict(set)
@@ -901,7 +901,7 @@ for e in E:
         ERR.append(f'UT-R08: yếu tố {e["code"]} nằm ở nhiều nhóm {sorted(grp[e["code"]])}')
 
 # ================================================================ Chuyên đề du học
-C = DATA['cde01_du_hoc.json']
+C = DATA['knowledge.chuyen_de_du_hoc.v1.json']
 FC = 'chuyen-de-01-du-hoc.xlsx'
 rows, L = open_sheet(FC, 'Chuyên đề', 'Trường')
 KV = {'Tên': ('ten', txt), 'Câu hỏi phụ huynh': ('cau_hoi', lambda v: split(v, '\n')), 'Tuổi': ('tuoi', txt), 'Luồng': ('luong', txt),
@@ -910,9 +910,9 @@ for x in rows:
     k = txt(x.get('Trường'))
     if k in KV:
         f, p = KV[k]
-        apply('cde01_du_hoc.json', 'CDE', C['chuyen_de'], f, p(x.get('Giá trị')), L, x['__row'], 'Giá trị')
+        apply('knowledge.chuyen_de_du_hoc.v1.json', 'CDE', C['chuyen_de'], f, p(x.get('Giá trị')), L, x['__row'], 'Giá trị')
 rows, L = open_sheet(FC, 'Lựa chọn', 'Mã')
-sync('cde01_du_hoc.json', C['lua_chon'], 'ma', rows, L, {
+sync('knowledge.chuyen_de_du_hoc.v1.json', C['lua_chon'], 'ma', rows, L, {
     'Loại': T('loai'), 'Lựa chọn': T('ten'), 'Bản chất': T('ban_chat'), 'Được': T('uu'), 'Mất, rủi ro': T('nhuoc'), 'Hợp với': T('hop_voi'),
     'Điều kiện cần': T('dieu_kien'), 'Dữ kiện có hạn / cần kiểm': LST('du_kien_co_han')})
 
@@ -929,16 +929,16 @@ def muc_tieu(v, r, row, col):
 
 
 rows, L = open_sheet(FC, 'Mốc', 'Mã')
-sync('cde01_du_hoc.json', C['moc'], 'ma', rows, L, {
+sync('knowledge.chuyen_de_du_hoc.v1.json', C['moc'], 'ma', rows, L, {
     'Chặng': T('chang'), 'Việc cần làm': T('viec'), 'Mục tiêu theo trụ cột': muc_tieu,
     'Hoạt động, bài luyện': lambda v, r, row, col: [('hoat_dong', codes_in(v))], 'Quyết định ở mốc này': T('quyet_dinh')})
 rows, L = open_sheet(FC, 'Kỹ năng cần rèn', 'Mã')
-sync('cde01_du_hoc.json', C['khoang_cach_hoc'], 'ma', rows, L, {
+sync('knowledge.chuyen_de_du_hoc.v1.json', C['khoang_cach_hoc'], 'ma', rows, L, {
     'Khác biệt cách học': T('ten'), 'Ở đại học nước ngoài': T('khac_biet'), 'Yếu tố (Bảng 1)': lambda v, r, row, col: [('yeu_to', codes_in(v))],
     'Rèn từ sớm theo cấp': T('ren_som'),
     'Hoạt động, bài luyện, dụng cụ, phương pháp': lambda v, r, row, col: [('hoat_dong', codes_in(v))]})
 rows, L = open_sheet(FC, 'Bảng 05', 'Mã')
-sync('cde01_du_hoc.json', C['bang05'], 'ma', rows, L, {
+sync('knowledge.chuyen_de_du_hoc.v1.json', C['bang05'], 'ma', rows, L, {
     'Bước': T('ten'), 'Thời điểm': T('thoi_diem'), 'Nội dung': T('noi_dung'), 'Phạm vi': T('pham_vi'), 'Nguồn': T('nguon'),
     'Hiệu lực từ': T('valid_from'), 'Rà soát': T('review_due'), 'Trạng thái': T('trang_thai')})
 
@@ -949,8 +949,8 @@ def whole(field, sheet, first, ncol, single=False):
     old = C[field]
     if not same(old, new):
         C[field] = new
-        DIRTY.add('cde01_du_hoc.json')
-        CHG.append(f'cde01_du_hoc.json {field}: thay cả danh sách ({len(old)} → {len(new)} dòng, sheet "{L.get("sheet")}")')
+        DIRTY.add('knowledge.chuyen_de_du_hoc.v1.json')
+        CHG.append(f'knowledge.chuyen_de_du_hoc.v1.json {field}: thay cả danh sách ({len(old)} → {len(new)} dòng, sheet "{L.get("sheet")}")')
 
 
 whole('hoat_dong_de_xuat', 'Hoạt động đề xuất', 'Mã đề xuất', 4)
@@ -959,7 +959,7 @@ whole('quy_tac_pal', 'Quy tắc Pal', '#', 2, single=True)
 whole('nguon', 'Nguồn', 'Mã', 4)
 
 # ================================================================ Bảng CLB (loại câu lạc bộ, lớp, trung tâm)
-CL = DATA['clb_v1.json']
+CL = DATA['knowledge.clb.v1.json']
 rows, L = open_sheet('cau-truc-bang-clb.xlsx', 'CLB', 'Mã')
 HINH_THUC = {'dinh_ky', 'he', 'he_ban_tru', 'noi_tru'}
 
@@ -973,14 +973,14 @@ def hd_list(v, r, row, col):
     return [('hoat_dong', codes)]
 
 
-sync('clb_v1.json', CL, 'code', rows, L, {
+sync('knowledge.clb.v1.json', CL, 'code', rows, L, {
     'Tên': T('ten'), 'Hoạt động': hd_list, 'Nơi tổ chức': LST('noi_to_chuc'), 'Hình thức': CODES('hinh_thuc', HINH_THUC, 1),
     'Tuổi từ': INT('tuoi_tu'), 'Tuổi đến': INT('tuoi_den'), 'Thời gian mẫu': T('thoi_gian_mau'), 'Chi phí tham khảo': T('chi_phi_tham_khao'),
     'Cần đưa đón': BOOL('can_dua_don'), 'Là nơi trông trẻ': BOOL('la_noi_trong_tre'),
     'Cần kiểm tra': lambda v, r, row, col: [('can_kiem_tra', split(v, '\n'))], 'Lưu ý pháp lý': T('luu_y_phap_ly'),
     'Nguồn': LST('nguon', ', ')},
     new_record=lambda k: {'code': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
-red_cells('clb_v1.json', 'cau-truc-bang-clb.xlsx', 'CLB', 'Mã', {
+red_cells('knowledge.clb.v1.json', 'cau-truc-bang-clb.xlsx', 'CLB', 'Mã', {
     'Tên': 'ten', 'Hoạt động': 'hoat_dong', 'Nơi tổ chức': 'noi_to_chuc', 'Hình thức': 'hinh_thuc', 'Tuổi từ': 'tuoi_tu',
     'Tuổi đến': 'tuoi_den', 'Thời gian mẫu': 'thoi_gian_mau', 'Chi phí tham khảo': 'chi_phi_tham_khao', 'Cần đưa đón': 'can_dua_don',
     'Là nơi trông trẻ': 'la_noi_trong_tre', 'Cần kiểm tra': 'can_kiem_tra', 'Lưu ý pháp lý': 'luu_y_phap_ly', 'Nguồn': 'nguon'})
@@ -1008,23 +1008,23 @@ def targets_sheet():
         red = [hdr[j] for j, c in enumerate(row[:14]) if c.fill and c.fill.fill_type == 'solid'
                and isinstance(c.fill.fgColor.rgb, str) and c.fill.fgColor.rgb.upper().endswith(RED_RGB)]
         new.append(vals[:14] + [red])
-    old = DATA['targets_v3.json']
+    old = DATA['knowledge.muc_tieu_luong_3.v3.json']
     norm = lambda rows: [[x if i == 14 else (x or '') for i, x in enumerate(r + [[]] * (15 - len(r)))] for r in rows]
     if norm(old) != norm(new):
         for i in range(max(len(old), len(new))):
             a = norm(old)[i] if i < len(old) else None
             b = norm(new)[i] if i < len(new) else None
             if a != b:
-                CHG.append(f'targets_v3.json dòng {i + 1}: {short(a)} → {short(b)}')
-        DATA['targets_v3.json'][:] = new
-        DIRTY.add('targets_v3.json')
+                CHG.append(f'knowledge.muc_tieu_luong_3.v3.json dòng {i + 1}: {short(a)} → {short(b)}')
+        DATA['knowledge.muc_tieu_luong_3.v3.json'][:] = new
+        DIRTY.add('knowledge.muc_tieu_luong_3.v3.json')
 
 
 targets_sheet()
 
 # ================================================================ Biến thể, giai đoạn, cấp tương đồng, nét con thích (KD-08; HO-02, 03, 04, 05, 09, 20)
 FB = 'cau-truc-bang-bien-the-giai-doan.xlsx'
-BT, GD, CT, NC = (DATA[n] for n in ('knowledge.bien_the_hoat_dong.v1.json', 'knowledge.giai_doan_bien_the.v1.json', 'cap_tuong_dong_v1.json', 'knowledge.net_con_thich.v1.json'))
+BT, GD, CT, NC = (DATA[n] for n in ('knowledge.bien_the_hoat_dong.v1.json', 'knowledge.giai_doan_bien_the.v1.json', 'knowledge.cap_tuong_dong.v1.json', 'knowledge.net_con_thich.v1.json'))
 HD_LIVE = {a['code'] for a in A if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
 PARTI, CANCUNG = {'mot_minh', 'hai_nguoi', 'nhom'}, {'khong', 'nguoi_lon', 'ai_cung_duoc'}
 GIAMSAT = {'khong_can', 'nguoi_lon_gan', 'nguoi_lon_kem_sat', 'huan_luyen_vien'}
@@ -1165,8 +1165,8 @@ for a in A:
         continue
     lo = [b['thu_co_dieu_kien_tu'] if b.get('thu_co_dieu_kien_tu') is not None else eff(b, 'tuoi_tu') if b.get('tuoi_tu') is not None else a.get('age_min') for b in vs]
     hi = [b['tuoi_den'] if b.get('tuoi_den') is not None else a.get('age_max') for b in vs]
-    apply('activities_v5.json', a['code'], a, 'tuoi_nho_nhat_bien_the', min(lo), AUTO, '-', 'Tuổi phù hợp từ / Thử có điều kiện từ')
-    apply('activities_v5.json', a['code'], a, 'tuoi_lon_nhat_bien_the', None if None in hi else max(hi), AUTO, '-', 'Tuổi phù hợp đến')
+    apply('knowledge.hoat_dong.v5.json', a['code'], a, 'tuoi_nho_nhat_bien_the', min(lo), AUTO, '-', 'Tuổi phù hợp từ / Thử có điều kiện từ')
+    apply('knowledge.hoat_dong.v5.json', a['code'], a, 'tuoi_lon_nhat_bien_the', None if None in hi else max(hi), AUTO, '-', 'Tuổi phù hợp đến')
 
 rows, L = open_sheet(FB, 'Giai đoạn', 'Mã')
 GD_MAP = {'Biến thể': 'ma_bien_the', 'Thứ tự': 'thu_tu', 'Tên giai đoạn': 'ten', 'Mục tiêu': 'muc_tieu', 'Cách nhận biết xong': 'cach_nhan_biet_xong',
@@ -1202,10 +1202,10 @@ for g in GD:
 
 rows, L = open_sheet(FB, 'Cấp tương đồng', 'Mã')
 CT_MAP = {'Cấp': 'cap', 'Tên': 'ten', 'Định nghĩa': 'dinh_nghia', 'Luật (máy đọc)': 'luat', 'Câu mẫu Pal': 'cau_mau'}
-sync('cap_tuong_dong_v1.json', CT, 'ma', rows, L, {
+sync('knowledge.cap_tuong_dong.v1.json', CT, 'ma', rows, L, {
     'Cấp': INT('cap'), 'Tên': T('ten'), 'Định nghĩa': T('dinh_nghia'), 'Luật (máy đọc)': T('luat'), 'Câu mẫu Pal': T('cau_mau')},
     new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
-red_cells('cap_tuong_dong_v1.json', FB, 'Cấp tương đồng', 'Mã', CT_MAP)
+red_cells('knowledge.cap_tuong_dong.v1.json', FB, 'Cấp tương đồng', 'Mã', CT_MAP)
 
 rows, L = open_sheet(FB, 'Nét con thích', 'Mã')
 NC_MAP = {'Thứ tự': 'thu_tu', 'Nút cho bố mẹ': 'cau_bo_me', 'Nút cho con': 'cau_con', 'Nét': 'net', 'Biến thể gợi ý': 'bien_the',
@@ -1241,16 +1241,16 @@ for b in BT:  # QD-41 mốc tìm hiểu; QD-43 nếp hằng ngày
 # Hoạt động: tần suất và chỗ cần không được trống (thuật toán cần để xếp lịch, xét dải môi trường)
 for a in LIVE_A:
     if a.get('w_min') is None and a.get('per_month_min') is None:
-        ERR.append(f'activities_v5.json {a["code"]}: thiếu tần suất (buổi mỗi tuần hoặc buổi mỗi tháng)')
+        ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: thiếu tần suất (buổi mỗi tuần hoặc buổi mỗi tháng)')
     for lo, hi in (('w_min', 'w_max'), ('per_month_min', 'per_month_max'), ('s_min', 's_max')):
         if (a.get(lo) is None) != (a.get(hi) is None):
-            ERR.append(f'activities_v5.json {a["code"]}: có {lo if a.get(lo) is not None else hi} mà thiếu {hi if a.get(lo) is not None else lo}')
+            ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: có {lo if a.get(lo) is not None else hi} mà thiếu {hi if a.get(lo) is not None else lo}')
     if a.get('space') is None:
-        ERR.append(f'activities_v5.json {a["code"]}: "Chỗ cần (m²)" trống (0 = không làm trong nhà mình)')
+        ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: "Chỗ cần (m²)" trống (0 = không làm trong nhà mình)')
 
 # ================================================================ Tham số xếp lịch và nguồn (KD-08: HO-15, HO-16, HO-18)
 FTS = 'cau-truc-tham-so-lich.xlsx'
-TS = DATA['tham_so_lich_v1.json']
+TS = DATA['knowledge.tham_so_lich.v1.json']
 TS_MAP = {'Tham số': 'tham_so', 'Nhóm tuổi, cấp học': 'nhom_tuoi', 'Giá trị mặc định': 'gia_tri',
           'Khoảng chấp nhận, vùng du di': 'khoang', 'Quy tắc (spec lập lịch)': 'quy_tac', 'Nguồn': 'nguon',
           'Mức căn cứ': 'muc_can_cu', 'Ghi chú': 'ghi_chu'}
@@ -1265,9 +1265,9 @@ def muc(v, r, row, col):
 
 
 rows, L = open_sheet(FTS, 'Tham số', 'Mã')
-sync('tham_so_lich_v1.json', TS, 'ma', rows, L, {**{h: T(f) for h, f in TS_MAP.items() if f != 'muc_can_cu'}, 'Mức căn cứ': muc},
+sync('knowledge.tham_so_lich.v1.json', TS, 'ma', rows, L, {**{h: T(f) for h, f in TS_MAP.items() if f != 'muc_can_cu'}, 'Mức căn cứ': muc},
      new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
-red_cells('tham_so_lich_v1.json', FTS, 'Tham số', 'Mã', TS_MAP)
+red_cells('knowledge.tham_so_lich.v1.json', FTS, 'Tham số', 'Mã', TS_MAP)
 
 apply_red()
 

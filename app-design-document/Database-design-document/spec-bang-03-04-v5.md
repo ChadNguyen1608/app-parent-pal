@@ -6,7 +6,7 @@ File duyệt (tách từ `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo):
 - `human-review-table/cau-truc-bang-03-hoat-dong.xlsx`: Hoạt động, Chủ đề môn học, Tình huống làm bối cảnh.
 - `human-review-table/cau-truc-bang-04-phuong-phap.xlsx`: Phương pháp, Dụng cụ – Kỹ thuật, Bài luyện.
 
-Dữ liệu: `ai-data-gen/activities_v5.json`, `ai-data-gen/methods_v5.json`, `ai-data-gen/tools_v5.json`, `ai-data-gen/bl_v5.json`, `ai-data-gen/chu_de_v5.json`, `ai-data-gen/sit_tam_v5.json`.
+Dữ liệu: `ai-data-gen/knowledge.hoat_dong.v5.json`, `ai-data-gen/knowledge.phuong_phap.v5.json`, `ai-data-gen/knowledge.dung_cu_ky_thuat.v5.json`, `ai-data-gen/knowledge.bai_luyen.v5.json`, `ai-data-gen/knowledge.chu_de.v5.json`, `ai-data-gen/knowledge.tinh_huong_tam.v5.json`.
 
 ## 1. Khái niệm
 | Lớp | Câu hỏi | Ví dụ |
