@@ -1232,10 +1232,21 @@ for b in BT:  # QD-41 mốc tìm hiểu; QD-43 nếp hằng ngày
         WARN.append(f'bien_the_v1.json {k}: ngắn và lặp nhiều lần mỗi tuần, có phải nếp hằng ngày không (ô "Là nếp hằng ngày" trống)')
     # KA-08: tổng một buổi = s_min + chuẩn bị + dọn dẹp + tắm (dọn dẹp không gồm tắm; chưa tính đi lại).
     # Biến thể không phải học thêm mà tổng > 90 phút thì chỉ xếp cuối tuần.
-    for g in GD_BY.get(k, []):
+    # Biến thể chưa có giai đoạn: tính chuẩn bị, dọn dẹp = 0.
+    for g in GD_BY.get(k, []) or [{'ma': k}]:
         tong = (eff(b, 's_min') or 0) + (g.get('thoi_gian_chuan_bi') or 0) + (g.get('thoi_gian_don_dep') or 0) + (eff(b, 'phut_tam_sau') or 0)
         if tong > 90 and eff(b, 'khoi_lich') != 'hoc_them' and eff(b, 'loai_ngay') != 'cuoi_tuan':
-            ERR.append(f'giai_doan_v1.json {g["ma"]}: tổng một buổi {tong} phút > 90 mà loại ngày không phải cuối tuần (KA-08)')
+            ERR.append(f'{"giai_doan_v1.json" if "#" in g["ma"] else "bien_the_v1.json"} {g["ma"]}: tổng một buổi {tong} phút > 90 mà loại ngày không phải cuối tuần (KA-08)')
+
+# Hoạt động: tần suất và chỗ cần không được trống (thuật toán cần để xếp lịch, xét dải môi trường)
+for a in LIVE_A:
+    if a.get('w_min') is None and a.get('per_month_min') is None:
+        ERR.append(f'activities_v5.json {a["code"]}: thiếu tần suất (buổi mỗi tuần hoặc buổi mỗi tháng)')
+    for lo, hi in (('w_min', 'w_max'), ('per_month_min', 'per_month_max'), ('s_min', 's_max')):
+        if (a.get(lo) is None) != (a.get(hi) is None):
+            ERR.append(f'activities_v5.json {a["code"]}: có {lo if a.get(lo) is not None else hi} mà thiếu {hi if a.get(lo) is not None else lo}')
+    if a.get('space') is None:
+        ERR.append(f'activities_v5.json {a["code"]}: "Chỗ cần (m²)" trống (0 = không làm trong nhà mình)')
 
 # ================================================================ Tham số xếp lịch và nguồn (KD-08: HO-15, HO-16, HO-18)
 FTS = 'cau-truc-tham-so-lich.xlsx'
