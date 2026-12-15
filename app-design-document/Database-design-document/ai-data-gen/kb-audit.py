@@ -160,7 +160,7 @@ if BT:
     thieu = [b['ma'] for b in BT if b['ma'] not in co_gd]
     print(f'  Biến thể chưa có giai đoạn: {len(thieu)}' + (f' (ví dụ {", ".join(thieu[:5])})' if thieu else ''))
 # Nhóm trải nghiệm (L3-06): số hoạt động mỗi nhóm ở đầu và cuối tiểu học; trống = không phải hoạt động trải nghiệm
-NHOM_TN6 = ['the_thao', 'nghe_thuat', 'khoa_hoc_cong_nghe', 'thien_nhien', 'cong_dong', 'nghe_kinh_doanh']
+NHOM_TN6 = ['the_thao', 'nghe_thuat', 'khoa_hoc_cong_nghe', 'thien_nhien', 'cong_dong', 'nghe_kinh_doanh', 'tri_tue']
 for tuoi in (6, 10):
     dem = {n: sum(1 for a in LIVE if n in (a.get('nhom_trai_nghiem') or [])
                   and (a.get('age_min') or 0) <= tuoi <= (a.get('age_max') or 99)) for n in NHOM_TN6}
