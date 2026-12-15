@@ -1,13 +1,14 @@
-# Thuật toán gợi ý hoạt động và xếp lịch · v0.5
+# Thuật toán gợi ý hoạt động và xếp lịch · v0.6
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 11/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 40 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 15/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 45 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `procedure-dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
+- **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133.
 - **Vị trí:** `app-design-document/agent-design-document/`, cạnh `spec-quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `spec-thuat-toan-goi-y-va-xep-lich-v0.md`.
-- **Đầu vào:** `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu và kiến thức cần bổ sung:** `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (mã HO-, chỉ ở project Parent-Pal).
+- **Đầu vào:** `app-design-document/agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu và kiến thức cần bổ sung:** `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md` (mã HO-, chỉ ở project Parent-Pal).
 - **Nguồn:** trao đổi ngày 09–11/12/2026 về tài liệu "ParentPal — Adaptive Development & Multi-Strategy Development Engine" v0.1, đối chiếu với `spec-quy-tac-lap-lich.md`, `spec-bang-uu-tien-ky-nang.md`, `spec-luong-tu-van.md`, `ref-tai-va-phuc-hoi-trong-ngay.md`, `spec-bang-03-04-v5.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, và các file chỉ có ở project: `spec-ma-tran-lien-ket.md`, `spec-bang-03-v2-va-clb.md`.
 - **Quan hệ với spec quy tắc:** `spec-quy-tac-lap-lich.md` là nguồn chuẩn của quy tắc; file này mô tả cách chạy. Hai file khác nhau thì theo `spec-quy-tac-lap-lich.md` và ghi lại để sửa. Con số chưa có nguồn ghi [MĐ] (mặc định nội bộ).
 
@@ -23,7 +24,7 @@
 3. **Mọi tính chất là hỗn hợp có độ đậm nhạt.** Một hoạt động có tỷ lệ rèn luyện / giải trí / nghỉ, không phải một nhãn (QD-07, QD-20, QD-37).
 4. **Hai lớp tách biệt.** Lớp gợi ý trả lời "hoạt động nào hợp với con"; lớp xếp lịch trả lời "đặt lúc nào, cạnh hoạt động nào". Tải và trạng thái của trẻ chỉ thuộc lớp xếp lịch (QD-06).
 5. **Pal đề xuất, bố mẹ duyệt.** Pal đưa menu để bố mẹ chọn (QD-22) và đưa bản đề xuất lịch; **app không bao giờ tự đổi lịch đã duyệt**, kể cả khi có thay đổi đột xuất (QD-11, QD-25). Về lịch cũ khi hết giai đoạn tạm thời (J6) là việc bố mẹ đã duyệt khi chọn ngày kết thúc (QD-38).
-6. **Ổn định.** Hoạt động đã chọn chạy theo giai đoạn có mục tiêu; chỉ đổi khi có yêu cầu, xong mục tiêu, hoặc qua số buổi tối thiểu mà có tín hiệu không hợp (QD-28).
+6. **Ổn định.** Hoạt động đã chọn chạy theo giai đoạn có mục tiêu; chỉ đổi khi có yêu cầu, xong mục tiêu, hoặc qua mốc tìm hiểu mà có tín hiệu không hợp (QD-28, QD-41).
 7. **Không nhồi nhét.** Khoảng hở trên lịch không tự động là thời gian trống. Trước khi lấp, xét độ căng của con, độ dài khoảng trống và nơi con đang ở; nghỉ tự do là lựa chọn mặc định khi con vừa rèn luyện xong (QD-31 đến QD-33).
 8. **Lý do đọc được.** Mỗi lựa chọn, mỗi lần loại, dời, đổi hay rút đều kèm một câu lý do nêu đúng yếu tố đã quyết định.
 
@@ -89,7 +90,7 @@ Trước khi chạy, Pal xác định kết quả kiểm: **đủ**, **đủ v�
 | Bản đề xuất lịch (subscribe) | Hai phương án Cân bằng / Nhẹ; Pal chọn sẵn một; bố mẹ duyệt |
 | Đề xuất lịch khi có thay đổi đột xuất | Lịch mới cho ngày đó, lý do, nút duyệt / sửa / bỏ qua (7.2) |
 | Dòng trạng thái | Trong trang chỉnh sửa lịch, hai mức cam / đỏ; gồm cả khoảng bị khóa vì chưa rõ di chuyển, chuyển tiếp quá gấp, trùng giờ đưa đón, giờ ngủ dưới mức khuyến nghị |
-| Gợi ý chuyển giai đoạn | Khi một hoạt động xong mục tiêu hoặc đủ số buổi tối thiểu (mục 6) |
+| Gợi ý chuyển giai đoạn | Khi một hoạt động xong mục tiêu hoặc qua mốc tìm hiểu mà có tín hiệu không hợp (mục 6) |
 | Nhật ký | Lý do từng lựa chọn, phiên bản dữ liệu và quy tắc, dữ liệu thiếu, giả định đã dùng (để kiểm thử tái lập được) |
 
 ---
@@ -121,10 +122,17 @@ Chỉ loại khi gặp: dấu hiệu an toàn, chấn thương đúng vùng ch�
 
 Ba vùng `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không hạ hạng hoạt động mà **đổi biến thể và thêm điều kiện** (ví dụ tập sức mạnh cho trẻ 8–12 tuổi: trọng lượng cơ thể, dây kháng lực, có người chỉnh kỹ thuật).
 
+**Đọc theo biến thể** (bảng `bien_the_v1.json`; mỗi hoạt động có đúng 1 biến thể mặc định):
+- Mọi trường đọc theo giá trị đã ghép: biến thể trước, ô trống lấy của hoạt động gốc. `net`, `net_chinh` ghi đè cả tập.
+- Tuổi lọc ở cấp biến thể (`tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` kèm `dieu_kien_thu`). Thứ tự chọn: biến thể mặc định nếu ở vùng phù hợp → biến thể khác ở vùng phù hợp → biến thể ở vùng thử có điều kiện, luôn kèm điều kiện.
+- `age_min` của hoạt động giữ nghĩa cũ cho tới khi code đọc biến thể và qua kiểm thử (`spec-quy-tac-lap-lich.md` mục P).
+
 ### 4.3 Độ xám: 5–7 cấp tương đồng
 
 - Từ **nét con thích**, rải gợi ý qua các cấp từ gần đến xa; có thể sang trụ cột khác.
 - Cấp định nghĩa bằng **loại điểm chung**: (1) cùng hoạt động, khác biến thể; (2) cùng nhóm, cùng nét chính; (3) cùng nét chính, khác nhóm; (4) chung từ 2 nét, khác trụ cột; (5) chung 1 nét; (6) chung kiểu tổ chức; (7) không chung nét.
+- **Nét nội dung và nét hình thức** (QD-42): cấp 2–5 chỉ xét nét nội dung. 5 nét hình thức (`nhom`, `mot_minh`, `tinh`, `luyen_lap`, `co_luat_ro`) chỉ dùng ở cấp 6, cùng `to_chuc`. `net_chinh` chỉ chứa nét nội dung. Bản tham chiếu của luật: `ai-data-gen/cap-tuong-dong.py`; code phải cho cùng kết quả.
+- **Người cùng chơi** (QD-42): nút trả lời DV-A06 có thể chỉ mang `nguoi_cung_choi` (`bo_me` / `anh_chi_em` / `ban` / `mot_minh`), không mang nét. Chiều này không vào độ xám; dùng để chọn biến thể (5.5) và khung bố mẹ chơi cùng.
 - Menu lấy rải các cấp, **không lấy top theo độ giống**.
 - Hồ sơ chưa có sở thích: tháng đầu dùng danh sách nếm thử, mỗi lĩnh vực một chút (QD-02).
 
@@ -208,7 +216,7 @@ Bố mẹ sửa tay dưới sàn (trên ngưỡng cứng): không chặn, không
 
 ### 5.5 Chế độ trông và biến thể
 
-Mỗi khung giờ có chế độ trông (R3). Công cụ chọn biến thể hợp khung: tự chơi / với anh chị em, bạn / có người trông / có người chơi cùng. Giữ 10–15 phút/ngày chơi cùng cho **mỗi con** (TAM-01; HD05-11), bố mẹ chỉnh được [MĐ] (QD-16).
+Mỗi khung giờ có chế độ trông (R3). Công cụ chọn biến thể hợp khung: tự chơi / với anh chị em, bạn / có người trông / có người chơi cùng. Giữ 10–15 phút/ngày chơi cùng cho **mỗi con** (TAM-01; HD05-11), bố mẹ chỉnh được [MĐ] (QD-16). Con có `nguoi_cung_choi = bo_me` ở hoạt động nào thì ưu tiên biến thể có người lớn chơi cùng và đặt hoạt động đó vào khung chơi cùng (QD-42).
 
 ### 5.6 Hỗn hợp theo biến thể (QD-07, QD-37)
 
@@ -274,7 +282,8 @@ khoảng trống dùng được
 
 **Giới hạn chống nhồi nhét** [MĐ]:
 - Giữ phần **chơi tự do không lấp** mỗi ngày: ngày đi học ít nhất 30–45 phút, cuối tuần ít nhất 2 giờ.
-- **Số hoạt động có cấu trúc** Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2. Không tính lịch cố định, khối bài tập buổi tối, buổi nhóm B, nền sức khỏe và nếp sinh hoạt.
+- **Số hoạt động có cấu trúc** Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2. Không tính lịch cố định, khối bài tập buổi tối, buổi nhóm B, nền sức khỏe và nếp sinh hoạt. Nếp sinh hoạt nhận biết bằng cờ `la_nep` (QD-43): `la_nep = true` thì không tính vào giới hạn này, nhưng vẫn chiếm giờ trên lịch và tính vào Family bar theo `khoi_lich`.
+- **Thời lượng một buổi** khi so với khoảng trống = `s_min` + chuẩn bị + dọn dẹp + `phut_tam_sau` (chưa tính đi lại); dọn dẹp không gồm tắm.
 - Không cắt ngắn hoạt động xuống dưới thời lượng tối thiểu để lấp chỗ. Biến thể ngắn 5–10 phút (`bien_the_ngan`) chỉ dùng khi bố mẹ hỏi.
 - Ở chế độ tự xếp, các quy tắc trên chỉ hiện thành dòng trạng thái; bố mẹ quyết.
 
@@ -317,19 +326,25 @@ Mỗi hoạt động (hoặc biến thể) có **lộ trình nhiều giai đoạ
 | Nhịp mặc định | 3 buổi/tuần |
 | Thời lượng dự kiến | 3 tuần |
 | Thời lượng mỗi buổi | tối thiểu – thường – tối đa, theo cấp học [MĐ]; ví dụ lớp 1–3: 20 – 30 – 45 phút |
-| Chuẩn bị, dọn dẹp | ví dụ 5 phút bày và 5 phút cất bàn cờ |
-| Số buổi tối thiểu | 3 buổi |
+| Chuẩn bị, dọn dẹp | ví dụ 5 phút bày và 5 phút cất bàn cờ (dọn dẹp không gồm tắm; tắm ở `phut_tam_sau`) |
+| Số buổi của giai đoạn | nhịp × số tuần, không lưu riêng |
 | Cách nhận biết xong | Mục tiêu quan sát (L3-04): bố mẹ hoặc con xác nhận, không chấm điểm. Thể chất và hoạt động chiều sâu dài hạn: mốc kỹ năng của môn (ví dụ bơi: nổi được → 25 m → đủ kiểu; võ: cấp đai), lộ trình có thể kéo dài nhiều năm (D-90) |
 | Giai đoạn tiếp theo | Giai đoạn 2: chơi trọn ván, tự giải thế cờ đơn giản |
 
 **Pal chỉ gợi ý đổi** khi có một trong ba điều kiện:
 1. **Có yêu cầu:** bố mẹ hoặc con đề xuất đổi (QD-04).
 2. **Xong mục tiêu giai đoạn:** Pal gợi ý giai đoạn tiếp theo, hoặc một hoạt động tiếp theo từ menu (có thể ở cấp độ xám khác).
-3. **Đủ số buổi tối thiểu và có tín hiệu không hợp** (con không muốn tiếp, khi khó thì bỏ, sổ trải nghiệm cho thấy không quay lại): Pal đề xuất đổi biến thể trước, rồi mới đổi hoạt động. Một lần không thích không có nghĩa là không hợp cả lĩnh vực.
+3. **Qua mốc tìm hiểu và có tín hiệu không hợp** (con không muốn tiếp, khi khó thì bỏ, sổ trải nghiệm cho thấy không quay lại): Pal đề xuất đổi biến thể trước, rồi mới đổi hoạt động. Một lần không thích không có nghĩa là không hợp cả lĩnh vực.
 
-Trước số buổi tối thiểu, Pal không đề xuất đổi, trừ khi bố mẹ hoặc con yêu cầu, hoặc có lý do an toàn, sức khỏe.
+**Mốc tìm hiểu** (QD-41): mỗi biến thể có `moc_tim_hieu` = 1 buổi hiểu luật + 2–3 buổi chơi (mặc định 3; 4 với hoạt động có huấn luyện viên hoặc luật phức tạp) [MĐ].
+- Đếm từ buổi đầu tiên con làm biến thể đó, không đếm lại ở mỗi giai đoạn.
+- Trước mốc, Pal không đề xuất đổi, trừ khi bố mẹ hoặc con yêu cầu, hoặc có lý do an toàn, sức khỏe.
+- Sang giai đoạn sau, Pal chỉ đề xuất đổi khi có yêu cầu hoặc tín hiệu không hợp lặp lại 2 lần [MĐ].
+- Biến thể theo khóa (`chu_ky_thay_doi = khoa`): qua mốc vẫn được đề xuất, đổi áp dụng khi hết khóa.
 
-Đổi được áp dụng từ buổi kế tiếp, tuần sau hoặc tháng sau, tùy chương trình (QD-05). **Nếm thử tháng đầu** là trường hợp riêng: một giai đoạn ngắn, số buổi tối thiểu 1–2. Nhịp và thời lượng của giai đoạn là nguồn chính cho số buổi mỗi tuần và độ dài mỗi khối trong lịch.
+Đổi được áp dụng từ buổi kế tiếp, tuần sau hoặc tháng sau, tùy chương trình (QD-05). **Nếm thử tháng đầu** là trường hợp riêng: 1 buổi hiểu luật + 1 buổi chơi; con muốn làm tiếp thì chuyển sang giai đoạn 1 và đếm mốc tìm hiểu từ đầu.
+
+**Biến thể chưa có giai đoạn** (84 biến thể mặc định ngoài 20 hoạt động thí điểm, QD-45): coi như một giai đoạn mở, nhịp theo `w_min`–`w_max`, thời lượng theo `s_min`–`s_max`; nhật ký ghi rõ để báo kho. Nhịp và thời lượng của giai đoạn là nguồn chính cho số buổi mỗi tuần và độ dài mỗi khối trong lịch.
 
 ---
 
@@ -398,7 +413,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 
 ---
 
-## 9. Quyết định đã chốt (chủ sản phẩm, 09–11/12/2026)
+## 9. Quyết định đã chốt (chủ sản phẩm, 09–14/12/2026)
 
 | Mã | Quyết định |
 |---|---|
@@ -442,6 +457,11 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-38 | (11/12) J6 giữ nguyên: hết giai đoạn tạm thời thì tự về lịch trước giai đoạn; không trái QD-25 vì bố mẹ đã duyệt ngày kết thúc |
 | QD-39 | (11/12, D-89) Thông tin sức khỏe của con chỉ nhận từ bố mẹ (khai trong hồ sơ hoặc kể trực tiếp); không nội suy từ bất kỳ dữ liệu nào khác. BMI chỉ để gợi ý hỏi bác sĩ, không tự đặt cờ |
 | QD-40 | (11/12, D-90) Bỏ thang 4 cấp; kỹ năng và hoạt động đánh giá bằng mốc mục tiêu do bố mẹ xác nhận (bảng mục tiêu luồng 3; lộ trình giai đoạn). Thể chất, hoạt động chiều sâu theo mốc kỹ năng của môn |
+| QD-41 | (14/12, D-91) Mốc tìm hiểu thay số buổi tối thiểu: 1 buổi hiểu luật + 2–3 buổi chơi; 4 quy tắc đi kèm ở mục 6 |
+| QD-42 | (14/12, D-92) Người cùng chơi là chiều riêng (`nguoi_cung_choi`), không phải nét; nét chính chỉ chứa nét nội dung; nét hình thức chỉ dùng ở cấp tương đồng 6 |
+| QD-43 | (14/12, D-93) Cờ `la_nep`: nếp hằng ngày không tính vào giới hạn hoạt động có cấu trúc mỗi ngày (5.11) |
+| QD-44 | (14/12, D-94) C6 chỉ áp cho `dung_man_hinh = chinh`; `mot_phan` không bị cấm trước giờ ngủ |
+| QD-45 | (14/12, D-95) Chạy thử trên dữ liệu nháp; không dựng bộ hồ sơ trong kho (môi trường kiểm thử tự sinh hồ sơ); biến thể ngoài thí điểm điền tối thiểu |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
@@ -480,6 +500,8 @@ Ranh giới với luồng tư vấn hành vi: câu hỏi hành vi, cảm xúc (L
 | `Database-design-document/spec-bang-uu-tien-ky-nang.md` | UT-R03, UT-R04 | Đã áp |
 | `product-design-document/.../spec-quy-thoi-gian-va-tab-cua-con.md` | Bảng ba lớp, ô Ngủ, thẻ hoạt động (đi lại bắt buộc) | Đã áp |
 | `Database-design-document/spec-luong-tu-van.md` | L3-06, L3-08 (nối nếm thử, giai đoạn hoạt động với vòng trải nghiệm 4–8 tuần) | Chưa, không xung đột |
+| `agent-design-document/spec-quy-tac-lap-lich.md` | C6, F8, F10, P (QD-41..44, tuổi theo biến thể) | Đã áp 15/12 |
+| `agent-design-document/procedure-dau-vao-goi-y-xep-lich.md` | DV-A06 (`nguoi_cung_choi`) | Đã áp 15/12 |
 | `Business_Logic_11_1_Scheduling_E1_DRAFT.md`, `packages/scheduler`, `backend/supabase/functions/_shared/scheduler`, `mobile/src/pal/balance.ts` | Sàn ngủ, đi lại, nghỉ giữa khối học, quỹ, nhãn tải | Chưa; vẫn theo quy tắc 15/11/2026 |
 | `spec-ma-tran-lien-ket.md`, `recommend_v2.py` (chỉ ở project) | Bước chấm điểm | Không sửa; giữ làm đối chứng (13.2) |
 
@@ -489,7 +511,7 @@ Ranh giới với luồng tư vấn hành vi: câu hỏi hành vi, cảm xúc (L
 
 ### 13.1 Tiêu chí đạt (QD-36)
 
-Một agent riêng dựng môi trường kiểm thử với hàng trăm ca, từ bộ hồ sơ giả lập (HO-19). Mỗi ca được kiểm tự động theo bảng dưới.
+Một agent riêng dựng môi trường kiểm thử với hàng trăm ca. Môi trường tự sinh hồ sơ giả lập theo danh sách trường DV- (QD-45; kho không dựng bộ hồ sơ HO-19). Mỗi ca được kiểm tự động theo bảng dưới.
 
 | Tiêu chí | Kiểm bằng gì | Cách tính |
 |---|---|---|
@@ -504,7 +526,8 @@ Kiểm tự động không chấm được độ hợp lý với một phụ huy
 
 - Đầu vào mỗi ca theo danh sách trường DV- của `procedure-dau-vao-goi-y-xep-lich.md`; mỗi ca chạy khối kiểm đầu vào trước.
 - Đầu ra mỗi ca gồm: kết quả kiểm đầu vào, gợi ý cho từng khoảng trống, lịch (hai phương án nếu subscribe), dòng trạng thái, nhật ký lý do.
-- Ghi phiên bản spec, dữ liệu kho và tham số [MĐ] đã dùng, để chạy lại được.
+- Ghi phiên bản spec, dữ liệu kho và tham số [MĐ] đã dùng, để chạy lại được. Dữ liệu còn ô đỏ (`ai_suy_ra`) được dùng nhưng đánh dấu riêng trong báo cáo (QD-45).
+- Tham số xếp lịch lấy từ `ai-data-gen/tham_so_lich_v1.json` (TS-01…16); tham số chưa có ở đó lấy theo spec này và ghi là [MĐ].
 - Có ca đối chứng chạy bằng `recommend_v2.py` (bản chấm điểm cũ, ở project) để so sánh.
 - Chỉ dùng hồ sơ giả lập; repo công khai, không đưa dữ liệu thật của trẻ.
 - Báo cáo theo từng tiêu chí ở 13.1, kèm danh sách ca hỏng và quy tắc bị vi phạm.
@@ -534,6 +557,9 @@ Môi trường kiểm thử sinh thêm biến thể từ các ca này.
 | Trời mưa, ngày có lớp bơi lúc 17:00 | Đề xuất đổi biến thể vận động trong nhà; giữ tắm sau vận động |
 | Hè, tháng 6 học hè, tháng 7 về quê với ông bà | Hai hướng nối nhau; `nguoi_trong`; bộ hoạt động hợp môi trường quê |
 | Học sinh lớp 8 đề xuất thêm lớp lập trình và đổi giờ học tiếng Anh | Đề xuất của con đi qua bố mẹ duyệt |
-| Cờ vua giai đoạn 1, sau 2 buổi con nói chán | Chưa đủ số buổi tối thiểu: không đề xuất đổi; nếu bố mẹ yêu cầu thì đổi biến thể trước |
+| Cờ vua giai đoạn 1, sau 2 buổi con nói chán | Chưa qua mốc tìm hiểu: không đề xuất đổi; nếu bố mẹ yêu cầu thì đổi biến thể trước |
+| Bé chọn "ngồi cạnh bố" khi chơi cờ | `nguoi_cung_choi = bo_me`: giữ cờ, chọn biến thể có người lớn chơi cùng, đặt vào khung chơi cùng; độ xám vẫn theo nét nội dung |
+| Ngày tiểu học đã có 1 hoạt động có cấu trúc, thêm chăm cây và việc tử tế | `la_nep`: hai nếp không tính vào giới hạn, vẫn chiếm giờ |
+| Trẻ 9 tuổi muốn tập sức mạnh | Chọn biến thể bài tập bằng trọng lượng cơ thể (vùng phù hợp), không chọn phòng gym (vùng thử có điều kiện) |
 | Bố mẹ mới cài app, chỉ hỏi "tối nay con chơi gì" | Kiểm đầu vào: đủ với giả định; hỏi tối đa 3 câu; không hỏi thời khóa biểu |
 | Bơi có huấn luyện viên rồi học tiếng Anh; ba khối đọc to, học thuộc, cờ liền nhau | Thùng tải theo hỗn hợp (5.6, 5.7), không theo nhãn tải |

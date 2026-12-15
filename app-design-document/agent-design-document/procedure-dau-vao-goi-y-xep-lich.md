@@ -6,7 +6,7 @@
 - **Dùng cho:** AI Pal. Trước khi gợi ý cho khoảng trống hoặc đưa bản đề xuất lịch, Pal dùng file này để kiểm đầu vào đã đủ chưa, hỏi phần còn thiếu, và ghi giả định cho phần dùng mặc định.
 - **Nguồn chuẩn duy nhất** cho danh sách đầu vào. `spec-thuat-toan-goi-y-va-xep-lich.md` mục 3 chỉ tóm tắt và trỏ về đây.
 - **Căn cứ:** `spec-thuat-toan-goi-y-va-xep-lich.md` (v0.5), `spec-luong-tu-van.md` (LT-01 đến LT-12), `spec-quy-tac-lap-lich.md` (R2, G1, G3, G4, C2), `spec-quy-thoi-gian-va-tab-cua-con.md` (mục 2.3), `ref-tai-va-phuc-hoi-trong-ngay.md` mục 4.2, `spec-dau-hieu-an-toan.md`.
-- **Vị trí các file trỏ tới:** `spec-luong-tu-van.md` ở `app-design-document/Database-design-document/`; `spec-quy-tac-lap-lich.md`, `spec-thuat-toan-goi-y-va-xep-lich.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` cùng thư mục với file này (`app-design-document/agent-design-document/`); `spec-quy-thoi-gian-va-tab-cua-con.md` ở `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/`. `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` (mã HO-) và `spec-dau-hieu-an-toan.md` hiện ở project Parent-Pal trên claude.ai.
+- **Vị trí các file trỏ tới:** `spec-luong-tu-van.md` ở `app-design-document/Database-design-document/`; `spec-quy-tac-lap-lich.md`, `spec-thuat-toan-goi-y-va-xep-lich.md`, `ref-tai-va-phuc-hoi-trong-ngay.md` cùng thư mục với file này (`app-design-document/agent-design-document/`); `spec-quy-thoi-gian-va-tab-cua-con.md` ở `app-design-document/product-design-document/Phase 02 - Product Design/06 UX Design/`. `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md` (mã HO-) và `spec-dau-hieu-an-toan.md` hiện ở project Parent-Pal trên claude.ai.
 
 ---
 
@@ -64,7 +64,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-A03 | Tỉnh, thành | danh sách | L | Lịch năm học chung của Bộ, ghi giả định | "Con học ở tỉnh, thành nào?" | Bố mẹ | — |
 | DV-A04 | Sức khỏe cần lưu ý khi vận động | `khong` / `han_che_van_dong` / `chan_thuong:<vùng>` / `can_nang_cao` / khác | G | — (hỏi một lần) | "Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động vận động không?" [Không có gì cần lưu ý] [Đang chấn thương] [Bác sĩ dặn hạn chế vận động] [Khác] | Bố mẹ | Chấn thương phải có vùng; hỏi thêm một câu nếu thiếu |
 | DV-A05 | Hoạt động con thích | 0–3 hoạt động | G | Trống → nếm thử tháng đầu | "Con đang thích làm gì nhất lúc rảnh?" | Con hoặc bố mẹ | Ánh xạ được vào kho; không ánh xạ được thì ghi hàng chờ |
-| DV-A06 | Nét con thích ở hoạt động đó | danh sách nét (HO-01) | G | Nét chính của hoạt động | "Con thích nhất điều gì khi chơi cờ?" [Suy nghĩ, tính nước] [Thắng, thi đấu] [Được ngồi với bố mẹ] [Không rõ] | Con (trẻ ≥ 6) hoặc bố mẹ | — |
+| DV-A06 | Nét con thích ở hoạt động đó, và người con thích chơi cùng | danh sách nét nội dung (HO-01); `nguoi_cung_choi`: `bo_me` / `anh_chi_em` / `ban` / `mot_minh` (QD-42) | G | Nét chính của hoạt động; người cùng chơi để trống | Nút theo từng hoạt động ở `net_con_thich_v1.json` (20 hoạt động thí điểm), ví dụ cờ: [Suy nghĩ, tính nước] [Thắng, thi đấu] [Được ngồi với bố mẹ] [Không rõ]. Nút về người cùng chơi chỉ ghi `nguoi_cung_choi`, không ghi nét | Bố mẹ; con từ 8 tuổi [MĐ] | — |
 | DV-A07 | Hoạt động con không thích hoặc đã bỏ | danh sách, kèm lý do nếu có | G | Trống | Không hỏi chủ động; ghi khi bố mẹ hoặc con nói | Con / bố mẹ | Một lần không thích không loại cả lĩnh vực |
 | DV-A08 | Hoạt động đang chạy | mã, biến thể, giai đoạn, số buổi đã làm | G L | Trống | Hỏi khi bố mẹ nhắc một hoạt động con đang theo: "Con theo hoạt động này được bao lâu rồi?" | Bố mẹ | Giai đoạn phải có trong kho (HO-09) |
 | DV-A09 | Ưu tiên kỹ năng lớp gia đình | mã UT, mức, học kỳ | G | Mức hệ thống (bảng UT) | Không hỏi chủ động; ghi khi bố mẹ nêu mong muốn cho con | Bố mẹ | Nhóm A chỉ được nâng (UT-R02) |
@@ -159,7 +159,7 @@ Với bố mẹ, Pal nói:
 
 ## 6. Trường phụ thuộc dữ liệu kho chưa có
 
-Các trường sau hỏi được ngay, nhưng chỉ dùng hết tác dụng khi dữ liệu trong `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v2.md` xong:
+Các trường sau hỏi được ngay, nhưng chỉ dùng hết tác dụng khi dữ liệu trong `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md` xong:
 
 | Trường | Cần dữ liệu |
 |---|---|

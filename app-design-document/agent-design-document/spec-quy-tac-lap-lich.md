@@ -1,8 +1,10 @@
 # Quy tắc lập lịch của Pal (nguồn chuẩn)
 
-Cập nhật: 11/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
+Cập nhật: 15/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
 
-**Thay đổi 11/12/2026** theo thuật toán gợi ý và xếp lịch v0.5 (`spec-thuat-toan-goi-y-va-xep-lich.md`, cùng thư mục; quyết định QD-01 đến QD-40 của chủ sản phẩm, 09–11/12/2026):
+**Thay đổi 15/12/2026** theo QD-41..44 (sổ quyết định D-91..94, chủ sản phẩm chốt 14/12): C6 chỉ áp cho màn hình dùng chính; F8 thêm cờ nếp hằng ngày `la_nep` và cách tính thời lượng một buổi; F10 thay "số buổi tối thiểu" bằng mốc tìm hiểu. Mục P thêm việc chờ code đọc tuổi theo biến thể (14/12).
+
+**Thay đổi 11/12/2026** theo thuật toán gợi ý và xếp lịch v0.5 (`spec-thuat-toan-goi-y-va-xep-lich.md`, cùng thư mục; quyết định QD-01 đến QD-40 của chủ sản phẩm, 09–11/12/2026; nay là v0.6, QD-01 đến QD-45):
 - Sàn là ràng buộc của công cụ tự động xếp lịch; bố mẹ sửa tay thì chỉ hiện dòng trạng thái, trừ ngưỡng cứng giờ ngủ (A1, mở đầu mục C).
 - C1: thêm ngưỡng cứng giờ ngủ theo cấp học và vùng du di; ô Ngủ nhận số dưới mức khuyến nghị (thay phần "lịch luôn xếp ngủ ≥ sàn" của D-02). C2, C6: vùng du di. C3: hai khối học thuần nghỉ 15–30′; di chuyển không tính là nghỉ.
 - D: Standard bar và Family bar (tỷ lệ, chỉ tài khoản subscribe); ăn uống và vệ sinh nằm ngoài tỷ lệ.
@@ -69,7 +71,7 @@ Công cụ được dùng **vùng du di** của sàn khi không xếp vừa (c�
 | C3 | Không đặt hai **khối học thuần** (chủ yếu rèn luyện đầu óc, kể cả buổi nhóm B) cạnh nhau; nếu phải xếp gần nhau thì **nghỉ thật 15–30 phút** (QD-18). Hai khối không thuần học: thùng tải quyết định (F3), nghỉ ít nhất 5 phút. **Di chuyển không tính là nghỉ** (QD-20) | [NL] NT-09, [MĐ] | **Không** | Không |
 | C4 | Không có khối học trước giờ đi học buổi sáng | [MĐ] | Có (`truoc_gio_hoc`: ôn nhẹ) | — |
 | C5 | Tập luyện mạnh kết thúc ≥1 giờ trước giờ tắt đèn | [NC] NT-05 | Không | Không |
-| C6 | Màn hình giải trí kết thúc ≥60 phút trước giờ tắt đèn; thiết bị để ngoài phòng ngủ | [NC] NT-06 | Có (`man_hinh`: đổi giờ) | Ít nhất 45′; giới hạn như C1 |
+| C6 | Màn hình giải trí kết thúc ≥60 phút trước giờ tắt đèn; thiết bị để ngoài phòng ngủ. Chỉ áp cho hoạt động có `dung_man_hinh = chinh`; `mot_phan` (xem hướng dẫn, phát nhạc) không bị cấm trước giờ ngủ (QD-44) | [NC] NT-06 | Có (`man_hinh`: đổi giờ) | Ít nhất 45′; giới hạn như C1 |
 | C7 | Không bỏ bữa; không dùng đồ ăn làm thưởng hay phạt; không phạt thể chất; không bỏ hẳn thời gian nghỉ | [MĐ] | **Không bao giờ** | Không |
 
 Lỗi thứ tự (hai khối học liền nhau, học ngay khi vừa về, học trước giờ đi học) thì Pal tự sửa khi xếp, không hỏi lại.
@@ -130,9 +132,9 @@ Standard bar mặc định theo tuổi [MĐ] (ăn uống và vệ sinh chỉ đ�
 | F5 | Màn hình giải trí không phải là nghỉ: không dùng làm khoảng nghỉ trước hoặc giữa các khối học. | [NC] NT-04 |
 | F6 | Vận động vui là phục hồi, giúp tập trung khi học sau đó, do con chọn. | [NC] NT-02, NT-03 |
 | F7 | Trong khối ôn bài: mở đầu bằng một việc ngắn, dễ (khoảng 5′), rồi việc cần tập trung nhất, cuối là việc nhẹ. Con thích làm việc khó trước thì để con chọn. | [MĐ] NT-08 |
-| F8 | **Khoảng hở trên lịch không tự động là thời gian trống** (QD-31 đến QD-33). Khoảng trống dùng được = khoảng hở − di chuyển − đệm chuyển tiếp 5–10′ − phần sàn rơi vào đó. Rồi xét 3 yếu tố: **độ căng** (vừa xong khối rèn luyện, hoặc thùng từ "Gần đầy": mặc định để nghỉ), **thời gian** (dưới 15′ chỉ chuyển tiếp; 15–30′ hoạt động ngắn, tự do; 30–45′ thêm hoạt động có cấu trúc ngắn; trên 45′ mới có hoạt động thể chất), **địa điểm** (ở nhà / gần lớp học thêm: chỉ hoạt động mang theo được / trên đường: không gợi ý). Kết luận: để nghỉ / gợi ý ngắn, tự do / menu 4–6 hoạt động. Giữ chơi tự do không lấp ít nhất 30–45′ ngày đi học, 2 giờ cuối tuần; hoạt động có cấu trúc Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2. Không cắt hoạt động xuống dưới thời lượng tối thiểu. Chi tiết: thuật toán 5.11 | [MĐ] |
+| F8 | **Khoảng hở trên lịch không tự động là thời gian trống** (QD-31 đến QD-33). Khoảng trống dùng được = khoảng hở − di chuyển − đệm chuyển tiếp 5–10′ − phần sàn rơi vào đó. Rồi xét 3 yếu tố: **độ căng** (vừa xong khối rèn luyện, hoặc thùng từ "Gần đầy": mặc định để nghỉ), **thời gian** (dưới 15′ chỉ chuyển tiếp; 15–30′ hoạt động ngắn, tự do; 30–45′ thêm hoạt động có cấu trúc ngắn; trên 45′ mới có hoạt động thể chất), **địa điểm** (ở nhà / gần lớp học thêm: chỉ hoạt động mang theo được / trên đường: không gợi ý). Kết luận: để nghỉ / gợi ý ngắn, tự do / menu 4–6 hoạt động. Giữ chơi tự do không lấp ít nhất 30–45′ ngày đi học, 2 giờ cuối tuần; hoạt động có cấu trúc Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2; nếp hằng ngày (`la_nep = true`, QD-43) không tính vào giới hạn này nhưng vẫn chiếm giờ. Không cắt hoạt động xuống dưới thời lượng tối thiểu; thời lượng một buổi = `s_min` + chuẩn bị + dọn dẹp + tắm sau (`phut_tam_sau`), chưa tính đi lại. Chi tiết: thuật toán 5.11 | [MĐ] |
 | F9 | **Thứ tự ưu tiên khi các khối tranh nhau** (QD-35): (1) sàn và lịch cố định, gồm khối bài tập buổi tối; (2) buổi nhóm B của đợt đang chạy, xếp như một buổi học; (3) hoạt động đang giữa giai đoạn; (4) hoạt động con thích; (5) khám phá. Không vừa khung thì dời hoặc để sau kèm lý do, không xóa; phải rút thì rút từ mức 5 lên, Pal đề xuất, bố mẹ chọn. Chi tiết: thuật toán 5.9, 5.12 | SP |
-| F10 | **Vòng đời hoạt động** (QD-28): hoạt động chạy theo giai đoạn có mục tiêu, nhịp, thời lượng mỗi buổi (tối thiểu – thường – tối đa), số buổi tối thiểu. Pal chỉ gợi ý đổi khi có yêu cầu, xong mục tiêu, hoặc đủ số buổi tối thiểu mà có tín hiệu không hợp (đổi biến thể trước). Chi tiết: thuật toán mục 6 | SP |
+| F10 | **Vòng đời hoạt động** (QD-28, QD-41): hoạt động chạy theo giai đoạn có mục tiêu, nhịp, thời lượng mỗi buổi (tối thiểu – thường – tối đa). Mỗi biến thể có **mốc tìm hiểu** (1 buổi hiểu luật + 2–3 buổi chơi), đếm từ buổi đầu tiên. Pal chỉ gợi ý đổi khi có yêu cầu, xong mục tiêu, hoặc qua mốc tìm hiểu mà có tín hiệu không hợp (đổi biến thể trước); sang giai đoạn sau thì cần tín hiệu lặp lại 2 lần; biến thể theo khóa đổi khi hết khóa. Chi tiết: thuật toán mục 6 | SP; mốc [MĐ] |
 | F11 | **Nhà nhiều con** (QD-24): một lịch gia đình chung, mỗi con có hồ sơ và thùng tải riêng; ưu tiên hoạt động các con cùng làm, có bố mẹ tham gia nếu được; tính người đưa đón (một người không ở hai nơi), hạn chế di chuyển dài; giữ 10–15′/ngày chơi cùng riêng từng con. Hai con trùng người đưa đón: thử gom giờ hoặc địa điểm, không được thì đưa bố mẹ hai phương án. Chi tiết: thuật toán 5.12, 7.1 | SP |
 
 ## G. Nhịp một ngày
