@@ -1,6 +1,6 @@
 # Thuật toán gợi ý hoạt động và xếp lịch · v0.6
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 15/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 45 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 16/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 46 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
@@ -8,7 +8,7 @@
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
 - **Vị trí:** `app-design-document/agent-design-document/`, cạnh `algo.quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `algo.thuat-toan-goi-y-va-xep-lich.md`.
-- **Đầu vào:** `app-design-document/agent-design-document/algo.dau-vao-goi-y-xep-lich.md` (mã DV-). **Dữ liệu từ kho, trạng thái HO- và cách đọc dữ liệu:** Phụ lục A cuối file này (thay cho `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md`, đã xóa 15/12/2026).
+- **Đầu vào:** `app-design-document/agent-design-document/algo.dau-vao-goi-y-xep-lich.md` (mã DV-). **Loại tư vấn nào dùng trường nào:** `algo.hop-dong-pal-thuat-toan.md` (QD-46). **Dữ liệu từ kho, trạng thái HO- và cách đọc dữ liệu:** Phụ lục A cuối file này (thay cho `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md`, đã xóa 15/12/2026).
 - **Nguồn:** trao đổi ngày 09–11/12/2026 về tài liệu "ParentPal — Adaptive Development & Multi-Strategy Development Engine" v0.1, đối chiếu với `algo.quy-tac-lap-lich.md`, `spec-bang-uu-tien-ky-nang.md`, `spec-luong-tu-van.md`, `algo.tai-va-phuc-hoi-trong-ngay.md`, `spec-bang-03-04-v5.md`, `spec-quy-thoi-gian-va-tab-cua-con.md`, và các file chỉ có ở project: `spec-ma-tran-lien-ket.md`, `spec-bang-03-v2-va-clb.md`.
 - **Quan hệ với spec quy tắc:** `algo.quy-tac-lap-lich.md` là nguồn chuẩn của quy tắc; file này mô tả cách chạy. Hai file khác nhau thì theo `algo.quy-tac-lap-lich.md` và ghi lại để sửa. Con số chưa có nguồn ghi [MĐ] (mặc định nội bộ).
 
@@ -462,6 +462,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-43 | (14/12, D-93) Cờ `la_nep`: nếp hằng ngày không tính vào giới hạn hoạt động có cấu trúc mỗi ngày (5.11) |
 | QD-44 | (14/12, D-94) C6 chỉ áp cho `dung_man_hinh = chinh`; `mot_phan` không bị cấm trước giờ ngủ |
 | QD-45 | (14/12, D-95) Chạy thử trên dữ liệu nháp; không dựng bộ hồ sơ trong kho (môi trường kiểm thử tự sinh hồ sơ); biến thể ngoài thí điểm điền tối thiểu |
+| QD-46 | (16/12, D-96) Pal gọi thuật toán qua hợp đồng theo **loại tư vấn** (7 loại, `algo.hop-dong-pal-thuat-toan.md`): mỗi loại có trường bắt buộc, tùy chọn, đầu ra riêng; trường ngoài hợp đồng bị bỏ qua và ghi nhật ký, Pal không hỏi trường mà loại đó không dùng. Môi trường kiểm thử dùng đúng các hợp đồng này |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
@@ -524,7 +525,7 @@ Kiểm tự động không chấm được độ hợp lý với một phụ huy
 
 ### 13.2 Yêu cầu cho môi trường kiểm thử
 
-- Đầu vào mỗi ca theo danh sách trường DV- của `algo.dau-vao-goi-y-xep-lich.md`; mỗi ca chạy khối kiểm đầu vào trước.
+- Đầu vào mỗi ca theo hợp đồng của loại tư vấn (`algo.hop-dong-pal-thuat-toan.md`, QD-46), trường định nghĩa ở `algo.dau-vao-goi-y-xep-lich.md`; mỗi ca chạy khối kiểm đầu vào trước. Mỗi loại có ít nhất một ca thiếu trường bắt buộc và một ca có trường thừa (HĐ-R09).
 - Đầu ra mỗi ca gồm: kết quả kiểm đầu vào, gợi ý cho từng khoảng trống, lịch (hai phương án nếu subscribe), dòng trạng thái, nhật ký lý do.
 - Ghi phiên bản spec, dữ liệu kho và tham số [MĐ] đã dùng, để chạy lại được. Dữ liệu còn ô đỏ (`ai_suy_ra`) được dùng nhưng đánh dấu riêng trong báo cáo (QD-45).
 - Tham số xếp lịch lấy từ `ai-data-gen/knowledge.tham_so_lich.v1.json` (TS-01…16); tham số chưa có ở đó lấy theo spec này và ghi là [MĐ].
