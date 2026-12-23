@@ -11,9 +11,10 @@ Thư mục có hai phần:
 | File | Nội dung |
 |---|---|
 | `algo.quy-tac-lap-lich.md` | **Quy tắc lập lịch, nguồn chuẩn.** Sàn và ngưỡng cứng, Standard bar / Family bar, hoạt động cố định, hỗn hợp và thùng tải, khoảng trống, thứ tự ưu tiên, giai đoạn tạm thời, tab của con, an toàn, cân đối (Q), người trông (R), sức khỏe (S). Đổi quy tắc thì sửa ở đây trước |
-| `algo.thuat-toan-goi-y-va-xep-lich.md` | Cách thuật toán chạy (v0.6): lớp gợi ý (độ xám, dải, menu), lớp xếp lịch (thùng tải, khoảng trống, thứ tự ưu tiên), vòng đời hoạt động, tình huống đặc biệt, quyết định QD-01..45, tiêu chí và ca kiểm thử |
+| `algo.thuat-toan-goi-y-va-xep-lich.md` | Cách thuật toán chạy (v0.6): lớp gợi ý (độ xám, dải, menu), lớp xếp lịch (thùng tải, khoảng trống, thứ tự ưu tiên), vòng đời hoạt động, tình huống đặc biệt, quyết định QD-01..46, tiêu chí và ca kiểm thử |
 | `algo.dau-vao-goi-y-xep-lich.md` | Danh sách đầu vào (mã DV-), mặc định khi thiếu, câu hỏi mẫu, thứ tự hỏi, khối kiểm trước khi chạy |
 | `algo.tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
+| `algo.hop-dong-pal-thuat-toan.md` | Hợp đồng Pal → thuật toán theo 7 loại tư vấn: trường bắt buộc, tùy chọn, không nhận, đầu ra; trường định hướng DH-01..06 (QD-46) |
 | `algo.luong-va-uu-tien.md` | Luồng tư vấn và ưu tiên kỹ năng trong thuật toán: ai làm gì giữa Pal và thuật toán, quy tắc lập kế hoạch luồng 2 (L2-), luồng 3 nối sang lịch, quy tắc ưu tiên (LT-12, UT-R) |
 | `pal/spec-luong-tu-van.md` | Pal trò chuyện theo 3 luồng: phân luồng, quy tắc chung LT-, hồ sơ định hướng và bảng mục tiêu luồng 3, chuyên đề |
 

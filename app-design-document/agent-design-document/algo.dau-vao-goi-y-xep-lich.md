@@ -31,7 +31,7 @@
 
 ## 2. Mức đủ theo tính năng
 
-Trước khi chạy, Pal xác định tính năng đang dùng và kiểm đúng các trường "bắt buộc" của tính năng đó.
+Trước khi chạy, Pal xác định tính năng đang dùng và kiểm đúng các trường "bắt buộc" của tính năng đó. Từ 16/12/2026 danh sách bắt buộc, tùy chọn và trường không nhận của từng loại tư vấn ở `algo.hop-dong-pal-thuat-toan.md` (QD-46) là nguồn chuẩn; bảng dưới là tóm tắt, hai file khác nhau thì theo hợp đồng.
 
 | Tính năng | Bắt buộc (không có thì hỏi trước khi chạy) | Dùng mặc định được (ghi giả định) |
 |---|---|---|
