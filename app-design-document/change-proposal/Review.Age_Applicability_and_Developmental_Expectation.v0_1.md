@@ -2,7 +2,7 @@
 
 **Review status:** `PENDING HUMAN REVIEW`  
 **Baseline:** `04_Master_Development_Target_Registry.v1_1.md` — 365 approved Development Targets  
-**Register:** `05_Age_Applicability_Register.v0_2.xlsx`  
+**Register:** `05_Age_Applicability_Register.v0_2.md`  
 **Status as of:** 2026-12-24
 
 ## 1. Purpose and scope
@@ -52,3 +52,5 @@ The review must not turn age bands into rigid milestones or imply that every chi
 ## 7. Current disposition
 
 `NOT_READY_FOR_AGE_BASED_ACTIVITY_SELECTION` — the register is structurally populated but has not undergone per-Target human/domain review. It must not yet be used as a definitive age filter for production scheduling.
+
+Product Owner decision 2026-12-24: this review does not block Activity ↔ Target mapping. Until it is complete, scheduling filters age by the Activity variant, not by Target.

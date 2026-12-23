@@ -1,6 +1,7 @@
-# ParentBestPal — Taxonomy Model & Data Contracts v1.0
+# ParentBestPal — Taxonomy Model & Data Contracts v1.1
 
-**Status:** Review baseline; architecture rules consolidated from approved decisions.
+**Status:** Review baseline; architecture rules consolidated from approved decisions.  
+**Updated:** 2026-12-24 — counts aligned with Master Development Target Registry v1.1 (365 Targets); Activity mapping roles added (section 3A).
 
 ## 1. Purpose
 
@@ -40,6 +41,20 @@ Taxonomy cung cấp cấu trúc chuẩn để hệ thống hiểu trẻ có th�
 
 Target Type không phải cách đo. Một Target có thể cần nhiều loại evidence khác nhau.
 
+## 3A. Activity ↔ Target mapping roles
+
+Quyết định của Product Owner, 24/12/2026. Mỗi liên kết Activity ↔ Target có đúng một vai trò:
+
+| Role | Tên hiển thị | Ý nghĩa | Dùng để |
+|---|---|---|---|
+| `Primary` | Mục tiêu chính | Hoạt động rèn trực tiếp Target này | Xác định mục tiêu chính, trụ cột, theo dõi "Mục tiêu phát triển" |
+| `Supporting` | Mục tiêu phụ | Có rèn, không phải trọng tâm | Mục tiêu phụ |
+| `Suggested` | Gợi ý bổ trợ | Hoạt động không rèn đủ Target này; nên có hoạt động khác đi kèm | Chỉ để gợi ý thêm |
+
+- `Suggested` không bắt buộc, không chặn hoạt động và không tính vào "Mục tiêu phát triển".
+- Component của một Activity được suy ra từ Target đã gắn; không gán Component riêng.
+- Mapping không phải chờ Age Applicability của từng Target. Khi xếp lịch, độ tuổi lọc theo biến thể của hoạt động.
+
 ## 4. Development Conditions — TAM-01
 
 TAM-01 `Sự gắn bó & An toàn tâm lý` tiếp tục được biểu diễn dưới dạng Development Conditions, không ép thành Development Targets. Các condition hiện có: Attachment Security; Psychological Safety; Supportive Caregiving; Relational Trust. Cần quản lý như điều kiện quan hệ/môi trường, không phải năng lực trẻ phải đạt.
@@ -49,13 +64,14 @@ TAM-01 `Sự gắn bó & An toàn tâm lý` tiếp tục được biểu diễn 
 - 7 Pillars.
 - 41 Factors.
 - 30 Active Components (CMP-0010 retired from Active Registry; legacy only).
-- 349 approved Development Targets (Batch 1–4).
-- 130 Target-to-Component assignments; 219 direct Factor-to-Target assignments.
-- 35 Factors currently have one or more Target records; 5 Factors have a Target decomposition gap; TAM-01 is represented as Development Conditions.
+- 365 approved Development Targets (349 Batch 1–4 + 16 Batch 5).
+- 130 Target-to-Component assignments; 235 direct Factor-to-Target assignments.
+- 40 Factors have one or more Target records; no Factor has a Target decomposition gap; TAM-01 is represented as Development Conditions.
+- 8 arts/nature `CP-*` candidates remain outside the approved set and have no `DT-` ID.
 
 ## 6. Not in scope for this package
 
-- Activity Registry changes or Activity ↔ Target mapping (Step 5 remains deferred).
+- The Activity ↔ Target mapping records themselves. They live in the Activity knowledge base (`Database-design-document`), not in this package; only the mapping roles are defined here (section 3A).
 - Age-specific developmental expectations for every Target.
 - Observable indicators, evidence collection, progress scoring or assessment rubrics for every Target. These are future operationalization work; do not block taxonomy-level packaging.
 - New Factor creation. Research gaps remain separate until reviewed and approved.

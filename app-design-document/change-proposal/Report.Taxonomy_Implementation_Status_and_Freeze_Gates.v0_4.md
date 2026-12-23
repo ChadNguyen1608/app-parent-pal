@@ -1,4 +1,4 @@
-# ParentBestPal — Taxonomy Implementation Status & Freeze Gate v0.1
+# ParentBestPal — Taxonomy Implementation Status & Freeze Gate v0.4
 
 **Ngày:** 22-12-2026  
 **Trạng thái tổng:** `NOT READY TO FREEZE`  
