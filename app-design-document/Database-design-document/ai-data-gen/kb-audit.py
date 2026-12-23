@@ -3,7 +3,9 @@
 
 Lỗi (thoát mã 1):
   - mã tham chiếu không tồn tại: hoạt động HD, phương pháp MH, dụng cụ CC, bài luyện BL, chủ đề CD, yếu tố Bảng 1,
-    CLB, UT/UTN, biến thể, giai đoạn;
+    CLB, UT/UTN, biến thể, giai đoạn, Target DT, Component CMP;
+  - danh mục Target, Component khác Registry taxonomy (gọi taxonomy-to-json.py ở chế độ kiểm);
+  - mapping hoạt động – Target: trùng cặp, vai trò lạ, hoặc hoạt động có mapping mà không đủ 1–3 Primary, 0–6 Supporting, 0–3 Suggested;
   - mã nguồn NG- dùng trong .md/.json của Database-design-document mà không có trong knowledge/ref-kho-nguon.md;
   - mã trùng trong một bảng.
 Cảnh báo: mã SIT- chưa có trong knowledge.tinh_huong_tam.v5.json (bảng tình huống làm ở phần 2).
@@ -11,7 +13,7 @@ Báo cáo độ phủ: in ra mỗi lần chạy, không làm CI đỏ.
 
 Cách chạy: python3 ai-data-gen/kb-audit.py
 """
-import glob, json, os, re, sys
+import glob, json, os, re, subprocess, sys
 from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +33,12 @@ UT = load('knowledge.uu_tien_ky_nang.v1.json')
 BT = load('knowledge.bien_the_hoat_dong.v1.json') or []
 GD = load('knowledge.giai_doan_bien_the.v1.json') or []
 TG = load('knowledge.muc_tieu_luong_3.v3.json')
+DT = {t['ma']: t for t in load('knowledge.target.v1.json')}
+CMP = {c['ma']: c for c in load('knowledge.component.v1.json')}
+MP = load('knowledge.hoat_dong_target.v1.json')
+HC = load('knowledge.hoat_dong_component.v1.json')
+# Hoạt động chưa làm mapping: chờ quyết định về 8 Target nghệ thuật, thiên nhiên đang là ứng viên CP- (D-97)
+CHO_MAPPING = {f'HD03-{i:02d}' for i in range(1, 11)} | {'HD06-01', 'HD06-05', 'HD06-06', 'HD06-08'}
 
 REG = {
     'HD': {a['code'] for a in A},
@@ -41,6 +49,7 @@ REG = {
     'YT': {e['code'] for e in E},
     'CLB': {c['code'] for c in load('knowledge.clb.v1.json')},
     'UT': {u['ma_UT'] for u in UT['ut']} | {u.get('ma_UTN') or u.get('ma') for u in UT['utn']},
+    'DT': set(DT), 'CMP': set(CMP),
 }
 # Mã hoạt động đề xuất trong chuyên đề (đã giữ chỗ, chưa vào Bảng 3): hợp lệ, nhưng không được trùng hoạt động đang có.
 DE_XUAT = {}
@@ -54,6 +63,7 @@ REG['HD'] |= set(DE_XUAT)
 PAT = {
     'HD': r'\bHD\d\d-\d\d\b', 'MH': r'\bMH-\d\d\b', 'CC': r'\bCC-\d\d\b', 'BL': r'\bBL-\d{4}\b', 'CD': r'\bCD-[A-Z]+\b',
     'YT': r'\b(?:THAN|TAM|TQ|TD|GT|DS|DUC)-\d\d\b', 'CLB': r'\bCLB-\d\d\b', 'UT': r'\bUTN?-[A-D]?\d{2,3}\b',
+    'DT': r'\bDT-\d+-\d+\b', 'CMP': r'\bCMP-\d+\b',
 }
 # Mã trùng trong từng bảng
 for name, key in [('knowledge.hoat_dong.v5.json', 'code'), ('knowledge.phuong_phap.v5.json', 'code'), ('knowledge.dung_cu_ky_thuat.v5.json', 'code'), ('knowledge.bai_luyen.v5.json', 'bl'),
@@ -111,6 +121,40 @@ for a in LIVE:
     if BT and len(md) != 1:
         ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: cần đúng 1 biến thể mặc định, đang có {len(md)}')
 
+# Danh mục Target, Component phải khớp Registry
+p = subprocess.run([sys.executable, os.path.join(HERE, 'taxonomy-to-json.py')], capture_output=True, text=True, encoding='utf-8')
+if p.returncode:
+    ERR.append('taxonomy-to-json.py: ' + ((p.stdout + p.stderr).strip().replace('\n', '\n      ') or f'thoát mã {p.returncode}'))
+
+# Mapping hoạt động – Target (D-97)
+GIOI_HAN = {'primary': (1, 3), 'supporting': (0, 6), 'suggested': (0, 3)}
+dup = [k for k, n in Counter((x['ma_hd'], x['ma_target']) for x in MP).items() if n > 1]
+if dup:
+    ERR.append(f'knowledge.hoat_dong_target.v1.json: trùng cặp {dup}')
+vt = defaultdict(lambda: defaultdict(list))
+for x in MP:
+    if x['ma_hd'] not in {a['code'] for a in LIVE}:
+        ERR.append(f'knowledge.hoat_dong_target.v1.json: {x["ma_hd"]} không phải hoạt động đang dùng')
+    if x['ma_target'] not in DT:
+        ERR.append(f'knowledge.hoat_dong_target.v1.json {x["ma_hd"]}: Target {x["ma_target"]} không có trong danh mục')
+    if x['vai_tro'] not in GIOI_HAN:
+        ERR.append(f'knowledge.hoat_dong_target.v1.json {x["ma_hd"]} – {x["ma_target"]}: vai trò lạ "{x["vai_tro"]}"')
+    vt[x['ma_hd']][x['vai_tro']].append(x['ma_target'])
+for hd in sorted(vt):
+    for r, (lo, hi) in GIOI_HAN.items():
+        if not lo <= len(vt[hd][r]) <= hi:
+            ERR.append(f'knowledge.hoat_dong_target.v1.json {hd}: có {len(vt[hd][r])} {r}, phải từ {lo} đến {hi}')
+    if hd in CHO_MAPPING:
+        WARN.append(f'{hd} đã có mapping nhưng còn trong danh sách chờ (CHO_MAPPING ở kb-audit.py)')
+# Component của hoạt động phải đúng bằng phần suy từ mapping
+suy = {}
+for x in MP:
+    c = (DT.get(x['ma_target']) or {}).get('component')
+    if c and x['vai_tro'] in ('primary', 'supporting') and suy.get((x['ma_hd'], c)) != 'primary':
+        suy[x['ma_hd'], c] = x['vai_tro']
+if sorted((x['ma_hd'], x['component'], x['vai_tro']) for x in HC) != sorted((h, c, r) for (h, c), r in suy.items()):
+    ERR.append('knowledge.hoat_dong_component.v1.json khác phần suy từ mapping (bản sinh, không sửa tay): chạy excel-to-json.py --write')
+
 # Mã nguồn NG-
 src = open(os.path.join(ROOT, 'knowledge', 'ref-kho-nguon.md'), encoding='utf-8').read()
 NG = set(re.findall(r'^\| (NG-\d{3}) ', src, re.M))
@@ -166,6 +210,23 @@ for tuoi in (6, 10):
                   and (a.get('age_min') or 0) <= tuoi <= (a.get('age_max') or 99)) for n in NHOM_TN6}
     print(f'  Nhóm trải nghiệm, {tuoi} tuổi: ' + ', '.join(f'{n} {c}' for n, c in dem.items()))
 print(f'  Hoạt động không thuộc nhóm trải nghiệm nào: {sum(1 for a in LIVE if not a.get("nhom_trai_nghiem"))}')
+
+# Mapping hoạt động – Target
+thieu = [a['code'] for a in LIVE if a['code'] not in vt]
+dem = Counter(x['vai_tro'] for x in MP)
+print(f'  Mapping hoạt động – Target: {len(vt)}/{len(LIVE)} hoạt động, {len(MP)} liên kết (' + ', '.join(f'{r} {dem[r]}' for r in GIOI_HAN)
+      + f'), đã duyệt {sum(1 for x in MP if x["trang_thai"] == "da_duyet")}')
+print(f'  Chưa mapping, chờ quyết định Target nghệ thuật, thiên nhiên: {[h for h in thieu if h in CHO_MAPPING] or "không có"}')
+if [h for h in thieu if h not in CHO_MAPPING]:
+    WARN.append(f'hoạt động chưa có mapping Target (ngoài danh sách chờ): {[h for h in thieu if h not in CHO_MAPPING]}')
+co_p = {DT[x['ma_target']]['yeu_to'] for x in MP if x['vai_tro'] == 'primary' and x['ma_target'] in DT}
+print(f'  Yếu tố chưa có Target Primary nào: {[e["code"] for e in E if e["code"] not in co_p] or "không có"}')
+ren = defaultdict(set)
+for x in MP:
+    if x['vai_tro'] in ('primary', 'supporting'):
+        ren[x['ma_target']].add(x['ma_hd'])
+mo_coi = [f'{x["ma_hd"]} – {x["ma_target"]}' for x in MP if x['vai_tro'] == 'suggested' and not ren[x['ma_target']] - {x['ma_hd']}]
+print(f'  Suggested chưa có hoạt động khác rèn (Primary hoặc Supporting): {mo_coi or "không có"}')
 
 if WARN:
     print(f'== Cảnh báo: {len(WARN)}')
