@@ -33,12 +33,11 @@
   "group_name": "Vận động & Thể chất",
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -63,7 +62,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [
    "can_nang_cao"
@@ -139,13 +137,12 @@
   "output": null,
   "group_name": "Vận động & Thể chất",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Phụ)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -169,7 +166,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -242,13 +238,12 @@
   "group_name": "Vận động & Thể chất",
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
    "DUC-04 Tôn trọng & Công bằng (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -274,9 +269,6 @@
   ],
   "bai_luyen": [
    "BL-0094"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -364,7 +356,6 @@
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -389,7 +380,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -476,7 +466,6 @@
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -502,7 +491,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -581,13 +569,12 @@
   "group_name": "Vận động & Thể chất",
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -612,7 +599,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -690,13 +676,12 @@
   "group_name": "Vận động & Thể chất",
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "DS-01 Ra quyết định (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -721,7 +706,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -806,7 +790,6 @@
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -830,7 +813,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Trẻ nhỏ luôn trong tầm với tay của người lớn biết bơi; phao không thay người trông; chỉ bơi nơi có cứu hộ, không bơi ao hồ, sông suối."
   ],
@@ -919,7 +901,6 @@
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -945,7 +926,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -1023,11 +1003,10 @@
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -1055,9 +1034,6 @@
   ],
   "bai_luyen": [
    "BL-0036"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TQ-04"
   ],
   "quy_tac_an_toan": [
    "Tránh nắng nóng giữa trưa, mang nước; tránh giờ không khí ô nhiễm nặng."
@@ -1136,11 +1112,10 @@
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -1164,7 +1139,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Luôn đội mũ bảo hiểm; trẻ dưới 12 tuổi chỉ đạp ở khu an toàn (công viên, đường nội bộ) hoặc có người lớn đi cùng (G2)."
   ],
@@ -1241,14 +1215,13 @@
   "output": null,
   "group_name": "Vận động & Thể chất",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": true,
@@ -1267,7 +1240,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -1346,7 +1318,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -1376,14 +1347,6 @@
    "BL-0130",
    "BL-0138",
    "BL-0155"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-01",
-   "DUC-04",
-   "GT-02",
-   "TD-03",
-   "TD-06",
-   "TD-07"
   ],
   "ten_cu": "Đọc sách tương tác & thảo luận sâu",
   "dung_man_hinh": "khong",
@@ -1461,7 +1424,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -1499,19 +1461,6 @@
    "BL-0135",
    "BL-0158",
    "BL-0168"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-01",
-   "DS-03",
-   "DUC-03",
-   "GT-01",
-   "GT-02",
-   "GT-05",
-   "TAM-02",
-   "TAM-03",
-   "TD-06",
-   "TQ-03",
-   "TQ-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -1589,7 +1538,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -1610,9 +1558,6 @@
   "bai_luyen": [
    "BL-0027",
    "BL-0030"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TQ-01"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -1699,7 +1644,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -1720,10 +1664,6 @@
   "bai_luyen": [
    "BL-0032",
    "BL-0062"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-03",
-   "TQ-01"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -1807,7 +1747,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -1826,7 +1765,6 @@
    "CD-TOAN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -1906,7 +1844,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -1930,11 +1867,6 @@
    "BL-0052",
    "BL-0134",
    "BL-0137"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TD-03",
-   "TD-06",
-   "TD-07"
   ],
   "quy_tac_an_toan": [
    "Không dùng hóa chất tẩy rửa, lửa, điện lưới; người lớn chuẩn bị và trông khi làm thí nghiệm."
@@ -2021,7 +1953,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2052,11 +1983,6 @@
    "BL-0142",
    "BL-0143",
    "BL-0144"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-03",
-   "DUC-04",
-   "TD-03"
   ],
   "dung_man_hinh": "mot_phan",
   "dieu_kien_tranh": [],
@@ -2138,7 +2064,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2159,9 +2084,6 @@
   ],
   "bai_luyen": [
    "BL-0085"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -2246,7 +2168,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2263,7 +2184,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -2346,7 +2266,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2366,9 +2285,6 @@
   "chu_de": [],
   "bai_luyen": [
    "BL-0046"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TQ-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -2447,12 +2363,11 @@
    "TAM-03 Điều tiết & Quản lý cảm xúc (Gốc)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)"
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Nhánh)"
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "cao",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2471,7 +2386,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -2544,14 +2458,13 @@
   "output": "Hòa nhịp ăn ý với nhóm, bớt bồn chồn.",
   "group_name": "Nghệ thuật & Sáng tạo",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)"
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -2576,7 +2489,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -2657,12 +2569,11 @@
    "TD-04 Tư duy sáng tạo (Gốc)",
    "TAM-02 Tự nhận thức nội tâm (Nhánh)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Phụ)"
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Phụ)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2683,10 +2594,6 @@
   "bai_luyen": [
    "BL-0124",
    "BL-0146"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-04",
-   "TD-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -2761,7 +2668,7 @@
   "output": "Bộ ảnh hoặc ấn phẩm truyền tải được một thông điệp rõ ràng.",
   "group_name": "Nghệ thuật & Sáng tạo",
   "targets": [
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Gốc)",
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Gốc)",
    "TD-04 Tư duy sáng tạo (Nhánh)",
    "DS-06 Sử dụng công nghệ & AI (Nhánh)",
    "TD-01 Tò mò (Nhánh)",
@@ -2769,7 +2676,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2788,7 +2694,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Xin phép trước khi chụp người khác; không đăng ảnh người lạ, trẻ em khác."
   ],
@@ -2866,14 +2771,13 @@
   "output": "Sản phẩm 3D tự làm và giữ được sự tập trung.",
   "group_name": "Nghệ thuật & Sáng tạo",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
    "TD-04 Tư duy sáng tạo (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2892,7 +2796,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -2965,14 +2868,13 @@
   "output": "Sản phẩm gọn gàng, đúng trình tự.",
   "group_name": "Nghệ thuật & Sáng tạo",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "TD-05 Tư duy hệ thống & Logic (Nhánh)",
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -2991,7 +2893,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -3073,7 +2974,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -3094,9 +2994,6 @@
   ],
   "bai_luyen": [
    "BL-0147"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TD-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -3178,7 +3075,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -3209,13 +3105,6 @@
    "BL-0082",
    "BL-0132",
    "BL-0159"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-01",
-   "DS-03",
-   "DUC-03",
-   "TAM-04",
-   "TD-06"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -3292,15 +3181,14 @@
   "output": "Cơ thể linh hoạt, bớt gượng gạo, tinh thần phấn chấn.",
   "group_name": "Nghệ thuật & Sáng tạo",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)",
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)",
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Nhánh)",
    "TAM-02 Tự nhận thức nội tâm (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -3325,7 +3213,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -3404,11 +3291,10 @@
    "TD-06 Phân tích & Giải quyết vấn đề (Gốc)",
    "TD-05 Tư duy hệ thống & Logic (Nhánh)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -3429,10 +3315,6 @@
   "bai_luyen": [
    "BL-0129",
    "BL-0148"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TD-04",
-   "TD-06"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -3513,7 +3395,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -3533,7 +3414,6 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Chỉ dùng pin nhỏ và bộ mạch học tập; không nối vào điện lưới; giữ pin cúc áo, nam châm nhỏ xa trẻ dưới 3 tuổi."
   ],
@@ -3613,13 +3493,12 @@
   "group_name": "Công nghệ & Chế tạo",
   "targets": [
    "DS-04 Tự lập sinh hoạt (Gốc)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
    "TQ-04 Kiên trì & Hoàn tất mục tiêu (Nhánh)",
    "TD-04 Tư duy sáng tạo (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -3638,7 +3517,6 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -3718,7 +3596,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -3741,9 +3618,6 @@
   ],
   "bai_luyen": [
    "BL-0136"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TD-06"
   ],
   "quy_tac_an_toan": [
    "Rút điện trước khi chạm vào đồ gia dụng; trẻ không tự mở thiết bị cắm điện 220V hay có pin lithium.",
@@ -3831,7 +3705,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "hoạt động trí tuệ",
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -3850,7 +3723,6 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -3934,7 +3806,6 @@
   ],
   "khoi_lich": "man_hinh_co_muc_dich",
   "khoi_lich_ghi_chu": null,
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -3953,7 +3824,6 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "chinh",
   "ai_suy_ra": [
    "cam_xuc",
@@ -4031,13 +3901,12 @@
   "targets": [
    "DS-06 Sử dụng công nghệ & AI (Gốc)",
    "TD-04 Tư duy sáng tạo (Nhánh)",
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)",
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Nhánh)",
    "GT-02 Giao tiếp & Diễn đạt (Nhánh)",
    "DS-02 Quản lý dự án & Nguồn lực (Nhánh)"
   ],
   "khoi_lich": "man_hinh_co_muc_dich",
   "khoi_lich_ghi_chu": null,
-  "tai": "vừa",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4060,10 +3929,6 @@
    "BL-0095",
    "BL-0149",
    "BL-0152"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-03",
-   "TD-04"
   ],
   "quy_tac_an_toan": [
    "Không đăng ảnh, video có thể nhận ra con hoặc người khác khi chưa xin phép; tính vào quỹ màn hình."
@@ -4150,7 +4015,6 @@
   ],
   "khoi_lich": "man_hinh_co_muc_dich",
   "khoi_lich_ghi_chu": null,
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4171,7 +4035,6 @@
    "CD-TIN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Kiểm tra tuổi tối thiểu của từng công cụ AI; trẻ nhỏ dùng khi có người lớn ngồi cùng; không nhập tên, địa chỉ, ảnh, trường học."
   ],
@@ -4247,13 +4110,12 @@
   "group_name": "Công nghệ & Chế tạo",
   "targets": [
    "DS-07 An toàn thông tin & Văn hóa số (Gốc)",
-   "DS-08 Cân bằng số (Digital Wellbeing) (Nhánh)",
+   "DS-08 Cân bằng số (Nhánh)",
    "TD-03 Tư duy phản biện (Nhánh)",
    "TAM-01 Sự gắn bó & An toàn tâm lý (Nhánh)"
   ],
   "khoi_lich": "man_hinh_co_muc_dich",
   "khoi_lich_ghi_chu": null,
-  "tai": "vừa",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4276,9 +4138,6 @@
   ],
   "bai_luyen": [
    "BL-0119"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-07"
   ],
   "dung_man_hinh": "chinh",
   "ai_suy_ra": [
@@ -4360,7 +4219,6 @@
   ],
   "khoi_lich": "viec_nha",
   "khoi_lich_ghi_chu": "chỉ khi bố mẹ yêu cầu (G10)",
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4381,11 +4239,6 @@
    "BL-0090",
    "BL-0092",
    "BL-0161"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-03",
-   "GT-05",
-   "TQ-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -4466,7 +4319,6 @@
   ],
   "khoi_lich": "viec_nha",
   "khoi_lich_ghi_chu": "chỉ khi bố mẹ yêu cầu (G10)",
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4486,11 +4338,6 @@
    "BL-0091",
    "BL-0125",
    "BL-0169"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-04",
-   "GT-03",
-   "GT-05"
   ],
   "quy_tac_an_toan": [
    "Theo tuổi: mầm non rửa rau, trộn, nhặt; tiểu học dùng dao an toàn khi có người lớn bên cạnh; thiếu niên dùng bếp khi người lớn ở nhà.",
@@ -4577,7 +4424,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4602,9 +4448,6 @@
   "bai_luyen": [
    "BL-0156",
    "BL-0171"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-05"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -4686,7 +4529,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4708,7 +4550,6 @@
    "CD-TOAN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "ten_cu": "Đi siêu thị theo ngân sách & đọc nhãn thực phẩm",
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -4793,7 +4634,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4813,7 +4653,6 @@
    "CD-TOAN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -4896,7 +4735,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -4913,7 +4751,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Chỉ quãng ngắn, quen thuộc; con có số điện thoại bố mẹ và điểm hẹn; biết làm gì khi lạc.",
    "Tập đi cùng nhiều lần trước khi để con đi một mình; quy tắc qua đường nơi nhiều xe máy."
@@ -4990,13 +4827,12 @@
   "output": null,
   "group_name": "Đời sống & Tài chính",
   "targets": [
-   "DS-08 Cân bằng số (Digital Wellbeing) (Gốc)",
+   "DS-08 Cân bằng số (Gốc)",
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5017,9 +4853,6 @@
   "chu_de": [],
   "bai_luyen": [
    "BL-0078"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-01"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -5099,7 +4932,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5133,11 +4965,6 @@
    "BL-0044",
    "BL-0047",
    "BL-0160"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TAM-04",
-   "TQ-02",
-   "TQ-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -5211,14 +5038,13 @@
   "output": null,
   "group_name": "Cộng đồng & Thiên nhiên",
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
-   "DS-08 Cân bằng số (Digital Wellbeing) (Nhánh)",
+   "DS-08 Cân bằng số (Nhánh)",
    "THAN-02 Giấc ngủ & Nhịp sinh học (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "ngoài trời",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -5241,7 +5067,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Chỉ đi ở công viên, vườn, khu rừng có quản lý; chống muỗi, mang nước, báo người nhà; không đi rừng không có người dẫn."
   ],
@@ -5329,7 +5154,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5348,7 +5172,6 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -5429,7 +5252,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "ngoài trời",
-  "tai": "phục hồi",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -5455,7 +5277,6 @@
    "CD-HDTN"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Người lớn có kinh nghiệm đi cùng; xem dự báo thời tiết; không lội suối khi mưa; lửa do người lớn nhóm và trông."
   ],
@@ -5543,7 +5364,6 @@
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "cao",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5562,7 +5382,6 @@
   ],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -5646,7 +5465,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5666,7 +5484,6 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -5748,7 +5565,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5765,7 +5581,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Trẻ nhỏ chỉ tiếp xúc khi có người lớn bên cạnh; không trêu thú đang ăn, không chạm thú lạ; rửa tay sau khi chơi.",
    "Thú nuôi cần tiêm phòng; bị cắn hoặc cào thì rửa sạch vết thương và đưa con đi khám ngay (cần nguồn chính thức về phòng dại, CK)."
@@ -5855,7 +5670,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5880,10 +5694,6 @@
    "BL-0176",
    "BL-0177",
    "BL-0179"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-03",
-   "DUC-05"
   ],
   "quy_tac_an_toan": [
    "Tham gia qua tổ chức hoặc nhà trường có kiểm chứng; không chụp, đăng ảnh người được giúp; không tự quyên tiền qua mạng; người lớn đi cùng."
@@ -5972,7 +5782,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -5992,7 +5801,6 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -6076,7 +5884,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -6098,9 +5905,6 @@
   ],
   "bai_luyen": [
    "BL-0007"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TAM-02"
   ],
   "quy_tac_an_toan": [
    "Người thân biết và đồng ý; nơi tiếp nhận đáng tin; lần đầu có người lớn đi cùng; tránh môi trường nguy hiểm (công trường, xưởng máy)."
@@ -6179,13 +5983,12 @@
   "adult": "Tập ở sân phẳng, vắng xe; buổi đầu nắm tay con, dạy cách ngã an toàn.",
   "output": null,
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -6211,7 +6014,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Mũ bảo hiểm và bảo hộ cổ tay, gối, khuỷu là bắt buộc; không trượt ở đường có xe."
   ],
@@ -6291,7 +6093,6 @@
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -6317,7 +6118,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Bắt đầu với trọng lượng cơ thể và dụng cụ nhẹ; có huấn luyện viên hoặc người lớn biết tập; ưu tiên kỹ thuật hơn mức tạ; không dùng thực phẩm chức năng."
   ],
@@ -6397,7 +6197,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": true,
@@ -6417,9 +6216,6 @@
   "chu_de": [],
   "bai_luyen": [
    "BL-0076"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-01"
   ],
   "quy_tac_an_toan": [
    "Chọn đường có vỉa hè, đủ sáng; tránh giờ không khí ô nhiễm nặng."
@@ -6494,12 +6290,11 @@
   "output": null,
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "vận động vui (F6)",
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -6524,7 +6319,6 @@
   ],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -6604,7 +6398,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": true,
@@ -6630,9 +6423,6 @@
    "BL-0017",
    "BL-0020",
    "BL-0024"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TAM-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -6710,7 +6500,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -6737,12 +6526,6 @@
    "BL-0074",
    "BL-0083",
    "BL-0122"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-03",
-   "DUC-04",
-   "GT-01",
-   "TAM-02"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -6820,7 +6603,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -6838,9 +6620,6 @@
   "chu_de": [],
   "bai_luyen": [
    "BL-0089"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -6922,7 +6701,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -6939,7 +6717,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -7013,7 +6790,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7023,7 +6799,6 @@
   "vung_chiu_tai": [],
   "chuyen_sang": "CC-07",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": []
@@ -7067,7 +6842,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": "trước giờ ngủ, tải thấp",
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7093,11 +6867,6 @@
    "BL-0073",
    "BL-0075",
    "BL-0079"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-01",
-   "GT-02",
-   "TAM-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -7175,7 +6944,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7195,9 +6963,6 @@
   "chu_de": [],
   "bai_luyen": [
    "BL-0033"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TQ-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -7273,7 +7038,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7309,14 +7073,6 @@
    "BL-0111",
    "BL-0131",
    "BL-0157"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-01",
-   "GT-02",
-   "GT-03",
-   "GT-04",
-   "TAM-03",
-   "TD-06"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -7396,7 +7152,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7418,7 +7173,6 @@
    "CD-GDCD"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -7495,7 +7249,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7514,7 +7267,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Mục tiêu là nề nếp và tự phục vụ; không dạy chữ, dạy số trước chương trình lớp 1 (NG-238)."
   ],
@@ -7595,7 +7347,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7619,9 +7370,6 @@
   "chu_de": [],
   "bai_luyen": [
    "BL-0042"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TQ-03"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -7699,7 +7447,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7719,7 +7466,6 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Chỉ thực phẩm không cần nấu và dụng cụ không sắc; việc cần bếp, lò vi sóng chuyển sang HD05-02."
   ],
@@ -7799,7 +7545,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7812,7 +7557,6 @@
   "vung_chiu_tai": [],
   "chuyen_sang": "CC-39",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": []
@@ -7856,7 +7600,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7878,7 +7621,6 @@
   ],
   "chu_de": [],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Không ép ăn, không dùng đồ ăn làm phần thưởng hay hình phạt (C7)."
   ],
@@ -7959,7 +7701,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -7984,7 +7725,6 @@
    "CD-KH"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -8061,7 +7801,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -8086,10 +7825,6 @@
    "BL-0084",
    "BL-0173",
    "BL-0174"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-03",
-   "DUC-05"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -8170,7 +7905,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -8196,7 +7930,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Khởi động kỹ; kiểm tra xà và mặt đất; không tập động tác ở độ cao khi không có người ở bên."
   ],
@@ -8270,13 +8003,12 @@
   "adult": "Chơi cùng con vài lần đầu, dạy đá bằng má trong bàn chân; sau đó con chơi với bạn trong xóm.",
   "output": null,
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -8301,7 +8033,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -8377,13 +8108,12 @@
   "adult": "Chọn lớp có huấn luyện viên, sàn đệm; nói rõ với con không tự tập ở mái nhà, lan can, nơi cao.",
   "output": null,
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "THAN-03 Vận động & Năng lực thể chất (Nhánh)",
    "TAM-04 Khả năng phục hồi tâm lý (Nhánh)"
   ],
   "khoi_lich": "hoc_them",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": {
    "muc": "cao",
@@ -8409,7 +8139,6 @@
    "CD-GDTC"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "quy_tac_an_toan": [
    "Huấn luyện viên làm mẫu và đỡ; chỉ tập trên sàn đệm ở lớp."
   ],
@@ -8484,13 +8213,12 @@
   "output": null,
   "targets": [
    "THAN-03 Vận động & Năng lực thể chất (Gốc)",
-   "TD-08 Cảm thụ thẩm mỹ & nghệ thuật (Nhánh)",
+   "TD-08 Cảm thụ thẩm mỹ & Nghệ thuật (Nhánh)",
    "GT-03 Hợp tác & Làm việc nhóm (Nhánh)",
    "TAM-03 Điều tiết & Quản lý cảm xúc (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -8518,7 +8246,6 @@
    "CD-NT"
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -8600,7 +8327,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -8644,14 +8370,6 @@
    "BL-0055",
    "BL-0056",
    "BL-0064"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-03",
-   "TAM-02",
-   "TAM-04",
-   "TD-07",
-   "TQ-01",
-   "TQ-03"
   ],
   "quy_tac_an_toan": [
    "Không dạy vượt tuổi; trẻ mầm non không học bài theo kiểu ôn thi; tính vào quỹ học ở nhà (D5), chia phiên (F4)."
@@ -8729,11 +8447,10 @@
   "targets": [
    "TQ-01 Kỷ luật bản thân (Gốc)",
    "DS-03 Thích nghi & Linh hoạt (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": {
    "muc": "vua",
@@ -8764,11 +8481,6 @@
    "BL-0026",
    "BL-0028",
    "BL-0059"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-03",
-   "TAM-03",
-   "TQ-01"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -8850,7 +8562,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -8872,9 +8583,6 @@
   "bai_luyen": [
    "BL-0067",
    "BL-0070"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-02"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -8953,7 +8661,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -8974,9 +8681,6 @@
   "tu_bai_luyen": "BL-0068",
   "bai_luyen": [
    "BL-0068"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-02"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -9054,7 +8758,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9078,9 +8781,6 @@
   "bai_luyen": [
    "BL-0145",
    "BL-0150"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "TD-04"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -9159,7 +8859,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9182,7 +8881,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "ten_cu": "Toán trong đời sống: đếm, đo, tính tiền, nấu theo công thức",
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -9263,7 +8961,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9283,7 +8980,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
   "ai_suy_ra": [
@@ -9362,7 +9058,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9382,7 +9077,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -9463,7 +9157,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9485,7 +9178,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -9555,13 +9247,12 @@
   "adult": "Phiên ngắn 10 phút, ngồi đúng tư thế, cầm bút đúng; viết điều con thích (thiệp, danh sách đi chợ) thay vì chép phạt.",
   "output": null,
   "targets": [
-   "THAN-04 Hệ thần kinh & Giác quan (Gốc)",
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Gốc)",
    "TQ-01 Kỷ luật bản thân (Nhánh)",
    "TD-02 Ngôn ngữ & Đọc hiểu (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9581,7 +9272,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -9659,7 +9349,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9689,9 +9378,6 @@
    "BL-0116",
    "BL-0118",
    "BL-0120"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "THAN-05"
   ],
   "quy_tac_an_toan": [
    "Không ai đóng vai kẻ xâm hại, không đụng chạm thật khi tập; không dọa, không \"thử\" con bằng người lạ giả.",
@@ -9774,7 +9460,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9798,9 +9483,6 @@
   "bai_luyen": [
    "BL-0097",
    "BL-0100"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-04"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -9880,7 +9562,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -9903,10 +9584,6 @@
    "BL-0151",
    "BL-0170",
    "BL-0172"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-05",
-   "TD-04"
   ],
   "ten_cu": "Con làm chủ một việc của gia đình (bữa tối, bảng nhắc việc, dự án nhỏ)",
   "dung_man_hinh": "khong",
@@ -9987,7 +9664,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10012,11 +9688,6 @@
    "BL-0060",
    "BL-0093",
    "BL-0133"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DS-03",
-   "DS-05",
-   "GT-03"
   ],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
@@ -10091,11 +9762,10 @@
   "targets": [
    "THAN-02 Giấc ngủ & Nhịp sinh học (Gốc)",
    "TAM-05 Sự bình an, Lòng biết ơn & Niềm vui sống (Nhánh)",
-   "DS-08 Cân bằng số (Digital Wellbeing) (Nhánh)"
+   "DS-08 Cân bằng số (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10120,7 +9790,6 @@
   "chu_de": [],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -10198,7 +9867,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10218,9 +9886,6 @@
   "bai_luyen": [
    "BL-0163",
    "BL-0166"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "GT-05"
   ],
   "dung_man_hinh": "khong",
   "dieu_kien_tranh": [],
@@ -10301,7 +9966,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10329,10 +9993,6 @@
    "BL-0167",
    "BL-0178",
    "BL-0180"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-05",
-   "GT-05"
   ],
   "quy_tac_an_toan": [
    "Đi theo nhóm có người lớn; xin phép tổ dân phố, ban quản lý trước; trẻ không tự gõ cửa nhà người lạ; kiến nghị gửi qua kênh chính thức."
@@ -10416,7 +10076,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10437,9 +10096,6 @@
   "tu_bai_luyen": "BL-0127",
   "bai_luyen": [
    "BL-0127"
-  ],
-  "yeu_to_qua_bai_luyen": [
-   "DUC-04"
   ],
   "quy_tac_an_toan": [
    "Người lớn sắp xếp cuộc phỏng vấn và ngồi cùng; hỏi với sự tôn trọng, không chụp ảnh khi chưa được phép."
@@ -10521,7 +10177,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10548,7 +10203,6 @@
    "Chỉ dùng cho học sinh lớp 1 trở lên theo nhịp ở trường; không dạy trước chương trình cho trẻ mầm non (NG-238)."
   ],
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -10622,11 +10276,10 @@
   "targets": [
    "TD-05 Tư duy hệ thống & Logic (Gốc)",
    "TQ-01 Kỷ luật bản thân (Nhánh)",
-   "THAN-04 Hệ thần kinh & Giác quan (Nhánh)"
+   "THAN-04 Xử lý cảm giác & Điều phối cảm giác – vận động (Nhánh)"
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "khong",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10651,7 +10304,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -10729,7 +10381,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "nguoi_lon",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10751,7 +10402,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -10829,7 +10479,6 @@
   ],
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "can_nguoi_choi_cung": "ai_cung_duoc",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
@@ -10849,7 +10498,6 @@
   ],
   "tu_bai_luyen": "",
   "bai_luyen": [],
-  "yeu_to_qua_bai_luyen": [],
   "dung_man_hinh": "khong",
   "ai_suy_ra": [
    "cam_xuc",
@@ -10922,7 +10570,6 @@
   "coach": false,
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
   "bien_the_ngan": null,
@@ -10930,7 +10577,6 @@
   "vung_chiu_tai": [],
   "dieu_kien_tranh": [],
   "quy_tac_an_toan": [],
-  "yeu_to_qua_bai_luyen": [],
   "ten_cu": null,
   "chuyen_sang": null,
   "dung_man_hinh": "khong",
@@ -11062,7 +10708,6 @@
   "coach": false,
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
   "bien_the_ngan": null,
@@ -11070,7 +10715,6 @@
   "vung_chiu_tai": [],
   "dieu_kien_tranh": [],
   "quy_tac_an_toan": [],
-  "yeu_to_qua_bai_luyen": [],
   "ten_cu": null,
   "chuyen_sang": null,
   "dung_man_hinh": "khong",
@@ -11202,7 +10846,6 @@
   "coach": false,
   "khoi_lich": "choi_va_nghi",
   "khoi_lich_ghi_chu": null,
-  "tai": "thấp",
   "canh_bao_chan_thuong": null,
   "it_va_dap": false,
   "bien_the_ngan": null,
@@ -11210,7 +10853,6 @@
   "vung_chiu_tai": [],
   "dieu_kien_tranh": [],
   "quy_tac_an_toan": [],
-  "yeu_to_qua_bai_luyen": [],
   "ten_cu": null,
   "chuyen_sang": null,
   "dung_man_hinh": "khong",
