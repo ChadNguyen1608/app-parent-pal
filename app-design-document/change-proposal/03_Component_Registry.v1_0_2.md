@@ -1,12 +1,16 @@
-# ParentBestPal — Component Registry v1.0 (Current Review Baseline)
+> **Version alignment note (2026-12-24):** Reconciled against Master Development Target Registry v1.1 (365 approved Targets). Batch 5 adds 16 Targets directly under Factors without Components; therefore the 30 Component-to-Target allocations remain unchanged at 130. The direct Factor-to-Target allocation increases from 219 to 235. Per-Component counts below are current for Registry v1.1.
 
-**Ngày:** 22-12-2026  
-**Trạng thái:** `CURRENT REVIEW BASELINE` — Active inventory 30 Component được giữ theo quyết định đã xác nhận và đối chiếu với Master Development Target Registry v1.0; definition/scope vẫn cần Product Owner review trước Freeze; chưa ghi vào database/repository.  
-**Baseline:** 30 Active Components, độc lập với Factor; 6 Primary Factor mappings.
+# ParentBestPal — Component Registry v1.0.2 (Consolidation Review)
 
-## 1. Nguồn chuẩn và danh sách active được dùng trong bản này
+**Document version:** 1.0.1  
+**Baseline date:** 22-12-2026  
+**Package update:** 24-12-2026  
+**Trạng thái:** `CONSOLIDATED REVIEW DRAFT` — danh sách active phản ánh các quyết định mới nhất đã xác nhận; chưa Freeze/ghi vào database.  
+**Baseline:** 30 Active Components, độc lập với Factor; 6 Primary Factor mappings; 365 approved Targets in Master Registry v1.1.
 
-Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Factor ownership và Component-to-Target allocation. Active inventory gồm CMP-0001…CMP-0009 và CMP-0011…CMP-0031 (30 IDs). CMP-0010 không active; chỉ giữ legacy/change-log record. Tài liệu Component Review v0.1 và Component Taxonomy Decision cũ là historical/working drafts, không có quyền ghi đè Registry này.
+## 1. Danh sách active được dùng trong bản này
+
+Đây là danh sách active đã được chốt trong quá trình review gần nhất: CMP-0001…CMP-0009, CMP-0011…CMP-0031. CMP-0010 không active; chỉ giữ legacy/change-log record. Đây là danh sách mà báo cáo audit trước gọi là “danh sách mới”.
 
 ## 2. Registry — 30 Active Components
 
@@ -14,7 +18,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-03
 - **Definition:** Khả năng duy trì hoạt động thể chất trong một khoảng thời gian phù hợp với nhiệm vụ và mức phát triển; không đồng nhất với việc hoàn thành một buổi tập.
-- **Development Target count in Master Registry v1.0:** 3
+- **Development Target count (current baseline v1.1):** 3
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -22,7 +26,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-03
 - **Definition:** Khả năng tạo, duy trì và kiểm soát lực cơ để thực hiện nhiệm vụ vận động phù hợp; không mặc định là nâng tải nặng.
-- **Development Target count in Master Registry v1.0:** 3
+- **Development Target count (current baseline v1.1):** 3
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -30,7 +34,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-03
 - **Definition:** Khả năng phối hợp các phần cơ thể và thực hiện mẫu vận động có mục tiêu, gồm vận động thô và kỹ thuật chuyên biệt; không thay thế vận động tinh.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -38,7 +42,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-03
 - **Definition:** Khả năng thay đổi hướng/tốc độ và phản ứng vận động phù hợp với tín hiệu hoặc tình huống; phản xạ vận động không đồng nghĩa điều hòa chú ý nhận thức.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -46,7 +50,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-03
 - **Definition:** Khả năng duy trì hoặc đạt biên độ vận động linh hoạt phù hợp; không đồng nhất với sức bền thể lực.
-- **Development Target count in Master Registry v1.0:** 3
+- **Development Target count (current baseline v1.1):** 3
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -54,7 +58,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-04
 - **Definition:** Khả năng điều khiển chính xác bàn tay/ngón tay và thao tác với vật dụng nhỏ; phân biệt với năng lực viết/ngôn ngữ ở cấp TD-02.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -62,7 +66,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-04
 - **Definition:** Khả năng cảm nhận vị trí, chuyển động cơ thể và điều chỉnh tư thế/thăng bằng trong trạng thái tĩnh hoặc động.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -70,7 +74,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-04
 - **Definition:** Khả năng nhận biết/phân biệt đặc điểm âm thanh, cảm nhận nhịp và đồng bộ vận động với nhịp; không đại diện toàn bộ năng lực thính giác.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -78,7 +82,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-04
 - **Definition:** Khả năng chủ động khám phá, nhận biết và phân biệt thông tin từ các giác quan; hoạt động trải nghiệm không phải trị liệu cảm giác.
-- **Development Target count in Master Registry v1.0:** 6
+- **Development Target count (current baseline v1.1):** 6
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -86,7 +90,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-05
 - **Definition:** Kiến thức và kỹ năng nhận diện nguy cơ, tuân thủ quy tắc, thực hiện hành vi an toàn dưới nước; không thay thế giám sát người lớn hoặc chứng nhận cứu hộ.
-- **Development Target count in Master Registry v1.0:** 3
+- **Development Target count (current baseline v1.1):** 3
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -94,7 +98,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-05
 - **Definition:** Khả năng nhận biết tình huống không an toàn, nhận biết ranh giới cơ thể, giao tiếp từ chối/rời đi và tìm người trợ giúp đáng tin cậy.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -102,7 +106,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-05
 - **Definition:** Khả năng nhận biết tình huống khẩn cấp, gọi trợ giúp và thực hiện sơ cứu cơ bản trong giới hạn được đào tạo và độ tuổi.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -110,7 +114,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-05
 - **Definition:** Khả năng nhận biết nguy cơ môi trường ngoài trời, chuẩn bị phù hợp, định hướng và ứng phó khi lạc hoặc gặp nguy hiểm.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -118,7 +122,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-05
 - **Definition:** Khả năng nhận biết nguy cơ từ dụng cụ, thiết bị và khu vực sinh hoạt; sử dụng an toàn trong phạm vi được hướng dẫn.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -126,7 +130,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** THAN-05
 - **Definition:** Khả năng nhận biết quy tắc và nguy cơ giao thông/nơi công cộng, di chuyển an toàn và tìm trợ giúp khi cần.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -134,7 +138,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** DS-04
 - **Definition:** Khả năng tự thực hiện các hoạt động chăm sóc cá nhân, vệ sinh, mặc/cởi đồ, sử dụng nhà vệ sinh và quản lý vật dụng cá nhân phù hợp tuổi.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -142,7 +146,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** DS-04
 - **Definition:** Khả năng thực hiện nhiệm vụ gia đình, giữ gìn và sắp xếp không gian sinh hoạt/chia sẻ; không bao gồm quản lý dự án quy mô lớn.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -150,7 +154,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** DS-04
 - **Definition:** Khả năng tự ăn, chuẩn bị bữa ăn/bữa phụ đơn giản và thực hành vệ sinh/an toàn thực phẩm phù hợp tuổi; không phải kiến thức dinh dưỡng chuyên sâu.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -158,7 +162,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** DS-04
 - **Definition:** Khả năng tự tổ chức routine hằng ngày, chuẩn bị nhiệm vụ và chuyển tiếp giữa các hoạt động sinh hoạt; không còn mang nghĩa tự xoay xở/giao dịch trong cộng đồng.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -166,7 +170,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** DS-04
 - **Definition:** Khả năng thực hiện các giao dịch đơn giản phù hợp tuổi như mua hàng, giao tiếp giao dịch, xử lý tiền và tương tác dịch vụ; không bao gồm quản lý tài chính cá nhân đầy đủ của DS-05.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -174,7 +178,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-02
 - **Definition:** Khả năng giải mã, hiểu, trích xuất, diễn giải và tổng hợp ý nghĩa từ văn bản phù hợp độ tuổi.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -182,7 +186,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-02
 - **Definition:** Khả năng tạo văn bản có cấu trúc và mục đích; tách biệt chất lượng ngôn ngữ/diễn đạt với vận động tinh của chữ viết tay.
-- **Development Target count in Master Registry v1.0:** 5
+- **Development Target count (current baseline v1.1):** 5
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -190,7 +194,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-02
 - **Definition:** Khả năng tổ chức ý và diễn đạt bằng ngôn ngữ nói; tương tác theo người nghe/bối cảnh có thể liên quan GT-02 nhưng không đồng nhất.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** GT-02 (Related; language expression vs interpersonal communication)
 - **Status:** Active (consolidation review)
 
@@ -198,7 +202,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-02
 - **Definition:** Khả năng tiếp nhận và sử dụng ngôn ngữ khác qua nghe, nói, đọc, viết theo trình độ và mục đích.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** GT-02 (Related; foreign-language communication context)
 - **Status:** Active (consolidation review)
 
@@ -206,7 +210,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-05
 - **Definition:** Khả năng dự đoán các bước/nước đi và mô hình hóa kịch bản trong hệ thống có luật, phản hồi hoặc đối thủ; liên quan DS-01 khi có quyết định thực tế.
-- **Development Target count in Master Registry v1.0:** 3
+- **Development Target count (current baseline v1.1):** 3
 - **Related Factor mapping:** DS-01 (Related; scenario anticipation vs decision selection)
 - **Status:** Active (consolidation review)
 
@@ -214,7 +218,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-05
 - **Definition:** Kiến thức và năng lực sử dụng số, phép tính, đo lường và ước lượng trong các tình huống phù hợp.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -222,7 +226,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-05
 - **Definition:** Khả năng suy luận từ dữ kiện/quy tắc, nhận diện mẫu và rút kết luận; không bao trùm toàn bộ tư duy phản biện hoặc giải quyết vấn đề.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** TD-03 / TD-06 (Related; logical inference vs critical evaluation/problem solving)
 - **Status:** Active (consolidation review)
 
@@ -230,7 +234,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-05
 - **Definition:** Khả năng biểu diễn quy trình thành các bước, điều kiện, lặp và quy tắc có thể thực thi; liên quan DS-06 khi triển khai bằng công nghệ.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** DS-06 (Related; algorithmic reasoning vs technology implementation)
 - **Status:** Active (consolidation review)
 
@@ -238,7 +242,7 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-05
 - **Definition:** Khả năng hình dung vị trí, hình dạng, biến đổi, quan hệ không gian và cơ học; không đồng nhất với sắp xếp không gian sống DS-04.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** None asserted in this registry version.
 - **Status:** Active (consolidation review)
 
@@ -246,9 +250,19 @@ Master Development Target Registry v1.0 là căn cứ đối chiếu tên, Facto
 
 - **Primary Factor mapping:** TD-05
 - **Definition:** Khả năng nhận diện thành phần, quan hệ, nguyên nhân–kết quả, vòng phản hồi và quy luật trong hệ thống/tự nhiên.
-- **Development Target count in Master Registry v1.0:** 4
+- **Development Target count (current baseline v1.1):** 4
 - **Related Factor mapping:** TD-03 / TD-06 (Related; systems evidence and problem analysis)
 - **Status:** Active (consolidation review)
+
+## 2A. Target allocation reconciliation — Master Registry v1.1
+
+| Allocation | Target count | Interpretation |
+|---|---:|---|
+| Component-mapped Targets | 130 | Allocated across 30 active Components; unchanged after Batch 5. |
+| Direct Factor-mapped Targets | 235 | Includes 219 from Batches 1–4 plus 16 Batch 5 Targets under THAN-01, THAN-02, TD-01, TD-04 and TD-08. |
+| **Total approved Targets** | **365** | 130 + 235; reconciles to Master Registry v1.1. |
+
+Batch 5 does not add or reassign any Target to an existing Component. Accordingly, the per-Component counts in this Registry remain current; only the direct Factor-mapped total changes.
 
 ## 3. Legacy / retired from active inventory
 
@@ -298,11 +312,38 @@ Vì vậy, Component Review v0.1 và Component Taxonomy Decision ngày 19-12-202
 Cần Product Owner duyệt lại bản hợp nhất này, đặc biệt định nghĩa/scope CMP-0017…CMP-0021. Sau khi duyệt, phát hành một Component Registry canonical duy nhất và đánh dấu rõ các bản cũ là superseded. Không tự động xóa file lịch sử.
 
 
-## 8. Reconciliation với Master Development Target Registry v1.0
+## 8. Step 2 review completion record — 2026-12-23
 
-- 30/30 Component IDs active đều xuất hiện trong Component Registry hiện hành.
-- Tổng `Development Target count in Master Registry v1.0` trên 30 Component = **130**.
-- 130 Target thuộc các Factor có Component; 219 Target còn lại map trực tiếp tới Primary Factor (không cần Component).
-- CMP-0010 không có trong Active Registry; legacy `THAN-04.5 — Kiểm soát chú ý và dừng phản xạ` chỉ được lưu trong Change Log. Attention Regulation thuộc TD-09; Response Inhibition vẫn là Research Gap.
-- CMP-0020 và CMP-0021 dùng đúng nghĩa trong Master Registry: `Tự quản lý sinh hoạt` và `Giao dịch đời sống cơ bản`. Không dùng định nghĩa cũ `Tự xoay xở trong cộng đồng` hoặc `Bảo quản và sửa chữa đồ dùng cơ bản`.
-- Component không phải tầng con bắt buộc của Factor; mapping là quan hệ taxonomy độc lập. Bản hiện tại ghi một Primary Factor mapping cho mỗi Component; Related Factor mapping chỉ bổ sung khi có rationale rõ.
+**Workstream status:** `ACTIVE_INVENTORY_RECONCILED / DEFINITION_REVIEW_COMPLETE / FREEZE_PENDING`
+
+### 8.1 Structural verification
+
+- Active inventory: 30 Components: `CMP-0001..CMP-0009` and `CMP-0011..CMP-0031`.
+- `CMP-0010` remains inactive/legacy; ID is not recycled.
+- 30 Components map to six Primary Factors: THAN-03 (5), THAN-04 (4), THAN-05 (6), DS-04 (5), TD-02 (4), TD-05 (6).
+- No new Component is required for THAN-01, THAN-02, TD-01, TD-04 or TD-08; direct Factor ↔ Target relationship remains valid.
+
+### 8.2 Boundary review disposition
+
+| Boundary | Rule retained for registry governance |
+|---|---|
+| CMP-0003 / CMP-0006 | Gross-body motor coordination vs fine-motor hand/finger control; hand-eye integration needs outcome-specific primary ownership. |
+| CMP-0001 / CMP-0005 | Endurance vs flexibility/mobility; do not use “dẻo dai” as a synonym for stamina. |
+| CMP-0007 / CMP-0009 | Proprioceptive/body-position and balance vs sensory exploration/discrimination. |
+| CMP-0008 | Rhythm and selected auditory discrimination; not a complete hearing taxonomy. |
+| CMP-0012 / CMP-0013 / CMP-0016 | Personal protection/help-seeking vs emergency response vs public/traffic safety context. |
+| CMP-0022 / CMP-0024 | Reading comprehension vs expressive production; verbal expression does not automatically equal two-way communication. |
+| CMP-0026 / CMP-0028 / CMP-0031 | Strategy, formal logic and natural/systemic patterns need distinct task outcomes. |
+| CMP-0017..0021 | Use current active names/scopes in this Registry; historical review labels are aliases only, not alternative active definitions. |
+
+### 8.3 Source-of-truth correction
+
+`ParentBestPal_Component_Skill_Taxonomy_Review_v0.1.md` and older Component decision notes are historical/working artifacts where they conflict with this active inventory. In particular, old descriptions of CMP-0020 and CMP-0021 must not override current meanings: `Tự quản lý sinh hoạt` and `Giao dịch đời sống cơ bản`.
+
+### 8.4 Step 2 exit
+
+- ID integrity: PASS.
+- Active count and ownership structure: PASS.
+- Orphan active Components: none found in the 365 Target Registry v1.1.
+- Definition boundary quality: PARTIAL; seven boundary groups above remain controlled notes for operational examples and mapping QA.
+- Freeze: NOT GRANTED; this is a consolidated review copy, not a new PO-approved canonical replacement.

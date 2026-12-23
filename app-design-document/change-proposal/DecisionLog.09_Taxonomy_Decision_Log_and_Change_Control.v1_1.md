@@ -1,0 +1,61 @@
+# ParentBestPal — Taxonomy Decision Log & Change Control v1.1
+
+**Document version:** 1.1  
+**Updated:** 2026-12-24  
+**Baseline:** Master Development Target Registry v1.1 (365 approved Targets)
+
+## Confirmed / preserved
+
+1. 7 Pillars / 41 Factors remain the baseline; no Pillar/Factor is added, removed or renumbered.
+2. 30 active Components: CMP-0001…CMP-0009 and CMP-0011…CMP-0031. CMP-0010 is inactive; legacy record only.
+3. Component is an independent taxonomy; it is not a mandatory child level of Factor.
+4. Master Development Target Registry v1.1 is approved with 365 Targets (349 Batch 1–4 + 16 Batch 5). Existing 349 records retain their IDs and ownership; Batch 5 IDs `DT-05-001..016` are merged.
+5. Six Target Types: Skill, Knowledge, Awareness, Capacity, Value / Disposition, Habit / Behavior.
+6. Each Target has one Primary Factor; Component is optional; Related Factors require rationale.
+7. TAM-01 remains Development Conditions (Attachment Security, Psychological Safety, Supportive Caregiving, Relational Trust), not a Target list.
+8. Activity Mapping (Step 5) remains deferred.
+9. Observable Indicators/Evidence/Assessment are later-stage follow-up, not the core goal of this taxonomy package.
+
+## Batch 5 — approved and merged (2026-12-23)
+
+| Change | Targets | Disposition |
+|---|---|---|
+| TAX-CP-01 | `DT-05-001..003` under THAN-01 | Approved / merged into Registry v1.1 |
+| TAX-CP-02 | `DT-05-004..007` under THAN-02 | Approved / merged into Registry v1.1 |
+| TAX-CP-03 | `DT-05-008..010` under TD-01 | Approved / merged into Registry v1.1 |
+| TAX-CP-04 | `DT-05-011..013` under TD-04 | Approved / merged into Registry v1.1 |
+| TAX-CP-05 | `DT-05-014..016` under TD-08 | Approved / merged into Registry v1.1 |
+
+The 8 arts/nature `CP-*` candidates remain outside the 365 approved Targets and do not receive official `DT-` IDs at this stage.
+
+## Current proposed changes — not yet approved
+
+| Proposal | Object | Proposed change | Status |
+|---|---|---|---|
+| GATE-C-ART-NAT | TD-08 / environment | Resolve the 8 remaining arts/nature `CP-*` candidates and their Factor ownership / overlap boundaries | Pending review |
+
+## Superseded / historical sources
+
+- `ParentBestPal_Component_Skill_Taxonomy_Review_v0.1.md`: historical working draft. It contains 31 pre-final Component definitions including CMP-0010, older CMP-0020/CMP-0021 meanings, and a Component–Skill mapping with 12 dangling SKL references. Do not use as current source-of-truth.
+- `ParentBestPal_Component_Taxonomy_Decision.md`: historical decision draft; not an override of the current Master Development Target Registry.
+- `Đề xuất chia Component cho yếu tố rộng.md`: original proposal; retain as provenance only.
+- `ParentBestPal_Master_Development_Target_Registry_v1.0_Review.md`: superseded filename/status; its contents are represented in `04_Master_Development_Target_Registry_v1.0_Approved.md` with the 349 Target records preserved.
+
+## Version rules
+
+- Batch 5 IDs `DT-05-001…DT-05-016` are approved and active in Master Registry v1.1.
+- Master Registry v1.1 contains 365 Targets; do not renumber or rewrite the existing 349 records.
+- Any future Target removal/merge/split/rename requires a Change Proposal, impact analysis, alias/deprecation policy and Change Log.
+- No repository/database/Supabase update is implied by this document package.
+
+
+## Governance classification
+
+This file is the controlled decision/change authority and historical record of approved Product Owner decisions. It is not a pending-review document: unresolved questions are listed with their status and are routed to the relevant `Review.*` or `PendingReview.*` artifact. Changes to this log are made only when a decision is confirmed or its status changes.
+
+## Current package status (2026-12-24)
+
+- Batch 5 merge is complete at document level; Master Registry v1.1 is the sole canonical Target list.
+- The separate Batch 5 proposal is retained only in `Archive/` as provenance, not as a parallel canonical source.
+- Cross-taxonomy audit remains pending human review; Taxonomy is not globally frozen.
+- No Git, repository, database or Supabase mutation is included in this package.

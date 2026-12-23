@@ -13,6 +13,16 @@
 
 ## 2. Registry — 41 Factors
 
+### Definition governance (applies to all 41 Factors)
+
+Every Factor definition must carry one controlled review status:
+
+- `Draft`: wording exists but has not entered formal review.
+- `In Review`: submitted for Product Owner / domain review; changes may be requested.
+- `Approved`: explicitly accepted by the Product Owner and eligible to be treated as the canonical definition.
+
+The existing per-Factor `Review status` field records the current disposition. `Baseline retained — consolidated review pending` is not equivalent to `Approved`; it means the Factor remains in the retained baseline while its definition awaits explicit review. `Accepted — Boundary Review ...` records acceptance of the stated boundary decision, not automatic approval of unrelated wording elsewhere in the Factor entry. No Factor is promoted to `Approved` merely by this document update.
+
 ### THAN-01 — Dinh dưỡng & Chuyển hóa
 
 - **Pillar:** NM-01 — Thể chất & Sinh học (Thân)
@@ -188,7 +198,7 @@
 
 - **Pillar:** TT-02 — Tư duy & Học tập (Trí)
 - **English label:** Curiosity
-- **Definition:** Nhiên liệu khởi động của toàn bộ quá trình học tập, chiếc chìa khóa đề nổ máy. Không có sự tò mò tự nhiên, mọi phương pháp hay kỹ thuật học tập ở Tầng Thực thi đều trở thành nhồi nhét gượng ép.
+- **Definition:** Khuynh hướng chủ động quan tâm, đặt câu hỏi và tìm hiểu những điều chưa biết nhằm mở rộng hiểu biết về bản thân, người khác và thế giới xung quanh. Tò mò thể hiện qua việc chú ý đến điều mới lạ, nêu câu hỏi, khám phá và tiếp tục tìm kiếm lời giải; không đồng nhất với năng lực tư duy phản biện, sáng tạo hay kỹ năng tự học.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
 - **Review status:** Baseline retained — consolidated review pending
 - **Source status:** Historical Factor source row; wording normalized.
@@ -251,7 +261,7 @@
 
 - **Pillar:** TT-02 — Tư duy & Học tập (Trí)
 - **English label:** Aesthetic & Artistic Appreciation
-- **Definition:** Năng lực nhận diện cái đẹp, sự hài hòa và tinh tế trong nghệ thuật lẫn đời sống.
+- **Definition (Gate A scope accepted 2026-12-23):** Năng lực nhận diện, diễn giải và thưởng thức các giá trị thẩm mỹ/nghệ thuật; đồng thời phát triển kỹ thuật thực hành, sáng tạo, chỉnh sửa và trình diễn/giới thiệu sản phẩm nghệ thuật phù hợp độ tuổi. Bao gồm cả tiếp nhận và tạo tác nghệ thuật; không áp đặt một chuẩn thẩm mỹ duy nhất.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
 - **Review status:** Baseline retained — consolidated review pending
 - **Source status:** Historical Factor source row; wording normalized.
@@ -269,7 +279,7 @@
 
 - **Pillar:** TT-03 — Tương tác & Dẫn dắt (Xã hội)
 - **English label:** Empathic Listening
-- **Definition:** Khả năng tập trung trọn vẹn vào người nói, tạm gác định kiến cá nhân để hiểu chính xác thông điệp và cảm xúc ẩn sau lời nói.
+- **Definition:** Khả năng chủ động chú ý và lắng nghe người khác để hiểu chính xác nội dung, ý định, cảm xúc và góc nhìn được truyền đạt; biết kiểm tra mức độ hiểu bằng câu hỏi làm rõ và phản hồi phù hợp. Bao gồm kỹ thuật lắng nghe chủ động và sự thấu cảm trong quá trình tiếp nhận, nhưng không đồng nhất với việc diễn đạt suy nghĩ của bản thân (GT-02) hay đánh giá lập luận của người khác (TD-03).
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
 - **Review status:** Baseline retained — consolidated review pending
 - **Source status:** Historical Factor source row; wording normalized.
@@ -278,7 +288,7 @@
 
 - **Pillar:** TT-03 — Tương tác & Dẫn dắt (Xã hội)
 - **English label:** Communication & Expression
-- **Definition:** Khả năng truyền đạt suy nghĩ, cảm xúc và quan điểm của bản thân một cách rõ ràng, mạch lạc, phù hợp với từng bối cảnh và người nghe.
+- **Definition:** Khả năng hình thành và biểu đạt suy nghĩ, cảm xúc, nhu cầu, ý tưởng hoặc thông tin của bản thân bằng lời nói, văn bản, ngôn ngữ cơ thể hay phương thức phù hợp khác; đồng thời điều chỉnh cách biểu đạt để thông điệp dễ hiểu trong bối cảnh giao tiếp. Trọng tâm của Factor là năng lực biểu đạt từ phía người truyền đạt; việc trao đổi hai chiều, tiếp nhận và phản hồi thông tin là bối cảnh sử dụng, không làm mất đi ranh giới giữa Expression và Empathic Listening (GT-01).
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
 - **Review status:** Baseline retained — consolidated review pending
 - **Source status:** Historical Factor source row; wording normalized.
@@ -415,3 +425,77 @@
 ## 5. Trạng thái
 
 Đây là bản hợp nhất review, không phải tuyên bố 41 Factor đã được người dùng duyệt lại từng định nghĩa. Các quyết định Accepted/Locked được giữ nguyên; các definition mới hoặc chuẩn hóa được đánh dấu để review. Không sửa baseline gốc.
+
+
+## Feedback disposition — 2026-12-23
+
+- **TD-01 Curiosity:** replaced metaphorical wording with an operational developmental definition; Factor ID and name retained. Status remains pending Product Owner approval.
+- **GT-01 Empathic Listening:** clarified that the Factor includes active listening techniques and empathic understanding (content, emotion, intent and perspective), while remaining distinct from self-expression and critical evaluation.
+- **GT-02 Communication & Expression:** clarified expression as forming and conveying one's own thoughts, emotions, needs and ideas; two-way interaction is the context, not the defining boundary.
+- **Definition governance:** introduced Draft / In Review / Approved statuses and clarified that retained baseline or boundary acceptance does not silently approve all definitions.
+
+## 6. Governance and structural freeze — review proposal (2026-12-23)
+
+### 6.1 Separate status dimensions
+
+The Factor Registry must not overload the current `Review status` field to represent both definition approval and boundary decisions. Use two independent fields:
+
+- **Definition Status:** `Draft` / `In Review` / `Approved` / `Deprecated`.
+- **Boundary Status:** `Proposed` / `Accepted` / `Superseded`.
+
+`Accepted — Boundary Review ...` is a Boundary Status only. It does not automatically set Definition Status to `Approved`. A Factor definition is `Approved` only after explicit Product Owner acceptance of that definition text.
+
+### 6.2 Current disposition
+
+- 41 Factor IDs and their current names remain structurally retained.
+- No additional Factor definition is approved by the 2026-12-23 audit.
+- Existing accepted boundary decisions remain accepted within their stated scope.
+- All other definition wording remains pending explicit review; revised wording for TD-01, GT-01 and GT-02 is a proposal for review, not an approval.
+- Factor-level structural freeze is proposed for the 41 IDs. Definition wording remains changeable through controlled review.
+
+### 6.3 Freeze rule
+
+No Factor may be added, deleted, merged, split or renumbered without a Change Proposal documenting rationale, affected dependencies/mappings, overlap analysis and Product Owner decision. Deprecated IDs must remain in the historical Change Log and must not be recycled.
+
+**Status:** Governance proposal — pending Product Owner acceptance. This section does not itself freeze the production database or repository.
+
+## Product Owner decision record — Factor Definition Review (2026-12-23)
+
+The Product Owner confirmed approval of the Factor Definition Review workstream and its review outcome. This authorizes progression to the next workstream. It does **not** silently convert every retained baseline wording across all 41 Factors to `Definition Status = Approved`, nor does it approve unreviewed wording not explicitly presented in the review. The already accepted boundary decisions remain unchanged. The 41 Factor IDs and names remain structurally retained.
+
+
+## 7. Step 1 review completion record — 2026-12-23
+
+**Workstream status:** `REVIEW_COMPLETED / SOURCE_BASELINE_RETAINED / DEFINITION_APPROVAL_NOT_IMPLIED`
+
+- Đã rà soát cấu trúc 7 Pillars / 41 Factor IDs và đối chiếu với Master Target Registry, Component Registry, DCF v0.2, Boundary Review Cluster 1 và Cluster 2.
+- Giữ nguyên 41 Factor IDs, tên Factor hiện hành và Pillar ownership. Không thêm/xóa/đổi mã.
+- Đã tích hợp quy tắc Definition Status độc lập với Boundary Status: `Draft / In Review / Approved / Deprecated` và `Proposed / Accepted / Superseded`.
+- Các boundary đã Accepted được bảo toàn trong đúng phạm vi; acceptance của boundary không tự động phê duyệt toàn bộ câu chữ definition.
+- TD-01 đã có operational wording thay cho ẩn dụ, nhưng vẫn là nội dung review; GT-01 và GT-02 có boundary clarification; không tự động chuyển các definition này sang Approved.
+- Năm Factor chưa có Target trong baseline 349 được xử lý qua Step 3 / Batch 5; TAM-01 tiếp tục là Development Conditions, không phải Target gap.
+
+### Step 1 findings / residuals
+
+1. 41/41 Factor có ID, Pillar và tên canonical để tham chiếu.
+2. Definition governance đã rõ, nhưng chưa đủ cơ sở để tuyên bố cả 41 definitions đã được Product Owner phê duyệt từng câu chữ.
+3. TD-08 mở rộng phạm vi arts/performance theo quyết định Gate A; phần Factor definition tương ứng là Change Proposal, không ghi đè lịch sử baseline.
+4. TD-05 là Primary Factor đề xuất cho hiểu biết hệ sinh thái; cần giữ boundary với tư duy hệ thống tổng quát.
+
+**Step 1 exit:** PASS về cấu trúc và governance; PARTIAL về final approval của definition text.
+
+
+## Change Log — v1.0.4 (2026-12-23)
+
+- TD-08 scope expanded in accordance with the Product Owner-approved Gate A decision: appreciation/knowledge plus technique development, artistic creation/iterative revision, and performance/presentation.
+- Batch 5 Targets `DT-05-014..016` are merged in Master Registry v1.1. The separate technique/creation/performance candidates `CP-ART-04/05/06` remain candidates until Gate C.
+- No Factor IDs, names or Pillar ownership changed.
+
+
+---
+
+# Appendix — Factor Definition Review v0.1 (2026-12-23)
+
+A complete 41-Factor definition review has been performed. The findings, six proposed wording refinements, and PO approval checklist are recorded in `ParentBestPal_Factor_Definition_Review_v0.1.md`. This appendix does not promote any Factor definition to Approved and does not change the canonical wording in this Registry.
+
+**Current disposition:** 41/41 reviewed; 6 priority wording proposals; 11 additional guardrail refinements; all changes remain pending explicit Product Owner approval.

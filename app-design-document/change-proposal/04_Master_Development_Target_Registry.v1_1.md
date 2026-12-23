@@ -1,12 +1,12 @@
 # ParentBestPal -- Master Development Target Registry
 
-**Version:** 1.0 -- Approved Product Design Baseline\
-**Date:** 2026-12-21; approval confirmed 2026-12-22\
-**Status:** Batch 1--4 consolidated; 349 Development Targets approved as the current product-design baseline.
+**Version:** 1.1 -- Batch 5 merged (derived from approved v1.0 + approved Batch 5 Change Proposal)\
+**Baseline source:** v1.0 approved 2026-12-22\
+**Status:** 365 Approved Development Target records (349 Batch 1–4 + 16 Batch 5). Batch 5 merged by explicit Product Owner instruction on 2026-12-23. The 349 pre-existing records retain their IDs, names, Target Types and Primary Factor/Component ownership.
 
 ## Important status note
 
-Batch 1–4 are consolidated in this document. The Product Owner confirmed that this Master Registry has no outstanding issue and approved it as the current product-design baseline on 2026-12-22. The 349 Target records, IDs, Target Types and current Primary Factor/Component ownership are preserved exactly. No repository, database or Supabase records have been changed.
+Batch 1–5 are consolidated in this document. Batch 1–4 (349 records) remain unchanged. Batch 5 adds 16 records `DT-05-001..016` under THAN-01, THAN-02, TD-01, TD-04 and TD-08. The Batch 5 merge is a document-level Registry update; no repository, database or Supabase records have been changed.
 
 ## ID convention
 
@@ -81,12 +81,17 @@ unique and do not overlap.
   4                Execution & Life                    84 DT-04-001 --
                    Skills                                 DT-04-084
 
-  **Total**                                       **349** 
+  5                Nutrition, Sleep, Curiosity,       16 DT-05-001 --
+                   Creativity & Arts                       DT-05-016
+
+  **Total**                                       **365** 
   ------------------------------------------------------------------------
 
 ## Batch 1 -- Physical, Sensory, Safety & Daily Living
 
-### THAN-03 -- Thể chất & Sinh học: Vận động / thể lực
+### THAN-03 -- Vận động & Năng lực thể chất
+
+**English label:** Movement & Physical Capacity
 
 **CMP-0001 -- Sức bền** - DT-01-001 Aerobic Endurance --- Capacity -
 DT-01-002 Sustained Activity Capacity --- Capacity - DT-01-003 Recovery
@@ -319,7 +324,9 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 -   DT-03-022 Change Adaptation --- Skill
 -   DT-03-023 Learning from Setbacks --- Skill
 
-### TAM-05 -- Well-being & Positive Experience
+### TAM-05 -- Sự bình an, Lòng biết ơn & Niềm vui sống
+
+**English label:** Well-being, Gratitude & Positive Experience
 
 -   DT-03-024 Gratitude Recognition --- Awareness
 -   DT-03-025 Gratitude Expression --- Habit / Behavior
@@ -339,7 +346,9 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 -   DT-03-036 Behavior Adjustment --- Skill
 -   DT-03-037 Commitment Maintenance --- Habit / Behavior
 
-### GT-01 -- Active Listening & Understanding
+### GT-01 -- Lắng nghe thấu cảm
+
+**English label:** Empathic Listening
 
 -   DT-03-038 Active Listening --- Skill
 -   DT-03-039 Listening for Understanding --- Skill
@@ -409,7 +418,9 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 -   DT-03-085 Duty Communication --- Skill
 -   DT-03-086 Responsibility Repair --- Skill
 
-### DUC-03 -- Compassion & Empathy
+### DUC-03 -- Lòng trắc ẩn & Thấu cảm xã hội
+
+**English label:** Compassion & Social Empathy
 
 -   DT-03-087 Emotional Empathy --- Awareness
 -   DT-03-088 Cognitive Empathy --- Awareness
@@ -541,7 +552,9 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 -   DT-04-074 Responsible Digital Communication --- Habit / Behavior
 -   DT-04-075 Cyber Incident Response --- Skill
 
-### DS-08 -- Digital Balance
+### DS-08 -- Cân bằng số
+
+**English label:** Digital Well-being
 
 -   DT-04-076 Digital Usage Awareness --- Awareness
 -   DT-04-077 Digital Activity Prioritization --- Skill
@@ -552,6 +565,80 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 -   DT-04-082 Digital Rest Routine --- Habit / Behavior
 -   DT-04-083 Intentional Technology Use --- Value / Disposition
 -   DT-04-084 Digital Well-being Reflection --- Skill
+
+## Batch 5 -- Nutrition, Sleep, Curiosity, Creativity & Arts (approved 2026-12-23)
+
+**Approval / Change Log:** Batch 5 TAX-CP-01..05 approved for merge by Product Owner instruction on 2026-12-23. All 16 records below are `Approved`. IDs use the Batch 5 namespace and do not imply Factor ownership. No new Component is created; these five Factors map directly to Targets.
+
+### THAN-01 -- Dinh dưỡng & Chuyển hóa
+
+- `DT-05-001` Nutrition & Hydration Knowledge --- **Knowledge**. Hiểu biết phù hợp tuổi về nhóm thực phẩm, đa dạng thực phẩm, vai trò cơ bản của nước và nguyên tắc ăn uống cân bằng. Không yêu cầu tính calories/macros hoặc tự thiết kế chế độ ăn điều trị.
+- `DT-05-002` Food Choice & Meal Composition --- **Skill**. Lựa chọn/kết hợp thực phẩm đa dạng trong bối cảnh gia đình, văn hóa, khả năng tiếp cận và mức tự chủ theo tuổi. Không đánh giá trẻ dựa trên cân nặng, khẩu phần bắt buộc hay lựa chọn do người lớn quyết định.
+- `DT-05-003` Responsive Eating & Hydration Practice --- **Habit / Behavior**. Hình thành cách ăn/uống phù hợp nhu cầu trong bối cảnh an toàn; nhận biết và phản hồi nhu cầu ăn/uống, diễn đạt nhu cầu khi cần. Nhận diện tín hiệu nội thân tổng quát vẫn thuộc `DT-01-038`; không ép ăn hết hoặc tự suy luận rối loạn ăn uống.
+
+### THAN-02 -- Giấc ngủ & Nhịp sinh học
+
+- `DT-05-004` Sleep & Circadian Rhythm Knowledge --- **Knowledge**. Hiểu vai trò cơ bản của giấc ngủ, nhịp thức-ngủ và các yếu tố môi trường/thói quen ảnh hưởng đến nghỉ ngơi. Không chẩn đoán rối loạn ngủ hoặc áp một số giờ cứng cho mọi trẻ.
+- `DT-05-005` Rest-Need Recognition --- **Awareness**. Nhận biết dấu hiệu mệt mỏi và nhu cầu nghỉ ngơi trong bối cảnh; có thể diễn đạt hoặc báo hiệu nhu cầu phù hợp phương thức giao tiếp. Phân biệt với nhận biết tín hiệu cơ thể tổng quát trong `DT-01-038`.
+- `DT-05-006` Sleep Preparation & Wind-down --- **Skill**. Thực hiện/chọn các bước chuẩn bị trước giờ ngủ phù hợp tuổi (chuyển tiếp, vệ sinh, hoạt động thư giãn, chuẩn bị không gian) với mức hỗ trợ phù hợp. Không coi trẻ chịu trách nhiệm cho điều kiện môi trường ngoài quyền kiểm soát.
+- `DT-05-007` Sleep-Wake Routine Consistency --- **Habit / Behavior**. Tham gia và duy trì nhịp sinh hoạt/ngủ-thức tương đối ổn định trong điều kiện gia đình và phát triển phù hợp; có thể cần người chăm sóc thiết lập/hỗ trợ. Không đánh giá như lỗi cá nhân khi lịch học, sức khỏe hoặc môi trường không cho phép.
+
+### TD-01 -- Tò mò
+
+- `DT-05-008` Curiosity Orientation --- **Value / Disposition**. Khuynh hướng cởi mở, quan tâm và sẵn sàng tìm hiểu điều chưa biết. Không đo bằng số câu hỏi, mức độ hướng ngoại hoặc sự tuân thủ yêu cầu của người lớn.
+- `DT-05-009` Knowledge-Gap Recognition --- **Awareness**. Nhận ra điều mình chưa biết, điều bất thường hoặc câu hỏi còn bỏ ngỏ; không yêu cầu câu hỏi phải có cấu trúc lập luận tốt (thuộc TD-03).
+- `DT-05-010` Exploratory Inquiry --- **Skill**. Khám phá câu hỏi bằng quan sát, đặt câu hỏi thử nghiệm, thao tác/kiểm tra an toàn và xem xét kết quả. Không trùng với tìm/chọn nguồn học có hệ thống thuộc TD-07. Đây cũng là Target chung cho nature inquiry theo quyết định Gate A; không tạo Target riêng cho quan sát/điều tra thiên nhiên.
+
+### TD-04 -- Tư duy sáng tạo
+
+- `DT-05-011` Divergent Idea Generation --- **Capacity**. Khả năng tạo ra nhiều phương án/ý tưởng khác nhau cho một chủ đề hoặc tình huống mở. Không chấm điểm trẻ chỉ theo số lượng ý tưởng hoặc độ “lạ”.
+- `DT-05-012` Idea Association & Recombination --- **Skill**. Kết nối, kết hợp hoặc tái cấu trúc ý tưởng/kinh nghiệm từ các lĩnh vực để hình thành liên hệ mới. Không đồng nghĩa với suy luận tương tự đơn thuần trong TD-05.
+- `DT-05-013` Creative Experimentation & Iterative Refinement --- **Skill**. Thử nghiệm, nhận phản hồi và điều chỉnh ý tưởng để cải thiện tính phù hợp/giá trị. Khác TD-06 ở chỗ không nhất thiết bắt đầu từ một vấn đề xác định; không bao gồm riêng artistic appreciation/expression.
+
+### TD-08 -- Cảm thụ thẩm mỹ & Nghệ thuật
+
+- `DT-05-014` Aesthetic Feature Recognition --- **Awareness**. Nhận biết yếu tố như hình thức, màu sắc, nhịp điệu, tương phản, chất liệu, bố cục hoặc sự hài hòa trong tác phẩm và đời sống. Không coi đánh giá thẩm mỹ là đúng/sai tuyệt đối.
+- `DT-05-015` Artistic Interpretation & Appreciation --- **Skill**. Diễn giải và phản hồi về trải nghiệm/tác phẩm nghệ thuật bằng cảm nhận, quan sát và lý do phù hợp tuổi; chấp nhận nhiều cách diễn giải có căn cứ. Không đòi hỏi kiến thức chuyên gia.
+- `DT-05-016` Art Forms, Styles & Context Knowledge --- **Knowledge**. Nhận biết một số loại hình, chất liệu, phong cách và bối cảnh văn hóa/nghệ thuật phù hợp tuổi. Kiến thức này hỗ trợ cảm thụ, không thay thế trải nghiệm thưởng thức.
+
+**TD-08 scope clarification:** The accepted Gate A decision broadens TD-08 to include artistic technique development, artistic creation (including iterative revision), and artistic performance/presentation in addition to appreciation and knowledge. The three records above cover the Batch 5 appreciation/knowledge layer; the three separate `CP-ART-04/05/06` candidates operationalize technique, creation and performance and remain pending Gate C/official Target approval. They are not silently folded into `DT-05-014..016`.
+
+**Batch 5 boundary controls:** `DT-01-079` Food Hygiene and `DT-01-080` Kitchen Task Safety remain canonical and are not duplicated. `DT-01-038` remains general interoceptive awareness. `DT-05-010` is the shared inquiry Target for nature inquiry. Batch 5 records do not create or approve Activity mappings.
+
+## Target boundary definitions — controlled overlap review (no record changes)
+
+The following definitions clarify boundaries between existing Targets. They do not merge, delete, rename, renumber or change the Primary Factor / Component ownership of any Target. The 365-record inventory remains intact.
+
+### 1. Kitchen safety: hazard awareness vs safe task execution
+
+- **DT-01-059 — Kitchen Safety (THAN-05 / CMP-0015):** recognizes common kitchen hazards and understands when a situation, appliance, tool or substance may cause harm; identifies precautions and knows when to stop and seek adult help. The emphasis is hazard recognition and prevention, not independent performance of food preparation.
+- **DT-01-080 — Kitchen Task Safety (DS-04 / CMP-0019):** applies safe procedures while carrying out an age-appropriate food preparation or self-feeding task, such as following hygiene steps, handling permitted utensils safely and complying with adult-set limits. The emphasis is safe execution of a daily-living task, not general hazard knowledge.
+- **Boundary rule:** knowing/recognizing kitchen hazards maps to DT-01-059; safely performing a food-preparation task maps to DT-01-080. A single activity may support both only when it contains distinct learning evidence for both.
+
+### 2. Resource sharing: collaborative function vs fairness
+
+- **DT-03-056 — Resource Sharing (GT-03):** shares, lends, makes available or coordinates the use of resources so that a group can participate and complete a shared task. The primary criterion is enabling collaboration and task flow.
+- **DT-03-096 — Fair Resource Sharing (DUC-04):** considers needs, access, constraints and fair principles when distributing or allocating shared resources. The primary criterion is fairness and respect for others' rights, not merely making resources available.
+- **Boundary rule:** sharing to enable group work maps to DT-03-056; equitable distribution or allocation maps to DT-03-096. Map both only when both collaborative function and fairness are explicit learning outcomes.
+
+### 3. Commitment: self-regulation vs duty to others vs goal persistence
+
+- **DT-03-037 — Commitment Maintenance (TQ-01):** regulates one's own behavior to continue honoring a self-endorsed commitment despite boredom, distraction, temptation or short-term discomfort. The emphasis is self-discipline and maintenance of the commitment.
+- **DT-03-082 — Commitment Fulfillment (DUC-02):** fulfills a promise, assigned duty or obligation owed to another person or group, including communicating when fulfillment is at risk and taking responsibility for the impact. The emphasis is responsibility toward others.
+- **DT-04-018 — Follow-through (TQ-04):** repeatedly carries planned actions through to the intended endpoint of a goal or task, including closing remaining steps. The emphasis is execution continuity and completion, not the moral/social nature of a promise.
+- **Boundary rule:** maintaining one's own commitment despite temptation → DT-03-037; fulfilling an obligation/promise to others → DT-03-082; carrying actions through to goal/task completion → DT-04-018. One scenario may evidence more than one only where the distinct criteria are observable.
+
+### 4. Problem solution vs decision alternatives
+
+- **DT-02-053 — Solution Generation (TD-06):** develops one or more candidate ways to address a defined problem, based on its causes, constraints and desired outcome. The emphasis is generating workable solutions to a problem.
+- **DT-04-021 — Option Generation (DS-01):** identifies and lists alternatives available for a decision before selecting one, including alternatives that may not be framed as problem-solving solutions. The emphasis is broadening the choice set for a decision.
+- **Boundary rule:** generating ways to solve a problem → DT-02-053; identifying alternatives for a choice/decision → DT-04-021. Map both only when a task explicitly requires both problem-solving and decision-option generation.
+
+### 5. GT-02 Expression vs Communication — mapping guidance
+
+- **Expression:** forming and conveying one's own thought, feeling, need, idea or information through speech, writing, gesture, presentation or another expressive medium. Evidence can be one-way; an audience response is not required to demonstrate expression.
+- **Communication:** exchanging meaning between participants in a context, involving a sender, receiver, message, interpretation and feedback/adaptation. Communication may include expression, listening, clarification and response, but it is not reducible to expression alone.
+- **Mapping guidance:** map to GT-02 when the activity develops the child's ability to formulate or express their own message, or adapt that message for clarity/context. Do not map automatically merely because an activity involves volunteering, family meetings or group participation; map only when there is an explicit expression/communication learning outcome and observable evidence. Listening comprehension and perspective-taking primarily map to GT-01 where that is the intended outcome.
 
 ## Cross-Factor mapping -- key controlled relationships
 
@@ -679,6 +766,8 @@ These do not receive `DT-` IDs.
 
 ## Step 6 completion status
 
+**Current count after Batch 5 merge:** 365 Approved Targets across Batch 1–5. Any earlier references to 349 in historical review notes refer to the pre-merge Batch 1–4 snapshot.
+
   -----------------------------------------------------------------------
   Deliverable                         Status
   ----------------------------------- -----------------------------------
@@ -750,3 +839,115 @@ been updated.
 -   This document does not change database records or repository files.
 -   No Activity ↔ Target mapping has been performed.
 -   No scheduling or scoring logic has been changed.
+
+
+## Coverage review note — arts, performance, nature and environment (2026-12-23)
+
+The Product Owner feedback identified possible under-coverage in (a) arts and performance activities and (b) nature, animal care and environmental stewardship. The original audit examined the 349 Batch 1–4 Targets. Batch 5 has since been approved and merged, bringing the current Registry to 365. The separate 8 arts/nature candidates remain under coverage change control and require distinct-outcome, age-applicability, overlap and Factor-ownership review.
+
+## Feedback disposition — 2026-12-23
+
+- Aligned the five Factor display titles with the canonical Vietnamese and English labels in Factor Registry: THAN-03, TAM-05, GT-01, DUC-03 and DS-08. Target IDs, Target names, Target Types, Primary Factor assignments and Component assignments for the original 349 records are unchanged. This feedback note predates the Batch 5 merge; the current total is 365.
+- Added controlled boundary definitions for the four overlap groups and GT-02 Expression vs Communication. These are clarification notes, not changes to Target records.
+- Added arts/performance and nature/animal/environment stewardship to the coverage-audit backlog; Batch 5 adds 16 approved Targets; the separate 8 arts/nature candidates remain unmerged.
+
+## 8. Governance and structural freeze — review proposal (2026-12-23)
+
+### 8.1 Independent status dimensions
+
+Maintain separate controlled statuses rather than one overloaded `Status` field:
+
+- **Development Target Record Status:** `Proposed` / `Approved` / `Deprecated`.
+- **Mapping Status:** `Unreviewed` / `Proposed` / `Reviewed` / `Approved` / `Rejected`.
+- **Coverage Status:** `Covered` / `Partially Covered` / `Uncovered` / `Overlapping` / `Not Applicable`.
+- **Release / Freeze Status:** `Open` / `Frozen` / `Change-controlled`.
+
+A Target being `Approved` does not mean every Activity mapping to it is approved. A coverage audit result does not change the Target record status.
+
+### 8.2 Structural freeze proposal
+
+Retain all 365 approved Development Target records and all existing IDs as the structural baseline. No Target may be added, deleted, merged, split, renamed or re-parented without a Change Proposal and explicit Product Owner decision.
+
+The following remain outside the frozen approved Target set:
+- any future arts/performance Target proposal;
+- any future nature/animal/environment stewardship Target proposal.
+
+The existing 349 IDs must not be recycled if a record is later deprecated. Historical records and Change Log entries must remain traceable.
+
+### 8.3 What remains open
+
+- Target wording and boundary clarification proposals, including the TD-02 / GT-02 mapping boundary.
+- Coverage analysis for arts/performance and nature/animal/environment stewardship.
+- Activity ↔ Target mappings and Activity ↔ Component mappings, unless separately reviewed and approved.
+- Age-band applicability and evidence criteria for each mapping.
+
+### 8.4 Change Proposal minimum contents
+
+Any structural change must state: (1) identified gap and rationale; (2) affected IDs and dependencies; (3) overlap analysis against the existing 349; (4) age-band applicability and observable evidence; (5) approval decision and Change Log entry.
+
+**Status:** Governance proposal — pending Product Owner acceptance. This review copy does not modify the approved v1.0 baseline or production database.
+
+## 9. Target Coverage Change Proposal — arts, nature and environment (2026-12-23)
+
+**Status:** Proposed only; no canonical Target records or IDs created. See the standalone document `ParentBestPal_Target_Coverage_Change_Proposal_v0_1.md` for the full overlap audit and 14 candidate outcomes.
+
+- Historical baseline audit confirmed 349 unique IDs across Batch 1–4 (89 / 71 / 105 / 84); Batch 5 adds 16 approved IDs.
+- Arts/performance: no dedicated TD-08 Target currently exists. Existing creative writing, oral expression, presentation structuring, fine-motor and rhythm/sensory targets are related or foundational, not full coverage. Seven `CP-ART-*` candidate outcomes are proposed.
+- Nature/animal/environment: current coverage is partial through environmental hazard recognition, waste management, prosocial helping, contribution awareness and value-aligned action. Seven `CP-NAT-*` candidate outcomes are proposed.
+- Candidate references `CP-...` are not `DT-` IDs. The approved count is now 365 after the Batch 5 merge.
+- Batch 5 `DT-05-001..016` is included in this v1.1 Registry; the separate 8 `CP-*` arts/nature candidates remain outside the approved set.
+
+## 10. TD-02 / GT-02 boundary decision — review proposal (2026-12-23)
+
+**Status:** Proposed; no Target ID, Target Type or Primary Factor changed. See `ParentBestPal_TD02_GT02_Boundary_Decision_v0_1.md`.
+
+- TD-02 is prioritized when the outcome is language processing, comprehension, linguistic structure or language production.
+- GT-02 is prioritized when the outcome is effective expression to a recipient, adapted to purpose and context.
+- GT-01 is prioritized when the outcome is listening to understand content, intent, emotion or perspective.
+- `DT-03-042` (Clarifying through Questions, GT-01) and `DT-03-048` (Asking for Clarification, GT-02) are retained with distinct boundaries; no merge is proposed.
+- Dual mapping is conditional on independently designed and observable outcomes, not merely because an Activity includes speech/listening.
+
+
+## 11. Steps 1–6 validation addendum — 2026-12-23
+
+**Status:** `365_APPROVED_TARGETS / 8_ADDITIONAL_CP_CANDIDATES / NOT_FROZEN`
+
+- Step 1 Factor Registry review completed at governance/reconciliation level; no bulk approval of all 41 definitions is implied.
+- Step 2 Component Registry review completed against 30 active IDs; CMP-0010 remains legacy/inactive.
+- Step 3 Batch 5's 16 Targets have been approved and merged as Batch 5; the 8 arts/nature CP candidates remain proposals.
+- Step 4 Age Applicability framework is standardized across AB-01..AB-05. The per-target register has 365 rows initialized as Review Required; age claims are not inferred from Target name or Factor.
+- Step 5 Cross-taxonomy audit confirms 30 active Components, 130 Target assignments via Components and 219 direct Factor-to-Target assignments in the current approved baseline.
+- Step 6 validation is complete at document-level with findings; overall taxonomy is not ready for global Freeze.
+
+### Change-control note
+
+The 16 Batch 5 Targets `DT-05-001..016` are included in the v1.1 Registry. The 8 Gate B arts/nature candidates remain `CP-*` references without official `DT-` IDs and are not included in the 365 records. The pre-existing 349 records retain their IDs, Target Types, Primary Factor and Component mappings.
+
+### Related files
+
+- `ParentBestPal_Batch5_Development_Target_Proposal_v0.2_Steps1-6_Review.md`
+- `ParentBestPal_8_Candidate_Operationalization_v0.3_Steps1-6.md`
+- `ParentBestPal_Age_Applicability_Register_v0.1.xlsx`
+- `ParentBestPal_Cross_Taxonomy_Audit_and_Validation_v0.2_Steps1-6.md`
+
+
+## Change Log — Master Registry v1.1 (2026-12-23)
+
+| Change ID | Change | Disposition |
+|---|---|---|
+| `TAX-CP-01` | Add `DT-05-001..003` under THAN-01 | Approved / merged |
+| `TAX-CP-02` | Add `DT-05-004..007` under THAN-02 | Approved / merged |
+| `TAX-CP-03` | Add `DT-05-008..010` under TD-01 | Approved / merged |
+| `TAX-CP-04` | Add `DT-05-011..013` under TD-04 | Approved / merged |
+| `TAX-CP-05` | Add `DT-05-014..016` under TD-08 | Approved / merged |
+| `GATE-A-05` | TD-08 includes technique development, artistic creation/revision and performance/presentation | Accepted scope decision; CP-ART-04/05/06 remain separate candidates pending Gate C |
+| `GATE-A-02` | Nature inquiry uses `DT-05-010 Exploratory Inquiry` | Accepted; no separate Nature Inquiry Target |
+
+**Count reconciliation:** Batch 1–4 = 349; Batch 5 = 16; Master Registry v1.1 = **365 Approved Targets**. The 8 arts/nature `CP-*` candidates are not included.
+
+
+---
+
+# Appendix — Development Target Audit v0.1 (2026-12-23)
+
+The 365-record Registry has been audited for coverage gaps in arts/performance and nature/animal/environment domains, plus four potential semantic-overlap clusters. Findings are recorded in `ParentBestPal_Development_Target_Audit_v0.1_365_Registry.md`. No Target IDs, names, Types, Primary Factors or mappings were changed by this audit. The eight `CP-*` candidates remain outside the approved Registry pending Gate C and explicit Product Owner approval.

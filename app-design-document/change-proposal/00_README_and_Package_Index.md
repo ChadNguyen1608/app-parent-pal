@@ -1,60 +1,94 @@
-# ParentBestPal — Taxonomy Foundation Package v1.0
+# ParentBestPal Taxonomy Package v1.5 — Index
 
-**Package date:** 2026-12-22  
-**Package status:** `REVIEW PACKAGE — STRUCTURAL BASELINE RECONCILED; NOT YET FULLY FROZEN`
+**Package date:** 2026-12-24  
+**Canonical Target baseline:** Master Development Target Registry v1.1 — 365 approved Targets  
+**Overall status:** `NOT_FROZEN` — Batch 5 merged; remaining review and validation work is tracked separately.
 
-## 1. What this package closes
+## Naming convention
 
-- Consolidates the 7 Pillars / 41 Factors / 30 active Components architecture.
-- Treats Master Development Target Registry v1.0 as the approved baseline of 349 Targets.
-- Reconciles the current Component Registry to the Master Target Registry, especially CMP-0020/CMP-0021 and retired CMP-0010.
-- Re-reviews the five Factors missing from the 349-target baseline and prepares a 16-Target additive Batch 5 proposal.
-- Separates taxonomy completion from later Age Applicability and Observable Indicator/Evidence work.
+- Main files: `NN_Document_Name.vX_Y.ext`
+- Human review: `Review.Document_Name.vX_Y.ext`
+- Items awaiting Product Owner review: `PendingReview.NN_Document_Name.vX_Y.ext`
+- Reports: `Report.Document_Name.vX_Y.ext`
+- Backlogs: `Backlog.NN_Document_Name.vX_Y.ext`
+- Decision logs: `DecisionLog.NN_Document_Name.vX_Y.ext`
+- Reference material: `Reference.Document_Name.vX_Y.ext`
+- Historical provenance: `Archive/`
+- Underscores separate words; periods separate prefix, document name, version and extension.
+- The redundant `ParentBestPal_` prefix is omitted.
 
-## 2. Source-of-truth order
+## Package contents
 
-1. `04_Master_Development_Target_Registry_v1.0_Approved.md` — approved 349 Target baseline; do not silently edit.
-2. `01_Pillar_Registry_v1.0_Review.md` — Pillar grouping and Factor membership.
-3. `02_Factor_Registry_v1.0_Review.md` — 41 Factor definitions and review/acceptance status.
-4. `03_Component_Registry_v1.0_Review.md` — 30 active Components and alignment with Master Target Registry.
-5. `05_Taxonomy_Model_and_Data_Contracts_v1.0.md` — entity relationships and Target Type rules.
-6. `06_Batch_5_Development_Target_Proposal_v0.1.md` — proposed additive Targets only; not active.
-7. `07_Cross_Taxonomy_Audit_and_Validation_v1.0.md` — structural checks and remaining gates.
+### A. Main / canonical registries
 
-Reference and historical files are explicitly marked `REFERENCE_` or `HISTORICAL_`; they must not override current registries.
+| File | Purpose / status |
+|---|---|
+| `01_Pillar_Registry.v1_0.md` | 7 Pillars / 41 Factor membership; working scope descriptions. |
+| `02_Factor_Registry.v1_0_5.md` | Current Factor Registry review/governance baseline. |
+| `03_Component_Registry.v1_0_2.md` | 30 active Components; reconciled to 365 Targets (130 Component-mapped + 235 direct Factor-mapped). |
+| `04_Master_Development_Target_Registry.v1_1.md` | **Canonical list of 365 approved Targets; Batch 5 merged.** |
+| `05_Age_Applicability_Register.v0_2.xlsx` | Working age applicability register for 365 Targets; all rows remain `NOT_REVIEWED`. |
 
-## 3. Verified counts
+### B. Validation and governance
 
-| Item | Count |
-|---|---:|
-| Pillars | 7 |
-| Factors | 41 |
-| Active Components | 30 |
-| Approved Development Targets (Batch 1–4) | 349 |
-| Target-to-Component assignments | 130 |
-| Direct Factor-to-Target assignments | 219 |
-| Batch 5 proposed Targets (not approved) | 16 |
-| Total if Batch 5 is approved | 365 |
+| File | Purpose / status |
+|---|---|
+| `PendingReview.07_Cross_Taxonomy_Audit_and_Validation.v0_3.md` | Post-Batch-5 audit findings awaiting human disposition; not an approval record. |
+| `DecisionLog.09_Taxonomy_Decision_Log_and_Change_Control.v1_1.md` | Decision authority and change history; records Batch 5 approval/merge. |
 
-Target Type counts across the approved 349: `Skill 219; Knowledge 8; Awareness 48; Capacity 30; Value / Disposition 7; Habit / Behavior 37`.
+### C. Human review
 
-## 4. Important scope and status distinctions
+- `Review.Age_Applicability_and_Developmental_Expectation.v0_1.md` — age applicability review scope and human-review requirements for all 365 Targets.
+- `Review.Factor_Definitions.v0_1.md` — only review findings / human decisions in scope.
+- `Review.Age_Applicability_and_Developmental_Expectation.v0_1.md`
+- `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md` — coverage gaps and overlap findings.
 
-- The 349 Target baseline remains approved and unchanged.
-- TAX-CP-01…05 are change proposal tracking IDs, not changes to the 349 approved Targets.
-- Batch 5 proposed Target IDs DT-05-001…DT-05-016 are inactive until approved.
-- TAM-01 remains Development Conditions, not a missing Target Factor.
-- CMP-0010 is inactive; legacy only.
-- Activity Mapping (Step 5) is not part of this package.
-- Observable Indicators and Evidence are deferred follow-up; Age Applicability must be completed before age-based Activity mapping/scheduling.
+### D. Reports
 
-## 5. What is still needed for a full taxonomy freeze
+- `Report.Taxonomy_Workstream_Execution.v0_5.md` — execution status across workstreams.
+- `Report.Taxonomy_Implementation_Status_and_Freeze_Gates.v0_4.md` — implementation and freeze readiness.
 
-1. Product Owner review of Factor definitions marked `Baseline retained — consolidated review pending`.
-2. Product Owner approval of Component definitions/scope, with special attention to CMP-0017…CMP-0021 and cross-boundary definitions.
-3. Approval/revision of Batch 5 (16 proposed Targets), including whether artistic expression belongs in TD-08.
-4. Final Change Log/approval record.
+### E. Future work and reference
 
-## 6. What has not been changed
+- `Backlog.08_Development_Target_Operationalization.v0_1.md` — deferred operationalization work, not a defect list.
+- `Reference.Taxonomy_Model_and_Data_Contracts.v1_0.md` — supporting model/data contract reference.
 
-No Git repository, database, Supabase, Activity Registry or external source-of-truth has been modified. This is a document package for review and handoff.
+### F. Archive
+
+- `Archive/Batch_5_Development_Target_Proposal.v0_3_Approved_Merged.md` — provenance only; not a second Target source. The 16 Targets are already in Registry 04.
+
+## Agent usage rules
+
+1. Registry files are the source of truth for current taxonomy entities.
+2. `04_Master_Development_Target_Registry.v1_1.md` is the sole canonical Target list; do not reconstruct it from Batch 5 proposal/archive files.
+3. `DecisionLog.09_Taxonomy_Decision_Log_and_Change_Control.v1_1.md` is the decision/change authority.
+4. `PendingReview.*` and `Review.*` contain findings or questions, not approved changes.
+5. `Report.*` records status for its stated baseline and date; it does not override a newer Registry or Decision Log.
+6. Backlog items are future work; they are not automatically blockers or findings.
+7. Never mutate canonical IDs, names, Target Types or mappings without an approved change decision.
+8. A report or audit must identify the exact baseline version and `status_as_of` date it validates.
+
+## Explicit scope / non-actions
+
+- Batch 5 merge is a document-level update only. No Git, database or Supabase changes were made.
+- The 8 arts/nature `CP-*` candidates remain outside the 365 approved Targets.
+- Taxonomy is not globally frozen. Age applicability, some Factor/Component definitions, cross-taxonomy findings and other marked follow-up work remain open.
+- The Component Registry is reconciled to Master Registry v1.1: 130 Component-mapped Targets and 235 direct Factor-mapped Targets.
+
+## Complete file list
+
+- `01_Pillar_Registry.v1_0.md`
+- `02_Factor_Registry.v1_0_5.md`
+- `03_Component_Registry.v1_0_2.md`
+- `04_Master_Development_Target_Registry.v1_1.md`
+- `05_Age_Applicability_Register.v0_2.xlsx`
+- `Backlog.08_Development_Target_Operationalization.v0_1.md`
+- `DecisionLog.09_Taxonomy_Decision_Log_and_Change_Control.v1_1.md`
+- `Archive/Batch_5_Development_Target_Proposal.v0_3_Approved_Merged.md`
+- `PendingReview.07_Cross_Taxonomy_Audit_and_Validation.v0_3.md`
+- `Reference.Taxonomy_Model_and_Data_Contracts.v1_0.md`
+- `Report.Taxonomy_Implementation_Status_and_Freeze_Gates.v0_4.md`
+- `Report.Taxonomy_Workstream_Execution.v0_5.md`
+- `Review.Age_Applicability_and_Developmental_Expectation.v0_1.md`
+- `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md`
+- `Review.Factor_Definitions.v0_1.md`
