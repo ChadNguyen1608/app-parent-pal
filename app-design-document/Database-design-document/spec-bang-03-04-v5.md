@@ -2,6 +2,11 @@
 
 Trạng thái: bản nháp tốt nhất sau phản biện độc lập (67 mục). Đã áp dụng quyết định của người duyệt ngày 27/11.
 
+Cập nhật 24/12/2026 (D-97):
+- **Mục tiêu chính, Mục tiêu phụ** (cột Excel; trường `targets` trong JSON) là **Legacy**. Vẫn dùng cho tới khi có thay thế; sẽ thay bằng mapping hoạt động – Target khi mapping được duyệt.
+- Bỏ trường `tai` (cột "Tải", sheet Xếp lịch): đã thay bằng hỗn hợp rèn luyện – giải trí – nghỉ (QD-37). Trường `tai` trong `packages/scheduler` là của khối lịch, không liên quan.
+- Bỏ trường `yeu_to_qua_bai_luyen` trong JSON hoạt động: tính lại được từ `goc` của bài luyện.
+
 File duyệt (tách từ `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo):
 - `human-review-table/cau-truc-bang-03-hoat-dong.xlsx`: Hoạt động, Chủ đề môn học, Tình huống làm bối cảnh.
 - `human-review-table/cau-truc-bang-04-phuong-phap.xlsx`: Phương pháp, Dụng cụ – Kỹ thuật, Bài luyện.
@@ -55,7 +60,7 @@ Ràng buộc: mọi CC mà một bài luyện dùng phải có trong `cong_cu_ke
 - 52 CC: 35 dụng cụ, 17 kỹ thuật.
 - 174 bài luyện còn dùng, cộng 6 bài đã bỏ.
 - Kiểm tra tự động:
-  - Đủ 40/40 yếu tố.
+  - Đủ 40/40 yếu tố của bản v5. TD-09 (yếu tố thứ 41, thêm 24/12/2026) chưa có hoạt động, chờ mapping Target.
   - 0 lỗi liên kết.
   - Không còn CC nào chưa gắn.
   - Chỉ MH-02 (Lớp học đảo ngược) chưa được dùng, vì đây là cơ chế của lớp học.

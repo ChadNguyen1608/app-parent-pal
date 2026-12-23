@@ -1,6 +1,6 @@
 # Thiết kế cơ sở dữ liệu cho Pal
 
-Cập nhật 29/11/2026. Trạng thái: **nháp đã duyệt cấu trúc**, nội dung còn chờ chuyên gia và bước kiểm tra data. Người soạn: AI, chủ sản phẩm duyệt cấu trúc.
+Cập nhật 24/12/2026. Trạng thái: **nháp đã duyệt cấu trúc**, nội dung còn chờ chuyên gia và bước kiểm tra data. Người soạn: AI, chủ sản phẩm duyệt cấu trúc.
 
 Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo dục: 4 bảng cấu trúc, bảng ưu tiên kỹ năng, bảng chuyên đề, và quy tắc cách Pal trả lời theo từng luồng.
 
@@ -8,7 +8,7 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 
 | # | Bảng | File duyệt (`human-review-table/`) | Spec | Dữ liệu cho AI (`ai-data-gen/`) | Trạng thái |
 |---|---|---|---|---|---|
-| 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 40 yếu tố | `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (v5) | `spec-bang-01-con-nguoi-tru-cot.md` (nội dung cũ hơn Excel, hệ mã vẫn đúng) | `ai-data-gen/knowledge.yeu_to.v5.json` | Mã đóng băng |
+| 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 41 yếu tố | `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (v5) | `spec-bang-01-con-nguoi-tru-cot.md` (nội dung cũ hơn Excel, hệ mã vẫn đúng) | `ai-data-gen/knowledge.yeu_to.v5.json` | Mã đóng băng |
 | 2 | Bảng 2 · Môi trường & Chủ thể: MT-01..06, 22 điểm kiểm tra, CT-01..09, tham số bối cảnh | `human-review-table/cau-truc-bang-02-moi-truong-chu-the.xlsx` | `spec-bang-02-moi-truong-chu-the.md` | `ai-data-gen/knowledge.moi_truong_chu_the.v2.json` | v2, chờ duyệt AT-15, AT-16 |
 | 3 | Bảng 3 · Hoạt động: 104 HĐ (sheet Hoạt động, Xếp lịch, Hỗn hợp & nét), chủ đề môn học, tình huống làm bối cảnh | `human-review-table/cau-truc-bang-03-hoat-dong.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/knowledge.hoat_dong.v5.json`, `ai-data-gen/knowledge.chu_de.v5.json`, `ai-data-gen/knowledge.tinh_huong_tam.v5.json` | v5 |
 | 4 | Bảng 4 · Phương pháp: 23 MH, 52 dụng cụ – kỹ thuật, 174 bài luyện | `human-review-table/cau-truc-bang-04-phuong-phap.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/knowledge.phuong_phap.v5.json`, `ai-data-gen/knowledge.dung_cu_ky_thuat.v5.json`, `ai-data-gen/knowledge.bai_luyen.v5.json` | v5 |
@@ -46,11 +46,12 @@ Script làm gì:
 - Ô ghi bằng **tên** (yếu tố, phương pháp, dụng cụ, hoạt động) được đổi về mã. Ghi mã thay cho tên cũng được. Tên không tìm thấy hoặc trùng nhiều mã thì báo **lỗi kèm file, sheet, dòng, cột** và **không ghi file nào**.
 - Đổi tên một mục: tên cũ được giữ ở trường `ten_cu`, nên các sheet khác còn ghi tên cũ vẫn tra được.
 - Dòng có **mã mới**: thêm bản ghi, báo các trường còn thiếu để bổ sung. Mã có trong JSON mà không có trong Excel: **giữ nguyên**, chỉ cảnh báo (không xóa, vì mã không bao giờ bỏ).
-- Bảng ưu tiên: thêm phiên bản mới của một dòng bằng cách thêm dòng cùng mã, tăng cột "Phiên bản" (UT-R09). Script kiểm lại độ phủ 40 yếu tố (UT-R08).
+- Bảng ưu tiên: thêm phiên bản mới của một dòng bằng cách thêm dòng cùng mã, tăng cột "Phiên bản" (UT-R09). Script kiểm lại độ phủ 41 yếu tố (UT-R08).
 - In ra các ý kiến trong cột "Ý kiến người duyệt" để người xử lý đọc.
 
 Script không làm:
 - Không sửa Excel. Đổi tên ở một sheet thì các sheet khác vẫn hiện tên cũ cho tới khi sửa tay.
+- Không tự đổi tên yếu tố trong chuỗi `targets` (hoạt động) và `goc` (bài luyện): script so theo mã. Đổi tên yếu tố thì sửa hai chuỗi này trong JSON.
 - Bỏ qua các cột tính sẵn: số bài luyện, số hoạt động dùng, "Dùng trong…", "Chủ thể chính", độ phủ, lỗ hổng dữ liệu, số hoạt động bị khóa.
 - Bảng 1: chỉ đồng bộ tên và trụ cột. Các cột định nghĩa, gồm, không gồm, cảnh báo trong Excel còn lẫn ghi chú nguồn (ví dụ "Bản HC 23/11") nên chưa chuyển sang JSON.
 
@@ -75,6 +76,6 @@ Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên �
 
 ## 5. Việc còn mở
 - Bước kiểm tra data: nguồn còn thiếu ở Bảng 3, 4; 8 dữ kiện du học trong hàng đợi CK-. Nguồn NG-652..690 đã vào kho nguồn mục 20 (11/12/2026). Bảng 2 đã dùng mã NG- thay mã tạm N1…N10 (14/12/2026; bảng đổi ở kho nguồn mục 20).
-- Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04 chưa có bài luyện. Cả 40 yếu tố đã có hoạt động Gốc (PR #118).
-- Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, mở rộng TAM-02, GT-02).
+- Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04 chưa có bài luyện. 40/41 yếu tố đã có hoạt động Gốc (PR #118); TD-09 (thêm 24/12/2026, D-97) chưa có hoạt động và bài luyện, chờ mapping hoạt động – Target.
+- Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, TD-09, tên mới của THAN-04 và DS-08, mở rộng TAM-02, GT-02).
 - Các spec liên quan chưa đưa vào thư mục này (đang ở project Parent-Pal trên claude.ai): `spec-khung-du-lieu-theo-lop-agent.md`, `spec-dau-hieu-an-toan.md`, `spec-can-doi-va-bmi.md`. Quy tắc lập lịch chuẩn: `app-design-document/agent-design-document/algo.quy-tac-lap-lich.md`; thuật toán gợi ý và xếp lịch: `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` (thay `spec-quy-tac-chon-hoat-dong.md`, bản chấm điểm cũ).
