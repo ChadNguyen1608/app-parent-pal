@@ -2,7 +2,7 @@
 """Chuyển các bảng Excel duyệt (../human-review-table/) thành dữ liệu JSON cho AI (thư mục này).
 
 Cách dùng (chạy từ bất kỳ đâu):
-    python3 excel-to-json.py            # chỉ kiểm tra: in các thay đổi, không ghi file
+    python3 excel-to-json.py            # chỉ kiểm tra: in các thay đổi, không ghi file; thoát mã 1 nếu Excel và JSON lệch (CI)
     python3 excel-to-json.py --write    # ghi các thay đổi vào file JSON
     python3 excel-to-json.py --excel <thư mục>   # đọc Excel ở thư mục khác (để thử)
 
@@ -1399,5 +1399,6 @@ if WRITE and DIRTY:
     print('== Đã ghi:', ', '.join(sorted(DIRTY)))
 elif DIRTY:
     print('== Chưa ghi. Chạy lại với --write để cập nhật:', ', '.join(sorted(DIRTY)))
+    sys.exit(1)  # để CI đỏ khi quên ghi JSON, hoặc JSON bị sửa tay
 else:
     print('== Excel và JSON đã khớp.')

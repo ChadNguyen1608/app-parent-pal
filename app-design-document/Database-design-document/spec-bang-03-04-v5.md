@@ -3,15 +3,15 @@
 Trạng thái: bản nháp tốt nhất sau phản biện độc lập (67 mục). Đã áp dụng quyết định của người duyệt ngày 27/11.
 
 Cập nhật 24/12/2026 (D-97):
-- **Mục tiêu chính, Mục tiêu phụ** (cột Excel; trường `targets` trong JSON) là **Legacy**. Vẫn dùng cho tới khi có thay thế; sẽ thay bằng mapping hoạt động – Target khi mapping được duyệt.
+- **Mục tiêu chính, Mục tiêu phụ** (cột Excel; trường `targets` trong JSON) là **Legacy**. Vẫn dùng cho tới khi có thay thế; sẽ thay bằng mapping hoạt động – Target (mục 8) khi mapping được duyệt.
 - Bỏ trường `tai` (cột "Tải", sheet Xếp lịch): đã thay bằng hỗn hợp rèn luyện – giải trí – nghỉ (QD-37). Trường `tai` trong `packages/scheduler` là của khối lịch, không liên quan.
 - Bỏ trường `yeu_to_qua_bai_luyen` trong JSON hoạt động: tính lại được từ `goc` của bài luyện.
 
 File duyệt (tách từ `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo):
-- `human-review-table/cau-truc-bang-03-hoat-dong.xlsx`: Hoạt động, Chủ đề môn học, Tình huống làm bối cảnh.
+- `human-review-table/cau-truc-bang-03-hoat-dong.xlsx`: Hoạt động, Xếp lịch, Hỗn hợp & nét, Chủ đề môn học, Tình huống làm bối cảnh, Hoạt động – Target.
 - `human-review-table/cau-truc-bang-04-phuong-phap.xlsx`: Phương pháp, Dụng cụ – Kỹ thuật, Bài luyện.
 
-Dữ liệu: `ai-data-gen/knowledge.hoat_dong.v5.json`, `ai-data-gen/knowledge.phuong_phap.v5.json`, `ai-data-gen/knowledge.dung_cu_ky_thuat.v5.json`, `ai-data-gen/knowledge.bai_luyen.v5.json`, `ai-data-gen/knowledge.chu_de.v5.json`, `ai-data-gen/knowledge.tinh_huong_tam.v5.json`.
+Dữ liệu: `ai-data-gen/knowledge.hoat_dong.v5.json`, `ai-data-gen/knowledge.phuong_phap.v5.json`, `ai-data-gen/knowledge.dung_cu_ky_thuat.v5.json`, `ai-data-gen/knowledge.bai_luyen.v5.json`, `ai-data-gen/knowledge.chu_de.v5.json`, `ai-data-gen/knowledge.tinh_huong_tam.v5.json`, `ai-data-gen/knowledge.hoat_dong_target.v1.json`, `ai-data-gen/knowledge.hoat_dong_component.v1.json`.
 
 ## 1. Khái niệm
 | Lớp | Câu hỏi | Ví dụ |
@@ -136,3 +136,49 @@ Ràng buộc: mọi CC mà một bài luyện dùng phải có trong `cong_cu_ke
 So với v4, top 5 chỉ đổi ở 2/19 câu thử:
 - câu về tính nhẩm nay ra "Luyện tính nhẩm ngắn mỗi ngày";
 - câu về tiếng Anh có thêm "Nói tiếng Anh cùng con".
+
+## 8. Mapping hoạt động – Target (24/12/2026, D-97)
+
+Trạng thái: **AI soạn, tất cả chờ duyệt**. 90 hoạt động, 570 liên kết: 187 Primary, 329 Supporting, 54 Suggested.
+
+### 8.1 Cấu trúc
+| Phần | Ở đâu | Ai sửa |
+|---|---|---|
+| Danh mục 365 Target, 30 Component | `knowledge.target.v1.json`, `knowledge.component.v1.json`, sinh từ Registry bằng `taxonomy-to-json.py` | Sửa ở Registry, không sửa JSON |
+| Mapping | Sheet "Hoạt động – Target" của Excel Bảng 3 → `knowledge.hoat_dong_target.v1.json` (`ma_hd`, `ma_target`, `vai_tro`, `ly_do`, `trang_thai`, `ai_suy_ra`) | Người duyệt sửa Excel |
+| Component của hoạt động | `knowledge.hoat_dong_component.v1.json` (`ma_hd`, `component`, `vai_tro` mạnh nhất) | Không ai: tính từ Target Primary và Supporting, không tính Suggested |
+
+Khóa của một liên kết là cặp mã hoạt động + mã Target; một cặp chỉ có một vai trò.
+
+### 8.2 Ba vai trò
+| Vai trò | Khi nào dùng | Số lượng mỗi hoạt động |
+|---|---|---|
+| Primary | Làm hoạt động đúng cách là trực tiếp tập Target đó, ở đa số buổi và mọi biến thể chính | 1–3 |
+| Supporting | Có tập nhưng không phải trọng tâm, hoặc chỉ ở một biến thể, một lứa tuổi | 0–6 |
+| Suggested ("Gợi ý bổ trợ") | Giúp con làm hoạt động này tốt hơn, an toàn hơn, cân bằng hơn, mà hoạt động không rèn đủ. Chỉ để gợi ý, không bắt buộc. Nên có hoạt động khác rèn Target đó | 0–3 |
+
+### 8.3 Tiêu chí gán
+- Gán theo việc con thật sự làm trong bản ghi (hướng dẫn, vai trò người lớn, sản phẩm, bài luyện, biến thể), không gán theo tên hay vì cùng yếu tố.
+- Theo ranh giới trong Registry: an toàn bếp `DT-01-059` là nhận ra nguy cơ, `DT-01-080` là làm việc an toàn; GT-02 chỉ gán khi hoạt động rèn con diễn đạt, không gán chỉ vì có nói chuyện.
+- Primary không đặt Target rõ ràng quá sức trẻ ở tuổi nhỏ nhất của hoạt động.
+- Mapping **không** khẳng định Target hợp với tuổi nào: độ tuổi từng Target chưa duyệt. Lọc tuổi vẫn theo hoạt động và biến thể.
+- Ăn uống, ngủ, an toàn: theo mô tả thận trọng của Registry (không ép, không coi là lỗi của con).
+- Lý do là một câu cụ thể, không hứa kết quả.
+
+### 8.4 Cách người duyệt làm
+1. Lọc cột Mã, đọc cả nhóm dòng của một hoạt động cùng lúc.
+2. Dòng đúng: đổi Trạng thái thành "đã duyệt", bỏ màu đỏ các ô của dòng.
+3. Dòng sai: sửa Vai trò, Lý do, hoặc đổi Mã Target. Đổi mã thì xóa trống ba ô Target, Yếu tố, Component; script nhắc giá trị đúng để điền lại. Ô còn chữ cũ thì script báo lỗi, vì đó là cách duy nhất phát hiện gõ nhầm mã.
+4. Bỏ liên kết: xóa dòng. Thêm liên kết: thêm dòng.
+5. Chạy `excel-to-json.py --write`, rồi `kb-audit.py`.
+
+### 8.5 Hoạt động chưa mapping
+14 hoạt động chờ quyết định về 8 Target nghệ thuật, thiên nhiên đang là ứng viên (`CP-ART`, `CP-NAT`), chưa có mã chính thức. Gán bây giờ thì thiếu đúng Target chính của chúng:
+- HD03-01 đến HD03-10 (âm nhạc, mỹ thuật, kịch, múa, sáng tác);
+- HD06-01 Đi bộ giác quan, HD06-05 Làm vườn, HD06-06 Chăm sóc vật nuôi, HD06-08 Sống xanh.
+
+Danh sách này nằm ở `CHO_MAPPING` trong `kb-audit.py`; gán xong hoạt động nào thì bỏ khỏi danh sách.
+
+### 8.6 Còn mở
+- Yếu tố chưa có Target Primary nào: TAM-04, DUC-02 (chỉ có Supporting, Suggested), TD-08 (chờ 14 hoạt động trên). TAM-01 là điều kiện phát triển, không có Target.
+- Cấp tương đồng (`cap-tuong-dong.py`) và độ phủ Gốc vẫn đọc `targets` cũ cho tới khi mapping duyệt đủ.
