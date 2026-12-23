@@ -1,0 +1,2557 @@
+[
+ {
+  "ma": "DT-01-001",
+  "ten": "Aerobic Endurance",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0001"
+ },
+ {
+  "ma": "DT-01-002",
+  "ten": "Sustained Activity Capacity",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0001"
+ },
+ {
+  "ma": "DT-01-003",
+  "ten": "Recovery Capacity",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0001"
+ },
+ {
+  "ma": "DT-01-004",
+  "ten": "Functional Strength",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0002"
+ },
+ {
+  "ma": "DT-01-005",
+  "ten": "Core Stability",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0002"
+ },
+ {
+  "ma": "DT-01-006",
+  "ten": "Muscular Endurance",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0002"
+ },
+ {
+  "ma": "DT-01-007",
+  "ten": "Locomotor Skills",
+  "loai": "Skill",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0003"
+ },
+ {
+  "ma": "DT-01-008",
+  "ten": "Object Control Skills",
+  "loai": "Skill",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0003"
+ },
+ {
+  "ma": "DT-01-009",
+  "ten": "Bilateral Coordination",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0003"
+ },
+ {
+  "ma": "DT-01-010",
+  "ten": "Motor Sequencing",
+  "loai": "Skill",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0003"
+ },
+ {
+  "ma": "DT-01-011",
+  "ten": "Sport-specific Motor Skills",
+  "loai": "Skill",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0003"
+ },
+ {
+  "ma": "DT-01-012",
+  "ten": "Agility",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0004"
+ },
+ {
+  "ma": "DT-01-013",
+  "ten": "Movement Reaction",
+  "loai": "Skill",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0004"
+ },
+ {
+  "ma": "DT-01-014",
+  "ten": "Acceleration & Deceleration",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0004"
+ },
+ {
+  "ma": "DT-01-015",
+  "ten": "Anticipatory Movement",
+  "loai": "Skill",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0004"
+ },
+ {
+  "ma": "DT-01-016",
+  "ten": "Joint Mobility",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0005"
+ },
+ {
+  "ma": "DT-01-017",
+  "ten": "Flexibility",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0005"
+ },
+ {
+  "ma": "DT-01-018",
+  "ten": "Dynamic Mobility",
+  "loai": "Capacity",
+  "yeu_to": "THAN-03",
+  "component": "CMP-0005"
+ },
+ {
+  "ma": "DT-01-019",
+  "ten": "Hand Dexterity",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0006"
+ },
+ {
+  "ma": "DT-01-020",
+  "ten": "Visual-Motor Integration",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0006"
+ },
+ {
+  "ma": "DT-01-021",
+  "ten": "Bilateral Hand Coordination",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0006"
+ },
+ {
+  "ma": "DT-01-022",
+  "ten": "Tool Manipulation",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0006"
+ },
+ {
+  "ma": "DT-01-023",
+  "ten": "Graphomotor Control",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0006"
+ },
+ {
+  "ma": "DT-01-024",
+  "ten": "Static Balance",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0007"
+ },
+ {
+  "ma": "DT-01-025",
+  "ten": "Dynamic Balance",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0007"
+ },
+ {
+  "ma": "DT-01-026",
+  "ten": "Proprioceptive Awareness",
+  "loai": "Awareness",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0007"
+ },
+ {
+  "ma": "DT-01-027",
+  "ten": "Postural Control",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0007"
+ },
+ {
+  "ma": "DT-01-028",
+  "ten": "Body Awareness",
+  "loai": "Awareness",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0007"
+ },
+ {
+  "ma": "DT-01-029",
+  "ten": "Auditory Discrimination",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0008"
+ },
+ {
+  "ma": "DT-01-030",
+  "ten": "Rhythm Perception",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0008"
+ },
+ {
+  "ma": "DT-01-031",
+  "ten": "Rhythm Synchronization",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0008"
+ },
+ {
+  "ma": "DT-01-032",
+  "ten": "Auditory-Motor Coordination",
+  "loai": "Capacity",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0008"
+ },
+ {
+  "ma": "DT-01-033",
+  "ten": "Visual Sensory Exploration",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0009"
+ },
+ {
+  "ma": "DT-01-034",
+  "ten": "Auditory Sensory Exploration",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0009"
+ },
+ {
+  "ma": "DT-01-035",
+  "ten": "Tactile Exploration",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0009"
+ },
+ {
+  "ma": "DT-01-036",
+  "ten": "Olfactory & Gustatory Exploration",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0009"
+ },
+ {
+  "ma": "DT-01-037",
+  "ten": "Multisensory Exploration",
+  "loai": "Skill",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0009"
+ },
+ {
+  "ma": "DT-01-038",
+  "ten": "Interoceptive Awareness",
+  "loai": "Awareness",
+  "yeu_to": "THAN-04",
+  "component": "CMP-0009"
+ },
+ {
+  "ma": "DT-01-039",
+  "ten": "Water Competency",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0011"
+ },
+ {
+  "ma": "DT-01-040",
+  "ten": "Water Hazard Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0011"
+ },
+ {
+  "ma": "DT-01-041",
+  "ten": "Water Safety Response",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0011"
+ },
+ {
+  "ma": "DT-01-042",
+  "ten": "Personal Boundary Awareness",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0012"
+ },
+ {
+  "ma": "DT-01-043",
+  "ten": "Unsafe Situation Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0012"
+ },
+ {
+  "ma": "DT-01-044",
+  "ten": "Assertive Safety Communication",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0012"
+ },
+ {
+  "ma": "DT-01-045",
+  "ten": "Help-seeking",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0012"
+ },
+ {
+  "ma": "DT-01-046",
+  "ten": "Safe Exit & Avoidance",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0012"
+ },
+ {
+  "ma": "DT-01-047",
+  "ten": "Emergency Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0013"
+ },
+ {
+  "ma": "DT-01-048",
+  "ten": "Emergency Help-seeking",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0013"
+ },
+ {
+  "ma": "DT-01-049",
+  "ten": "Emergency Communication",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0013"
+ },
+ {
+  "ma": "DT-01-050",
+  "ten": "Basic First Aid Knowledge",
+  "loai": "Knowledge",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0013"
+ },
+ {
+  "ma": "DT-01-051",
+  "ten": "Basic First Aid Practice",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0013"
+ },
+ {
+  "ma": "DT-01-052",
+  "ten": "Environmental Hazard Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0014"
+ },
+ {
+  "ma": "DT-01-053",
+  "ten": "Outdoor Risk Awareness",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0014"
+ },
+ {
+  "ma": "DT-01-054",
+  "ten": "Navigation & Orientation",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0014"
+ },
+ {
+  "ma": "DT-01-055",
+  "ten": "Lost-child Response",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0014"
+ },
+ {
+  "ma": "DT-01-056",
+  "ten": "Outdoor Preparedness",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0014"
+ },
+ {
+  "ma": "DT-01-057",
+  "ten": "Tool Hazard Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0015"
+ },
+ {
+  "ma": "DT-01-058",
+  "ten": "Safe Tool Handling",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0015"
+ },
+ {
+  "ma": "DT-01-059",
+  "ten": "Kitchen Safety",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0015"
+ },
+ {
+  "ma": "DT-01-060",
+  "ten": "Household Hazard Response",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0015"
+ },
+ {
+  "ma": "DT-01-061",
+  "ten": "Traffic Hazard Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0016"
+ },
+ {
+  "ma": "DT-01-062",
+  "ten": "Pedestrian Safety",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0016"
+ },
+ {
+  "ma": "DT-01-063",
+  "ten": "Bicycle Safety",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0016"
+ },
+ {
+  "ma": "DT-01-064",
+  "ten": "Public Space Awareness",
+  "loai": "Awareness",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0016"
+ },
+ {
+  "ma": "DT-01-065",
+  "ten": "Safe Navigation & Help-seeking",
+  "loai": "Skill",
+  "yeu_to": "THAN-05",
+  "component": "CMP-0016"
+ },
+ {
+  "ma": "DT-01-066",
+  "ten": "Personal Hygiene",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0017"
+ },
+ {
+  "ma": "DT-01-067",
+  "ten": "Dressing & Undressing",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0017"
+ },
+ {
+  "ma": "DT-01-068",
+  "ten": "Toileting Skills",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0017"
+ },
+ {
+  "ma": "DT-01-069",
+  "ten": "Personal Belongings Management",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0017"
+ },
+ {
+  "ma": "DT-01-070",
+  "ten": "Personal Care Routine",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0017"
+ },
+ {
+  "ma": "DT-01-071",
+  "ten": "Personal Space Organization",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0018"
+ },
+ {
+  "ma": "DT-01-072",
+  "ten": "Household Chores",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0018"
+ },
+ {
+  "ma": "DT-01-073",
+  "ten": "Cleaning & Maintenance",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0018"
+ },
+ {
+  "ma": "DT-01-074",
+  "ten": "Waste Management",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0018"
+ },
+ {
+  "ma": "DT-01-075",
+  "ten": "Shared Space Responsibility",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0018"
+ },
+ {
+  "ma": "DT-01-076",
+  "ten": "Independent Eating",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0019"
+ },
+ {
+  "ma": "DT-01-077",
+  "ten": "Food Preparation",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0019"
+ },
+ {
+  "ma": "DT-01-078",
+  "ten": "Meal Routine Management",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0019"
+ },
+ {
+  "ma": "DT-01-079",
+  "ten": "Food Hygiene",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0019"
+ },
+ {
+  "ma": "DT-01-080",
+  "ten": "Kitchen Task Safety",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0019"
+ },
+ {
+  "ma": "DT-01-081",
+  "ten": "Daily Routine Execution",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-04",
+  "component": "CMP-0020"
+ },
+ {
+  "ma": "DT-01-082",
+  "ten": "Personal Schedule Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-04",
+  "component": "CMP-0020"
+ },
+ {
+  "ma": "DT-01-083",
+  "ten": "Task Preparation",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0020"
+ },
+ {
+  "ma": "DT-01-084",
+  "ten": "Daily Transition Management",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0020"
+ },
+ {
+  "ma": "DT-01-085",
+  "ten": "Basic Purchasing",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0021"
+ },
+ {
+  "ma": "DT-01-086",
+  "ten": "Basic Transaction Communication",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0021"
+ },
+ {
+  "ma": "DT-01-087",
+  "ten": "Money Handling",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0021"
+ },
+ {
+  "ma": "DT-01-088",
+  "ten": "Service Interaction",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": "CMP-0021"
+ },
+ {
+  "ma": "DT-01-089",
+  "ten": "Basic Consumer Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-04",
+  "component": "CMP-0021"
+ },
+ {
+  "ma": "DT-02-001",
+  "ten": "Reading Fluency",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0022"
+ },
+ {
+  "ma": "DT-02-002",
+  "ten": "Reading Comprehension",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0022"
+ },
+ {
+  "ma": "DT-02-003",
+  "ten": "Information Extraction",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0022"
+ },
+ {
+  "ma": "DT-02-004",
+  "ten": "Text Summarization",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0022"
+ },
+ {
+  "ma": "DT-02-005",
+  "ten": "Reading Interpretation",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0022"
+ },
+ {
+  "ma": "DT-02-006",
+  "ten": "Sentence Construction",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0023"
+ },
+ {
+  "ma": "DT-02-007",
+  "ten": "Paragraph Writing",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0023"
+ },
+ {
+  "ma": "DT-02-008",
+  "ten": "Structured Writing",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0023"
+ },
+ {
+  "ma": "DT-02-009",
+  "ten": "Creative Writing",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0023"
+ },
+ {
+  "ma": "DT-02-010",
+  "ten": "Functional Writing",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0023"
+ },
+ {
+  "ma": "DT-02-011",
+  "ten": "Oral Expression",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0024"
+ },
+ {
+  "ma": "DT-02-012",
+  "ten": "Verbal Explanation",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0024"
+ },
+ {
+  "ma": "DT-02-013",
+  "ten": "Narrative Expression",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0024"
+ },
+ {
+  "ma": "DT-02-014",
+  "ten": "Presentation Structuring",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0024"
+ },
+ {
+  "ma": "DT-02-015",
+  "ten": "Foreign Language Comprehension",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0025"
+ },
+ {
+  "ma": "DT-02-016",
+  "ten": "Foreign Language Expression",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0025"
+ },
+ {
+  "ma": "DT-02-017",
+  "ten": "Foreign Language Reading",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0025"
+ },
+ {
+  "ma": "DT-02-018",
+  "ten": "Foreign Language Writing",
+  "loai": "Skill",
+  "yeu_to": "TD-02",
+  "component": "CMP-0025"
+ },
+ {
+  "ma": "DT-02-019",
+  "ten": "Question Formulation",
+  "loai": "Skill",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-020",
+  "ten": "Information Evaluation",
+  "loai": "Skill",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-021",
+  "ten": "Evidence-based Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-022",
+  "ten": "Argument Analysis",
+  "loai": "Skill",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-023",
+  "ten": "Bias Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-024",
+  "ten": "Perspective Evaluation",
+  "loai": "Skill",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-025",
+  "ten": "Claim Verification",
+  "loai": "Skill",
+  "yeu_to": "TD-03",
+  "component": null
+ },
+ {
+  "ma": "DT-02-026",
+  "ten": "Strategic Anticipation",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0026"
+ },
+ {
+  "ma": "DT-02-027",
+  "ten": "Multi-step Planning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0026"
+ },
+ {
+  "ma": "DT-02-028",
+  "ten": "Opponent / Scenario Modeling",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0026"
+ },
+ {
+  "ma": "DT-02-029",
+  "ten": "Number Sense",
+  "loai": "Knowledge",
+  "yeu_to": "TD-05",
+  "component": "CMP-0027"
+ },
+ {
+  "ma": "DT-02-030",
+  "ten": "Mental Calculation",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0027"
+ },
+ {
+  "ma": "DT-02-031",
+  "ten": "Estimation",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0027"
+ },
+ {
+  "ma": "DT-02-032",
+  "ten": "Mathematical Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0027"
+ },
+ {
+  "ma": "DT-02-033",
+  "ten": "Pattern Recognition",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0028"
+ },
+ {
+  "ma": "DT-02-034",
+  "ten": "Deductive Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0028"
+ },
+ {
+  "ma": "DT-02-035",
+  "ten": "Inductive Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0028"
+ },
+ {
+  "ma": "DT-02-036",
+  "ten": "Analogical Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0028"
+ },
+ {
+  "ma": "DT-02-037",
+  "ten": "Procedural Thinking",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0029"
+ },
+ {
+  "ma": "DT-02-038",
+  "ten": "Conditional Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0029"
+ },
+ {
+  "ma": "DT-02-039",
+  "ten": "Decomposition",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0029"
+ },
+ {
+  "ma": "DT-02-040",
+  "ten": "Algorithm Design",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0029"
+ },
+ {
+  "ma": "DT-02-041",
+  "ten": "Spatial Visualization",
+  "loai": "Capacity",
+  "yeu_to": "TD-05",
+  "component": "CMP-0030"
+ },
+ {
+  "ma": "DT-02-042",
+  "ten": "Mental Rotation",
+  "loai": "Capacity",
+  "yeu_to": "TD-05",
+  "component": "CMP-0030"
+ },
+ {
+  "ma": "DT-02-043",
+  "ten": "Mechanical Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0030"
+ },
+ {
+  "ma": "DT-02-044",
+  "ten": "Spatial Mapping",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0030"
+ },
+ {
+  "ma": "DT-02-045",
+  "ten": "Systems Relationship Mapping",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0031"
+ },
+ {
+  "ma": "DT-02-046",
+  "ten": "Cause-and-effect Reasoning",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0031"
+ },
+ {
+  "ma": "DT-02-047",
+  "ten": "Feedback Loop Understanding",
+  "loai": "Knowledge",
+  "yeu_to": "TD-05",
+  "component": "CMP-0031"
+ },
+ {
+  "ma": "DT-02-048",
+  "ten": "Pattern Generalization",
+  "loai": "Skill",
+  "yeu_to": "TD-05",
+  "component": "CMP-0031"
+ },
+ {
+  "ma": "DT-02-049",
+  "ten": "Problem Identification",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-050",
+  "ten": "Problem Framing",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-051",
+  "ten": "Information Decomposition",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-052",
+  "ten": "Root Cause Analysis",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-053",
+  "ten": "Solution Generation",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-054",
+  "ten": "Solution Comparison",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-055",
+  "ten": "Solution Testing",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-056",
+  "ten": "Troubleshooting",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-057",
+  "ten": "Solution Refinement",
+  "loai": "Skill",
+  "yeu_to": "TD-06",
+  "component": null
+ },
+ {
+  "ma": "DT-02-058",
+  "ten": "Learning Resource Discovery",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-059",
+  "ten": "Knowledge Acquisition",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-060",
+  "ten": "Knowledge Organization",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-061",
+  "ten": "Learning Strategy Selection",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-062",
+  "ten": "Active Recall",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-063",
+  "ten": "Knowledge Application",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-064",
+  "ten": "Reflective Self-Assessment",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-065",
+  "ten": "Learning Strategy Adaptation",
+  "loai": "Skill",
+  "yeu_to": "TD-07",
+  "component": null
+ },
+ {
+  "ma": "DT-02-066",
+  "ten": "Attention Orientation",
+  "loai": "Skill",
+  "yeu_to": "TD-09",
+  "component": null
+ },
+ {
+  "ma": "DT-02-067",
+  "ten": "Sustained Attention",
+  "loai": "Capacity",
+  "yeu_to": "TD-09",
+  "component": null
+ },
+ {
+  "ma": "DT-02-068",
+  "ten": "Selective Attention",
+  "loai": "Capacity",
+  "yeu_to": "TD-09",
+  "component": null
+ },
+ {
+  "ma": "DT-02-069",
+  "ten": "Attention Switching",
+  "loai": "Skill",
+  "yeu_to": "TD-09",
+  "component": null
+ },
+ {
+  "ma": "DT-02-070",
+  "ten": "Attention Re-engagement",
+  "loai": "Skill",
+  "yeu_to": "TD-09",
+  "component": null
+ },
+ {
+  "ma": "DT-02-071",
+  "ten": "Distraction Management",
+  "loai": "Skill",
+  "yeu_to": "TD-09",
+  "component": null
+ },
+ {
+  "ma": "DT-03-001",
+  "ten": "Emotion Identification",
+  "loai": "Awareness",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-002",
+  "ten": "Emotion Differentiation",
+  "loai": "Awareness",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-003",
+  "ten": "Thought Awareness",
+  "loai": "Awareness",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-004",
+  "ten": "Personal Needs Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-005",
+  "ten": "Strength Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-006",
+  "ten": "Limitation Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-007",
+  "ten": "Self-Efficacy",
+  "loai": "Value / Disposition",
+  "yeu_to": "TAM-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-008",
+  "ten": "Emotion Labeling",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-009",
+  "ten": "Emotional Expression",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-010",
+  "ten": "Emotion Regulation Strategy Selection",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-011",
+  "ten": "Emotional Self-Calming",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-012",
+  "ten": "Stress Management",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-013",
+  "ten": "Emotional Reappraisal",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-014",
+  "ten": "Emotional Response Adjustment",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-015",
+  "ten": "Emotional Help-seeking",
+  "loai": "Skill",
+  "yeu_to": "TAM-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-016",
+  "ten": "Setback Coping",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-017",
+  "ten": "Frustration Tolerance",
+  "loai": "Capacity",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-018",
+  "ten": "Adaptive Coping",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-019",
+  "ten": "Help-seeking under Difficulty",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-020",
+  "ten": "Recovery Strategy Use",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-021",
+  "ten": "Perspective Reframing",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-022",
+  "ten": "Change Adaptation",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-023",
+  "ten": "Learning from Setbacks",
+  "loai": "Skill",
+  "yeu_to": "TAM-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-024",
+  "ten": "Gratitude Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-025",
+  "ten": "Gratitude Expression",
+  "loai": "Habit / Behavior",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-026",
+  "ten": "Positive Experience Reflection",
+  "loai": "Skill",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-027",
+  "ten": "Positive Emotion Awareness",
+  "loai": "Awareness",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-028",
+  "ten": "Enjoyment Engagement",
+  "loai": "Habit / Behavior",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-029",
+  "ten": "Mindful Awareness",
+  "loai": "Awareness",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-030",
+  "ten": "Personal Well-being Reflection",
+  "loai": "Skill",
+  "yeu_to": "TAM-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-031",
+  "ten": "Self-Monitoring",
+  "loai": "Skill",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-032",
+  "ten": "Rule-following with Understanding",
+  "loai": "Habit / Behavior",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-033",
+  "ten": "Impulse Management",
+  "loai": "Skill",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-034",
+  "ten": "Delay of Gratification",
+  "loai": "Capacity",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-035",
+  "ten": "Self-Initiation",
+  "loai": "Skill",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-036",
+  "ten": "Behavior Adjustment",
+  "loai": "Skill",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-037",
+  "ten": "Commitment Maintenance",
+  "loai": "Habit / Behavior",
+  "yeu_to": "TQ-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-038",
+  "ten": "Active Listening",
+  "loai": "Skill",
+  "yeu_to": "GT-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-039",
+  "ten": "Listening for Understanding",
+  "loai": "Skill",
+  "yeu_to": "GT-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-040",
+  "ten": "Emotional Cue Recognition",
+  "loai": "Awareness",
+  "yeu_to": "GT-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-041",
+  "ten": "Perspective-taking",
+  "loai": "Skill",
+  "yeu_to": "GT-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-042",
+  "ten": "Clarifying through Questions",
+  "loai": "Skill",
+  "yeu_to": "GT-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-043",
+  "ten": "Listening Response",
+  "loai": "Skill",
+  "yeu_to": "GT-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-044",
+  "ten": "Clear Communication",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-045",
+  "ten": "Contextual Communication",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-046",
+  "ten": "Expressing Needs",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-047",
+  "ten": "Expressing Opinions",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-048",
+  "ten": "Asking for Clarification",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-049",
+  "ten": "Assertive Communication",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-050",
+  "ten": "Non-verbal Communication",
+  "loai": "Skill",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-051",
+  "ten": "Digital Communication Etiquette",
+  "loai": "Habit / Behavior",
+  "yeu_to": "GT-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-052",
+  "ten": "Shared Goal Alignment",
+  "loai": "Skill",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-053",
+  "ten": "Role Coordination",
+  "loai": "Skill",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-054",
+  "ten": "Collaborative Task Execution",
+  "loai": "Skill",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-055",
+  "ten": "Turn-taking",
+  "loai": "Habit / Behavior",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-056",
+  "ten": "Resource Sharing",
+  "loai": "Habit / Behavior",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-057",
+  "ten": "Constructive Feedback",
+  "loai": "Skill",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-058",
+  "ten": "Collaborative Problem-solving",
+  "loai": "Skill",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-059",
+  "ten": "Group Responsibility",
+  "loai": "Habit / Behavior",
+  "yeu_to": "GT-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-060",
+  "ten": "Conflict Recognition",
+  "loai": "Awareness",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-061",
+  "ten": "Conflict De-escalation",
+  "loai": "Skill",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-062",
+  "ten": "Interest Identification",
+  "loai": "Awareness",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-063",
+  "ten": "Negotiation",
+  "loai": "Skill",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-064",
+  "ten": "Compromise",
+  "loai": "Skill",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-065",
+  "ten": "Collaborative Conflict Resolution",
+  "loai": "Skill",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-066",
+  "ten": "Boundary Communication",
+  "loai": "Skill",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-067",
+  "ten": "Relationship Repair",
+  "loai": "Skill",
+  "yeu_to": "GT-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-068",
+  "ten": "Initiative Taking",
+  "loai": "Skill",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-069",
+  "ten": "Shared Direction Setting",
+  "loai": "Skill",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-070",
+  "ten": "Role Delegation",
+  "loai": "Skill",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-071",
+  "ten": "Group Facilitation",
+  "loai": "Skill",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-072",
+  "ten": "Motivation Support",
+  "loai": "Skill",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-073",
+  "ten": "Constructive Decision Facilitation",
+  "loai": "Skill",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-074",
+  "ten": "Responsibility for Group Outcome",
+  "loai": "Habit / Behavior",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-075",
+  "ten": "Inclusive Leadership",
+  "loai": "Value / Disposition",
+  "yeu_to": "GT-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-076",
+  "ten": "Truthful Communication",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-077",
+  "ten": "Honest Self-Reporting",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-078",
+  "ten": "Mistake Acknowledgment",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-079",
+  "ten": "Integrity in Action",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-080",
+  "ten": "Ethical Dilemma Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DUC-01",
+  "component": null
+ },
+ {
+  "ma": "DT-03-081",
+  "ten": "Obligation Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DUC-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-082",
+  "ten": "Commitment Fulfillment",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-083",
+  "ten": "Accountability",
+  "loai": "Value / Disposition",
+  "yeu_to": "DUC-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-084",
+  "ten": "Consequence Acceptance",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-085",
+  "ten": "Duty Communication",
+  "loai": "Skill",
+  "yeu_to": "DUC-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-086",
+  "ten": "Responsibility Repair",
+  "loai": "Skill",
+  "yeu_to": "DUC-02",
+  "component": null
+ },
+ {
+  "ma": "DT-03-087",
+  "ten": "Emotional Empathy",
+  "loai": "Awareness",
+  "yeu_to": "DUC-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-088",
+  "ten": "Cognitive Empathy",
+  "loai": "Awareness",
+  "yeu_to": "DUC-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-089",
+  "ten": "Compassionate Response",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-090",
+  "ten": "Prosocial Helping",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-091",
+  "ten": "Recognition of Others' Needs",
+  "loai": "Awareness",
+  "yeu_to": "DUC-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-092",
+  "ten": "Compassionate Conflict Response",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-03",
+  "component": null
+ },
+ {
+  "ma": "DT-03-093",
+  "ten": "Respectful Interaction",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-094",
+  "ten": "Boundary Respect",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-095",
+  "ten": "Fairness Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-096",
+  "ten": "Fair Resource Sharing",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-097",
+  "ten": "Respect for Differences",
+  "loai": "Value / Disposition",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-098",
+  "ten": "Inclusive Participation",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-099",
+  "ten": "Fairness-based Reasoning",
+  "loai": "Skill",
+  "yeu_to": "DUC-04",
+  "component": null
+ },
+ {
+  "ma": "DT-03-100",
+  "ten": "Interest Discovery",
+  "loai": "Awareness",
+  "yeu_to": "DUC-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-101",
+  "ten": "Personal Values Reflection",
+  "loai": "Skill",
+  "yeu_to": "DUC-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-102",
+  "ten": "Meaningful Goal Exploration",
+  "loai": "Skill",
+  "yeu_to": "DUC-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-103",
+  "ten": "Contribution Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DUC-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-104",
+  "ten": "Purpose Exploration",
+  "loai": "Awareness",
+  "yeu_to": "DUC-05",
+  "component": null
+ },
+ {
+  "ma": "DT-03-105",
+  "ten": "Value-aligned Action",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-001",
+  "ten": "Goal Identification",
+  "loai": "Awareness",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-002",
+  "ten": "Goal Formulation",
+  "loai": "Skill",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-003",
+  "ten": "Goal Prioritization",
+  "loai": "Skill",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-004",
+  "ten": "Goal Decomposition",
+  "loai": "Skill",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-005",
+  "ten": "Action Planning",
+  "loai": "Skill",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-006",
+  "ten": "Milestone Definition",
+  "loai": "Skill",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-007",
+  "ten": "Plan Evaluation & Revision",
+  "loai": "Skill",
+  "yeu_to": "TQ-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-008",
+  "ten": "Time Awareness",
+  "loai": "Awareness",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-009",
+  "ten": "Duration Estimation",
+  "loai": "Skill",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-010",
+  "ten": "Task Scheduling",
+  "loai": "Skill",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-011",
+  "ten": "Time Allocation",
+  "loai": "Skill",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-012",
+  "ten": "Deadline Management",
+  "loai": "Skill",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-013",
+  "ten": "Schedule Adjustment",
+  "loai": "Skill",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-014",
+  "ten": "Time Management Routine",
+  "loai": "Habit / Behavior",
+  "yeu_to": "TQ-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-015",
+  "ten": "Goal Commitment",
+  "loai": "Value / Disposition",
+  "yeu_to": "TQ-04",
+  "component": null
+ },
+ {
+  "ma": "DT-04-016",
+  "ten": "Persistence under Difficulty",
+  "loai": "Skill",
+  "yeu_to": "TQ-04",
+  "component": null
+ },
+ {
+  "ma": "DT-04-017",
+  "ten": "Task Completion",
+  "loai": "Skill",
+  "yeu_to": "TQ-04",
+  "component": null
+ },
+ {
+  "ma": "DT-04-018",
+  "ten": "Follow-through",
+  "loai": "Habit / Behavior",
+  "yeu_to": "TQ-04",
+  "component": null
+ },
+ {
+  "ma": "DT-04-019",
+  "ten": "Completion Verification",
+  "loai": "Skill",
+  "yeu_to": "TQ-04",
+  "component": null
+ },
+ {
+  "ma": "DT-04-020",
+  "ten": "Decision Context Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-021",
+  "ten": "Option Generation",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-022",
+  "ten": "Decision Criteria Definition",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-023",
+  "ten": "Consequence Anticipation",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-024",
+  "ten": "Risk Assessment",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-025",
+  "ten": "Trade-off Evaluation",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-026",
+  "ten": "Decision Selection",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-027",
+  "ten": "Decision Review",
+  "loai": "Skill",
+  "yeu_to": "DS-01",
+  "component": null
+ },
+ {
+  "ma": "DT-04-028",
+  "ten": "Project Scope Definition",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-029",
+  "ten": "Project Task Breakdown",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-030",
+  "ten": "Task Dependency Mapping",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-031",
+  "ten": "Resource Identification",
+  "loai": "Awareness",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-032",
+  "ten": "Resource Allocation",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-033",
+  "ten": "Project Timeline Planning",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-034",
+  "ten": "Project Progress Monitoring",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-035",
+  "ten": "Project Coordination",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-036",
+  "ten": "Project Review",
+  "loai": "Skill",
+  "yeu_to": "DS-02",
+  "component": null
+ },
+ {
+  "ma": "DT-04-037",
+  "ten": "Change Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-038",
+  "ten": "Contextual Adaptation",
+  "loai": "Skill",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-039",
+  "ten": "Cognitive Flexibility",
+  "loai": "Capacity",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-040",
+  "ten": "Strategy Switching",
+  "loai": "Skill",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-041",
+  "ten": "Uncertainty Tolerance",
+  "loai": "Capacity",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-042",
+  "ten": "Learning from Change",
+  "loai": "Skill",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-043",
+  "ten": "Flexibility Disposition",
+  "loai": "Value / Disposition",
+  "yeu_to": "DS-03",
+  "component": null
+ },
+ {
+  "ma": "DT-04-044",
+  "ten": "Money Concept Understanding",
+  "loai": "Knowledge",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-045",
+  "ten": "Income Understanding",
+  "loai": "Knowledge",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-046",
+  "ten": "Spending Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-047",
+  "ten": "Needs vs Wants Differentiation",
+  "loai": "Skill",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-048",
+  "ten": "Budgeting",
+  "loai": "Skill",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-049",
+  "ten": "Expense Tracking",
+  "loai": "Skill",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-050",
+  "ten": "Saving Behavior",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-051",
+  "ten": "Financial Goal Management",
+  "loai": "Skill",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-052",
+  "ten": "Financial Decision Making",
+  "loai": "Skill",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-053",
+  "ten": "Financial Risk Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-054",
+  "ten": "Responsible Money Management",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-05",
+  "component": null
+ },
+ {
+  "ma": "DT-04-055",
+  "ten": "Digital Device Operation",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-056",
+  "ten": "Digital Tool Selection",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-057",
+  "ten": "Digital Information Retrieval",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-058",
+  "ten": "Digital Content Creation",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-059",
+  "ten": "Digital Workflow Execution",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-060",
+  "ten": "AI Capability & Limitation Understanding",
+  "loai": "Knowledge",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-061",
+  "ten": "AI Prompt Formulation",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-062",
+  "ten": "AI Output Evaluation",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-063",
+  "ten": "Human-AI Collaboration",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-064",
+  "ten": "Technology Adaptation",
+  "loai": "Skill",
+  "yeu_to": "DS-06",
+  "component": null
+ },
+ {
+  "ma": "DT-04-065",
+  "ten": "Personal Data Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-066",
+  "ten": "Privacy Protection Knowledge",
+  "loai": "Knowledge",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-067",
+  "ten": "Account Security Management",
+  "loai": "Skill",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-068",
+  "ten": "Password Security Practice",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-069",
+  "ten": "Phishing Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-070",
+  "ten": "Online Threat Recognition",
+  "loai": "Awareness",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-071",
+  "ten": "Safe Online Interaction",
+  "loai": "Skill",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-072",
+  "ten": "Digital Footprint Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-073",
+  "ten": "Digital Copyright Knowledge",
+  "loai": "Knowledge",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-074",
+  "ten": "Responsible Digital Communication",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-075",
+  "ten": "Cyber Incident Response",
+  "loai": "Skill",
+  "yeu_to": "DS-07",
+  "component": null
+ },
+ {
+  "ma": "DT-04-076",
+  "ten": "Digital Usage Awareness",
+  "loai": "Awareness",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-077",
+  "ten": "Digital Activity Prioritization",
+  "loai": "Skill",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-078",
+  "ten": "Screen Time Self-Monitoring",
+  "loai": "Skill",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-079",
+  "ten": "Digital Distraction Management",
+  "loai": "Skill",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-080",
+  "ten": "Device Boundary Management",
+  "loai": "Skill",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-081",
+  "ten": "Online-Offline Balance",
+  "loai": "Skill",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-082",
+  "ten": "Digital Rest Routine",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-083",
+  "ten": "Intentional Technology Use",
+  "loai": "Value / Disposition",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-04-084",
+  "ten": "Digital Well-being Reflection",
+  "loai": "Skill",
+  "yeu_to": "DS-08",
+  "component": null
+ },
+ {
+  "ma": "DT-05-001",
+  "ten": "Nutrition & Hydration Knowledge",
+  "loai": "Knowledge",
+  "yeu_to": "THAN-01",
+  "component": null
+ },
+ {
+  "ma": "DT-05-002",
+  "ten": "Food Choice & Meal Composition",
+  "loai": "Skill",
+  "yeu_to": "THAN-01",
+  "component": null
+ },
+ {
+  "ma": "DT-05-003",
+  "ten": "Responsive Eating & Hydration Practice",
+  "loai": "Habit / Behavior",
+  "yeu_to": "THAN-01",
+  "component": null
+ },
+ {
+  "ma": "DT-05-004",
+  "ten": "Sleep & Circadian Rhythm Knowledge",
+  "loai": "Knowledge",
+  "yeu_to": "THAN-02",
+  "component": null
+ },
+ {
+  "ma": "DT-05-005",
+  "ten": "Rest-Need Recognition",
+  "loai": "Awareness",
+  "yeu_to": "THAN-02",
+  "component": null
+ },
+ {
+  "ma": "DT-05-006",
+  "ten": "Sleep Preparation & Wind-down",
+  "loai": "Skill",
+  "yeu_to": "THAN-02",
+  "component": null
+ },
+ {
+  "ma": "DT-05-007",
+  "ten": "Sleep-Wake Routine Consistency",
+  "loai": "Habit / Behavior",
+  "yeu_to": "THAN-02",
+  "component": null
+ },
+ {
+  "ma": "DT-05-008",
+  "ten": "Curiosity Orientation",
+  "loai": "Value / Disposition",
+  "yeu_to": "TD-01",
+  "component": null
+ },
+ {
+  "ma": "DT-05-009",
+  "ten": "Knowledge-Gap Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TD-01",
+  "component": null
+ },
+ {
+  "ma": "DT-05-010",
+  "ten": "Exploratory Inquiry",
+  "loai": "Skill",
+  "yeu_to": "TD-01",
+  "component": null
+ },
+ {
+  "ma": "DT-05-011",
+  "ten": "Divergent Idea Generation",
+  "loai": "Capacity",
+  "yeu_to": "TD-04",
+  "component": null
+ },
+ {
+  "ma": "DT-05-012",
+  "ten": "Idea Association & Recombination",
+  "loai": "Skill",
+  "yeu_to": "TD-04",
+  "component": null
+ },
+ {
+  "ma": "DT-05-013",
+  "ten": "Creative Experimentation & Iterative Refinement",
+  "loai": "Skill",
+  "yeu_to": "TD-04",
+  "component": null
+ },
+ {
+  "ma": "DT-05-014",
+  "ten": "Aesthetic Feature Recognition",
+  "loai": "Awareness",
+  "yeu_to": "TD-08",
+  "component": null
+ },
+ {
+  "ma": "DT-05-015",
+  "ten": "Artistic Interpretation & Appreciation",
+  "loai": "Skill",
+  "yeu_to": "TD-08",
+  "component": null
+ },
+ {
+  "ma": "DT-05-016",
+  "ten": "Art Forms, Styles & Context Knowledge",
+  "loai": "Knowledge",
+  "yeu_to": "TD-08",
+  "component": null
+ }
+]
