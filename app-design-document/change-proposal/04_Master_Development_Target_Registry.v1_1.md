@@ -889,11 +889,11 @@ Any structural change must state: (1) identified gap and rationale; (2) affected
 
 ## 9. Target Coverage Change Proposal — arts, nature and environment (2026-12-23)
 
-**Status:** Proposed only; no canonical Target records or IDs created. See the standalone document `ParentBestPal_Target_Coverage_Change_Proposal_v0_1.md` for the full overlap audit and 14 candidate outcomes.
+**Status:** Proposed only; no canonical Target records or IDs created. See `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md` for the overlap audit and the 8 remaining candidates. Wording updated 2026-12-24 to match the Batch 5 merge; no Target record changed.
 
 - Historical baseline audit confirmed 349 unique IDs across Batch 1–4 (89 / 71 / 105 / 84); Batch 5 adds 16 approved IDs.
-- Arts/performance: no dedicated TD-08 Target currently exists. Existing creative writing, oral expression, presentation structuring, fine-motor and rhythm/sensory targets are related or foundational, not full coverage. Seven `CP-ART-*` candidate outcomes are proposed.
-- Nature/animal/environment: current coverage is partial through environmental hazard recognition, waste management, prosocial helping, contribution awareness and value-aligned action. Seven `CP-NAT-*` candidate outcomes are proposed.
+- Arts/performance: TD-08 now has three approved Targets from Batch 5 (`DT-05-014..016`), covering recognition, interpretation and knowledge. Technique, creation and performance are not covered yet; the candidates still pending are `CP-ART-04/05/06`.
+- Nature/animal/environment: current coverage is partial through environmental hazard recognition, waste management, prosocial helping, contribution awareness and value-aligned action. Nature inquiry is covered by `DT-05-010`; the candidates still pending are `CP-NAT-02/03/04/05/07`.
 - Candidate references `CP-...` are not `DT-` IDs. The approved count is now 365 after the Batch 5 merge.
 - Batch 5 `DT-05-001..016` is included in this v1.1 Registry; the separate 8 `CP-*` arts/nature candidates remain outside the approved set.
 
@@ -916,7 +916,7 @@ Any structural change must state: (1) identified gap and rationale; (2) affected
 - Step 2 Component Registry review completed against 30 active IDs; CMP-0010 remains legacy/inactive.
 - Step 3 Batch 5's 16 Targets have been approved and merged as Batch 5; the 8 arts/nature CP candidates remain proposals.
 - Step 4 Age Applicability framework is standardized across AB-01..AB-05. The per-target register has 365 rows initialized as Review Required; age claims are not inferred from Target name or Factor.
-- Step 5 Cross-taxonomy audit confirms 30 active Components, 130 Target assignments via Components and 219 direct Factor-to-Target assignments in the current approved baseline.
+- Step 5 Cross-taxonomy audit confirms 30 active Components, 130 Target assignments via Components and 235 direct Factor-to-Target assignments in the current approved baseline.
 - Step 6 validation is complete at document-level with findings; overall taxonomy is not ready for global Freeze.
 
 ### Change-control note

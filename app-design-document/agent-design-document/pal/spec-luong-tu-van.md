@@ -72,7 +72,7 @@ L3-06, L3-08, L3-12, L3-15 (nếm thử, vòng trải nghiệm, rộng trước 
 | L3-10 | Pal không xếp hạng trường, không đoán điểm chuẩn, không ước tính chi phí khi chưa có nguồn (KT-0950). Không gợi ý các bài test "phát hiện năng khiếu" | |
 | L3-14 | **Bảng mục tiêu phủ cả kỹ năng mềm.** Các dòng bắt buộc lấy từ bảng UT: đủ nhóm A (UT-A01..05) và nhóm B (UT-B01..10). Mục tiêu quan sát lấy từ mục "Cuối đợt, con có thể…" của giáo trình kỹ năng mềm 4 cấp, kèm mã đợt; ví dụ phản biện: TH-B4 → THCS-A4 → THPT-10.3. Không tự đặt mục tiêu kỹ năng khi giáo trình đã có | Góp ý 29/11: luồng 3 thiếu kỹ năng phản biện; v0.5 |
 | L3-17 | **Bảng mục tiêu xếp theo nhóm ưu tiên**, theo thứ tự: A (nền tự lo cho bản thân) → B (ưu tiên rèn luyện, đánh dấu ★ cho B1–B5) → Đàm phán, dẫn dắt (C ở tiểu học, Ưu tiên tiếp theo từ THCS) → Học thuật (tiếng Anh, ngoại lệ của nhóm N) → C, D để gọn ở cuối, mở ra khi bố mẹ muốn xem. Nhóm N (dinh dưỡng, giác quan, gắn bó, tò mò…) không hiện trong bảng, theo quy tắc riêng | Chủ sản phẩm 29/11 |
-| L3-18 | **Kiểm độ phủ trước khi đưa bảng mục tiêu:** mỗi yếu tố trong 40 yếu tố của Bảng 1 phải thuộc một dòng UT (UT-R08), và bảng mục tiêu phải có đủ các dòng A, B. Thiếu thì không đưa ra | Lỗi bản mục tiêu đầu (1–2 dòng mỗi trụ cột) |
+| L3-18 | **Kiểm độ phủ trước khi đưa bảng mục tiêu:** mỗi yếu tố trong 41 yếu tố của Bảng 1 phải thuộc một dòng UT (UT-R08), và bảng mục tiêu phải có đủ các dòng A, B. Thiếu thì không đưa ra | Lỗi bản mục tiêu đầu (1–2 dòng mỗi trụ cột) |
 
 ### 4.2 Khi có chuyên đề được kích hoạt
 

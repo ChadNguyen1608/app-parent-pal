@@ -16,8 +16,9 @@
  },
  {
   "code": "THAN-04",
-  "name": "Hệ thần kinh & Giác quan",
-  "core": "NM-01 Thể chất & Sinh học (Thân)"
+  "name": "Xử lý cảm giác & Điều phối cảm giác – vận động",
+  "core": "NM-01 Thể chất & Sinh học (Thân)",
+  "ten_cu": "Hệ thần kinh & Giác quan"
  },
  {
   "code": "THAN-05",
@@ -131,7 +132,13 @@
  },
  {
   "code": "TD-08",
-  "name": "Cảm thụ thẩm mỹ & nghệ thuật",
+  "name": "Cảm thụ thẩm mỹ & Nghệ thuật",
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_cu": "Cảm thụ thẩm mỹ & nghệ thuật"
+ },
+ {
+  "code": "TD-09",
+  "name": "Điều hòa sự chú ý",
   "core": "TT-02 Tư duy & Học tập (Trí)"
  },
  {
@@ -196,7 +203,8 @@
  },
  {
   "code": "DS-08",
-  "name": "Cân bằng số (Digital Wellbeing)",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "name": "Cân bằng số",
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_cu": "Cân bằng số (Digital Wellbeing)"
  }
 ]

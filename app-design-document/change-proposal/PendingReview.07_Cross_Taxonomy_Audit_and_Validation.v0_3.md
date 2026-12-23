@@ -2,7 +2,7 @@
 
 # ParentBestPal — Cross-taxonomy Audit & Taxonomy Validation Report
 
-**Version:** 0.1  
+**Version:** 0.3  
 **Date:** 2026-12-22  
 **Scope:** 7 Pillars / 41 Factors, 30 active Components, Master Development Target Registry v1.0 (349 Targets), DCF v0.2  
 **Status:** `AUDIT_COMPLETE_WITH_FINDINGS / TAXONOMY_NOT_YET_FROZEN`  
@@ -481,6 +481,8 @@ Vì vậy, Registry hiện tại là **Development Target Inventory**, chưa ph�
 
 ## 15. Recommended Execution Order
 
+> **Quyết định của Product Owner, 24/12/2026:** Activity Mapping được làm trước khi duyệt xong Age Applicability của từng Target. Câu "không quay lại Activity Mapping" dưới đây và câu hỏi 5 ở mục 16 là ghi chép lịch sử, không còn hiệu lực. Xem `DecisionLog.09`.
+
 Không quay lại Activity Mapping ở giai đoạn này. Thứ tự tiếp theo:
 
 ### Gate A — Source of Truth
@@ -688,5 +690,5 @@ No database, Supabase, Git or production schema was changed.
 
 - Current baseline is Master Development Target Registry v1.1 with 365 approved Targets.
 - Component allocation is reconciled: 130 Targets mapped through 30 active Components; 235 Targets mapped directly to Factors. Batch 5 contributes 16 direct Factor mappings and does not change per-Component allocations. See `03_Component_Registry.v1_0_2.md`.
-- Age applicability is not validated. All 365 rows in `05_Age_Applicability_Register.v0_2.xlsx` remain `NOT_REVIEWED`; the human-review scope and guardrails are tracked in `Review.Age_Applicability_and_Developmental_Expectation.v0_1.md`.
+- Age applicability is not validated. All 365 rows in `05_Age_Applicability_Register.v0_2.md` remain `NOT_REVIEWED`; the human-review scope and guardrails are tracked in `Review.Age_Applicability_and_Developmental_Expectation.v0_1.md`.
 - Earlier statements in this audit that refer to a 349-Target current baseline are historical snapshots and are superseded by this note and the 365-Target Master Registry v1.1.

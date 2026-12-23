@@ -1,6 +1,7 @@
-> ⚠️ **NỘI DUNG CŨ HƠN EXCEL BẢNG 01 v5** (đánh dấu 25/11/2026).
+> ⚠️ **NỘI DUNG CŨ HƠN EXCEL BẢNG 01 v5** (đánh dấu 25/11/2026, cập nhật 24/12/2026).
 > - **Hệ mã trong file này vẫn đúng** (NM-/TT- cho trụ cột; THAN/TAM/DUC/TQ/TD/GT/DS cho yếu tố). Bảng đổi mã ở **mục 8** vẫn là bảng chuẩn để đổi mã từ spec v1, v2.
-> - **Nội dung đã cũ:** thiếu **TD-08 Cảm thụ thẩm mỹ & nghệ thuật** (tổng là **40** yếu tố, không phải 39); chưa có phần **mở rộng định nghĩa TAM-02** (gồm biểu đạt bản thân) và **GT-02** (nhận phần biểu đạt, thay cho yếu tố "Tự tin" riêng); một số tên, định nghĩa, cảnh báo đã được chỉnh trong Excel.
+> - **Nội dung đã cũ:** thiếu **TD-08 Cảm thụ thẩm mỹ & Nghệ thuật** và **TD-09 Điều hòa sự chú ý** (thêm 24/12/2026, D-97; tổng là **41** yếu tố, không phải 39; TT-02 có 9 yếu tố); chưa có phần **mở rộng định nghĩa TAM-02** (gồm biểu đạt bản thân) và **GT-02** (nhận phần biểu đạt, thay cho yếu tố "Tự tin" riêng); một số tên, định nghĩa, cảnh báo đã được chỉnh trong Excel.
+> - **Tên đổi 24/12/2026** (mã giữ nguyên): THAN-04 "Hệ thần kinh & Giác quan" → "Xử lý cảm giác & Điều phối cảm giác – vận động"; TD-08 viết hoa "Nghệ thuật"; DS-08 "Cân bằng số (Digital Wellbeing)" → "Cân bằng số". Tên cũ lưu ở `ten_cu` trong `knowledge.yeu_to.v5.json`.
 > - Nguồn chuẩn: Excel `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (bản v5). Quy ước chung: `spec-khung-du-lieu-theo-lop-agent.md`.
 
 # Bảng 01 – Con người & Trụ cột (bản chuẩn v1)
@@ -437,6 +438,7 @@ Các bảng 02–06 trong spec v2 cần đổi mã theo bảng này.
 | TD-04 Giải quyết vấn đề | TD-06 | |
 | TD-05 Tự học | TD-07 | |
 | *(mới, 24/11/2026)* | TD-08 Cảm thụ thẩm mỹ & nghệ thuật | Thêm sau bản này; chi tiết trong Excel v5 |
+| *(mới, 24/12/2026)* | TD-09 Điều hòa sự chú ý | Thêm sau bản này (D-97); chi tiết trong Excel v5 |
 | TT-01…05 (Tương tác) | GT-01…05 | Đổi tiền tố |
 | TQ-01 Kỷ luật | TQ-01 | |
 | TQ-02 Mục tiêu, kế hoạch & thời gian | TQ-02 + TQ-03 | Tách đôi |

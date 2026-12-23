@@ -13,7 +13,7 @@
 5. Six Target Types: Skill, Knowledge, Awareness, Capacity, Value / Disposition, Habit / Behavior.
 6. Each Target has one Primary Factor; Component is optional; Related Factors require rationale.
 7. TAM-01 remains Development Conditions (Attachment Security, Psychological Safety, Supportive Caregiving, Relational Trust), not a Target list.
-8. Activity Mapping (Step 5) remains deferred.
+8. Activity Mapping (Step 5) is no longer deferred; see "Activity mapping decisions (2026-12-24)".
 9. Observable Indicators/Evidence/Assessment are later-stage follow-up, not the core goal of this taxonomy package.
 
 ## Batch 5 — approved and merged (2026-12-23)
@@ -27,6 +27,18 @@
 | TAX-CP-05 | `DT-05-014..016` under TD-08 | Approved / merged into Registry v1.1 |
 
 The 8 arts/nature `CP-*` candidates remain outside the 365 approved Targets and do not receive official `DT-` IDs at this stage.
+
+## Activity mapping decisions (2026-12-24)
+
+| Decision | Detail |
+|---|---|
+| Mapping order | Activity ↔ Target mapping proceeds before per-Target Age Applicability review. Scheduling filters age by Activity variant. |
+| Mapping roles | `Primary`, `Supporting`, `Suggested` ("Gợi ý bổ trợ"). `Suggested` is optional advice only. |
+| Component | Derived from the mapped Target, not assigned separately. |
+| Old Activity goal fields | Kept as Legacy until the new mapping is approved. |
+| TD-09 | Added to skill-priority row UT-B04 (Quản lý thời gian, tự kiềm chế). |
+
+These decisions do not change any Factor, Component or Target record. Mapping records created from them stay unapproved until reviewed.
 
 ## Current proposed changes — not yet approved
 
@@ -56,6 +68,6 @@ This file is the controlled decision/change authority and historical record of a
 ## Current package status (2026-12-24)
 
 - Batch 5 merge is complete at document level; Master Registry v1.1 is the sole canonical Target list.
-- The separate Batch 5 proposal is retained only in `Archive/` as provenance, not as a parallel canonical source.
+- The separate Batch 5 proposal is not kept in this repository and is not a parallel canonical source.
 - Cross-taxonomy audit remains pending human review; Taxonomy is not globally frozen.
 - No Git, repository, database or Supabase mutation is included in this package.

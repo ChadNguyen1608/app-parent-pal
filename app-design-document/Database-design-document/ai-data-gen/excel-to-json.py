@@ -340,7 +340,8 @@ def core(v, r, row, col):
 
 # Cột tên ở Bảng 1 có thể kèm ghi chú tên gọi khác ("CN gọi: …"): bỏ phần ghi chú.
 # Các cột định nghĩa, gồm, không gồm, cảnh báo còn lẫn ghi chú nguồn ("Bản HC 23/11") nên chưa chuyển sang JSON.
-first_line = lambda v, r, row, col: [('name', re.sub(r'\s*CN gọi:.*$', '', txt(v).splitlines()[0]).strip() if txt(v) else '')]
+# Đổi tên yếu tố: RENAME giữ tên cũ ở ten_cu để các bảng còn ghi tên cũ vẫn tra được.
+first_line = lambda v, r, row, col: RENAME()(re.sub(r'\s*CN gọi:.*$', '', txt(v).splitlines()[0]).strip() if txt(v) else '', r, row, col)
 sync('knowledge.yeu_to.v5.json', E, 'code', rows, L, {'name': first_line, 'core': core})
 
 fill_all()
@@ -517,7 +518,7 @@ sync('knowledge.hoat_dong.v5.json', A, 'code', rows, L, {
     'Buổi mỗi tuần: ít nhất': INT('w_min'), 'Buổi mỗi tuần: nhiều nhất': INT('w_max'),
     'Buổi mỗi tháng: ít nhất': INT('per_month_min'), 'Buổi mỗi tháng: nhiều nhất': INT('per_month_max'), 'Ghi chú thời lượng': T('session_text'), 'Ghi chú tần suất': T('freq_note'),
     'Khung giờ': khung_gio, 'Loại ngày': ENUM('loai_ngay', LOAI_NGAY), 'Khối lịch': ENUM('khoi_lich', KHOI_LICH),
-    'Khối lịch: ghi chú': T('khoi_lich_ghi_chu'), 'Tải': T('tai'), 'Cường độ': T('intensity'),
+    'Khối lịch: ghi chú': T('khoi_lich_ghi_chu'), 'Cường độ': T('intensity'),
     'Có huấn luyện viên': BOOL('coach'), 'Người tham gia': T('participants'), 'Cần người chơi cùng': T('can_nguoi_choi_cung'),
     'Giám sát': T('supervision'), 'Vai trò người lớn': T('adult'), 'Địa điểm': T('location'), 'Chỗ cần (m²)': INT('space'), 'Dùng màn hình': ENUM('dung_man_hinh', MAN_HINH),
     'Dụng cụ': T('equipment'), 'Phụ thuộc thời tiết': BOOL('weather'), 'Mức chi phí': INT('cost_level'),
@@ -529,7 +530,7 @@ red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'X�
     'Nhóm': 'group_name', 'Phút mỗi buổi: ít nhất': 's_min', 'Phút mỗi buổi: nhiều nhất': 's_max', 'Buổi mỗi tuần: ít nhất': 'w_min',
     'Buổi mỗi tuần: nhiều nhất': 'w_max', 'Buổi mỗi tháng: ít nhất': 'per_month_min', 'Buổi mỗi tháng: nhiều nhất': 'per_month_max',
     'Ghi chú thời lượng': 'session_text', 'Ghi chú tần suất': 'freq_note', 'Khung giờ': 'tod', 'Loại ngày': 'loai_ngay',
-    'Khối lịch': 'khoi_lich', 'Khối lịch: ghi chú': 'khoi_lich_ghi_chu', 'Tải': 'tai', 'Cường độ': 'intensity', 'Có huấn luyện viên': 'coach',
+    'Khối lịch': 'khoi_lich', 'Khối lịch: ghi chú': 'khoi_lich_ghi_chu', 'Cường độ': 'intensity', 'Có huấn luyện viên': 'coach',
     'Người tham gia': 'participants', 'Cần người chơi cùng': 'can_nguoi_choi_cung', 'Giám sát': 'supervision', 'Vai trò người lớn': 'adult',
     'Địa điểm': 'location', 'Chỗ cần (m²)': 'space', 'Dùng màn hình': 'dung_man_hinh', 'Dụng cụ': 'equipment',
     'Phụ thuộc thời tiết': 'weather', 'Mức chi phí': 'cost_level', 'Ghi chú chi phí': 'cost_note', 'Bản ngắn 5–10 phút': 'bien_the_ngan',

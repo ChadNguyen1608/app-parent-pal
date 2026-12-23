@@ -222,7 +222,7 @@ Mỗi khung giờ có chế độ trông (R3). Công cụ chọn biến thể h�
 
 Mỗi khối có độ đậm rèn luyện / giải trí / nghỉ, loại tải (đầu óc / thể chất / nhẹ), cờ cảm xúc, cờ vận động nhẹ, cờ cần tắm sau. Ví dụ: học bơi có huấn luyện viên khoảng 70/30; cắt dán khoảng 40/60 [MĐ]. Chỉnh dần theo phản hồi của từng con.
 
-**Không dùng nhãn tải một giá trị** (cao / vừa / thấp / phục hồi) ở bất kỳ bước nào (QD-37, phương án A). Dữ liệu kho (Bảng 03, bài luyện) được dựng lại để mỗi hoạt động, hoặc từng biến thể, có đủ các trường hỗn hợp. Trường `tai` hiện có trong kho không dùng làm giá trị dự phòng; hoạt động chưa có hỗn hợp thì chưa đưa vào lớp xếp lịch tự động.
+**Không dùng nhãn tải một giá trị** (cao / vừa / thấp / phục hồi) ở bất kỳ bước nào (QD-37, phương án A). Dữ liệu kho (Bảng 03, bài luyện) được dựng lại để mỗi hoạt động, hoặc từng biến thể, có đủ các trường hỗn hợp. Trường `tai` đã xóa khỏi kho ngày 24/12/2026 (D-97); hoạt động chưa có hỗn hợp thì chưa đưa vào lớp xếp lịch tự động.
 
 ### 5.7 Thùng tải đầu óc theo ngày
 
@@ -582,7 +582,7 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
 | HO-04 | Biến thể | P1 | ✅ 135 biến thể (51 cho thí điểm, còn lại là biến thể mặc định tối thiểu) |
 | HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
-| HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` chờ xóa sau khi code bỏ đọc |
+| HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` đã xóa khỏi kho 24/12/2026 (D-97) |
 | HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |
 | HO-08 | Family bar | P1 | Quy tắc D0–D6; tham số TS-16 chưa có nguồn |
 | HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 85 giai đoạn cho 51 biến thể; `moc_tim_hieu` ở cả 135 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
@@ -628,4 +628,4 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 
 **Trường suy ra** (code tính, không lưu): hình thức tổ chức; `la_hoc_thuan`; `co_cau_truc` (sau `la_nep`); `tap_manh` (`intensity = manh`); nhóm địa điểm.
 
-**Không tạo:** `khung_tuoi`, `chi_phi`, `moi_truong_can`, `trong_nha` (cờ), `dia_diem`, `so_buoi_toi_thieu`. **Sẽ bỏ:** `tai`, sau khi code bỏ đọc.
+**Không tạo:** `khung_tuoi`, `chi_phi`, `moi_truong_can`, `trong_nha` (cờ), `dia_diem`, `so_buoi_toi_thieu`. **Đã bỏ:** `tai`, xóa khỏi kho 24/12/2026 (D-97).

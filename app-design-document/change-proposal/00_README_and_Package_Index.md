@@ -13,7 +13,7 @@
 - Backlogs: `Backlog.NN_Document_Name.vX_Y.ext`
 - Decision logs: `DecisionLog.NN_Document_Name.vX_Y.ext`
 - Reference material: `Reference.Document_Name.vX_Y.ext`
-- Historical provenance: `Archive/`
+- Historical provenance: git history of this folder (no `Archive/` folder is kept in the repository)
 - Underscores separate words; periods separate prefix, document name, version and extension.
 - The redundant `ParentBestPal_` prefix is omitted.
 
@@ -27,7 +27,7 @@
 | `02_Factor_Registry.v1_0_5.md` | Current Factor Registry review/governance baseline. |
 | `03_Component_Registry.v1_0_2.md` | 30 active Components; reconciled to 365 Targets (130 Component-mapped + 235 direct Factor-mapped). |
 | `04_Master_Development_Target_Registry.v1_1.md` | **Canonical list of 365 approved Targets; Batch 5 merged.** |
-| `05_Age_Applicability_Register.v0_2.xlsx` | Working age applicability register for 365 Targets; all rows remain `NOT_REVIEWED`. |
+| `05_Age_Applicability_Register.v0_2.md` | Working age applicability register for 365 Targets; all rows remain `NOT_REVIEWED`. |
 
 ### B. Validation and governance
 
@@ -51,11 +51,11 @@
 ### E. Future work and reference
 
 - `Backlog.08_Development_Target_Operationalization.v0_1.md` — deferred operationalization work, not a defect list.
-- `Reference.Taxonomy_Model_and_Data_Contracts.v1_0.md` — supporting model/data contract reference.
+- `Reference.Taxonomy_Model_and_Data_Contracts.v1_1.md` — supporting model/data contract reference.
 
 ### F. Archive
 
-- `Archive/Batch_5_Development_Target_Proposal.v0_3_Approved_Merged.md` — provenance only; not a second Target source. The 16 Targets are already in Registry 04.
+- The Batch 5 proposal is not kept in this repository. The 16 Targets are already in Registry 04, which is the only Target source.
 
 ## Agent usage rules
 
@@ -70,7 +70,7 @@
 
 ## Explicit scope / non-actions
 
-- Batch 5 merge is a document-level update only. No Git, database or Supabase changes were made.
+- Batch 5 merge is a document-level update only. No database or Supabase changes were made.
 - The 8 arts/nature `CP-*` candidates remain outside the 365 approved Targets.
 - Taxonomy is not globally frozen. Age applicability, some Factor/Component definitions, cross-taxonomy findings and other marked follow-up work remain open.
 - The Component Registry is reconciled to Master Registry v1.1: 130 Component-mapped Targets and 235 direct Factor-mapped Targets.
@@ -81,12 +81,11 @@
 - `02_Factor_Registry.v1_0_5.md`
 - `03_Component_Registry.v1_0_2.md`
 - `04_Master_Development_Target_Registry.v1_1.md`
-- `05_Age_Applicability_Register.v0_2.xlsx`
+- `05_Age_Applicability_Register.v0_2.md`
 - `Backlog.08_Development_Target_Operationalization.v0_1.md`
 - `DecisionLog.09_Taxonomy_Decision_Log_and_Change_Control.v1_1.md`
-- `Archive/Batch_5_Development_Target_Proposal.v0_3_Approved_Merged.md`
 - `PendingReview.07_Cross_Taxonomy_Audit_and_Validation.v0_3.md`
-- `Reference.Taxonomy_Model_and_Data_Contracts.v1_0.md`
+- `Reference.Taxonomy_Model_and_Data_Contracts.v1_1.md`
 - `Report.Taxonomy_Implementation_Status_and_Freeze_Gates.v0_4.md`
 - `Report.Taxonomy_Workstream_Execution.v0_5.md`
 - `Review.Age_Applicability_and_Developmental_Expectation.v0_1.md`

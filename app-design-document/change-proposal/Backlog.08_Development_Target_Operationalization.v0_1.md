@@ -9,7 +9,7 @@ ParentBestPal ưu tiên chọn và cân bằng hoạt động phát triển phù
 
 ## 2. What to keep as a lightweight framework now
 
-Giữ các field như một khung thiết kế tương lai, chưa bắt buộc điền cho toàn bộ 349/365 Targets:
+Giữ các field như một khung thiết kế tương lai, chưa bắt buộc điền cho toàn bộ 365 Targets:
 
 - `Operational Definition`: mô tả ngắn Target nghĩa là gì.
 - `Inclusion / Exclusion`: điều gì thuộc/không thuộc Target.
@@ -20,7 +20,7 @@ Giữ các field như một khung thiết kế tương lai, chưa bắt buộc �
 
 ## 3. What is needed before age-based Activity selection
 
-Age Applicability và điều kiện an toàn/giám sát theo tuổi vẫn cần được hoàn thiện trước khi Activity mapping và scheduling dùng dữ liệu tuổi. Không cần ép thành milestone cứng hoặc kỳ vọng giống nhau cho mọi trẻ.
+Quyết định của Product Owner, 24/12/2026: Activity mapping không phải chờ Age Applicability. Khi xếp lịch, độ tuổi và điều kiện an toàn lọc theo biến thể của hoạt động. Age Applicability vẫn cần hoàn thiện trước khi scheduling dùng dữ liệu tuổi **của Target**. Không cần ép thành milestone cứng hoặc kỳ vọng giống nhau cho mọi trẻ.
 
 Age Bands hiện hành:
 - AB-01: 0–5
@@ -46,4 +46,4 @@ Age Bands hiện hành:
 
 ## 6. Reference
 
-`ParentBestPal_Development_Target_Operationalization_Standard_v0.1.md` vẫn được giữ làm tài liệu tham khảo/pilot schema. Các 17 Target cards trong đó là ví dụ mẫu, không phải 349 Target đã được operationalize và không phải điều kiện bắt buộc để hoàn thành taxonomy package.
+`ParentBestPal_Development_Target_Operationalization_Standard_v0.1.md` là tài liệu tham khảo/pilot schema (không còn trong thư mục này, xem lịch sử git). Các 17 Target cards trong đó là ví dụ mẫu, không phải 365 Target đã được operationalize và không phải điều kiện bắt buộc để hoàn thành taxonomy package.

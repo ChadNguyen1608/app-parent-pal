@@ -2,6 +2,8 @@
 
 v1.1 (29/11): chủ sản phẩm duyệt 3 đề xuất: DS-08, DS-07 vào nhóm A; Đàm phán, Dẫn dắt là Ưu tiên tiếp theo từ THCS; tiếng Anh vẫn hiện trong bảng mục tiêu.
 
+Cập nhật 24/12/2026 (D-97): thêm TD-09 Điều hòa sự chú ý vào UT-B04 (phiên bản 2 của dòng, hiệu lực từ 24/12/2026; phiên bản 1 hết hiệu lực). Mức và nội dung khác giữ nguyên. Bảng 1 nay có 41 yếu tố.
+
 Trạng thái: nháp, chủ sản phẩm đã duyệt danh sách và cách lưu riêng (29/11). File duyệt: "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT).xlsx". Dữ liệu: `knowledge.uu_tien_ky_nang.v1.json`.
 
 ## 1. Vì sao lưu riêng
@@ -38,7 +40,7 @@ Tiêu chí xếp nhóm B (đạt ≥ 2/4): (1) có đợt giáo trình cố đ�
 | UT-B01 | B | Tự học | TD-07 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-B1 · THCS: THCS-B1 · THPT: THPT-10.2 | 1, 3, 4 |  |
 | UT-B02 | B | Tư duy phản biện | TD-03 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-B4 · THCS: THCS-A4 · THPT: THPT-10.3, 11.07, 11.13 | 1, 3, 4 |  |
 | UT-B03 | B | Đặt mục tiêu, lập kế hoạch, kiên trì | TQ-02, TQ-04 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-B1 · THCS: THCS-B1 · THPT: THPT-10.2, 11.10 | 1, 2, 4 |  |
-| UT-B04 | B | Quản lý thời gian, tự kiềm chế | TQ-03, TQ-01 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-A1 · THCS: THCS-A1, L9-3 · THPT: THPT-10.1, 11.04 | 1, 2, 3 |  |
+| UT-B04 | B | Quản lý thời gian, tự kiềm chế | TQ-03, TQ-01, TD-09 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-A1 · THCS: THCS-A1, L9-3 · THPT: THPT-10.1, 11.04 | 1, 2, 3 | Phiên bản 2, hiệu lực từ 24/12/2026: thêm TD-09 (D-97) |
 | UT-B05 | B | Quản lý cảm xúc, ứng phó căng thẳng | TAM-02, TAM-03, TAM-04 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-A2, B3 · THCS: THCS-A3, L9-3 · THPT: THPT-11.02, 11.03, 12.1 | 1, 2, 3 |  |
 | UT-B06 | B | Giao tiếp, lắng nghe | GT-02, GT-01 | Ưu tiên tiếp theo / Ưu tiên tiếp theo / Ưu tiên tiếp theo | TH: TH-A3, B2 · THCS: THCS-A4 · THPT: THPT-10.4, 11.05 | 1, 2, 3, 4 |  |
 | UT-B07 | B | Giải quyết vấn đề, sáng tạo | TD-06, TD-04 | Ưu tiên tiếp theo / Ưu tiên tiếp theo / Ưu tiên tiếp theo | TH: TH-A5 · THCS: THCS-B4 · THPT: THPT-11.10, 11.11 | 1, 3 |  |
@@ -63,7 +65,7 @@ Tiêu chí xếp nhóm B (đạt ≥ 2/4): (1) có đợt giáo trình cố đ�
 | UT-N05 | N | Tò mò | TD-01 | Theo quy tắc riêng / Theo quy tắc riêng / Theo quy tắc riêng | — | — |  |
 | UT-N06 | N | Ngôn ngữ, đọc hiểu | TD-02 | Theo quy tắc riêng / Theo quy tắc riêng / Theo quy tắc riêng | — | — |  |
 
-Mầm non: nhóm A bắt buộc (trừ UT-A05 tiền: khi có nhu cầu). Mọi dòng: hiệu lực từ 2026-12, xem lại 2027-06.
+Mầm non: nhóm A bắt buộc (trừ UT-A05 tiền: khi có nhu cầu). Mọi dòng: hiệu lực từ 2026-12, xem lại 2027-06 (riêng UT-B04 phiên bản 2: hiệu lực từ 2026-12-24).
 
 ## 5. Nâng mức theo chuyên đề (UTN)
 | Mã | Chuyên đề | Mục | Kỹ năng | Nâng lên | Từ cấp | Lý do |
@@ -85,13 +87,15 @@ UT-R01..R06 và UT-R10 (cách thuật toán dùng mức ưu tiên khi chọn ho�
 | Mã tạm | Quy tắc |
 |---|---|
 | UT-R07 | Bảng mục tiêu luồng 3 hiện đủ các dòng nhóm A, B và các dòng C đã là Ưu tiên tiếp theo ở cấp sau; các dòng C, D còn lại hiện gọn; nhóm N không hiện, trừ UT-N06 Ngôn ngữ (tiếng Anh) vì là mục tiêu đo được bố mẹ hay hỏi (duyệt 29/11). |
-| UT-R08 | Kiểm độ phủ bắt buộc: mỗi yếu tố trong 40 yếu tố của Bảng 1 phải có ít nhất một dòng UT, và mọi dòng của nó cùng một nhóm. Thiếu, hoặc một yếu tố nằm ở hai nhóm, thì không xuất bản bảng. |
+| UT-R08 | Kiểm độ phủ bắt buộc: mỗi yếu tố trong 41 yếu tố của Bảng 1 phải có ít nhất một dòng UT, và mọi dòng của nó cùng một nhóm. Thiếu, hoặc một yếu tố nằm ở hai nhóm, thì không xuất bản bảng. |
 | UT-R09 | Đổi ưu tiên: không sửa dòng cũ. Đặt trang_thai="het_hieu_luc", thêm phiên bản mới cùng mã UT với hieu_luc_tu mới. Không đánh số lại. |
 
 ## 7. Kiểm độ phủ (UT-R08)
-40/40 yếu tố của Bảng 1 có dòng UT; mỗi yếu tố chỉ thuộc một nhóm. Yếu tố "đi kèm" không tính. Script `build_ut.py` dừng nếu thiếu hoặc một yếu tố nằm ở hai nhóm.
+41/41 yếu tố của Bảng 1 có dòng UT; mỗi yếu tố chỉ thuộc một nhóm. Yếu tố "đi kèm" không tính. Script `build_ut.py` dừng nếu thiếu hoặc một yếu tố nằm ở hai nhóm.
 
 ## 8. Lỗ hổng dữ liệu (đưa vào việc cần làm)
+TD-09 (UT-B04, thêm 24/12/2026) chưa có bài luyện và hoạt động Gốc; chờ mapping hoạt động – Target.
+
 | Dòng UT | Yếu tố | Bài luyện | HĐ Gốc | Việc cần làm |
 |---|---|---|---|---|
 | UT-A01 | A | Tự phục vụ, vệ sinh cá nhân | DS-04 | Bắt buộc theo tuổi / Bắt buộc theo tuổi / Bắt buộc theo tuổi | MN: Lịch hình buổi sáng (giáo trình MN) · THPT: THPT-12.S | Mốc theo tuổi |  |

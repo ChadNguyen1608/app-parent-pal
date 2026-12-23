@@ -288,8 +288,39 @@
    "bo_sung_cho_duyet": false,
    "hieu_luc_tu": "2026-12",
    "xem_lai": "2027-06",
-   "trang_thai": "hieu_luc",
+   "trang_thai": "het_hieu_luc",
    "phien_ban": 1
+  },
+  {
+   "ma_UT": "UT-B04",
+   "nhom": "B",
+   "ten": "Quản lý thời gian, tự kiềm chế",
+   "yeu_to": [
+    "TQ-03",
+    "TQ-01",
+    "TD-09"
+   ],
+   "yeu_to_kem": [],
+   "muc_theo_cap": {
+    "MN": "B-cao",
+    "TH": "B-cao",
+    "THCS": "B-cao",
+    "THPT": "B-cao"
+   },
+   "dot_giao_trinh": {
+    "TH": "TH-A1",
+    "THCS": "THCS-A1, L9-3",
+    "THPT": "THPT-10.1, 11.04"
+   },
+   "du_lieu_co": "BL; MH-22 Nếp sinh hoạt",
+   "tieu_chi_dat": "1, 2, 3",
+   "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
+   "ghi_chu": "Thêm TD-09; chủ sản phẩm duyệt 24/12 (D-97)",
+   "bo_sung_cho_duyet": false,
+   "hieu_luc_tu": "2026-12-24",
+   "xem_lai": "2027-06",
+   "trang_thai": "hieu_luc",
+   "phien_ban": 2
   },
   {
    "ma_UT": "UT-B05",
@@ -1021,7 +1052,7 @@
   },
   {
    "ma": "UT-R08",
-   "noi_dung": "Kiểm độ phủ bắt buộc: mỗi yếu tố trong 40 yếu tố của Bảng 1 phải có ít nhất một dòng UT, và mọi dòng của nó cùng một nhóm. Thiếu, hoặc một yếu tố nằm ở hai nhóm, thì không xuất bản bảng."
+   "noi_dung": "Kiểm độ phủ bắt buộc: mỗi yếu tố trong 41 yếu tố của Bảng 1 phải có ít nhất một dòng UT, và mọi dòng của nó cùng một nhóm. Thiếu, hoặc một yếu tố nằm ở hai nhóm, thì không xuất bản bảng."
   },
   {
    "ma": "UT-R09",

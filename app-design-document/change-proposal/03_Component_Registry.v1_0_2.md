@@ -2,7 +2,7 @@
 
 # ParentBestPal — Component Registry v1.0.2 (Consolidation Review)
 
-**Document version:** 1.0.1  
+**Document version:** 1.0.2  
 **Baseline date:** 22-12-2026  
 **Package update:** 24-12-2026  
 **Trạng thái:** `CONSOLIDATED REVIEW DRAFT` — danh sách active phản ánh các quyết định mới nhất đã xác nhận; chưa Freeze/ghi vào database.  

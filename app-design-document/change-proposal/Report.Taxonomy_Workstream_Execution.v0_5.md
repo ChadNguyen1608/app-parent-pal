@@ -1,4 +1,4 @@
-# ParentBestPal — Taxonomy Workstream Execution Report v0.3
+# ParentBestPal — Taxonomy Workstream Execution Report v0.5
 
 **Date:** 2026-12-23  
 **Scope:** Complete the agreed taxonomy work through Steps 1–6: Factor Registry Review, Component Registry Review, Batch 5 Review, Age Applicability, Cross-Taxonomy Audit, Taxonomy Validation.
