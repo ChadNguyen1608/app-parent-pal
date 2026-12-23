@@ -1796,7 +1796,8 @@
   ],
   "lam_chung_anh_chi_em": "duoc",
   "net": [
-   "co_luat_ro"
+   "co_luat_ro",
+   "lap_ke_hoach"
   ],
   "net_chinh": [
    "lap_ke_hoach"
