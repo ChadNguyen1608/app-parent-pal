@@ -615,7 +615,7 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 11. **Tần suất:** `w_min`/`w_max` (buổi/tuần); 5 hoạt động dùng `per_month_min`/`per_month_max` thay vì tuần.
 12. **Dữ liệu nháp:** trường trong `ai_suy_ra` là AI tự suy; được dùng khi chạy thử nhưng đánh dấu riêng trong báo cáo (QD-45).
 13. **Không đọc `tai`.** Dùng hỗn hợp.
-14. **Mapping hoạt động – Target** (`knowledge.hoat_dong_target.v1.json`, QD-47): "Mục tiêu phát triển" của một hoạt động là Target `primary` và `supporting`. Liên kết `trang_thai = cho_duyet` chỉ dùng khi chạy thử và đánh dấu riêng (QD-45). 14 hoạt động chưa có mapping: coi là chưa có dữ liệu, không coi là không rèn gì.
+14. **Mapping hoạt động – Target** (`knowledge.hoat_dong_target.v1.json`, QD-47): `primary` là mục tiêu chính của hoạt động và xác định trụ cột; `supporting` là mục tiêu phụ. "Mục tiêu phát triển" là tên hiển thị của phần theo dõi theo tháng (chủ sản phẩm 23/12); quy tắc đếm chưa đưa vào spec này. Liên kết `trang_thai = cho_duyet` chỉ dùng khi chạy thử và đánh dấu riêng (QD-45). 14 hoạt động chưa có mapping: coi là chưa có dữ liệu, không coi là không rèn gì.
 15. **Gợi ý bổ trợ** (`vai_tro = suggested`): với mỗi Target được gợi ý, tìm hoạt động khác có Target đó là `primary`; không có thì tìm `supporting`; vẫn không có thì không gợi ý. Loại chính hoạt động đang xét. Kết quả vẫn qua lọc tuổi, an toàn và quỹ thời gian như mọi gợi ý. Không bắt buộc, không chặn hoạt động gốc, không tính vào "Mục tiêu phát triển".
 16. **Trụ cột ở cấp tương đồng 4 và 5** vẫn đọc `targets` cũ (yếu tố Gốc) cho tới khi mapping được duyệt đủ; `cap-tuong-dong.py` chưa đổi.
 
