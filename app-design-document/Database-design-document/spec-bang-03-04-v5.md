@@ -145,7 +145,7 @@ AI soạn. Đủ 104 hoạt động, 661 liên kết: 216 Primary, 381 Supportin
 ### 8.1 Cấu trúc
 | Phần | Ở đâu | Ai sửa |
 |---|---|---|
-| Danh mục 372 Target, 30 Component | `knowledge.target.v1.json`, `knowledge.component.v1.json`, sinh từ Registry bằng `taxonomy-to-json.py` | Sửa ở Registry, không sửa JSON |
+| Danh mục 373 Target, 30 Component | `knowledge.target.v1.json`, `knowledge.component.v1.json`, sinh từ Registry bằng `taxonomy-to-json.py` | Sửa ở Registry, không sửa JSON |
 | Mapping | Sheet "Hoạt động – Target" của Excel Bảng 3 → `knowledge.hoat_dong_target.v1.json` (`ma_hd`, `ma_target`, `vai_tro`, `ly_do`, `trang_thai`, `ai_suy_ra`) | Người duyệt sửa Excel |
 | Component của hoạt động | `knowledge.hoat_dong_component.v1.json` (`ma_hd`, `component`, `vai_tro` mạnh nhất) | Không ai: tính từ Target Primary và Supporting, không tính Suggested |
 

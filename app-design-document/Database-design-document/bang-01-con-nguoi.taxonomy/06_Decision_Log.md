@@ -1,15 +1,15 @@
-# ParentBestPal — Taxonomy Decision Log & Change Control v1.2
+# ParentBestPal — Taxonomy Decision Log & Change Control v1.3
 
-**Document version:** 1.2  
+**Document version:** 1.3  
 **Updated:** 2026-12-24  
-**Baseline:** Master Development Target Registry v1.2 (372 approved Targets)
+**Baseline:** Master Development Target Registry v1.3 (373 approved Targets)
 
 ## Confirmed / preserved
 
 1. 7 Pillars / 41 Factors remain the baseline; no Pillar/Factor is added, removed or renumbered.
 2. 30 active Components: CMP-0001…CMP-0009 and CMP-0011…CMP-0031. CMP-0010 is inactive; legacy record only.
 3. Component is an independent taxonomy; it is not a mandatory child level of Factor.
-4. Master Development Target Registry v1.2 is approved with 372 Targets (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6). Existing 349 records retain their IDs and ownership; Batch 5 IDs `DT-05-001..016` and Batch 6 IDs `DT-06-001..007` are merged.
+4. Master Development Target Registry v1.3 is approved with 373 Targets (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6 + 1 Batch 7). Existing 349 records retain their IDs and ownership; Batch 5 IDs `DT-05-001..016` and Batch 6 IDs `DT-06-001..007` are merged.
 5. Six Target Types: Skill, Knowledge, Awareness, Capacity, Value / Disposition, Habit / Behavior.
 6. Each Target has one Primary Factor; Component is optional; Related Factors require rationale.
 7. TAM-01 remains Development Conditions (Attachment Security, Psychological Safety, Supportive Caregiving, Relational Trust), not a Target list.
@@ -50,6 +50,15 @@
 
 These decisions do not change any Factor ID, name, Component or Target record. New mapping records stay unapproved until the Product Owner reviews them.
 
+## Batch 7 and folder move (2026-12-24)
+
+| Change | Detail |
+|---|---|
+| TAX-CP-09 | `DT-07-001` Self-Worth Recognition under TAM-02, type Value / Disposition. Approved / merged into Registry v1.3 |
+| Folder | Approved registries moved from `change-proposal/` to `Database-design-document/bang-01-con-nguoi.taxonomy/`. `change-proposal/` keeps only changes that are not approved yet |
+| File names | No version number in file names; the version is inside each file and in git history |
+| Old reports | 2 Report, 3 Review, 1 PendingReview and 1 Backlog file removed after their open points moved to `08_Viec_Con_Mo.md` |
+
 ## Current proposed changes — not yet approved
 
 | Proposal | Object | Proposed change | Status |
@@ -65,19 +74,19 @@ These decisions do not change any Factor ID, name, Component or Target record. N
 
 ## Version rules
 
-- Batch 5 IDs `DT-05-001…DT-05-016` are approved and active; Batch 6 IDs `DT-06-001…DT-06-007` likewise, in Master Registry v1.2.
-- Master Registry v1.2 contains 372 Targets; do not renumber or rewrite the existing 349 records.
+- Batch 5 IDs `DT-05-001…DT-05-016` are approved and active; Batch 6 IDs `DT-06-001…DT-06-007` and Batch 7 ID `DT-07-001` likewise, in Master Registry v1.3.
+- Master Registry v1.3 contains 373 Targets; do not renumber or rewrite the existing 349 records.
 - Any future Target removal/merge/split/rename requires a Change Proposal, impact analysis, alias/deprecation policy and Change Log.
 - No repository/database/Supabase update is implied by this document package.
 
 
 ## Governance classification
 
-This file is the controlled decision/change authority and historical record of approved Product Owner decisions. It is not a pending-review document: unresolved questions are listed with their status and are routed to the relevant `Review.*` or `PendingReview.*` artifact. Changes to this log are made only when a decision is confirmed or its status changes.
+This file is the controlled decision/change authority and historical record of approved Product Owner decisions. It is not a pending-review document: unresolved questions are listed with their status and are listed in `08_Viec_Con_Mo.md`. Changes to this log are made only when a decision is confirmed or its status changes.
 
 ## Current package status (2026-12-24)
 
-- Batch 5 and Batch 6 merges are complete at document level; Master Registry v1.2 is the sole canonical Target list.
+- Batch 5, 6 and 7 merges are complete at document level; Master Registry v1.3 is the sole canonical Target list.
 - The separate Batch 5 proposal is not kept in this repository and is not a parallel canonical source.
-- Cross-taxonomy audit remains pending human review; Taxonomy is not globally frozen.
+- Open points from the cross-taxonomy audit are in `08_Viec_Con_Mo.md`; Taxonomy is not globally frozen.
 - No Git, repository, database or Supabase mutation is included in this package.

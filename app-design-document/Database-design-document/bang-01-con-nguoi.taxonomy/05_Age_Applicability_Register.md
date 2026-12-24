@@ -1,10 +1,10 @@
-# Age Applicability Register v0.3
+# Age Applicability Register v0.4
 
-> Converted from `05_Age_Applicability_Register.v0_2.xlsx` to Markdown for package consistency. Cell values and review statuses are preserved; this conversion does not constitute age-applicability validation or approval. v0.3 (2026-12-24) adds the 7 Batch 6 Targets as `NOT_REVIEWED`.
+> Converted from `05_Age_Applicability_Register.v0_2.xlsx` to Markdown for package consistency. Cell values and review statuses are preserved; this conversion does not constitute age-applicability validation or approval. v0.3 (2026-12-24) adds the 7 Batch 6 Targets; v0.4 (2026-12-24) adds `DT-07-001`. All as `NOT_REVIEWED`.
 
-## 1. Approved Master Registry — 372 Targets
+## 1. Approved Master Registry — 373 Targets
 
-- Rows: 372 Targets (excluding header).
+- Rows: 373 Targets (excluding header).
 - Current review status: all rows remain `NOT_REVIEWED` in the source workbook.
 - Age bands: AB-01 (0–5), AB-02 (6–10), AB-03 (11–14), AB-04 (15–17), AB-05 (18–23).
 - Applicability values are preserved as recorded; `RV` indicates pending review.
@@ -383,6 +383,7 @@
 | DT-06-005 | Responsible Animal Care | Skill | DS-04 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
 | DT-06-006 | Plant Growing & Care | Skill | DS-04 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
 | DT-06-007 | Everyday Natural Resource Conservation | Habit / Behavior | DUC-02 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-07-001 | Self-Worth Recognition | Value / Disposition | TAM-02 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required. Under 8: observe only, no self-rating (NG-312). |  |
 
 ## 2. Proposed CP Candidates (1)
 
