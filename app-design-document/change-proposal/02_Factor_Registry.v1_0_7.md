@@ -1,7 +1,7 @@
-# ParentBestPal — Factor Registry v1.0.6
+# ParentBestPal — Factor Registry v1.0.7
 
 **Ngày:** 24-12-2026 (bản hợp nhất đầu tiên 22-12-2026)  
-**Trạng thái:** 41 Factor; định nghĩa của 35 Factor đã được chủ sản phẩm duyệt ngày 24/12/2026, 6 Factor còn `In Review` (mục 8). Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
+**Trạng thái:** 41 Factor; cả 41 định nghĩa đã được chủ sản phẩm duyệt ngày 24/12/2026 (mục 8). Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
 **Baseline:** 7 Pillars / 41 Factors. Không thêm, xóa hoặc đổi mã Factor trong tài liệu này.
 
 ## 1. Quy tắc nguồn và trạng thái
@@ -87,11 +87,11 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 
 - **Pillar:** NM-02 — Tâm lý & Cảm xúc (Tâm)
 - **English label:** Self-awareness
-- **Definition:** Khả năng quan sát, nhận diện và gọi tên chính xác các trạng thái cảm xúc, nhu cầu ngầm và xu hướng phản ứng của bản thân.
+- **Definition:** Khả năng quan sát, nhận diện và gọi tên chính xác các trạng thái cảm xúc, nhu cầu ngầm và xu hướng phản ứng của bản thân. Bao gồm nhận ra giá trị của bản thân và sự tự tin bên trong vào năng lực của mình.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Definition Status:** In Review — knowledge-base Table 1 adds self-worth and inner confidence (Product Owner message 25/11/2026), not covered by this wording
+- **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
-- **Source status:** Historical Factor source row; wording normalized.
+- **Source status:** Historical Factor source row, extended with the Product Owner message of 25/11/2026.
 
 ### TAM-03 — Điều tiết & Quản lý cảm xúc
 
@@ -117,11 +117,11 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 
 - **Pillar:** NM-02 — Tâm lý & Cảm xúc (Tâm)
 - **English label:** Well-being, Gratitude & Positive Experience
-- **Definition:** Trạng thái hài lòng với hiện tại, biết trân trọng điều tốt đẹp đang có và nuôi dưỡng năng lượng tích cực từ bên trong.
+- **Definition:** Miền trải nghiệm well-being tích cực, gồm cảm nhận bình an/hài lòng, khả năng nhận ra và trân trọng điều có ý nghĩa/tốt đẹp, và trải nghiệm niềm vui trong đời sống. Không yêu cầu trẻ luôn tích cực, biết ơn trong mọi hoàn cảnh hoặc che giấu cảm xúc khó chịu.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.5
+- **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
-- **Source status:** Historical Factor source row; wording normalized.
+- **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
 
 ### DUC-01 — Trung thực & Chính trực
 
@@ -227,11 +227,11 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 
 - **Pillar:** TT-02 — Tư duy & Học tập (Trí)
 - **English label:** Language & Reading Comprehension
-- **Definition:** Năng lực tiếp nhận, hiểu và diễn đạt thông tin bằng ngôn ngữ nói, viết và ngoại ngữ; bao gồm đọc hiểu và tổ chức biểu đạt. Giao tiếp tương tác theo người nghe/bối cảnh giao thoa với GT-02.
+- **Definition:** Năng lực tiếp nhận, hiểu và tạo lập/diễn đạt thông tin bằng ngôn ngữ nói, viết và ngoại ngữ; bao gồm đọc hiểu, vốn ngôn ngữ và tổ chức biểu đạt. Trọng tâm là năng lực ngôn ngữ của cá nhân; lắng nghe thấu cảm và điều phối trao đổi hai chiều thuộc GT-01/GT-02 tùy outcome.
 - **Component mapping:** CMP-0022…CMP-0025
-- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.1
+- **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
-- **Source status:** Historical Factor source row; wording normalized.
+- **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
 
 ### TD-03 — Tư duy phản biện
 
@@ -277,11 +277,11 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 
 - **Pillar:** TT-02 — Tư duy & Học tập (Trí)
 - **English label:** Self-directed Learning
-- **Definition:** Khả năng tự chủ hoàn toàn quá trình học tập: từ xác định mục tiêu, tìm kiếm tài liệu, hệ thống hóa đến vận dụng kiến thức vào thực tế.
+- **Definition:** Khả năng chủ động tham gia và điều phối quá trình học tập ở mức phù hợp với độ tuổi và điều kiện hỗ trợ: xác định điều cần học, lựa chọn/tìm kiếm nguồn lực, theo dõi mức hiểu, điều chỉnh cách học và vận dụng kiến thức. Tự học không đòi hỏi độc lập hoàn toàn hoặc không cần hướng dẫn.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.3
+- **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
-- **Source status:** Historical Factor source row; wording normalized.
+- **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
 
 ### TD-08 — Cảm thụ thẩm mỹ & Nghệ thuật
 
@@ -317,11 +317,11 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 
 - **Pillar:** TT-03 — Tương tác & Dẫn dắt (Xã hội)
 - **English label:** Communication & Expression
-- **Definition:** Khả năng hình thành và biểu đạt suy nghĩ, cảm xúc, nhu cầu, ý tưởng hoặc thông tin của bản thân bằng lời nói, văn bản, ngôn ngữ cơ thể hay phương thức phù hợp khác; đồng thời điều chỉnh cách biểu đạt để thông điệp dễ hiểu trong bối cảnh giao tiếp. Trọng tâm của Factor là năng lực biểu đạt từ phía người truyền đạt; việc trao đổi hai chiều, tiếp nhận và phản hồi thông tin là bối cảnh sử dụng, không làm mất đi ranh giới giữa Expression và Empathic Listening (GT-01).
+- **Definition:** Khả năng hình thành và truyền đạt suy nghĩ, cảm xúc, nhu cầu, ý tưởng hoặc thông tin của bản thân bằng lời nói, văn bản, ngôn ngữ cơ thể hay phương thức phù hợp khác; điều chỉnh cách biểu đạt theo người nhận và bối cảnh để thông điệp có thể được hiểu. GT-02 tập trung vào năng lực tạo và gửi thông điệp; lắng nghe/diễn giải thông điệp từ người khác thuộc GT-01. Trao đổi hai chiều là bối cảnh sử dụng, không phải điều kiện để mọi biểu hiện GT-02 đều được xem là giao tiếp tương tác hoàn chỉnh.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
-- **Source status:** Historical Factor source row; wording normalized.
+- **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
 
 ### GT-03 — Hợp tác & Làm việc nhóm
 
@@ -427,11 +427,11 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 
 - **Pillar:** TT-04 — Thực thi, Đời sống & Công nghệ
 - **English label:** Digital Well-being
-- **Definition:** Khả năng chủ động thiết lập ranh giới lành mạnh với thiết bị công nghệ, làm chủ thời gian màn hình để bảo vệ sức khỏe và đời sống thực.
+- **Definition:** Khả năng xây dựng và điều chỉnh cách sử dụng công nghệ số cân bằng với nhu cầu sức khỏe, học tập, nghỉ ngơi, quan hệ và hoạt động ngoại tuyến; nhận biết tác động của môi trường số và thiết lập ranh giới phù hợp. Không giản lược Digital Well-being thành tổng thời gian màn hình hoặc quy trách nhiệm cho trẻ khi quyền kiểm soát thiết bị thuộc người lớn.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.6
+- **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
-- **Source status:** Historical Factor source row; wording normalized.
+- **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
 
 ## 2A. Provenance and approval clarification
 
@@ -543,15 +543,16 @@ A complete 41-Factor definition review has been performed. The findings, six pro
 
 ---
 
-## 8. Product Owner approval of definitions — 2026-12-24 (v1.0.6)
+## 8. Product Owner approval of definitions — 2026-12-24 (v1.0.6, v1.0.7)
 
-- **Approved (35):** the wording in this Registry for every Factor except the six below. No definition text was changed in this version.
-- **In Review (6):** the approval did not say which of two existing wordings to keep.
+- **v1.0.6:** 35 definitions approved with the wording then in this Registry. Six stayed `In Review` because two wordings existed.
+- **v1.0.7:** the Product Owner chose the wording for those six. **All 41 definitions are now `Approved`.**
 
-| Factor | Why two wordings | Other wording |
-|---|---|---|
-| TD-02, GT-02, TD-07, TAM-05, DS-08 | Factor Definition Review v0.1 proposed a rewrite | `Review.Factor_Definitions.v0_1.md` §3.1, 3.2, 3.3, 3.5, 3.6 |
-| TAM-02 | Table 1 also covers self-worth and inner confidence (Product Owner message, 25/11/2026) | Table 1, sheet "Yếu tố" |
+| Factor | Wording chosen |
+|---|---|
+| TD-02, GT-02, TD-07, TAM-05, DS-08 | The rewrite in `Review.Factor_Definitions.v0_1.md` §3.1, 3.2, 3.3, 3.5, 3.6 |
+| TAM-02 | The previous wording plus self-worth and inner confidence (Product Owner message, 25/11/2026) |
 
 - TD-08 is approved with the Gate A wording above. The rewrite in `Review.Factor_Definitions.v0_1.md` §3.4 and a new English label are not adopted.
 - Factor IDs, names, Pillars, Components and Targets are unchanged.
+- Approval of definitions does not freeze the taxonomy: age applicability and Target operationalization remain open.
