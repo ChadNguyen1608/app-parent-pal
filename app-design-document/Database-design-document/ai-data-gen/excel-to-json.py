@@ -416,23 +416,6 @@ def tuoi(v, r, row, col):
     return [('age_min', lo), ('age_max', None if hi == 18 and r.get('age_max') is None else hi)]
 
 
-def targets(kind):
-    tag = '(Gốc)' if kind == 'goc' else '(Nhánh)'
-
-    def f(v, r, row, col):
-        codes = names_to_codes(v, LK_E, L, row, col)
-        if codes is None:
-            return None
-        old = r.get('targets') or []
-        cur = [t.split()[0] for t in old if tag in t]
-        if cur == codes:
-            return []
-        keep = [t for t in old if tag not in t]
-        new = [next((t for t in old if t.startswith(c + ' ') and tag in t), f'{c} {next(e["name"] for e in E if e["code"] == c)} {tag}') for c in codes]
-        return [('targets', (new + keep) if kind == 'goc' else (keep + new))]
-    return f
-
-
 def mh_phu(v, r, row, col):
     codes = names_to_codes(v, LK_M, L, row, col, ', ')
     if codes is None:
@@ -442,13 +425,13 @@ def mh_phu(v, r, row, col):
 
 
 sync('knowledge.hoat_dong.v5.json', A, 'code', rows, L, {
-    'Hoạt động': RENAME(), 'Tên cũ': ten_cu, 'Tuổi': tuoi, 'Mục tiêu chính': targets('goc'), 'Mục tiêu phụ': targets('nhanh'),
+    'Hoạt động': RENAME(), 'Tên cũ': ten_cu, 'Tuổi': tuoi,
     'Tổ chức': T('to_chuc'), 'Tính chất': T('tinh_chat'), 'Động/Tĩnh': T('dong_tinh'),
     'Phương pháp chính': REF('mh_chinh', lambda: LK_M, lambda: L, many=False), 'Phương pháp phụ': mh_phu,
     'Hướng dẫn triển khai': T('huong_dan_trien_khai'), 'Quy tắc an toàn': BUL('quy_tac_an_toan'),
     'Dụng cụ – kỹ thuật': REF('cong_cu_kem', lambda: LK_T, lambda: L),
     'Chủ đề môn học': LST('chu_de', ', ')},
-    new_record=lambda k: {'code': k, 'group': k.split('-')[0], 'targets': [], 'bai_luyen': [], 'cong_cu_kem': [], 'chu_de': [],
+    new_record=lambda k: {'code': k, 'group': k.split('-')[0], 'bai_luyen': [], 'cong_cu_kem': [], 'chu_de': [],
                           'trang_thai': 'moi_nhap'})
 comments(rows, L)
 fill_all()
@@ -544,7 +527,7 @@ red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'X�
     'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai', 'Ít va đập': 'it_va_dap',
     'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
 red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động (', 'Mã', {
-    'Hoạt động': 'name', 'Tuổi': 'age_min', 'Mục tiêu chính': 'targets', 'Mục tiêu phụ': 'targets', 'Tổ chức': 'to_chuc',
+    'Hoạt động': 'name', 'Tuổi': 'age_min', 'Tổ chức': 'to_chuc',
     'Tính chất': 'tinh_chat', 'Động/Tĩnh': 'dong_tinh', 'Phương pháp chính': 'mh_chinh', 'Phương pháp phụ': 'mh_phu',
     'Hướng dẫn triển khai': 'huong_dan_trien_khai', 'Quy tắc an toàn': 'quy_tac_an_toan', 'Dụng cụ – kỹ thuật': 'cong_cu_kem',
     'Chủ đề môn học': 'chu_de'})

@@ -470,6 +470,91 @@
   "vai_tro": "supporting"
  },
  {
+  "ma_hd": "HD03-01",
+  "component": "CMP-0006",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-01",
+  "component": "CMP-0008",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-02",
+  "component": "CMP-0008",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-03",
+  "component": "CMP-0006",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-05",
+  "component": "CMP-0006",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-05",
+  "component": "CMP-0009",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-05",
+  "component": "CMP-0030",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-06",
+  "component": "CMP-0006",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-06",
+  "component": "CMP-0015",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-06",
+  "component": "CMP-0029",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-07",
+  "component": "CMP-0023",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-07",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-09",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-09",
+  "component": "CMP-0008",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-10",
+  "component": "CMP-0001",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD03-10",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD03-10",
+  "component": "CMP-0008",
+  "vai_tro": "primary"
+ },
+ {
   "ma_hd": "HD04-01",
   "component": "CMP-0006",
   "vai_tro": "supporting"
@@ -670,6 +755,11 @@
   "vai_tro": "supporting"
  },
  {
+  "ma_hd": "HD06-01",
+  "component": "CMP-0009",
+  "vai_tro": "primary"
+ },
+ {
   "ma_hd": "HD06-02",
   "component": "CMP-0009",
   "vai_tro": "supporting"
@@ -687,6 +777,21 @@
  {
   "ma_hd": "HD06-04",
   "component": "CMP-0013",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD06-05",
+  "component": "CMP-0031",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD06-06",
+  "component": "CMP-0017",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD06-08",
+  "component": "CMP-0018",
   "vai_tro": "primary"
  },
  {

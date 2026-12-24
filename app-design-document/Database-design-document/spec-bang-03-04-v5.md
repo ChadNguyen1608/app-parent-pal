@@ -2,8 +2,8 @@
 
 Trạng thái: bản nháp tốt nhất sau phản biện độc lập (67 mục). Đã áp dụng quyết định của người duyệt ngày 27/11.
 
-Cập nhật 24/12/2026 (D-97):
-- **Mục tiêu chính, Mục tiêu phụ** (cột Excel; trường `targets` trong JSON) là **Legacy**. Vẫn dùng cho tới khi có thay thế; sẽ thay bằng mapping hoạt động – Target (mục 8) khi mapping được duyệt.
+Cập nhật 24/12/2026 (D-97, D-98):
+- **Đã bỏ Mục tiêu chính, Mục tiêu phụ** (cột Excel; trường `targets` trong JSON hoạt động, dạng Gốc / Nhánh). Thay bằng mapping hoạt động – Target (mục 8): Primary là mục tiêu chính, Supporting là mục tiêu phụ. Trường `targets` của dụng cụ – kỹ thuật và `goc` của bài luyện không đổi.
 - Bỏ trường `tai` (cột "Tải", sheet Xếp lịch): đã thay bằng hỗn hợp rèn luyện – giải trí – nghỉ (QD-37). Trường `tai` trong `packages/scheduler` là của khối lịch, không liên quan.
 - Bỏ trường `yeu_to_qua_bai_luyen` trong JSON hoạt động: tính lại được từ `goc` của bài luyện.
 
@@ -128,7 +128,7 @@ Ràng buộc: mọi CC mà một bài luyện dùng phải có trong `cong_cu_ke
   - bài "Ra quyết định" cho mầm non;
   - hoạt động cho 0–3 tuổi, dậy thì, ôn thi, bắt nạt.
 - Phần tình huống: hoàn thiện SIT-26..35.
-- Bảng ưu tiên kỹ năng (UT v1.1) chỉ ra thêm: TQ-02, TQ-04, DS-01, DS-03, GT-01 chưa có hoạt động nào nhận làm Gốc; DS-04 chưa có bài luyện (`spec-bang-uu-tien-ky-nang.md` mục 8).
+- Bảng ưu tiên kỹ năng (UT v1.1) chỉ ra thêm: TAM-04 chưa có hoạt động nào rèn chính; DS-04, TD-09 chưa có bài luyện (`spec-bang-uu-tien-ky-nang.md` mục 8).
 
 ## 7. Ảnh hưởng tới bộ gợi ý
 `recommend_v2.load(5)` trả thêm trường `an_toan`. Bài luyện đã bỏ không còn gắn vào hoạt động nào.
@@ -137,14 +137,16 @@ So với v4, top 5 chỉ đổi ở 2/19 câu thử:
 - câu về tính nhẩm nay ra "Luyện tính nhẩm ngắn mỗi ngày";
 - câu về tiếng Anh có thêm "Nói tiếng Anh cùng con".
 
-## 8. Mapping hoạt động – Target (24/12/2026, D-97)
+## 8. Mapping hoạt động – Target (24/12/2026, D-97, D-98)
 
-Trạng thái: **AI soạn, tất cả chờ duyệt**. 90 hoạt động, 570 liên kết: 187 Primary, 329 Supporting, 54 Suggested.
+AI soạn. Đủ 104 hoạt động, 661 liên kết: 216 Primary, 381 Supporting, 64 Suggested.
+- **Đã duyệt** (chủ sản phẩm, 24/12/2026): 570 liên kết của 90 hoạt động.
+- **Chờ duyệt:** 91 liên kết của 14 hoạt động nghệ thuật, thiên nhiên (mục 8.5).
 
 ### 8.1 Cấu trúc
 | Phần | Ở đâu | Ai sửa |
 |---|---|---|
-| Danh mục 365 Target, 30 Component | `knowledge.target.v1.json`, `knowledge.component.v1.json`, sinh từ Registry bằng `taxonomy-to-json.py` | Sửa ở Registry, không sửa JSON |
+| Danh mục 372 Target, 30 Component | `knowledge.target.v1.json`, `knowledge.component.v1.json`, sinh từ Registry bằng `taxonomy-to-json.py` | Sửa ở Registry, không sửa JSON |
 | Mapping | Sheet "Hoạt động – Target" của Excel Bảng 3 → `knowledge.hoat_dong_target.v1.json` (`ma_hd`, `ma_target`, `vai_tro`, `ly_do`, `trang_thai`, `ai_suy_ra`) | Người duyệt sửa Excel |
 | Component của hoạt động | `knowledge.hoat_dong_component.v1.json` (`ma_hd`, `component`, `vai_tro` mạnh nhất) | Không ai: tính từ Target Primary và Supporting, không tính Suggested |
 
@@ -172,13 +174,14 @@ Khóa của một liên kết là cặp mã hoạt động + mã Target; một c
 4. Bỏ liên kết: xóa dòng. Thêm liên kết: thêm dòng.
 5. Chạy `excel-to-json.py --write`, rồi `kb-audit.py`.
 
-### 8.5 Hoạt động chưa mapping
-14 hoạt động chờ quyết định về 8 Target nghệ thuật, thiên nhiên đang là ứng viên (`CP-ART`, `CP-NAT`), chưa có mã chính thức. Gán bây giờ thì thiếu đúng Target chính của chúng:
+### 8.5 Hoạt động nối sau, chờ duyệt
+14 hoạt động nối sau khi 7 Target nghệ thuật, thiên nhiên được duyệt (`DT-06-001`…`007`):
 - HD03-01 đến HD03-10 (âm nhạc, mỹ thuật, kịch, múa, sáng tác);
 - HD06-01 Đi bộ giác quan, HD06-05 Làm vườn, HD06-06 Chăm sóc vật nuôi, HD06-08 Sống xanh.
 
-Danh sách này nằm ở `CHO_MAPPING` trong `kb-audit.py`; gán xong hoạt động nào thì bỏ khỏi danh sách.
+Hoạt động mới bắt buộc có mapping: thiếu thì `kb-audit.py` báo lỗi, vì mục tiêu và trụ cột chỉ còn lấy từ đây.
 
 ### 8.6 Còn mở
-- Yếu tố chưa có Target Primary nào: TAM-04, DUC-02 (chỉ có Supporting, Suggested), TD-08 (chờ 14 hoạt động trên). TAM-01 là điều kiện phát triển, không có Target.
-- Cấp tương đồng (`cap-tuong-dong.py`) và độ phủ Gốc vẫn đọc `targets` cũ cho tới khi mapping duyệt đủ.
+- TAM-04 Khả năng phục hồi tâm lý (nhóm B) chưa có hoạt động nào rèn chính, chỉ có 7 hoạt động rèn phụ. TAM-01 là điều kiện phát triển, không có Target.
+- Trụ cột ở cấp tương đồng 4, 5 (`cap-tuong-dong.py`) và độ phủ (`kb-audit.py`) lấy từ Target Primary. So với cách cũ: 35 trong 9.045 cặp biến thể đổi từ cấp 4 sang cấp 5.
+- `CP-NAT-07` chưa được nhận vì gần trùng `DT-03-105`.

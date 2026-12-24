@@ -1,5 +1,7 @@
 # ParentBestPal — Taxonomy Workstream Execution Report v0.5
 
+> **Cập nhật 24/12/2026:** tài liệu này chụp hiện trạng ở Master Registry v1.1 (365 Target, 8 ứng viên). Bản hiện hành là v1.2 (372 Target): 7 ứng viên đã duyệt thành `DT-06-001..007`, còn `CP-NAT-07`. Xem `DecisionLog.09` v1.2.
+
 **Date:** 2026-12-23  
 **Scope:** Complete the agreed taxonomy work through Steps 1–6: Factor Registry Review, Component Registry Review, Batch 5 Review, Age Applicability, Cross-Taxonomy Audit, Taxonomy Validation.
 **Overall:** `STEPS_1_TO_6_DOCUMENT_REVIEW_COMPLETE / BATCH5_MERGED / TAXONOMY_NOT_FROZEN`

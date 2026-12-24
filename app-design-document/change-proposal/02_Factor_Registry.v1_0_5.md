@@ -488,7 +488,7 @@ The Product Owner confirmed approval of the Factor Definition Review workstream 
 ## Change Log — v1.0.4 (2026-12-23)
 
 - TD-08 scope expanded in accordance with the Product Owner-approved Gate A decision: appreciation/knowledge plus technique development, artistic creation/iterative revision, and performance/presentation.
-- Batch 5 Targets `DT-05-014..016` are merged in Master Registry v1.1. The separate technique/creation/performance candidates `CP-ART-04/05/06` remain candidates until Gate C.
+- Batch 5 Targets `DT-05-014..016` are merged in Master Registry v1.1. The separate technique/creation/performance candidates `CP-ART-04/05/06` were approved on 2026-12-24 as `DT-06-001..003`.
 - No Factor IDs, names or Pillar ownership changed.
 
 

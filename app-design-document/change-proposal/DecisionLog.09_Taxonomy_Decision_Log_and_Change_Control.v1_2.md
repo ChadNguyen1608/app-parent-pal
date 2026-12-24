@@ -1,15 +1,15 @@
-# ParentBestPal — Taxonomy Decision Log & Change Control v1.1
+# ParentBestPal — Taxonomy Decision Log & Change Control v1.2
 
-**Document version:** 1.1  
+**Document version:** 1.2  
 **Updated:** 2026-12-24  
-**Baseline:** Master Development Target Registry v1.1 (365 approved Targets)
+**Baseline:** Master Development Target Registry v1.2 (372 approved Targets)
 
 ## Confirmed / preserved
 
 1. 7 Pillars / 41 Factors remain the baseline; no Pillar/Factor is added, removed or renumbered.
 2. 30 active Components: CMP-0001…CMP-0009 and CMP-0011…CMP-0031. CMP-0010 is inactive; legacy record only.
 3. Component is an independent taxonomy; it is not a mandatory child level of Factor.
-4. Master Development Target Registry v1.1 is approved with 365 Targets (349 Batch 1–4 + 16 Batch 5). Existing 349 records retain their IDs and ownership; Batch 5 IDs `DT-05-001..016` are merged.
+4. Master Development Target Registry v1.2 is approved with 372 Targets (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6). Existing 349 records retain their IDs and ownership; Batch 5 IDs `DT-05-001..016` and Batch 6 IDs `DT-06-001..007` are merged.
 5. Six Target Types: Skill, Knowledge, Awareness, Capacity, Value / Disposition, Habit / Behavior.
 6. Each Target has one Primary Factor; Component is optional; Related Factors require rationale.
 7. TAM-01 remains Development Conditions (Attachment Security, Psychological Safety, Supportive Caregiving, Relational Trust), not a Target list.
@@ -26,7 +26,15 @@
 | TAX-CP-04 | `DT-05-011..013` under TD-04 | Approved / merged into Registry v1.1 |
 | TAX-CP-05 | `DT-05-014..016` under TD-08 | Approved / merged into Registry v1.1 |
 
-The 8 arts/nature `CP-*` candidates remain outside the 365 approved Targets and do not receive official `DT-` IDs at this stage.
+## Batch 6 — approved and merged (2026-12-24)
+
+| Change | Targets | Disposition |
+|---|---|---|
+| TAX-CP-06 | `DT-06-001..003` under TD-08 (from `CP-ART-04/05/06`) | Approved / merged into Registry v1.2 |
+| TAX-CP-07 | `DT-06-004` under TD-05; `DT-06-005..006` under DS-04 (from `CP-NAT-02/03/04`) | Approved / merged into Registry v1.2 |
+| TAX-CP-08 | `DT-06-007` under DUC-02 (from `CP-NAT-05`) | Approved / merged into Registry v1.2 |
+
+`CP-NAT-07` is not approved because of its overlap with `DT-03-105 Value-aligned Action`; it keeps no `DT-` ID.
 
 ## Activity mapping decisions (2026-12-24)
 
@@ -35,16 +43,18 @@ The 8 arts/nature `CP-*` candidates remain outside the 365 approved Targets and 
 | Mapping order | Activity ↔ Target mapping proceeds before per-Target Age Applicability review. Scheduling filters age by Activity variant. |
 | Mapping roles | `Primary`, `Supporting`, `Suggested` ("Gợi ý bổ trợ"). `Suggested` is optional advice only. |
 | Component | Derived from the mapped Target, not assigned separately. |
-| Old Activity goal fields | Kept as Legacy until the new mapping is approved. |
+| Old Activity goal fields | Kept as Legacy until the new mapping is approved. **Removed 2026-12-24** after the approval below. |
+| Mapping approval | 570 links of 90 Activities approved by the Product Owner on 2026-12-24. Links of the remaining 14 Activities were added afterwards and await review. |
 | TD-09 | Added to skill-priority row UT-B04 (Quản lý thời gian, tự kiềm chế). |
 
-These decisions do not change any Factor, Component or Target record. Mapping records created from them stay unapproved until reviewed.
+These decisions do not change any Factor, Component or Target record. Mapping records stay unapproved until the Product Owner reviews them.
 
 ## Current proposed changes — not yet approved
 
 | Proposal | Object | Proposed change | Status |
 |---|---|---|---|
-| GATE-C-ART-NAT | TD-08 / environment | Resolve the 8 remaining arts/nature `CP-*` candidates and their Factor ownership / overlap boundaries | Pending review |
+| GATE-C-NAT-07 | DUC-05 / environment | `CP-NAT-07` Environmental Stewardship & Collective Action: a separate Target only if evidence is distinct from `DT-03-105` | Not approved 2026-12-24; may be reopened |
+| BANG-1-DEF | THAN-04, TAM-03, TD-08 | Align the older definitions in knowledge-base Table 1 with the Factor Registry, together with approval of Factor definitions | Agreed 2026-12-24; waits for definition approval |
 
 ## Superseded / historical sources
 
@@ -55,8 +65,8 @@ These decisions do not change any Factor, Component or Target record. Mapping re
 
 ## Version rules
 
-- Batch 5 IDs `DT-05-001…DT-05-016` are approved and active in Master Registry v1.1.
-- Master Registry v1.1 contains 365 Targets; do not renumber or rewrite the existing 349 records.
+- Batch 5 IDs `DT-05-001…DT-05-016` are approved and active; Batch 6 IDs `DT-06-001…DT-06-007` likewise, in Master Registry v1.2.
+- Master Registry v1.2 contains 372 Targets; do not renumber or rewrite the existing 349 records.
 - Any future Target removal/merge/split/rename requires a Change Proposal, impact analysis, alias/deprecation policy and Change Log.
 - No repository/database/Supabase update is implied by this document package.
 
@@ -67,7 +77,7 @@ This file is the controlled decision/change authority and historical record of a
 
 ## Current package status (2026-12-24)
 
-- Batch 5 merge is complete at document level; Master Registry v1.1 is the sole canonical Target list.
+- Batch 5 and Batch 6 merges are complete at document level; Master Registry v1.2 is the sole canonical Target list.
 - The separate Batch 5 proposal is not kept in this repository and is not a parallel canonical source.
 - Cross-taxonomy audit remains pending human review; Taxonomy is not globally frozen.
 - No Git, repository, database or Supabase mutation is included in this package.

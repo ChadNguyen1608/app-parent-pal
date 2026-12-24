@@ -1,7 +1,7 @@
-# ParentBestPal — Taxonomy Model & Data Contracts v1.1
+# ParentBestPal — Taxonomy Model & Data Contracts v1.2
 
 **Status:** Review baseline; architecture rules consolidated from approved decisions.  
-**Updated:** 2026-12-24 — counts aligned with Master Development Target Registry v1.1 (365 Targets); Activity mapping roles added (section 3A).
+**Updated:** 2026-12-24 — counts aligned with Master Development Target Registry v1.2 (372 Targets); Activity mapping roles in section 3A.
 
 ## 1. Purpose
 
@@ -47,7 +47,7 @@ Quyết định của Product Owner, 24/12/2026. Mỗi liên kết Activity ↔ 
 
 | Role | Tên hiển thị | Ý nghĩa | Dùng để |
 |---|---|---|---|
-| `Primary` | Mục tiêu chính | Hoạt động rèn trực tiếp Target này | Xác định mục tiêu chính, trụ cột, theo dõi "Mục tiêu phát triển" |
+| `Primary` | Mục tiêu chính | Hoạt động rèn trực tiếp Target này | Xác định mục tiêu chính và trụ cột |
 | `Supporting` | Mục tiêu phụ | Có rèn, không phải trọng tâm | Mục tiêu phụ |
 | `Suggested` | Gợi ý bổ trợ | Hoạt động không rèn đủ Target này; nên có hoạt động khác đi kèm | Chỉ để gợi ý thêm |
 
@@ -64,10 +64,10 @@ TAM-01 `Sự gắn bó & An toàn tâm lý` tiếp tục được biểu diễn 
 - 7 Pillars.
 - 41 Factors.
 - 30 Active Components (CMP-0010 retired from Active Registry; legacy only).
-- 365 approved Development Targets (349 Batch 1–4 + 16 Batch 5).
-- 130 Target-to-Component assignments; 235 direct Factor-to-Target assignments.
+- 372 approved Development Targets (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6).
+- 130 Target-to-Component assignments; 242 direct Factor-to-Target assignments.
 - 40 Factors have one or more Target records; no Factor has a Target decomposition gap; TAM-01 is represented as Development Conditions.
-- 8 arts/nature `CP-*` candidates remain outside the approved set and have no `DT-` ID.
+- 1 candidate, `CP-NAT-07`, remains outside the approved set and has no `DT-` ID.
 
 ## 6. Not in scope for this package
 

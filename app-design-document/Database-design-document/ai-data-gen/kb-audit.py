@@ -37,8 +37,6 @@ DT = {t['ma']: t for t in load('knowledge.target.v1.json')}
 CMP = {c['ma']: c for c in load('knowledge.component.v1.json')}
 MP = load('knowledge.hoat_dong_target.v1.json')
 HC = load('knowledge.hoat_dong_component.v1.json')
-# Hoạt động chưa làm mapping: chờ quyết định về 8 Target nghệ thuật, thiên nhiên đang là ứng viên CP- (D-97)
-CHO_MAPPING = {f'HD03-{i:02d}' for i in range(1, 11)} | {'HD06-01', 'HD06-05', 'HD06-06', 'HD06-08'}
 
 REG = {
     'HD': {a['code'] for a in A},
@@ -144,8 +142,9 @@ for hd in sorted(vt):
     for r, (lo, hi) in GIOI_HAN.items():
         if not lo <= len(vt[hd][r]) <= hi:
             ERR.append(f'knowledge.hoat_dong_target.v1.json {hd}: có {len(vt[hd][r])} {r}, phải từ {lo} đến {hi}')
-    if hd in CHO_MAPPING:
-        WARN.append(f'{hd} đã có mapping nhưng còn trong danh sách chờ (CHO_MAPPING ở kb-audit.py)')
+chua_map = [a['code'] for a in LIVE if a['code'] not in vt]
+if chua_map:  # thuật toán đọc mục tiêu, trụ cột từ mapping, nên hoạt động nào cũng phải có (D-98)
+    ERR.append(f'knowledge.hoat_dong_target.v1.json: hoạt động chưa có mapping Target: {chua_map}')
 # Component của hoạt động phải đúng bằng phần suy từ mapping
 suy = {}
 for x in MP:
@@ -175,27 +174,24 @@ nhom = {}
 for u in UT['ut']:
     for y in u.get('yeu_to') or []:
         nhom.setdefault(y, u['nhom'])
-goc = defaultdict(lambda: defaultdict(int))
+prim = defaultdict(lambda: defaultdict(int))
 for a in LIVE:
-    t = a['targets'] if isinstance(a['targets'], list) else [a['targets']]
-    for x in t:
-        if '(Gốc)' in x:
-            y = x.split()[0]
-            for cap, (lo, hi) in CAP.items():
-                if (a.get('age_min') or 0) <= hi and (a.get('age_max') or 99) >= lo:
-                    goc[y][cap] += 1
+    for y in {DT[m]['yeu_to'] for m in vt[a['code']]['primary'] if m in DT}:
+        for cap, (lo, hi) in CAP.items():
+            if (a.get('age_min') or 0) <= hi and (a.get('age_max') or 99) >= lo:
+                prim[y][cap] += 1
 print('== Độ phủ')
 print(f'  Hoạt động đang dùng: {len(LIVE)}; mã đề xuất giữ chỗ trong chuyên đề: {len(DE_XUAT)}; có hỗn hợp: {sum(1 for a in LIVE if a.get("hon_hop_ren_luyen") is not None)}; '
       f'có nét chính: {sum(1 for a in LIVE if a.get("net_chinh"))}; còn ô đỏ: {sum(1 for a in LIVE if a.get("ai_suy_ra"))}')
 print(f'  Yếu tố Bảng 1 có dòng UT: {sum(1 for e in E if e["code"] in nhom)}/{len(E)}')
-noG = [e['code'] for e in E if nhom.get(e['code']) in ('A', 'B') and not goc[e['code']]]
-print(f'  Yếu tố nhóm A, B chưa có hoạt động Gốc: {noG or "không có"}')
-if noG:
-    WARN.append(f'yếu tố nhóm A, B chưa có hoạt động Gốc: {noG}')
-empty = [(e['code'], c) for e in E for c in CAP if not goc[e['code']][c]]
-print(f'  Ô yếu tố × cấp học chưa có hoạt động Gốc: {len(empty)}' + (f' ({", ".join(f"{y}/{c}" for y, c in empty[:12])}{"…" if len(empty) > 12 else ""})' if empty else ''))
-one = sorted(e['code'] for e in E if 0 < sum(goc[e['code']].values()) and max(goc[e['code']].values()) == 1)
-print(f'  Yếu tố chỉ có 1 hoạt động Gốc ở mỗi cấp: {len(one)}')
+no_p = [e['code'] for e in E if nhom.get(e['code']) in ('A', 'B') and not prim[e['code']]]
+print(f'  Yếu tố nhóm A, B chưa có hoạt động rèn chính (Primary): {no_p or "không có"}')
+if no_p:
+    WARN.append(f'yếu tố nhóm A, B chưa có hoạt động rèn chính (Primary): {no_p}')
+empty = [(e['code'], c) for e in E for c in CAP if not prim[e['code']][c]]
+print(f'  Ô yếu tố × cấp học chưa có hoạt động rèn chính (Primary): {len(empty)}' + (f' ({", ".join(f"{y}/{c}" for y, c in empty[:12])}{"…" if len(empty) > 12 else ""})' if empty else ''))
+one = sorted(e['code'] for e in E if 0 < sum(prim[e['code']].values()) and max(prim[e['code']].values()) == 1)
+print(f'  Yếu tố chỉ có 1 hoạt động rèn chính ở mỗi cấp: {len(one)}')
 lack = [r[1] for r in TG if r[0] in ('A', 'B') and not all((r[i] or '').strip() for i in (7, 8, 9))]
 print(f'  Dòng mốc nhóm A, B thiếu mốc ở một cấp học (knowledge.muc_tieu_luong_3.v3.json): {lack or "không có"}')
 if BT:
@@ -212,13 +208,9 @@ for tuoi in (6, 10):
 print(f'  Hoạt động không thuộc nhóm trải nghiệm nào: {sum(1 for a in LIVE if not a.get("nhom_trai_nghiem"))}')
 
 # Mapping hoạt động – Target
-thieu = [a['code'] for a in LIVE if a['code'] not in vt]
 dem = Counter(x['vai_tro'] for x in MP)
 print(f'  Mapping hoạt động – Target: {len(vt)}/{len(LIVE)} hoạt động, {len(MP)} liên kết (' + ', '.join(f'{r} {dem[r]}' for r in GIOI_HAN)
       + f'), đã duyệt {sum(1 for x in MP if x["trang_thai"] == "da_duyet")}')
-print(f'  Chưa mapping, chờ quyết định Target nghệ thuật, thiên nhiên: {[h for h in thieu if h in CHO_MAPPING] or "không có"}')
-if [h for h in thieu if h not in CHO_MAPPING]:
-    WARN.append(f'hoạt động chưa có mapping Target (ngoài danh sách chờ): {[h for h in thieu if h not in CHO_MAPPING]}')
 co_p = {DT[x['ma_target']]['yeu_to'] for x in MP if x['vai_tro'] == 'primary' and x['ma_target'] in DT}
 print(f'  Yếu tố chưa có Target Primary nào: {[e["code"] for e in E if e["code"] not in co_p] or "không có"}')
 ren = defaultdict(set)

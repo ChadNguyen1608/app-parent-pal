@@ -1,10 +1,10 @@
-# Age Applicability Register v0.2
+# Age Applicability Register v0.3
 
-> Converted from `05_Age_Applicability_Register.v0_2.xlsx` to Markdown for package consistency. Cell values and review statuses are preserved; this conversion does not constitute age-applicability validation or approval.
+> Converted from `05_Age_Applicability_Register.v0_2.xlsx` to Markdown for package consistency. Cell values and review statuses are preserved; this conversion does not constitute age-applicability validation or approval. v0.3 (2026-12-24) adds the 7 Batch 6 Targets as `NOT_REVIEWED`.
 
-## 1. Approved Master Registry — 365 Targets
+## 1. Approved Master Registry — 372 Targets
 
-- Rows: 365 Targets (excluding header).
+- Rows: 372 Targets (excluding header).
 - Current review status: all rows remain `NOT_REVIEWED` in the source workbook.
 - Age bands: AB-01 (0–5), AB-02 (6–10), AB-03 (11–14), AB-04 (15–17), AB-05 (18–23).
 - Applicability values are preserved as recorded; `RV` indicates pending review.
@@ -376,20 +376,20 @@
 | DT-05-014 | Aesthetic Feature Recognition | Awareness | TD-08 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 5 newly approved; age applicability remains unvalidated. |  |
 | DT-05-015 | Artistic Interpretation & Appreciation | Skill | TD-08 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 5 newly approved; age applicability remains unvalidated. |  |
 | DT-05-016 | Art Forms, Styles & Context Knowledge | Knowledge | TD-08 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 5 newly approved; age applicability remains unvalidated. |  |
+| DT-06-001 | Artistic Technique Development | Skill | TD-08 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-06-002 | Artistic Creation & Iterative Development | Skill | TD-08 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-06-003 | Artistic Performance & Presentation | Skill | TD-08 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-06-004 | Ecological Systems & Human Environmental Impact Understanding | Knowledge | TD-05 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-06-005 | Responsible Animal Care | Skill | DS-04 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-06-006 | Plant Growing & Care | Skill | DS-04 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
+| DT-06-007 | Everyday Natural Resource Conservation | Habit / Behavior | DUC-02 | — | RV | RV | RV | RV | RV | NOT_REVIEWED | Per-target age evidence required; do not infer from Target name/Factor. Batch 6 newly approved; age applicability remains unvalidated. |  |
 
-## 2. Proposed CP Candidates (8)
+## 2. Proposed CP Candidates (1)
 
 > These candidates are proposals, not approved Master Registry Targets. Age-band descriptions are illustrative only and must not be treated as validated applicability.
 
 | Candidate ID | Candidate Name | Primary Factor proposal | Target Type proposal | Status | AB-01 (0-5) | AB-02 (6-10) | AB-03 (11-14) | AB-04 (15-17) | AB-05 (18-23) | Evidence / age caveat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CP-ART-04 | Artistic Technique Development | TD-08 | Skill | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
-| CP-ART-05 | Artistic Creation & Iterative Development | TD-08 | Skill | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
-| CP-ART-06 | Artistic Performance & Presentation | TD-08 | Skill | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
-| CP-NAT-02 | Ecological Systems & Human Environmental Impact Understanding | TD-05 | Knowledge | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
-| CP-NAT-03 | Responsible Animal Care | DS-04 | Skill | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
-| CP-NAT-04 | Plant Growing & Care | DS-04 | Skill | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
-| CP-NAT-05 | Everyday Natural Resource Conservation | DUC-02 | Habit / Behavior | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
 | CP-NAT-07 | Environmental Stewardship & Collective Action | DUC-05 | Habit / Behavior | PROPOSED | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Illustrative only | Opportunity-adjusted; access/safety/culture; CP-NAT-07 overlap review with DT-03-105. |
 
 ## 3. Codebook

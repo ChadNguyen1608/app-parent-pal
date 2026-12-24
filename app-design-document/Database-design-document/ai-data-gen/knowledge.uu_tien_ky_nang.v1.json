@@ -251,7 +251,7 @@
     "THCS": "THCS-B1",
     "THPT": "THPT-10.2, 11.10"
    },
-   "du_lieu_co": "BL; chưa có HĐ Gốc",
+   "du_lieu_co": "BL",
    "tieu_chi_dat": "1, 2, 4",
    "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
    "ghi_chu": "",
@@ -461,7 +461,7 @@
     "THCS": "THCS-A1, L9-H",
     "THPT": "THPT-10.1"
    },
-   "du_lieu_co": "BL; chưa có HĐ Gốc",
+   "du_lieu_co": "BL",
    "tieu_chi_dat": "1, 3, 4",
    "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
    "ghi_chu": "",
@@ -490,7 +490,7 @@
     "THCS": "THCS-A2",
     "THPT": "THPT-10.3"
    },
-   "du_lieu_co": "BL; chưa có HĐ Gốc",
+   "du_lieu_co": "BL",
    "tieu_chi_dat": "1, 2",
    "cach_ren": "Ít nhất một đợt mỗi học kỳ trong nhóm B",
    "ghi_chu": "",

@@ -1,12 +1,12 @@
 # ParentBestPal -- Master Development Target Registry
 
-**Version:** 1.1 -- Batch 5 merged (derived from approved v1.0 + approved Batch 5 Change Proposal)\
+**Version:** 1.2 -- Batch 6 merged (derived from v1.1 + 7 approved arts/nature candidates)\
 **Baseline source:** v1.0 approved 2026-12-22\
-**Status:** 365 Approved Development Target records (349 Batch 1–4 + 16 Batch 5). Batch 5 merged by explicit Product Owner instruction on 2026-12-23. The 349 pre-existing records retain their IDs, names, Target Types and Primary Factor/Component ownership.
+**Status:** 372 Approved Development Target records (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6). Batch 5 merged by explicit Product Owner instruction on 2026-12-23, Batch 6 on 2026-12-24. The 349 pre-existing records retain their IDs, names, Target Types and Primary Factor/Component ownership.
 
 ## Important status note
 
-Batch 1–5 are consolidated in this document. Batch 1–4 (349 records) remain unchanged. Batch 5 adds 16 records `DT-05-001..016` under THAN-01, THAN-02, TD-01, TD-04 and TD-08. The Batch 5 merge is a document-level Registry update; no repository, database or Supabase records have been changed.
+Batch 1–6 are consolidated in this document. Batch 1–4 (349 records) remain unchanged. Batch 5 adds 16 records `DT-05-001..016` under THAN-01, THAN-02, TD-01, TD-04 and TD-08. Batch 6 adds 7 records `DT-06-001..007` under TD-08, TD-05, DS-04 and DUC-02. The Batch 5 merge is a document-level Registry update; no repository, database or Supabase records have been changed.
 
 ## ID convention
 
@@ -84,7 +84,10 @@ unique and do not overlap.
   5                Nutrition, Sleep, Curiosity,       16 DT-05-001 --
                    Creativity & Arts                       DT-05-016
 
-  **Total**                                       **365** 
+  6                Arts Practice &                      7 DT-06-001 --
+                   Nature Care                            DT-06-007
+
+  **Total**                                       **372** 
   ------------------------------------------------------------------------
 
 ## Batch 1 -- Physical, Sensory, Safety & Daily Living
@@ -601,13 +604,36 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 - `DT-05-015` Artistic Interpretation & Appreciation --- **Skill**. Diễn giải và phản hồi về trải nghiệm/tác phẩm nghệ thuật bằng cảm nhận, quan sát và lý do phù hợp tuổi; chấp nhận nhiều cách diễn giải có căn cứ. Không đòi hỏi kiến thức chuyên gia.
 - `DT-05-016` Art Forms, Styles & Context Knowledge --- **Knowledge**. Nhận biết một số loại hình, chất liệu, phong cách và bối cảnh văn hóa/nghệ thuật phù hợp tuổi. Kiến thức này hỗ trợ cảm thụ, không thay thế trải nghiệm thưởng thức.
 
-**TD-08 scope clarification:** The accepted Gate A decision broadens TD-08 to include artistic technique development, artistic creation (including iterative revision), and artistic performance/presentation in addition to appreciation and knowledge. The three records above cover the Batch 5 appreciation/knowledge layer; the three separate `CP-ART-04/05/06` candidates operationalize technique, creation and performance and remain pending Gate C/official Target approval. They are not silently folded into `DT-05-014..016`.
+**TD-08 scope clarification:** The accepted Gate A decision broadens TD-08 to include artistic technique development, artistic creation (including iterative revision), and artistic performance/presentation in addition to appreciation and knowledge. The three records above cover the Batch 5 appreciation/knowledge layer; the three separate `CP-ART-04/05/06` candidates operationalize technique, creation and performance and were approved on 2026-12-24 as `DT-06-001..003` (Batch 6). They are not silently folded into `DT-05-014..016`.
 
 **Batch 5 boundary controls:** `DT-01-079` Food Hygiene and `DT-01-080` Kitchen Task Safety remain canonical and are not duplicated. `DT-01-038` remains general interoceptive awareness. `DT-05-010` is the shared inquiry Target for nature inquiry. Batch 5 records do not create or approve Activity mappings.
 
+## Batch 6 -- Arts Practice & Nature Care (approved 2026-12-24)
+
+**Approval / Change Log:** 7 of the 8 arts/nature candidates approved by Product Owner instruction on 2026-12-24 (TAX-CP-06..08). All 7 records below are `Approved`. IDs use the Batch 6 namespace and do not imply Factor ownership. No new Component is created; these Targets map directly to Factors. Scope descriptions are condensed from `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md`; người soạn: AI. `CP-NAT-07` is not approved (overlap with `DT-03-105`) and remains a candidate.
+
+### TD-08 -- Cảm thụ thẩm mỹ & Nghệ thuật
+
+- `DT-06-001` Artistic Technique Development --- **Skill**. Luyện kỹ thuật riêng của một loại hình nghệ thuật (nhạc cụ, hát, vẽ, nặn, múa, nhiếp ảnh…). Không tính vận động tinh hay phối hợp vận động chung (THAN-03, THAN-04). Từ ứng viên `CP-ART-04`.
+- `DT-06-002` Artistic Creation & Iterative Development --- **Skill**. Tạo ra và chỉnh dần một sản phẩm nghệ thuật của mình. Khác tư duy sáng tạo chung ở TD-04 (`DT-05-011..013`): kết quả là sản phẩm hoặc quá trình nghệ thuật. Từ ứng viên `CP-ART-05`.
+- `DT-06-003` Artistic Performance & Presentation --- **Skill**. Biểu diễn hoặc giới thiệu tác phẩm nghệ thuật cho người khác bằng hình thức phù hợp; không bắt buộc sân khấu hay công khai. Khác giao tiếp chung ở GT-02. Từ ứng viên `CP-ART-06`.
+
+### TD-05 -- Tư duy hệ thống & Logic
+
+- `DT-06-004` Ecological Systems & Human Environmental Impact Understanding --- **Knowledge**. Hiểu quan hệ phụ thuộc trong tự nhiên và tác động của con người, phù hợp tuổi. Là kiến thức về sinh thái, không phải năng lực suy luận hệ thống chung (`DT-02-045..048`). Từ ứng viên `CP-NAT-02`.
+
+### DS-04 -- Tự lập sinh hoạt
+
+- `DT-06-005` Responsible Animal Care --- **Skill**. Làm các việc chăm sóc động vật an toàn, có người lớn giám sát, tôn trọng phúc lợi con vật. Không yêu cầu gia đình phải nuôi thú. Từ ứng viên `CP-NAT-03`.
+- `DT-06-006` Plant Growing & Care --- **Skill**. Gieo trồng và chăm cây trong điều kiện sẵn có. Không yêu cầu phải có vườn. Từ ứng viên `CP-NAT-04`.
+
+### DUC-02 -- Trách nhiệm & Nghĩa vụ
+
+- `DT-06-007` Everyday Natural Resource Conservation --- **Habit / Behavior**. Lặp lại lựa chọn tiết kiệm nước, điện, đồ dùng trong phạm vi con tự quyết được. Không chấm theo tổng tiêu thụ, điều kiện kinh tế hay lựa chọn của người lớn. Từ ứng viên `CP-NAT-05`.
+
 ## Target boundary definitions — controlled overlap review (no record changes)
 
-The following definitions clarify boundaries between existing Targets. They do not merge, delete, rename, renumber or change the Primary Factor / Component ownership of any Target. The 365-record inventory remains intact.
+The following definitions clarify boundaries between existing Targets. They do not merge, delete, rename, renumber or change the Primary Factor / Component ownership of any Target. The approved inventory remains intact.
 
 ### 1. Kitchen safety: hazard awareness vs safe task execution
 
@@ -766,7 +792,7 @@ These do not receive `DT-` IDs.
 
 ## Step 6 completion status
 
-**Current count after Batch 5 merge:** 365 Approved Targets across Batch 1–5. Any earlier references to 349 in historical review notes refer to the pre-merge Batch 1–4 snapshot.
+**Current count after Batch 6 merge:** 372 Approved Targets across Batch 1–6. Any earlier references to 349 or 365 in historical review notes refer to the pre-merge Batch 1–4 snapshot.
 
   -----------------------------------------------------------------------
   Deliverable                         Status
@@ -843,13 +869,13 @@ been updated.
 
 ## Coverage review note — arts, performance, nature and environment (2026-12-23)
 
-The Product Owner feedback identified possible under-coverage in (a) arts and performance activities and (b) nature, animal care and environmental stewardship. The original audit examined the 349 Batch 1–4 Targets. Batch 5 has since been approved and merged, bringing the current Registry to 365. The separate 8 arts/nature candidates remain under coverage change control and require distinct-outcome, age-applicability, overlap and Factor-ownership review.
+The Product Owner feedback identified possible under-coverage in (a) arts and performance activities and (b) nature, animal care and environmental stewardship. The original audit examined the 349 Batch 1–4 Targets. Batch 5 has since been approved and merged, bringing the Registry to 365. On 2026-12-24 the Product Owner approved 7 of the 8 arts/nature candidates (Batch 6), bringing the current Registry to 372; `CP-NAT-07` remains under change control.
 
 ## Feedback disposition — 2026-12-23
 
-- Aligned the five Factor display titles with the canonical Vietnamese and English labels in Factor Registry: THAN-03, TAM-05, GT-01, DUC-03 and DS-08. Target IDs, Target names, Target Types, Primary Factor assignments and Component assignments for the original 349 records are unchanged. This feedback note predates the Batch 5 merge; the current total is 365.
+- Aligned the five Factor display titles with the canonical Vietnamese and English labels in Factor Registry: THAN-03, TAM-05, GT-01, DUC-03 and DS-08. Target IDs, Target names, Target Types, Primary Factor assignments and Component assignments for the original 349 records are unchanged. This feedback note predates the Batch 5 and Batch 6 merges; the current total is 372.
 - Added controlled boundary definitions for the four overlap groups and GT-02 Expression vs Communication. These are clarification notes, not changes to Target records.
-- Added arts/performance and nature/animal/environment stewardship to the coverage-audit backlog; Batch 5 adds 16 approved Targets; the separate 8 arts/nature candidates remain unmerged.
+- Added arts/performance and nature/animal/environment stewardship to the coverage-audit backlog; Batch 5 adds 16 approved Targets and Batch 6 adds 7; only `CP-NAT-07` remains unmerged.
 
 ## 8. Governance and structural freeze — review proposal (2026-12-23)
 
@@ -866,7 +892,7 @@ A Target being `Approved` does not mean every Activity mapping to it is approved
 
 ### 8.2 Structural freeze proposal
 
-Retain all 365 approved Development Target records and all existing IDs as the structural baseline. No Target may be added, deleted, merged, split, renamed or re-parented without a Change Proposal and explicit Product Owner decision.
+Retain all 372 approved Development Target records and all existing IDs as the structural baseline. No Target may be added, deleted, merged, split, renamed or re-parented without a Change Proposal and explicit Product Owner decision.
 
 The following remain outside the frozen approved Target set:
 - any future arts/performance Target proposal;
@@ -889,13 +915,13 @@ Any structural change must state: (1) identified gap and rationale; (2) affected
 
 ## 9. Target Coverage Change Proposal — arts, nature and environment (2026-12-23)
 
-**Status:** Proposed only; no canonical Target records or IDs created. See `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md` for the overlap audit and the 8 remaining candidates. Wording updated 2026-12-24 to match the Batch 5 merge; no Target record changed.
+**Status:** Resolved on 2026-12-24 for 7 of 8 candidates (see Batch 6); `CP-NAT-07` stays proposed. See `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md` for the overlap audit.
 
 - Historical baseline audit confirmed 349 unique IDs across Batch 1–4 (89 / 71 / 105 / 84); Batch 5 adds 16 approved IDs.
-- Arts/performance: TD-08 now has three approved Targets from Batch 5 (`DT-05-014..016`), covering recognition, interpretation and knowledge. Technique, creation and performance are not covered yet; the candidates still pending are `CP-ART-04/05/06`.
-- Nature/animal/environment: current coverage is partial through environmental hazard recognition, waste management, prosocial helping, contribution awareness and value-aligned action. Nature inquiry is covered by `DT-05-010`; the candidates still pending are `CP-NAT-02/03/04/05/07`.
-- Candidate references `CP-...` are not `DT-` IDs. The approved count is now 365 after the Batch 5 merge.
-- Batch 5 `DT-05-001..016` is included in this v1.1 Registry; the separate 8 `CP-*` arts/nature candidates remain outside the approved set.
+- Arts/performance: TD-08 now has three approved Targets from Batch 5 (`DT-05-014..016`), covering recognition, interpretation and knowledge. Technique, creation and performance are covered by `DT-06-001..003`.
+- Nature/animal/environment: nature inquiry is covered by `DT-05-010`; ecology knowledge, animal care, plant care and resource conservation by `DT-06-004..007`. `CP-NAT-07` is not approved; environmental action maps to `DT-03-105` and `DT-03-103`.
+- Candidate references `CP-...` are not `DT-` IDs. The approved count is now 372 after the Batch 6 merge.
+- Batch 5 `DT-05-001..016` and Batch 6 `DT-06-001..007` are included in this v1.2 Registry; only `CP-NAT-07` remains outside the approved set.
 
 ## 10. TD-02 / GT-02 boundary decision — review proposal (2026-12-23)
 
@@ -909,6 +935,8 @@ Any structural change must state: (1) identified gap and rationale; (2) affected
 
 
 ## 11. Steps 1–6 validation addendum — 2026-12-23
+
+> Snapshot at v1.1 (365 Targets, 8 candidates). Superseded by the Batch 6 merge of 2026-12-24: 372 Targets, 1 candidate.
 
 **Status:** `365_APPROVED_TARGETS / 8_ADDITIONAL_CP_CANDIDATES / NOT_FROZEN`
 
@@ -931,6 +959,17 @@ The 16 Batch 5 Targets `DT-05-001..016` are included in the v1.1 Registry. The 8
 - `ParentBestPal_Cross_Taxonomy_Audit_and_Validation_v0.2_Steps1-6.md`
 
 
+## Change Log — Master Registry v1.2 (2026-12-24)
+
+| Change ID | Change | Disposition |
+|---|---|---|
+| `TAX-CP-06` | Add `DT-06-001..003` under TD-08 (from `CP-ART-04/05/06`) | Approved / merged |
+| `TAX-CP-07` | Add `DT-06-004` under TD-05, `DT-06-005..006` under DS-04 (from `CP-NAT-02/03/04`) | Approved / merged |
+| `TAX-CP-08` | Add `DT-06-007` under DUC-02 (from `CP-NAT-05`) | Approved / merged |
+| — | `CP-NAT-07` Environmental Stewardship & Collective Action | Not approved; overlap with `DT-03-105` |
+
+**Count reconciliation:** Batch 1–4 = 349; Batch 5 = 16; Batch 6 = 7; Master Registry v1.2 = **372 Approved Targets**. Component-mapped 130 (unchanged); direct Factor-mapped 242.
+
 ## Change Log — Master Registry v1.1 (2026-12-23)
 
 | Change ID | Change | Disposition |
@@ -950,4 +989,4 @@ The 16 Batch 5 Targets `DT-05-001..016` are included in the v1.1 Registry. The 8
 
 # Appendix — Development Target Audit v0.1 (2026-12-23)
 
-The 365-record Registry has been audited for coverage gaps in arts/performance and nature/animal/environment domains, plus four potential semantic-overlap clusters. Findings are recorded in `ParentBestPal_Development_Target_Audit_v0.1_365_Registry.md`. No Target IDs, names, Types, Primary Factors or mappings were changed by this audit. The eight `CP-*` candidates remain outside the approved Registry pending Gate C and explicit Product Owner approval.
+The 365-record Registry has been audited for coverage gaps in arts/performance and nature/animal/environment domains, plus four potential semantic-overlap clusters. Findings are recorded in `ParentBestPal_Development_Target_Audit_v0.1_365_Registry.md`. No Target IDs, names, Types, Primary Factors or mappings were changed by this audit. At audit time the eight `CP-*` candidates were outside the approved Registry; seven were approved on 2026-12-24 (Batch 6).

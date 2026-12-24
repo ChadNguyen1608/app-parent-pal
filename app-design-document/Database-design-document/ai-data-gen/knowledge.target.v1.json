@@ -2553,5 +2553,54 @@
   "loai": "Knowledge",
   "yeu_to": "TD-08",
   "component": null
+ },
+ {
+  "ma": "DT-06-001",
+  "ten": "Artistic Technique Development",
+  "loai": "Skill",
+  "yeu_to": "TD-08",
+  "component": null
+ },
+ {
+  "ma": "DT-06-002",
+  "ten": "Artistic Creation & Iterative Development",
+  "loai": "Skill",
+  "yeu_to": "TD-08",
+  "component": null
+ },
+ {
+  "ma": "DT-06-003",
+  "ten": "Artistic Performance & Presentation",
+  "loai": "Skill",
+  "yeu_to": "TD-08",
+  "component": null
+ },
+ {
+  "ma": "DT-06-004",
+  "ten": "Ecological Systems & Human Environmental Impact Understanding",
+  "loai": "Knowledge",
+  "yeu_to": "TD-05",
+  "component": null
+ },
+ {
+  "ma": "DT-06-005",
+  "ten": "Responsible Animal Care",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": null
+ },
+ {
+  "ma": "DT-06-006",
+  "ten": "Plant Growing & Care",
+  "loai": "Skill",
+  "yeu_to": "DS-04",
+  "component": null
+ },
+ {
+  "ma": "DT-06-007",
+  "ten": "Everyday Natural Resource Conservation",
+  "loai": "Habit / Behavior",
+  "yeu_to": "DUC-02",
+  "component": null
  }
 ]

@@ -1,5 +1,7 @@
 # Age Applicability & Developmental Expectation Review v0.1
 
+> **Cập nhật 24/12/2026:** tài liệu này chụp hiện trạng ở Master Registry v1.1 (365 Target, 8 ứng viên). Bản hiện hành là v1.2 (372 Target): 7 ứng viên đã duyệt thành `DT-06-001..007`, còn `CP-NAT-07`. Xem `DecisionLog.09` v1.2.
+
 **Review status:** `PENDING HUMAN REVIEW`  
 **Baseline:** `04_Master_Development_Target_Registry.v1_1.md` — 365 approved Development Targets  
 **Register:** `05_Age_Applicability_Register.v0_2.md`  

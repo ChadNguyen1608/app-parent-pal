@@ -33,6 +33,12 @@ def load(n):
 
 A = {a['code']: a for a in load('knowledge.hoat_dong.v5.json') if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
 BT = load('knowledge.bien_the_hoat_dong.v1.json')
+# Trụ cột của hoạt động = trụ cột của các Target Primary (D-98; trước 24/12/2026 là yếu tố Gốc)
+_YT = {t['ma']: t['yeu_to'] for t in load('knowledge.target.v1.json')}
+TRU_COT = {}
+for _x in load('knowledge.hoat_dong_target.v1.json'):
+    if _x['vai_tro'] == 'primary':
+        TRU_COT.setdefault(_x['ma_hd'], set()).add(_YT[_x['ma_target']].split('-')[0])
 
 
 def ghep(b):
@@ -57,8 +63,7 @@ def nets(v):
 
 
 def tru_cot(v):
-    t = v['targets'] if isinstance(v.get('targets'), list) else [v.get('targets') or '']
-    return {x.split('-')[0] for x in t if '(Gốc)' in x}
+    return TRU_COT.get(v['ma_hd'], set())
 
 
 def cap(x, y):

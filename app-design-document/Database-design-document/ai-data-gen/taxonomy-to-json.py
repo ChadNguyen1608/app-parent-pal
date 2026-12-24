@@ -19,10 +19,10 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Chỗ duy nhất ghi đường dẫn Registry: chuyển thư mục hay lên phiên bản mới thì sửa ở đây.
 REGISTRY = os.path.join(HERE, '..', '..', 'change-proposal')
-MASTER = '04_Master_Development_Target_Registry.v1_1.md'
-COMPONENT = '03_Component_Registry.v1_0_2.md'
+MASTER = '04_Master_Development_Target_Registry.v1_2.md'
+COMPONENT = '03_Component_Registry.v1_0_3.md'
 FACTOR = '02_Factor_Registry.v1_0_5.md'
-AGE = '05_Age_Applicability_Register.v0_2.md'
+AGE = '05_Age_Applicability_Register.v0_3.md'
 
 LOAI = ['Skill', 'Knowledge', 'Awareness', 'Capacity', 'Value / Disposition', 'Habit / Behavior']
 YT = r'(?:THAN|TAM|DUC|TQ|TD|GT|DS)-\d\d'
