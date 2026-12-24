@@ -140,8 +140,7 @@ So với v4, top 5 chỉ đổi ở 2/19 câu thử:
 ## 8. Mapping hoạt động – Target (24/12/2026, D-97, D-98)
 
 AI soạn. Đủ 104 hoạt động, 661 liên kết: 216 Primary, 381 Supporting, 64 Suggested.
-- **Đã duyệt** (chủ sản phẩm, 24/12/2026): 570 liên kết của 90 hoạt động.
-- **Chờ duyệt:** 91 liên kết của 14 hoạt động nghệ thuật, thiên nhiên (mục 8.5).
+**Đã duyệt cả 661 liên kết** (chủ sản phẩm, 24/12/2026): 570 liên kết của 90 hoạt động, rồi 91 liên kết của 14 hoạt động nghệ thuật, thiên nhiên (mục 8.5).
 
 ### 8.1 Cấu trúc
 | Phần | Ở đâu | Ai sửa |
@@ -174,7 +173,7 @@ Khóa của một liên kết là cặp mã hoạt động + mã Target; một c
 4. Bỏ liên kết: xóa dòng. Thêm liên kết: thêm dòng.
 5. Chạy `excel-to-json.py --write`, rồi `kb-audit.py`.
 
-### 8.5 Hoạt động nối sau, chờ duyệt
+### 8.5 Hoạt động nối sau, đã duyệt
 14 hoạt động nối sau khi 7 Target nghệ thuật, thiên nhiên được duyệt (`DT-06-001`…`007`):
 - HD03-01 đến HD03-10 (âm nhạc, mỹ thuật, kịch, múa, sáng tác);
 - HD06-01 Đi bộ giác quan, HD06-05 Làm vườn, HD06-06 Chăm sóc vật nuôi, HD06-08 Sống xanh.

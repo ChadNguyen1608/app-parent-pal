@@ -88,6 +88,6 @@ Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên �
 ## 5. Việc còn mở
 - Bước kiểm tra data: nguồn còn thiếu ở Bảng 3, 4; 8 dữ kiện du học trong hàng đợi CK-. Nguồn NG-652..690 đã vào kho nguồn mục 20 (11/12/2026). Bảng 2 đã dùng mã NG- thay mã tạm N1…N10 (14/12/2026; bảng đổi ở kho nguồn mục 20).
 - Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04, TD-09 chưa có bài luyện. TAM-04 chưa có hoạt động rèn chính (Target Primary).
-- 91 liên kết hoạt động – Target của 14 hoạt động nghệ thuật, thiên nhiên chờ duyệt.
+- 6 định nghĩa yếu tố còn hai cách viết, chờ chọn: TD-02, GT-02, TD-07, TAM-05, DS-08, TAM-02 (Factor Registry v1.0.6 mục 8). 35 định nghĩa còn lại đã duyệt 24/12/2026.
 - Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, TD-09, tên mới của THAN-04 và DS-08, mở rộng TAM-02, GT-02).
 - Các spec liên quan chưa đưa vào thư mục này (đang ở project Parent-Pal trên claude.ai): `spec-khung-du-lieu-theo-lop-agent.md`, `spec-dau-hieu-an-toan.md`, `spec-can-doi-va-bmi.md`. Quy tắc lập lịch chuẩn: `app-design-document/agent-design-document/algo.quy-tac-lap-lich.md`; thuật toán gợi ý và xếp lịch: `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` (thay `spec-quy-tac-chon-hoat-dong.md`, bản chấm điểm cũ).

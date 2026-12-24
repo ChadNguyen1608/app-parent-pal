@@ -1,7 +1,7 @@
-# ParentBestPal — Factor Registry v1.0 (Consolidation Review)
+# ParentBestPal — Factor Registry v1.0.6
 
-**Ngày:** 22-12-2026  
-**Trạng thái:** `CONSOLIDATED REVIEW BASELINE` — 41 Factor đã được hợp nhất; các Factor có trạng thái Baseline retained vẫn cần Product Owner review trước Freeze; chưa ghi vào database/repository.  
+**Ngày:** 24-12-2026 (bản hợp nhất đầu tiên 22-12-2026)  
+**Trạng thái:** 41 Factor; định nghĩa của 35 Factor đã được chủ sản phẩm duyệt ngày 24/12/2026, 6 Factor còn `In Review` (mục 8). Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
 **Baseline:** 7 Pillars / 41 Factors. Không thêm, xóa hoặc đổi mã Factor trong tài liệu này.
 
 ## 1. Quy tắc nguồn và trạng thái
@@ -21,7 +21,7 @@ Every Factor definition must carry one controlled review status:
 - `In Review`: submitted for Product Owner / domain review; changes may be requested.
 - `Approved`: explicitly accepted by the Product Owner and eligible to be treated as the canonical definition.
 
-The existing per-Factor `Review status` field records the current disposition. `Baseline retained — consolidated review pending` is not equivalent to `Approved`; it means the Factor remains in the retained baseline while its definition awaits explicit review. `Accepted — Boundary Review ...` records acceptance of the stated boundary decision, not automatic approval of unrelated wording elsewhere in the Factor entry. No Factor is promoted to `Approved` merely by this document update.
+Since v1.0.6 each Factor has two independent fields in place of `Review status`: `Definition Status` (is this wording approved) and `Boundary Status` (is there an accepted boundary decision). `Accepted — Boundary Review ...` records acceptance of the stated boundary decision only.
 
 ### THAN-01 — Dinh dưỡng & Chuyển hóa
 
@@ -29,8 +29,9 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Nutrition & Metabolism
 - **Definition:** Miền phát triển liên quan đến việc tiếp nhận, hiểu và thực hành các nền tảng dinh dưỡng phù hợp; nhận biết tín hiệu đói, no, khát và hình thành hành vi ăn uống an toàn, đa dạng. Không phải đánh giá tình trạng dinh dưỡng lâm sàng, cân nặng hay điều trị bệnh chuyển hóa.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
-- **Source status:** Existing baseline; consolidated definition for Product Owner review (not yet accepted as final).
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
+- **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
 
 ### THAN-02 — Giấc ngủ & Nhịp sinh học
 
@@ -38,8 +39,9 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Sleep & Circadian Rhythm
 - **Definition:** Khả năng hình thành và duy trì nhịp nghỉ ngơi phù hợp với giai đoạn phát triển; nhận biết nhu cầu ngủ, xây dựng thói quen và môi trường hỗ trợ giấc ngủ, đồng thời hiểu các yếu tố ảnh hưởng đến nhịp sinh học. Không dùng để chẩn đoán rối loạn giấc ngủ.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
-- **Source status:** Existing baseline; consolidated definition for Product Owner review (not yet accepted as final).
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
+- **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
 
 ### THAN-03 — Vận động & Năng lực thể chất
 
@@ -47,8 +49,9 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Movement & Physical Capacity
 - **Definition:** Năng lực thể chất và vận động, gồm sức bền, sức mạnh, khả năng tạo và kiểm soát lực, nhanh nhẹn, linh hoạt và phối hợp vận động thô. Vận động tinh, xử lý tín hiệu giác quan và phối hợp cảm giác–vận động chuyên biệt thuộc trọng tâm THAN-04.
 - **Component mapping:** CMP-0001…CMP-0005
-- **Review status:** Baseline retained — consolidated review pending
-- **Source status:** Existing baseline; consolidated definition for Product Owner review (not yet accepted as final).
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
+- **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
 
 ### THAN-04 — Xử lý cảm giác & Điều phối cảm giác – vận động
 
@@ -56,8 +59,9 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Sensory Processing & Sensorimotor Coordination
 - **Definition:** Khả năng tiếp nhận, phân biệt, tổ chức và điều chỉnh thông tin từ các hệ giác quan; đồng thời tích hợp thông tin cảm giác với vận động để nhận biết cơ thể, phối hợp hành động và tương tác phù hợp với môi trường. Bao gồm xử lý cảm giác và điều phối cảm giác–vận động; không bao gồm Autonomic Regulation hoặc Attention Regulation như một năng lực độc lập.
 - **Component mapping:** CMP-0006…CMP-0009
-- **Review status:** Accepted — Boundary Review Cụm 1
-- **Source status:** Boundary Review / consolidated definition; review status noted below.
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 1
+- **Source status:** Boundary Review / consolidated definition; see the status fields above.
 
 ### THAN-05 — Sinh tồn & Bảo vệ cơ thể
 
@@ -65,8 +69,9 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Survival & Body Protection
 - **Definition:** Năng lực nhận biết nguy cơ, phòng ngừa tổn hại, tự bảo vệ, tìm trợ giúp và ứng phó phù hợp trong các tình huống an toàn thường ngày hoặc khẩn cấp. Bao gồm an toàn dưới nước, ngoài trời, giao thông, dụng cụ gia đình và sơ cứu phù hợp đào tạo; không thay thế giáo dục sức khỏe chuyên môn hoặc giám sát của người lớn.
 - **Component mapping:** CMP-0011…CMP-0016
-- **Review status:** Baseline retained — consolidated review pending
-- **Source status:** Existing baseline; consolidated definition for Product Owner review (not yet accepted as final).
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
+- **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
 
 ### TAM-01 — Sự gắn bó & An toàn tâm lý
 
@@ -74,7 +79,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Attachment & Psychological Safety
 - **Definition:** Cảm giác được yêu thương vô điều kiện, được lắng nghe, tôn trọng và không bị phán xét hay trừng phạt khi mắc lỗi.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TAM-02 — Tự nhận thức nội tâm
@@ -83,7 +89,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Self-awareness
 - **Definition:** Khả năng quan sát, nhận diện và gọi tên chính xác các trạng thái cảm xúc, nhu cầu ngầm và xu hướng phản ứng của bản thân.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** In Review — knowledge-base Table 1 adds self-worth and inner confidence (Product Owner message 25/11/2026), not covered by this wording
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TAM-03 — Điều tiết & Quản lý cảm xúc
@@ -92,7 +99,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Emotion Regulation
 - **Definition:** Khả năng nhận biết, điều chỉnh cường độ và cách biểu đạt cảm xúc; lựa chọn chiến lược phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh. Không bao gồm năng lực điều hòa sự chú ý thuộc TD-09.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 1
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TAM-04 — Khả năng phục hồi tâm lý
@@ -101,7 +109,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Psychological Resilience
 - **Definition:** Năng lực chấp nhận nghịch cảnh, tiêu hóa nỗi buồn hoặc thất bại và nhanh chóng cân bằng lại tinh thần.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TAM-05 — Sự bình an, Lòng biết ơn & Niềm vui sống
@@ -110,7 +119,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Well-being, Gratitude & Positive Experience
 - **Definition:** Trạng thái hài lòng với hiện tại, biết trân trọng điều tốt đẹp đang có và nuôi dưỡng năng lượng tích cực từ bên trong.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.5
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DUC-01 — Trung thực & Chính trực
@@ -119,7 +129,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Honesty & Integrity
 - **Definition:** Sự nhất quán giữa suy nghĩ, lời nói và hành động; dám sống thật và giữ chuẩn mực đạo đức ngay cả khi không ai giám sát.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DUC-02 — Trách nhiệm & Nghĩa vụ
@@ -128,7 +139,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Responsibility & Duties
 - **Definition:** Ý thức làm chủ cuộc đời mình; dám chịu trách nhiệm về lựa chọn, lời nói, hành động thay vì đổ lỗi.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DUC-03 — Lòng trắc ẩn & Thấu cảm xã hội
@@ -137,7 +149,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Compassion & Social Empathy
 - **Definition:** Khả năng nhận biết, thấu hiểu và quan tâm đến trạng thái, nhu cầu của người khác; thúc đẩy phản ứng nhân ái và hành vi hướng thiện trong quan hệ xã hội.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DUC-04 — Tôn trọng & Công bằng
@@ -146,7 +159,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Respect & Fairness
 - **Definition:** Tôn trọng nhân phẩm, ranh giới, sự đa dạng của người khác và hành xử công tâm theo lẽ phải.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DUC-05 — Mục đích sống & Cống hiến (Ikigai)
@@ -155,7 +169,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Purpose & Contribution
 - **Definition:** Thấu hiểu lý do tồn tại của bản thân; kết nối đam mê, năng lực với nhu cầu phụng sự gia đình, xã hội, thiên nhiên.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TQ-01 — Kỷ luật bản thân
@@ -164,7 +179,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Self-discipline
 - **Definition:** Khả năng tự thúc đẩy mình thực hiện các cam kết và nhiệm vụ cần thiết, vượt qua sự trì hoãn và cám dỗ nhất thời.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 1 & Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 1 & Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TQ-02 — Thiết lập mục tiêu & Lập kế hoạch
@@ -173,7 +189,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Goal Setting & Planning
 - **Definition:** Khả năng xác định đích đến rõ ràng và chia nhỏ mục tiêu thành từng bước hành động cụ thể theo trình tự hợp lý.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TQ-03 — Quản lý thời gian
@@ -182,7 +199,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Time Management
 - **Definition:** Khả năng nhận biết, ước lượng và phân bổ quỹ thời gian cho nhiệm vụ theo mức độ ưu tiên, giới hạn thời gian và yêu cầu thực tế.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TQ-04 — Kiên trì & Hoàn tất mục tiêu
@@ -191,7 +209,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Persistence & Goal Completion
 - **Definition:** Khả năng bền bỉ theo đuổi mục tiêu dài hạn đến cùng, không bỏ cuộc khi sự hào hứng ban đầu qua đi hoặc gặp rào cản.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-01 — Tò mò
@@ -200,7 +219,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Curiosity
 - **Definition:** Khuynh hướng chủ động quan tâm, đặt câu hỏi và tìm hiểu những điều chưa biết nhằm mở rộng hiểu biết về bản thân, người khác và thế giới xung quanh. Tò mò thể hiện qua việc chú ý đến điều mới lạ, nêu câu hỏi, khám phá và tiếp tục tìm kiếm lời giải; không đồng nhất với năng lực tư duy phản biện, sáng tạo hay kỹ năng tự học.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-02 — Ngôn ngữ & Đọc hiểu
@@ -209,7 +229,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Language & Reading Comprehension
 - **Definition:** Năng lực tiếp nhận, hiểu và diễn đạt thông tin bằng ngôn ngữ nói, viết và ngoại ngữ; bao gồm đọc hiểu và tổ chức biểu đạt. Giao tiếp tương tác theo người nghe/bối cảnh giao thoa với GT-02.
 - **Component mapping:** CMP-0022…CMP-0025
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.1
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-03 — Tư duy phản biện
@@ -218,7 +239,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Critical Thinking
 - **Definition:** Khả năng tiếp nhận thông tin một cách khách quan, đặt câu hỏi nghi vấn, kiểm chứng bằng chứng và nhận diện định kiến trước khi kết luận.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-04 — Tư duy sáng tạo
@@ -227,7 +249,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Creative Thinking
 - **Definition:** Khả năng thoát khỏi lối mòn quen thuộc, kết nối các ý tưởng rời rạc để tạo ra cách tiếp cận hoặc giải pháp mới có giá trị.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-05 — Tư duy hệ thống & Logic
@@ -236,7 +259,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Systems Thinking & Logic
 - **Definition:** Khả năng sắp xếp thông tin theo trình tự hợp lý, nhìn nhận sự vật trong bức tranh tổng thể và hiểu mối quan hệ nhân – quả giữa các yếu tố.
 - **Component mapping:** CMP-0026…CMP-0031
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-06 — Phân tích & Giải quyết vấn đề
@@ -245,7 +269,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Analysis & Problem Solving
 - **Definition:** Khả năng mổ xẻ một rắc rối phức tạp để tìm ra nguyên nhân gốc rễ, đề xuất các phương án xử lý và chọn giải pháp tối ưu.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-07 — Kỹ năng tự học
@@ -254,7 +279,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Self-directed Learning
 - **Definition:** Khả năng tự chủ hoàn toàn quá trình học tập: từ xác định mục tiêu, tìm kiếm tài liệu, hệ thống hóa đến vận dụng kiến thức vào thực tế.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.3
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-08 — Cảm thụ thẩm mỹ & Nghệ thuật
@@ -263,7 +289,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Aesthetic & Artistic Appreciation
 - **Definition (Gate A scope accepted 2026-12-23):** Năng lực nhận diện, diễn giải và thưởng thức các giá trị thẩm mỹ/nghệ thuật; đồng thời phát triển kỹ thuật thực hành, sáng tạo, chỉnh sửa và trình diễn/giới thiệu sản phẩm nghệ thuật phù hợp độ tuổi. Bao gồm cả tiếp nhận và tạo tác nghệ thuật; không áp đặt một chuẩn thẩm mỹ duy nhất.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Gate A scope, 2026-12-23
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### TD-09 — Điều hòa sự chú ý
@@ -272,8 +299,9 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Attention Regulation
 - **Definition:** Khả năng chủ động định hướng, duy trì, lựa chọn và chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống; đồng thời lọc bỏ thông tin gây xao nhãng không liên quan. Không đồng nhất với điều tiết cảm xúc, kỷ luật hành vi, Inhibitory Control hay Digital Wellbeing.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 1
-- **Source status:** Boundary Review / consolidated definition; review status noted below.
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 1
+- **Source status:** Boundary Review / consolidated definition; see the status fields above.
 
 ### GT-01 — Lắng nghe thấu cảm
 
@@ -281,7 +309,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Empathic Listening
 - **Definition:** Khả năng chủ động chú ý và lắng nghe người khác để hiểu chính xác nội dung, ý định, cảm xúc và góc nhìn được truyền đạt; biết kiểm tra mức độ hiểu bằng câu hỏi làm rõ và phản hồi phù hợp. Bao gồm kỹ thuật lắng nghe chủ động và sự thấu cảm trong quá trình tiếp nhận, nhưng không đồng nhất với việc diễn đạt suy nghĩ của bản thân (GT-02) hay đánh giá lập luận của người khác (TD-03).
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### GT-02 — Giao tiếp & Diễn đạt
@@ -290,7 +319,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Communication & Expression
 - **Definition:** Khả năng hình thành và biểu đạt suy nghĩ, cảm xúc, nhu cầu, ý tưởng hoặc thông tin của bản thân bằng lời nói, văn bản, ngôn ngữ cơ thể hay phương thức phù hợp khác; đồng thời điều chỉnh cách biểu đạt để thông điệp dễ hiểu trong bối cảnh giao tiếp. Trọng tâm của Factor là năng lực biểu đạt từ phía người truyền đạt; việc trao đổi hai chiều, tiếp nhận và phản hồi thông tin là bối cảnh sử dụng, không làm mất đi ranh giới giữa Expression và Empathic Listening (GT-01).
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.2
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### GT-03 — Hợp tác & Làm việc nhóm
@@ -299,7 +329,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Collaboration & Teamwork
 - **Definition:** Khả năng phối hợp nhịp nhàng với người khác, tôn trọng sự khác biệt và đặt mục tiêu chung của tập thể lên trên cái tôi cá nhân.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### GT-04 — Đàm phán & Giải quyết xung đột
@@ -308,7 +339,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Negotiation & Conflict Resolution
 - **Definition:** Khả năng hóa giải bất đồng một cách xây dựng, tách biệt cảm xúc cá nhân khỏi vấn đề để tìm ra giải pháp đôi bên cùng có lợi.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### GT-05 — Dẫn dắt
@@ -317,7 +349,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Leadership
 - **Definition:** Khả năng định hướng tầm nhìn, phân công công việc hợp lý, khích lệ tinh thần và kết nối các thành viên để đạt mục tiêu chung.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-01 — Ra quyết định
@@ -326,7 +359,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Decision Making
 - **Definition:** Khả năng cân nhắc giữa lợi ích, hệ quả và rủi ro trong điều kiện thiếu thông tin để đưa ra lựa chọn dứt khoát và đúng thời điểm.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-02 — Quản lý dự án & Nguồn lực
@@ -335,7 +369,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Project & Resource Management
 - **Definition:** Khả năng tổ chức, điều phối nhiều đầu việc song song và sử dụng hiệu quả thời gian, chi phí, công cụ để hoàn thành sản phẩm đạt chuẩn.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 2
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-03 — Thích nghi & Linh hoạt
@@ -344,7 +379,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Adaptability & Flexibility
 - **Definition:** Khả năng cởi mở đón nhận cái mới và nhanh chóng điều chỉnh phương pháp, kế hoạch khi hoàn cảnh hoặc yêu cầu thay đổi đột ngột.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-04 — Tự lập sinh hoạt
@@ -353,7 +389,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Independent Daily Living
 - **Definition:** Khả năng tự chăm lo các nhu cầu sinh hoạt cơ bản hàng ngày và duy trì không gian sống ngăn nắp, tự chủ không phụ thuộc người khác.
 - **Component mapping:** CMP-0017…CMP-0021
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-05 — Quản lý tài chính cá nhân
@@ -362,7 +399,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Personal Financial Management
 - **Definition:** Khả năng hiểu và quản lý tiền cá nhân phù hợp độ tuổi: phân biệt nhu cầu/mong muốn, lập ngân sách, theo dõi chi tiêu, tiết kiệm và đưa ra quyết định tài chính có trách nhiệm.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-06 — Sử dụng công nghệ & AI
@@ -371,7 +409,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Technology & AI Literacy
 - **Definition:** Khả năng sử dụng công nghệ số và AI có mục đích; lựa chọn công cụ, tạo nội dung/quy trình số, hiểu giới hạn AI, đánh giá đầu ra và phối hợp người–AI có trách nhiệm.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-07 — An toàn thông tin & Văn hóa số
@@ -380,7 +419,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Information Security & Digital Citizenship
 - **Definition:** Khả năng tự bảo vệ dữ liệu cá nhân, nhận diện rủi ro lừa đảo trực tuyến và ứng xử văn minh, tôn trọng pháp luật trên không gian mạng.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Baseline retained — consolidated review pending
+- **Definition Status:** Approved — Product Owner, 2026-12-24
+- **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
 
 ### DS-08 — Cân bằng số
@@ -389,7 +429,8 @@ The existing per-Factor `Review status` field records the current disposition. `
 - **English label:** Digital Well-being
 - **Definition:** Khả năng chủ động thiết lập ranh giới lành mạnh với thiết bị công nghệ, làm chủ thời gian màn hình để bảo vệ sức khỏe và đời sống thực.
 - **Component mapping:** — (direct Factor ↔ Target mapping; Component not required)
-- **Review status:** Accepted — Boundary Review Cụm 1
+- **Definition Status:** In Review — two wordings exist: this one and the proposal in `Review.Factor_Definitions.v0_1.md` §3.6
+- **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Historical Factor source row; wording normalized.
 
 ## 2A. Provenance and approval clarification
@@ -499,3 +540,18 @@ The Product Owner confirmed approval of the Factor Definition Review workstream 
 A complete 41-Factor definition review has been performed. The findings, six proposed wording refinements, and PO approval checklist are recorded in `ParentBestPal_Factor_Definition_Review_v0.1.md`. This appendix does not promote any Factor definition to Approved and does not change the canonical wording in this Registry.
 
 **Current disposition:** 41/41 reviewed; 6 priority wording proposals; 11 additional guardrail refinements; all changes remain pending explicit Product Owner approval.
+
+---
+
+## 8. Product Owner approval of definitions — 2026-12-24 (v1.0.6)
+
+- **Approved (35):** the wording in this Registry for every Factor except the six below. No definition text was changed in this version.
+- **In Review (6):** the approval did not say which of two existing wordings to keep.
+
+| Factor | Why two wordings | Other wording |
+|---|---|---|
+| TD-02, GT-02, TD-07, TAM-05, DS-08 | Factor Definition Review v0.1 proposed a rewrite | `Review.Factor_Definitions.v0_1.md` §3.1, 3.2, 3.3, 3.5, 3.6 |
+| TAM-02 | Table 1 also covers self-worth and inner confidence (Product Owner message, 25/11/2026) | Table 1, sheet "Yếu tố" |
+
+- TD-08 is approved with the Gate A wording above. The rewrite in `Review.Factor_Definitions.v0_1.md` §3.4 and a new English label are not adopted.
+- Factor IDs, names, Pillars, Components and Targets are unchanged.
