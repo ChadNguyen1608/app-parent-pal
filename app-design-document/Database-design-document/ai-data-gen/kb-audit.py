@@ -4,7 +4,7 @@
 Lỗi (thoát mã 1):
   - mã tham chiếu không tồn tại: hoạt động HD, phương pháp MH, dụng cụ CC, bài luyện BL, chủ đề CD, yếu tố Bảng 1,
     CLB, UT/UTN, biến thể, giai đoạn, Target DT, Component CMP;
-  - danh mục Target, Component khác Registry taxonomy (gọi taxonomy-to-json.py ở chế độ kiểm);
+  - dữ liệu Bảng 1 khác Registry, hoặc Excel, spec Bảng 1 khác dữ liệu (gọi taxonomy-to-json.py, taxonomy-to-doc.py ở chế độ kiểm);
   - mapping hoạt động – Target: trùng cặp, vai trò lạ, hoặc hoạt động có mapping mà không đủ 1–3 Primary, 0–6 Supporting, 0–3 Suggested;
   - mã nguồn NG- dùng trong .md/.json của Database-design-document mà không có trong knowledge/ref-kho-nguon.md;
   - mã trùng trong một bảng.
@@ -119,10 +119,11 @@ for a in LIVE:
     if BT and len(md) != 1:
         ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: cần đúng 1 biến thể mặc định, đang có {len(md)}')
 
-# Danh mục Target, Component phải khớp Registry
-p = subprocess.run([sys.executable, os.path.join(HERE, 'taxonomy-to-json.py')], capture_output=True, text=True, encoding='utf-8')
-if p.returncode:
-    ERR.append('taxonomy-to-json.py: ' + ((p.stdout + p.stderr).strip().replace('\n', '\n      ') or f'thoát mã {p.returncode}'))
+# Bảng 1: JSON phải khớp Registry; Excel và spec phải khớp JSON
+for ten in ('taxonomy-to-json.py', 'taxonomy-to-doc.py'):
+    p = subprocess.run([sys.executable, os.path.join(HERE, ten)], capture_output=True, text=True, encoding='utf-8')
+    if p.returncode:
+        ERR.append(f'{ten}: ' + ((p.stdout + p.stderr).strip().replace('\n', '\n      ') or f'thoát mã {p.returncode}'))
 
 # Mapping hoạt động – Target (D-97)
 GIOI_HAN = {'primary': (1, 3), 'supporting': (0, 6), 'suggested': (0, 3)}
