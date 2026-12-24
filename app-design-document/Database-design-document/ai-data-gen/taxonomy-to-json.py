@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REGISTRY = os.path.join(HERE, '..', '..', 'change-proposal')
 MASTER = '04_Master_Development_Target_Registry.v1_2.md'
 COMPONENT = '03_Component_Registry.v1_0_3.md'
-FACTOR = '02_Factor_Registry.v1_0_6.md'
+FACTOR = '02_Factor_Registry.v1_0_7.md'
 AGE = '05_Age_Applicability_Register.v0_3.md'
 
 LOAI = ['Skill', 'Knowledge', 'Awareness', 'Capacity', 'Value / Disposition', 'Habit / Behavior']

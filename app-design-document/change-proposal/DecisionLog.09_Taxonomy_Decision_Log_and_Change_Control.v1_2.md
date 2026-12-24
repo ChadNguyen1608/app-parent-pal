@@ -45,7 +45,7 @@
 | Component | Derived from the mapped Target, not assigned separately. |
 | Old Activity goal fields | Kept as Legacy until the new mapping is approved. **Removed 2026-12-24** after the approval below. |
 | Mapping approval | 570 links of 90 Activities approved by the Product Owner on 2026-12-24. The 91 links of the remaining 14 Activities were approved later the same day; all 661 links are approved. |
-| Factor definitions | 35 of 41 definitions approved by the Product Owner on 2026-12-24 (Factor Registry v1.0.6 §8). THAN-04, TAM-03 and TD-08 in knowledge-base Table 1 now follow the Registry. |
+| Factor definitions | All 41 definitions approved by the Product Owner on 2026-12-24 (Factor Registry v1.0.7 §8). TD-02, GT-02, TD-07, TAM-05 and DS-08 take the Factor Definition Review rewrite; TAM-02 adds self-worth and inner confidence. Knowledge-base Table 1 now uses the Registry definitions. |
 | TD-09 | Added to skill-priority row UT-B04 (Quản lý thời gian, tự kiềm chế). |
 
 These decisions do not change any Factor ID, name, Component or Target record. New mapping records stay unapproved until the Product Owner reviews them.
@@ -55,7 +55,6 @@ These decisions do not change any Factor ID, name, Component or Target record. N
 | Proposal | Object | Proposed change | Status |
 |---|---|---|---|
 | GATE-C-NAT-07 | DUC-05 / environment | `CP-NAT-07` Environmental Stewardship & Collective Action: a separate Target only if evidence is distinct from `DT-03-105` | Not approved 2026-12-24; may be reopened |
-| FACTOR-DEF-6 | TD-02, GT-02, TD-07, TAM-05, DS-08, TAM-02 | Choose between the two existing wordings (Factor Registry v1.0.6 §8) | In Review |
 
 ## Superseded / historical sources
 

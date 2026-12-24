@@ -1,4 +1,4 @@
-# ParentBestPal Taxonomy Package v1.7 — Index
+# ParentBestPal Taxonomy Package v1.8 — Index
 
 **Package date:** 2026-12-24  
 **Canonical Target baseline:** Master Development Target Registry v1.2 — 372 approved Targets  
@@ -24,7 +24,7 @@
 | File | Purpose / status |
 |---|---|
 | `01_Pillar_Registry.v1_0.md` | 7 Pillars / 41 Factor membership; working scope descriptions. |
-| `02_Factor_Registry.v1_0_6.md` | 41 Factors; 35 definitions approved 2026-12-24, 6 still In Review. |
+| `02_Factor_Registry.v1_0_7.md` | 41 Factors; all 41 definitions approved 2026-12-24. |
 | `03_Component_Registry.v1_0_3.md` | 30 active Components; reconciled to 372 Targets (130 Component-mapped + 242 direct Factor-mapped). |
 | `04_Master_Development_Target_Registry.v1_2.md` | **Canonical list of 372 approved Targets; Batch 5 and 6 merged.** |
 | `05_Age_Applicability_Register.v0_3.md` | Working age applicability register for 372 Targets; all rows remain `NOT_REVIEWED`. |
@@ -72,13 +72,13 @@
 
 - Batch 5 merge is a document-level update only. No database or Supabase changes were made.
 - 7 of the 8 arts/nature candidates are merged as `DT-06-001..007`. `CP-NAT-07` remains outside the approved Targets.
-- Taxonomy is not globally frozen. Age applicability, 6 Factor definitions, some Component definitions, cross-taxonomy findings and other marked follow-up work remain open.
+- Taxonomy is not globally frozen. Age applicability, some Component definitions, cross-taxonomy findings and other marked follow-up work remain open.
 - The Component Registry is reconciled to Master Registry v1.2: 130 Component-mapped Targets and 242 direct Factor-mapped Targets.
 
 ## Complete file list
 
 - `01_Pillar_Registry.v1_0.md`
-- `02_Factor_Registry.v1_0_6.md`
+- `02_Factor_Registry.v1_0_7.md`
 - `03_Component_Registry.v1_0_3.md`
 - `04_Master_Development_Target_Registry.v1_2.md`
 - `05_Age_Applicability_Register.v0_3.md`
