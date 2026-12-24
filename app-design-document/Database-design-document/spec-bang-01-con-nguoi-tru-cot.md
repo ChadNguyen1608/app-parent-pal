@@ -28,8 +28,8 @@ Mã không đánh số lại. TAM-01 là điều kiện phát triển nên khôn
 ## 2. Trạng thái duyệt
 
 - Định nghĩa yếu tố: 41/41 đã duyệt.
-- Nội dung chi tiết của yếu tố (bao gồm, không bao gồm, cảnh báo, nhãn): 0/41 đã duyệt.
-- Nội dung trụ cột: 0/7 đã duyệt.
+- Nội dung chi tiết của yếu tố (bao gồm, không bao gồm, cảnh báo, nhãn): 41/41 đã duyệt.
+- Nội dung trụ cột: 7/7 đã duyệt.
 - Cảnh báo còn thiếu nguồn: 12 dòng. Pal trả lời về an toàn theo quy tắc AT-, không theo bảng cảnh báo ở đây.
 
 ## 3. Từng trụ cột
@@ -64,7 +64,7 @@ Là bộ máy sinh học và nguồn năng lượng gốc. Mục đích là cung
 
 - Tắt màn hình 60 phút trước ngủ
 - Vận động giải độc thần kinh sau giờ ngồi màn hình
-- Ưu tiên thực phẩm tự nhiên, kiểm soát đường huyết
+- Ưu tiên thực phẩm tự nhiên, hạn chế đồ ngọt
 
 **Cảnh báo**
 
@@ -83,7 +83,7 @@ Là bộ máy sinh học và nguồn năng lượng gốc. Mục đích là cung
 | THAN-01 | Dinh dưỡng & Chuyển hóa | Miền phát triển liên quan đến việc tiếp nhận, hiểu và thực hành các nền tảng dinh dưỡng phù hợp; nhận biết tín hiệu đói, no, khát và hình thành hành vi ăn uống an toàn, đa dạng. Không phải đánh giá tình trạng dinh dưỡng lâm sàng, cân nặng hay điều trị bệnh chuyển hóa. | Giằng co bữa ăn → TAM-03, MT-02<br>Đánh giá dinh dưỡng lâm sàng, cân nặng, điều trị bệnh chuyển hóa → ngoài phạm vi | Lệ thuộc đồ ngọt/thức ăn nhanh, bỏ bữa sáng.<br>Uể oải hoặc tăng động mất kiểm soát sau khi tiêu thụ nhiều đường. |  | 3 |
 | THAN-02 | Giấc ngủ & Nhịp sinh học | Khả năng hình thành và duy trì nhịp nghỉ ngơi phù hợp với giai đoạn phát triển; nhận biết nhu cầu ngủ, xây dựng thói quen và môi trường hỗ trợ giấc ngủ, đồng thời hiểu các yếu tố ảnh hưởng đến nhịp sinh học. Không dùng để chẩn đoán rối loạn giấc ngủ. | Thói quen dùng thiết bị → DS-08<br>Chẩn đoán rối loạn giấc ngủ → ngoài phạm vi | Thức khuya dùng điện thoại, khó vào giấc.<br>Ngủ dậy mệt mỏi, phải gọi nhiều lần mới thức, ngủ gật trên lớp. | 🌐 | 4 |
 | THAN-03 | Vận động & Năng lực thể chất | Năng lực thể chất và vận động, gồm sức bền, sức mạnh, khả năng tạo và kiểm soát lực, nhanh nhẹn, linh hoạt và phối hợp vận động thô. Vận động tinh, xử lý tín hiệu giác quan và phối hợp cảm giác–vận động chuyên biệt thuộc trọng tâm THAN-04. | Tinh thần đồng đội, chiến thuật thi đấu trong thể thao → thuộc TT-03 & TT-04.<br>Vận động tinh, thăng bằng, cảm nhận cơ thể → THAN-04 | Ngồi lì trước màn hình nhiều giờ, lười vận động.<br>Nhanh hụt hơi, sai tư thế ngồi học/làm việc, vụng về vận động cơ bản. |  | 18 |
-| THAN-04 | Xử lý cảm giác & Điều phối cảm giác – vận động | Khả năng tiếp nhận, phân biệt, tổ chức và điều chỉnh thông tin từ các hệ giác quan; đồng thời tích hợp thông tin cảm giác với vận động để nhận biết cơ thể, phối hợp hành động và tương tác phù hợp với môi trường. Bao gồm xử lý cảm giác và điều phối cảm giác–vận động; không bao gồm Autonomic Regulation hoặc Attention Regulation như một năng lực độc lập. | Nhận diện cảm xúc phức tạp và tổn thương tâm lý → thuộc NM-02 (Tâm).<br>Điều hòa sự chú ý → TD-09<br>Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng<br>Gọi tên, điều tiết cảm xúc → TAM-02, TAM-03 | Nhạy cảm quá mức với tiếng ồn/ánh sáng, bồn chồn không ngồi yên.<br>Dễ giật mình hoặc căng cứng cơ thể khi gặp áp lực. |  | 20 |
+| THAN-04 | Xử lý cảm giác & Điều phối cảm giác – vận động | Khả năng tiếp nhận, phân biệt, tổ chức và điều chỉnh thông tin từ các hệ giác quan; đồng thời tích hợp thông tin cảm giác với vận động để nhận biết cơ thể, phối hợp hành động và tương tác phù hợp với môi trường. Bao gồm xử lý cảm giác và điều phối cảm giác–vận động; không bao gồm Autonomic Regulation hoặc Attention Regulation như một năng lực độc lập. | Nhận diện cảm xúc phức tạp và tổn thương tâm lý → thuộc NM-02 (Tâm).<br>Điều hòa sự chú ý → TD-09<br>Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng; bài thở, thả lỏng → TAM-03<br>Gọi tên, điều tiết cảm xúc → TAM-02, TAM-03 | Nhạy cảm quá mức với tiếng ồn/ánh sáng, bồn chồn không ngồi yên.<br>Dễ giật mình hoặc căng cứng cơ thể khi gặp áp lực. |  | 20 |
 | THAN-05 | Sinh tồn & Bảo vệ cơ thể | Năng lực nhận biết nguy cơ, phòng ngừa tổn hại, tự bảo vệ, tìm trợ giúp và ứng phó phù hợp trong các tình huống an toàn thường ngày hoặc khẩn cấp. Bao gồm an toàn dưới nước, ngoài trời, giao thông, dụng cụ gia đình và sơ cứu phù hợp đào tạo; không thay thế giáo dục sức khỏe chuyên môn hoặc giám sát của người lớn. | An toàn thông tin trên không gian mạng → thuộc DS-07. | Chưa biết bơi, thiếu ý thức giữ gìn vệ sinh.<br>Không nhận diện được nguy hiểm vật lý xung quanh, hoảng loạn khi gặp sự cố. | ⚑ | 27 |
 
 ### NM-02 · Tâm lý & Cảm xúc (Tâm)
@@ -94,7 +94,7 @@ Là hệ miễn dịch tinh thần và sự an toàn nội tâm. Mục đích l�
 
 - Cảm thấy an toàn, bình an từ bên trong và tự tin vào giá trị của bản thân.
 - Nhận diện và làm chủ được cảm xúc tiêu cực thay vì bị cảm xúc điều khiển.
-- Có khả năng phục hồi nhanh sau thất bại và duy trì sự tập trung sâu.
+- Có khả năng phục hồi nhanh sau thất bại.
 
 **Không bao gồm**
 
@@ -104,7 +104,6 @@ Là hệ miễn dịch tinh thần và sự an toàn nội tâm. Mục đích l�
 
 **Thách thức số & AI**
 
-- Khủng hoảng sự chú ý (dopamine tức thì từ video ngắn)
 - Lo âu, tự ti do so sánh trên mạng xã hội 24/7
 - Cô đơn giữa kết nối ảo
 
@@ -131,7 +130,7 @@ Là hệ miễn dịch tinh thần và sự an toàn nội tâm. Mục đích l�
 | TAM-02 | Tự nhận thức nội tâm | Khả năng quan sát, nhận diện và gọi tên chính xác các trạng thái cảm xúc, nhu cầu ngầm và xu hướng phản ứng của bản thân. Bao gồm nhận ra giá trị của bản thân và sự tự tin bên trong vào năng lực của mình. | Tự tin khi nói, biểu đạt trước người khác → GT-02 | Không diễn đạt được mình đang cảm thấy gì, hay nói "con không biết".<br>Phản ứng bộc phát mà không hiểu nguyên nhân. |  | 8 |
 | TAM-03 | Điều tiết & Quản lý cảm xúc | Khả năng nhận biết, điều chỉnh cường độ và cách biểu đạt cảm xúc; lựa chọn chiến lược phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh. Không bao gồm năng lực điều hòa sự chú ý thuộc TD-09. | Quản lý thời gian làm việc và sắp xếp thứ tự ưu tiên → thuộc TQ-03.<br>Điều hòa sự chú ý → TD-09<br>Cân bằng sử dụng công nghệ số → DS-08<br>Kỷ luật làm việc → TQ-01 | Hay la hét, đập đồ, nói lời tổn thương khi tức giận.<br>Bồn chồn mất tập trung nếu không có điện thoại/video ngắn. | 🌐 | 8 |
 | TAM-04 | Khả năng phục hồi tâm lý | Năng lực chấp nhận nghịch cảnh, tiêu hóa nỗi buồn hoặc thất bại và nhanh chóng cân bằng lại tinh thần. | Kỹ năng phân tích tìm nguyên nhân gốc rễ sự cố kỹ thuật → thuộc TD-06.<br>Kiên trì theo mục tiêu → TQ-04<br>Điều chỉnh cách làm khi hoàn cảnh thay đổi → DS-03 | Khóc lóc, suy sụp kéo dài khi bị điểm kém hoặc thua cuộc.<br>Tâm lý cầu toàn cực đoan (thà không làm chứ không chịu làm sai). |  | 8 |
-| TAM-05 | Sự bình an, Lòng biết ơn & Niềm vui sống | Miền trải nghiệm well-being tích cực, gồm cảm nhận bình an/hài lòng, khả năng nhận ra và trân trọng điều có ý nghĩa/tốt đẹp, và trải nghiệm niềm vui trong đời sống. Không yêu cầu trẻ luôn tích cực, biết ơn trong mọi hoàn cảnh hoặc che giấu cảm xúc khó chịu. | Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05. | Hay than phiền, đố kỵ, tự ti khi nhìn người khác trên mạng xã hội.<br>Luôn cảm thấy thiếu thốn và bất mãn. | 🌐 | 7 |
+| TAM-05 | Sự bình an, Lòng biết ơn & Niềm vui sống | Miền trải nghiệm well-being tích cực, gồm cảm nhận bình an/hài lòng, khả năng nhận ra và trân trọng điều có ý nghĩa/tốt đẹp, và trải nghiệm niềm vui trong đời sống. Không yêu cầu trẻ luôn tích cực, biết ơn trong mọi hoàn cảnh hoặc che giấu cảm xúc khó chịu. | Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05.<br>Ngắt kết nối số → DS-08 | Hay than phiền, đố kỵ, tự ti khi nhìn người khác trên mạng xã hội.<br>Luôn cảm thấy thiếu thốn và bất mãn. | 🌐 | 7 |
 
 ### NM-03 · Giá trị sống & Nhân cách (Đức)
 
@@ -215,7 +214,6 @@ Nhóm năng lực điều hành hành vi cá nhân, giúp con người tự thú
 |---|---|---|
 | 🟡 Hổng kỹ năng | Phải nhắc nhiều lần mới làm; thường bỏ dở việc | đề xuất nội bộ |
 | 🟡 Hổng kỹ năng | Dồn việc sát hạn; không ước lượng được việc mất bao lâu | đề xuất nội bộ |
-| 🟠 Nên hỏi chuyên gia | Khó tập trung, hiếu động hoặc bốc đồng rõ rệt, kéo dài, xảy ra cả ở nhà lẫn ở trường, ảnh hưởng học tập và quan hệ → trao đổi bác sĩ | đề xuất nội bộ · **cần nguồn** |
 
 | Mã | Yếu tố | Định nghĩa | Không bao gồm | Dấu hiệu cảnh báo | Nhãn | Target |
 |---|---|---|---|---|---|---:|
@@ -233,6 +231,7 @@ Nhóm năng lực trí tuệ, quyết định cách một người tiếp nhận
 - Duy trì sự tò mò trí tuệ và năng lực đọc hiểu sâu suốt đời.
 - Phân tích vấn đề đa chiều, logic, nhận diện được định kiến và ngụy biện.
 - Tự thiết kế lộ trình học kỹ năng mới và tìm ra giải pháp sáng tạo cho vấn đề.
+- Duy trì được sự tập trung sâu.
 
 **Không bao gồm**
 
@@ -245,6 +244,7 @@ Nhóm năng lực trí tuệ, quyết định cách một người tiếp nhận
 
 **Thách thức số & AI**
 
+- Khủng hoảng sự chú ý (dopamine tức thì từ video ngắn)
 - Lười tư duy sâu do có sẵn câu trả lời từ AI
 - Ngập trong tin giả và thông tin bề nổi
 
@@ -261,6 +261,7 @@ Nhóm năng lực trí tuệ, quyết định cách một người tiếp nhận
 | 🟡 Hổng kỹ năng | Ít hỏi, ít hứng thú khám phá điều mới | đề xuất nội bộ |
 | 🟡 Hổng kỹ năng | Học vẹt, không giải thích lại được bằng lời của mình | đề xuất nội bộ |
 | 🟡 Hổng kỹ năng | Chép nguyên câu trả lời của AI, không kiểm chứng | đề xuất nội bộ |
+| 🟠 Nên hỏi chuyên gia | Khó tập trung, hiếu động hoặc bốc đồng rõ rệt, kéo dài, xảy ra cả ở nhà lẫn ở trường, ảnh hưởng học tập và quan hệ → trao đổi bác sĩ | đề xuất nội bộ · **cần nguồn** |
 | 🟠 Nên hỏi chuyên gia | Dấu hiệu khó đọc kéo dài: khó đánh vần ghép âm, viết chính tả kém, đọc chậm, đọc to không ngữ điệu, khó hiểu đoạn vừa đọc → trao đổi giáo viên, bác sĩ | NG-098 |
 | 🟠 Nên hỏi chuyên gia | Chậm nói, chậm hiểu so với mốc tuổi | đề xuất nội bộ · **cần nguồn** |
 
@@ -273,8 +274,8 @@ Nhóm năng lực trí tuệ, quyết định cách một người tiếp nhận
 | TD-05 | Tư duy hệ thống & Logic | Khả năng sắp xếp thông tin theo trình tự hợp lý, nhìn nhận sự vật trong bức tranh tổng thể và hiểu mối quan hệ nhân – quả giữa các yếu tố. | Đánh giá luận cứ, bằng chứng → TD-03<br>Giải quyết một vấn đề cụ thể → TD-06 | Hay nhầm lẫn nguyên nhân với kết quả.<br>Giải quyết việc này nhưng lại vô tình làm hỏng việc khác. |  | 24 |
 | TD-06 | Phân tích & Giải quyết vấn đề | Khả năng mổ xẻ một rắc rối phức tạp để tìm ra nguyên nhân gốc rễ, đề xuất các phương án xử lý và chọn giải pháp tối ưu. | Quyết định trong đời sống → DS-01<br>Đánh giá luận cứ, bằng chứng → TD-03 | Gặp sự cố nhỏ là bối rối gọi người giúp đỡ.<br>Hay lặp lại cùng một lỗi sai do không tìm nguyên nhân gốc. |  | 9 |
 | TD-07 | Kỹ năng tự học | Khả năng chủ động tham gia và điều phối quá trình học tập ở mức phù hợp với độ tuổi và điều kiện hỗ trợ: xác định điều cần học, lựa chọn/tìm kiếm nguồn lực, theo dõi mức hiểu, điều chỉnh cách học và vận dụng kiến thức. Tự học không đòi hỏi độc lập hoàn toàn hoặc không cần hướng dẫn. | Kỷ luật giữ lịch học → TQ-01 | Không biết cách tự tìm tài liệu khi gặp kiến thức mới.<br>Học vẹt thuộc lòng nhưng không áp dụng được. | 🌐 | 8 |
-| TD-08 | Cảm thụ thẩm mỹ & Nghệ thuật | Năng lực nhận diện, diễn giải và thưởng thức các giá trị thẩm mỹ/nghệ thuật; đồng thời phát triển kỹ thuật thực hành, sáng tạo, chỉnh sửa và trình diễn/giới thiệu sản phẩm nghệ thuật phù hợp độ tuổi. Bao gồm cả tiếp nhận và tạo tác nghệ thuật; không áp đặt một chuẩn thẩm mỹ duy nhất. | Tư duy sáng tạo nói chung → TD-04<br>Vận động tinh, phối hợp vận động chung → THAN-04, THAN-03 | Chỉ làm theo mẫu có sẵn, ngại thử màu, chất liệu hay cách thể hiện khác<br>Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu *(AI soạn)* |  | 6 |
-| TD-09 | Điều hòa sự chú ý | Khả năng chủ động định hướng, duy trì, lựa chọn và chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống; đồng thời lọc bỏ thông tin gây xao nhãng không liên quan. Không đồng nhất với điều tiết cảm xúc, kỷ luật hành vi, Inhibitory Control hay Digital Wellbeing. | Điều tiết cảm xúc → TAM-03<br>Điều chỉnh hành vi thực thi (kỷ luật hành vi) → TQ-01<br>Cân bằng sử dụng công nghệ số (Digital Wellbeing) → DS-08<br>Xử lý cảm giác, điều phối cảm giác – vận động → THAN-04<br>Inhibitory Control: không đồng nhất với TD-09 | Hay bỏ dở việc đang làm vì tiếng động, người qua lại hoặc ý nghĩ khác<br>Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm *(AI soạn)* |  | 6 |
+| TD-08 | Cảm thụ thẩm mỹ & Nghệ thuật | Năng lực nhận diện, diễn giải và thưởng thức các giá trị thẩm mỹ/nghệ thuật; đồng thời phát triển kỹ thuật thực hành, sáng tạo, chỉnh sửa và trình diễn/giới thiệu sản phẩm nghệ thuật phù hợp độ tuổi. Bao gồm cả tiếp nhận và tạo tác nghệ thuật; không áp đặt một chuẩn thẩm mỹ duy nhất. | Tư duy sáng tạo nói chung → TD-04<br>Vận động tinh, phối hợp vận động chung → THAN-04, THAN-03 | Chỉ làm theo mẫu có sẵn, ngại thử màu, chất liệu hay cách thể hiện khác<br>Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu |  | 6 |
+| TD-09 | Điều hòa sự chú ý | Khả năng chủ động định hướng, duy trì, lựa chọn và chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống; đồng thời lọc bỏ thông tin gây xao nhãng không liên quan. Không đồng nhất với điều tiết cảm xúc, kỷ luật hành vi, Inhibitory Control hay Digital Wellbeing. | Điều tiết cảm xúc → TAM-03<br>Điều chỉnh hành vi thực thi (kỷ luật hành vi) → TQ-01<br>Cân bằng sử dụng công nghệ số (Digital Wellbeing) → DS-08<br>Xử lý cảm giác, điều phối cảm giác – vận động → THAN-04<br>Inhibitory Control: không đồng nhất với TD-09 | Hay bỏ dở việc đang làm vì tiếng động, người qua lại hoặc ý nghĩ khác<br>Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm |  | 6 |
 
 ### TT-03 · Tương tác & Dẫn dắt (Xã hội)
 

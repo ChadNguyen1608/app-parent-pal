@@ -119,27 +119,13 @@ Quy tắc chung khi viết:
 - Làm xong hoạt động không có nghĩa là đạt Target. Không dùng một dấu hiệu đơn lẻ để chấm điểm, gắn nhãn hay chẩn đoán.
 - Trước khi diễn giải, xét cơ hội thực hành, hướng dẫn, môi trường và mức hỗ trợ. Không có thú nuôi, vườn hay sân khấu không phải bằng chứng thiếu năng lực.
 
-## 7. Chỗ mâu thuẫn khi gộp Bảng 1 vào Registry (24/12/2026)
+## 7. Nội dung Bảng 1 còn phải làm
 
-Nội dung giữ nguyên như Bảng 1, chưa sửa. Chờ chủ sản phẩm chọn.
+7 chỗ mâu thuẫn và nội dung chi tiết của 7 trụ cột, 41 yếu tố đã chốt ngày 24/12/2026 (D-102). Còn:
 
-| # | Chỗ | Mâu thuẫn | Đề xuất |
-|---|---|---|---|
-| 1 | NM-02, mục tiêu "duy trì sự tập trung sâu" và thách thức "khủng hoảng sự chú ý" | Chú ý thuộc TD-09, trụ cột TT-02 | Chuyển hai ý sang TT-02 |
-| 2 | TQ-01, bao gồm "Kiểm soát yếu tố gây xao nhãng" | TD-09 đã gồm "Lọc bỏ thông tin gây xao nhãng" | TQ-01 đổi thành "Dọn trước thứ dễ gây xao nhãng khi bắt đầu việc" (hành vi); việc lọc trong đầu để ở TD-09 |
-| 3 | TAM-05, bao gồm "Nghi thức ngắt kết nối số" | DS-08 đã gồm "Thực hành ngắt kết nối số chủ động" | Bỏ ở TAM-05 |
-| 4 | THAN-01, bao gồm "Kiểm soát đường huyết và chất kích thích"; NM-01, dấu hiệu "cáu gắt do tụt đường huyết" | Định nghĩa THAN-01 loại trừ đánh giá, điều trị chuyển hóa | Đổi thành "Hạn chế đồ ngọt, chất kích thích" và "Dễ cáu gắt khi đói" |
-| 5 | TT-04, bao gồm "Lập kế hoạch", "Kiên trì", "Thiết lập mục tiêu" | TQ-02, TQ-04 thuộc TT-01; chính TT-04 ghi ở phần không bao gồm | Bỏ các ý này ở TT-04 |
-| 6 | Thở, thả lỏng để điều hòa căng thẳng bằng cơ thể | Spec cũ xếp vào THAN-04; định nghĩa THAN-04 đã loại trừ | Xếp vào TAM-03 như một cách điều tiết cảm xúc |
-| 7 | TT-01, cảnh báo 🟠 "Khó tập trung, hiếu động… cả ở nhà lẫn ở trường" | Dấu hiệu chính về chú ý, thuộc TD-09 | Chuyển sang TT-02, vẫn cần tìm nguồn trước khi dùng |
+- **Tìm nguồn cho cảnh báo 🟠, 🔴** đang ghi "Cần nguồn" (sheet "Cảnh báo 3 mức" của Excel). Tìm trong `knowledge/ref-kho-nguon.md` trước, thiếu mới tìm thêm. Chưa có nguồn thì chưa dùng để trả lời phụ huynh.
+- **Duyệt Phụ lục A** của Registry 02 (yếu tố hay đi cùng nhau).
 
-## 8. Nội dung chuyển từ Bảng 1, chờ duyệt
-
-- 41 yếu tố: Bao gồm, Không bao gồm, Dấu hiệu cảnh báo, Nhãn. Riêng cảnh báo của TD-08, TD-09 do AI soạn (ô đỏ trong Excel).
-- 7 trụ cột: toàn bộ nội dung chi tiết.
-- Cảnh báo 🟠, 🔴 ghi "Cần nguồn" ở sheet "Cảnh báo 3 mức": tìm nguồn trong `knowledge/ref-kho-nguon.md` trước, thiếu mới tìm thêm.
-- Cách duyệt: ghi vào cột "Ý kiến của bạn" trong Excel, hoặc nhắn trực tiếp. Duyệt mục nào thì đổi dòng "Nội dung chi tiết" của mục đó trong Registry thành "đã duyệt".
-
-## 9. Đề xuất đang chờ
+## 8. Đề xuất đang chờ
 
 `CP-NAT-07` (hành động bảo vệ môi trường): xem `app-design-document/change-proposal/`.

@@ -184,7 +184,7 @@ for ma, (ten, blk) in muc_theo_ma(FACTOR, YT).items():
     r['gom'], r['khong_gom'], r['canh_bao'] = (cau(blk, h, ma) for h in ('Bao gồm', 'Không bao gồm', 'Dấu hiệu cảnh báo'))
     r['nhan'] = [NHAN[x] for x in truong(blk, 'Nhãn').split()]
     r['chua_duyet'] = ([] if truong(blk, 'Definition Status').startswith('Approved') else ['dinh_nghia']) + chua_duyet(blk, ['gom', 'khong_gom', 'canh_bao', 'nhan'], ma)
-    r['ai_suy_ra'] = [k for k, h in (('gom', 'Bao gồm'), ('khong_gom', 'Không bao gồm'), ('canh_bao', 'Dấu hiệu cảnh báo')) if any('AI soạn' in n for _, n in danh_sach(blk, h) or [])]
+    r['ai_suy_ra'] = [k for k, h in (('gom', 'Bao gồm'), ('khong_gom', 'Không bao gồm'), ('canh_bao', 'Dấu hiệu cảnh báo')) if any('chờ duyệt' in n for _, n in danh_sach(blk, h) or [])]
     if not r['dinh_nghia'] or not r['gom']:
         ERR.append(f'{ma}: thiếu định nghĩa hoặc Bao gồm')
     YT_FULL.append(r)
