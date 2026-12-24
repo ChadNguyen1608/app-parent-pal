@@ -1,3 +1,5 @@
+> **Ghi chú 24/12/2026:** bản này là ảnh chụp ngày 23/12. Sau đó chủ sản phẩm đã duyệt định nghĩa của 35 Factor theo câu chữ trong Factor Registry v1.0.6. Câu đề xuất ở mục 3.1, 3.2, 3.3, 3.5, 3.6 còn chờ chọn; mục 3.4 (TD-08) không dùng.
+
 # ParentBestPal — Factor Definition Review v0.1
 
 **Ngày:** 23-12-2026  
