@@ -1,0 +1,702 @@
+[
+ {
+  "ma_hd": "HD01-01",
+  "component": "CMP-0001",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-01",
+  "component": "CMP-0002",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-01",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-01",
+  "component": "CMP-0008",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-02",
+  "component": "CMP-0003",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-02",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-03",
+  "component": "CMP-0003",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-03",
+  "component": "CMP-0004",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-04",
+  "component": "CMP-0001",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-04",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-04",
+  "component": "CMP-0004",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-05",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-05",
+  "component": "CMP-0004",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-06",
+  "component": "CMP-0001",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-06",
+  "component": "CMP-0003",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-06",
+  "component": "CMP-0011",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-07",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-07",
+  "component": "CMP-0007",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-07",
+  "component": "CMP-0012",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-08",
+  "component": "CMP-0001",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-08",
+  "component": "CMP-0009",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-09",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-09",
+  "component": "CMP-0005",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-09",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-10",
+  "component": "CMP-0001",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-10",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-10",
+  "component": "CMP-0004",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-11",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-11",
+  "component": "CMP-0004",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-12",
+  "component": "CMP-0001",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-12",
+  "component": "CMP-0002",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-12",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-12",
+  "component": "CMP-0016",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-13",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-13",
+  "component": "CMP-0004",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-13",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-13",
+  "component": "CMP-0014",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-14",
+  "component": "CMP-0002",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-14",
+  "component": "CMP-0007",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-15",
+  "component": "CMP-0001",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-15",
+  "component": "CMP-0009",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-15",
+  "component": "CMP-0014",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-15",
+  "component": "CMP-0016",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-15",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-16",
+  "component": "CMP-0001",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-16",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-16",
+  "component": "CMP-0007",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-16",
+  "component": "CMP-0008",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-17",
+  "component": "CMP-0009",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-18",
+  "component": "CMP-0002",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-18",
+  "component": "CMP-0014",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-19",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-19",
+  "component": "CMP-0004",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-19",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-20",
+  "component": "CMP-0002",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD01-20",
+  "component": "CMP-0003",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-20",
+  "component": "CMP-0004",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD01-20",
+  "component": "CMP-0007",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-01",
+  "component": "CMP-0022",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-01",
+  "component": "CMP-0024",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-02",
+  "component": "CMP-0023",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-03",
+  "component": "CMP-0026",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-04",
+  "component": "CMP-0026",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-05",
+  "component": "CMP-0028",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-05",
+  "component": "CMP-0031",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-07",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-08",
+  "component": "CMP-0022",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-08",
+  "component": "CMP-0028",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-09",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-10",
+  "component": "CMP-0028",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-10",
+  "component": "CMP-0029",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-10",
+  "component": "CMP-0030",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-11",
+  "component": "CMP-0022",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-15",
+  "component": "CMP-0004",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-16",
+  "component": "CMP-0024",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-17",
+  "component": "CMP-0023",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-17",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-18",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-19",
+  "component": "CMP-0021",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-19",
+  "component": "CMP-0027",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-20",
+  "component": "CMP-0024",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-21",
+  "component": "CMP-0014",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-21",
+  "component": "CMP-0016",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-21",
+  "component": "CMP-0030",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-22",
+  "component": "CMP-0025",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-23",
+  "component": "CMP-0006",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-23",
+  "component": "CMP-0007",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-23",
+  "component": "CMP-0023",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-24",
+  "component": "CMP-0008",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-24",
+  "component": "CMP-0022",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-25",
+  "component": "CMP-0006",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD02-25",
+  "component": "CMP-0027",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-26",
+  "component": "CMP-0025",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD02-32",
+  "component": "CMP-0029",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-01",
+  "component": "CMP-0006",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-01",
+  "component": "CMP-0030",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD04-02",
+  "component": "CMP-0006",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-02",
+  "component": "CMP-0029",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-02",
+  "component": "CMP-0031",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD04-03",
+  "component": "CMP-0006",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD04-03",
+  "component": "CMP-0015",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-03",
+  "component": "CMP-0018",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-04",
+  "component": "CMP-0006",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD04-04",
+  "component": "CMP-0015",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD04-04",
+  "component": "CMP-0018",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-04",
+  "component": "CMP-0030",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-05",
+  "component": "CMP-0029",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD04-05",
+  "component": "CMP-0030",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD04-06",
+  "component": "CMP-0029",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-01",
+  "component": "CMP-0018",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-02",
+  "component": "CMP-0015",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-02",
+  "component": "CMP-0019",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-04",
+  "component": "CMP-0021",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-04",
+  "component": "CMP-0027",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-05",
+  "component": "CMP-0021",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-06",
+  "component": "CMP-0014",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-06",
+  "component": "CMP-0016",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-06",
+  "component": "CMP-0021",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-08",
+  "component": "CMP-0020",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-10",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-14",
+  "component": "CMP-0017",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-14",
+  "component": "CMP-0019",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-15",
+  "component": "CMP-0017",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-15",
+  "component": "CMP-0020",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-16",
+  "component": "CMP-0019",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-18",
+  "component": "CMP-0009",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-18",
+  "component": "CMP-0019",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-19",
+  "component": "CMP-0021",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-19",
+  "component": "CMP-0022",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-19",
+  "component": "CMP-0027",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-20",
+  "component": "CMP-0012",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD05-21",
+  "component": "CMP-0021",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-24",
+  "component": "CMP-0017",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD05-24",
+  "component": "CMP-0020",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD06-02",
+  "component": "CMP-0009",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD06-02",
+  "component": "CMP-0031",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD06-03",
+  "component": "CMP-0014",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD06-04",
+  "component": "CMP-0013",
+  "vai_tro": "primary"
+ },
+ {
+  "ma_hd": "HD06-11",
+  "component": "CMP-0024",
+  "vai_tro": "supporting"
+ },
+ {
+  "ma_hd": "HD06-12",
+  "component": "CMP-0023",
+  "vai_tro": "supporting"
+ }
+]

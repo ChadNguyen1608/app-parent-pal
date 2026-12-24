@@ -1,0 +1,152 @@
+[
+ {
+  "ma": "CMP-0001",
+  "ten": "Sức bền",
+  "yeu_to": "THAN-03"
+ },
+ {
+  "ma": "CMP-0002",
+  "ten": "Sức mạnh cơ",
+  "yeu_to": "THAN-03"
+ },
+ {
+  "ma": "CMP-0003",
+  "ten": "Phối hợp và kỹ thuật vận động",
+  "yeu_to": "THAN-03"
+ },
+ {
+  "ma": "CMP-0004",
+  "ten": "Nhanh nhẹn và phản xạ",
+  "yeu_to": "THAN-03"
+ },
+ {
+  "ma": "CMP-0005",
+  "ten": "Dẻo dai",
+  "yeu_to": "THAN-03"
+ },
+ {
+  "ma": "CMP-0006",
+  "ten": "Vận động tinh",
+  "yeu_to": "THAN-04"
+ },
+ {
+  "ma": "CMP-0007",
+  "ten": "Thăng bằng và cảm nhận cơ thể",
+  "yeu_to": "THAN-04"
+ },
+ {
+  "ma": "CMP-0008",
+  "ten": "Nhịp điệu và nghe",
+  "yeu_to": "THAN-04"
+ },
+ {
+  "ma": "CMP-0009",
+  "ten": "Khám phá giác quan",
+  "yeu_to": "THAN-04"
+ },
+ {
+  "ma": "CMP-0011",
+  "ten": "An toàn dưới nước",
+  "yeu_to": "THAN-05"
+ },
+ {
+  "ma": "CMP-0012",
+  "ten": "Tự bảo vệ cơ thể và tìm trợ giúp",
+  "yeu_to": "THAN-05"
+ },
+ {
+  "ma": "CMP-0013",
+  "ten": "Sơ cứu và ứng phó khẩn cấp",
+  "yeu_to": "THAN-05"
+ },
+ {
+  "ma": "CMP-0014",
+  "ten": "An toàn ngoài trời",
+  "yeu_to": "THAN-05"
+ },
+ {
+  "ma": "CMP-0015",
+  "ten": "An toàn với dụng cụ trong nhà",
+  "yeu_to": "THAN-05"
+ },
+ {
+  "ma": "CMP-0016",
+  "ten": "An toàn giao thông và nơi công cộng",
+  "yeu_to": "THAN-05"
+ },
+ {
+  "ma": "CMP-0017",
+  "ten": "Tự phục vụ và vệ sinh cá nhân",
+  "yeu_to": "DS-04"
+ },
+ {
+  "ma": "CMP-0018",
+  "ten": "Việc nhà và sắp xếp",
+  "yeu_to": "DS-04"
+ },
+ {
+  "ma": "CMP-0019",
+  "ten": "Tự lo ăn uống",
+  "yeu_to": "DS-04"
+ },
+ {
+  "ma": "CMP-0020",
+  "ten": "Tự quản lý sinh hoạt",
+  "yeu_to": "DS-04"
+ },
+ {
+  "ma": "CMP-0021",
+  "ten": "Giao dịch đời sống cơ bản",
+  "yeu_to": "DS-04"
+ },
+ {
+  "ma": "CMP-0022",
+  "ten": "Đọc hiểu",
+  "yeu_to": "TD-02"
+ },
+ {
+  "ma": "CMP-0023",
+  "ten": "Viết",
+  "yeu_to": "TD-02"
+ },
+ {
+  "ma": "CMP-0024",
+  "ten": "Diễn đạt",
+  "yeu_to": "TD-02"
+ },
+ {
+  "ma": "CMP-0025",
+  "ten": "Ngoại ngữ",
+  "yeu_to": "TD-02"
+ },
+ {
+  "ma": "CMP-0026",
+  "ten": "Chiến lược",
+  "yeu_to": "TD-05"
+ },
+ {
+  "ma": "CMP-0027",
+  "ten": "Số học",
+  "yeu_to": "TD-05"
+ },
+ {
+  "ma": "CMP-0028",
+  "ten": "Logic",
+  "yeu_to": "TD-05"
+ },
+ {
+  "ma": "CMP-0029",
+  "ten": "Thuật toán",
+  "yeu_to": "TD-05"
+ },
+ {
+  "ma": "CMP-0030",
+  "ten": "Không gian",
+  "yeu_to": "TD-05"
+ },
+ {
+  "ma": "CMP-0031",
+  "ten": "Hệ thống và quy luật tự nhiên",
+  "yeu_to": "TD-05"
+ }
+]

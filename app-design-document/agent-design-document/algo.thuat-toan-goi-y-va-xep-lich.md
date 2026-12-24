@@ -1,6 +1,6 @@
 # Thuật toán gợi ý hoạt động và xếp lịch · v0.6
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 16/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 46 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 24/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 47 quyết định đã chốt (mục 9), không còn câu hỏi mở; các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
@@ -463,6 +463,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-44 | (14/12, D-94) C6 chỉ áp cho `dung_man_hinh = chinh`; `mot_phan` không bị cấm trước giờ ngủ |
 | QD-45 | (14/12, D-95) Chạy thử trên dữ liệu nháp; không dựng bộ hồ sơ trong kho (môi trường kiểm thử tự sinh hồ sơ); biến thể ngoài thí điểm điền tối thiểu |
 | QD-46 | (16/12, D-96) Pal gọi thuật toán qua hợp đồng theo **loại tư vấn** (7 loại, `algo.hop-dong-pal-thuat-toan.md`): mỗi loại có trường bắt buộc, tùy chọn, đầu ra riêng; trường ngoài hợp đồng bị bỏ qua và ghi nhật ký, Pal không hỏi trường mà loại đó không dùng. Môi trường kiểm thử dùng đúng các hợp đồng này |
+| QD-47 | (24/12, D-97) Hoạt động nối với Target phát triển qua ba vai trò Primary, Supporting, Suggested ("Gợi ý bổ trợ", chỉ để gợi ý). Component suy từ Target. Giữ cơ chế nét. `targets` cũ là Legacy tới khi mapping được duyệt. Cách đọc: Phụ lục A.2 mục 14–16 |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
@@ -614,6 +615,9 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 11. **Tần suất:** `w_min`/`w_max` (buổi/tuần); 5 hoạt động dùng `per_month_min`/`per_month_max` thay vì tuần.
 12. **Dữ liệu nháp:** trường trong `ai_suy_ra` là AI tự suy; được dùng khi chạy thử nhưng đánh dấu riêng trong báo cáo (QD-45).
 13. **Không đọc `tai`.** Dùng hỗn hợp.
+14. **Mapping hoạt động – Target** (`knowledge.hoat_dong_target.v1.json`, QD-47): `primary` là mục tiêu chính của hoạt động và xác định trụ cột; `supporting` là mục tiêu phụ. "Mục tiêu phát triển" là tên hiển thị của phần theo dõi theo tháng (chủ sản phẩm 23/12); quy tắc đếm chưa đưa vào spec này. Liên kết `trang_thai = cho_duyet` chỉ dùng khi chạy thử và đánh dấu riêng (QD-45). 14 hoạt động chưa có mapping: coi là chưa có dữ liệu, không coi là không rèn gì.
+15. **Gợi ý bổ trợ** (`vai_tro = suggested`): với mỗi Target được gợi ý, tìm hoạt động khác có Target đó là `primary`; không có thì tìm `supporting`; vẫn không có thì không gợi ý. Loại chính hoạt động đang xét. Kết quả vẫn qua lọc tuổi, an toàn và quỹ thời gian như mọi gợi ý. Không bắt buộc, không chặn hoạt động gốc, không tính vào "Mục tiêu phát triển".
+16. **Trụ cột ở cấp tương đồng 4 và 5** vẫn đọc `targets` cũ (yếu tố Gốc) cho tới khi mapping được duyệt đủ; `cap-tuong-dong.py` chưa đổi.
 
 ### A.3 Trường dữ liệu
 
@@ -625,6 +629,10 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | `knowledge.net_con_thich.v1.json` | `cau_bo_me`, `cau_con`, `net`, `nguoi_cung_choi`, `bien_the` |
 | `knowledge.cap_tuong_dong.v1.json` | `luat`, `cau_mau` |
 | `knowledge.tham_so_lich.v1.json` | TS-01…16: giá trị, nguồn, mức căn cứ |
+| `knowledge.hoat_dong_target.v1.json` | `ma_hd`, `ma_target`, `vai_tro` (`primary` / `supporting` / `suggested`), `ly_do`, `trang_thai` (A.2 mục 14–15) |
+| `knowledge.hoat_dong_component.v1.json` | `ma_hd`, `component`, `vai_tro`; sinh từ mapping, không tính `suggested` |
+| `knowledge.target.v1.json` | `ma`, `ten`, `loai`, `yeu_to`, `component` (có thể null). Không có trường tuổi |
+| `knowledge.component.v1.json` | `ma`, `ten`, `yeu_to` |
 
 **Trường suy ra** (code tính, không lưu): hình thức tổ chức; `la_hoc_thuan`; `co_cau_truc` (sau `la_nep`); `tap_manh` (`intensity = manh`); nhóm địa điểm.
 

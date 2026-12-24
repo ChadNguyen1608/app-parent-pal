@@ -1,0 +1,6842 @@
+[
+ {
+  "ma_hd": "HD01-01",
+  "ma_target": "DT-01-009",
+  "vai_tro": "primary",
+  "ly_do": "Tay quay dây và hai chân bật phải khớp nhau trong từng vòng nhảy.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-01",
+  "ma_target": "DT-01-001",
+  "vai_tro": "primary",
+  "ly_do": "Bật liên tục theo hiệp 2–3 phút rồi tăng dần số vòng, tim đập nhanh và thở gấp trong mỗi hiệp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-01",
+  "ma_target": "DT-01-031",
+  "vai_tro": "supporting",
+  "ly_do": "Con bật theo tiếng đếm của người lớn, giữ nhịp dây đều nên ít vấp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-01",
+  "ma_target": "DT-01-006",
+  "vai_tro": "supporting",
+  "ly_do": "Bắp chân và cổ chân co bật lặp lại nhiều lần trong mỗi hiệp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-01",
+  "ma_target": "DT-01-010",
+  "vai_tro": "supporting",
+  "ly_do": "Quay dây, bật, tiếp đất nối thành một chuỗi; kiểu nhảy khó hơn thì chuỗi dài hơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-01",
+  "ma_target": "DT-01-016",
+  "vai_tro": "suggested",
+  "ly_do": "Cổ chân, gối chịu tải khi bật nhiều mà buổi này không mở khớp kỹ; nên có bài giãn khớp riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-02",
+  "ma_target": "DT-01-025",
+  "vai_tro": "primary",
+  "ly_do": "Trạm đi vạch thẳng bắt con giữ người không nghiêng trong lúc đang bước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-02",
+  "ma_target": "DT-01-024",
+  "vai_tro": "primary",
+  "ly_do": "Trạm đứng một chân giữ yên vài giây, vòng nào cũng lặp lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-02",
+  "ma_target": "DT-01-007",
+  "vai_tro": "supporting",
+  "ly_do": "Con bước, bò, đổi cách di chuyển khi xoay vòng qua các trạm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-02",
+  "ma_target": "DT-01-028",
+  "vai_tro": "supporting",
+  "ly_do": "Bò qua gầm ghế mà không chạm, con phải ước chừng thân mình to đến đâu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-02",
+  "ma_target": "DT-01-027",
+  "vai_tro": "supporting",
+  "ly_do": "Người lớn để ý lưng thẳng, con tự chỉnh lại dáng khi đứng và đi trên vạch.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-01-013",
+  "vai_tro": "primary",
+  "ly_do": "Trò bịt mắt, đuổi bắt đòi con né hoặc lao tới ngay khi có tín hiệu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-01-012",
+  "vai_tro": "primary",
+  "ly_do": "Đuổi bắt trong sân nhỏ khiến con đổi hướng, luồn lách liên tục.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-01-007",
+  "vai_tro": "supporting",
+  "ly_do": "Chạy, nhảy lò cò, nhảy qua ô phấn có trong hầu hết trò dân gian.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-03-032",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe giải thích luật, chơi mẫu rồi tự giữ luật; còn được đề xuất luật mới.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-03-065",
+  "vai_tro": "supporting",
+  "ly_do": "Người lớn lùi lại để cả nhóm tự gỡ những lần cãi nhau nhỏ về thắng thua.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-03-054",
+  "vai_tro": "supporting",
+  "ly_do": "Kéo co, chạy tiếp sức chỉ thắng khi cả đội cùng ra sức đúng lúc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-03",
+  "ma_target": "DT-03-017",
+  "vai_tro": "suggested",
+  "ly_do": "Trò có người thua, bị bắt liên tục; nên tập chịu ấm ức dần ở trò nhẹ hơn trong nhà.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-01-011",
+  "vai_tro": "primary",
+  "ly_do": "Dẫn, chuyền, sút bóng được học đúng kỹ thuật ở câu lạc bộ rồi dùng ngay trong trận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-01-008",
+  "vai_tro": "primary",
+  "ly_do": "Phần lớn thời gian con điều khiển bóng bằng chân: đỡ, dắt, chuyền cho bạn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-01-001",
+  "vai_tro": "primary",
+  "ly_do": "Chạy gần như suốt buổi 60–90 phút trên sân rộng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-01-012",
+  "vai_tro": "supporting",
+  "ly_do": "Con đổi hướng để thoát người kèm hoặc đuổi theo bóng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-01-015",
+  "vai_tro": "supporting",
+  "ly_do": "Con đoán bóng sẽ tới đâu để chạy chỗ trước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-03-053",
+  "vai_tro": "supporting",
+  "ly_do": "Mỗi con một vị trí; ba phút họp chiến thuật đầu giờ nhắc ai làm gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-03-016",
+  "vai_tro": "supporting",
+  "ly_do": "Sau trận người lớn hỏi chuyện, con nói về bàn thua hoặc lỗi của mình rồi chơi tiếp buổi sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-01-017",
+  "vai_tro": "suggested",
+  "ly_do": "Phần ép dẻo đầu giờ ngắn so với lượng chạy và sút; nên có buổi giãn cơ riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-04",
+  "ma_target": "DT-03-017",
+  "vai_tro": "suggested",
+  "ly_do": "Con dễ cáu khi đội thua; trò chơi trong nhà có thắng thua là chỗ tập trước nhẹ nhàng hơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-01-011",
+  "vai_tro": "primary",
+  "ly_do": "Cầm vợt, giao cầu, bước chân được tập từ đánh bổng tới chơi ván đếm điểm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-01-008",
+  "vai_tro": "primary",
+  "ly_do": "Con điều khiển quả cầu bằng mặt vợt, kể cả khi tự tâng hay đánh vào tường.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-01-013",
+  "vai_tro": "supporting",
+  "ly_do": "Cầu tới nhanh, con phải đưa vợt ra đỡ ngay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-01-012",
+  "vai_tro": "supporting",
+  "ly_do": "Con lao lên, lùi về, sang ngang trong sân để kịp cầu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-01-015",
+  "vai_tro": "supporting",
+  "ly_do": "Nhìn tay vợt của bạn để đoán hướng cầu và di chuyển trước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-03-053",
+  "vai_tro": "supporting",
+  "ly_do": "Khi đánh đôi, con hô \"của tớ\", \"của cậu\" để chia phần sân.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-05",
+  "ma_target": "DT-01-016",
+  "vai_tro": "suggested",
+  "ly_do": "Vai, khuỷu, cổ tay vung vợt nhiều; nên có bài mở khớp ở buổi khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-06",
+  "ma_target": "DT-01-039",
+  "vai_tro": "primary",
+  "ly_do": "Con tập vào nước, nổi, đạp nước rồi bơi quãng dài dần theo từng giai đoạn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-06",
+  "ma_target": "DT-01-041",
+  "vai_tro": "primary",
+  "ly_do": "Tự nổi, đứng nước, xoay người quay lại thành bể được dạy trước khi bơi nhanh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-06",
+  "ma_target": "DT-01-040",
+  "vai_tro": "supporting",
+  "ly_do": "Quy tắc chỉ bơi nơi có cứu hộ, không xuống ao hồ sông suối được nhắc mỗi lần đi bơi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-06",
+  "ma_target": "DT-01-001",
+  "vai_tro": "supporting",
+  "ly_do": "Bơi 25 m rồi 50 m không dừng khiến tim phổi làm việc đều.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-06",
+  "ma_target": "DT-01-009",
+  "vai_tro": "supporting",
+  "ly_do": "Tay quạt, chân đạp và lấy hơi phải phối hợp cả hai bên người.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-06",
+  "ma_target": "DT-01-048",
+  "vai_tro": "suggested",
+  "ly_do": "Thấy người gặp nạn, con cần biết gọi người lớn thay vì nhảy xuống cứu; học ở buổi sơ cứu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-01-011",
+  "vai_tro": "primary",
+  "ly_do": "Con học đứng tấn, đấm, đá, đỡ theo mẫu của võ sư ở mỗi buổi tập.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-01-010",
+  "vai_tro": "primary",
+  "ly_do": "Đòn thế và bài tập gồm nhiều động tác nối nhau, con nhớ và làm đúng thứ tự.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-01-046",
+  "vai_tro": "supporting",
+  "ly_do": "Phần tự vệ cơ bản nhắm tới thoát ra rồi rời đi, không phải để thắng đòn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-03-033",
+  "vai_tro": "supporting",
+  "ly_do": "Đối kháng đòi con dừng đòn đúng lúc, không đánh theo cơn bực.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-03-093",
+  "vai_tro": "supporting",
+  "ly_do": "Võ đường nhắc học võ để bảo vệ người yếu thế, không để bắt nạt; bạn tập được tôn trọng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-03-032",
+  "vai_tro": "supporting",
+  "ly_do": "Lớp có khuôn khổ rõ: xếp hàng, chờ hiệu lệnh, hiểu vì sao phải mặc giáp khi đấu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-01-025",
+  "vai_tro": "supporting",
+  "ly_do": "Đá, xoay người, đổi tấn mà vẫn đứng vững.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-01-043",
+  "vai_tro": "suggested",
+  "ly_do": "Biết đòn chưa đủ để an toàn; con cần nhận ra tình huống nguy hiểm sớm để tránh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-07",
+  "ma_target": "DT-01-045",
+  "vai_tro": "suggested",
+  "ly_do": "Gặp chuyện thật thì kể và nhờ người lớn vẫn là cách chính, võ chỉ là phần hỗ trợ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-08",
+  "ma_target": "DT-01-001",
+  "vai_tro": "primary",
+  "ly_do": "Chạy đều 30–45 phút ở nhịp còn nói được câu ngắn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-08",
+  "ma_target": "DT-01-002",
+  "vai_tro": "primary",
+  "ly_do": "Con giữ được quãng chạy của mình lâu hơn dần, so với chính mình tuần trước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-08",
+  "ma_target": "DT-01-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe nhịp thở để biết đang chạy quá sức hay vừa sức.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-08",
+  "ma_target": "DT-04-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự đặt quãng chạy cụ thể cho mỗi buổi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-08",
+  "ma_target": "DT-04-016",
+  "vai_tro": "supporting",
+  "ly_do": "Bảng thử thách 30 ngày và mức tăng dần giúp con chạy tiếp cả những hôm ngại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-08",
+  "ma_target": "DT-01-017",
+  "vai_tro": "suggested",
+  "ly_do": "Chạy bộ hầu như không kéo giãn cơ; nên ghép buổi giãn đùi và bắp chân.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-01-017",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi buổi kéo giãn các nhóm cơ từ từ, trong ngưỡng không đau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-01-027",
+  "vai_tro": "primary",
+  "ly_do": "Giữ từng tư thế vài nhịp thở, con tự chỉnh lưng, vai cho ngay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-01-009",
+  "vai_tro": "primary",
+  "ly_do": "Bài vận động chéo cho tay bên này chạm gối bên kia, luân phiên hai bên.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-01-024",
+  "vai_tro": "supporting",
+  "ly_do": "Các tư thế đứng một chân bắt con giữ yên người vài nhịp thở.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-01-016",
+  "vai_tro": "supporting",
+  "ly_do": "Xoay, mở khớp hông, vai, cổ chân nhẹ nhàng ở phần giãn cơ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-01-028",
+  "vai_tro": "supporting",
+  "ly_do": "Người lớn làm mẫu chậm, con để ý tay chân mình đang ở đâu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-03-029",
+  "vai_tro": "supporting",
+  "ly_do": "Giọng trầm, nhịp chậm kéo con về với hơi thở và cảm giác đang có.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-09",
+  "ma_target": "DT-05-006",
+  "vai_tro": "supporting",
+  "ly_do": "Bản 5 phút giãn cơ là một bước chuyển êm từ chơi sang đi ngủ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-011",
+  "vai_tro": "primary",
+  "ly_do": "Dẫn bóng, chuyền, ném rổ, bước lên rổ được tập rồi dùng trong trận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-008",
+  "vai_tro": "primary",
+  "ly_do": "Con giữ, đập, bắt và ném bóng bằng tay gần như cả buổi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-012",
+  "vai_tro": "primary",
+  "ly_do": "Sân hẹp, đông người nên con dừng, xoay, đổi hướng liên tục.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-014",
+  "vai_tro": "supporting",
+  "ly_do": "Bứt tốc phản công rồi hãm lại trước vạch là tình huống lặp đi lặp lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-015",
+  "vai_tro": "supporting",
+  "ly_do": "Con đọc đường chuyền để cắt bóng hoặc tới chỗ bóng bật bảng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-001",
+  "vai_tro": "supporting",
+  "ly_do": "Chạy lên chạy về hai đầu sân trong buổi 60–90 phút.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-03-053",
+  "vai_tro": "supporting",
+  "ly_do": "Ba phút họp chiến thuật chia ai kèm ai, ai dẫn bóng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-01-016",
+  "vai_tro": "suggested",
+  "ly_do": "Bật nhảy và xoay nhiều dồn tải lên cổ chân, gối; nên có buổi mở khớp riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-10",
+  "ma_target": "DT-03-017",
+  "vai_tro": "suggested",
+  "ly_do": "Ném trượt, thua sát nút là chuyện thường; nên tập chịu ấm ức dần ở trò nhẹ hơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-11",
+  "ma_target": "DT-01-013",
+  "vai_tro": "primary",
+  "ly_do": "Bóng qua lưới rất nhanh, con phải đưa vợt ra trong tích tắc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-11",
+  "ma_target": "DT-01-011",
+  "vai_tro": "primary",
+  "ly_do": "Thế đứng, thuận tay, trái tay, giao bóng đúng luật được tập theo từng giai đoạn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-11",
+  "ma_target": "DT-01-008",
+  "vai_tro": "supporting",
+  "ly_do": "Con điều chỉnh lực và góc vợt để đặt bóng, kể cả khi tự đánh vào tấm chắn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-11",
+  "ma_target": "DT-01-015",
+  "vai_tro": "supporting",
+  "ly_do": "Nhìn vợt đối phương để đoán bóng rơi bên nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-11",
+  "ma_target": "DT-03-053",
+  "vai_tro": "supporting",
+  "ly_do": "Đánh đôi phải luân phiên và ra tín hiệu cho bạn cùng bàn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-11",
+  "ma_target": "DT-01-001",
+  "vai_tro": "suggested",
+  "ly_do": "Đứng quanh bàn ít chạy; ghép môn chạy hoặc bơi để tim phổi cũng được tập.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-12",
+  "ma_target": "DT-01-063",
+  "vai_tro": "primary",
+  "ly_do": "Đội mũ, chọn đường nội bộ hoặc công viên, có người lớn đi cùng là phần bắt buộc mỗi lần đạp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-12",
+  "ma_target": "DT-01-001",
+  "vai_tro": "primary",
+  "ly_do": "Đạp đều 30–45 phút, tim phổi làm việc liên tục.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-12",
+  "ma_target": "DT-01-025",
+  "vai_tro": "primary",
+  "ly_do": "Con giữ thăng bằng khi khởi động, rẽ và đi chậm, bắt đầu từ xe thăng bằng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-12",
+  "ma_target": "DT-01-006",
+  "vai_tro": "supporting",
+  "ly_do": "Đùi và bắp chân đạp lặp lại suốt quãng đường.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-12",
+  "ma_target": "DT-01-061",
+  "vai_tro": "supporting",
+  "ly_do": "Đi cùng người lớn, con tập nhìn xe ra vào ngõ, chỗ đường khuất.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-12",
+  "ma_target": "DT-01-017",
+  "vai_tro": "suggested",
+  "ly_do": "Đạp xe giữ mãi một tư thế, không kéo giãn cơ; nên có bài giãn đi kèm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-01-025",
+  "vai_tro": "primary",
+  "ly_do": "Đứng trên bánh xe đang lăn, con phải giữ thăng bằng từng giây.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-01-011",
+  "vai_tro": "primary",
+  "ly_do": "Trượt, phanh, rẽ và ngã an toàn là các kỹ thuật được dạy lần lượt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-01-014",
+  "vai_tro": "supporting",
+  "ly_do": "Tăng tốc rồi phanh lại trước vật cản.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-01-027",
+  "vai_tro": "supporting",
+  "ly_do": "Con giữ gối chùng, thân hơi đổ về trước để không ngã ngửa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-01-053",
+  "vai_tro": "supporting",
+  "ly_do": "Chọn sân phẳng vắng xe, đeo đủ mũ và bảo hộ trước khi trượt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-03-017",
+  "vai_tro": "supporting",
+  "ly_do": "Ngã rồi đứng dậy thử lại là chuyện thường ở những buổi đầu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-13",
+  "ma_target": "DT-01-005",
+  "vai_tro": "suggested",
+  "ly_do": "Trượt cần thân trên vững mà buổi patin không tập riêng bụng, lưng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-01-004",
+  "vai_tro": "primary",
+  "ly_do": "Ngồi xổm, đẩy, kéo với sức nặng cơ thể hoặc tạ nhẹ, ưu tiên đúng tư thế.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-01-006",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi bài làm nhiều lần, số lần tăng dần theo tuần.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-01-005",
+  "vai_tro": "supporting",
+  "ly_do": "Plank và các bài giữ thân có trong cả bản ở nhà lẫn ở phòng tập.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-01-027",
+  "vai_tro": "supporting",
+  "ly_do": "Con giữ lưng, gối đúng khi nâng; sai dáng thì dừng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-03-031",
+  "vai_tro": "supporting",
+  "ly_do": "Con ghi mức tập từng buổi để so với chính mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-01-017",
+  "vai_tro": "suggested",
+  "ly_do": "Buổi tập chú trọng sức, ít kéo giãn; nên ghép bài giãn riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-14",
+  "ma_target": "DT-05-005",
+  "vai_tro": "suggested",
+  "ly_do": "Con cần nhận ra lúc cơ thể mệt, đau khớp để nghỉ, không tự tăng tạ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-15",
+  "ma_target": "DT-01-002",
+  "vai_tro": "primary",
+  "ly_do": "Cả nhà đi liên tục 20–30 phút mỗi tối, trẻ nhỏ cũng theo được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-15",
+  "ma_target": "DT-03-028",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn đường, tìm đồ theo nhiệm vụ nên buổi đi là lúc vui, không phải bài tập.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-15",
+  "ma_target": "DT-02-013",
+  "vai_tro": "supporting",
+  "ly_do": "Vừa đi con vừa kể một chuyện trong ngày, người lớn nghe và không giảng giải.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-15",
+  "ma_target": "DT-01-033",
+  "vai_tro": "supporting",
+  "ly_do": "Nhiệm vụ tìm năm thứ màu đỏ, đếm cây khiến con nhìn kỹ quanh mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-15",
+  "ma_target": "DT-01-062",
+  "vai_tro": "supporting",
+  "ly_do": "Đi trên vỉa hè, dừng nhìn xe khi qua ngõ, mặc đồ phản quang nếu trời tối.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-15",
+  "ma_target": "DT-01-054",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn lối đi và nhớ đường về trong khu nhà.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-16",
+  "ma_target": "DT-01-007",
+  "vai_tro": "primary",
+  "ly_do": "Con nhảy, bước dài, bật qua các \"đảo\" hoặc nhảy theo bài nhạc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-16",
+  "ma_target": "DT-01-025",
+  "vai_tro": "supporting",
+  "ly_do": "Đáp xuống gối mềm mà không chạm sàn đòi con giữ người vững.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-16",
+  "ma_target": "DT-01-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con vận động liên tục hết hai, ba bài nhạc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-16",
+  "ma_target": "DT-01-031",
+  "vai_tro": "supporting",
+  "ly_do": "Ở bản nhảy theo nhạc, con bước và dừng theo nhịp bài hát.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-16",
+  "ma_target": "DT-03-032",
+  "vai_tro": "supporting",
+  "ly_do": "Sàn dung nham có luật không chạm sàn, mỗi vòng lại đổi luật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-17",
+  "ma_target": "DT-03-011",
+  "vai_tro": "primary",
+  "ly_do": "Con tập một cách thở chậm để tự dịu người lại khi căng, kiểu thổi bong bóng hay đếm nhịp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-17",
+  "ma_target": "DT-03-029",
+  "vai_tro": "primary",
+  "ly_do": "Con để ý thú bông lên xuống trên bụng và cảm giác lúc này, không phải làm gì khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-17",
+  "ma_target": "DT-01-038",
+  "vai_tro": "supporting",
+  "ly_do": "Quét cơ thể giúp con thấy chỗ nào đang căng, chỗ nào đã lỏng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-17",
+  "ma_target": "DT-02-066",
+  "vai_tro": "supporting",
+  "ly_do": "Con chủ động đưa sự chú ý về hơi thở hoặc lần lượt từng phần cơ thể.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-17",
+  "ma_target": "DT-03-012",
+  "vai_tro": "supporting",
+  "ly_do": "Thiếu niên thử vài cách thư giãn rồi chọn cách hợp cho lúc trước kiểm tra.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-17",
+  "ma_target": "DT-05-006",
+  "vai_tro": "supporting",
+  "ly_do": "Ba nhịp thở \"thổi nến\" là một bước quen trước giờ tắt đèn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-01-004",
+  "vai_tro": "primary",
+  "ly_do": "Kéo xà, chống đẩy, xà kép dùng sức nâng cả người.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-01-006",
+  "vai_tro": "primary",
+  "ly_do": "Con làm nhiều lần mỗi chặng, mỗi tuần thêm một chút.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-01-005",
+  "vai_tro": "supporting",
+  "ly_do": "Treo xà và chống đẩy buộc thân giữ thẳng, bụng siết.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-04-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự đặt mục tiêu nhỏ như thêm một lần kéo xà mỗi tuần.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-03-031",
+  "vai_tro": "supporting",
+  "ly_do": "Con ghi lại số lần của chính mình để thấy tiến bộ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-01-053",
+  "vai_tro": "supporting",
+  "ly_do": "Kiểm tra xà chắc và mặt đất trước khi lên, không tập trên cao một mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-18",
+  "ma_target": "DT-01-016",
+  "vai_tro": "suggested",
+  "ly_do": "Vai, khuỷu, cổ tay chịu lực treo; cần bài mở khớp ở buổi khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-19",
+  "ma_target": "DT-01-008",
+  "vai_tro": "primary",
+  "ly_do": "Con điều khiển quả cầu bằng má trong bàn chân, tâng nhiều lần liên tiếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-19",
+  "ma_target": "DT-01-025",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi lần đá con đứng trên một chân mà người vẫn vững.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-19",
+  "ma_target": "DT-01-013",
+  "vai_tro": "supporting",
+  "ly_do": "Cầu bay lệch, con phải xoay chân đỡ ngay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-19",
+  "ma_target": "DT-03-054",
+  "vai_tro": "supporting",
+  "ly_do": "Cả vòng cùng giữ cầu không rơi, đếm chung một con số.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-19",
+  "ma_target": "DT-01-017",
+  "vai_tro": "suggested",
+  "ly_do": "Nâng chân đá cần hông, đùi dẻo mà buổi này không giãn; nên có bài giãn đi kèm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-010",
+  "vai_tro": "primary",
+  "ly_do": "Chạy đà, bật, vượt chướng ngại, tiếp đất là một chuỗi phải đúng thứ tự.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-025",
+  "vai_tro": "primary",
+  "ly_do": "Đi trên gờ hẹp, đáp xuống rồi đứng vững không chúi người.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-012",
+  "vai_tro": "primary",
+  "ly_do": "Con đổi hướng, luồn qua chướng ngại nhanh gọn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-004",
+  "vai_tro": "supporting",
+  "ly_do": "Bật cao, đu, kéo người qua vật cản dùng sức tay và chân.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-014",
+  "vai_tro": "supporting",
+  "ly_do": "Con lấy đà rồi hãm lại đúng điểm tiếp đất.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-04-024",
+  "vai_tro": "supporting",
+  "ly_do": "Trước mỗi bước nhảy con xem khoảng cách, độ cao, có đệm hay không rồi mới làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-005",
+  "vai_tro": "suggested",
+  "ly_do": "Tiếp đất cần thân người chắc; nên có buổi tập bụng, lưng riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD01-20",
+  "ma_target": "DT-01-017",
+  "vai_tro": "suggested",
+  "ly_do": "Đáp xuống cần hông, cổ chân dẻo; lớp không giãn đủ, nên ghép bài giãn riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-02-002",
+  "vai_tro": "primary",
+  "ly_do": "Con nghe hoặc tự đọc rồi trả lời câu hỏi mở về chuyện vừa đọc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-02-011",
+  "vai_tro": "primary",
+  "ly_do": "Người lớn hỏi, mở rộng câu của con; trẻ nhỏ chỉ tranh gọi tên, trẻ lớn nói thành câu dài.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-02-013",
+  "vai_tro": "supporting",
+  "ly_do": "Dần dần con là người kể lại câu chuyện.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-02-005",
+  "vai_tro": "supporting",
+  "ly_do": "Hỏi \"ai làm ra, vì sao\" và nhân vật chọn thế có đúng không để con nghĩ sâu hơn mặt chữ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-03-041",
+  "vai_tro": "supporting",
+  "ly_do": "Con thử đứng vào chỗ nhân vật, nhất là khi đọc về gia đình khác nhà mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-02-004",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn tóm lại cuốn sách trong một trang hoặc vài câu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-01",
+  "ma_target": "DT-05-008",
+  "vai_tro": "supporting",
+  "ly_do": "Câu \"con thắc mắc gì\" và sách theo ý thích giữ cho con muốn biết thêm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-03-001",
+  "vai_tro": "primary",
+  "ly_do": "Con viết, vẽ hoặc nói ra mình đã thấy thế nào trong chuyện hôm nay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-02-064",
+  "vai_tro": "primary",
+  "ly_do": "Khung ba câu dẫn con tới \"mình học được gì, lần sau làm khác ra sao\".",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-03-003",
+  "vai_tro": "supporting",
+  "ly_do": "Thiếu niên ghi chuỗi sự việc, suy nghĩ, cảm xúc để thấy cách mình phản ứng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-02-007",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ biết chữ viết thành vài câu liền ý, không bị chấm chính tả.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-03-013",
+  "vai_tro": "supporting",
+  "ly_do": "Con thử hiểu một việc theo hai cách khác nhau và xem cảm xúc có đổi không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-03-023",
+  "vai_tro": "supporting",
+  "ly_do": "Sau một lần không như ý, con ghi nguyên nhân sửa được và bước tiếp theo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-02",
+  "ma_target": "DT-03-005",
+  "vai_tro": "supporting",
+  "ly_do": "Bản đồ \"con giỏi làm gì, con đang học gì\" cho con gọi ra điểm mạnh bằng ví dụ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-02-026",
+  "vai_tro": "primary",
+  "ly_do": "Trước khi đi, con nghĩ đối phương sẽ đáp lại thế nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-02-027",
+  "vai_tro": "primary",
+  "ly_do": "Con sắp vài nước liền nhau để tới thế chiếu hết hoặc vây đất.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-02-028",
+  "vai_tro": "supporting",
+  "ly_do": "Con thử hình dung ý đồ của người ngồi đối diện hoặc của máy.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-02-067",
+  "vai_tro": "supporting",
+  "ly_do": "Một ván 30–60 phút đòi con giữ đầu óc ở bàn cờ khá lâu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-03-033",
+  "vai_tro": "supporting",
+  "ly_do": "Quy tắc \"ngồi lên tay\" tập cho con nghĩ xong mới chạm quân.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-04-027",
+  "vai_tro": "supporting",
+  "ly_do": "Sau ván con xem lại hai nước quan trọng và nói sẽ đổi gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-03",
+  "ma_target": "DT-03-017",
+  "vai_tro": "suggested",
+  "ly_do": "Thua liền mấy ván dễ nản; trò cả nhà cùng thắng cùng thua là chỗ tập nhẹ hơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-02-026",
+  "vai_tro": "primary",
+  "ly_do": "Con cân nhắc lượt sau sẽ ra sao trước khi đặt quân hay lấy thẻ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-03-032",
+  "vai_tro": "primary",
+  "ly_do": "Cả nhà thống nhất luật trước và con chơi đúng luật tới hết ván.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-03-055",
+  "vai_tro": "supporting",
+  "ly_do": "Con chờ tới lượt, không giục, không chơi thay người khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-04-025",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn giữa lấy tài nguyên này hay để dành cho nước khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-03-063",
+  "vai_tro": "supporting",
+  "ly_do": "Trò có trao đổi tài nguyên cho con tập ra giá và trả giá lịch sự.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-03-017",
+  "vai_tro": "supporting",
+  "ly_do": "Con chơi tiếp tới cuối dù đang thua, có người lớn làm mẫu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-04",
+  "ma_target": "DT-04-040",
+  "vai_tro": "supporting",
+  "ly_do": "Khi đổi luật hoặc thế trận khác đi, con bỏ cách cũ và thử cách mới.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-05-010",
+  "vai_tro": "primary",
+  "ly_do": "Con đi hết vòng hỏi, đoán, thử, kể với đồ thật trên tay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-02-046",
+  "vai_tro": "primary",
+  "ly_do": "Con đổi một yếu tố và xem kết quả đổi theo, như đá tan nhanh hay chậm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-02-019",
+  "vai_tro": "supporting",
+  "ly_do": "Nhìn – nghĩ – thắc mắc giúp con đặt câu hỏi có thể thử được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-05-009",
+  "vai_tro": "supporting",
+  "ly_do": "Kết quả khác dự đoán cho con thấy chỗ mình chưa hiểu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-02-035",
+  "vai_tro": "supporting",
+  "ly_do": "Từ vài lần thử, con rút ra điều thường xảy ra.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-03-077",
+  "vai_tro": "supporting",
+  "ly_do": "Con ghi số liệu đúng như thấy, kể cả khi đoán sai.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-05",
+  "ma_target": "DT-01-059",
+  "vai_tro": "suggested",
+  "ly_do": "Nguyên liệu lấy từ bếp; con cần biết chất nào, chỗ nào không được đụng khi vắng người lớn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-02-025",
+  "vai_tro": "primary",
+  "ly_do": "Con dò nguồn khác để kiểm lại một tin, một con số.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-02-020",
+  "vai_tro": "primary",
+  "ly_do": "Con xét ai nói, nói để làm gì, đủ bằng chứng chưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-02-023",
+  "vai_tro": "supporting",
+  "ly_do": "Con tìm chỗ quảng cáo hoặc tin gán nhãn, phóng đại để lôi kéo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-02-022",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn tách luận điểm, bằng chứng và phần bị bỏ qua.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-02-024",
+  "vai_tro": "supporting",
+  "ly_do": "Một tin được nhìn từ ba người liên quan khác nhau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-04-057",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự tra thêm nguồn trên thiết bị có người lớn kiểm soát.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-06",
+  "ma_target": "DT-04-069",
+  "vai_tro": "suggested",
+  "ly_do": "Tin giả hay kèm đường link lừa; con cần nhận ra trước khi bấm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-03-047",
+  "vai_tro": "primary",
+  "ly_do": "Con nói rõ mình nghĩ gì về một chủ đề trong 2–3 phút.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-02-021",
+  "vai_tro": "primary",
+  "ly_do": "Khung điểm chính, lý do, ví dụ bắt mỗi ý kiến phải có chỗ dựa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-02-022",
+  "vai_tro": "supporting",
+  "ly_do": "Muốn phản bác, con phải tìm chỗ yếu trong lập luận của bên kia.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-02-024",
+  "vai_tro": "supporting",
+  "ly_do": "Đổi vai, con bảo vệ quan điểm ngược với ý mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-03-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe hết ý đối phương để đáp đúng chỗ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-03-093",
+  "vai_tro": "supporting",
+  "ly_do": "Quy tắc phản bác ý kiến, không công kích người; bắt tay trước và sau trận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-02-014",
+  "vai_tro": "supporting",
+  "ly_do": "Con sắp bài nói có mở, ý chính, kết.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-02-025",
+  "vai_tro": "suggested",
+  "ly_do": "Luận điểm hay cần số liệu đúng; con nên quen kiểm tin trước khi dùng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-07",
+  "ma_target": "DT-03-010",
+  "vai_tro": "suggested",
+  "ly_do": "Bị phản bác dễ nóng mặt; con cần sẵn vài cách tự hạ nhiệt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-08",
+  "ma_target": "DT-02-034",
+  "vai_tro": "primary",
+  "ly_do": "Con loại trừ dần để tìm ra đáp án duy nhất khớp với các gợi ý.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-08",
+  "ma_target": "DT-02-033",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi mật thư giấu một quy luật chữ hoặc số mà con phải nhận ra.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-08",
+  "ma_target": "DT-02-051",
+  "vai_tro": "primary",
+  "ly_do": "Con chia mật mã dài thành từng mẩu nhỏ để gỡ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-08",
+  "ma_target": "DT-03-058",
+  "vai_tro": "supporting",
+  "ly_do": "Khi bế tắc, cả nhóm góp ý và ghép manh mối của từng người.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-08",
+  "ma_target": "DT-04-016",
+  "vai_tro": "supporting",
+  "ly_do": "Chuỗi nhiều câu đố khiến con phải thử lại, xin thẻ gợi ý rồi làm tiếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-08",
+  "ma_target": "DT-02-003",
+  "vai_tro": "supporting",
+  "ly_do": "Con đọc mật thư và lọc ra chi tiết cần dùng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-02-058",
+  "vai_tro": "primary",
+  "ly_do": "Con tìm sách, hỏi người biết, tra cứu cho câu hỏi tự chọn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-02-060",
+  "vai_tro": "primary",
+  "ly_do": "Con gom điều tìm được thành sơ đồ tư duy, poster hoặc ghi chú chia vùng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-02-019",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn và gọt câu hỏi của dự án.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-02-014",
+  "vai_tro": "supporting",
+  "ly_do": "Buổi triển lãm ở nhà cần con sắp ý để trình bày.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-04-029",
+  "vai_tro": "supporting",
+  "ly_do": "Con chia dự án thành việc nhỏ có mốc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-02-012",
+  "vai_tro": "supporting",
+  "ly_do": "Con giảng lại cho người nhà bằng lời của mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-05-008",
+  "vai_tro": "supporting",
+  "ly_do": "Đề tài do con chọn, người lớn không áp đặt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-09",
+  "ma_target": "DT-02-020",
+  "vai_tro": "suggested",
+  "ly_do": "Nguồn trên mạng có tốt có xấu; con cần biết xét nguồn trước khi đưa vào dự án.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-02-034",
+  "vai_tro": "primary",
+  "ly_do": "Sudoku chỉ điền được khi con suy ra ô nào chắc chắn từ các ô đã có.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-02-033",
+  "vai_tro": "primary",
+  "ly_do": "Con nhận ra mẫu lặp: cụm màu Rubik, cặp số Sudoku, mảnh ghép quen.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-02-041",
+  "vai_tro": "primary",
+  "ly_do": "Xếp Tangram và xoay Rubik đòi con hình dung khối trong đầu trước khi làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-02-042",
+  "vai_tro": "supporting",
+  "ly_do": "Con xoay mảnh Tangram trong đầu để xem có vừa hình bóng không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-02-037",
+  "vai_tro": "supporting",
+  "ly_do": "Rubik được giải theo từng cụm công thức đúng thứ tự.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-02-067",
+  "vai_tro": "supporting",
+  "ly_do": "Con ngồi với một câu đố 10–30 phút.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-04-016",
+  "vai_tro": "supporting",
+  "ly_do": "Câu đố khó dần, con thử lại nhiều lần mới xong.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-10",
+  "ma_target": "DT-03-017",
+  "vai_tro": "suggested",
+  "ly_do": "Bí lâu dễ bực; nên tập dần cảm giác chưa làm được ở trò chơi chung.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-03-008",
+  "vai_tro": "primary",
+  "ly_do": "Con gọi tên cảm xúc của nhân vật và của mình bằng từ trong truyện, thẻ hình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-03-001",
+  "vai_tro": "primary",
+  "ly_do": "Câu hỏi \"con đã bao giờ thấy vậy chưa\" đưa con về cảm xúc của chính mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-03-040",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhìn nét mặt, dáng người trong tranh để đoán nhân vật đang thấy gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-03-002",
+  "vai_tro": "supporting",
+  "ly_do": "Thang cảm xúc giúp con phân biệt hơi bực với rất giận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-03-088",
+  "vai_tro": "supporting",
+  "ly_do": "Dừng lại hỏi \"bạn ấy đang nghĩ gì\" để con hiểu vì sao nhân vật làm vậy.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-02-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con theo dõi truyện và nói được vì sao nhân vật buồn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-11",
+  "ma_target": "DT-03-011",
+  "vai_tro": "suggested",
+  "ly_do": "Gọi được tên cơn giận rồi, con vẫn cần một cách để dịu lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-12",
+  "ma_target": "DT-03-054",
+  "vai_tro": "primary",
+  "ly_do": "Cả nhóm cùng xây một thứ, cùng thắng hoặc cùng thua.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-12",
+  "ma_target": "DT-03-053",
+  "vai_tro": "primary",
+  "ly_do": "Con lớn đọc hướng dẫn, con nhỏ tìm mảnh, giữa chừng đổi vai.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-12",
+  "ma_target": "DT-03-056",
+  "vai_tro": "supporting",
+  "ly_do": "Lego và giấy vẽ dùng chung, các con đưa mảnh cho nhau để làm tiếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-12",
+  "ma_target": "DT-03-065",
+  "vai_tro": "supporting",
+  "ly_do": "Khi giành nhau, trò dừng lại và hai con tự đề xuất cách chia.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-12",
+  "ma_target": "DT-03-055",
+  "vai_tro": "supporting",
+  "ly_do": "Con chờ tới lượt mới đặt mảnh của mình lên công trình chung.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-12",
+  "ma_target": "DT-03-010",
+  "vai_tro": "suggested",
+  "ly_do": "Hay cãi nhau thì con cần sẵn cách làm dịu đã chọn từ trước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-13",
+  "ma_target": "DT-05-008",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi tuần con tự chọn một thứ chưa từng thử: món ăn, đường đi, trò chơi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-13",
+  "ma_target": "DT-04-041",
+  "vai_tro": "primary",
+  "ly_do": "Con làm dù chưa biết sẽ thích hay không, thành hay bại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-13",
+  "ma_target": "DT-04-043",
+  "vai_tro": "supporting",
+  "ly_do": "Khen việc dám thử, không khen kết quả, để cái mới thành chuyện bình thường.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-13",
+  "ma_target": "DT-03-100",
+  "vai_tro": "supporting",
+  "ly_do": "Thử nhiều thứ nhỏ cho con thấy mình thích gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-13",
+  "ma_target": "DT-03-007",
+  "vai_tro": "supporting",
+  "ly_do": "Hỏi \"khó hơn hay dễ hơn con nghĩ\" để con thấy mình làm được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-13",
+  "ma_target": "DT-03-022",
+  "vai_tro": "supporting",
+  "ly_do": "Đổi đường đi, đổi món cho con quen với những thay đổi nhỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-02-062",
+  "vai_tro": "primary",
+  "ly_do": "Con tự hỏi rồi trả lời mà không nhìn bài, thay vì đọc lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-02-061",
+  "vai_tro": "primary",
+  "ly_do": "Con chọn cách ôn hợp với phần đang học: thẻ hỏi đáp, giảng lại, chia vùng ghi chú.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-02-064",
+  "vai_tro": "primary",
+  "ly_do": "Cuối buổi con nói phần nào còn nhầm để hôm sau ôn tiếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-02-067",
+  "vai_tro": "supporting",
+  "ly_do": "Con làm một việc trong một phiên ngắn rồi mới nghỉ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-02-071",
+  "vai_tro": "supporting",
+  "ly_do": "Điện thoại để ở trạm sạc trong 25 phút học.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-04-010",
+  "vai_tro": "supporting",
+  "ly_do": "Con xếp buổi ôn sau 1 ngày, 3 ngày, 1 tuần thay vì dồn một lần.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-02-060",
+  "vai_tro": "supporting",
+  "ly_do": "Ghi chú ba vùng giúp con sắp lại điều vừa học.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-14",
+  "ma_target": "DT-03-035",
+  "vai_tro": "supporting",
+  "ly_do": "Người lớn không ngồi canh, con tự bắt đầu phiên ôn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-15",
+  "ma_target": "DT-03-033",
+  "vai_tro": "primary",
+  "ly_do": "Đang chạy mà nghe \"đèn đỏ\" con phải hãm lại ngay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-15",
+  "ma_target": "DT-04-039",
+  "vai_tro": "primary",
+  "ly_do": "Luật đảo giữa chừng, con bỏ quy tắc cũ và theo quy tắc mới.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-15",
+  "ma_target": "DT-02-069",
+  "vai_tro": "primary",
+  "ly_do": "Dấu hiệu cần để ý đổi theo luật mới, như từ màu sang hình, con phải chuyển chú ý cho kịp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-15",
+  "ma_target": "DT-02-066",
+  "vai_tro": "supporting",
+  "ly_do": "Con hướng tai về quản trò để bắt đúng tín hiệu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-15",
+  "ma_target": "DT-01-013",
+  "vai_tro": "supporting",
+  "ly_do": "Cơ thể phải dừng hoặc đi ngay khi có hiệu lệnh, càng quen càng nhanh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-15",
+  "ma_target": "DT-03-032",
+  "vai_tro": "supporting",
+  "ly_do": "Luật ngắn, rõ; con hiểu và làm theo mà không bị loại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-02-014",
+  "vai_tro": "primary",
+  "ly_do": "Con chuẩn bị ba ý, có mở đầu và kết thúc, trước khi nói.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-03-044",
+  "vai_tro": "primary",
+  "ly_do": "Con nói sao cho cả nhà nghe một lần là hiểu, rồi trả lời một câu hỏi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-02-011",
+  "vai_tro": "supporting",
+  "ly_do": "Con nói liền mạch 2–3 phút về chủ đề tự chọn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-03-050",
+  "vai_tro": "supporting",
+  "ly_do": "Đứng trước cả nhà, con tập ánh mắt, dáng đứng, giọng nói.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-02-064",
+  "vai_tro": "supporting",
+  "ly_do": "Nghe lại bản thu, con tự thấy chỗ nào chưa rõ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-03-007",
+  "vai_tro": "supporting",
+  "ly_do": "Lời khen một điểm cụ thể giúp trẻ ngại nói tin là mình nói được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-16",
+  "ma_target": "DT-03-011",
+  "vai_tro": "suggested",
+  "ly_do": "Hồi hộp trước khi nói là thường; con nên có sẵn một cách thở chậm đã quen.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-17",
+  "ma_target": "DT-02-010",
+  "vai_tro": "primary",
+  "ly_do": "Con viết một lá thư hoặc tin nhắn thật, gửi cho người thật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-17",
+  "ma_target": "DT-03-045",
+  "vai_tro": "primary",
+  "ly_do": "Con nghĩ ông bà ở xa chưa biết gì để kể cho đủ và hợp với người nhận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-17",
+  "ma_target": "DT-02-013",
+  "vai_tro": "supporting",
+  "ly_do": "Con kể một chuyện của mình trong thư.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-17",
+  "ma_target": "DT-02-006",
+  "vai_tro": "supporting",
+  "ly_do": "Con viết từng câu trọn ý, có mẫu của người lớn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-17",
+  "ma_target": "DT-03-051",
+  "vai_tro": "supporting",
+  "ly_do": "Khi nhắn tin thay thư, con tập chào hỏi và viết lịch sự với người lớn tuổi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-17",
+  "ma_target": "DT-01-023",
+  "vai_tro": "suggested",
+  "ly_do": "Trẻ mới tập viết dễ mỏi tay khi viết thư; nên có thêm buổi rèn chữ ngắn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-18",
+  "ma_target": "DT-05-011",
+  "vai_tro": "primary",
+  "ly_do": "Cả nhà nghĩ càng nhiều cách dùng một vật càng tốt, chưa ý nào bị chê.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-18",
+  "ma_target": "DT-05-012",
+  "vai_tro": "supporting",
+  "ly_do": "Thẻ gợi ý bảo con ghép, thay, đảo để vật cũ thành thứ khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-18",
+  "ma_target": "DT-05-013",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn chọn một ý, làm mẫu rồi sửa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-18",
+  "ma_target": "DT-02-012",
+  "vai_tro": "supporting",
+  "ly_do": "Con nói rõ cách dùng mình vừa nghĩ để người khác hình dung được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-19",
+  "ma_target": "DT-02-029",
+  "vai_tro": "primary",
+  "ly_do": "Con đếm, so nhiều ít, tách gộp bằng đồ vật thật trước khi viết số.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-19",
+  "ma_target": "DT-02-031",
+  "vai_tro": "primary",
+  "ly_do": "Con đoán chừng bao nhiêu, dài mấy rồi mới đếm, đo lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-19",
+  "ma_target": "DT-02-032",
+  "vai_tro": "supporting",
+  "ly_do": "Con vẽ sơ đồ để giải thích vì sao ra kết quả đó.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-19",
+  "ma_target": "DT-02-030",
+  "vai_tro": "supporting",
+  "ly_do": "Con cộng nhẩm giá vài món khi đi chợ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-19",
+  "ma_target": "DT-01-087",
+  "vai_tro": "supporting",
+  "ly_do": "Con đếm tiền, tính tiền thối trong việc mua thật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-20",
+  "ma_target": "DT-05-010",
+  "vai_tro": "primary",
+  "ly_do": "Con chọn ba thứ muốn xem, nhìn kỹ và hỏi điều mình thắc mắc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-20",
+  "ma_target": "DT-02-013",
+  "vai_tro": "primary",
+  "ly_do": "Về nhà con kể lại hoặc vẽ thứ nhớ nhất, có đầu có cuối.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-20",
+  "ma_target": "DT-05-009",
+  "vai_tro": "supporting",
+  "ly_do": "Câu \"con thắc mắc điều gì\" giúp con nhận ra chỗ mình chưa biết.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-20",
+  "ma_target": "DT-03-097",
+  "vai_tro": "supporting",
+  "ly_do": "Hiện vật cho con thấy người thời khác, vùng khác sống khác mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-20",
+  "ma_target": "DT-05-016",
+  "vai_tro": "supporting",
+  "ly_do": "Con làm quen với chất liệu, kiểu dáng đồ cổ và câu chuyện phía sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-20",
+  "ma_target": "DT-01-055",
+  "vai_tro": "suggested",
+  "ly_do": "Nơi đông người dễ lạc; con nên biết trước sẽ đứng đâu, nhờ ai.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-21",
+  "ma_target": "DT-02-044",
+  "vai_tro": "primary",
+  "ly_do": "Con vẽ đường từ nhà đến trường thành bản đồ và đối chiếu với đường thật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-21",
+  "ma_target": "DT-01-054",
+  "vai_tro": "primary",
+  "ly_do": "Con cầm bản đồ dẫn cả nhà đi, tự chọn chỗ rẽ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-21",
+  "ma_target": "DT-02-041",
+  "vai_tro": "supporting",
+  "ly_do": "Con hình dung khu phố nhìn từ trên xuống.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-21",
+  "ma_target": "DT-01-065",
+  "vai_tro": "supporting",
+  "ly_do": "Con tập nhận mốc quen và hỏi đường khi không chắc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-21",
+  "ma_target": "DT-01-062",
+  "vai_tro": "suggested",
+  "ly_do": "Mải nhìn bản đồ dễ quên xe; kỹ năng đi bộ, qua đường cần được tập riêng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-22",
+  "ma_target": "DT-02-015",
+  "vai_tro": "primary",
+  "ly_do": "Con nghe truyện, phim, bài hát tiếng Anh và trả lời xem chuyện gì xảy ra.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-22",
+  "ma_target": "DT-02-017",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhìn chữ trong truyện tranh, phụ đề khi nghe.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-22",
+  "ma_target": "DT-02-016",
+  "vai_tro": "supporting",
+  "ly_do": "Con hát theo và nói vài câu về nội dung, không bị kiểm tra từ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-22",
+  "ma_target": "DT-04-080",
+  "vai_tro": "suggested",
+  "ly_do": "Phim chiếm quỹ màn hình; cả nhà cần có giờ cất thiết bị rõ ràng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-23",
+  "ma_target": "DT-01-023",
+  "vai_tro": "primary",
+  "ly_do": "Con cầm bút đúng và viết đều nét trong phiên 10 phút.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-23",
+  "ma_target": "DT-01-027",
+  "vai_tro": "supporting",
+  "ly_do": "Con giữ dáng ngồi đúng trong suốt phiên viết ngắn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-23",
+  "ma_target": "DT-01-019",
+  "vai_tro": "supporting",
+  "ly_do": "Ngón tay tập giữ và đẩy bút gọn, không gồng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-23",
+  "ma_target": "DT-02-010",
+  "vai_tro": "supporting",
+  "ly_do": "Con viết thứ dùng thật như thiệp, danh sách đi chợ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-24",
+  "ma_target": "DT-02-001",
+  "vai_tro": "primary",
+  "ly_do": "Con ghép âm với vần thành tiếng rồi đọc trơn câu ngắn, theo nhịp bài ở lớp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-24",
+  "ma_target": "DT-01-029",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe để phân biệt các âm, vần gần giống nhau khi ghép thẻ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-24",
+  "ma_target": "DT-02-002",
+  "vai_tro": "supporting",
+  "ly_do": "Đọc xong câu ngắn, con nói được câu ấy kể gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-25",
+  "ma_target": "DT-02-030",
+  "vai_tro": "primary",
+  "ly_do": "Con tính nhẩm với thẻ số hoặc bàn tính 5–10 phút mỗi ngày.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-25",
+  "ma_target": "DT-02-029",
+  "vai_tro": "supporting",
+  "ly_do": "Gẩy hạt bàn tính cho con thấy số được tách, gộp thế nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-25",
+  "ma_target": "DT-03-031",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự ghi số câu đúng của mình và chỉ lên mức khi đã vững.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-25",
+  "ma_target": "DT-01-019",
+  "vai_tro": "supporting",
+  "ly_do": "Ngón tay gẩy từng hạt nhỏ của bàn tính.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-26",
+  "ma_target": "DT-02-016",
+  "vai_tro": "primary",
+  "ly_do": "Con tự nói câu tiếng Anh ngắn khi mua bán, gọi món, chào hỏi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-26",
+  "ma_target": "DT-02-015",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe câu mẫu của người lớn và đáp lại đúng ý.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-26",
+  "ma_target": "DT-03-045",
+  "vai_tro": "supporting",
+  "ly_do": "Con đổi cách nói theo vai: người bán, khách, người phục vụ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-27",
+  "ma_target": "DT-03-039",
+  "vai_tro": "primary",
+  "ly_do": "Con nghe ông bà kể và ghi hoặc vẽ lại điều mình hiểu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-27",
+  "ma_target": "DT-03-042",
+  "vai_tro": "primary",
+  "ly_do": "Con hỏi thêm khi có chỗ chưa rõ trong chuyện ngày xưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-27",
+  "ma_target": "DT-02-019",
+  "vai_tro": "supporting",
+  "ly_do": "Con chuẩn bị ba câu hỏi về Tết, quê, thời trước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-27",
+  "ma_target": "DT-03-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con ngồi nghe trọn chuyện, không ngắt lời người già.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-27",
+  "ma_target": "DT-05-008",
+  "vai_tro": "supporting",
+  "ly_do": "Chuyện nhà mình khơi cho con muốn biết thêm về gốc gác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-04-038",
+  "vai_tro": "primary",
+  "ly_do": "Kế hoạch đổi thật một chút, con chỉnh lại việc mình định làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-04-021",
+  "vai_tro": "primary",
+  "ly_do": "Con cùng nghĩ hai, ba phương án B trước khi chọn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-04-041",
+  "vai_tro": "supporting",
+  "ly_do": "Con quen dần với việc không phải lúc nào cũng biết trước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-03-001",
+  "vai_tro": "supporting",
+  "ly_do": "Trước khi tính cách, con nói mình đang thấy thế nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-04-026",
+  "vai_tro": "supporting",
+  "ly_do": "Con là người chọn phương án, bố mẹ không chọn hộ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-04-027",
+  "vai_tro": "supporting",
+  "ly_do": "Làm xong con kể phương án B có ổn không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-02-038",
+  "vai_tro": "supporting",
+  "ly_do": "Thẻ \"nếu… thì…\" cho con tập trước khi có thay đổi thật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD02-32",
+  "ma_target": "DT-03-011",
+  "vai_tro": "suggested",
+  "ly_do": "Con hay ăn vạ khi đổi kế hoạch thì cần một cách tự dịu đã tập lúc bình thường.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-02-055",
+  "vai_tro": "primary",
+  "ly_do": "Con thử xem cầu có chịu được chai nước, tháp có đứng không, rồi sửa chỗ yếu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-02-041",
+  "vai_tro": "primary",
+  "ly_do": "Con hình dung khối ghép sẽ ra dáng gì trước khi đặt mảnh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-02-043",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn lắp bánh răng, trục, thanh chống và thấy lực truyền đi đâu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-01-021",
+  "vai_tro": "supporting",
+  "ly_do": "Hai tay cùng giữ, xoay và ấn mảnh cho khớp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-02-053",
+  "vai_tro": "supporting",
+  "ly_do": "Cách này đổ thì con nghĩ cách khác.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-04-017",
+  "vai_tro": "supporting",
+  "ly_do": "Con lắp tới khi xong mô hình và giới thiệu nó.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-03-017",
+  "vai_tro": "suggested",
+  "ly_do": "Công trình đổ giữa chừng dễ làm con bực; nên tập chịu ấm ức dần ở trò chơi chung.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-02-056",
+  "vai_tro": "primary",
+  "ly_do": "Bánh xe quay chậm, đèn không sáng: con dò từng chỗ để tìm lỗi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-02-046",
+  "vai_tro": "primary",
+  "ly_do": "Con nối mạch, chạy thử và trả lời vì sao bánh xe bên trái quay chậm hơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-02-055",
+  "vai_tro": "supporting",
+  "ly_do": "Con chạy thử mẫu, chỉnh rồi thử lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-02-040",
+  "vai_tro": "supporting",
+  "ly_do": "Với bộ robot, con viết chuỗi lệnh cho xe đi, rẽ, dừng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-01-022",
+  "vai_tro": "supporting",
+  "ly_do": "Con dùng tua vít nhỏ, kẹp dây, cắm linh kiện.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-03-054",
+  "vai_tro": "supporting",
+  "ly_do": "Nhóm 2–4 bạn chia nhau lắp, nối dây, chạy thử.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-02",
+  "ma_target": "DT-01-057",
+  "vai_tro": "suggested",
+  "ly_do": "Pin và linh kiện nhỏ có nguy cơ riêng; con cần quen nhận ra đồ nào nguy hiểm trước khi cầm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-03",
+  "ma_target": "DT-01-022",
+  "vai_tro": "primary",
+  "ly_do": "Con dùng kim, chỉ, kéo để khâu và cắt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-03",
+  "ma_target": "DT-01-021",
+  "vai_tro": "primary",
+  "ly_do": "Một tay giữ vải, tay kia đưa kim lên xuống.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-03",
+  "ma_target": "DT-01-019",
+  "vai_tro": "supporting",
+  "ly_do": "Xâu kim, đơm cúc, xâu hạt cần ngón tay khéo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-03",
+  "ma_target": "DT-01-058",
+  "vai_tro": "supporting",
+  "ly_do": "Con cầm kéo, kim đúng cách và cất hết vào hộp khi xong.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-03",
+  "ma_target": "DT-01-073",
+  "vai_tro": "supporting",
+  "ly_do": "Đơm lại cúc, vá chỗ rách là giữ gìn đồ của mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-03",
+  "ma_target": "DT-04-017",
+  "vai_tro": "supporting",
+  "ly_do": "Con khâu cho tới khi món đồ nhỏ hoàn thành, đường khâu chưa đều cũng được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-01-022",
+  "vai_tro": "primary",
+  "ly_do": "Con vặn vít, siết ốc, đóng đinh, đo bằng thước dây.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-01-058",
+  "vai_tro": "primary",
+  "ly_do": "Đeo kính, rút điện, cầm búa đúng cách là điều kiện để được làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-02-056",
+  "vai_tro": "primary",
+  "ly_do": "Đồ hỏng ở đâu, con thử từng khả năng để tìm ra rồi mới sửa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-01-057",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhận ra dụng cụ nào sắc, đồ nào còn điện hay có pin thì không tự mở.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-02-043",
+  "vai_tro": "supporting",
+  "ly_do": "Con thấy ốc, bản lề, đòn bẩy làm việc thế nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-01-073",
+  "vai_tro": "supporting",
+  "ly_do": "Ghế lung lay, tay nắm lỏng được con sửa để dùng tiếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-04-019",
+  "vai_tro": "supporting",
+  "ly_do": "Sửa xong con lắc thử xem đã chắc chưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-04",
+  "ma_target": "DT-01-050",
+  "vai_tro": "suggested",
+  "ly_do": "Làm với đồ kim loại có thể trầy, đứt tay; con nên biết cách xử lý vết thương nhỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-05",
+  "ma_target": "DT-02-037",
+  "vai_tro": "primary",
+  "ly_do": "Con viết ra từng bước đi, rẽ, dừng theo đúng thứ tự.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-05",
+  "ma_target": "DT-02-040",
+  "vai_tro": "primary",
+  "ly_do": "Con nghĩ một bộ lệnh đưa \"robot\" tới đích trên ô vuông.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-05",
+  "ma_target": "DT-02-057",
+  "vai_tro": "supporting",
+  "ly_do": "\"Robot\" làm sai, con tìm câu lệnh hỏng và sửa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-05",
+  "ma_target": "DT-02-039",
+  "vai_tro": "supporting",
+  "ly_do": "Con tách đường đi dài thành những lệnh nhỏ nhất.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-05",
+  "ma_target": "DT-02-044",
+  "vai_tro": "supporting",
+  "ly_do": "Con theo dõi vị trí, hướng quay của \"robot\" trên lưới băng dính.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-02-040",
+  "vai_tro": "primary",
+  "ly_do": "Con dựng thuật toán cho nhân vật, trò chơi chạy đúng ý.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-02-056",
+  "vai_tro": "primary",
+  "ly_do": "Con đọc thông báo lỗi, chia nhỏ đoạn mã để tự tìm chỗ sai.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-04-058",
+  "vai_tro": "primary",
+  "ly_do": "Con làm ra trò chơi, truyện tương tác hoặc trang web nhỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-02-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con dùng \"nếu… thì…\" để nhân vật phản ứng với tình huống.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-02-039",
+  "vai_tro": "supporting",
+  "ly_do": "Con chia chương trình lớn thành từng phần chạy được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-04-016",
+  "vai_tro": "supporting",
+  "ly_do": "Chương trình lỗi nhiều lần, con vẫn sửa tiếp và không nhờ gõ hộ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-06",
+  "ma_target": "DT-04-080",
+  "vai_tro": "suggested",
+  "ly_do": "Ngồi máy dễ quá giờ; nên đi cùng nếp cất thiết bị đúng lúc của cả nhà.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-04-058",
+  "vai_tro": "primary",
+  "ly_do": "Con làm poster, mô hình 3D hoặc video bằng phần mềm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-05-013",
+  "vai_tro": "primary",
+  "ly_do": "Con đưa bản nháp cho người xem, nghe góp ý rồi sửa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-03-045",
+  "vai_tro": "supporting",
+  "ly_do": "Câu hỏi \"người xem hiểu điều gì đầu tiên\" buộc con nghĩ về người nhận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-05-014",
+  "vai_tro": "supporting",
+  "ly_do": "Con để ý màu, bố cục, nhịp cắt cảnh có hợp không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-04-029",
+  "vai_tro": "supporting",
+  "ly_do": "Phác thảo ra giấy chia việc thành từng cảnh, từng phần.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-04-056",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn công cụ hợp việc: cắt video, vẽ 2D hay dựng khối.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-04-066",
+  "vai_tro": "supporting",
+  "ly_do": "Con xin phép trước khi dùng ảnh người khác hay đăng lên mạng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-07",
+  "ma_target": "DT-04-072",
+  "vai_tro": "suggested",
+  "ly_do": "Sản phẩm dễ được đăng lên mạng; con cần hiểu thứ đã đăng sẽ còn lại lâu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-04-062",
+  "vai_tro": "primary",
+  "ly_do": "Con đối chiếu câu trả lời của AI với sách báo chính thống.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-04-063",
+  "vai_tro": "primary",
+  "ly_do": "Quy ước rõ: AI gợi ý, con quyết định và chịu trách nhiệm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-04-061",
+  "vai_tro": "supporting",
+  "ly_do": "Con thử hỏi lại rõ hơn khi AI trả lời lạc ý.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-04-060",
+  "vai_tro": "supporting",
+  "ly_do": "Bắt được chỗ AI nói sai, con biết nó không phải lúc nào cũng đúng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-03-079",
+  "vai_tro": "supporting",
+  "ly_do": "Con không nộp nguyên văn bài AI viết, tự viết lại ba ý của mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-04-065",
+  "vai_tro": "supporting",
+  "ly_do": "Con không nhập tên, địa chỉ, ảnh, trường học vào công cụ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-08",
+  "ma_target": "DT-02-020",
+  "vai_tro": "suggested",
+  "ly_do": "Con nên quen xét nguồn do người viết trước khi soi câu trả lời của AI.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-070",
+  "vai_tro": "primary",
+  "ly_do": "Con nghe tình huống và chỉ ra chỗ đáng ngờ, như người lạ xin ảnh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-071",
+  "vai_tro": "primary",
+  "ly_do": "Con diễn tập từ chối, thoát ra và kể lại với người lớn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-072",
+  "vai_tro": "supporting",
+  "ly_do": "Con xem những gì mình đã để lại trên mạng, ai có thể thấy.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-075",
+  "vai_tro": "supporting",
+  "ly_do": "Lỡ bấm link lạ, con tập kể ngay vì bố mẹ đã hứa không trách.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-069",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhìn các mẫu tin nhắn lừa để nhận dấu hiệu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-067",
+  "vai_tro": "supporting",
+  "ly_do": "Bảng kiểm bảo mật cho con soát lại cài đặt tài khoản.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-04-065",
+  "vai_tro": "supporting",
+  "ly_do": "Con phân biệt thông tin nào không được đưa cho người lạ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD04-09",
+  "ma_target": "DT-01-045",
+  "vai_tro": "suggested",
+  "ly_do": "Chuyện trên mạng cũng cần người lớn tin cậy; con nên tập cách mở lời nhờ giúp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-01",
+  "ma_target": "DT-01-071",
+  "vai_tro": "primary",
+  "ly_do": "Con cất đồ vào hộp có nhãn và dọn góc của mình vào giờ cố định.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-01",
+  "ma_target": "DT-01-072",
+  "vai_tro": "primary",
+  "ly_do": "Con có một việc nhà cố định như quét, lau, dọn bàn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-01",
+  "ma_target": "DT-01-075",
+  "vai_tro": "supporting",
+  "ly_do": "Đồ chơi, phòng chung được cả nhà cùng dọn, mỗi người một phần.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-01",
+  "ma_target": "DT-03-082",
+  "vai_tro": "supporting",
+  "ly_do": "Việc đã nhận thì cả nhà trông vào; quên thì con thấy hệ quả tự nhiên, không bị phạt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-01",
+  "ma_target": "DT-03-035",
+  "vai_tro": "supporting",
+  "ly_do": "Sau 1–2 tuần người lớn lùi lại, con tự bắt đầu việc của mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-01-077",
+  "vai_tro": "primary",
+  "ly_do": "Con rửa rau, trộn, cắt, nấu món đơn giản tùy tuổi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-01-080",
+  "vai_tro": "primary",
+  "ly_do": "Con dùng dao an toàn, đứng đúng chỗ, làm bếp khi có người lớn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-01-079",
+  "vai_tro": "primary",
+  "ly_do": "Rửa tay trước, rửa rau, dọn bếp ngay sau khi nấu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-01-059",
+  "vai_tro": "supporting",
+  "ly_do": "Con biết dầu nóng, nước sôi, cán nồi quay ra ngoài là nguy hiểm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-05-001",
+  "vai_tro": "supporting",
+  "ly_do": "Vừa làm con vừa gọi tên nhóm thực phẩm có trong món.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-05-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con góp ý chọn nguyên liệu để bữa ăn có đủ món rau, món mặn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-03-054",
+  "vai_tro": "supporting",
+  "ly_do": "Hai người chia nhau nhặt, trộn, bày cho kịp bữa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-02",
+  "ma_target": "DT-01-050",
+  "vai_tro": "suggested",
+  "ly_do": "Bỏng, đứt tay có thể xảy ra trong bếp; con nên biết việc cần làm trước tiên.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-04-048",
+  "vai_tro": "primary",
+  "ly_do": "Con chia tiền tuần vào ba lọ và tiêu trong phần đã chia.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-04-050",
+  "vai_tro": "primary",
+  "ly_do": "Lọ để dành đầy dần, con thấy tiền tiết kiệm bằng mắt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-04-049",
+  "vai_tro": "supporting",
+  "ly_do": "Con ghi mỗi khoản thu, chi vào sổ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-04-047",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự hỏi món này cần hay chỉ thích.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-03-034",
+  "vai_tro": "supporting",
+  "ly_do": "Quy tắc chờ 48 giờ cho con tập hoãn món đang rất muốn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-03-084",
+  "vai_tro": "supporting",
+  "ly_do": "Mua nhầm đồ nhanh hỏng, con tự nhận kết quả vì bố mẹ để con quyết phần tiền chi tiêu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-03",
+  "ma_target": "DT-02-029",
+  "vai_tro": "suggested",
+  "ly_do": "Trẻ nhỏ chưa vững số lượng khó chia tiền; nên chơi thêm trò đếm, so nhiều ít.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-01-085",
+  "vai_tro": "primary",
+  "ly_do": "Con mua theo danh sách, hỏi giá, xếp hàng và trả tiền.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-01-089",
+  "vai_tro": "primary",
+  "ly_do": "Con đọc nhãn, nhìn cân, so giá trước khi bỏ vào giỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-04-025",
+  "vai_tro": "supporting",
+  "ly_do": "Tiền có hạn, lấy món này thì phải bỏ món kia.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-01-087",
+  "vai_tro": "supporting",
+  "ly_do": "Con đưa tiền, nhận tiền thối và đếm lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-01-086",
+  "vai_tro": "supporting",
+  "ly_do": "Con hỏi giá và cảm ơn người bán.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-02-030",
+  "vai_tro": "supporting",
+  "ly_do": "Con cộng nhẩm xem giỏ hàng đã gần hết ngân sách chưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-05-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn rau, quả, đồ ăn cho bữa nhà mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-04",
+  "ma_target": "DT-01-055",
+  "vai_tro": "suggested",
+  "ly_do": "Chợ, siêu thị đông dễ lạc; con cần biết đứng yên và nhờ ai.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-04-029",
+  "vai_tro": "primary",
+  "ly_do": "Con chia dự án thành việc làm hàng, định giá, bán, tổng kết.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-01-086",
+  "vai_tro": "primary",
+  "ly_do": "Con chào hàng, trả lời khách, không để người lớn mời hộ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-04-032",
+  "vai_tro": "supporting",
+  "ly_do": "Vốn vay nhỏ, con tính mua gì trước và giữ lại bao nhiêu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-04-045",
+  "vai_tro": "supporting",
+  "ly_do": "Trừ vốn phải trả, con thấy phần còn lại mới là tiền kiếm được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-04-036",
+  "vai_tro": "supporting",
+  "ly_do": "Họp 15 phút cuối dự án nói điều gì được, điều gì chưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-03-063",
+  "vai_tro": "supporting",
+  "ly_do": "Con thương lượng giá hoặc đổi kèm với khách.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-01-087",
+  "vai_tro": "supporting",
+  "ly_do": "Con thu tiền, trả lại, đếm hộp tiền cuối buổi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-05",
+  "ma_target": "DT-03-016",
+  "vai_tro": "suggested",
+  "ly_do": "Ế hàng là chuyện dễ gặp; con cần quen đứng dậy sau một lần không như ý.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-085",
+  "vai_tro": "primary",
+  "ly_do": "Con tự mua một, hai món ở cửa hàng quen, người lớn đứng cách 5–10 m.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-086",
+  "vai_tro": "primary",
+  "ly_do": "Con tự nói cần mua gì, hỏi giá, cảm ơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-087",
+  "vai_tro": "supporting",
+  "ly_do": "Con đưa tiền lẻ, chờ lấy tiền thối.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-062",
+  "vai_tro": "supporting",
+  "ly_do": "Quãng ngắn đã đi cùng nhiều lần, con nhớ quy tắc qua đường nhiều xe máy.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-055",
+  "vai_tro": "supporting",
+  "ly_do": "Con có số bố mẹ, điểm hẹn và biết làm gì khi lạc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-03-007",
+  "vai_tro": "supporting",
+  "ly_do": "Tự mua được món đầu tiên giúp trẻ nhút nhát tin mình làm được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-043",
+  "vai_tro": "suggested",
+  "ly_do": "Đi một mình dễ gặp người lạ; con cần nhận ra tình huống không ổn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-06",
+  "ma_target": "DT-01-044",
+  "vai_tro": "suggested",
+  "ly_do": "Con cũng cần câu nói dứt khoát để từ chối khi bị rủ hay ép.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-07",
+  "ma_target": "DT-04-080",
+  "vai_tro": "primary",
+  "ly_do": "Đến giờ đã hẹn, cả nhà cất điện thoại vào trạm sạc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-07",
+  "ma_target": "DT-04-081",
+  "vai_tro": "primary",
+  "ly_do": "Giờ trống màn hình được lấp bằng cờ, sách, đi dạo cùng nhau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-07",
+  "ma_target": "DT-04-082",
+  "vai_tro": "supporting",
+  "ly_do": "Tối nào cũng có một khoảng nghỉ màn hình cố định, hợp với giờ ngủ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-07",
+  "ma_target": "DT-03-028",
+  "vai_tro": "supporting",
+  "ly_do": "Con vui với việc cả nhà cùng làm mà không cần thiết bị.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-07",
+  "ma_target": "DT-03-038",
+  "vai_tro": "supporting",
+  "ly_do": "Không điện thoại ở bàn, người nhà nghe nhau trọn câu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-04-005",
+  "vai_tro": "primary",
+  "ly_do": "Con đặt việc trong tuần thành các bước rõ và nói kế hoạch trước khi làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-04-010",
+  "vai_tro": "primary",
+  "ly_do": "Con đặt từng việc vào ngày, giờ trên bảng tuần.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-01-082",
+  "vai_tro": "primary",
+  "ly_do": "Bảng tuần cho con biết hôm nay, ngày mai có gì; trẻ nhỏ xem bằng hình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-04-003",
+  "vai_tro": "supporting",
+  "ly_do": "Con xếp việc nào làm trước theo mức gấp và quan trọng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-04-004",
+  "vai_tro": "supporting",
+  "ly_do": "Mục tiêu tuần được chia thành bước nhỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-04-009",
+  "vai_tro": "supporting",
+  "ly_do": "Người lớn hỏi \"con dự kiến mất bao lâu\" thay vì áp lịch.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-04-007",
+  "vai_tro": "supporting",
+  "ly_do": "Cuối tuần con xem lại và đổi cho tuần sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-08",
+  "ma_target": "DT-05-005",
+  "vai_tro": "suggested",
+  "ly_do": "Con hay ôm quá nhiều việc; nhận ra lúc mệt giúp chừa chỗ nghỉ trong lịch.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-10",
+  "ma_target": "DT-03-024",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi tối con tìm ba điều tốt đã xảy ra trong ngày.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-10",
+  "ma_target": "DT-03-026",
+  "vai_tro": "primary",
+  "ly_do": "Con kể lại lúc vui và vì sao nó vui.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-10",
+  "ma_target": "DT-02-013",
+  "vai_tro": "supporting",
+  "ly_do": "Con kể chuyện trong ngày thành câu đủ ý, có trước có sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-10",
+  "ma_target": "DT-03-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con cũng nghe bố mẹ kể ba điều của họ, không chen ngang.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-10",
+  "ma_target": "DT-03-027",
+  "vai_tro": "supporting",
+  "ly_do": "Con gọi tên cảm giác vui, ấm, tự hào lúc nhớ lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-11",
+  "ma_target": "DT-03-028",
+  "vai_tro": "primary",
+  "ly_do": "Con đắm vào trò mình chọn 10–15 phút, bố mẹ hoàn toàn ở đó, không điện thoại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-11",
+  "ma_target": "DT-03-068",
+  "vai_tro": "supporting",
+  "ly_do": "Con chọn trò và dẫn, bố mẹ làm theo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-11",
+  "ma_target": "DT-03-046",
+  "vai_tro": "supporting",
+  "ly_do": "Con nói mình muốn chơi gì, bố mẹ đóng vai nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-11",
+  "ma_target": "DT-04-005",
+  "vai_tro": "supporting",
+  "ly_do": "Có buổi con vẽ kế hoạch trước rồi mới chơi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-03-098",
+  "vai_tro": "primary",
+  "ly_do": "Ai cũng có lượt nói, kể cả con nhỏ, không ai bị ngắt lời.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-03-065",
+  "vai_tro": "primary",
+  "ly_do": "Việc hay cãi như màn hình, việc nhà được cả nhà cùng tìm cách ổn cho các bên.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-03-047",
+  "vai_tro": "supporting",
+  "ly_do": "Con được đưa một việc cần bàn và nói ý mình kèm lý do.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-03-063",
+  "vai_tro": "supporting",
+  "ly_do": "Con thương lượng giờ chơi, quy tắc dùng chung.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-03-010",
+  "vai_tro": "supporting",
+  "ly_do": "Cả nhà chọn sẵn ba cách làm dịu khi có người giận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-03-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe người khác nói xong mới tới lượt mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-12",
+  "ma_target": "DT-04-027",
+  "vai_tro": "supporting",
+  "ly_do": "Quyết định được ghi lại, tuần sau xem có ổn không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-13",
+  "ma_target": "DT-03-037",
+  "vai_tro": "primary",
+  "ly_do": "Con tự viết một cam kết nhỏ và giữ nó qua những hôm chán hoặc quên.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-13",
+  "ma_target": "DT-03-077",
+  "vai_tro": "primary",
+  "ly_do": "Con tự đánh dấu ngày làm được, ngày không, không ai kiểm hộ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-13",
+  "ma_target": "DT-03-082",
+  "vai_tro": "supporting",
+  "ly_do": "Cả nhà cùng biết lời hứa và cuối tuần cùng xem lại, nên con giữ lời để người khác tin.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-13",
+  "ma_target": "DT-03-078",
+  "vai_tro": "supporting",
+  "ly_do": "Quên thì con nói là quên, không bị phạt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-13",
+  "ma_target": "DT-03-036",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghĩ cách tự nhắc khác cho tuần sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-14",
+  "ma_target": "DT-03-032",
+  "vai_tro": "primary",
+  "ly_do": "Trò \"lớp học\" có giơ tay trước khi nói, chờ lượt, làm theo hiệu lệnh và hiểu vì sao.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-14",
+  "ma_target": "DT-02-067",
+  "vai_tro": "primary",
+  "ly_do": "Con ngồi làm một việc 10–15 phút rồi mới đứng lên.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-14",
+  "ma_target": "DT-01-076",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự mở hộp cơm, bình nước và tự ăn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-14",
+  "ma_target": "DT-01-068",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự đi vệ sinh và rửa tay như khi ở trường.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-14",
+  "ma_target": "DT-01-069",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự cất, lấy đồ trong ba lô của mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-14",
+  "ma_target": "DT-03-046",
+  "vai_tro": "suggested",
+  "ly_do": "Vào lớp, con phải tự nói khi cần giúp hay muốn đi vệ sinh; trò con dẫn là chỗ tập nói ý mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-15",
+  "ma_target": "DT-01-070",
+  "vai_tro": "primary",
+  "ly_do": "Con tự làm chuỗi việc chăm mình mỗi ngày theo bảng hình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-15",
+  "ma_target": "DT-01-067",
+  "vai_tro": "primary",
+  "ly_do": "Con tự mặc, cởi, chọn đồ, chưa gọn cũng được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-15",
+  "ma_target": "DT-01-066",
+  "vai_tro": "supporting",
+  "ly_do": "Tắm, đánh răng, rửa mặt chuyển dần từ làm cùng sang tự làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-15",
+  "ma_target": "DT-01-069",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự soạn cặp và để đồ đúng ngăn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-15",
+  "ma_target": "DT-01-081",
+  "vai_tro": "supporting",
+  "ly_do": "Lịch hình buổi sáng cho con biết việc nào tiếp theo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-15",
+  "ma_target": "DT-05-003",
+  "vai_tro": "supporting",
+  "ly_do": "Bình nước chia vạch giúp con nhớ uống khi cần, không ép uống hết.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-16",
+  "ma_target": "DT-05-002",
+  "vai_tro": "primary",
+  "ly_do": "Bố mẹ để sẵn 3–4 thứ lành mạnh, con tự chọn và phối thành bữa phụ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-16",
+  "ma_target": "DT-01-077",
+  "vai_tro": "primary",
+  "ly_do": "Con tự bày, phết, trộn món không cần nấu; lớn hơn thì luộc trứng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-16",
+  "ma_target": "DT-01-079",
+  "vai_tro": "supporting",
+  "ly_do": "Con rửa tay trước khi làm và dọn chỗ sau khi ăn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-16",
+  "ma_target": "DT-01-080",
+  "vai_tro": "supporting",
+  "ly_do": "Ở bản có bếp, dao, con làm theo giới hạn và có người lớn bên cạnh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-16",
+  "ma_target": "DT-05-003",
+  "vai_tro": "supporting",
+  "ly_do": "Con ăn bữa phụ vì đói sau giờ học, đồ ăn không dùng làm thưởng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-16",
+  "ma_target": "DT-01-059",
+  "vai_tro": "suggested",
+  "ly_do": "Con hay vào bếp một mình lấy đồ; cần biết trước chỗ nào nóng, sắc phải gọi người lớn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-18",
+  "ma_target": "DT-01-078",
+  "vai_tro": "primary",
+  "ly_do": "Cả nhà ăn cùng giờ, cùng nếp, trẻ nhỏ cũng có chỗ ngồi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-18",
+  "ma_target": "DT-05-003",
+  "vai_tro": "primary",
+  "ly_do": "Con được mời nếm, không bị ép; con nói khi đã no hoặc muốn thêm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-18",
+  "ma_target": "DT-01-036",
+  "vai_tro": "supporting",
+  "ly_do": "Mỗi bữa con nếm, ngửi một chút món chưa quen.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-18",
+  "ma_target": "DT-05-001",
+  "vai_tro": "supporting",
+  "ly_do": "Con đếm số màu rau quả trong mâm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-18",
+  "ma_target": "DT-01-076",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự xúc, tự gắp phần của mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-18",
+  "ma_target": "DT-04-080",
+  "vai_tro": "supporting",
+  "ly_do": "Trong bữa, điện thoại và tivi được cất khỏi bàn ăn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-19",
+  "ma_target": "DT-05-001",
+  "vai_tro": "primary",
+  "ly_do": "Con đổi gam đường ra muỗng và nhìn thấy trong chai có gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-19",
+  "ma_target": "DT-01-089",
+  "vai_tro": "primary",
+  "ly_do": "Con đọc nhãn trước khi mua, không chỉ nhìn hình quảng cáo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-19",
+  "ma_target": "DT-02-003",
+  "vai_tro": "supporting",
+  "ly_do": "Con tìm đúng dòng đường, khẩu phần trên nhãn nhỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-19",
+  "ma_target": "DT-02-032",
+  "vai_tro": "supporting",
+  "ly_do": "Con lấy số gam chia cho bốn để ra số muỗng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-19",
+  "ma_target": "DT-05-002",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự rút ra hôm nay uống gì, không ai dọa hay cấm hẳn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-20",
+  "ma_target": "DT-01-044",
+  "vai_tro": "primary",
+  "ly_do": "Con nói thành tiếng \"Không! Con không thích\" với rối tay, rồi tự nói.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-20",
+  "ma_target": "DT-01-045",
+  "vai_tro": "primary",
+  "ly_do": "Con kể tên người lớn tin cậy và tập kể lại chuyện khó chịu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-20",
+  "ma_target": "DT-01-042",
+  "vai_tro": "primary",
+  "ly_do": "Con biết vùng đồ bơi là riêng tư và cái ôm không muốn thì được từ chối.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-20",
+  "ma_target": "DT-01-043",
+  "vai_tro": "supporting",
+  "ly_do": "Các tình huống rối tay cho con nhận ra chạm nào, bí mật nào không ổn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-20",
+  "ma_target": "DT-01-046",
+  "vai_tro": "supporting",
+  "ly_do": "Bước \"đi khỏi\" được tập cùng câu nói không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-21",
+  "ma_target": "DT-03-063",
+  "vai_tro": "primary",
+  "ly_do": "Con đề nghị đổi, nghe trả lời, rồi chỉnh lời đề nghị.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-21",
+  "ma_target": "DT-03-062",
+  "vai_tro": "primary",
+  "ly_do": "Con hỏi \"bạn muốn đổi gì\" để biết bên kia cần gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-21",
+  "ma_target": "DT-03-064",
+  "vai_tro": "supporting",
+  "ly_do": "Hai bên bớt một chút để cùng vui với món đổi được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-21",
+  "ma_target": "DT-01-086",
+  "vai_tro": "supporting",
+  "ly_do": "Con chào, giới thiệu món đồ, chốt đổi bằng lời.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-21",
+  "ma_target": "DT-04-044",
+  "vai_tro": "supporting",
+  "ly_do": "Tiền giấy tự làm cho trẻ nhỏ thấy tiền dùng để đổi lấy đồ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-03-070",
+  "vai_tro": "primary",
+  "ly_do": "Con chia việc cho người trong nhà và nói rõ ai làm gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-03-074",
+  "vai_tro": "primary",
+  "ly_do": "Con nhận trọn một việc của gia đình, kết quả chung do con lo.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-04-034",
+  "vai_tro": "supporting",
+  "ly_do": "Bảng phân công cho con thấy việc nào xong, việc nào kẹt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-04-029",
+  "vai_tro": "supporting",
+  "ly_do": "Con tự tách việc lớn thành việc nhỏ trước khi bắt đầu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-03-085",
+  "vai_tro": "supporting",
+  "ly_do": "Con hỏi đủ trước khi nhận và báo lại khi có vướng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-03-068",
+  "vai_tro": "supporting",
+  "ly_do": "Người lớn chỉ giúp khi con hỏi, con phải tự mở đầu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-22",
+  "ma_target": "DT-05-013",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn thiết kế bảng nhắc việc, dùng thử rồi sửa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-04-032",
+  "vai_tro": "primary",
+  "ly_do": "Con chia ngân sách và thời gian được giao cho ăn, chơi, đi lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-04-033",
+  "vai_tro": "primary",
+  "ly_do": "Con xếp các chặng của chuyến đi theo giờ, ngày.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-04-048",
+  "vai_tro": "supporting",
+  "ly_do": "Con giữ tổng chi trong số tiền cả nhà đưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-03-053",
+  "vai_tro": "supporting",
+  "ly_do": "Mỗi người một vai: tìm chỗ, tính tiền, chuẩn bị đồ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-04-031",
+  "vai_tro": "supporting",
+  "ly_do": "Con liệt kê cần mang gì, nhà đã có gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-04-036",
+  "vai_tro": "supporting",
+  "ly_do": "Sau chuyến đi cả nhà nói điều gì làm tốt, điều gì bỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-23",
+  "ma_target": "DT-04-038",
+  "vai_tro": "supporting",
+  "ly_do": "Trời mưa hay hết chỗ, con đổi kế hoạch cho hợp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-24",
+  "ma_target": "DT-05-006",
+  "vai_tro": "primary",
+  "ly_do": "Cất máy, tắm, đánh răng, đọc sách, tắt đèn: con làm chuỗi việc báo hiệu sắp ngủ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-24",
+  "ma_target": "DT-05-007",
+  "vai_tro": "primary",
+  "ly_do": "Cả nhà giữ cùng giờ mỗi tối, bố mẹ là người dựng nếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-24",
+  "ma_target": "DT-01-081",
+  "vai_tro": "supporting",
+  "ly_do": "Bảng hình các bước giúp con tự đi tiếp sang việc sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-24",
+  "ma_target": "DT-01-066",
+  "vai_tro": "supporting",
+  "ly_do": "Tắm và đánh răng nằm sẵn trong chuỗi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-24",
+  "ma_target": "DT-04-082",
+  "vai_tro": "supporting",
+  "ly_do": "Màn hình tắt trước giờ ngủ ít nhất 60 phút.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-24",
+  "ma_target": "DT-05-005",
+  "vai_tro": "supporting",
+  "ly_do": "Nhật ký giấc ngủ 7 ngày cho con nhìn lại hôm nào mình thấy mệt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-04-018",
+  "vai_tro": "primary",
+  "ly_do": "Con làm 10–20 phút mỗi ngày suốt bốn tuần cho tới khi xong mục tiêu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-04-006",
+  "vai_tro": "primary",
+  "ly_do": "Mục tiêu được chia thành bốn mốc, mỗi tuần một mốc.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-04-002",
+  "vai_tro": "primary",
+  "ly_do": "Con chọn một mục tiêu nhỏ đo được, như nhảy dây 100 cái liền.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-04-007",
+  "vai_tro": "supporting",
+  "ly_do": "Cuối tuần con xem khó ở đâu và đổi gì cho tuần sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-04-016",
+  "vai_tro": "supporting",
+  "ly_do": "Những hôm ngại, con vẫn làm phần nhỏ của ngày đó.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-03-023",
+  "vai_tro": "supporting",
+  "ly_do": "Lỡ một ngày không bị phạt, con tìm lý do rồi làm tiếp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-25",
+  "ma_target": "DT-03-031",
+  "vai_tro": "supporting",
+  "ly_do": "Con đánh dấu lên bảng và tự thấy mình đang ở đâu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-26",
+  "ma_target": "DT-04-009",
+  "vai_tro": "primary",
+  "ly_do": "Con đoán việc quen mất mấy phút rồi bấm giờ để so.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-26",
+  "ma_target": "DT-04-008",
+  "vai_tro": "primary",
+  "ly_do": "Nhìn số đo thật, con cảm được vài phút hay nửa tiếng dài thế nào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD05-26",
+  "ma_target": "DT-04-010",
+  "vai_tro": "supporting",
+  "ly_do": "Sau 1–2 tuần con tự lập thời gian biểu buổi tối theo số đo thật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-02",
+  "ma_target": "DT-05-010",
+  "vai_tro": "primary",
+  "ly_do": "Con quan sát mây, sao, côn trùng, ghi lại rồi thử giải thích.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-02",
+  "ma_target": "DT-05-009",
+  "vai_tro": "primary",
+  "ly_do": "Người lớn không trả lời ngay, con giữ câu hỏi để tra sau.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-02",
+  "ma_target": "DT-01-033",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhìn kỹ bằng kính lúp, ống nhòm, đợi mắt quen bóng tối.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-02",
+  "ma_target": "DT-02-048",
+  "vai_tro": "supporting",
+  "ly_do": "Ghi nhiều ngày, con thấy trăng, thời tiết đổi theo quy luật.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-02",
+  "ma_target": "DT-02-058",
+  "vai_tro": "supporting",
+  "ly_do": "Về nhà con tìm sách hoặc trang tin để trả lời câu mình ghi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-02",
+  "ma_target": "DT-01-053",
+  "vai_tro": "suggested",
+  "ly_do": "Ngắm sao, tìm côn trùng thường ở chỗ tối, nhiều cây; con cần biết chỗ nào không nên bước tới.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-01-056",
+  "vai_tro": "primary",
+  "ly_do": "Con chuẩn bị lều, đèn, nước, quần áo theo dự báo thời tiết.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-01-053",
+  "vai_tro": "primary",
+  "ly_do": "Trước khi hạ trại, con nghe ranh giới an toàn và biết chỗ nào không được tới.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-01-052",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhận ra suối dâng, đất dốc, trời sắp mưa.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-01-054",
+  "vai_tro": "supporting",
+  "ly_do": "Con dùng la bàn, mốc quen để tìm đường về trại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-01-055",
+  "vai_tro": "supporting",
+  "ly_do": "Tín hiệu tập hợp khẩn cấp được tập trước khi chơi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-03-054",
+  "vai_tro": "supporting",
+  "ly_do": "Dựng lều cần nhiều tay cùng làm, người lớn lùi lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-04-038",
+  "vai_tro": "supporting",
+  "ly_do": "Thiếu dây, đổi gió, con tìm cách khác để lều vẫn đứng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-03",
+  "ma_target": "DT-01-050",
+  "vai_tro": "suggested",
+  "ly_do": "Xa nhà, xa trạm y tế; con nên biết trước cách xử lý trầy xước, côn trùng đốt.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-04",
+  "ma_target": "DT-01-048",
+  "vai_tro": "primary",
+  "ly_do": "Con tập gọi người lớn, gọi 115 trong tình huống đóng vai.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-04",
+  "ma_target": "DT-01-047",
+  "vai_tro": "primary",
+  "ly_do": "Con phân biệt chuyện nào phải gọi giúp ngay, chuyện nào tự xử lý được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-04",
+  "ma_target": "DT-01-051",
+  "vai_tro": "primary",
+  "ly_do": "Con làm từng thao tác như rửa vết thương, băng gạc, người lớn sửa lại từng bước.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-04",
+  "ma_target": "DT-01-050",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhớ mỗi món trong bộ sơ cứu dùng để làm gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-04",
+  "ma_target": "DT-01-049",
+  "vai_tro": "supporting",
+  "ly_do": "Con nói rõ đang ở đâu, ai bị gì khi gọi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-04",
+  "ma_target": "DT-03-011",
+  "vai_tro": "suggested",
+  "ly_do": "Gặp chuyện thật dễ hoảng; con nên tập thở chậm từ trước để có cái dùng ngay.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-07",
+  "ma_target": "DT-03-090",
+  "vai_tro": "primary",
+  "ly_do": "Con làm một việc thật cho người khác: dọn dẹp, xếp sách, phát quà.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-07",
+  "ma_target": "DT-03-103",
+  "vai_tro": "primary",
+  "ly_do": "Con thấy khu vực sạch hơn, người khác đỡ hơn nhờ phần mình góp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-07",
+  "ma_target": "DT-03-091",
+  "vai_tro": "supporting",
+  "ly_do": "Con để ý người mình gặp đang cần gì, không đoán hộ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-07",
+  "ma_target": "DT-03-093",
+  "vai_tro": "supporting",
+  "ly_do": "\"Chung tay\" chứ không ban ơn; không chụp ảnh người nhận.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-07",
+  "ma_target": "DT-03-082",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhận một việc nhỏ và làm xong đúng hẹn với nhóm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-09",
+  "ma_target": "DT-03-100",
+  "vai_tro": "primary",
+  "ly_do": "Con nhìn tận nơi một nghề và thấy phần nào làm mình thích, phần nào không.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-09",
+  "ma_target": "DT-02-019",
+  "vai_tro": "supporting",
+  "ly_do": "Con chuẩn bị năm câu hỏi ở nhà.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-09",
+  "ma_target": "DT-03-042",
+  "vai_tro": "supporting",
+  "ly_do": "Con hỏi thêm khi chưa hiểu việc người ấy làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-09",
+  "ma_target": "DT-03-101",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn đối chiếu nghề với điều quan trọng với mình.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-09",
+  "ma_target": "DT-03-104",
+  "vai_tro": "supporting",
+  "ly_do": "Bản đồ sở thích, năng lực, điều xã hội cần gợi cho con nghĩ xa hơn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-09",
+  "ma_target": "DT-03-025",
+  "vai_tro": "supporting",
+  "ly_do": "Con viết lời cảm ơn người đã cho đi cùng.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-10",
+  "ma_target": "DT-03-090",
+  "vai_tro": "primary",
+  "ly_do": "Mỗi ngày con chọn một việc nhỏ giúp người trong nhà hoặc hàng xóm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-10",
+  "ma_target": "DT-03-091",
+  "vai_tro": "primary",
+  "ly_do": "Muốn chọn việc, con phải nhìn xem ai đang cần gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-10",
+  "ma_target": "DT-03-087",
+  "vai_tro": "supporting",
+  "ly_do": "Tối hỏi \"người ấy thấy thế nào\" để con nhớ lại nét mặt, lời nói của họ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-10",
+  "ma_target": "DT-03-025",
+  "vai_tro": "supporting",
+  "ly_do": "Con viết thiệp cảm ơn bác bảo vệ, nhắn lời cảm ơn người nhà.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-10",
+  "ma_target": "DT-03-103",
+  "vai_tro": "supporting",
+  "ly_do": "Rót nước, nhặt rác tuy nhỏ, con thấy mình có ích.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-11",
+  "ma_target": "DT-03-072",
+  "vai_tro": "primary",
+  "ly_do": "Con khen em đúng lúc và động viên khi em làm chưa được.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-11",
+  "ma_target": "DT-03-045",
+  "vai_tro": "primary",
+  "ly_do": "Con đổi cách giải thích cho vừa với em nhỏ, làm mẫu chậm lại.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-11",
+  "ma_target": "DT-03-071",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn chuẩn bị và dẫn một buổi tập nhỏ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-11",
+  "ma_target": "DT-03-057",
+  "vai_tro": "supporting",
+  "ly_do": "Con chỉ cho em một chỗ cần sửa mà không chê.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-11",
+  "ma_target": "DT-03-091",
+  "vai_tro": "supporting",
+  "ly_do": "Con nhìn xem em đang mệt, sợ hay chưa hiểu.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-11",
+  "ma_target": "DT-02-012",
+  "vai_tro": "supporting",
+  "ly_do": "Con giải thích từng bước một việc mình đã giỏi.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-02-049",
+  "vai_tro": "primary",
+  "ly_do": "Con đi xem khu phố và chỉ ra một việc cần sửa, như góc rác, thiếu cây.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-04-035",
+  "vai_tro": "primary",
+  "ly_do": "Con rủ bạn, hẹn người lớn tổ dân phố, xếp việc cho kịp buổi làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-03-103",
+  "vai_tro": "primary",
+  "ly_do": "Ảnh trước và sau cho con thấy việc mình làm đổi được chỗ ở chung.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-03-068",
+  "vai_tro": "supporting",
+  "ly_do": "Con là người đề xuất và mở đầu dự án.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-03-070",
+  "vai_tro": "supporting",
+  "ly_do": "Con chia việc cho từng bạn trong nhóm và hỏi ai muốn làm gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-02-010",
+  "vai_tro": "supporting",
+  "ly_do": "Trẻ lớn viết đề xuất, kiến nghị gửi đúng kênh.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-12",
+  "ma_target": "DT-04-036",
+  "vai_tro": "supporting",
+  "ly_do": "Cả nhóm ghi lại và nói lần sau nên đổi gì.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-13",
+  "ma_target": "DT-03-042",
+  "vai_tro": "primary",
+  "ly_do": "Con hỏi thêm để hiểu đúng câu chuyện của người đối diện.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-13",
+  "ma_target": "DT-03-097",
+  "vai_tro": "primary",
+  "ly_do": "Con gặp một người khác tuổi, nghề, vùng miền và viết điều làm mình bất ngờ.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-13",
+  "ma_target": "DT-02-019",
+  "vai_tro": "supporting",
+  "ly_do": "Con soạn trước năm câu hỏi mở cho buổi gặp.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-13",
+  "ma_target": "DT-03-041",
+  "vai_tro": "supporting",
+  "ly_do": "Con thử kể lại chuyện theo cách người ấy nhìn.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-13",
+  "ma_target": "DT-03-038",
+  "vai_tro": "supporting",
+  "ly_do": "Con nghe hết câu chuyện, không chen ý mình vào.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ },
+ {
+  "ma_hd": "HD06-13",
+  "ma_target": "DT-03-093",
+  "vai_tro": "supporting",
+  "ly_do": "Con xin phép trước khi ghi, chụp và tránh câu hỏi gây khó xử.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": [
+   "ly_do",
+   "ma_target",
+   "vai_tro"
+  ]
+ }
+]

@@ -2,7 +2,7 @@
 """Chuyển các bảng Excel duyệt (../human-review-table/) thành dữ liệu JSON cho AI (thư mục này).
 
 Cách dùng (chạy từ bất kỳ đâu):
-    python3 excel-to-json.py            # chỉ kiểm tra: in các thay đổi, không ghi file
+    python3 excel-to-json.py            # chỉ kiểm tra: in các thay đổi, không ghi file; thoát mã 1 nếu Excel và JSON lệch (CI)
     python3 excel-to-json.py --write    # ghi các thay đổi vào file JSON
     python3 excel-to-json.py --excel <thư mục>   # đọc Excel ở thư mục khác (để thử)
 
@@ -14,6 +14,8 @@ Nguyên tắc:
   * Dòng có mã mới trong Excel  -> thêm bản ghi mới, báo các trường kỹ thuật còn thiếu.
   * Mã có trong JSON mà không có trong Excel -> giữ nguyên, chỉ cảnh báo (không xóa).
 - Ô ghi bằng tên (phương pháp, dụng cụ, hoạt động, yếu tố) được đổi về mã. Tên không tìm thấy -> lỗi, không ghi gì.
+- Sheet "Hoạt động – Target" (mapping, D-97): mỗi dòng một liên kết, khóa là cặp mã hoạt động + mã Target. Liên kết không phải
+  mã ổn định: dòng bị xóa trong Excel thì mất khỏi JSON. knowledge.hoat_dong_component.v1.json sinh từ mapping, không nhập tay.
 - Các cột tính sẵn (số bài luyện, số hoạt động dùng, "Dùng trong...", "Ý kiến người duyệt"...) chỉ để đọc, script bỏ qua.
   Ý kiến người duyệt được in ra cuối báo cáo.
 Cần: Python 3.9+, openpyxl.
@@ -64,7 +66,11 @@ def load(name):
 
 DATA = {n: load(n) for n in ['knowledge.yeu_to.v5.json', 'knowledge.hoat_dong.v5.json', 'knowledge.phuong_phap.v5.json', 'knowledge.dung_cu_ky_thuat.v5.json', 'knowledge.bai_luyen.v5.json',
                              'knowledge.chu_de.v5.json', 'knowledge.tinh_huong_tam.v5.json', 'knowledge.moi_truong_chu_the.v2.json', 'knowledge.uu_tien_ky_nang.v1.json', 'knowledge.chuyen_de_du_hoc.v1.json', 'knowledge.muc_tieu_luong_3.v3.json', 'knowledge.clb.v1.json',
-                             'knowledge.bien_the_hoat_dong.v1.json', 'knowledge.giai_doan_bien_the.v1.json', 'knowledge.cap_tuong_dong.v1.json', 'knowledge.net_con_thich.v1.json', 'knowledge.tham_so_lich.v1.json']}
+                             'knowledge.bien_the_hoat_dong.v1.json', 'knowledge.giai_doan_bien_the.v1.json', 'knowledge.cap_tuong_dong.v1.json', 'knowledge.net_con_thich.v1.json', 'knowledge.tham_so_lich.v1.json',
+                             'knowledge.hoat_dong_target.v1.json', 'knowledge.hoat_dong_component.v1.json']}
+# Danh mục sinh từ Registry taxonomy (taxonomy-to-json.py); ở đây chỉ đọc.
+TARGET = {t['ma']: t for t in load('knowledge.target.v1.json')}
+COMPONENT = {c['ma']: c for c in load('knowledge.component.v1.json')}
 DIRTY = set()
 
 
@@ -395,7 +401,7 @@ fill_all()
 
 # ================================================================ Bảng 3
 A = DATA['knowledge.hoat_dong.v5.json']
-rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã')
+rows, L = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động (', 'Mã')
 
 
 def tuoi(v, r, row, col):
@@ -537,7 +543,7 @@ red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'X�
     'Chuyển tiếp (khởi động, hạ nhiệt)': 'transition', 'Hợp với trẻ': 'fit', 'Sản phẩm tạo ra': 'output', 'Chống chỉ định': 'contra',
     'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai', 'Ít va đập': 'it_va_dap',
     'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
-red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động', 'Mã', {
+red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động (', 'Mã', {
     'Hoạt động': 'name', 'Tuổi': 'age_min', 'Mục tiêu chính': 'targets', 'Mục tiêu phụ': 'targets', 'Tổ chức': 'to_chuc',
     'Tính chất': 'tinh_chat', 'Động/Tĩnh': 'dong_tinh', 'Phương pháp chính': 'mh_chinh', 'Phương pháp phụ': 'mh_phu',
     'Hướng dẫn triển khai': 'huong_dan_trien_khai', 'Quy tắc an toàn': 'quy_tac_an_toan', 'Dụng cụ – kỹ thuật': 'cong_cu_kem',
@@ -590,6 +596,102 @@ for a in A:  # hỗn hợp: đủ ba phần, tổng 100
     hh = [a.get(k) for k in ('hon_hop_ren_luyen', 'hon_hop_giai_tri', 'hon_hop_nghi')]
     if a.get('trang_thai') != 'chuyen_sang_cong_cu' and any(x is not None for x in hh) and (None in hh or sum(hh) != 100):
         ERR.append(f'knowledge.hoat_dong.v5.json {a["code"]}: hỗn hợp rèn luyện / giải trí / nghỉ phải đủ ba số, tổng 100 (đang là {hh})')
+
+# ================================================================ Hoạt động – Target (mapping, D-97)
+VAI_TRO = {'Primary': 'primary', 'Supporting': 'supporting', 'Suggested': 'suggested'}
+TT_MAP = {'chờ duyệt': 'cho_duyet', 'đã duyệt': 'da_duyet'}
+MAP_FILE, COMP_FILE = 'knowledge.hoat_dong_target.v1.json', 'knowledge.hoat_dong_component.v1.json'
+
+
+def mapping_sheet():
+    """Đọc sheet mapping. Cột Hoạt động, Target, Yếu tố, Component chỉ để đọc: ô có chữ mà sai so với danh mục là LỖI
+    (cách duy nhất phát hiện gõ nhầm Mã Target); ô để trống chỉ cảnh báo, nên đổi mã thì xóa trống ba ô này cũng được."""
+    fname = 'cau-truc-bang-03-hoat-dong.xlsx'
+    ws = next((w for w in load_workbook(os.path.join(XL, fname)).worksheets if nfc(w.title).startswith('Hoạt động – Target')), None)
+    if ws is None:
+        ERR.append(f'{fname}: không thấy sheet "Hoạt động – Target"')
+        return None
+    hdr = {txt(c.value): i for i, c in enumerate(ws[1]) if txt(c.value)}
+    thieu = [h for h in ('Mã', 'Hoạt động', 'Mã Target', 'Target', 'Vai trò', 'Lý do', 'Yếu tố', 'Component', 'Trạng thái', 'Ý kiến người duyệt') if h not in hdr]
+    if thieu:
+        ERR.append(f'{fname} / {ws.title}: thiếu cột {thieu}')
+        return None
+    ten_yt, live = {e['code']: e['name'] for e in E}, {a['code']: a for a in A if a.get('trang_thai') != 'chuyen_sang_cong_cu'}
+    out, seen = [], {}
+    for row in ws.iter_rows(min_row=2):
+        v = {h: txt(row[i].value) for h, i in hdr.items()}
+        if not any(v.values()):
+            continue
+        at = f'{fname} / {ws.title} / dòng {row[0].row}'
+        hd, dt, tg = v['Mã'], v['Mã Target'], TARGET.get(v['Mã Target'])
+        n = len(ERR)
+        if hd not in live:
+            ERR.append(f'{at}: không có hoạt động đang dùng mã "{hd}"')
+        if tg is None:
+            ERR.append(f'{at}: không có Target mã "{dt}" trong danh mục')
+        if v['Vai trò'] not in VAI_TRO:
+            ERR.append(f'{at}: Vai trò "{v["Vai trò"]}" không hợp lệ; chỉ nhận {", ".join(VAI_TRO)}')
+        if v['Trạng thái'] not in TT_MAP:
+            ERR.append(f'{at}: Trạng thái "{v["Trạng thái"]}" không hợp lệ; chỉ nhận {", ".join(TT_MAP)}')
+        if not v['Lý do']:
+            ERR.append(f'{at}: thiếu Lý do')
+        if (hd, dt) in seen:
+            ERR.append(f'{at}: trùng cặp {hd} – {dt} với dòng {seen[hd, dt]}; một cặp chỉ có một vai trò')
+        seen.setdefault((hd, dt), row[0].row)
+        if len(ERR) > n:
+            continue
+        c = tg['component']
+        dung = {'Hoạt động': live[hd]['name'], 'Target': tg['ten'], 'Yếu tố': f'{tg["yeu_to"]} {ten_yt[tg["yeu_to"]]}',
+                'Component': f'{c} {COMPONENT[c]["ten"]}' if c else ''}
+        for h, d in dung.items():
+            if v[h] == nfc(d):
+                continue
+            if v[h]:
+                ERR.append(f'{at}: cột "{h}" ghi "{v[h]}", danh mục là "{d or "(trống)"}" cho {hd if h == "Hoạt động" else dt}. Sai mã thì sửa mã; mã đúng thì sửa hoặc xóa trống ô này')
+            else:
+                WARN.append(f'{at}: cột "{h}" đang trống, điền "{d}"')
+        red = [f for h, f in (('Mã Target', 'ma_target'), ('Vai trò', 'vai_tro'), ('Lý do', 'ly_do'))
+               if (lambda c: c.fill and c.fill.fill_type == 'solid' and isinstance(c.fill.fgColor.rgb, str) and c.fill.fgColor.rgb.upper().endswith(RED_RGB))(row[hdr[h]])]
+        if red and v['Trạng thái'] == 'đã duyệt':
+            WARN.append(f'{at}: đã duyệt mà còn ô đỏ; duyệt xong thì bỏ màu đỏ')
+        if v['Ý kiến người duyệt']:
+            NOTE.append(f'{ws.title} {hd} – {dt}: {v["Ý kiến người duyệt"]}')
+        out.append({'ma_hd': hd, 'ma_target': dt, 'vai_tro': VAI_TRO[v['Vai trò']], 'ly_do': v['Lý do'],
+                    'trang_thai': TT_MAP[v['Trạng thái']], 'ai_suy_ra': sorted(red)})
+    return out
+
+
+def thay_danh_sach(table, new, key, loai):
+    """Thay cả danh sách theo khóa cặp; báo từng dòng thêm, bớt, đổi."""
+    old = DATA[table]
+    a, b = {key(x): x for x in old}, {key(x): x for x in new}
+    for k in a.keys() - b.keys():
+        CHG.append(f'{table} {" – ".join(k)}: BỎ {loai} ({a[k]["vai_tro"]})')
+    for k, x in b.items():
+        if k not in a:
+            CHG.append(f'{table} {" – ".join(k)}: {loai.upper()} MỚI ({x["vai_tro"]})')
+        else:
+            CHG.extend(f'{table} {" – ".join(k)}.{f}: {short(a[k].get(f))} → {short(x[f])}' for f in x if a[k].get(f) != x[f])
+            if set(a[k]) - set(x):
+                CHG.append(f'{table} {" – ".join(k)}: bỏ trường lạ {sorted(set(a[k]) - set(x))}')
+    if old != new:
+        if a == b:
+            CHG.append(f'{table}: xếp lại thứ tự hoặc bỏ dòng trùng')
+        DATA[table][:] = new
+        DIRTY.add(table)
+
+
+MAPPING = mapping_sheet()
+if MAPPING is not None:
+    thay_danh_sach(MAP_FILE, MAPPING, lambda x: (x['ma_hd'], x['ma_target']), 'liên kết')
+    # Component của hoạt động: suy từ Target Primary, Supporting (không tính Suggested); lấy vai trò mạnh nhất
+    comp = {}
+    for x in MAPPING:
+        c = TARGET[x['ma_target']]['component']
+        if c and x['vai_tro'] != 'suggested' and comp.get((x['ma_hd'], c)) != 'primary':
+            comp[x['ma_hd'], c] = x['vai_tro']
+    thay_danh_sach(COMP_FILE, [{'ma_hd': h, 'component': c, 'vai_tro': r} for (h, c), r in sorted(comp.items())],
+                   lambda x: (x['ma_hd'], x['component']), 'Component')
 
 SIT = DATA['knowledge.tinh_huong_tam.v5.json']
 rows, Ls = open_sheet('cau-truc-bang-03-hoat-dong.xlsx', 'Tình huống', 'Mã')
@@ -1297,5 +1399,6 @@ if WRITE and DIRTY:
     print('== Đã ghi:', ', '.join(sorted(DIRTY)))
 elif DIRTY:
     print('== Chưa ghi. Chạy lại với --write để cập nhật:', ', '.join(sorted(DIRTY)))
+    sys.exit(1)  # để CI đỏ khi quên ghi JSON, hoặc JSON bị sửa tay
 else:
     print('== Excel và JSON đã khớp.')
