@@ -51,8 +51,8 @@
   "ma": "CTD-4",
   "cap": 4,
   "ten": "Chung từ 2 nét nội dung, khác trụ cột",
-  "dinh_nghia": "Không chung nét chính, nhưng chung từ 2 nét nội dung (nét mới và nét suy ra), và không chung trụ cột của yếu tố Gốc.",
-  "luat": "nét nội dung đầy đủ ∩ ≥ 2; tập trụ cột Gốc không giao nhau",
+  "dinh_nghia": "Không chung nét chính, nhưng chung từ 2 nét nội dung (nét mới và nét suy ra), và không chung trụ cột của Target Primary.",
+  "luat": "nét nội dung đầy đủ ∩ ≥ 2; tập trụ cột Primary không giao nhau",
   "cau_mau": "{moi} rèn một mặt khác của con, vẫn giống {goc} ở chỗ {net}.",
   "trang_thai": "nhap",
   "ai_suy_ra": [

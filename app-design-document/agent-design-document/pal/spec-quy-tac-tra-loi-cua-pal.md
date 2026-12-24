@@ -238,7 +238,7 @@ Theo `algo.thuat-toan-goi-y-va-xep-lich.md` v0.5 (11/12/2026, mục 4). **Không
 | Q2 | Nền sức khỏe (vận động 60 phút/ngày, ngủ, ăn uống) bắt buộc khi có nhu cầu, không tính vào tỷ lệ |
 | Q3 | **Không có tỷ lệ cứng** giữa các vai trò (QD-09). Pal không nói với bố mẹ một tỷ lệ "nên có". Nhóm B theo đợt giáo trình của học kỳ, buổi của đợt xếp như một buổi học; khám phá: nếm thử tháng đầu, rồi xoay 7 nhóm trải nghiệm đến hết tiểu học (L3-06) |
 | Q4 | Điểm mạnh là cửa vào mảng yếu, không phải lý do thêm hoạt động cùng loại |
-| Q5 | Đếm độ phủ: phút/tuần theo 7 trụ cột; Gốc 70%, Nhánh chia đều 30%. Đây là cách chia phút để đếm, không phải chấm điểm hoạt động |
+| Q5 | Đếm độ phủ: phút/tuần theo 7 trụ cột; trụ cột của Target Primary 70%, của Target Supporting chia đều 30%, Suggested không tính (D-98). Đây là cách chia phút để đếm, không phải chấm điểm hoạt động |
 | Q6 | Cảnh báo đỏ: một trụ cột Nền móng bằng 0; một trụ cột vượt 70%. Cảnh báo vàng: Nền móng dưới 5%; trụ cột Tăng trưởng bằng 0 |
 | Q7 | Chỉ tính hoạt động có mã; nếp hằng ngày chưa được tính nên Tâm, Đức có thể bị đánh giá thấp hơn thực tế |
 

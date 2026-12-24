@@ -94,16 +94,15 @@ UT-R01..R06 và UT-R10 (cách thuật toán dùng mức ưu tiên khi chọn ho�
 41/41 yếu tố của Bảng 1 có dòng UT; mỗi yếu tố chỉ thuộc một nhóm. Yếu tố "đi kèm" không tính. Script `build_ut.py` dừng nếu thiếu hoặc một yếu tố nằm ở hai nhóm.
 
 ## 8. Lỗ hổng dữ liệu (đưa vào việc cần làm)
-TD-09 (UT-B04, thêm 24/12/2026) chưa có bài luyện và hoạt động Gốc; chờ mapping hoạt động – Target.
+Số HĐ rèn chính = số hoạt động có Target Primary thuộc yếu tố đó (D-98, tính ngày 24/12/2026).
 
-| Dòng UT | Yếu tố | Bài luyện | HĐ Gốc | Việc cần làm |
+| Dòng UT | Yếu tố | Bài luyện | HĐ rèn chính | Việc cần làm |
 |---|---|---|---|---|
-| UT-A01 | A | Tự phục vụ, vệ sinh cá nhân | DS-04 | Bắt buộc theo tuổi / Bắt buộc theo tuổi / Bắt buộc theo tuổi | MN: Lịch hình buổi sáng (giáo trình MN) · THPT: THPT-12.S | Mốc theo tuổi |  |
-| UT-B03 | B | Đặt mục tiêu, lập kế hoạch, kiên trì | TQ-02, TQ-04 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-B1 · THCS: THCS-B1 · THPT: THPT-10.2, 11.10 | 1, 2, 4 |  |
-| UT-B03 | B | Đặt mục tiêu, lập kế hoạch, kiên trì | TQ-02, TQ-04 | Ưu tiên cao / Ưu tiên cao / Ưu tiên cao | TH: TH-B1 · THCS: THCS-B1 · THPT: THPT-10.2, 11.10 | 1, 2, 4 |  |
-| UT-B06 | B | Giao tiếp, lắng nghe | GT-02, GT-01 | Ưu tiên tiếp theo / Ưu tiên tiếp theo / Ưu tiên tiếp theo | TH: TH-A3, B2 · THCS: THCS-A4 · THPT: THPT-10.4, 11.05 | 1, 2, 3, 4 |  |
-| UT-B09 | B | Thích nghi | DS-03 | Ưu tiên tiếp theo / Ưu tiên tiếp theo / Ưu tiên tiếp theo | TH: TH-B3, L5H · THCS: THCS-A1, L9-H · THPT: THPT-10.1 | 1, 3, 4 |  |
-| UT-B10 | B | Ra quyết định, tự khẳng định | DS-01 | Ưu tiên tiếp theo / Ưu tiên tiếp theo / Ưu tiên tiếp theo | TH: TH-B4 · THCS: THCS-A2 · THPT: THPT-10.3 | 1, 2 |  |
+| UT-A01 | DS-04 Tự lập sinh hoạt | 0 | 13 | Soạn chuỗi bài luyện "tự lo cho bản thân" theo cấp (TH, THCS chưa có đợt riêng) |
+| UT-B05 | TAM-04 Khả năng phục hồi tâm lý | 8 | 0 | Thêm một hoạt động, hoặc xem lại 6 hoạt động đang rèn phụ |
+| UT-B04 | TD-09 Điều hòa sự chú ý | 0 | 2 | Soạn bài luyện; hoạt động: HD02-15, HD05-14 |
+
+TQ-02, TQ-04, GT-01, DS-01, DS-03 nay đã có hoạt động rèn chính.
 
 ## 9. Đã duyệt (29/11)
 1. DS-08 (cân bằng số) thuộc UT-A03, DS-07 (an toàn thông tin) thuộc UT-A04.

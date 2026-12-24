@@ -94,7 +94,7 @@ L3-06, L3-08, L3-12, L3-15 (nếm thử, vòng trải nghiệm, rộng trước 
 4. **Bảng ưu tiên v1.1:** đã duyệt 3 đề xuất ngày 29/11 (`spec-bang-uu-tien-ky-nang.md` mục 9). Bảng mục tiêu luồng 3 có thêm phần "Đàm phán, dẫn dắt" ngay sau nhóm B. Luồng 2 ghi rõ đợt nhóm B của học kỳ và nhóm A nằm trong phần nền.
 5. **Lỗ hổng dữ liệu** (bảng UT mục 8):
    - DS-04 Tự lập sinh hoạt: 0 bài luyện, TH và THCS chưa có đợt riêng → soạn chuỗi bài luyện "tự lo cho bản thân" theo cấp.
-   - TQ-02, TQ-04, DS-01, DS-03, GT-01: có bài luyện nhưng chưa có hoạt động nào nhận yếu tố này làm Gốc → thêm hoặc gắn HĐ.
+   - TAM-04 Khả năng phục hồi tâm lý: có bài luyện nhưng chưa có hoạt động nào rèn chính (Target Primary) → thêm hoặc xem lại HĐ. TQ-02, TQ-04, DS-01, DS-03, GT-01 nay đã có.
 6. **Kho nguồn:** đã giữ mã NG-663 đến NG-672 cho các nguồn dùng ở luồng 3 và CDE-01 (danh sách ở `content-chuyen-de-du-hoc.md`). Chuyển vào `ref-kho-nguon-2.md` ở bước kiểm tra data.
 7. **Chuyên đề:** CDE-01 Du học đã có bản nháp. Ứng viên tiếp theo: chuyển cấp, định hướng nghề nghiệp, dậy thì, điện thoại đầu tiên. Mỗi chuyên đề mới kèm các dòng UTN nếu nó nâng mức kỹ năng.
 8. **Bộ test EV-:** mỗi chuyên đề cần cặp câu "có nhắc → kích hoạt" và "không nhắc → không kích hoạt". Ví dụ cho CDE-01:

@@ -9,7 +9,7 @@ ParentBestPal ưu tiên chọn và cân bằng hoạt động phát triển phù
 
 ## 2. What to keep as a lightweight framework now
 
-Giữ các field như một khung thiết kế tương lai, chưa bắt buộc điền cho toàn bộ 365 Targets:
+Giữ các field như một khung thiết kế tương lai, chưa bắt buộc điền cho toàn bộ 372 Targets:
 
 - `Operational Definition`: mô tả ngắn Target nghĩa là gì.
 - `Inclusion / Exclusion`: điều gì thuộc/không thuộc Target.

@@ -262,7 +262,7 @@ Theo QD-09: giữ khung các vai trò, **bỏ tỷ lệ cứng**; ô "bù mảng
 | Q2 | Nền sức khỏe (vận động 60 phút/ngày, ngủ, ăn uống) là bắt buộc khi có nhu cầu, **không tính vào tỷ lệ**. Nhóm A của bảng ưu tiên kỹ năng cũng vậy (UT-R04). |
 | Q3 | **Không có tỷ lệ cứng** giữa các vai trò. Kỹ năng nhóm B: mỗi học kỳ ít nhất một đợt (UT-R03), buổi của đợt được xếp như một buổi học, ưu tiên mức 2 (F9). Khám phá: nếm thử tháng đầu khi chưa có sở thích; sau đó xoay 7 nhóm trải nghiệm đến hết tiểu học (L3-06; hoạt động không có nhóm trải nghiệm không tính). Cách dẫn theo lứa tuổi: thuật toán 4.0. |
 | Q4 | Điểm mạnh là cửa vào mảng yếu, không phải lý do để thêm hoạt động cùng loại. Ví dụ con thích toán: origami hình đối xứng (thẩm mỹ), board game theo đội (xã hội). |
-| Q5 | Bộ đếm độ phủ: phút/tuần chia theo 7 trụ cột; trụ cột Gốc nhận 70% số phút, các Nhánh chia đều 30%, Phụ không tính. Đây là cách chia phút để đếm, không phải chấm điểm hoạt động. Dùng tuần điển hình của tháng. |
+| Q5 | Bộ đếm độ phủ: phút/tuần chia theo 7 trụ cột; trụ cột của Target Primary nhận 70% số phút (nhiều trụ cột thì chia đều), trụ cột của Target Supporting chia đều 30%, Suggested không tính (D-98; trước đây là yếu tố Gốc và Nhánh). Đây là cách chia phút để đếm, không phải chấm điểm hoạt động. Dùng tuần điển hình của tháng. |
 | Q6 | Cảnh báo **đỏ**: một trụ cột Nền móng (Thân, Tâm, Đức) bằng 0; một trụ cột vượt 70%. Cảnh báo **vàng**: trụ cột Nền móng dưới 5%; trụ cột Tăng trưởng bằng 0. Cảnh báo là dòng trạng thái, không chặn. |
 | Q7 | Bộ đếm chỉ tính hoạt động có mã. Nếp hằng ngày (hỏi thăm G3, nhật ký, bữa tối gia đình) chưa được tính, nên Tâm và Đức có thể bị đánh giá thấp hơn thực tế. |
 

@@ -2,6 +2,8 @@
 
 # ParentBestPal — Cross-taxonomy Audit & Taxonomy Validation Report
 
+> **Cập nhật 24/12/2026:** tài liệu này chụp hiện trạng ở Master Registry v1.1 (365 Target, 8 ứng viên). Bản hiện hành là v1.2 (372 Target): 7 ứng viên đã duyệt thành `DT-06-001..007`, còn `CP-NAT-07`. Xem `DecisionLog.09` v1.2.
+
 **Version:** 0.3  
 **Date:** 2026-12-22  
 **Scope:** 7 Pillars / 41 Factors, 30 active Components, Master Development Target Registry v1.0 (349 Targets), DCF v0.2  
