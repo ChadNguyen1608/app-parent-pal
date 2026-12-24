@@ -59,6 +59,18 @@ These decisions do not change any Factor ID, name, Component or Target record. N
 | File names | No version number in file names; the version is inside each file and in git history |
 | Old reports | 2 Report, 3 Review, 1 PendingReview and 1 Backlog file removed after their open points moved to `08_Viec_Con_Mo.md` |
 
+## Table 1 content approval (2026-12-24, D-102)
+
+| Change | Detail |
+|---|---|
+| Detailed content | Includes, excludes, warning signs and labels of all 41 Factors, and all detailed content of 7 Pillars, approved by the Product Owner |
+| Attention | "Sustained focus" goal, attention-crisis risk and the attention/hyperactivity warning moved to TT-02; TQ-01 keeps only the behaviour of clearing distractions beforehand |
+| Digital disconnect | Kept in DS-08 only, removed from TAM-05 |
+| Blood sugar wording | Replaced by limiting sweets and "irritable when hungry" (THAN-01, NM-01) |
+| Planning, perseverance | Removed from TT-04; they belong to TT-01 |
+| Breathing, relaxation | Placed in TAM-03 as a way to calm down |
+| Not covered | Orange and red warnings without an `NG-` source still may not be used in answers |
+
 ## Current proposed changes — not yet approved
 
 | Proposal | Object | Proposed change | Status |

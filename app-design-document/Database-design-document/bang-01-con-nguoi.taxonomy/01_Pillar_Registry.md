@@ -1,7 +1,7 @@
-# ParentBestPal — Pillar Registry v1.1
+# ParentBestPal — Pillar Registry v1.2
 
 **Ngày:** 24-12-2026 (bản đầu 22-12-2026)  
-**Trạng thái:** mã, tên, phân bổ 41 yếu tố đã chốt. Nội dung chi tiết ở mục 2 (định nghĩa, bao gồm, mục tiêu, thách thức số, cảnh báo) chuyển từ Excel Bảng 1 và spec cũ ngày 24/12/2026 (D-101), **chưa được chủ sản phẩm duyệt**.
+**Trạng thái:** mã, tên, phân bổ 41 yếu tố đã chốt. Nội dung chi tiết ở mục 2 (định nghĩa, bao gồm, mục tiêu, thách thức số, cảnh báo) chuyển từ Excel Bảng 1 và spec cũ (D-101), chủ sản phẩm duyệt ngày 24/12/2026 (D-102). Cảnh báo ghi "cần nguồn" vẫn chưa được dùng để trả lời phụ huynh.
 
 ## 1. Vai trò trong taxonomy
 
@@ -34,7 +34,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | 🔴 Cần hỗ trợ ngay | Nguy hiểm đến tính mạng, an toàn | Dừng mọi gợi ý rèn luyện, đưa số hỗ trợ: 115 (cấp cứu), 113 (công an), 111 (bảo vệ trẻ em) | Bắt buộc có nguồn |
 
 - Một lần quan sát không đủ để kết luận. "Chưa quan sát được" khác với "chưa làm được". Phải xét theo tuổi.
-- Dòng 🟠, 🔴 ghi "cần nguồn" chưa được dùng để trả lời phụ huynh. Khi tư vấn, Pal theo quy tắc an toàn AT- ở `agent-design-document/pal/spec-quy-tac-tra-loi-cua-pal.md`; bảng ở đây không thay bộ quy tắc đó.
+- Dòng 🟠, 🔴 không có mã nguồn NG- chưa được dùng để trả lời phụ huynh, kể cả khi câu chữ đã duyệt. Khi tư vấn, Pal theo quy tắc an toàn AT- ở `agent-design-document/pal/spec-quy-tac-tra-loi-cua-pal.md`; bảng ở đây không thay bộ quy tắc đó.
 
 **Ký hiệu nguồn:** CN = Cẩm nang Thân – Tâm – Đức v2 · T1, T2, T3 = file Trụ cột Nền móng 1, 2, 3 (P = phần) · KNL = Khung năng lực 25 kỹ năng · 3T = Hệ thống giáo dục 3 tầng v5 · Bản HC 23/11 = file "Bảng 01 Dữ liệu gốc Hoàn chỉnh" · Tin nhắn = quyết định của chủ sản phẩm · NG- = kho nguồn. Các tài liệu CN, KNL, T1–T3, 3T chưa trích nguồn gốc.
 
@@ -49,7 +49,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | THAN-05 | Sinh tồn & Bảo vệ cơ thể |
 
 - **Tầng:** Nền móng
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Là bộ máy sinh học và nguồn năng lượng gốc. Mục đích là cung cấp nhiên liệu sạch, duy trì sự dẻo dai và tạo điều kiện sinh lý tối ưu cho não bộ hoạt động hiệu quả. `[CN 1.1]`
 - **Bao gồm:**
   - 5 yếu tố gốc rễ: Dinh dưỡng & Chuyển hóa; Giấc ngủ & Nhịp sinh học; Vận động & Năng lực thể chất; Xử lý cảm giác & Điều phối cảm giác – vận động; Sinh tồn & Bảo vệ cơ thể `[CN, T1]`
@@ -72,11 +72,11 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 - **Cách hóa giải:**
   - Tắt màn hình 60 phút trước ngủ `[CN 1.1]`
   - Vận động giải độc thần kinh sau giờ ngồi màn hình `[CN 1.1]`
-  - Ưu tiên thực phẩm tự nhiên, kiểm soát đường huyết `[CN 1.1]`
+  - Ưu tiên thực phẩm tự nhiên, hạn chế đồ ngọt `[CN 1.1 · D-102]`
 - **Dấu hiệu quan sát nhanh:**
   - Nguyên tắc: khi trẻ mất tập trung, cáu gắt hoặc người lớn suy giảm hiệu suất, kiểm tra 5 yếu tố sinh học trước. `[T1 P1 · Bản HC 23/11]`
   - Thường xuyên ngủ gật, uể oải ban ngày, khó tập trung buổi sáng hoặc thức khuya dùng thiết bị điện tử. `[Bản HC 23/11]`
-  - Dễ cáu gắt do tụt đường huyết hoặc quá tải kích thích giác quan; thể lực kém, thiếu kỹ năng tự bảo vệ cơ bản. `[Bản HC 23/11]`
+  - Dễ cáu gắt khi đói hoặc khi quá tải kích thích giác quan; thể lực kém, thiếu kỹ năng tự bảo vệ cơ bản. `[Bản HC 23/11 · D-102]`
 
 | Mức | Biểu hiện | Nguồn |
 |---|---|---|
@@ -99,7 +99,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | TAM-05 | Sự bình an, Lòng biết ơn & Niềm vui sống |
 
 - **Tầng:** Nền móng
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Là hệ miễn dịch tinh thần và sự an toàn nội tâm. Mục đích là giúp con người thấu hiểu chính mình, điều tiết cảm xúc, kết nối lành mạnh và đứng vững trước nghịch cảnh. `[CN 1.1]` Là hệ điều hành nội tâm, quyết định sự an toàn tâm lý, khả năng tự điều tiết và sức khỏe tinh thần bền vững. `[T2 P1]`
 - **Bao gồm:**
   - 5 yếu tố: Sự gắn bó & An toàn tâm lý; Tự nhận thức nội tâm; Điều tiết & Quản lý cảm xúc; Khả năng phục hồi tâm lý; Sự bình an, Lòng biết ơn & Niềm vui sống `[CN, T2]`
@@ -113,9 +113,8 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 - **Mục tiêu đầu ra:**
   - Cảm thấy an toàn, bình an từ bên trong và tự tin vào giá trị của bản thân. `[CN 1.1]`
   - Nhận diện và làm chủ được cảm xúc tiêu cực thay vì bị cảm xúc điều khiển. `[CN 1.1]`
-  - Có khả năng phục hồi nhanh sau thất bại và duy trì sự tập trung sâu. `[CN 1.1]`
+  - Có khả năng phục hồi nhanh sau thất bại. `[CN 1.1 · D-102]`
 - **Thách thức số & AI:**
-  - Khủng hoảng sự chú ý (dopamine tức thì từ video ngắn) `[CN 1.1]`
   - Lo âu, tự ti do so sánh trên mạng xã hội 24/7 `[CN 1.1]`
   - Cô đơn giữa kết nối ảo `[CN 1.1]`
 - **Cách hóa giải:**
@@ -147,7 +146,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | DUC-05 | Mục đích sống & Cống hiến (Ikigai) |
 
 - **Tầng:** Nền móng
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Là la bàn đạo đức và bản sắc làm người. Mục đích là định hướng hành vi, đảm bảo mọi năng lực và trí tuệ đều được sử dụng để tạo ra giá trị tốt đẹp cho bản thân và xã hội. `[CN 1.1]` Là "người lái xe" và "la bàn định hướng": các kỹ năng Tầng Thực thi vốn trung tính, hệ giá trị quyết định chúng được dùng để tạo giá trị hay gây tổn hại. `[T3 P1]`
 - **Bao gồm:**
   - 5 yếu tố: Trung thực & Chính trực; Trách nhiệm & Nghĩa vụ; Lòng trắc ẩn & Thấu cảm xã hội; Tôn trọng & Công bằng; Mục đích sống & Cống hiến (Ikigai) `[CN, T3]`
@@ -195,7 +194,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | TQ-04 | Kiên trì & Hoàn tất mục tiêu |
 
 - **Tầng:** Thực thi
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Nhóm năng lực điều hành hành vi cá nhân, giúp con người tự thúc đẩy bản thân, quản trị thời gian và bền bỉ theo đuổi mục tiêu đến cùng. `[Bản HC 23/11]`
 - **Bao gồm:**
   - Kỷ luật và quản lý thời gian (phần tách ra khỏi Tâm) `[T2 P1 · Tin nhắn 23/11]`
@@ -225,7 +224,6 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 |---|---|---|
 | 🟡 | Phải nhắc nhiều lần mới làm; thường bỏ dở việc | đề xuất nội bộ |
 | 🟡 | Dồn việc sát hạn; không ước lượng được việc mất bao lâu | đề xuất nội bộ |
-| 🟠 | Khó tập trung, hiếu động hoặc bốc đồng rõ rệt, kéo dài, xảy ra cả ở nhà lẫn ở trường, ảnh hưởng học tập và quan hệ → trao đổi bác sĩ | **cần nguồn** (tiêu chí sàng lọc ADHD) |
 
 ### TT-02 — Tư duy & Học tập (Trí)
 
@@ -242,7 +240,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | TD-09 | Điều hòa sự chú ý |
 
 - **Tầng:** Thực thi
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Nhóm năng lực trí tuệ, quyết định cách một người tiếp nhận thông tin, suy nghĩ độc lập và nạp kiến thức mới. `[KNL Trụ cột 2]`
 - **Bao gồm:**
   - Phản biện, Sáng tạo, Hệ thống & Logic, Phân tích & Giải quyết vấn đề, Tự học (KNL #6–10) `[KNL]`
@@ -261,7 +259,9 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
   - Duy trì sự tò mò trí tuệ và năng lực đọc hiểu sâu suốt đời. `[Bản HC 23/11]`
   - Phân tích vấn đề đa chiều, logic, nhận diện được định kiến và ngụy biện. `[Bản HC 23/11]`
   - Tự thiết kế lộ trình học kỹ năng mới và tìm ra giải pháp sáng tạo cho vấn đề. `[Bản HC 23/11]`
+  - Duy trì được sự tập trung sâu. `[CN 1.1 · D-102]`
 - **Thách thức số & AI:**
+  - Khủng hoảng sự chú ý (dopamine tức thì từ video ngắn) `[CN 1.1 · D-102]`
   - Lười tư duy sâu do có sẵn câu trả lời từ AI `[Bản HC 23/11]`
   - Ngập trong tin giả và thông tin bề nổi `[Bản HC 23/11]`
 - **Cách hóa giải:**
@@ -277,6 +277,7 @@ Các mô tả phạm vi dưới đây được tổng hợp từ tên và tập 
 | 🟡 | Ít hỏi, ít hứng thú khám phá điều mới | đề xuất nội bộ |
 | 🟡 | Học vẹt, không giải thích lại được bằng lời của mình | `[3T 2B #10]` |
 | 🟡 | Chép nguyên câu trả lời của AI, không kiểm chứng | đề xuất nội bộ |
+| 🟠 | Khó tập trung, hiếu động hoặc bốc đồng rõ rệt, kéo dài, xảy ra cả ở nhà lẫn ở trường, ảnh hưởng học tập và quan hệ → trao đổi bác sĩ | **cần nguồn** (tiêu chí sàng lọc ADHD) |
 | 🟠 | Dấu hiệu khó đọc kéo dài: khó đánh vần ghép âm, viết chính tả kém, đọc chậm, đọc to không ngữ điệu, khó hiểu đoạn vừa đọc → trao đổi giáo viên, bác sĩ | [NG-098] |
 | 🟠 | Chậm nói, chậm hiểu so với mốc tuổi | **cần nguồn** (bản cũ có mốc ngôn ngữ) |
 
@@ -293,7 +294,7 @@ Thứ tự các yếu tố có chủ đích: tò mò (khởi động) → ngôn 
 | GT-05 | Dẫn dắt |
 
 - **Tầng:** Thực thi
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Nhóm năng lực xã hội, quyết định chất lượng các mối quan hệ và khả năng tạo ảnh hưởng tích cực lên người khác. `[KNL Trụ cột 3]`
 - **Bao gồm:**
   - Lắng nghe thấu cảm, Giao tiếp & Diễn đạt, Hợp tác & Làm việc nhóm, Đàm phán & Giải quyết xung đột, Dẫn dắt (KNL #11–15) `[KNL]`
@@ -342,11 +343,10 @@ Thứ tự các yếu tố có chủ đích: tò mò (khởi động) → ngôn 
 | DS-08 | Cân bằng số |
 
 - **Tầng:** Thực thi
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Định nghĩa:** Nhóm năng lực hành động thực tiễn, giúp biến ý tưởng thành kết quả cụ thể, tự chủ cuộc sống cá nhân và làm chủ công nghệ hiện đại. `[Bản HC 23/11]`
 - **Bao gồm:**
-  - Các kỹ năng của trụ cột cũ 4 và 5: Lập kế hoạch, Ra quyết định, Quản lý dự án, Thích nghi, Kiên trì, Tài chính, Công nghệ & AI, An toàn thông tin & Văn hóa số (KNL #16–23) `[KNL]`
-  - Lớp thực thi của định hướng nghề: Thiết lập mục tiêu & Lập kế hoạch, Ra quyết định `[Tin nhắn 23/11]`
+  - Lớp thực thi của định hướng nghề: Ra quyết định `[Tin nhắn 23/11 · D-102]`
   - Làm chủ công cụ số, tư duy thiết kế (lập trình, chế tạo) và an toàn trên không gian mạng. `[Tin nhắn 22/11 · Tin nhắn 23/11 · Bản HC 23/11]`
   - Ra quyết định, Quản lý dự án & Nguồn lực, Thích nghi & Linh hoạt, Tài chính, Công nghệ & AI, An toàn thông tin & Văn hóa số (KNL #17–19, #21–23). `[Bản HC 23/11]`
   - Tự lập sinh hoạt và Cân bằng số. `[Bản HC 23/11]`
@@ -391,4 +391,4 @@ Thứ tự các yếu tố có chủ đích: tò mò (khởi động) → ngôn 
 
 - Không tự thêm/xóa Pillar hoặc chuyển Factor giữa Pillars.
 - Mọi thay đổi membership phải có Change Proposal, lý do, tác động đến Component/Target và phê duyệt Product Owner.
-- Định nghĩa và nội dung chi tiết của trụ cột cần một vòng duyệt riêng trước khi coi là chính thức.
+- Đổi định nghĩa hoặc nội dung chi tiết của trụ cột cần chủ sản phẩm duyệt.

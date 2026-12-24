@@ -29,12 +29,12 @@
   "cach_hoa_giai": [
    "Tắt màn hình 60 phút trước ngủ",
    "Vận động giải độc thần kinh sau giờ ngồi màn hình",
-   "Ưu tiên thực phẩm tự nhiên, kiểm soát đường huyết"
+   "Ưu tiên thực phẩm tự nhiên, hạn chế đồ ngọt"
   ],
   "dau_hieu": [
    "Nguyên tắc: khi trẻ mất tập trung, cáu gắt hoặc người lớn suy giảm hiệu suất, kiểm tra 5 yếu tố sinh học trước.",
    "Thường xuyên ngủ gật, uể oải ban ngày, khó tập trung buổi sáng hoặc thức khuya dùng thiết bị điện tử.",
-   "Dễ cáu gắt do tụt đường huyết hoặc quá tải kích thích giác quan; thể lực kém, thiếu kỹ năng tự bảo vệ cơ bản."
+   "Dễ cáu gắt khi đói hoặc khi quá tải kích thích giác quan; thể lực kém, thiếu kỹ năng tự bảo vệ cơ bản."
   ],
   "canh_bao": [
    {
@@ -85,16 +85,7 @@
     "can_nguon": true
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  },
  {
   "code": "NM-02",
@@ -115,10 +106,9 @@
   "muc_tieu": [
    "Cảm thấy an toàn, bình an từ bên trong và tự tin vào giá trị của bản thân.",
    "Nhận diện và làm chủ được cảm xúc tiêu cực thay vì bị cảm xúc điều khiển.",
-   "Có khả năng phục hồi nhanh sau thất bại và duy trì sự tập trung sâu."
+   "Có khả năng phục hồi nhanh sau thất bại."
   ],
   "thach_thuc_so_ai": [
-   "Khủng hoảng sự chú ý (dopamine tức thì từ video ngắn)",
    "Lo âu, tự ti do so sánh trên mạng xã hội 24/7",
    "Cô đơn giữa kết nối ảo"
   ],
@@ -177,16 +167,7 @@
     "can_nguon": false
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  },
  {
   "code": "NM-03",
@@ -258,16 +239,7 @@
     "can_nguon": true
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  },
  {
   "code": "TT-01",
@@ -315,24 +287,9 @@
     "bieu_hien": "Dồn việc sát hạn; không ước lượng được việc mất bao lâu",
     "nguon": [],
     "can_nguon": false
-   },
-   {
-    "muc": "hoi_chuyen_gia",
-    "bieu_hien": "Khó tập trung, hiếu động hoặc bốc đồng rõ rệt, kéo dài, xảy ra cả ở nhà lẫn ở trường, ảnh hưởng học tập và quan hệ → trao đổi bác sĩ",
-    "nguon": [],
-    "can_nguon": true
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  },
  {
   "code": "TT-02",
@@ -357,9 +314,11 @@
   "muc_tieu": [
    "Duy trì sự tò mò trí tuệ và năng lực đọc hiểu sâu suốt đời.",
    "Phân tích vấn đề đa chiều, logic, nhận diện được định kiến và ngụy biện.",
-   "Tự thiết kế lộ trình học kỹ năng mới và tìm ra giải pháp sáng tạo cho vấn đề."
+   "Tự thiết kế lộ trình học kỹ năng mới và tìm ra giải pháp sáng tạo cho vấn đề.",
+   "Duy trì được sự tập trung sâu."
   ],
   "thach_thuc_so_ai": [
+   "Khủng hoảng sự chú ý (dopamine tức thì từ video ngắn)",
    "Lười tư duy sâu do có sẵn câu trả lời từ AI",
    "Ngập trong tin giả và thông tin bề nổi"
   ],
@@ -393,6 +352,12 @@
    },
    {
     "muc": "hoi_chuyen_gia",
+    "bieu_hien": "Khó tập trung, hiếu động hoặc bốc đồng rõ rệt, kéo dài, xảy ra cả ở nhà lẫn ở trường, ảnh hưởng học tập và quan hệ → trao đổi bác sĩ",
+    "nguon": [],
+    "can_nguon": true
+   },
+   {
+    "muc": "hoi_chuyen_gia",
     "bieu_hien": "Dấu hiệu khó đọc kéo dài: khó đánh vần ghép âm, viết chính tả kém, đọc chậm, đọc to không ngữ điệu, khó hiểu đoạn vừa đọc → trao đổi giáo viên, bác sĩ",
     "nguon": [
      "NG-098"
@@ -406,16 +371,7 @@
     "can_nguon": true
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  },
  {
   "code": "TT-03",
@@ -489,16 +445,7 @@
     "can_nguon": true
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  },
  {
   "code": "TT-04",
@@ -506,8 +453,7 @@
   "tang": "Thực thi",
   "dinh_nghia": "Nhóm năng lực hành động thực tiễn, giúp biến ý tưởng thành kết quả cụ thể, tự chủ cuộc sống cá nhân và làm chủ công nghệ hiện đại.",
   "gom": [
-   "Các kỹ năng của trụ cột cũ 4 và 5: Lập kế hoạch, Ra quyết định, Quản lý dự án, Thích nghi, Kiên trì, Tài chính, Công nghệ & AI, An toàn thông tin & Văn hóa số (KNL #16–23)",
-   "Lớp thực thi của định hướng nghề: Thiết lập mục tiêu & Lập kế hoạch, Ra quyết định",
+   "Lớp thực thi của định hướng nghề: Ra quyết định",
    "Làm chủ công cụ số, tư duy thiết kế (lập trình, chế tạo) và an toàn trên không gian mạng.",
    "Ra quyết định, Quản lý dự án & Nguồn lực, Thích nghi & Linh hoạt, Tài chính, Công nghệ & AI, An toàn thông tin & Văn hóa số (KNL #17–19, #21–23).",
    "Tự lập sinh hoạt và Cân bằng số."
@@ -575,15 +521,6 @@
     "can_nguon": true
    }
   ],
-  "chua_duyet": [
-   "dinh_nghia",
-   "gom",
-   "khong_gom",
-   "muc_tieu",
-   "thach_thuc_so_ai",
-   "cach_hoa_giai",
-   "dau_hieu",
-   "canh_bao"
-  ]
+  "chua_duyet": []
  }
 ]

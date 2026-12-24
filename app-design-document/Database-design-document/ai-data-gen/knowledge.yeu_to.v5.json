@@ -7,7 +7,7 @@
   "dinh_nghia": "Miền phát triển liên quan đến việc tiếp nhận, hiểu và thực hành các nền tảng dinh dưỡng phù hợp; nhận biết tín hiệu đói, no, khát và hình thành hành vi ăn uống an toàn, đa dạng. Không phải đánh giá tình trạng dinh dưỡng lâm sàng, cân nặng hay điều trị bệnh chuyển hóa.",
   "gom": [
    "Cân bằng đa lượng và vi chất",
-   "Kiểm soát đường huyết và chất kích thích",
+   "Hạn chế đồ ngọt, chất kích thích",
    "Hệ vi sinh đường ruột (trục não – ruột)"
   ],
   "khong_gom": [
@@ -19,12 +19,7 @@
    "Uể oải hoặc tăng động mất kiểm soát sau khi tiêu thụ nhiều đường."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -48,12 +43,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -76,12 +66,7 @@
    "Nhanh hụt hơi, sai tư thế ngồi học/làm việc, vụng về vận động cơ bản."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -100,7 +85,7 @@
   "khong_gom": [
    "Nhận diện cảm xúc phức tạp và tổn thương tâm lý → thuộc NM-02 (Tâm).",
    "Điều hòa sự chú ý → TD-09",
-   "Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng",
+   "Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng; bài thở, thả lỏng → TAM-03",
    "Gọi tên, điều tiết cảm xúc → TAM-02, TAM-03"
   ],
   "canh_bao": [
@@ -108,12 +93,7 @@
    "Dễ giật mình hoặc căng cứng cơ thể khi gặp áp lực."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -137,12 +117,7 @@
   "nhan": [
    "an_toan"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -167,12 +142,7 @@
   "nhan": [
    "an_toan"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -195,12 +165,7 @@
    "Phản ứng bộc phát mà không hiểu nguyên nhân."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -211,6 +176,7 @@
   "dinh_nghia": "Khả năng nhận biết, điều chỉnh cường độ và cách biểu đạt cảm xúc; lựa chọn chiến lược phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh. Không bao gồm năng lực điều hòa sự chú ý thuộc TD-09.",
   "gom": [
    "Hạ nhiệt cơn giận và lo âu tức thì.",
+   "Dùng hơi thở, thả lỏng cơ thể để dịu lại",
    "Chịu đựng sự nhàm chán (Boredom Tolerance).",
    "Chọn cách phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh"
   ],
@@ -227,12 +193,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -256,12 +217,7 @@
    "Tâm lý cầu toàn cực đoan (thà không làm chứ không chịu làm sai)."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -272,11 +228,11 @@
   "dinh_nghia": "Miền trải nghiệm well-being tích cực, gồm cảm nhận bình an/hài lòng, khả năng nhận ra và trân trọng điều có ý nghĩa/tốt đẹp, và trải nghiệm niềm vui trong đời sống. Không yêu cầu trẻ luôn tích cực, biết ơn trong mọi hoàn cảnh hoặc che giấu cảm xúc khó chịu.",
   "gom": [
    "Thực hành lòng biết ơn hàng ngày.",
-   "Tách giá trị bản thân khỏi so sánh mạng xã hội.",
-   "Nghi thức ngắt kết nối số (Digital Detox)."
+   "Tách giá trị bản thân khỏi so sánh mạng xã hội."
   ],
   "khong_gom": [
-   "Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05."
+   "Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05.",
+   "Ngắt kết nối số → DS-08"
   ],
   "canh_bao": [
    "Hay than phiền, đố kỵ, tự ti khi nhìn người khác trên mạng xã hội.",
@@ -285,12 +241,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -315,12 +266,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -343,12 +289,7 @@
    "Dấu hiệu: Luôn tìm lý do đổ lỗi (\"Tại bạn...\", \"Tại thời tiết...\"), bỏ dở nhiệm vụ."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -372,12 +313,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -401,12 +337,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -428,12 +359,7 @@
    "Dấu hiệu: Sống thụ động, không có mối quan tâm nào ngoài giải trí nhất thời."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -444,7 +370,7 @@
   "dinh_nghia": "Khả năng tự thúc đẩy mình thực hiện các cam kết và nhiệm vụ cần thiết, vượt qua sự trì hoãn và cám dỗ nhất thời.",
   "gom": [
    "Duy trì thói quen tốt đều đặn.",
-   "Kiểm soát yếu tố gây xao nhãng.",
+   "Dọn trước thứ dễ gây xao nhãng khi bắt đầu việc",
    "Tự giám sát hành vi không cần nhắc nhở."
   ],
   "khong_gom": [
@@ -458,12 +384,7 @@
    "Chỉ hoàn thành nhiệm vụ khi có người giám sát."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -486,12 +407,7 @@
    "Dễ choáng ngợp trước nhiệm vụ lớn vì không biết bắt đầu từ đâu."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -515,12 +431,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -540,12 +451,7 @@
    "Có rất nhiều dự định hoặc sở thích mới nhưng tất cả đều bỏ dở sau vài ngày/tuần."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -570,12 +476,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -601,12 +502,7 @@
   "nhan": [
    "nang_luc_cong_cu"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -632,12 +528,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -659,12 +550,7 @@
    "Lúng túng nếu bị yêu cầu tự nghĩ ra cách làm khác."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -687,12 +573,7 @@
    "Giải quyết việc này nhưng lại vô tình làm hỏng việc khác."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -715,12 +596,7 @@
    "Hay lặp lại cùng một lỗi sai do không tìm nguyên nhân gốc."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -744,12 +620,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -774,15 +645,8 @@
    "Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu"
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
-  "ai_suy_ra": [
-   "canh_bao"
-  ]
+  "chua_duyet": [],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-09",
@@ -807,15 +671,8 @@
    "Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm"
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
-  "ai_suy_ra": [
-   "canh_bao"
-  ]
+  "chua_duyet": [],
+  "ai_suy_ra": []
  },
  {
   "code": "GT-01",
@@ -837,12 +694,7 @@
    "Thường xuyên ngắt lời, vội vàng phán xét hoặc khuyên bảo khi người khác chưa nói hết câu."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -866,12 +718,7 @@
    "Ngại trình bày ý kiến trước tập thể."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -891,12 +738,7 @@
    "Thiếu tinh thần hỗ trợ chung."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -918,12 +760,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -945,12 +782,7 @@
    "Đứng vai trò trưởng nhóm nhưng ôm đồm làm hết hoặc chỉ biết ra lệnh mà không hỗ trợ thành viên."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -973,12 +805,7 @@
    "Hoặc quyết định vội vàng theo số đông rồi hối hận, đổ lỗi."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1001,12 +828,7 @@
    "Thiếu sự chuẩn bị dự phòng."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1027,12 +849,7 @@
    "Hoang mang, phản kháng mạnh mẽ khi thay đổi môi trường, lịch trình hoặc cách làm quen thuộc."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1054,12 +871,7 @@
    "Không gian học tập/sinh hoạt bừa bộn."
   ],
   "nhan": [],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1081,12 +893,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1109,12 +916,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1139,12 +941,7 @@
    "an_toan",
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  },
  {
@@ -1170,12 +967,7 @@
   "nhan": [
    "so_ai"
   ],
-  "chua_duyet": [
-   "gom",
-   "khong_gom",
-   "canh_bao",
-   "nhan"
-  ],
+  "chua_duyet": [],
   "ai_suy_ra": []
  }
 ]

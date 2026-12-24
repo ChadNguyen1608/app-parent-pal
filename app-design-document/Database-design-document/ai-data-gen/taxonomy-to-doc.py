@@ -63,7 +63,7 @@ def cac_sheet():
            ('Các lớp', f'Tầng (2) → Trụ cột ({len(TC)}) → Yếu tố ({len(YT)}) → Target ({len(DT)}). Component ({len(CMP)}) là nhóm nhỏ của Target, chỉ {len(N_CMP)} yếu tố có.'),
            ('Sheet Trụ cột', 'Định nghĩa, phạm vi, mục tiêu, thách thức số và cách hóa giải của 7 trụ cột.'),
            ('Sheet Yếu tố', 'Định nghĩa, phạm vi, ranh giới và dấu hiệu cảnh báo của 41 yếu tố.'),
-           ('Sheet Cảnh báo 3 mức', 'Sàng lọc nhanh, không phải chẩn đoán. Dòng ghi "Cần nguồn" chưa được dùng để trả lời phụ huynh.'),
+           ('Sheet Cảnh báo 3 mức', 'Sàng lọc nhanh, không phải chẩn đoán. Dòng ghi "Cần nguồn" chưa được dùng để trả lời phụ huynh, dù câu chữ đã duyệt.'),
            ('Sheet Component, Target', 'Danh mục chi tiết để tra mã. Tên Target giữ tiếng Anh.'),
            ('Cột Trạng thái duyệt', 'Cho biết cột nào chủ sản phẩm chưa duyệt.'),
            ('Ô đỏ', 'Nội dung AI tự soạn, chờ duyệt.'),
@@ -78,8 +78,8 @@ def cac_sheet():
     vt = {'gom': 5, 'khong_gom': 6, 'canh_bao': 7}
     yield ('Yếu tố', [('Mã', 10), ('Yếu tố', 24), ('Trụ cột', 22), ('Nhãn', 13), ('Định nghĩa', 58), ('Bao gồm', 46), ('Không bao gồm', 46), ('Dấu hiệu cảnh báo', 46),
                       ('Số Component', 11), ('Số Target', 9), ('Trạng thái duyệt', 24)], dong, {(i, vt[k]) for i, r in enumerate(YT) for k in r['ai_suy_ra']})
-    yield ('Cảnh báo 3 mức', [('Mã', 9), ('Trụ cột', 28), ('Mức', 22), ('Biểu hiện', 90), ('Nguồn', 18), ('Dùng được chưa', 18)],
-           [(r['code'], r['name'], MUC[c['muc']], c['bieu_hien'], ', '.join(c['nguon']) or 'Đề xuất nội bộ', 'Cần nguồn' if c['can_nguon'] else 'Chưa duyệt') for r in TC for c in r['canh_bao']], set())
+    yield ('Cảnh báo 3 mức', [('Mã', 9), ('Trụ cột', 28), ('Mức', 22), ('Biểu hiện', 90), ('Nguồn', 18), ('Trạng thái', 18)],
+           [(r['code'], r['name'], MUC[c['muc']], c['bieu_hien'], ', '.join(c['nguon']) or 'Đề xuất nội bộ', 'Cần nguồn' if c['can_nguon'] else 'Chưa duyệt' if 'canh_bao' in r['chua_duyet'] else 'Đã duyệt') for r in TC for c in r['canh_bao']], set())
     yield ('Component', [('Mã', 12), ('Component', 42), ('Mã yếu tố', 11), ('Yếu tố', 42), ('Số Target', 10)],
            [(c['ma'], c['ten'], c['yeu_to'], TEN[c['yeu_to']], N_DT_CMP[c['ma']]) for c in CMP], set())
     thu = {e['code']: i for i, e in enumerate(YT)}

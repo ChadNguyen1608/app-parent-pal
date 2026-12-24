@@ -9,8 +9,8 @@ Tầng (2) → Trụ cột (7) → Yếu tố (41) → Target (373)
 
 | File | Nội dung | Trạng thái |
 |---|---|---|
-| `01_Pillar_Registry.md` | 7 trụ cột: định nghĩa, phạm vi, mục tiêu, thách thức số, cảnh báo 3 mức | Tên và mã đã chốt; nội dung chi tiết chưa duyệt |
-| `02_Factor_Registry.md` | 41 yếu tố: định nghĩa, bao gồm, không bao gồm, cảnh báo; bảng đổi mã cũ | 41/41 định nghĩa đã duyệt; các mục khác chưa duyệt |
+| `01_Pillar_Registry.md` | 7 trụ cột: định nghĩa, phạm vi, mục tiêu, thách thức số, cảnh báo 3 mức | Đã duyệt; cảnh báo 🟠, 🔴 còn thiếu nguồn |
+| `02_Factor_Registry.md` | 41 yếu tố: định nghĩa, bao gồm, không bao gồm, cảnh báo; bảng đổi mã cũ | Đã duyệt; phụ lục A chưa duyệt |
 | `03_Component_Registry.md` | 30 Component | Mã đã chốt; định nghĩa chưa duyệt |
 | `04_Master_Development_Target_Registry.md` | 373 Target phát triển | Đã duyệt |
 | `05_Age_Applicability_Register.md` | Độ tuổi của từng Target | Chưa duyệt dòng nào; chưa dùng để lọc tuổi |

@@ -1,7 +1,7 @@
-# ParentBestPal — Factor Registry v1.1
+# ParentBestPal — Factor Registry v1.2
 
 **Ngày:** 24-12-2026 (bản hợp nhất đầu tiên 22-12-2026)  
-**Trạng thái:** 41 Factor; cả 41 định nghĩa đã được chủ sản phẩm duyệt ngày 24/12/2026 (mục 8). Các trường Bao gồm, Không bao gồm, Dấu hiệu cảnh báo, Nhãn chuyển từ Excel Bảng 1 và spec cũ (D-101), **chưa duyệt**. Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
+**Trạng thái:** 41 Factor; cả 41 định nghĩa đã được chủ sản phẩm duyệt ngày 24/12/2026 (mục 8). Các trường Bao gồm, Không bao gồm, Dấu hiệu cảnh báo, Nhãn chuyển từ Excel Bảng 1 và spec cũ (D-101), duyệt cùng ngày (D-102). Phụ lục A chưa duyệt. Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
 **Baseline:** 7 Pillars / 41 Factors. Không thêm, xóa hoặc đổi mã Factor trong tài liệu này.
 
 ## 1. Quy tắc nguồn và trạng thái
@@ -34,10 +34,10 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Cân bằng đa lượng và vi chất `[T1 P2]`
-  - Kiểm soát đường huyết và chất kích thích `[T1 P2]`
+  - Hạn chế đồ ngọt, chất kích thích `[T1 P2 · D-102]`
   - Hệ vi sinh đường ruột (trục não – ruột) `[T1 P2]`
 - **Không bao gồm:**
   - Giằng co bữa ăn → TAM-03, MT-02 `[spec 23/11]`
@@ -55,7 +55,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Chất lượng và thời lượng ngủ theo lứa tuổi `[T1 P2]`
@@ -76,7 +76,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Tên trong Cẩm nang:** Vận động & Giải độc thần kinh
 - **Bao gồm:**
   - Sức bền tim mạch `[T1 P2]`
@@ -98,7 +98,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Boundary Review / consolidated definition; see the status fields above.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Tên cũ:** Hệ thần kinh & Giác quan
 - **Bao gồm:**
   - Tích hợp giác quan `[T1 P2]`
@@ -108,7 +108,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Không bao gồm:**
   - Nhận diện cảm xúc phức tạp và tổn thương tâm lý → thuộc NM-02 (Tâm). `[Bản HC 23/11]`
   - Điều hòa sự chú ý → TD-09 `[Factor Registry v1.0.6]`
-  - Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng `[Factor Registry v1.0.6]`
+  - Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng; bài thở, thả lỏng → TAM-03 `[Factor Registry v1.0.6 · D-102]`
   - Gọi tên, điều tiết cảm xúc → TAM-02, TAM-03 `[spec 23/11]`
 - **Dấu hiệu cảnh báo:**
   - Nhạy cảm quá mức với tiếng ồn/ánh sáng, bồn chồn không ngồi yên. `[Bản HC 23/11]`
@@ -123,7 +123,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** ⚑
 - **Bao gồm:**
   - Vệ sinh cá nhân và phòng ngừa bệnh tật `[T1 P2]`
@@ -144,7 +144,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** ⚑
 - **Bao gồm:**
   - Niềm tin cơ bản với gia đình/thầy cô. `[Bản HC 23/11]`
@@ -166,7 +166,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row, extended with the Product Owner message of 25/11/2026.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Gọi tên chính xác cảm xúc (vốn từ cảm xúc). `[Bản HC 23/11]`
   - Nhận diện điểm mạnh, điểm yếu, nhu cầu ngầm. `[Bản HC 23/11]`
@@ -187,11 +187,12 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Tên trong Cẩm nang:** Điều tiết cảm xúc & Sự chú ý
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Hạ nhiệt cơn giận và lo âu tức thì. `[Bản HC 23/11]`
+  - Dùng hơi thở, thả lỏng cơ thể để dịu lại `[D-102]`
   - Chịu đựng sự nhàm chán (Boredom Tolerance). `[Bản HC 23/11]`
   - Chọn cách phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh `[Factor Registry v1.0.6]`
 - **Không bao gồm:**
@@ -212,7 +213,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Chấp nhận thất bại và sự không hoàn hảo. `[Bản HC 23/11]`
   - Tiêu hóa nỗi buồn, tổn thương tâm lý. `[Bản HC 23/11]`
@@ -234,14 +235,14 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Thực hành lòng biết ơn hàng ngày. `[Bản HC 23/11]`
   - Tách giá trị bản thân khỏi so sánh mạng xã hội. `[Bản HC 23/11]`
-  - Nghi thức ngắt kết nối số (Digital Detox). `[Bản HC 23/11]`
 - **Không bao gồm:**
   - Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05. `[Bản HC 23/11]`
+  - Ngắt kết nối số → DS-08 `[D-102]`
 - **Dấu hiệu cảnh báo:**
   - Hay than phiền, đố kỵ, tự ti khi nhìn người khác trên mạng xã hội. `[Bản HC 23/11]`
   - Luôn cảm thấy thiếu thốn và bất mãn. `[Bản HC 23/11]`
@@ -255,7 +256,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Nói thật và giữ lời hứa. `[Bản HC 23/11]`
@@ -277,7 +278,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Phần trách nhiệm tách từ KNL #15 `[Tin nhắn 23/11]`
   - Dám nhận lỗi không đổ thừa. `[Bản HC 23/11]`
@@ -298,7 +299,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Tên trong Cẩm nang:** Lòng trắc ẩn & Đạo đức số
 - **Nhãn:** 🌐
 - **Bao gồm:**
@@ -320,7 +321,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Tôn trọng ranh giới cơ thể, tài sản và quyền riêng tư. `[Bản HC 23/11]`
@@ -341,7 +342,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Lớp gốc rễ của định hướng nghề: Mình là ai? Muốn giải quyết vấn đề gì cho xã hội? Giá trị nào không đánh đổi? `[Tin nhắn 23/11]`
   - Ý thức cống hiến cho gia đình, xã hội, thiên nhiên. `[Bản HC 23/11]`
@@ -361,10 +362,10 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1 & Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Duy trì thói quen tốt đều đặn. `[Bản HC 23/11]`
-  - Kiểm soát yếu tố gây xao nhãng. `[Bản HC 23/11]`
+  - Dọn trước thứ dễ gây xao nhãng khi bắt đầu việc `[Bản HC 23/11 · D-102]`
   - Tự giám sát hành vi không cần nhắc nhở. `[Bản HC 23/11]`
 - **Không bao gồm:**
   - Điều tiết cảm xúc → TAM-03 `[spec 23/11]`
@@ -384,7 +385,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Xác định mục tiêu đo lường được. `[Bản HC 23/11]`
   - Chia nhỏ đầu việc (Task breakdown). `[Bản HC 23/11]`
@@ -405,7 +406,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Xác định thứ tự ưu tiên. `[Bản HC 23/11]`
@@ -426,7 +427,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Duy trì nỗ lực qua giai đoạn nhàm chán. `[Bản HC 23/11]`
   - Hoàn thành trọn vẹn cam kết đã bắt đầu. `[Bản HC 23/11]`
@@ -444,7 +445,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Chủ động đặt câu hỏi "Tại sao?", "Như thế nào?". `[Bản HC 23/11]`
@@ -466,7 +467,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🔧
 - **Bao gồm:**
   - Đọc hiểu sâu, nắm bắt cấu trúc và ẩn ý văn bản. `[Bản HC 23/11]`
@@ -489,7 +490,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Kiểm chứng độ tin cậy nguồn tin. `[Bản HC 23/11]`
@@ -512,7 +513,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Tư duy phân kỳ (nghĩ nhiều phương án). `[Bản HC 23/11]`
   - Kết nối ý tưởng liên lĩnh vực. `[Bản HC 23/11]`
@@ -532,7 +533,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Suy luận logic nhân – quả. `[Bản HC 23/11]`
   - Nhìn thấy sự liên kết giữa các bộ phận. `[Bản HC 23/11]`
@@ -553,7 +554,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Xác định đúng trọng tâm vấn đề. `[Bản HC 23/11]`
   - Tìm nguyên nhân gốc rễ. `[Bản HC 23/11]`
@@ -574,7 +575,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Tự tìm kiếm và chọn lọc nguồn học. `[Bản HC 23/11]`
@@ -595,7 +596,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Gate A scope, 2026-12-23
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Tên cũ:** Cảm thụ thẩm mỹ & nghệ thuật
 - **Bao gồm:**
   - Nhận diện, diễn giải, thưởng thức giá trị thẩm mỹ, nghệ thuật `[Factor Registry v1.0.6]`
@@ -606,8 +607,8 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
   - Tư duy sáng tạo nói chung → TD-04 `[Factor Registry v1.0.6]`
   - Vận động tinh, phối hợp vận động chung → THAN-04, THAN-03 `[Factor Registry v1.0.6]`
 - **Dấu hiệu cảnh báo:**
-  - Chỉ làm theo mẫu có sẵn, ngại thử màu, chất liệu hay cách thể hiện khác `[AI soạn, chờ duyệt]`
-  - Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu `[AI soạn, chờ duyệt]`
+  - Chỉ làm theo mẫu có sẵn, ngại thử màu, chất liệu hay cách thể hiện khác `[AI soạn, duyệt 24/12 D-102]`
+  - Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu `[AI soạn, duyệt 24/12 D-102]`
 
 ### TD-09 — Điều hòa sự chú ý
 
@@ -618,7 +619,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Boundary Review / consolidated definition; see the status fields above.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Chủ động định hướng, duy trì sự chú ý phù hợp với mục tiêu và yêu cầu tình huống `[Factor Registry v1.0.5]`
   - Lựa chọn, chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống `[Factor Registry v1.0.5]`
@@ -630,8 +631,8 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
   - Xử lý cảm giác, điều phối cảm giác – vận động → THAN-04 `[Factor Registry v1.0.5]`
   - Inhibitory Control: không đồng nhất với TD-09 `[Factor Registry v1.0.5]`
 - **Dấu hiệu cảnh báo:**
-  - Hay bỏ dở việc đang làm vì tiếng động, người qua lại hoặc ý nghĩ khác `[AI soạn, chờ duyệt]`
-  - Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm `[AI soạn, chờ duyệt]`
+  - Hay bỏ dở việc đang làm vì tiếng động, người qua lại hoặc ý nghĩ khác `[AI soạn, duyệt 24/12 D-102]`
+  - Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm `[AI soạn, duyệt 24/12 D-102]`
 
 ### GT-01 — Lắng nghe thấu cảm
 
@@ -642,7 +643,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Duy trì sự chú ý, không ngắt lời. `[Bản HC 23/11]`
   - Xác nhận lại ý hiểu. `[Bản HC 23/11]`
@@ -663,7 +664,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Diễn đạt nói và viết có cấu trúc. `[Bản HC 23/11]`
   - Điều chỉnh ngôn ngữ theo đối tượng. `[Bản HC 23/11]`
@@ -685,7 +686,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Thực hiện đúng vai trò được giao. `[Bản HC 23/11]`
   - Chủ động hỗ trợ đồng đội. `[Bản HC 23/11]`
@@ -704,7 +705,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Đối thoại ôn hòa trên tinh thần tôn trọng. `[Bản HC 23/11]`
@@ -724,7 +725,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Kỹ năng điều phối đội nhóm `[Tin nhắn 23/11]`
   - Truyền cảm hứng và động lực. `[Bản HC 23/11]`
@@ -744,7 +745,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Lớp thực thi của định hướng nghề (hoạch định nghề, khám phá thị trường). `[Tin nhắn 23/11 · Bản HC 23/11]`
   - Phân tích lợi – hại và rủi ro. `[Bản HC 23/11]`
@@ -765,7 +766,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Theo dõi tiến độ và chất lượng. `[Bản HC 23/11]`
   - Phân bổ và tối ưu nguồn lực. `[Bản HC 23/11]`
@@ -786,7 +787,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Bình tĩnh trước biến động bất ngờ. `[Bản HC 23/11]`
   - Sẵn sàng thử nghiệm cách làm mới. `[Bản HC 23/11]`
@@ -805,7 +806,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Bao gồm:**
   - Tự vệ sinh, ăn mặc, dọn dẹp không gian riêng. `[Bản HC 23/11]`
   - Tự chuẩn bị đồ dùng cá nhân. `[Bản HC 23/11]`
@@ -825,7 +826,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Phân biệt "cần" và "muốn". `[Bản HC 23/11]`
@@ -845,7 +846,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** 🌐
 - **Bao gồm:**
   - Làm chủ công cụ số, tư duy thiết kế (lập trình, làm game, thiết kế 3D, ứng dụng AI) `[Tin nhắn 23/11]`
@@ -865,7 +866,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Nhãn:** ⚑ 🌐
 - **Bao gồm:**
   - An toàn trên không gian mạng `[Tin nhắn 22/11]`
@@ -886,7 +887,7 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
-- **Nội dung chi tiết:** chưa duyệt
+- **Nội dung chi tiết:** đã duyệt
 - **Tên cũ:** Cân bằng số (Digital Wellbeing)
 - **Nhãn:** 🌐
 - **Bao gồm:**
