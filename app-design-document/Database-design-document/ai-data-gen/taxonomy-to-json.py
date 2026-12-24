@@ -17,12 +17,12 @@ import json, os, re, sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# Chỗ duy nhất ghi đường dẫn Registry: chuyển thư mục hay lên phiên bản mới thì sửa ở đây.
-REGISTRY = os.path.join(HERE, '..', '..', 'change-proposal')
-MASTER = '04_Master_Development_Target_Registry.v1_2.md'
-COMPONENT = '03_Component_Registry.v1_0_3.md'
-FACTOR = '02_Factor_Registry.v1_0_7.md'
-AGE = '05_Age_Applicability_Register.v0_3.md'
+# Chỗ duy nhất ghi đường dẫn Registry: chuyển thư mục hay đổi tên file thì sửa ở đây.
+REGISTRY = os.path.join(HERE, '..', 'bang-01-con-nguoi.taxonomy')
+MASTER = '04_Master_Development_Target_Registry.md'
+COMPONENT = '03_Component_Registry.md'
+FACTOR = '02_Factor_Registry.md'
+AGE = '05_Age_Applicability_Register.md'
 
 LOAI = ['Skill', 'Knowledge', 'Awareness', 'Capacity', 'Value / Disposition', 'Habit / Behavior']
 YT = r'(?:THAN|TAM|DUC|TQ|TD|GT|DS)-\d\d'
@@ -35,7 +35,7 @@ def read(name):
 
 
 def doc_target():
-    """Đọc phần danh mục (Batch 1–5) của Master. Batch 1 trong file bị dồn dòng, nên gộp mỗi mục yếu tố thành một dòng rồi tách theo mã."""
+    """Đọc phần danh mục (mọi Batch) của Master. Batch 1 trong file bị dồn dòng, nên gộp mỗi mục yếu tố thành một dòng rồi tách theo mã."""
     s = read(MASTER)
     a, b = s.find('\n## Batch 1 --'), s.find('\n## Target boundary definitions')
     if a < 0 or b < a:

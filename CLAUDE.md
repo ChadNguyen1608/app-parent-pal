@@ -41,6 +41,7 @@ Mục lục và quy ước đặt tên: `app-design-document/Database-design-doc
 
 | File, thư mục | Nội dung |
 |---|---|
+| `app-design-document/Database-design-document/bang-01-con-nguoi.taxonomy/` | **Bảng 1, bản chuẩn đã duyệt:** 7 trụ cột, 41 yếu tố, Component, Target (mã `DT-`). Đề xuất chưa duyệt để ở `app-design-document/change-proposal/`, không để lẫn vào đây |
 | `app-design-document/Database-design-document/knowledge/spec-ban-do-kien-thuc.md` | Bản đồ bộ kiến thức: phạm vi, nguyên tắc, khung 17 nhóm, trục tuổi, lưới độ phủ, cấu trúc dữ liệu, hai lớp kho, kiểm soát chất lượng. **Đọc trước khi viết hay xếp bất kỳ nội dung lời khuyên nào** |
 | `app-design-document/Database-design-document/knowledge/ref-kho-nguon.md` | Kho nguồn có mã `NG-xxx` |
 | `app-design-document/Database-design-document/knowledge/ref-hang-doi-kiem-chung.md` | Hàng đợi thông tin Pal tra trên mạng, chờ tìm bổ sung và duyệt |

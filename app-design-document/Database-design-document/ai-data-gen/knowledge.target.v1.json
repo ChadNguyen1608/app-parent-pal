@@ -2602,5 +2602,12 @@
   "loai": "Habit / Behavior",
   "yeu_to": "DUC-02",
   "component": null
+ },
+ {
+  "ma": "DT-07-001",
+  "ten": "Self-Worth Recognition",
+  "loai": "Value / Disposition",
+  "yeu_to": "TAM-02",
+  "component": null
  }
 ]

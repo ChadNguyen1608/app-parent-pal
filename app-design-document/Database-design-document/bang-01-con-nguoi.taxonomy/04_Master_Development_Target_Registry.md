@@ -1,12 +1,12 @@
 # ParentBestPal -- Master Development Target Registry
 
-**Version:** 1.2 -- Batch 6 merged (derived from v1.1 + 7 approved arts/nature candidates)\
+**Version:** 1.3 -- Batch 7 merged (derived from v1.2 + 1 approved Target)\
 **Baseline source:** v1.0 approved 2026-12-22\
-**Status:** 372 Approved Development Target records (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6). Batch 5 merged by explicit Product Owner instruction on 2026-12-23, Batch 6 on 2026-12-24. The 349 pre-existing records retain their IDs, names, Target Types and Primary Factor/Component ownership.
+**Status:** 373 Approved Development Target records (349 Batch 1–4 + 16 Batch 5 + 7 Batch 6 + 1 Batch 7). Batch 5 merged by explicit Product Owner instruction on 2026-12-23, Batch 6 and 7 on 2026-12-24. The 349 pre-existing records retain their IDs, names, Target Types and Primary Factor/Component ownership.
 
 ## Important status note
 
-Batch 1–6 are consolidated in this document. Batch 1–4 (349 records) remain unchanged. Batch 5 adds 16 records `DT-05-001..016` under THAN-01, THAN-02, TD-01, TD-04 and TD-08. Batch 6 adds 7 records `DT-06-001..007` under TD-08, TD-05, DS-04 and DUC-02. The Batch 5 merge is a document-level Registry update; no repository, database or Supabase records have been changed.
+Batch 1–7 are consolidated in this document. Batch 1–4 (349 records) remain unchanged. Batch 5 adds 16 records `DT-05-001..016` under THAN-01, THAN-02, TD-01, TD-04 and TD-08. Batch 6 adds 7 records `DT-06-001..007` under TD-08, TD-05, DS-04 and DUC-02. Batch 7 adds `DT-07-001` under TAM-02. The Batch 5 merge is a document-level Registry update; no repository, database or Supabase records have been changed.
 
 ## ID convention
 
@@ -87,7 +87,9 @@ unique and do not overlap.
   6                Arts Practice &                      7 DT-06-001 --
                    Nature Care                            DT-06-007
 
-  **Total**                                       **372** 
+  7                Self-worth                           1 DT-07-001
+
+  **Total**                                       **373** 
   ------------------------------------------------------------------------
 
 ## Batch 1 -- Physical, Sensory, Safety & Daily Living
@@ -610,7 +612,7 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 
 ## Batch 6 -- Arts Practice & Nature Care (approved 2026-12-24)
 
-**Approval / Change Log:** 7 of the 8 arts/nature candidates approved by Product Owner instruction on 2026-12-24 (TAX-CP-06..08). All 7 records below are `Approved`. IDs use the Batch 6 namespace and do not imply Factor ownership. No new Component is created; these Targets map directly to Factors. Scope descriptions are condensed from `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md`; người soạn: AI. `CP-NAT-07` is not approved (overlap with `DT-03-105`) and remains a candidate.
+**Approval / Change Log:** 7 of the 8 arts/nature candidates approved by Product Owner instruction on 2026-12-24 (TAX-CP-06..08). All 7 records below are `Approved`. IDs use the Batch 6 namespace and do not imply Factor ownership. No new Component is created; these Targets map directly to Factors. Scope descriptions are condensed from the coverage and overlap audit (git history); người soạn: AI. `CP-NAT-07` is not approved (overlap with `DT-03-105`) and remains a candidate.
 
 ### TD-08 -- Cảm thụ thẩm mỹ & Nghệ thuật
 
@@ -630,6 +632,14 @@ Skill - DT-01-089 Basic Consumer Awareness --- Awareness
 ### DUC-02 -- Trách nhiệm & Nghĩa vụ
 
 - `DT-06-007` Everyday Natural Resource Conservation --- **Habit / Behavior**. Lặp lại lựa chọn tiết kiệm nước, điện, đồ dùng trong phạm vi con tự quyết được. Không chấm theo tổng tiêu thụ, điều kiện kinh tế hay lựa chọn của người lớn. Từ ứng viên `CP-NAT-05`.
+
+## Batch 7 -- Self-worth (approved 2026-12-24)
+
+**Approval / Change Log:** 1 record approved by Product Owner instruction on 2026-12-24 (TAX-CP-09), after the TAM-02 definition was extended with self-worth. The ID uses the Batch 7 namespace. No new Component is created; người soạn: AI.
+
+### TAM-02 -- Self-awareness
+
+- `DT-07-001` Self-Worth Recognition --- **Value / Disposition**. Con thấy mình đáng được yêu thương và tôn trọng, kể cả khi làm sai, thua hoặc không được khen; không phải nghĩ mình hơn người khác.
 
 ## Target boundary definitions — controlled overlap review (no record changes)
 
@@ -665,6 +675,13 @@ The following definitions clarify boundaries between existing Targets. They do n
 - **Expression:** forming and conveying one's own thought, feeling, need, idea or information through speech, writing, gesture, presentation or another expressive medium. Evidence can be one-way; an audience response is not required to demonstrate expression.
 - **Communication:** exchanging meaning between participants in a context, involving a sender, receiver, message, interpretation and feedback/adaptation. Communication may include expression, listening, clarification and response, but it is not reducible to expression alone.
 - **Mapping guidance:** map to GT-02 when the activity develops the child's ability to formulate or express their own message, or adapt that message for clarity/context. Do not map automatically merely because an activity involves volunteering, family meetings or group participation; map only when there is an explicit expression/communication learning outcome and observable evidence. Listening comprehension and perspective-taking primarily map to GT-01 where that is the intended outcome.
+
+### 6. Self-worth vs self-efficacy, strengths and coping
+
+- **DT-07-001 — Self-Worth Recognition (TAM-02):** sees oneself as worthy of love and respect regardless of results, mistakes or praise.
+- **DT-03-007 — Self-Efficacy (TAM-02):** believes "I can do this" about a task. **DT-03-005 — Strength Recognition (TAM-02):** knows what one is good at. **DT-03-016 — Setback Coping (TAM-04):** handles a failure when it happens.
+- **TAM-01** describes what adults provide (unconditional care, safety). It is a Development Condition, not the child's own belief, and has no Target.
+- **Guardrails:** never score, rank or compare self-worth; describe observations only. Do not ask a child under 8 to self-rate it: the concept of global self-esteem is not yet formed (NG-312). Do not use inflated praise as the method (NG-265).
 
 ## Cross-Factor mapping -- key controlled relationships
 
@@ -792,7 +809,7 @@ These do not receive `DT-` IDs.
 
 ## Step 6 completion status
 
-**Current count after Batch 6 merge:** 372 Approved Targets across Batch 1–6. Any earlier references to 349 or 365 in historical review notes refer to the pre-merge Batch 1–4 snapshot.
+**Current count after Batch 7 merge:** 373 Approved Targets across Batch 1–7. Any earlier references to 349 or 365 in historical review notes refer to the pre-merge Batch 1–4 snapshot.
 
   -----------------------------------------------------------------------
   Deliverable                         Status
@@ -892,7 +909,7 @@ A Target being `Approved` does not mean every Activity mapping to it is approved
 
 ### 8.2 Structural freeze proposal
 
-Retain all 372 approved Development Target records and all existing IDs as the structural baseline. No Target may be added, deleted, merged, split, renamed or re-parented without a Change Proposal and explicit Product Owner decision.
+Retain all 373 approved Development Target records and all existing IDs as the structural baseline. No Target may be added, deleted, merged, split, renamed or re-parented without a Change Proposal and explicit Product Owner decision.
 
 The following remain outside the frozen approved Target set:
 - any future arts/performance Target proposal;
@@ -915,13 +932,13 @@ Any structural change must state: (1) identified gap and rationale; (2) affected
 
 ## 9. Target Coverage Change Proposal — arts, nature and environment (2026-12-23)
 
-**Status:** Resolved on 2026-12-24 for 7 of 8 candidates (see Batch 6); `CP-NAT-07` stays proposed. See `Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md` for the overlap audit.
+**Status:** Resolved on 2026-12-24 for 7 of 8 candidates (see Batch 6); `CP-NAT-07` stays proposed. The overlap audit is in git history (`Review.Development_Target_Coverage_and_Overlap_Audit.v0_1.md`); open points are in `08_Viec_Con_Mo.md`.
 
 - Historical baseline audit confirmed 349 unique IDs across Batch 1–4 (89 / 71 / 105 / 84); Batch 5 adds 16 approved IDs.
 - Arts/performance: TD-08 now has three approved Targets from Batch 5 (`DT-05-014..016`), covering recognition, interpretation and knowledge. Technique, creation and performance are covered by `DT-06-001..003`.
 - Nature/animal/environment: nature inquiry is covered by `DT-05-010`; ecology knowledge, animal care, plant care and resource conservation by `DT-06-004..007`. `CP-NAT-07` is not approved; environmental action maps to `DT-03-105` and `DT-03-103`.
-- Candidate references `CP-...` are not `DT-` IDs. The approved count is now 372 after the Batch 6 merge.
-- Batch 5 `DT-05-001..016` and Batch 6 `DT-06-001..007` are included in this v1.2 Registry; only `CP-NAT-07` remains outside the approved set.
+- Candidate references `CP-...` are not `DT-` IDs. The approved count was 372 after the Batch 6 merge and is 373 after Batch 7.
+- Batch 5 `DT-05-001..016` and Batch 6 `DT-06-001..007` are included in this Registry; only `CP-NAT-07` remains outside the approved set.
 
 ## 10. TD-02 / GT-02 boundary decision — review proposal (2026-12-23)
 
@@ -958,6 +975,14 @@ The 16 Batch 5 Targets `DT-05-001..016` are included in the v1.1 Registry. The 8
 - `ParentBestPal_Age_Applicability_Register_v0.1.xlsx`
 - `ParentBestPal_Cross_Taxonomy_Audit_and_Validation_v0.2_Steps1-6.md`
 
+
+## Change Log — Master Registry v1.3 (2026-12-24)
+
+| Change ID | Change | Status |
+|---|---|---|
+| `TAX-CP-09` | Add `DT-07-001` Self-Worth Recognition under TAM-02 | Approved / merged |
+
+**Count reconciliation:** Batch 1–4 = 349; Batch 5 = 16; Batch 6 = 7; Batch 7 = 1; Master Registry v1.3 = **373 Approved Targets**. Component-mapped 130 (unchanged); direct Factor-mapped 243.
 
 ## Change Log — Master Registry v1.2 (2026-12-24)
 

@@ -550,9 +550,9 @@ A complete 41-Factor definition review has been performed. The findings, six pro
 
 | Factor | Wording chosen |
 |---|---|
-| TD-02, GT-02, TD-07, TAM-05, DS-08 | The rewrite in `Review.Factor_Definitions.v0_1.md` §3.1, 3.2, 3.3, 3.5, 3.6 |
+| TD-02, GT-02, TD-07, TAM-05, DS-08 | The rewrite in Factor Definition Review v0.1 (git history) §3.1, 3.2, 3.3, 3.5, 3.6 |
 | TAM-02 | The previous wording plus self-worth and inner confidence (Product Owner message, 25/11/2026) |
 
-- TD-08 is approved with the Gate A wording above. The rewrite in `Review.Factor_Definitions.v0_1.md` §3.4 and a new English label are not adopted.
+- TD-08 is approved with the Gate A wording above. The rewrite in Factor Definition Review v0.1 (git history) §3.4 and a new English label are not adopted.
 - Factor IDs, names, Pillars, Components and Targets are unchanged.
 - Approval of definitions does not freeze the taxonomy: age applicability and Target operationalization remain open.
