@@ -182,6 +182,6 @@ Khóa của một liên kết là cặp mã hoạt động + mã Target; một c
 Hoạt động mới bắt buộc có mapping: thiếu thì `kb-audit.py` báo lỗi, vì mục tiêu và trụ cột chỉ còn lấy từ đây.
 
 ### 8.6 Còn mở
-- TAM-04 Khả năng phục hồi tâm lý (nhóm B) chưa có hoạt động nào rèn chính, chỉ có 6 hoạt động rèn phụ. TAM-01 là điều kiện phát triển, không có Target.
+- TAM-04 Khả năng phục hồi tâm lý (nhóm B) chưa có hoạt động nào rèn chính, chỉ có 7 hoạt động rèn phụ. TAM-01 là điều kiện phát triển, không có Target.
 - Trụ cột ở cấp tương đồng 4, 5 (`cap-tuong-dong.py`) và độ phủ (`kb-audit.py`) lấy từ Target Primary. So với cách cũ: 35 trong 9.045 cặp biến thể đổi từ cấp 4 sang cấp 5.
 - `CP-NAT-07` chưa được nhận vì gần trùng `DT-03-105`.

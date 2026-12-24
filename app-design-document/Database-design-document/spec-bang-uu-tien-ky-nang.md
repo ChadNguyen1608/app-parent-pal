@@ -99,7 +99,7 @@ Số HĐ rèn chính = số hoạt động có Target Primary thuộc yếu tố
 | Dòng UT | Yếu tố | Bài luyện | HĐ rèn chính | Việc cần làm |
 |---|---|---|---|---|
 | UT-A01 | DS-04 Tự lập sinh hoạt | 0 | 13 | Soạn chuỗi bài luyện "tự lo cho bản thân" theo cấp (TH, THCS chưa có đợt riêng) |
-| UT-B05 | TAM-04 Khả năng phục hồi tâm lý | 8 | 0 | Thêm một hoạt động, hoặc xem lại 6 hoạt động đang rèn phụ |
+| UT-B05 | TAM-04 Khả năng phục hồi tâm lý | 8 | 0 | Thêm một hoạt động, hoặc xem lại 7 hoạt động đang rèn phụ |
 | UT-B04 | TD-09 Điều hòa sự chú ý | 0 | 2 | Soạn bài luyện; hoạt động: HD02-15, HD05-14 |
 
 TQ-02, TQ-04, GT-01, DS-01, DS-03 nay đã có hoạt động rèn chính.
