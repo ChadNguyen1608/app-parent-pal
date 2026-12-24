@@ -8,7 +8,7 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 
 | # | Bảng | File duyệt (`human-review-table/`) | Spec | Dữ liệu cho AI (`ai-data-gen/`) | Trạng thái |
 |---|---|---|---|---|---|
-| 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 41 yếu tố | `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (v5) | `spec-bang-01-con-nguoi-tru-cot.md` (nội dung cũ hơn Excel, hệ mã vẫn đúng) | `ai-data-gen/knowledge.yeu_to.v5.json` | Mã đóng băng |
+| 1 | Bảng 1 · Con người: 2 tầng, 7 trụ cột, 41 yếu tố | **Nguồn chuẩn: `bang-01-con-nguoi.taxonomy/`** (Registry). `human-review-table/cau-truc-bang-01-con-nguoi.xlsx` là bản sinh để đọc | `spec-bang-01-con-nguoi-tru-cot.md` (bản sinh) | `ai-data-gen/knowledge.tru_cot.v1.json`, `ai-data-gen/knowledge.yeu_to.v5.json` | Mã đóng băng; 41/41 định nghĩa đã duyệt, nội dung chi tiết chưa duyệt |
 | 2 | Bảng 2 · Môi trường & Chủ thể: MT-01..06, 22 điểm kiểm tra, CT-01..09, tham số bối cảnh | `human-review-table/cau-truc-bang-02-moi-truong-chu-the.xlsx` | `spec-bang-02-moi-truong-chu-the.md` | `ai-data-gen/knowledge.moi_truong_chu_the.v2.json` | v2, chờ duyệt AT-15, AT-16 |
 | 3 | Bảng 3 · Hoạt động: 104 HĐ (sheet Hoạt động, Xếp lịch, Hỗn hợp & nét), chủ đề môn học, tình huống làm bối cảnh, mapping hoạt động – Target | `human-review-table/cau-truc-bang-03-hoat-dong.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/knowledge.hoat_dong.v5.json`, `ai-data-gen/knowledge.chu_de.v5.json`, `ai-data-gen/knowledge.tinh_huong_tam.v5.json`, `ai-data-gen/knowledge.hoat_dong_target.v1.json`, `ai-data-gen/knowledge.hoat_dong_component.v1.json` (sinh từ mapping) | v5; mapping 104/104 hoạt động, 661/661 liên kết đã duyệt |
 | 4 | Bảng 4 · Phương pháp: 23 MH, 52 dụng cụ – kỹ thuật, 174 bài luyện | `human-review-table/cau-truc-bang-04-phuong-phap.xlsx` | `spec-bang-03-04-v5.md` | `ai-data-gen/knowledge.phuong_phap.v5.json`, `ai-data-gen/knowledge.dung_cu_ky_thuat.v5.json`, `ai-data-gen/knowledge.bai_luyen.v5.json` | v5 |
@@ -17,9 +17,9 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 | 7 | Cách Pal trả lời theo 3 luồng (LT-, L2-, L3-) | `human-review-table/cau-truc-muc-tieu-luong-3.xlsx` (mốc mục tiêu) | `../agent-design-document/pal/spec-luong-tu-van.md` (Pal); quy tắc lập kế hoạch L2-, LT-12 ở `../agent-design-document/algo.luong-va-uu-tien.md` | `ai-data-gen/knowledge.muc_tieu_luong_3.v3.json` (bảng mục tiêu luồng 3) | v0.5, nháp |
 | 8 | Bảng CLB: 14 loại câu lạc bộ, lớp, trung tâm (năm học, hè, bán trú, nội trú) | `human-review-table/cau-truc-bang-clb.xlsx` | (sheet Đọc trước) | `ai-data-gen/knowledge.clb.v1.json` | Nháp; ô đỏ chờ duyệt; nguồn NG-658…662 đã vào kho nguồn (mục 20) |
 | 9 | Biến thể, giai đoạn, cấp tương đồng, nét con thích (thuật toán HO-02, 03, 04, 05, 09, 20): 20 hoạt động thí điểm, 51 biến thể, 52 giai đoạn, 7 cấp, 63 nút DV-A06 | `human-review-table/cau-truc-bang-bien-the-giai-doan.xlsx` | (sheet Đọc trước); handoff thuật toán v2 | `ai-data-gen/knowledge.bien_the_hoat_dong.v1.json`, `knowledge.giai_doan_bien_the.v1.json`, `knowledge.cap_tuong_dong.v1.json`, `knowledge.net_con_thich.v1.json` | Nháp 12/12; toàn bộ ô đỏ chờ duyệt; câu chữ hiển thị chờ chủ sản phẩm (D-62) |
-| 10 | Danh mục Target phát triển (373) và Component (30) | Không có bản Excel. Nguồn chuẩn: Registry ở `bang-01-con-nguoi.taxonomy/` (02, 03, 04; đối chiếu 05) | `spec-bang-03-04-v5.md` mục 8 | `ai-data-gen/knowledge.target.v1.json`, `ai-data-gen/knowledge.component.v1.json` | Bản sinh, không sửa tay |
+| 10 | Danh mục Target phát triển (373) và Component (30) | Sheet Component, Target của Excel Bảng 1 (bản sinh). Nguồn chuẩn: Registry ở `bang-01-con-nguoi.taxonomy/` (02, 03, 04; đối chiếu 05) | `spec-bang-03-04-v5.md` mục 8 | `ai-data-gen/knowledge.target.v1.json`, `ai-data-gen/knowledge.component.v1.json` | Bản sinh, không sửa tay |
 
-**Kiểm tự động (CI, KD-09):** mỗi PR chạy `ai-data-gen/excel-to-json.py` (Excel và JSON phải khớp) và `ai-data-gen/kb-audit.py`. Bộ kiểm báo lỗi khi có mã tham chiếu không tồn tại, khi một mã NG- chưa có trong `knowledge/ref-kho-nguon.md`, khi mã trùng trong một bảng, hoặc khi mã hoạt động đề xuất của chuyên đề trùng với hoạt động đang có. Từ 24/12/2026 còn báo lỗi khi mã Target, Component không tồn tại, khi danh mục JSON khác Registry (bộ kiểm tự gọi `taxonomy-to-json.py`), khi một hoạt động chưa có mapping, và khi mapping của một hoạt động không đủ 1–3 Primary, 0–6 Supporting, 0–3 Suggested. `excel-to-json.py` chạy không có `--write` thoát mã 1 nếu Excel và JSON lệch, nên CI đỏ khi quên ghi JSON. Mỗi lần chạy, bộ kiểm in báo cáo độ phủ.
+**Kiểm tự động (CI, KD-09):** mỗi PR chạy `ai-data-gen/excel-to-json.py` (Excel và JSON phải khớp) và `ai-data-gen/kb-audit.py`. Bộ kiểm báo lỗi khi có mã tham chiếu không tồn tại, khi một mã NG- chưa có trong `knowledge/ref-kho-nguon.md`, khi mã trùng trong một bảng, hoặc khi mã hoạt động đề xuất của chuyên đề trùng với hoạt động đang có. Từ 24/12/2026 còn báo lỗi khi mã Target, Component không tồn tại, khi dữ liệu Bảng 1 khác Registry hoặc Excel, spec Bảng 1 khác dữ liệu (bộ kiểm tự gọi `taxonomy-to-json.py`, `taxonomy-to-doc.py`), khi một hoạt động chưa có mapping, và khi mapping của một hoạt động không đủ 1–3 Primary, 0–6 Supporting, 0–3 Suggested. `excel-to-json.py` chạy không có `--write` thoát mã 1 nếu Excel và JSON lệch, nên CI đỏ khi quên ghi JSON. Mỗi lần chạy, bộ kiểm in báo cáo độ phủ.
 
 Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Người", "Cấu Trúc - Bảng 2 - Môi Trường & Chủ Thể", "Cấu Trúc - Bảng 3 - Hoạt Động", "Cấu Trúc - Bảng 4 - Phương Pháp", "Cấu Trúc - Bảng Ưu Tiên Kỹ Năng (UT)", "Chuyên đề - Du học (CDE-01)". Trên repo dùng tên không dấu, chữ thường, nối gạch ngang theo quy ước của repo.
 
@@ -27,12 +27,12 @@ Bảng 3 và Bảng 4 được tách từ file chung `HD_PP_CC_BL_v5.xlsx` khi �
 
 **Ba loại file**
 - `human-review-table/`: bảng Excel cho người duyệt đọc và sửa. Có trang hướng dẫn, tên dễ đọc.
-- `ai-data-gen/`: dữ liệu JSON cho AI và script nạp dữ liệu đọc, kèm script `excel-to-json.py` chuyển Excel sang JSON và `taxonomy-to-json.py` sinh danh mục Target, Component từ Registry.
+- `ai-data-gen/`: dữ liệu JSON cho AI và script nạp dữ liệu đọc, kèm script `excel-to-json.py` chuyển Excel sang JSON, `taxonomy-to-json.py` sinh dữ liệu Bảng 1 từ Registry, `taxonomy-to-doc.py` sinh Excel và spec Bảng 1.
 - Các file `.md`: spec giải thích thiết kế (cột, mã, quy tắc, quyết định, việc còn mở).
 
 ## 2. Cập nhật dữ liệu AI sau khi sửa Excel
 
-Excel là bản chuẩn cho các cột người duyệt sửa. Sửa Excel xong thì chạy:
+Excel là bản chuẩn cho các cột người duyệt sửa, trừ Bảng 1. Sửa Excel xong thì chạy:
 
 ```
 python3 app-design-document/Database-design-document/ai-data-gen/excel-to-json.py          # xem thay đổi, chưa ghi
@@ -45,12 +45,13 @@ Registry (`bang-01-con-nguoi.taxonomy/`) đổi thì chạy script thứ hai **t
 
 ```
 python3 app-design-document/Database-design-document/ai-data-gen/taxonomy-to-json.py          # kiểm Registry và JSON
-python3 app-design-document/Database-design-document/ai-data-gen/taxonomy-to-json.py --write  # ghi danh mục Target, Component
+python3 app-design-document/Database-design-document/ai-data-gen/taxonomy-to-json.py --write  # ghi trụ cột, yếu tố, Component, Target
+python3 app-design-document/Database-design-document/ai-data-gen/taxonomy-to-doc.py --write   # sinh lại Excel và spec Bảng 1
 ```
 
-Script này không cần thư viện ngoài. Nó báo lỗi và không ghi gì khi các Registry lệch nhau (tên, loại, số Target, số Target của mỗi Component). Đường dẫn Registry đặt ở một chỗ đầu file.
+`taxonomy-to-json.py` không cần thư viện ngoài. Nó báo lỗi và không ghi gì khi các Registry lệch nhau (tên, loại, số Target, số Target của mỗi Component). Đường dẫn Registry đặt ở một chỗ đầu file.
 
-Script làm gì:
+`excel-to-json.py` làm gì:
 - Khớp bản ghi theo **mã**. Chỉ cập nhật trường tương ứng với cột Excel. Trường chỉ có trong JSON thì giữ nguyên. Trường xếp lịch của Bảng 3 (thời lượng, tần suất, khung giờ, chi phí, địa điểm, an toàn) sửa ở sheet "Xếp lịch" của Excel Bảng 3 (từ 11/12/2026).
 - **Ô tô đỏ** (nền FFC7CE) là giá trị AI tự suy, chưa có người duyệt. Người duyệt kiểm, sửa nếu cần, rồi bỏ màu đỏ. Script đọc màu để ghi trường `ai_suy_ra` (danh sách trường còn chờ duyệt) trong JSON.
 - Ô ghi bằng **tên** (yếu tố, phương pháp, dụng cụ, hoạt động) được đổi về mã. Ghi mã thay cho tên cũng được. Tên không tìm thấy hoặc trùng nhiều mã thì báo **lỗi kèm file, sheet, dòng, cột** và **không ghi file nào**.
@@ -60,11 +61,11 @@ Script làm gì:
 - Bảng ưu tiên: thêm phiên bản mới của một dòng bằng cách thêm dòng cùng mã, tăng cột "Phiên bản" (UT-R09). Script kiểm lại độ phủ 41 yếu tố (UT-R08).
 - In ra các ý kiến trong cột "Ý kiến người duyệt" để người xử lý đọc.
 
-Script không làm:
+`excel-to-json.py` không làm:
 - Không sửa Excel. Đổi tên ở một sheet thì các sheet khác vẫn hiện tên cũ cho tới khi sửa tay.
 - Không tự đổi tên yếu tố trong chuỗi `goc` (bài luyện): script so theo mã. Đổi tên yếu tố thì sửa chuỗi này trong JSON.
 - Bỏ qua các cột tính sẵn: số bài luyện, số hoạt động dùng, "Dùng trong…", "Chủ thể chính", độ phủ, lỗ hổng dữ liệu, số hoạt động bị khóa.
-- Bảng 1: chỉ đồng bộ tên và trụ cột. Các cột định nghĩa, gồm, không gồm, cảnh báo trong Excel còn lẫn ghi chú nguồn (ví dụ "Bản HC 23/11") nên chưa chuyển sang JSON.
+- Không đọc Bảng 1: Bảng 1 sinh theo chiều ngược lại, Registry → JSON → Excel (D-101).
 
 ## 3. Các bảng nối với nhau thế nào
 
@@ -89,5 +90,5 @@ Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên �
 - Bước kiểm tra data: nguồn còn thiếu ở Bảng 3, 4; 8 dữ kiện du học trong hàng đợi CK-. Nguồn NG-652..690 đã vào kho nguồn mục 20 (11/12/2026). Bảng 2 đã dùng mã NG- thay mã tạm N1…N10 (14/12/2026; bảng đổi ở kho nguồn mục 20).
 - Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04, TD-09 chưa có bài luyện. TAM-04 chưa có hoạt động rèn chính (Target Primary).
 - `DT-07-001` Self-Worth Recognition (TAM-02) chưa nối với hoạt động nào.
-- Spec Bảng 1 cần cập nhật theo Excel v5 (TD-08, TD-09, tên mới của THAN-04 và DS-08, mở rộng TAM-02, GT-02).
+- Bảng 1: 7 chỗ mâu thuẫn và nội dung chi tiết chờ duyệt, xem `bang-01-con-nguoi.taxonomy/08_Viec_Con_Mo.md` mục 7, 8.
 - Các spec liên quan chưa đưa vào thư mục này (đang ở project Parent-Pal trên claude.ai): `spec-khung-du-lieu-theo-lop-agent.md`, `spec-dau-hieu-an-toan.md`, `spec-can-doi-va-bmi.md`. Quy tắc lập lịch chuẩn: `app-design-document/agent-design-document/algo.quy-tac-lap-lich.md`; thuật toán gợi ý và xếp lịch: `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` (thay `spec-quy-tac-chon-hoat-dong.md`, bản chấm điểm cũ).

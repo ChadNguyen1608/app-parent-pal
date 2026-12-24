@@ -2,209 +2,1180 @@
  {
   "code": "THAN-01",
   "name": "Dinh dưỡng & Chuyển hóa",
-  "core": "NM-01 Thể chất & Sinh học (Thân)"
+  "core": "NM-01 Thể chất & Sinh học (Thân)",
+  "ten_en": "Nutrition & Metabolism",
+  "dinh_nghia": "Miền phát triển liên quan đến việc tiếp nhận, hiểu và thực hành các nền tảng dinh dưỡng phù hợp; nhận biết tín hiệu đói, no, khát và hình thành hành vi ăn uống an toàn, đa dạng. Không phải đánh giá tình trạng dinh dưỡng lâm sàng, cân nặng hay điều trị bệnh chuyển hóa.",
+  "gom": [
+   "Cân bằng đa lượng và vi chất",
+   "Kiểm soát đường huyết và chất kích thích",
+   "Hệ vi sinh đường ruột (trục não – ruột)"
+  ],
+  "khong_gom": [
+   "Giằng co bữa ăn → TAM-03, MT-02",
+   "Đánh giá dinh dưỡng lâm sàng, cân nặng, điều trị bệnh chuyển hóa → ngoài phạm vi"
+  ],
+  "canh_bao": [
+   "Lệ thuộc đồ ngọt/thức ăn nhanh, bỏ bữa sáng.",
+   "Uể oải hoặc tăng động mất kiểm soát sau khi tiêu thụ nhiều đường."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "THAN-02",
   "name": "Giấc ngủ & Nhịp sinh học",
-  "core": "NM-01 Thể chất & Sinh học (Thân)"
+  "core": "NM-01 Thể chất & Sinh học (Thân)",
+  "ten_en": "Sleep & Circadian Rhythm",
+  "dinh_nghia": "Khả năng hình thành và duy trì nhịp nghỉ ngơi phù hợp với giai đoạn phát triển; nhận biết nhu cầu ngủ, xây dựng thói quen và môi trường hỗ trợ giấc ngủ, đồng thời hiểu các yếu tố ảnh hưởng đến nhịp sinh học. Không dùng để chẩn đoán rối loạn giấc ngủ.",
+  "gom": [
+   "Chất lượng và thời lượng ngủ theo lứa tuổi",
+   "Tính nhất quán của nhịp sinh học (giờ cố định, ánh sáng sáng sớm, ngắt ánh sáng xanh)"
+  ],
+  "khong_gom": [
+   "Thói quen dùng thiết bị → DS-08",
+   "Chẩn đoán rối loạn giấc ngủ → ngoài phạm vi"
+  ],
+  "canh_bao": [
+   "Thức khuya dùng điện thoại, khó vào giấc.",
+   "Ngủ dậy mệt mỏi, phải gọi nhiều lần mới thức, ngủ gật trên lớp."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "THAN-03",
   "name": "Vận động & Năng lực thể chất",
-  "core": "NM-01 Thể chất & Sinh học (Thân)"
+  "core": "NM-01 Thể chất & Sinh học (Thân)",
+  "ten_en": "Movement & Physical Capacity",
+  "dinh_nghia": "Năng lực thể chất và vận động, gồm sức bền, sức mạnh, khả năng tạo và kiểm soát lực, nhanh nhẹn, linh hoạt và phối hợp vận động thô. Vận động tinh, xử lý tín hiệu giác quan và phối hợp cảm giác–vận động chuyên biệt thuộc trọng tâm THAN-04.",
+  "gom": [
+   "Sức bền tim mạch",
+   "Sức mạnh cơ bắp và xương khớp",
+   "Phối hợp vận động thô"
+  ],
+  "khong_gom": [
+   "Tinh thần đồng đội, chiến thuật thi đấu trong thể thao → thuộc TT-03 & TT-04.",
+   "Vận động tinh, thăng bằng, cảm nhận cơ thể → THAN-04"
+  ],
+  "canh_bao": [
+   "Ngồi lì trước màn hình nhiều giờ, lười vận động.",
+   "Nhanh hụt hơi, sai tư thế ngồi học/làm việc, vụng về vận động cơ bản."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "THAN-04",
   "name": "Xử lý cảm giác & Điều phối cảm giác – vận động",
   "core": "NM-01 Thể chất & Sinh học (Thân)",
-  "ten_cu": "Hệ thần kinh & Giác quan"
+  "ten_en": "Sensory Processing & Sensorimotor Coordination",
+  "ten_cu": "Hệ thần kinh & Giác quan",
+  "dinh_nghia": "Khả năng tiếp nhận, phân biệt, tổ chức và điều chỉnh thông tin từ các hệ giác quan; đồng thời tích hợp thông tin cảm giác với vận động để nhận biết cơ thể, phối hợp hành động và tương tác phù hợp với môi trường. Bao gồm xử lý cảm giác và điều phối cảm giác–vận động; không bao gồm Autonomic Regulation hoặc Attention Regulation như một năng lực độc lập.",
+  "gom": [
+   "Tích hợp giác quan",
+   "Phân biệt, tổ chức, điều chỉnh thông tin từ các giác quan",
+   "Phối hợp cảm giác với vận động, nhận biết cơ thể, thăng bằng",
+   "Vận động tinh"
+  ],
+  "khong_gom": [
+   "Nhận diện cảm xúc phức tạp và tổn thương tâm lý → thuộc NM-02 (Tâm).",
+   "Điều hòa sự chú ý → TD-09",
+   "Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng",
+   "Gọi tên, điều tiết cảm xúc → TAM-02, TAM-03"
+  ],
+  "canh_bao": [
+   "Nhạy cảm quá mức với tiếng ồn/ánh sáng, bồn chồn không ngồi yên.",
+   "Dễ giật mình hoặc căng cứng cơ thể khi gặp áp lực."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "THAN-05",
   "name": "Sinh tồn & Bảo vệ cơ thể",
-  "core": "NM-01 Thể chất & Sinh học (Thân)"
+  "core": "NM-01 Thể chất & Sinh học (Thân)",
+  "ten_en": "Survival & Body Protection",
+  "dinh_nghia": "Năng lực nhận biết nguy cơ, phòng ngừa tổn hại, tự bảo vệ, tìm trợ giúp và ứng phó phù hợp trong các tình huống an toàn thường ngày hoặc khẩn cấp. Bao gồm an toàn dưới nước, ngoài trời, giao thông, dụng cụ gia đình và sơ cứu phù hợp đào tạo; không thay thế giáo dục sức khỏe chuyên môn hoặc giám sát của người lớn.",
+  "gom": [
+   "Vệ sinh cá nhân và phòng ngừa bệnh tật",
+   "Kỹ năng sinh tồn vật lý: bơi, thoát hiểm, an toàn giao thông, sơ cứu",
+   "Ranh giới & tự bảo vệ thân thể."
+  ],
+  "khong_gom": [
+   "An toàn thông tin trên không gian mạng → thuộc DS-07."
+  ],
+  "canh_bao": [
+   "Chưa biết bơi, thiếu ý thức giữ gìn vệ sinh.",
+   "Không nhận diện được nguy hiểm vật lý xung quanh, hoảng loạn khi gặp sự cố."
+  ],
+  "nhan": [
+   "an_toan"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TAM-01",
   "name": "Sự gắn bó & An toàn tâm lý",
-  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)",
+  "ten_en": "Attachment & Psychological Safety",
+  "dinh_nghia": "Cảm giác được yêu thương vô điều kiện, được lắng nghe, tôn trọng và không bị phán xét hay trừng phạt khi mắc lỗi.",
+  "gom": [
+   "Niềm tin cơ bản với gia đình/thầy cô.",
+   "Vùng an toàn tâm lý dám thử & sai.",
+   "Khả năng kết nối trực tiếp mặt đối mặt."
+  ],
+  "khong_gom": [
+   "Kỹ năng giao tiếp, đàm phán và làm việc nhóm → thuộc TT-03.",
+   "Xâm hại thân thể → THAN-05"
+  ],
+  "canh_bao": [
+   "Thu mình, sợ hãi người lớn, giấu giếm lỗi sai vì sợ bị phạt.",
+   "Khó kết bạn hoặc lệ thuộc quá mức vào sự công nhận bên ngoài."
+  ],
+  "nhan": [
+   "an_toan"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TAM-02",
   "name": "Tự nhận thức nội tâm",
-  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)",
+  "ten_en": "Self-awareness",
+  "dinh_nghia": "Khả năng quan sát, nhận diện và gọi tên chính xác các trạng thái cảm xúc, nhu cầu ngầm và xu hướng phản ứng của bản thân. Bao gồm nhận ra giá trị của bản thân và sự tự tin bên trong vào năng lực của mình.",
+  "gom": [
+   "Gọi tên chính xác cảm xúc (vốn từ cảm xúc).",
+   "Nhận diện điểm mạnh, điểm yếu, nhu cầu ngầm.",
+   "Quan sát phản ứng tự động của bản thân.",
+   "Sự tự tin bên trong: nhận ra giá trị và năng lực của bản thân, hình ảnh bản thân (kể cả về cơ thể)"
+  ],
+  "khong_gom": [
+   "Tự tin khi nói, biểu đạt trước người khác → GT-02"
+  ],
+  "canh_bao": [
+   "Không diễn đạt được mình đang cảm thấy gì, hay nói \"con không biết\".",
+   "Phản ứng bộc phát mà không hiểu nguyên nhân."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TAM-03",
   "name": "Điều tiết & Quản lý cảm xúc",
-  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)",
+  "ten_en": "Emotion Regulation",
+  "dinh_nghia": "Khả năng nhận biết, điều chỉnh cường độ và cách biểu đạt cảm xúc; lựa chọn chiến lược phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh. Không bao gồm năng lực điều hòa sự chú ý thuộc TD-09.",
+  "gom": [
+   "Hạ nhiệt cơn giận và lo âu tức thì.",
+   "Chịu đựng sự nhàm chán (Boredom Tolerance).",
+   "Chọn cách phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh"
+  ],
+  "khong_gom": [
+   "Quản lý thời gian làm việc và sắp xếp thứ tự ưu tiên → thuộc TQ-03.",
+   "Điều hòa sự chú ý → TD-09",
+   "Cân bằng sử dụng công nghệ số → DS-08",
+   "Kỷ luật làm việc → TQ-01"
+  ],
+  "canh_bao": [
+   "Hay la hét, đập đồ, nói lời tổn thương khi tức giận.",
+   "Bồn chồn mất tập trung nếu không có điện thoại/video ngắn."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TAM-04",
   "name": "Khả năng phục hồi tâm lý",
-  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)",
+  "ten_en": "Psychological Resilience",
+  "dinh_nghia": "Năng lực chấp nhận nghịch cảnh, tiêu hóa nỗi buồn hoặc thất bại và nhanh chóng cân bằng lại tinh thần.",
+  "gom": [
+   "Chấp nhận thất bại và sự không hoàn hảo.",
+   "Tiêu hóa nỗi buồn, tổn thương tâm lý.",
+   "Tư duy phát triển (Growth Mindset)."
+  ],
+  "khong_gom": [
+   "Kỹ năng phân tích tìm nguyên nhân gốc rễ sự cố kỹ thuật → thuộc TD-06.",
+   "Kiên trì theo mục tiêu → TQ-04",
+   "Điều chỉnh cách làm khi hoàn cảnh thay đổi → DS-03"
+  ],
+  "canh_bao": [
+   "Khóc lóc, suy sụp kéo dài khi bị điểm kém hoặc thua cuộc.",
+   "Tâm lý cầu toàn cực đoan (thà không làm chứ không chịu làm sai)."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TAM-05",
   "name": "Sự bình an, Lòng biết ơn & Niềm vui sống",
-  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)"
+  "core": "NM-02 Tâm lý & Cảm xúc (Tâm)",
+  "ten_en": "Well-being, Gratitude & Positive Experience",
+  "dinh_nghia": "Miền trải nghiệm well-being tích cực, gồm cảm nhận bình an/hài lòng, khả năng nhận ra và trân trọng điều có ý nghĩa/tốt đẹp, và trải nghiệm niềm vui trong đời sống. Không yêu cầu trẻ luôn tích cực, biết ơn trong mọi hoàn cảnh hoặc che giấu cảm xúc khó chịu.",
+  "gom": [
+   "Thực hành lòng biết ơn hàng ngày.",
+   "Tách giá trị bản thân khỏi so sánh mạng xã hội.",
+   "Nghi thức ngắt kết nối số (Digital Detox)."
+  ],
+  "khong_gom": [
+   "Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05."
+  ],
+  "canh_bao": [
+   "Hay than phiền, đố kỵ, tự ti khi nhìn người khác trên mạng xã hội.",
+   "Luôn cảm thấy thiếu thốn và bất mãn."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DUC-01",
   "name": "Trung thực & Chính trực",
-  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)",
+  "ten_en": "Honesty & Integrity",
+  "dinh_nghia": "Sự nhất quán giữa suy nghĩ, lời nói và hành động; dám sống thật và giữ chuẩn mực đạo đức ngay cả khi không ai giám sát.",
+  "gom": [
+   "Nói thật và giữ lời hứa.",
+   "Liêm chính trí tuệ (không gian lận, không sao chép AI).",
+   "Nhất quán khi không có người giám sát."
+  ],
+  "khong_gom": [
+   "Kỹ năng kiểm chứng tin giả trên mạng → thuộc TD-03 (Tư duy phản biện).",
+   "Kỹ năng dùng AI → DS-06"
+  ],
+  "canh_bao": [
+   "Hệ quả: Nói dối để né trách nhiệm; sống hai mặt; dễ thỏa hiệp với cái sai; mất niềm tin.",
+   "Dấu hiệu: Chép bài bạn hoặc dùng AI làm hộ bài tập rồi nhận là của mình."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DUC-02",
   "name": "Trách nhiệm & Nghĩa vụ",
-  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)",
+  "ten_en": "Responsibility & Duties",
+  "dinh_nghia": "Ý thức làm chủ cuộc đời mình; dám chịu trách nhiệm về lựa chọn, lời nói, hành động thay vì đổ lỗi.",
+  "gom": [
+   "Phần trách nhiệm tách từ KNL #15",
+   "Dám nhận lỗi không đổ thừa.",
+   "Hoàn thành bổn phận với bản thân và gia đình."
+  ],
+  "khong_gom": [
+   "Kỹ năng điều phối, phân công công việc cho nhóm → thuộc GT-05 (Dẫn dắt).",
+   "Tự điều chỉnh hành vi của mình → TQ-01"
+  ],
+  "canh_bao": [
+   "Hệ quả: Tâm lý nạn nhân, luôn đổ lỗi; thiếu cam kết; đùn đẩy trách nhiệm.",
+   "Dấu hiệu: Luôn tìm lý do đổ lỗi (\"Tại bạn...\", \"Tại thời tiết...\"), bỏ dở nhiệm vụ."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DUC-03",
   "name": "Lòng trắc ẩn & Thấu cảm xã hội",
-  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)",
+  "ten_en": "Compassion & Social Empathy",
+  "dinh_nghia": "Khả năng nhận biết, thấu hiểu và quan tâm đến trạng thái, nhu cầu của người khác; thúc đẩy phản ứng nhân ái và hành vi hướng thiện trong quan hệ xã hội.",
+  "gom": [
+   "Nhận diện và xoa dịu nỗi đau người khác.",
+   "Ứng xử nhân văn trên không gian mạng ẩn danh (Đạo đức số).",
+   "Tinh thần sẻ chia, giúp đỡ cộng đồng."
+  ],
+  "khong_gom": [
+   "Kỹ năng lắng nghe phân tích thông tin trong giao tiếp → thuộc GT-01."
+  ],
+  "canh_bao": [
+   "Hệ quả: Vô cảm, ích kỷ; dễ thao túng hoặc làm tổn thương người khác.",
+   "Dấu hiệu: Cười cợt trên nỗi đau người khác, bắt nạt hoặc công kích trên mạng."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DUC-04",
   "name": "Tôn trọng & Công bằng",
-  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)",
+  "ten_en": "Respect & Fairness",
+  "dinh_nghia": "Tôn trọng nhân phẩm, ranh giới, sự đa dạng của người khác và hành xử công tâm theo lẽ phải.",
+  "gom": [
+   "Tôn trọng ranh giới cơ thể, tài sản và quyền riêng tư.",
+   "Tôn trọng sự khác biệt về tính cách, văn hóa.",
+   "Hành xử công tâm, tuân thủ luật chơi chung."
+  ],
+  "khong_gom": [
+   "Kỹ năng đàm phán thương lượng lợi ích → thuộc GT-04."
+  ],
+  "canh_bao": [
+   "Hệ quả: Áp đặt, phân biệt đối xử, xâm phạm ranh giới; định kiến hoặc bắt nạt.",
+   "Dấu hiệu: Ngắt lời, xâm phạm đồ đạc người khác, kỳ thị bạn bè khác biệt."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DUC-05",
   "name": "Mục đích sống & Cống hiến (Ikigai)",
-  "core": "NM-03 Giá trị sống & Nhân cách (Đức)"
+  "core": "NM-03 Giá trị sống & Nhân cách (Đức)",
+  "ten_en": "Purpose & Contribution",
+  "dinh_nghia": "Thấu hiểu lý do tồn tại của bản thân; kết nối đam mê, năng lực với nhu cầu phụng sự gia đình, xã hội, thiên nhiên.",
+  "gom": [
+   "Lớp gốc rễ của định hướng nghề: Mình là ai? Muốn giải quyết vấn đề gì cho xã hội? Giá trị nào không đánh đổi?",
+   "Ý thức cống hiến cho gia đình, xã hội, thiên nhiên."
+  ],
+  "khong_gom": [
+   "Hoạch định lộ trình học tập và chọn trường/nghề cụ thể → thuộc DS-01 & TT-04.",
+   "Lộ trình chọn nghề → TQ-02, DS-01"
+  ],
+  "canh_bao": [
+   "Hệ quả: Sống vô định, trống rỗng; chạy theo giá trị bề nổi.",
+   "Dấu hiệu: Sống thụ động, không có mối quan tâm nào ngoài giải trí nhất thời."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TQ-01",
   "name": "Kỷ luật bản thân",
-  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân",
+  "ten_en": "Self-discipline",
+  "dinh_nghia": "Khả năng tự thúc đẩy mình thực hiện các cam kết và nhiệm vụ cần thiết, vượt qua sự trì hoãn và cám dỗ nhất thời.",
+  "gom": [
+   "Duy trì thói quen tốt đều đặn.",
+   "Kiểm soát yếu tố gây xao nhãng.",
+   "Tự giám sát hành vi không cần nhắc nhở."
+  ],
+  "khong_gom": [
+   "Điều tiết cảm xúc → TAM-03",
+   "Điều khiển sự chú ý → TD-09",
+   "Nhận trách nhiệm với lựa chọn, nghĩa vụ → DUC-02",
+   "Cân bằng sử dụng công nghệ số → DS-08"
+  ],
+  "canh_bao": [
+   "Thường xuyên bỏ dở việc cần làm để lướt mạng/chơi game.",
+   "Chỉ hoàn thành nhiệm vụ khi có người giám sát."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TQ-02",
   "name": "Thiết lập mục tiêu & Lập kế hoạch",
-  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân",
+  "ten_en": "Goal Setting & Planning",
+  "dinh_nghia": "Khả năng xác định đích đến rõ ràng và chia nhỏ mục tiêu thành từng bước hành động cụ thể theo trình tự hợp lý.",
+  "gom": [
+   "Xác định mục tiêu đo lường được.",
+   "Chia nhỏ đầu việc (Task breakdown).",
+   "Sắp xếp trình tự thực hiện."
+  ],
+  "khong_gom": [
+   "Điều phối ngân sách, nhân lực và rủi ro của dự án tập thể → thuộc DS-02.",
+   "Quyết định chọn phương án → DS-01"
+  ],
+  "canh_bao": [
+   "Làm việc cảm tính, không có danh sách việc cần làm.",
+   "Dễ choáng ngợp trước nhiệm vụ lớn vì không biết bắt đầu từ đâu."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TQ-03",
   "name": "Quản lý thời gian",
-  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân",
+  "ten_en": "Time Management",
+  "dinh_nghia": "Khả năng nhận biết, ước lượng và phân bổ quỹ thời gian cho nhiệm vụ theo mức độ ưu tiên, giới hạn thời gian và yêu cầu thực tế.",
+  "gom": [
+   "Xác định thứ tự ưu tiên.",
+   "Ước lượng thời gian thực hiện.",
+   "Chống lại sự dồn việc (nước đến chân mới nhảy)."
+  ],
+  "khong_gom": [
+   "Phần năng lượng sinh học (giấc ngủ, hồi phục thể lực) → thuộc THAN-02 & THAN-03."
+  ],
+  "canh_bao": [
+   "Luôn trong tình trạng trễ hẹn, thiếu thời gian cho việc quan trọng.",
+   "Tốn nhiều giờ cho việc vô bổ."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TQ-04",
   "name": "Kiên trì & Hoàn tất mục tiêu",
-  "core": "TT-01 Tự chủ & Kỷ luật cá nhân"
+  "core": "TT-01 Tự chủ & Kỷ luật cá nhân",
+  "ten_en": "Persistence & Goal Completion",
+  "dinh_nghia": "Khả năng bền bỉ theo đuổi mục tiêu dài hạn đến cùng, không bỏ cuộc khi sự hào hứng ban đầu qua đi hoặc gặp rào cản.",
+  "gom": [
+   "Duy trì nỗ lực qua giai đoạn nhàm chán.",
+   "Hoàn thành trọn vẹn cam kết đã bắt đầu."
+  ],
+  "khong_gom": [
+   "Khả năng phục hồi tâm lý sau cú sốc hoặc tổn thương tinh thần → thuộc TAM-04."
+  ],
+  "canh_bao": [
+   "Có rất nhiều dự định hoặc sở thích mới nhưng tất cả đều bỏ dở sau vài ngày/tuần."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-01",
   "name": "Tò mò",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Curiosity",
+  "dinh_nghia": "Khuynh hướng chủ động quan tâm, đặt câu hỏi và tìm hiểu những điều chưa biết nhằm mở rộng hiểu biết về bản thân, người khác và thế giới xung quanh. Tò mò thể hiện qua việc chú ý đến điều mới lạ, nêu câu hỏi, khám phá và tiếp tục tìm kiếm lời giải; không đồng nhất với năng lực tư duy phản biện, sáng tạo hay kỹ năng tự học.",
+  "gom": [
+   "Chủ động đặt câu hỏi \"Tại sao?\", \"Như thế nào?\".",
+   "Hứng thú khám phá điều chưa biết ngoài khuôn khổ bắt buộc."
+  ],
+  "khong_gom": [
+   "Kỹ năng tìm và chọn lọc tài liệu → TD-07",
+   "Tư duy phản biện → TD-03",
+   "Tư duy sáng tạo → TD-04"
+  ],
+  "canh_bao": [
+   "Thờ ơ với thế giới xung quanh, chỉ học đúng những gì bị ép thi cử.",
+   "Ngại tìm hiểu cái mới."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-02",
   "name": "Ngôn ngữ & Đọc hiểu",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Language & Reading Comprehension",
+  "dinh_nghia": "Năng lực tiếp nhận, hiểu và tạo lập/diễn đạt thông tin bằng ngôn ngữ nói, viết và ngoại ngữ; bao gồm đọc hiểu, vốn ngôn ngữ và tổ chức biểu đạt. Trọng tâm là năng lực ngôn ngữ của cá nhân; lắng nghe thấu cảm và điều phối trao đổi hai chiều thuộc GT-01/GT-02 tùy outcome.",
+  "gom": [
+   "Đọc hiểu sâu, nắm bắt cấu trúc và ẩn ý văn bản.",
+   "Vốn từ vựng tư duy phong phú.",
+   "Năng lực tiếp cận ngoại ngữ."
+  ],
+  "khong_gom": [
+   "Kỹ năng thuyết trình, đàm phán và ứng xử giao tiếp xã hội → thuộc TT-03.",
+   "Diễn đạt với người khác → GT-02",
+   "Lắng nghe thấu cảm → GT-01"
+  ],
+  "canh_bao": [
+   "Đọc lướt không nắm được ý chính.",
+   "Vốn từ nghèo nàn khiến khó diễn đạt suy nghĩ phức tạp."
+  ],
+  "nhan": [
+   "nang_luc_cong_cu"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-03",
   "name": "Tư duy phản biện",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Critical Thinking",
+  "dinh_nghia": "Khả năng tiếp nhận thông tin một cách khách quan, đặt câu hỏi nghi vấn, kiểm chứng bằng chứng và nhận diện định kiến trước khi kết luận.",
+  "gom": [
+   "Kiểm chứng độ tin cậy nguồn tin.",
+   "Nhận diện lỗ hổng logic, ngụy biện.",
+   "Đánh giá vấn đề từ nhiều góc độ."
+  ],
+  "khong_gom": [
+   "Nhận diện lừa đảo để tự bảo vệ → DS-07",
+   "Tư duy hệ thống, suy luận nhân – quả → TD-05",
+   "Phân tích, giải quyết vấn đề → TD-06"
+  ],
+  "canh_bao": [
+   "Tin ngay vào tin đồn/quảng cáo/kết quả AI mà không kiểm chứng.",
+   "Dễ bị dẫn dắt bởi cảm xúc đám đông."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-04",
   "name": "Tư duy sáng tạo",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Creative Thinking",
+  "dinh_nghia": "Khả năng thoát khỏi lối mòn quen thuộc, kết nối các ý tưởng rời rạc để tạo ra cách tiếp cận hoặc giải pháp mới có giá trị.",
+  "gom": [
+   "Tư duy phân kỳ (nghĩ nhiều phương án).",
+   "Kết nối ý tưởng liên lĩnh vực.",
+   "Cải tiến cách làm cũ."
+  ],
+  "khong_gom": [
+   "Kỹ thuật và sản phẩm nghệ thuật → TD-08"
+  ],
+  "canh_bao": [
+   "Rập khuôn máy móc theo mẫu có sẵn.",
+   "Lúng túng nếu bị yêu cầu tự nghĩ ra cách làm khác."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-05",
   "name": "Tư duy hệ thống & Logic",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Systems Thinking & Logic",
+  "dinh_nghia": "Khả năng sắp xếp thông tin theo trình tự hợp lý, nhìn nhận sự vật trong bức tranh tổng thể và hiểu mối quan hệ nhân – quả giữa các yếu tố.",
+  "gom": [
+   "Suy luận logic nhân – quả.",
+   "Nhìn thấy sự liên kết giữa các bộ phận.",
+   "Dự đoán tác động dây chuyền."
+  ],
+  "khong_gom": [
+   "Đánh giá luận cứ, bằng chứng → TD-03",
+   "Giải quyết một vấn đề cụ thể → TD-06"
+  ],
+  "canh_bao": [
+   "Hay nhầm lẫn nguyên nhân với kết quả.",
+   "Giải quyết việc này nhưng lại vô tình làm hỏng việc khác."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-06",
   "name": "Phân tích & Giải quyết vấn đề",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Analysis & Problem Solving",
+  "dinh_nghia": "Khả năng mổ xẻ một rắc rối phức tạp để tìm ra nguyên nhân gốc rễ, đề xuất các phương án xử lý và chọn giải pháp tối ưu.",
+  "gom": [
+   "Xác định đúng trọng tâm vấn đề.",
+   "Tìm nguyên nhân gốc rễ.",
+   "Thử nghiệm và đánh giá giải pháp."
+  ],
+  "khong_gom": [
+   "Quyết định trong đời sống → DS-01",
+   "Đánh giá luận cứ, bằng chứng → TD-03"
+  ],
+  "canh_bao": [
+   "Gặp sự cố nhỏ là bối rối gọi người giúp đỡ.",
+   "Hay lặp lại cùng một lỗi sai do không tìm nguyên nhân gốc."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-07",
   "name": "Kỹ năng tự học",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Self-directed Learning",
+  "dinh_nghia": "Khả năng chủ động tham gia và điều phối quá trình học tập ở mức phù hợp với độ tuổi và điều kiện hỗ trợ: xác định điều cần học, lựa chọn/tìm kiếm nguồn lực, theo dõi mức hiểu, điều chỉnh cách học và vận dụng kiến thức. Tự học không đòi hỏi độc lập hoàn toàn hoặc không cần hướng dẫn.",
+  "gom": [
+   "Tự tìm kiếm và chọn lọc nguồn học.",
+   "Hệ thống hóa, tóm tắt kiến thức.",
+   "Tự kiểm tra mức độ hiểu sâu."
+  ],
+  "khong_gom": [
+   "Kỷ luật giữ lịch học → TQ-01"
+  ],
+  "canh_bao": [
+   "Không biết cách tự tìm tài liệu khi gặp kiến thức mới.",
+   "Học vẹt thuộc lòng nhưng không áp dụng được."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "TD-08",
   "name": "Cảm thụ thẩm mỹ & Nghệ thuật",
   "core": "TT-02 Tư duy & Học tập (Trí)",
-  "ten_cu": "Cảm thụ thẩm mỹ & nghệ thuật"
+  "ten_en": "Aesthetic & Artistic Appreciation",
+  "ten_cu": "Cảm thụ thẩm mỹ & nghệ thuật",
+  "dinh_nghia": "Năng lực nhận diện, diễn giải và thưởng thức các giá trị thẩm mỹ/nghệ thuật; đồng thời phát triển kỹ thuật thực hành, sáng tạo, chỉnh sửa và trình diễn/giới thiệu sản phẩm nghệ thuật phù hợp độ tuổi. Bao gồm cả tiếp nhận và tạo tác nghệ thuật; không áp đặt một chuẩn thẩm mỹ duy nhất.",
+  "gom": [
+   "Nhận diện, diễn giải, thưởng thức giá trị thẩm mỹ, nghệ thuật",
+   "Kỹ thuật thực hành nghệ thuật",
+   "Sáng tạo, chỉnh sửa sản phẩm nghệ thuật",
+   "Trình diễn, giới thiệu sản phẩm nghệ thuật"
+  ],
+  "khong_gom": [
+   "Tư duy sáng tạo nói chung → TD-04",
+   "Vận động tinh, phối hợp vận động chung → THAN-04, THAN-03"
+  ],
+  "canh_bao": [
+   "Chỉ làm theo mẫu có sẵn, ngại thử màu, chất liệu hay cách thể hiện khác",
+   "Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu"
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": [
+   "canh_bao"
+  ]
  },
  {
   "code": "TD-09",
   "name": "Điều hòa sự chú ý",
-  "core": "TT-02 Tư duy & Học tập (Trí)"
+  "core": "TT-02 Tư duy & Học tập (Trí)",
+  "ten_en": "Attention Regulation",
+  "dinh_nghia": "Khả năng chủ động định hướng, duy trì, lựa chọn và chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống; đồng thời lọc bỏ thông tin gây xao nhãng không liên quan. Không đồng nhất với điều tiết cảm xúc, kỷ luật hành vi, Inhibitory Control hay Digital Wellbeing.",
+  "gom": [
+   "Chủ động định hướng, duy trì sự chú ý phù hợp với mục tiêu và yêu cầu tình huống",
+   "Lựa chọn, chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống",
+   "Lọc bỏ thông tin gây xao nhãng không liên quan"
+  ],
+  "khong_gom": [
+   "Điều tiết cảm xúc → TAM-03",
+   "Điều chỉnh hành vi thực thi (kỷ luật hành vi) → TQ-01",
+   "Cân bằng sử dụng công nghệ số (Digital Wellbeing) → DS-08",
+   "Xử lý cảm giác, điều phối cảm giác – vận động → THAN-04",
+   "Inhibitory Control: không đồng nhất với TD-09"
+  ],
+  "canh_bao": [
+   "Hay bỏ dở việc đang làm vì tiếng động, người qua lại hoặc ý nghĩ khác",
+   "Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm"
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": [
+   "canh_bao"
+  ]
  },
  {
   "code": "GT-01",
   "name": "Lắng nghe thấu cảm",
-  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)",
+  "ten_en": "Empathic Listening",
+  "dinh_nghia": "Khả năng chủ động chú ý và lắng nghe người khác để hiểu chính xác nội dung, ý định, cảm xúc và góc nhìn được truyền đạt; biết kiểm tra mức độ hiểu bằng câu hỏi làm rõ và phản hồi phù hợp. Bao gồm kỹ thuật lắng nghe chủ động và sự thấu cảm trong quá trình tiếp nhận, nhưng không đồng nhất với việc diễn đạt suy nghĩ của bản thân (GT-02) hay đánh giá lập luận của người khác (TD-03).",
+  "gom": [
+   "Duy trì sự chú ý, không ngắt lời.",
+   "Xác nhận lại ý hiểu.",
+   "Nắm bắt cảm xúc và nhu cầu đối phương."
+  ],
+  "khong_gom": [
+   "Lòng quan tâm → DUC-03",
+   "Diễn đạt suy nghĩ của mình → GT-02",
+   "Đánh giá lập luận của người khác → TD-03"
+  ],
+  "canh_bao": [
+   "Thường xuyên ngắt lời, vội vàng phán xét hoặc khuyên bảo khi người khác chưa nói hết câu."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "GT-02",
   "name": "Giao tiếp & Diễn đạt",
-  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)",
+  "ten_en": "Communication & Expression",
+  "dinh_nghia": "Khả năng hình thành và truyền đạt suy nghĩ, cảm xúc, nhu cầu, ý tưởng hoặc thông tin của bản thân bằng lời nói, văn bản, ngôn ngữ cơ thể hay phương thức phù hợp khác; điều chỉnh cách biểu đạt theo người nhận và bối cảnh để thông điệp có thể được hiểu. GT-02 tập trung vào năng lực tạo và gửi thông điệp; lắng nghe/diễn giải thông điệp từ người khác thuộc GT-01. Trao đổi hai chiều là bối cảnh sử dụng, không phải điều kiện để mọi biểu hiện GT-02 đều được xem là giao tiếp tương tác hoàn chỉnh.",
+  "gom": [
+   "Diễn đạt nói và viết có cấu trúc.",
+   "Điều chỉnh ngôn ngữ theo đối tượng.",
+   "Sử dụng ngôn ngữ cơ thể tự tin.",
+   "Sự tự tin khi biểu đạt trước người khác: giọng nói, ánh mắt, ngôn ngữ cơ thể, nói trước nhóm"
+  ],
+  "khong_gom": [
+   "Ngôn ngữ nền → TD-02",
+   "Lắng nghe, hiểu người nói → GT-01"
+  ],
+  "canh_bao": [
+   "Nói vòng vo khó hiểu, viết tin nhắn/email cụt lủn thiếu thông tin.",
+   "Ngại trình bày ý kiến trước tập thể."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "GT-03",
   "name": "Hợp tác & Làm việc nhóm",
-  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)",
+  "ten_en": "Collaboration & Teamwork",
+  "dinh_nghia": "Khả năng phối hợp nhịp nhàng với người khác, tôn trọng sự khác biệt và đặt mục tiêu chung của tập thể lên trên cái tôi cá nhân.",
+  "gom": [
+   "Thực hiện đúng vai trò được giao.",
+   "Chủ động hỗ trợ đồng đội.",
+   "Tận dụng thế mạnh đa dạng của nhóm."
+  ],
+  "khong_gom": [],
+  "canh_bao": [
+   "Thích làm một mình, hay chỉ trích cách làm của bạn cùng nhóm.",
+   "Thiếu tinh thần hỗ trợ chung."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "GT-04",
   "name": "Đàm phán & Giải quyết xung đột",
-  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)",
+  "ten_en": "Negotiation & Conflict Resolution",
+  "dinh_nghia": "Khả năng hóa giải bất đồng một cách xây dựng, tách biệt cảm xúc cá nhân khỏi vấn đề để tìm ra giải pháp đôi bên cùng có lợi.",
+  "gom": [
+   "Đối thoại ôn hòa trên tinh thần tôn trọng.",
+   "Tìm kiếm điểm chung (Win-Win).",
+   "Kiểm soát cái tôi khi tranh luận."
+  ],
+  "khong_gom": [],
+  "canh_bao": [
+   "Dễ cãi vã gay gắt, dùng lời lẽ công kích cá nhân khi bất đồng.",
+   "Hoặc im lặng giữ ấm ức kéo dài."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "GT-05",
   "name": "Dẫn dắt",
-  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)"
+  "core": "TT-03 Tương tác & Dẫn dắt (Xã hội)",
+  "ten_en": "Leadership",
+  "dinh_nghia": "Khả năng định hướng tầm nhìn, phân công công việc hợp lý, khích lệ tinh thần và kết nối các thành viên để đạt mục tiêu chung.",
+  "gom": [
+   "Kỹ năng điều phối đội nhóm",
+   "Truyền cảm hứng và động lực.",
+   "Trao quyền và hỗ trợ thành viên."
+  ],
+  "khong_gom": [
+   "Đạo đức, trung thực, trách nhiệm → Đức",
+   "Trách nhiệm cá nhân → DUC-02"
+  ],
+  "canh_bao": [
+   "Đứng vai trò trưởng nhóm nhưng ôm đồm làm hết hoặc chỉ biết ra lệnh mà không hỗ trợ thành viên."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-01",
   "name": "Ra quyết định",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Decision Making",
+  "dinh_nghia": "Khả năng cân nhắc giữa lợi ích, hệ quả và rủi ro trong điều kiện thiếu thông tin để đưa ra lựa chọn dứt khoát và đúng thời điểm.",
+  "gom": [
+   "Lớp thực thi của định hướng nghề (hoạch định nghề, khám phá thị trường).",
+   "Phân tích lợi – hại và rủi ro.",
+   "Dứt khoát lựa chọn thay vì chần chừ."
+  ],
+  "khong_gom": [
+   "Giá trị không đánh đổi → DUC-05",
+   "Phân tích, giải quyết vấn đề → TD-06"
+  ],
+  "canh_bao": [
+   "Do dự kéo dài không dám chọn.",
+   "Hoặc quyết định vội vàng theo số đông rồi hối hận, đổ lỗi."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-02",
   "name": "Quản lý dự án & Nguồn lực",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Project & Resource Management",
+  "dinh_nghia": "Khả năng tổ chức, điều phối nhiều đầu việc song song và sử dụng hiệu quả thời gian, chi phí, công cụ để hoàn thành sản phẩm đạt chuẩn.",
+  "gom": [
+   "Theo dõi tiến độ và chất lượng.",
+   "Phân bổ và tối ưu nguồn lực.",
+   "Dự phòng rủi ro thực thi."
+  ],
+  "khong_gom": [
+   "Chỉ lập danh sách việc cần làm cá nhân đơn giản → thuộc TQ-02.",
+   "Tiền → DS-05"
+  ],
+  "canh_bao": [
+   "Triển khai việc lớn lộn xộn, thường xuyên vượt ngân sách/thời gian dự kiến.",
+   "Thiếu sự chuẩn bị dự phòng."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-03",
   "name": "Thích nghi & Linh hoạt",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Adaptability & Flexibility",
+  "dinh_nghia": "Khả năng cởi mở đón nhận cái mới và nhanh chóng điều chỉnh phương pháp, kế hoạch khi hoàn cảnh hoặc yêu cầu thay đổi đột ngột.",
+  "gom": [
+   "Bình tĩnh trước biến động bất ngờ.",
+   "Sẵn sàng thử nghiệm cách làm mới.",
+   "Xoay chuyển kế hoạch linh hoạt."
+  ],
+  "khong_gom": [
+   "Hồi phục cảm xúc → TAM-04"
+  ],
+  "canh_bao": [
+   "Hoang mang, phản kháng mạnh mẽ khi thay đổi môi trường, lịch trình hoặc cách làm quen thuộc."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-04",
   "name": "Tự lập sinh hoạt",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Independent Daily Living",
+  "dinh_nghia": "Khả năng tự chăm lo các nhu cầu sinh hoạt cơ bản hàng ngày và duy trì không gian sống ngăn nắp, tự chủ không phụ thuộc người khác.",
+  "gom": [
+   "Tự vệ sinh, ăn mặc, dọn dẹp không gian riêng.",
+   "Tự chuẩn bị đồ dùng cá nhân.",
+   "Thực hiện các giao dịch đời sống cơ bản."
+  ],
+  "khong_gom": [
+   "Các kỹ năng sinh tồn trong tình huống khẩn cấp y tế hoặc thiên tai → thuộc THAN-05."
+  ],
+  "canh_bao": [
+   "Lớn nhưng vẫn chờ người khác nhắc nhở/làm hộ việc cá nhân cơ bản.",
+   "Không gian học tập/sinh hoạt bừa bộn."
+  ],
+  "nhan": [],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-05",
   "name": "Quản lý tài chính cá nhân",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Personal Financial Management",
+  "dinh_nghia": "Khả năng hiểu và quản lý tiền cá nhân phù hợp độ tuổi: phân biệt nhu cầu/mong muốn, lập ngân sách, theo dõi chi tiêu, tiết kiệm và đưa ra quyết định tài chính có trách nhiệm.",
+  "gom": [
+   "Phân biệt \"cần\" và \"muốn\".",
+   "Ghi chép thu chi và lập ngân sách.",
+   "Tiết kiệm và tích lũy dài hạn."
+  ],
+  "khong_gom": [],
+  "canh_bao": [
+   "Tiêu xài hết sạch tiền ngay khi có, mua sắm bốc đồng theo cảm xúc.",
+   "Không có thói quen tiết kiệm."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-06",
   "name": "Sử dụng công nghệ & AI",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Technology & AI Literacy",
+  "dinh_nghia": "Khả năng sử dụng công nghệ số và AI có mục đích; lựa chọn công cụ, tạo nội dung/quy trình số, hiểu giới hạn AI, đánh giá đầu ra và phối hợp người–AI có trách nhiệm.",
+  "gom": [
+   "Làm chủ công cụ số, tư duy thiết kế (lập trình, làm game, thiết kế 3D, ứng dụng AI)",
+   "Tự động hóa tác vụ lặp lại."
+  ],
+  "khong_gom": [
+   "Việc dùng AI để gian lận bài tập → thuộc DUC-01."
+  ],
+  "canh_bao": [
+   "Chỉ biết dùng thiết bị số để xem video/chơi game giải trí.",
+   "Lúng túng trước các công cụ hỗ trợ học tập/làm việc."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-07",
   "name": "An toàn thông tin & Văn hóa số",
-  "core": "TT-04 Thực thi, Đời sống & Công nghệ"
+  "core": "TT-04 Thực thi, Đời sống & Công nghệ",
+  "ten_en": "Information Security & Digital Citizenship",
+  "dinh_nghia": "Khả năng tự bảo vệ dữ liệu cá nhân, nhận diện rủi ro lừa đảo trực tuyến và ứng xử văn minh, tôn trọng pháp luật trên không gian mạng.",
+  "gom": [
+   "An toàn trên không gian mạng",
+   "Bảo mật tài khoản, quyền riêng tư.",
+   "Kiểm soát dấu chân số (Digital Footprint)."
+  ],
+  "khong_gom": [
+   "Lòng trắc ẩn tự nhiên đối với con người → thuộc DUC-03."
+  ],
+  "canh_bao": [
+   "Chia sẻ công khai thông tin nhạy cảm, dùng mật khẩu yếu.",
+   "Dễ bấm vào link lạ hoặc bình luận thiếu văn minh trên mạng."
+  ],
+  "nhan": [
+   "an_toan",
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  },
  {
   "code": "DS-08",
   "name": "Cân bằng số",
   "core": "TT-04 Thực thi, Đời sống & Công nghệ",
-  "ten_cu": "Cân bằng số (Digital Wellbeing)"
+  "ten_en": "Digital Well-being",
+  "ten_cu": "Cân bằng số (Digital Wellbeing)",
+  "dinh_nghia": "Khả năng xây dựng và điều chỉnh cách sử dụng công nghệ số cân bằng với nhu cầu sức khỏe, học tập, nghỉ ngơi, quan hệ và hoạt động ngoại tuyến; nhận biết tác động của môi trường số và thiết lập ranh giới phù hợp. Không giản lược Digital Well-being thành tổng thời gian màn hình hoặc quy trách nhiệm cho trẻ khi quyền kiểm soát thiết bị thuộc người lớn.",
+  "gom": [
+   "Kiểm soát thời lượng dùng thiết bị.",
+   "Thực hành ngắt kết nối số chủ động.",
+   "Ưu tiên tương tác đời thực."
+  ],
+  "khong_gom": [
+   "Các tác động sinh học thuần túy của ánh sáng xanh lên giấc ngủ → thuộc THAN-02.",
+   "Điều khiển sự chú ý → TD-09"
+  ],
+  "canh_bao": [
+   "Nghiện điện thoại/mạng xã hội, bồn chồn khi không có internet.",
+   "Để thế giới ảo lấn át hoàn toàn sinh hoạt thực."
+  ],
+  "nhan": [
+   "so_ai"
+  ],
+  "chua_duyet": [
+   "gom",
+   "khong_gom",
+   "canh_bao",
+   "nhan"
+  ],
+  "ai_suy_ra": []
  }
 ]

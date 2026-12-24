@@ -328,29 +328,8 @@ def ten_cu(v, r, row, col):
 
 
 # ================================================================ Bảng 1
+# Bảng 1 không đọc từ Excel nữa (D-101): nguồn là Registry ở bang-01-con-nguoi.taxonomy/, xem taxonomy-to-json.py.
 E = DATA['knowledge.yeu_to.v5.json']
-rows, L1 = open_sheet('cau-truc-bang-01-con-nguoi.xlsx', 'Trụ cột', 'code')
-PILLAR = {txt(x['code']): txt(x.get('name')) for x in rows if txt(x.get('code'))}
-rows, L = open_sheet('cau-truc-bang-01-con-nguoi.xlsx', 'Yếu tố', 'code')
-
-
-def core(v, r, row, col):
-    c = txt(v)
-    if c == (r.get('core') or '').split(' ')[0]:
-        return []
-    if c not in PILLAR:
-        ERR.append(f'{where(L, row, col)}: không có trụ cột "{c}"')
-        return None
-    return [('core', f'{c} {PILLAR[c]}')]
-
-
-# Cột tên ở Bảng 1 có thể kèm ghi chú tên gọi khác ("CN gọi: …"): bỏ phần ghi chú.
-# Các cột định nghĩa, gồm, không gồm, cảnh báo còn lẫn ghi chú nguồn ("Bản HC 23/11") nên chưa chuyển sang JSON.
-# Đổi tên yếu tố: RENAME giữ tên cũ ở ten_cu để các bảng còn ghi tên cũ vẫn tra được.
-first_line = lambda v, r, row, col: RENAME()(re.sub(r'\s*CN gọi:.*$', '', txt(v).splitlines()[0]).strip() if txt(v) else '', r, row, col)
-sync('knowledge.yeu_to.v5.json', E, 'code', rows, L, {'name': first_line, 'core': core})
-
-fill_all()
 
 # ================================================================ Bảng 4: phương pháp, dụng cụ (trước Bảng 3 vì Bảng 3 trỏ tới)
 M = DATA['knowledge.phuong_phap.v5.json']

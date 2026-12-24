@@ -1,7 +1,7 @@
-# ParentBestPal — Factor Registry v1.0.7
+# ParentBestPal — Factor Registry v1.1
 
 **Ngày:** 24-12-2026 (bản hợp nhất đầu tiên 22-12-2026)  
-**Trạng thái:** 41 Factor; cả 41 định nghĩa đã được chủ sản phẩm duyệt ngày 24/12/2026 (mục 8). Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
+**Trạng thái:** 41 Factor; cả 41 định nghĩa đã được chủ sản phẩm duyệt ngày 24/12/2026 (mục 8). Các trường Bao gồm, Không bao gồm, Dấu hiệu cảnh báo, Nhãn chuyển từ Excel Bảng 1 và spec cũ (D-101), **chưa duyệt**. Các mục 2A, 4–7 và phụ lục là ghi chép của thời điểm trước 24/12/2026.  
 **Baseline:** 7 Pillars / 41 Factors. Không thêm, xóa hoặc đổi mã Factor trong tài liệu này.
 
 ## 1. Quy tắc nguồn và trạng thái
@@ -12,6 +12,8 @@
 - Factor là miền phát triển cấp sản phẩm; không phải chẩn đoán, thang đo chuẩn hóa hoặc một hành vi đơn lẻ.
 
 ## 2. Registry — 41 Factors
+
+**Nhãn:** ⚑ an toàn · 🌐 số/AI · 🔧 năng lực công cụ. **Ký hiệu nguồn:** xem `01_Pillar_Registry.md` mục 2; "Registry 24/12" = suy từ định nghĩa, ranh giới đã duyệt trong file này.
 
 ### Definition governance (applies to all 41 Factors)
 
@@ -32,6 +34,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Cân bằng đa lượng và vi chất `[T1 P2]`
+  - Kiểm soát đường huyết và chất kích thích `[T1 P2]`
+  - Hệ vi sinh đường ruột (trục não – ruột) `[T1 P2]`
+- **Không bao gồm:**
+  - Giằng co bữa ăn → TAM-03, MT-02 `[spec 23/11]`
+  - Đánh giá dinh dưỡng lâm sàng, cân nặng, điều trị bệnh chuyển hóa → ngoài phạm vi `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Lệ thuộc đồ ngọt/thức ăn nhanh, bỏ bữa sáng. `[Bản HC 23/11]`
+  - Uể oải hoặc tăng động mất kiểm soát sau khi tiêu thụ nhiều đường. `[Bản HC 23/11]`
 
 ### THAN-02 — Giấc ngủ & Nhịp sinh học
 
@@ -42,6 +55,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Chất lượng và thời lượng ngủ theo lứa tuổi `[T1 P2]`
+  - Tính nhất quán của nhịp sinh học (giờ cố định, ánh sáng sáng sớm, ngắt ánh sáng xanh) `[T1 P2]`
+- **Không bao gồm:**
+  - Thói quen dùng thiết bị → DS-08 `[spec 23/11]`
+  - Chẩn đoán rối loạn giấc ngủ → ngoài phạm vi `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Thức khuya dùng điện thoại, khó vào giấc. `[Bản HC 23/11]`
+  - Ngủ dậy mệt mỏi, phải gọi nhiều lần mới thức, ngủ gật trên lớp. `[Bản HC 23/11]`
 
 ### THAN-03 — Vận động & Năng lực thể chất
 
@@ -52,6 +76,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Tên trong Cẩm nang:** Vận động & Giải độc thần kinh
+- **Bao gồm:**
+  - Sức bền tim mạch `[T1 P2]`
+  - Sức mạnh cơ bắp và xương khớp `[T1 P2]`
+  - Phối hợp vận động thô `[T1 P2]`
+- **Không bao gồm:**
+  - Tinh thần đồng đội, chiến thuật thi đấu trong thể thao → thuộc TT-03 & TT-04. `[Bản HC 23/11]`
+  - Vận động tinh, thăng bằng, cảm nhận cơ thể → THAN-04 `[Factor Registry v1.0.7]`
+- **Dấu hiệu cảnh báo:**
+  - Ngồi lì trước màn hình nhiều giờ, lười vận động. `[Bản HC 23/11]`
+  - Nhanh hụt hơi, sai tư thế ngồi học/làm việc, vụng về vận động cơ bản. `[Bản HC 23/11]`
 
 ### THAN-04 — Xử lý cảm giác & Điều phối cảm giác – vận động
 
@@ -62,6 +98,21 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Boundary Review / consolidated definition; see the status fields above.
+- **Nội dung chi tiết:** chưa duyệt
+- **Tên cũ:** Hệ thần kinh & Giác quan
+- **Bao gồm:**
+  - Tích hợp giác quan `[T1 P2]`
+  - Phân biệt, tổ chức, điều chỉnh thông tin từ các giác quan `[Factor Registry v1.0.6]`
+  - Phối hợp cảm giác với vận động, nhận biết cơ thể, thăng bằng `[Factor Registry v1.0.6]`
+  - Vận động tinh `[Factor Registry v1.0.6]`
+- **Không bao gồm:**
+  - Nhận diện cảm xúc phức tạp và tổn thương tâm lý → thuộc NM-02 (Tâm). `[Bản HC 23/11]`
+  - Điều hòa sự chú ý → TD-09 `[Factor Registry v1.0.6]`
+  - Điều hòa hệ thần kinh tự chủ (Autonomic Regulation): cơ chế sinh lý nền, không tính là năng lực riêng `[Factor Registry v1.0.6]`
+  - Gọi tên, điều tiết cảm xúc → TAM-02, TAM-03 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Nhạy cảm quá mức với tiếng ồn/ánh sáng, bồn chồn không ngồi yên. `[Bản HC 23/11]`
+  - Dễ giật mình hoặc căng cứng cơ thể khi gặp áp lực. `[Bản HC 23/11]`
 
 ### THAN-05 — Sinh tồn & Bảo vệ cơ thể
 
@@ -72,6 +123,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Existing baseline; consolidated definition, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** ⚑
+- **Bao gồm:**
+  - Vệ sinh cá nhân và phòng ngừa bệnh tật `[T1 P2]`
+  - Kỹ năng sinh tồn vật lý: bơi, thoát hiểm, an toàn giao thông, sơ cứu `[T1 P2]`
+  - Ranh giới & tự bảo vệ thân thể. `[Tin nhắn 23/11 · Bản HC 23/11]`
+- **Không bao gồm:**
+  - An toàn thông tin trên không gian mạng → thuộc DS-07. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Chưa biết bơi, thiếu ý thức giữ gìn vệ sinh. `[Bản HC 23/11]`
+  - Không nhận diện được nguy hiểm vật lý xung quanh, hoảng loạn khi gặp sự cố. `[Bản HC 23/11]`
 
 ### TAM-01 — Sự gắn bó & An toàn tâm lý
 
@@ -82,6 +144,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** ⚑
+- **Bao gồm:**
+  - Niềm tin cơ bản với gia đình/thầy cô. `[Bản HC 23/11]`
+  - Vùng an toàn tâm lý dám thử & sai. `[Bản HC 23/11]`
+  - Khả năng kết nối trực tiếp mặt đối mặt. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng giao tiếp, đàm phán và làm việc nhóm → thuộc TT-03. `[Bản HC 23/11]`
+  - Xâm hại thân thể → THAN-05 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Thu mình, sợ hãi người lớn, giấu giếm lỗi sai vì sợ bị phạt. `[Bản HC 23/11]`
+  - Khó kết bạn hoặc lệ thuộc quá mức vào sự công nhận bên ngoài. `[Bản HC 23/11]`
 
 ### TAM-02 — Tự nhận thức nội tâm
 
@@ -92,6 +166,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row, extended with the Product Owner message of 25/11/2026.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Gọi tên chính xác cảm xúc (vốn từ cảm xúc). `[Bản HC 23/11]`
+  - Nhận diện điểm mạnh, điểm yếu, nhu cầu ngầm. `[Bản HC 23/11]`
+  - Quan sát phản ứng tự động của bản thân. `[Bản HC 23/11]`
+  - Sự tự tin bên trong: nhận ra giá trị và năng lực của bản thân, hình ảnh bản thân (kể cả về cơ thể) `[Tin nhắn 25/11]`
+- **Không bao gồm:**
+  - Tự tin khi nói, biểu đạt trước người khác → GT-02 `[Tin nhắn 25/11]`
+- **Dấu hiệu cảnh báo:**
+  - Không diễn đạt được mình đang cảm thấy gì, hay nói "con không biết". `[Bản HC 23/11]`
+  - Phản ứng bộc phát mà không hiểu nguyên nhân. `[Bản HC 23/11]`
 
 ### TAM-03 — Điều tiết & Quản lý cảm xúc
 
@@ -102,6 +187,21 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Tên trong Cẩm nang:** Điều tiết cảm xúc & Sự chú ý
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Hạ nhiệt cơn giận và lo âu tức thì. `[Bản HC 23/11]`
+  - Chịu đựng sự nhàm chán (Boredom Tolerance). `[Bản HC 23/11]`
+  - Chọn cách phù hợp để điều hòa phản ứng cảm xúc trong bối cảnh `[Factor Registry v1.0.6]`
+- **Không bao gồm:**
+  - Quản lý thời gian làm việc và sắp xếp thứ tự ưu tiên → thuộc TQ-03. `[Bản HC 23/11]`
+  - Điều hòa sự chú ý → TD-09 `[Factor Registry v1.0.6]`
+  - Cân bằng sử dụng công nghệ số → DS-08 `[Factor Registry v1.0.6]`
+  - Kỷ luật làm việc → TQ-01 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hay la hét, đập đồ, nói lời tổn thương khi tức giận. `[Bản HC 23/11]`
+  - Bồn chồn mất tập trung nếu không có điện thoại/video ngắn. `[Bản HC 23/11]`
 
 ### TAM-04 — Khả năng phục hồi tâm lý
 
@@ -112,6 +212,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Chấp nhận thất bại và sự không hoàn hảo. `[Bản HC 23/11]`
+  - Tiêu hóa nỗi buồn, tổn thương tâm lý. `[Bản HC 23/11]`
+  - Tư duy phát triển (Growth Mindset). `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng phân tích tìm nguyên nhân gốc rễ sự cố kỹ thuật → thuộc TD-06. `[Bản HC 23/11]`
+  - Kiên trì theo mục tiêu → TQ-04 `[spec 23/11]`
+  - Điều chỉnh cách làm khi hoàn cảnh thay đổi → DS-03 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Khóc lóc, suy sụp kéo dài khi bị điểm kém hoặc thua cuộc. `[Bản HC 23/11]`
+  - Tâm lý cầu toàn cực đoan (thà không làm chứ không chịu làm sai). `[Bản HC 23/11]`
 
 ### TAM-05 — Sự bình an, Lòng biết ơn & Niềm vui sống
 
@@ -122,6 +234,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Thực hành lòng biết ơn hàng ngày. `[Bản HC 23/11]`
+  - Tách giá trị bản thân khỏi so sánh mạng xã hội. `[Bản HC 23/11]`
+  - Nghi thức ngắt kết nối số (Digital Detox). `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Các hoạt động thiện nguyện và đóng góp cộng đồng bên ngoài → thuộc DUC-03 & DUC-05. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hay than phiền, đố kỵ, tự ti khi nhìn người khác trên mạng xã hội. `[Bản HC 23/11]`
+  - Luôn cảm thấy thiếu thốn và bất mãn. `[Bản HC 23/11]`
 
 ### DUC-01 — Trung thực & Chính trực
 
@@ -132,6 +255,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Nói thật và giữ lời hứa. `[Bản HC 23/11]`
+  - Liêm chính trí tuệ (không gian lận, không sao chép AI). `[Bản HC 23/11]`
+  - Nhất quán khi không có người giám sát. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng kiểm chứng tin giả trên mạng → thuộc TD-03 (Tư duy phản biện). `[Bản HC 23/11]`
+  - Kỹ năng dùng AI → DS-06 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hệ quả: Nói dối để né trách nhiệm; sống hai mặt; dễ thỏa hiệp với cái sai; mất niềm tin. `[T3 P2]`
+  - Dấu hiệu: Chép bài bạn hoặc dùng AI làm hộ bài tập rồi nhận là của mình. `[Bản HC 23/11]`
 
 ### DUC-02 — Trách nhiệm & Nghĩa vụ
 
@@ -142,6 +277,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Phần trách nhiệm tách từ KNL #15 `[Tin nhắn 23/11]`
+  - Dám nhận lỗi không đổ thừa. `[Bản HC 23/11]`
+  - Hoàn thành bổn phận với bản thân và gia đình. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng điều phối, phân công công việc cho nhóm → thuộc GT-05 (Dẫn dắt). `[Bản HC 23/11]`
+  - Tự điều chỉnh hành vi của mình → TQ-01 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Hệ quả: Tâm lý nạn nhân, luôn đổ lỗi; thiếu cam kết; đùn đẩy trách nhiệm. `[T3 P2]`
+  - Dấu hiệu: Luôn tìm lý do đổ lỗi ("Tại bạn...", "Tại thời tiết..."), bỏ dở nhiệm vụ. `[Bản HC 23/11]`
 
 ### DUC-03 — Lòng trắc ẩn & Thấu cảm xã hội
 
@@ -152,6 +298,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Tên trong Cẩm nang:** Lòng trắc ẩn & Đạo đức số
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Nhận diện và xoa dịu nỗi đau người khác. `[Bản HC 23/11]`
+  - Ứng xử nhân văn trên không gian mạng ẩn danh (Đạo đức số). `[Bản HC 23/11]`
+  - Tinh thần sẻ chia, giúp đỡ cộng đồng. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng lắng nghe phân tích thông tin trong giao tiếp → thuộc GT-01. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hệ quả: Vô cảm, ích kỷ; dễ thao túng hoặc làm tổn thương người khác. `[T3 P2]`
+  - Dấu hiệu: Cười cợt trên nỗi đau người khác, bắt nạt hoặc công kích trên mạng. `[Bản HC 23/11]`
 
 ### DUC-04 — Tôn trọng & Công bằng
 
@@ -162,6 +320,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Tôn trọng ranh giới cơ thể, tài sản và quyền riêng tư. `[Bản HC 23/11]`
+  - Tôn trọng sự khác biệt về tính cách, văn hóa. `[Bản HC 23/11]`
+  - Hành xử công tâm, tuân thủ luật chơi chung. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng đàm phán thương lượng lợi ích → thuộc GT-04. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hệ quả: Áp đặt, phân biệt đối xử, xâm phạm ranh giới; định kiến hoặc bắt nạt. `[T3 P2]`
+  - Dấu hiệu: Ngắt lời, xâm phạm đồ đạc người khác, kỳ thị bạn bè khác biệt. `[Bản HC 23/11]`
 
 ### DUC-05 — Mục đích sống & Cống hiến (Ikigai)
 
@@ -172,6 +341,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Lớp gốc rễ của định hướng nghề: Mình là ai? Muốn giải quyết vấn đề gì cho xã hội? Giá trị nào không đánh đổi? `[Tin nhắn 23/11]`
+  - Ý thức cống hiến cho gia đình, xã hội, thiên nhiên. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Hoạch định lộ trình học tập và chọn trường/nghề cụ thể → thuộc DS-01 & TT-04. `[Bản HC 23/11]`
+  - Lộ trình chọn nghề → TQ-02, DS-01 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hệ quả: Sống vô định, trống rỗng; chạy theo giá trị bề nổi. `[T3 P2]`
+  - Dấu hiệu: Sống thụ động, không có mối quan tâm nào ngoài giải trí nhất thời. `[Bản HC 23/11]`
 
 ### TQ-01 — Kỷ luật bản thân
 
@@ -182,6 +361,19 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1 & Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Duy trì thói quen tốt đều đặn. `[Bản HC 23/11]`
+  - Kiểm soát yếu tố gây xao nhãng. `[Bản HC 23/11]`
+  - Tự giám sát hành vi không cần nhắc nhở. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Điều tiết cảm xúc → TAM-03 `[spec 23/11]`
+  - Điều khiển sự chú ý → TD-09 `[Registry 24/12]`
+  - Nhận trách nhiệm với lựa chọn, nghĩa vụ → DUC-02 `[Registry 24/12]`
+  - Cân bằng sử dụng công nghệ số → DS-08 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Thường xuyên bỏ dở việc cần làm để lướt mạng/chơi game. `[Bản HC 23/11]`
+  - Chỉ hoàn thành nhiệm vụ khi có người giám sát. `[Bản HC 23/11]`
 
 ### TQ-02 — Thiết lập mục tiêu & Lập kế hoạch
 
@@ -192,6 +384,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Xác định mục tiêu đo lường được. `[Bản HC 23/11]`
+  - Chia nhỏ đầu việc (Task breakdown). `[Bản HC 23/11]`
+  - Sắp xếp trình tự thực hiện. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Điều phối ngân sách, nhân lực và rủi ro của dự án tập thể → thuộc DS-02. `[Bản HC 23/11]`
+  - Quyết định chọn phương án → DS-01 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Làm việc cảm tính, không có danh sách việc cần làm. `[Bản HC 23/11]`
+  - Dễ choáng ngợp trước nhiệm vụ lớn vì không biết bắt đầu từ đâu. `[Bản HC 23/11]`
 
 ### TQ-03 — Quản lý thời gian
 
@@ -202,6 +405,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Xác định thứ tự ưu tiên. `[Bản HC 23/11]`
+  - Ước lượng thời gian thực hiện. `[Bản HC 23/11]`
+  - Chống lại sự dồn việc (nước đến chân mới nhảy). `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Phần năng lượng sinh học (giấc ngủ, hồi phục thể lực) → thuộc THAN-02 & THAN-03. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Luôn trong tình trạng trễ hẹn, thiếu thời gian cho việc quan trọng. `[Bản HC 23/11]`
+  - Tốn nhiều giờ cho việc vô bổ. `[Bản HC 23/11]`
 
 ### TQ-04 — Kiên trì & Hoàn tất mục tiêu
 
@@ -212,6 +426,14 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Duy trì nỗ lực qua giai đoạn nhàm chán. `[Bản HC 23/11]`
+  - Hoàn thành trọn vẹn cam kết đã bắt đầu. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Khả năng phục hồi tâm lý sau cú sốc hoặc tổn thương tinh thần → thuộc TAM-04. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Có rất nhiều dự định hoặc sở thích mới nhưng tất cả đều bỏ dở sau vài ngày/tuần. `[Bản HC 23/11]`
 
 ### TD-01 — Tò mò
 
@@ -222,6 +444,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Chủ động đặt câu hỏi "Tại sao?", "Như thế nào?". `[Bản HC 23/11]`
+  - Hứng thú khám phá điều chưa biết ngoài khuôn khổ bắt buộc. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng tìm và chọn lọc tài liệu → TD-07 `[spec 23/11]`
+  - Tư duy phản biện → TD-03 `[Registry 24/12]`
+  - Tư duy sáng tạo → TD-04 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Thờ ơ với thế giới xung quanh, chỉ học đúng những gì bị ép thi cử. `[Bản HC 23/11]`
+  - Ngại tìm hiểu cái mới. `[Bản HC 23/11]`
 
 ### TD-02 — Ngôn ngữ & Đọc hiểu
 
@@ -232,6 +466,19 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🔧
+- **Bao gồm:**
+  - Đọc hiểu sâu, nắm bắt cấu trúc và ẩn ý văn bản. `[Bản HC 23/11]`
+  - Vốn từ vựng tư duy phong phú. `[Bản HC 23/11]`
+  - Năng lực tiếp cận ngoại ngữ. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ năng thuyết trình, đàm phán và ứng xử giao tiếp xã hội → thuộc TT-03. `[Bản HC 23/11]`
+  - Diễn đạt với người khác → GT-02 `[spec 23/11]`
+  - Lắng nghe thấu cảm → GT-01 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Đọc lướt không nắm được ý chính. `[Bản HC 23/11]`
+  - Vốn từ nghèo nàn khiến khó diễn đạt suy nghĩ phức tạp. `[Bản HC 23/11]`
 
 ### TD-03 — Tư duy phản biện
 
@@ -242,6 +489,19 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Kiểm chứng độ tin cậy nguồn tin. `[Bản HC 23/11]`
+  - Nhận diện lỗ hổng logic, ngụy biện. `[Bản HC 23/11]`
+  - Đánh giá vấn đề từ nhiều góc độ. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Nhận diện lừa đảo để tự bảo vệ → DS-07 `[spec 23/11]`
+  - Tư duy hệ thống, suy luận nhân – quả → TD-05 `[Registry 24/12]`
+  - Phân tích, giải quyết vấn đề → TD-06 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Tin ngay vào tin đồn/quảng cáo/kết quả AI mà không kiểm chứng. `[Bản HC 23/11]`
+  - Dễ bị dẫn dắt bởi cảm xúc đám đông. `[Bản HC 23/11]`
 
 ### TD-04 — Tư duy sáng tạo
 
@@ -252,6 +512,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Tư duy phân kỳ (nghĩ nhiều phương án). `[Bản HC 23/11]`
+  - Kết nối ý tưởng liên lĩnh vực. `[Bản HC 23/11]`
+  - Cải tiến cách làm cũ. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỹ thuật và sản phẩm nghệ thuật → TD-08 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Rập khuôn máy móc theo mẫu có sẵn. `[Bản HC 23/11]`
+  - Lúng túng nếu bị yêu cầu tự nghĩ ra cách làm khác. `[Bản HC 23/11]`
 
 ### TD-05 — Tư duy hệ thống & Logic
 
@@ -262,6 +532,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Suy luận logic nhân – quả. `[Bản HC 23/11]`
+  - Nhìn thấy sự liên kết giữa các bộ phận. `[Bản HC 23/11]`
+  - Dự đoán tác động dây chuyền. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Đánh giá luận cứ, bằng chứng → TD-03 `[Registry 24/12]`
+  - Giải quyết một vấn đề cụ thể → TD-06 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Hay nhầm lẫn nguyên nhân với kết quả. `[Bản HC 23/11]`
+  - Giải quyết việc này nhưng lại vô tình làm hỏng việc khác. `[Bản HC 23/11]`
 
 ### TD-06 — Phân tích & Giải quyết vấn đề
 
@@ -272,6 +553,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Xác định đúng trọng tâm vấn đề. `[Bản HC 23/11]`
+  - Tìm nguyên nhân gốc rễ. `[Bản HC 23/11]`
+  - Thử nghiệm và đánh giá giải pháp. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Quyết định trong đời sống → DS-01 `[spec 23/11]`
+  - Đánh giá luận cứ, bằng chứng → TD-03 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Gặp sự cố nhỏ là bối rối gọi người giúp đỡ. `[Bản HC 23/11]`
+  - Hay lặp lại cùng một lỗi sai do không tìm nguyên nhân gốc. `[Bản HC 23/11]`
 
 ### TD-07 — Kỹ năng tự học
 
@@ -282,6 +574,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Tự tìm kiếm và chọn lọc nguồn học. `[Bản HC 23/11]`
+  - Hệ thống hóa, tóm tắt kiến thức. `[Bản HC 23/11]`
+  - Tự kiểm tra mức độ hiểu sâu. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Kỷ luật giữ lịch học → TQ-01 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Không biết cách tự tìm tài liệu khi gặp kiến thức mới. `[Bản HC 23/11]`
+  - Học vẹt thuộc lòng nhưng không áp dụng được. `[Bản HC 23/11]`
 
 ### TD-08 — Cảm thụ thẩm mỹ & Nghệ thuật
 
@@ -292,6 +595,19 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Gate A scope, 2026-12-23
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Tên cũ:** Cảm thụ thẩm mỹ & nghệ thuật
+- **Bao gồm:**
+  - Nhận diện, diễn giải, thưởng thức giá trị thẩm mỹ, nghệ thuật `[Factor Registry v1.0.6]`
+  - Kỹ thuật thực hành nghệ thuật `[Factor Registry v1.0.6]`
+  - Sáng tạo, chỉnh sửa sản phẩm nghệ thuật `[Factor Registry v1.0.6]`
+  - Trình diễn, giới thiệu sản phẩm nghệ thuật `[Factor Registry v1.0.6]`
+- **Không bao gồm:**
+  - Tư duy sáng tạo nói chung → TD-04 `[Factor Registry v1.0.6]`
+  - Vận động tinh, phối hợp vận động chung → THAN-04, THAN-03 `[Factor Registry v1.0.6]`
+- **Dấu hiệu cảnh báo:**
+  - Chỉ làm theo mẫu có sẵn, ngại thử màu, chất liệu hay cách thể hiện khác `[AI soạn, chờ duyệt]`
+  - Chê sản phẩm của mình hoặc bỏ dở khi thấy chưa giống mẫu `[AI soạn, chờ duyệt]`
 
 ### TD-09 — Điều hòa sự chú ý
 
@@ -302,6 +618,20 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Boundary Review / consolidated definition; see the status fields above.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Chủ động định hướng, duy trì sự chú ý phù hợp với mục tiêu và yêu cầu tình huống `[Factor Registry v1.0.5]`
+  - Lựa chọn, chuyển đổi sự chú ý phù hợp với mục tiêu và yêu cầu tình huống `[Factor Registry v1.0.5]`
+  - Lọc bỏ thông tin gây xao nhãng không liên quan `[Factor Registry v1.0.5]`
+- **Không bao gồm:**
+  - Điều tiết cảm xúc → TAM-03 `[Factor Registry v1.0.5]`
+  - Điều chỉnh hành vi thực thi (kỷ luật hành vi) → TQ-01 `[Factor Registry v1.0.5]`
+  - Cân bằng sử dụng công nghệ số (Digital Wellbeing) → DS-08 `[Factor Registry v1.0.5]`
+  - Xử lý cảm giác, điều phối cảm giác – vận động → THAN-04 `[Factor Registry v1.0.5]`
+  - Inhibitory Control: không đồng nhất với TD-09 `[Factor Registry v1.0.5]`
+- **Dấu hiệu cảnh báo:**
+  - Hay bỏ dở việc đang làm vì tiếng động, người qua lại hoặc ý nghĩ khác `[AI soạn, chờ duyệt]`
+  - Khó chuyển sang việc mới khi cần, hoặc phải nhắc nhiều lần mới quay lại việc đang làm `[AI soạn, chờ duyệt]`
 
 ### GT-01 — Lắng nghe thấu cảm
 
@@ -312,6 +642,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Duy trì sự chú ý, không ngắt lời. `[Bản HC 23/11]`
+  - Xác nhận lại ý hiểu. `[Bản HC 23/11]`
+  - Nắm bắt cảm xúc và nhu cầu đối phương. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Lòng quan tâm → DUC-03 `[spec 23/11]`
+  - Diễn đạt suy nghĩ của mình → GT-02 `[Registry 24/12]`
+  - Đánh giá lập luận của người khác → TD-03 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Thường xuyên ngắt lời, vội vàng phán xét hoặc khuyên bảo khi người khác chưa nói hết câu. `[Bản HC 23/11]`
 
 ### GT-02 — Giao tiếp & Diễn đạt
 
@@ -322,6 +663,18 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Diễn đạt nói và viết có cấu trúc. `[Bản HC 23/11]`
+  - Điều chỉnh ngôn ngữ theo đối tượng. `[Bản HC 23/11]`
+  - Sử dụng ngôn ngữ cơ thể tự tin. `[Bản HC 23/11]`
+  - Sự tự tin khi biểu đạt trước người khác: giọng nói, ánh mắt, ngôn ngữ cơ thể, nói trước nhóm `[Tin nhắn 25/11]`
+- **Không bao gồm:**
+  - Ngôn ngữ nền → TD-02 `[spec 23/11]`
+  - Lắng nghe, hiểu người nói → GT-01 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Nói vòng vo khó hiểu, viết tin nhắn/email cụt lủn thiếu thông tin. `[Bản HC 23/11]`
+  - Ngại trình bày ý kiến trước tập thể. `[Bản HC 23/11]`
 
 ### GT-03 — Hợp tác & Làm việc nhóm
 
@@ -332,6 +685,15 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Thực hiện đúng vai trò được giao. `[Bản HC 23/11]`
+  - Chủ động hỗ trợ đồng đội. `[Bản HC 23/11]`
+  - Tận dụng thế mạnh đa dạng của nhóm. `[Bản HC 23/11]`
+- **Không bao gồm:** chưa thấy ranh giới dễ nhầm
+- **Dấu hiệu cảnh báo:**
+  - Thích làm một mình, hay chỉ trích cách làm của bạn cùng nhóm. `[Bản HC 23/11]`
+  - Thiếu tinh thần hỗ trợ chung. `[Bản HC 23/11]`
 
 ### GT-04 — Đàm phán & Giải quyết xung đột
 
@@ -342,6 +704,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Đối thoại ôn hòa trên tinh thần tôn trọng. `[Bản HC 23/11]`
+  - Tìm kiếm điểm chung (Win-Win). `[Bản HC 23/11]`
+  - Kiểm soát cái tôi khi tranh luận. `[Bản HC 23/11]`
+- **Không bao gồm:** chưa thấy ranh giới dễ nhầm
+- **Dấu hiệu cảnh báo:**
+  - Dễ cãi vã gay gắt, dùng lời lẽ công kích cá nhân khi bất đồng. `[Bản HC 23/11]`
+  - Hoặc im lặng giữ ấm ức kéo dài. `[Bản HC 23/11]`
 
 ### GT-05 — Dẫn dắt
 
@@ -352,6 +724,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Kỹ năng điều phối đội nhóm `[Tin nhắn 23/11]`
+  - Truyền cảm hứng và động lực. `[Bản HC 23/11]`
+  - Trao quyền và hỗ trợ thành viên. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Đạo đức, trung thực, trách nhiệm → Đức `[Tin nhắn 23/11]`
+  - Trách nhiệm cá nhân → DUC-02 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Đứng vai trò trưởng nhóm nhưng ôm đồm làm hết hoặc chỉ biết ra lệnh mà không hỗ trợ thành viên. `[Bản HC 23/11]`
 
 ### DS-01 — Ra quyết định
 
@@ -362,6 +744,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Lớp thực thi của định hướng nghề (hoạch định nghề, khám phá thị trường). `[Tin nhắn 23/11 · Bản HC 23/11]`
+  - Phân tích lợi – hại và rủi ro. `[Bản HC 23/11]`
+  - Dứt khoát lựa chọn thay vì chần chừ. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Giá trị không đánh đổi → DUC-05 `[spec 23/11]`
+  - Phân tích, giải quyết vấn đề → TD-06 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Do dự kéo dài không dám chọn. `[Bản HC 23/11]`
+  - Hoặc quyết định vội vàng theo số đông rồi hối hận, đổ lỗi. `[Bản HC 23/11]`
 
 ### DS-02 — Quản lý dự án & Nguồn lực
 
@@ -372,6 +765,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 2
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Theo dõi tiến độ và chất lượng. `[Bản HC 23/11]`
+  - Phân bổ và tối ưu nguồn lực. `[Bản HC 23/11]`
+  - Dự phòng rủi ro thực thi. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Chỉ lập danh sách việc cần làm cá nhân đơn giản → thuộc TQ-02. `[Bản HC 23/11]`
+  - Tiền → DS-05 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Triển khai việc lớn lộn xộn, thường xuyên vượt ngân sách/thời gian dự kiến. `[Bản HC 23/11]`
+  - Thiếu sự chuẩn bị dự phòng. `[Bản HC 23/11]`
 
 ### DS-03 — Thích nghi & Linh hoạt
 
@@ -382,6 +786,15 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Bình tĩnh trước biến động bất ngờ. `[Bản HC 23/11]`
+  - Sẵn sàng thử nghiệm cách làm mới. `[Bản HC 23/11]`
+  - Xoay chuyển kế hoạch linh hoạt. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Hồi phục cảm xúc → TAM-04 `[spec 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Hoang mang, phản kháng mạnh mẽ khi thay đổi môi trường, lịch trình hoặc cách làm quen thuộc. `[Bản HC 23/11]`
 
 ### DS-04 — Tự lập sinh hoạt
 
@@ -392,6 +805,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Bao gồm:**
+  - Tự vệ sinh, ăn mặc, dọn dẹp không gian riêng. `[Bản HC 23/11]`
+  - Tự chuẩn bị đồ dùng cá nhân. `[Bản HC 23/11]`
+  - Thực hiện các giao dịch đời sống cơ bản. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Các kỹ năng sinh tồn trong tình huống khẩn cấp y tế hoặc thiên tai → thuộc THAN-05. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Lớn nhưng vẫn chờ người khác nhắc nhở/làm hộ việc cá nhân cơ bản. `[Bản HC 23/11]`
+  - Không gian học tập/sinh hoạt bừa bộn. `[Bản HC 23/11]`
 
 ### DS-05 — Quản lý tài chính cá nhân
 
@@ -402,6 +825,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Phân biệt "cần" và "muốn". `[Bản HC 23/11]`
+  - Ghi chép thu chi và lập ngân sách. `[Bản HC 23/11]`
+  - Tiết kiệm và tích lũy dài hạn. `[Bản HC 23/11]`
+- **Không bao gồm:** chưa thấy ranh giới dễ nhầm
+- **Dấu hiệu cảnh báo:**
+  - Tiêu xài hết sạch tiền ngay khi có, mua sắm bốc đồng theo cảm xúc. `[Bản HC 23/11]`
+  - Không có thói quen tiết kiệm. `[Bản HC 23/11]`
 
 ### DS-06 — Sử dụng công nghệ & AI
 
@@ -412,6 +845,16 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Làm chủ công cụ số, tư duy thiết kế (lập trình, làm game, thiết kế 3D, ứng dụng AI) `[Tin nhắn 23/11]`
+  - Tự động hóa tác vụ lặp lại. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Việc dùng AI để gian lận bài tập → thuộc DUC-01. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Chỉ biết dùng thiết bị số để xem video/chơi game giải trí. `[Bản HC 23/11]`
+  - Lúng túng trước các công cụ hỗ trợ học tập/làm việc. `[Bản HC 23/11]`
 
 ### DS-07 — An toàn thông tin & Văn hóa số
 
@@ -422,6 +865,17 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** — (no separate boundary decision)
 - **Source status:** Historical Factor source row; wording normalized.
+- **Nội dung chi tiết:** chưa duyệt
+- **Nhãn:** ⚑ 🌐
+- **Bao gồm:**
+  - An toàn trên không gian mạng `[Tin nhắn 22/11]`
+  - Bảo mật tài khoản, quyền riêng tư. `[Bản HC 23/11]`
+  - Kiểm soát dấu chân số (Digital Footprint). `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Lòng trắc ẩn tự nhiên đối với con người → thuộc DUC-03. `[Bản HC 23/11]`
+- **Dấu hiệu cảnh báo:**
+  - Chia sẻ công khai thông tin nhạy cảm, dùng mật khẩu yếu. `[Bản HC 23/11]`
+  - Dễ bấm vào link lạ hoặc bình luận thiếu văn minh trên mạng. `[Bản HC 23/11]`
 
 ### DS-08 — Cân bằng số
 
@@ -432,6 +886,19 @@ Since v1.0.6 each Factor has two independent fields in place of `Review status`:
 - **Definition Status:** Approved — Product Owner, 2026-12-24
 - **Boundary Status:** Accepted — Boundary Review Cụm 1
 - **Source status:** Factor Definition Review v0.1 wording, accepted by the Product Owner on 2026-12-24.
+- **Nội dung chi tiết:** chưa duyệt
+- **Tên cũ:** Cân bằng số (Digital Wellbeing)
+- **Nhãn:** 🌐
+- **Bao gồm:**
+  - Kiểm soát thời lượng dùng thiết bị. `[Bản HC 23/11]`
+  - Thực hành ngắt kết nối số chủ động. `[Bản HC 23/11]`
+  - Ưu tiên tương tác đời thực. `[Bản HC 23/11]`
+- **Không bao gồm:**
+  - Các tác động sinh học thuần túy của ánh sáng xanh lên giấc ngủ → thuộc THAN-02. `[Bản HC 23/11]`
+  - Điều khiển sự chú ý → TD-09 `[Registry 24/12]`
+- **Dấu hiệu cảnh báo:**
+  - Nghiện điện thoại/mạng xã hội, bồn chồn khi không có internet. `[Bản HC 23/11]`
+  - Để thế giới ảo lấn át hoàn toàn sinh hoạt thực. `[Bản HC 23/11]`
 
 ## 2A. Provenance and approval clarification
 
@@ -556,3 +1023,47 @@ A complete 41-Factor definition review has been performed. The findings, six pro
 - TD-08 is approved with the Gate A wording above. The rewrite in Factor Definition Review v0.1 (git history) §3.4 and a new English label are not adopted.
 - Factor IDs, names, Pillars, Components and Targets are unchanged.
 - Approval of definitions does not freeze the taxonomy: age applicability and Target operationalization remain open.
+
+---
+
+## Phụ lục A. Yếu tố hay đi cùng nhau
+
+Để gợi ý chung khi phụ huynh hỏi một vấn đề. Bản đầu 23/11/2026, người soạn: AI, chưa duyệt.
+
+| Tình huống thường gặp | Yếu tố liên quan |
+|---|---|
+| Thức khuya, sáng không dậy nổi | THAN-02 ↔ TQ-03 ↔ DS-08 |
+| Không tập trung làm bài | TD-09 ↔ TQ-01 ↔ THAN-02 ↔ DS-08 |
+| Sợ sai, bỏ cuộc | TAM-04 ↔ TQ-04 ↔ TAM-01 |
+| Chép bài bằng AI | DUC-01 ↔ TD-07 ↔ DS-06 |
+| Cãi nhau với bạn | TAM-03 ↔ GT-04 ↔ DUC-03 |
+| Chọn ngành, chọn nghề | DUC-05 ↔ TQ-02 ↔ DS-01 ↔ TD-07 |
+| Lười đọc | TD-01 ↔ TD-02 ↔ DS-08 |
+
+TD-02 Ngôn ngữ & Đọc hiểu còn là công cụ cho mọi trụ cột: khi TAM-02, GT-02, GT-04 hay DUC-01 chậm, nên kiểm tra TD-02 trước.
+
+## Phụ lục B. Bảng đổi mã từ bản cũ (spec v2)
+
+| Mã v2 | Mã chuẩn | Ghi chú |
+|---|---|---|
+| THAN-01…05, TAM-01…05, DUC-01…05 | Giữ nguyên | |
+| *(mới)* | TD-01 Tò mò | |
+| TD-06 Ngôn ngữ | TD-02 | |
+| TD-01 Phản biện | TD-03 | |
+| TD-02 Sáng tạo | TD-04 | |
+| TD-03 Hệ thống & logic | TD-05 | |
+| TD-04 Giải quyết vấn đề | TD-06 | |
+| TD-05 Tự học | TD-07 | |
+| *(mới, 24/11/2026)* | TD-08 Cảm thụ thẩm mỹ & nghệ thuật | Thêm 24/11/2026 |
+| *(mới, 24/12/2026)* | TD-09 Điều hòa sự chú ý | Thêm 24/12/2026 (D-97) |
+| TT-01…05 (Tương tác) | GT-01…05 | Đổi tiền tố |
+| TQ-01 Kỷ luật | TQ-01 | |
+| TQ-02 Mục tiêu, kế hoạch & thời gian | TQ-02 + TQ-03 | Tách đôi |
+| TQ-03 Ra quyết định | DS-01 | Chuyển sang TT-04 |
+| TQ-04 Quản lý nguồn lực | DS-02 | Chuyển sang TT-04 |
+| TQ-05 Thích nghi & kiên trì | TQ-04 (kiên trì) + DS-03 (thích nghi) | Tách đôi |
+| DS-01 Tự lập | DS-04 | |
+| DS-02 Tài chính | DS-05 | |
+| DS-03 Công nghệ & AI | DS-06 | |
+| DS-04 An toàn số | DS-07 | |
+| DS-05 Cân bằng số | DS-08 | |
