@@ -29,16 +29,10 @@ export function bam(c: HoSoCon, khoa: string): number {
   return (h ^ (h >>> 13)) >>> 0;
 }
 
-/**
- * [suy ra] Độ hợp tuổi: 0 giữa khoảng, 1 sát mép, 2 lệch (vùng thử, hoặc hoạt động trẻ nhỏ với con lớn).
- * Kho phần lớn để trống tuổi trên, nên hoạt động bắt đầu từ ≤ 4 tuổi coi là hợp đến 11, từ 5 tuổi đến 14.
- */
+/** Độ hợp tuổi theo Tuổi Phù Hợp (QD-59): 0 trong khoảng, 1 năm cuối của khoảng [suy ra], 2 ngoài khoảng (app không tự gợi ý). */
 export function phuHop(c: HoSoCon, b: BienThe): number {
-  const tu = b.tuoi_tu ?? 3;
-  if (c.tuoi < tu) return 2;
-  const den = b.tuoi_den ?? (tu <= 4 ? 11 : tu === 5 ? 14 : 99);
-  if (c.tuoi > den) return 2;
-  return c.tuoi === tu || (b.tuoi_den !== null && c.tuoi === den) ? 1 : 0;
+  if (c.tuoi < b.hop_tu || c.tuoi > b.hop_den) return 2;
+  return c.tuoi === b.hop_den && b.hop_den < 18 ? 1 : 0;
 }
 
 export const VUOT_CHI = 'vượt mức chi của nhà';
@@ -73,7 +67,7 @@ export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
 /** Mỗi hoạt động một biến thể hợp tuổi: mặc định → biến thể phù hợp khác → vùng thử có điều kiện (4.2). */
 export function thuTuBienThe(c: HoSoCon, g: GiaDinh, maHd: string): UngVien[] {
   const hop = (kho().theoHd.get(maHd) ?? []).filter((b) => lyDoLoai(c, g, b) === null);
-  const hang = (b: BienThe) => (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu ? 2 : b.mac_dinh ? 0 : 1);
+  const hang = (b: BienThe) => (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu ? 2 : phuHop(c, b) === 2 ? 1.5 : b.mac_dinh ? 0 : 1);
   return hop.sort((a, b) => hang(a) - hang(b) || a.ma.localeCompare(b.ma))
     .map((bt) => ({ bt, dieuKien: hang(bt) === 2 ? bt.dieu_kien_thu ?? undefined : undefined }));
 }

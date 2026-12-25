@@ -23,7 +23,7 @@ Thanh dưới có 3 tab:
 | Lớp | Ai quyết | Nội dung |
 |---|---|---|
 | Sàn | Công cụ tự động xếp lịch giữ; bố mẹ sửa tay thì chỉ có dòng trạng thái. **Ngưỡng cứng giờ ngủ** và lớp an toàn: không ai vượt | Ngủ đủ mức khuyến nghị theo tuổi, không dưới ngưỡng cứng (tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ); sau giờ học có ít nhất 15 phút chơi tự do, tính sau khi trừ di chuyển; hai khối học thuần nghỉ 15–30 phút, di chuyển không tính là nghỉ; không bỏ bữa; không phạt thể chất; không dùng đồ ăn để thưởng hay phạt. Chi tiết: mục C của `algo.quy-tac-lap-lich.md` |
-| Quỹ thời gian | Tài khoản subscribe: bố mẹ chỉnh **Family bar**; con được đề xuất. Không subscribe: Standard bar do app quy định, chỉ để hiện dòng trạng thái | Family bar là **tỷ lệ** học tập / rèn luyện-phát triển / thư giãn, cộng giờ ngủ và mức tối đa màn hình, hai cột ngày đi học và cuối tuần; app quy ra giờ. Ăn uống, vệ sinh và di chuyển nằm ngoài tỷ lệ. Công cụ được xê dịch ±30 phút khi xếp lịch (mục D của `algo.quy-tac-lap-lich.md`). Bảng 6 nhóm ở mục 2 là cách hiển thị trên thanh 24 giờ |
+| Quỹ thời gian | Tài khoản subscribe: bố mẹ chỉnh **Family bar**; con được đề xuất. Không subscribe: Standard bar do app quy định, chỉ để hiện dòng trạng thái | Family bar là **tỷ lệ** Học tập / Rèn luyện / Giải trí cho ngày đi học, cuối tuần và hè, cộng giờ ngủ (ô riêng) và mức tối đa màn hình; app nhân ra giờ. Sinh hoạt (ăn, tắm, di chuyển) là ô riêng, không chỉnh (QD-70). Công cụ được xê dịch ±30 phút khi xếp lịch (mục D của `algo.quy-tac-lap-lich.md`). Bảng 6 nhóm ở mục 2 là cách hiển thị trên thanh 24 giờ |
 | Thứ tự trong ngày | Pal | Nghỉ phục hồi trước khi học, thùng tải theo hỗn hợp của từng khối (F2, F3), thứ tự ưu tiên khi các khối tranh nhau (F9), không lấp mọi khoảng hở (F8), chia phiên học theo độ tập trung, khoảng cách bữa, khối nhẹ trước giờ ngủ. Pal tự sửa lỗi thứ tự, không hỏi lại phụ huynh |
 
 3. **Màu cảnh báo chỉ hiện ở bảng quỹ thời gian.** Lịch chi tiết không có màu. Cảnh báo là **một dòng chữ có biểu tượng, nằm ngay dưới ô nhập**, gồm số hiện tại, mốc tham khảo và nguồn. Mốc chưa có nguồn thì ghi "mặc định của Pal". Không dùng hộp thoại bật lên.
@@ -31,6 +31,8 @@ Thanh dưới có 3 tab:
 5. **Tín hiệu mới từ con không tính là nhắc lại.** Ví dụ: con báo "Rất mệt" nhiều ngày liền, báo đói, than không có thời gian chơi. Pal báo bố mẹ theo **xu hướng**, không chép nguyên văn lời con, kèm một đề xuất cụ thể. Riêng mệt: chỉ tổng hợp trong báo cáo cuối tuần, không báo lẻ tẻ (D-03; quy tắc L2).
 
 ## 2. Quỹ thời gian: 6 nhóm
+
+> **26/12/2026 (QD-70):** bảng 6 nhóm dưới đây dùng để nhập số liệu và cảnh báo. Khi hiện Family bar thì gộp thành 5 phần: Ngủ; Sinh hoạt (ăn, tắm, di chuyển); Học tập (cả giờ ở trường, bài tập, học ở nhà); Rèn luyện (hoạt động đề xuất, học thêm, tập luyện, chơi cả nhà cuối tuần); Giải trí (chơi tự do kể cả màn hình, nghỉ ở nhà). Chỗ nào khác nhau thì theo `algo.quy-tac-lap-lich.md` mục D.
 
 | Nhóm | Gồm | Không gồm |
 |---|---|---|

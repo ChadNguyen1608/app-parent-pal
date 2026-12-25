@@ -8,6 +8,7 @@ import { writeFileSync } from 'node:fs';
 import { loTrinh, xepLich } from '../../algo/src/index.ts';
 import type { HoSoCon, Khoi, MucKyNang, NgayKetQua, NgayTuan, SuKienTuan, YeuCau } from '../../algo/src/types.ts';
 import { kho } from '../../algo/src/du-lieu.ts';
+import { barMacDinh, mucBar, phutBar } from '../../algo/src/family-bar.ts';
 import { laTapThe } from '../../algo/src/choi-tap-the.ts';
 import { BOI_CUA, caDaiHan, daDangKyBoi } from './ba-ca.ts';
 import { laHd, ngan, soPhut } from './bao-cao.ts';
@@ -64,6 +65,8 @@ interface TuanCo { tu: number; doan: Doan; loai: string; ngay: NgayKetQua[] }
 const loi: string[] = [], tuanCo: TuanCo[] = [];
 cacDoan().forEach((d, i) => {
   const yc = yeuCau(d, i), kq = xepLich(yc);
+  // XEM=<ngày đầu đoạn> in hai ngày cuối tuần; LOI=1 in từng lỗi.
+  if (process.env.XEM === iso(d.tu)) for (const g of kq.phuongAn[0].tuan[0].con[yc.cacCon[0].id].slice(5)) console.log(g.khoi.map((k) => `${gio(k.tu)} ${k.loai} ${k.ten}`).join(' | '));
   if (!kq.phuongAn.length) throw new Error(`${iso(d.tu)}: ${kq.kiem.cauHoiTiep}`);
   loi.push(...kiem(yc, kq).map((x) => `${iso(d.tu)} ${d.ten} ${x.muc} ${x.ma} ${x.moTa}`));
   // Tuần thi dùng phương án Nhẹ.
@@ -71,7 +74,20 @@ cacDoan().forEach((d, i) => {
   pa.tuan.forEach((t) => { if (d.tu + t.tuan * 7 * NGAY < d.den) tuanCo.push({ tu: d.tu + t.tuan * 7 * NGAY, doan: d, loai: t.loai, ngay: t.con[yc.cacCon[0].id] }); });
 });
 
-const boi = (k: Khoi) => k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat';
+const lopNgoai = (k: Khoi) => k.loai === 'lop_ngoai';
+/** Kỹ năng mềm (bảng UT nhóm B, C) mà hoạt động trong tuần rèn chính, kèm số buổi. */
+const MEM: Record<string, string> = { 'UT-B01': 'Tự học', 'UT-B02': 'Phản biện', 'UT-B03': 'Lập kế hoạch, kiên trì', 'UT-B04': 'Quản lý thời gian, tự chủ', 'UT-B05': 'Quản lý cảm xúc', 'UT-B06': 'Giao tiếp, lắng nghe', 'UT-B07': 'Giải quyết vấn đề, sáng tạo', 'UT-B08': 'Làm việc nhóm', 'UT-B09': 'Thích nghi', 'UT-B10': 'Ra quyết định', 'UT-C01': 'Đàm phán', 'UT-C02': 'Dẫn dắt' };
+const dotCua = new Map(kho().dot.map((d) => [d.ma, d]));
+function kyNangMem(ngay: NgayKetQua[], dot?: string): { chinh: string; kem: string } {
+  const chinh = (dot ? dotCua.get(dot)?.ut ?? [] : []).filter((u) => MEM[u]), dem = new Map<string, number>();
+  for (const k of ngay.flatMap((n) => n.khoi)) {
+    if (!k.bienThe || (k.loai !== 'hoat_dong' && k.loai !== 'nep')) continue;
+    const yt = kho().primary.get(k.bienThe.split(':')[0]) ?? new Set();
+    for (const u of Object.keys(MEM)) if (!chinh.includes(u) && kho().ut.get(u)!.yeu_to.some((y) => yt.has(y))) dem.set(u, (dem.get(u) ?? 0) + 1);
+  }
+  const ds = [...dem].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3);
+  return { chinh: chinh.map((u) => MEM[u]).join('; '), kem: ds.map(([u, so]) => `${MEM[u]} ${so} buổi`).join('; ') };
+}
 const tenK = (k: Khoi) => (k.loai === 'buoi_dot' ? 'Buổi của đợt' : ngan(k.ten));
 const dau = (tu: number) => gio(tu).replace(/^0/, '');
 const o = (x: unknown) => { const s = String(x); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
@@ -96,23 +112,23 @@ thang.forEach((th, i) => {
   const { w } = [...nhom.values()].sort((x, y) => y.so - x.so || x.w.tu - y.w.tu)[0];
   const theo = new Map<string, { nhom: number; d: number[] }>();
   for (const n of w.ngay) {
-    const p = soPhut(n), ds = n.khoi.filter((k) => laHd(k) || boi(k));
-    const lop = n.khoi.filter((k) => k.loai === 'lop_ngoai' && !boi(k)).map((k) => `${k.ten} ${k.den - k.tu}′ + `).join('');
-    const tuHoc = n.khoi.filter((k) => k.loai === 'bai_tap').reduce((s, k) => s + k.den - k.tu, 0);
-    dongTuan.push({ thang: i, ngay: n.ngay, hoat_dong: ds.map((k) => `${dau(k.tu)} ${tenK(k)} ${k.den - k.tu}′`).join('; ') || 'Để trống', phut: p.hd, bai_tap: `${lop}${tuHoc}′`, choi: p.choi });
-    const kh = `${lopCua(iso(w.tu))}|${w.loai === 'he' ? 'hè' : n.ngay >= 5 ? 'cuối tuần' : 'ngày học'}`, v = tb.get(kh) ?? { ren: 0, hoc: 0, choi: 0, n: 0 };
+    const p = soPhut(n), ds = n.khoi.filter((k) => laHd(k) || lopNgoai(k));
+    const viec = [...new Set(n.khoi.flatMap((k) => (k.loai === 'bai_tap' && k.ten.startsWith('Giờ học: ') ? [k.ten.slice(9)] : [])))].join(', ');
+    dongTuan.push({ thang: i, ngay: n.ngay, hoat_dong: ds.map((k) => `${dau(k.tu)} ${tenK(k)} ${k.den - k.tu}′`).join('; ') || 'Để trống', phut: p.hd, hoc: p.hoc, viec, choi: p.choi });
+    const kh = `${lopCua(iso(w.tu))}|${n.ngay >= 5 ? 'cuối tuần' : w.loai === 'he' ? 'hè' : 'ngày học'}`, v = tb.get(kh) ?? { ren: 0, hoc: 0, choi: 0, n: 0 };
     v.ren += p.hd; v.hoc += p.hoc; v.choi += p.choi; v.n++; tb.set(kh, v);
     for (const k of ds) {
       if (k.loai === 'buoi_dot') continue;
       const v = theo.get(tenK(k)) ?? { nhom: 9, d: [] };
-      v.nhom = Math.min(v.nhom, boi(k) || laTapThe(k) || k.bienThe?.startsWith('HD05-12') ? 2 : VAI[k.vaiTro ?? 'nen']);
+      v.nhom = Math.min(v.nhom, lopNgoai(k) || laTapThe(k) || k.bienThe?.startsWith('HD05-12') ? 2 : VAI[k.vaiTro ?? 'nen']);
       if (!v.d.includes(n.ngay)) v.d.push(n.ngay);
       theo.set(tenK(k), v);
     }
   }
   for (const [ten, v] of theo) hd.push({ thang: i, nhom: v.nhom, ten, ngay: v.d.map((d) => T[d]).join(', ') });
+  const km = kyNangMem(w.ngay, w.doan.dot);
   const dot = [...new Set(trong.map(({ w }) => w.doan.ten).filter(Boolean))];
-  dongThang.push({ thang: i, nhan: `${Number(th.slice(5))}/${th.slice(0, 4)}`, lop: lopCua(`${th}-15`), tuoi: tuoi(`${th}-15`), mau: `${ngayVn(w.tu)}–${ngayVn(w.tu + 6 * NGAY)}`, dot: w.doan.ten, ca_thang: dot.join('; '), he: w.loai === 'he' ? 1 : 0, tet: trong.some(({ w }) => w.loai === 'nghi_tet') ? 1 : 0 });
+  dongThang.push({ thang: i, nhan: `${Number(th.slice(5))}/${th.slice(0, 4)}`, lop: lopCua(`${th}-15`), tuoi: tuoi(`${th}-15`), mau: `${ngayVn(w.tu)}–${ngayVn(w.tu + 6 * NGAY)}`, dot: w.doan.ten, ca_thang: dot.join('; '), he: w.loai === 'he' ? 1 : 0, tet: trong.some(({ w }) => w.loai === 'nghi_tet') ? 1 : 0, mem_chinh: km.chinh, mem_kem: km.kem });
 });
 // Gộp tháng liền nhau trong cùng năm học (tháng 9 đến tháng 8); lịch chỉ đổi thứ trong tuần thì vẫn một thanh.
 const thanh: { tu: number; den: number; nhom: number; ten: string; ngay: string }[] = [];
@@ -122,15 +138,13 @@ for (const x of hd) {
 }
 const ra = process.argv[2];
 if (ra) { writeFileSync(`${ra}/tuan.csv`, csv(dongTuan)); writeFileSync(`${ra}/hoat-dong.csv`, csv(thanh)); writeFileSync(`${ra}/thang.csv`, csv(dongThang)); }
+if (process.env.LOI) console.log([...new Set(loi)].join('\n'));
 console.log('lỗi', loi.length, Object.entries(loi.reduce((r: Record<string, number>, x) => { const k = x.split(" ").find((y) => /^K\d/.test(y))! + (x.includes(" cung ") ? " cứng" : " mềm"); r[k] = (r[k] ?? 0) + 1; return r; }, {})));
 for (const [k, v] of tb) console.log(k, { ren: Math.round(v.ren / v.n), hoc: Math.round(v.hoc / v.n), choi: Math.round(v.choi / v.n) });
-// Family bar đo từ lịch 2 tháng đầu: ba phần trong tỷ lệ, còn lại là ngủ, trường và sinh hoạt.
-for (const ct of [false, true]) {
-  const v: Record<string, number> = {}, ds = tuanCo.slice(0, 8).flatMap((w) => w.ngay.filter((n) => n.ngay >= 5 === ct));
-  for (const n of ds) for (const k of n.khoi) {
-    const p = laHd(k) || boi(k) ? 'rèn luyện' : k.loai === 'bai_tap' || k.loai === 'lop_ngoai' ? 'học tập' : k.loai === 'ngu' ? 'ngủ' : k.loai === 'truong' ? 'trường' : ['an', 've_sinh', 'di_chuyen', 'nep'].includes(k.loai) ? 'sinh hoạt' : 'thư giãn';
-    v[p] = (v[p] ?? 0) + (k.den - k.tu) / ds.length;
-  }
-  console.log(ct ? 'cuối tuần' : 'ngày học', Object.fromEntries(Object.entries(v).map(([k, x]) => [k, Math.round(x)])));
+// Family Bar đo từ lịch 2 tháng đầu và hè đầu tiên, so với mức nên có theo tỷ lệ (QD-71).
+const he1 = tuanCo.filter((w) => w.loai === 'he' && iso(w.tu) < '2027-09-01');
+for (const [ten, ds, loai] of [['ngày học', tuanCo.slice(0, 8).flatMap((w) => w.ngay.slice(0, 5)), 'ngayHoc'], ['cuối tuần', tuanCo.slice(0, 8).flatMap((w) => w.ngay.slice(5)), 'cuoiTuan'], ['hè', he1.flatMap((w) => w.ngay.slice(0, 5)), 'he']] as const) {
+  const tb2 = (f: (n: NgayKetQua) => Record<string, number>) => { const v: Record<string, number> = {}; for (const n of ds) for (const [k, x] of Object.entries(f(n))) v[k] = (v[k] ?? 0) + x / ds.length; return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, Math.round(x)])); };
+  console.log(ten, tb2((n) => phutBar(n.khoi)), 'nên có', tb2((n) => ({ ...mucBar(n.khoi, barMacDinh(1)![loai], loai === 'ngayHoc') })));
 }
 console.log(dongTuan.length, thanh.length, dongThang.length);

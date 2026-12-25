@@ -25,7 +25,7 @@ for (const b of doc('bien_the_hoat_dong.v1')) {
   const g: any = { ...a };
   for (const [k, v] of Object.entries(b)) if (v !== null && v !== undefined) g[k] = v;
   g.ma = b.ma; g.tenDayDu = b.mac_dinh && b.ten?.startsWith('Như') ? a.name : b.ten;
-  g.tuoi_tu = b.tuoi_tu ?? a.age_min; g.tuoi_den = b.tuoi_den ?? a.age_max ?? 18; g.thu_tu = b.thu_co_dieu_kien_tu ?? null;
+  g.tuoi_tu = b.tuoi_tu ?? a.age_min; g.tuoi_den = b.tuoi_den ?? a.age_max ?? 18; g.thu_tu = b.thu_co_dieu_kien_tu ?? null; g.hop_tu = b.tuoi_tu ?? a.tuoi_phu_hop_tu; g.hop_den = b.tuoi_den ?? a.tuoi_phu_hop_den;
   g.gd = GD.filter((x) => x.ma_bien_the === b.ma);
   BT.set(b.ma, g);
 }

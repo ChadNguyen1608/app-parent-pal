@@ -493,7 +493,8 @@ sync('knowledge.hoat_dong.v5.json', A, 'code', rows, L, {
     'Ghi chú chi phí': T('cost_note'), 'Bản ngắn 5–10 phút': T('bien_the_ngan'),
     'Chuyển tiếp (khởi động, hạ nhiệt)': T('transition'), 'Hợp với trẻ': T('fit'), 'Sản phẩm tạo ra': T('output'),
     'Chống chỉ định': T('contra'), 'Cảnh báo chấn thương': chan_thuong, 'Vùng chịu tải': LST('vung_chiu_tai', ', '),
-    'Ít va đập': BOOL('it_va_dap'), 'Điều kiện tránh': LST('dieu_kien_tranh', ', '), 'Nguồn': LST('nguon', ', ')})
+    'Ít va đập': BOOL('it_va_dap'), 'Điều kiện tránh': LST('dieu_kien_tranh', ', '), 'Nguồn': LST('nguon', ', '),
+    'Tuổi Phù Hợp: từ': INT('tuoi_phu_hop_tu'), 'Tuổi Phù Hợp: đến': INT('tuoi_phu_hop_den')})
 red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Xếp lịch', 'Mã', {
     'Nhóm': 'group_name', 'Phút mỗi buổi: ít nhất': 's_min', 'Phút mỗi buổi: nhiều nhất': 's_max', 'Buổi mỗi tuần: ít nhất': 'w_min',
     'Buổi mỗi tuần: nhiều nhất': 'w_max', 'Buổi mỗi tháng: ít nhất': 'per_month_min', 'Buổi mỗi tháng: nhiều nhất': 'per_month_max',
@@ -504,7 +505,7 @@ red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'X�
     'Phụ thuộc thời tiết': 'weather', 'Mức chi phí': 'cost_level', 'Ghi chú chi phí': 'cost_note', 'Bản ngắn 5–10 phút': 'bien_the_ngan',
     'Chuyển tiếp (khởi động, hạ nhiệt)': 'transition', 'Hợp với trẻ': 'fit', 'Sản phẩm tạo ra': 'output', 'Chống chỉ định': 'contra',
     'Cảnh báo chấn thương': 'canh_bao_chan_thuong', 'Vùng chịu tải': 'vung_chiu_tai', 'Ít va đập': 'it_va_dap',
-    'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon'})
+    'Điều kiện tránh': 'dieu_kien_tranh', 'Nguồn': 'nguon', 'Tuổi Phù Hợp: từ': 'tuoi_phu_hop_tu', 'Tuổi Phù Hợp: đến': 'tuoi_phu_hop_den'})
 red_cells('knowledge.hoat_dong.v5.json', 'cau-truc-bang-03-hoat-dong.xlsx', 'Hoạt động (', 'Mã', {
     'Hoạt động': 'name', 'Tuổi': 'age_min', 'Tổ chức': 'to_chuc',
     'Tính chất': 'tinh_chat', 'Động/Tĩnh': 'dong_tinh', 'Phương pháp chính': 'mh_chinh', 'Phương pháp phụ': 'mh_phu',

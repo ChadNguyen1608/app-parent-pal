@@ -12,6 +12,8 @@ export interface BienThe {
   lam_chung_anh_chi_em: string | null; chenh_tuoi_toi_da: number | null;
   vung_chiu_tai: string[]; dieu_kien_tranh: string[]; contra: string; equipment: string; cost_level: number; space: number;
   moc_tim_hieu: number | null; nhom_trai_nghiem: string[] | null; to_chuc: string | null; tinh_chat: string | null; dong_tinh: string | null; age_min: number; age_max: number | null;
+  /** Tuổi Phù Hợp (QD-59): khoảng tuổi app tự gợi ý; biến thể có tuổi riêng thì theo biến thể. */
+  hop_tu: number; hop_den: number;
 }
 export interface GiaiDoan { ma: string; ma_bien_the: string; thu_tu: number; ten: string; cach_nhan_biet_xong: string | null; nhip_mac_dinh: number; thoi_luong_du_kien: number | null; phut_th: string | number | null; phut_thcs: string | number | null; phut_thpt: string | number | null; thoi_gian_chuan_bi: number | null; thoi_gian_don_dep: number | null }
 export interface Dot { ma: string; cap: 'MN' | 'TH' | 'THCS' | 'THPT'; ten: string; thang: [number, number] | null; so_tuan: number; phut: [number, number]; buoi_moi_tuan: number; ut: string[]; he: boolean; nhom_b: boolean; dau_hieu?: string[]; bai?: [number, string][]; lop: number[]; hang_ngay?: { ten: string; phut: number } }
@@ -52,6 +54,8 @@ export function kho(): Kho {
     // Tuổi chỉ đọc ở cấp biến thể; ô trống của biến thể mặc định lấy age_min của hoạt động.
     o.tuoi_tu = b.tuoi_tu ?? a.tuoi_nho_nhat_bien_the ?? a.age_min ?? null;
     o.tuoi_den = b.tuoi_den ?? a.age_max ?? null;
+    o.hop_tu = b.tuoi_tu ?? a.tuoi_phu_hop_tu ?? o.tuoi_tu ?? 3;
+    o.hop_den = b.tuoi_den ?? a.tuoi_phu_hop_den ?? o.tuoi_den ?? 18;
     o.tenHd = a.name;
     o.vung_chiu_tai = o.vung_chiu_tai ?? [];
     o.dieu_kien_tranh = o.dieu_kien_tranh ?? [];

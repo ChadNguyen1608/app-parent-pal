@@ -2,6 +2,7 @@
 import { CHO_TAP_THE, chen, khoangHo, khoi, laHocThuan, laViec, phienToiDa, phutChoi, phutXemTruoc, tron5, viecCuoiTuan, viPhamC3, type KhoiTrong, type Khoang } from './chung.ts';
 import type { BienThe } from './du-lieu.ts';
 import { soCua } from './chi-phi.ts';
+import { tranHocNha, viecHoc } from './family-bar.ts';
 import { tenHienThi } from './ten.ts';
 import { choDat, cheDo, ngoaiTroi, trongNha } from './loc-cung.ts';
 import { MAN_HINH, sucChua, tinhThung } from './thung.ts';
@@ -41,6 +42,8 @@ export interface Muc {
   trongKhung?: [number, number];
   /** Nghỉ ít nhất bấy nhiêu phút trước và sau một hoạt động khác. */
   dem?: number;
+  /** Nếp: không đặt vào giờ tự chơi giữ riêng. */
+  tranhGiu?: boolean;
 }
 
 /** Vận động nền buổi ngắn (≤ 20') không tính vào giới hạn hoạt động có cấu trúc [suy ra]. */
@@ -85,7 +88,9 @@ function gioNeo(n: Ngay, bt: BienThe, dai: number): number[] | null {
 /** Thử đặt một mục vào ngày; trả về khối đã đặt hoặc null. `dung` = buộc đúng giờ bắt đầu (làm chung). */
 export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: number; den: number }): KhoiTrong | null {
   // Cuối tuần nghỉ 15' giữa hai việc khi còn chỗ (QD-61).
-  if (m.loai === 'hoat_dong' && n.d >= 5 && !n.diHoc && m.dem === undefined && !dung) return datMuc(g, c, n, { ...m, dem: 15 }) ?? datMuc(g, c, n, { ...m, dem: 0 });
+  if (m.loai === 'hoat_dong' && !n.diHoc && m.dem === undefined && !dung) return datMuc(g, c, n, { ...m, dem: 15 }) ?? datMuc(g, c, n, { ...m, dem: 0 });
+  // Nếp cũng tránh cắt đôi giờ tự chơi giữ riêng; chỉ việc 5' được chen vào khi hết chỗ khác.
+  if (m.loai === 'nep' && n.giu?.length && !m.tranhGiu && !dung) { const k = datMuc(g, c, n, { ...m, tranhGiu: true }); if (k || m.daiToiThieu > 5) return k; }
   const bt = m.bt;
   if (bt && n.daCo.has(bt.ma_hd)) return null;
   if (bt && (!soCua(g).duoc(bt, n.chang) || (['kham_pha', 'nen'].includes(m.vaiTro) && !soCua(g).duocThu(bt, n.chang)))) return null;
@@ -94,11 +99,12 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
   const manHinh = bt?.dung_man_hinh === 'chinh';
   const sc = sucChua(c);
   const cu = tinhThung(n.ds, n.khoiDiem);
-  const san = n.d >= 5 || !n.diHoc ? 120 : m.uuTien >= 4 && m.loai !== 'nep' ? 45 : 30;
+  // Ngày đi học: việc khám phá chỉ thêm khi vẫn còn 1 giờ tự chơi (QD-73).
+  const san = n.d >= 5 || !n.diHoc ? 120 : m.loai === 'nep' ? 30 : m.uuTien >= 5 && c.lop > 0 ? 60 : m.uuTien >= 4 ? 45 : 30;
   if (phutChoi(n.ds) < san) return null;
   if (bt && m.loai === 'hoat_dong' && n.daCo.has(bt.ma_hd)) return null;
   if (m.loai === 'buoi_dot' && n.ds.some((k) => k.loai === 'buoi_dot')) return null;
-  if (m.loai !== 'nep' && n.d >= 5 && !n.diHoc && n.ds.filter(laViec).length >= viecCuoiTuan(c)) return null;
+  if (m.loai !== 'nep' && !n.diHoc && n.ds.filter(laViec).length >= viecCuoiTuan(c)) return null;
   const soC3 = viPhamC3(n.ds).length;
   // Buổi sáng ngày đi học không đặt gì của Pal; cuối tuần bắt đầu từ 8:00.
   let somNhat = n.thucDay + 45;
@@ -135,7 +141,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
       if (tu < lo || den > hi || den - tu < m.daiToiThieu || !tod.some(([x, y]) => tu >= x && tu < y)) continue;
       // Không vận động ngay sau bữa ăn [suy ra].
       if (!dung && m.loaiTai === 'the_chat' && n.ds.some((k) => k.loai === 'an' && tu >= k.tu && tu < k.den + 30)) continue;
-      if (m.loai !== 'nep' && n.giu?.some(([x, y]) => tu < y && den > x)) continue;
+      if ((m.loai !== 'nep' || m.tranhGiu) && n.giu?.some(([x, y]) => tu < y && den > x)) continue;
       if (m.dem && n.ds.some((k) => (k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap' || k.ten === CHO_TAP_THE) && tu < k.den + m.dem! && den + m.dem! > k.tu)) continue;
       // Chơi tập thể luôn có 15' nghỉ trước và sau, kể cả khi ngày đã chật (QD-68).
       if (m.loai !== 'nep' && n.ds.some((k) => k.ten === CHO_TAP_THE && tu < k.den + 15 && den + 15 > k.tu)) continue;
@@ -254,4 +260,43 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
   let duoc = 0;
   for (let l = dai - 5; l >= 10 && !duoc; l -= 5) if (thu(l)) duoc = l;
   n.trangThai.push({ muc: 'cam', ma: 'thieu_cho_bai_tap', con: c.id, ngay: n.d, noiDung: `Khối bài tập ${dai} phút chưa đủ chỗ, mới xếp được ${duoc} phút.`, phuongAn: ['Đổi giờ lớp hoặc dời một phần sang ngày khác', 'Bố mẹ đồng ý rút ngắn khối bài tập'] });
+}
+
+/**
+ * Giờ học ban ngày của ngày nghỉ (QD-72), để phần Học tập đủ tỷ lệ Family Bar: đọc sách, tiếng Anh, dự án nhỏ, ôn nhẹ.
+ * Mỗi cụm tối đa hai phiên (F4) nghỉ 10' ở giữa. Không đủ chỗ thì bớt, phần dư là giờ chơi.
+ */
+export function datHocNgay(c: HoSoCon, n: Ngay, muc: number): void {
+  const mot = phienToiDa(c), sc = sucChua(c);
+  const coHoc = () => n.ds.filter((k) => k.loai === 'bai_tap').reduce((s, k) => s + k.den - k.tu, 0);
+  let i = 0;
+  const cum = (tu: number, den: number): boolean => {
+    const can = Math.min(tranHocNha(c), muc) - coHoc();
+    if (can < 15) return false;
+    const tong = Math.floor(Math.min(can, 2 * mot) / 5) * 5;
+    const thu = [...new Set([tong, Math.min(tong, mot)])];
+    const soC3 = viPhamC3(n.ds).length, dinhCu = tinhThung(n.ds, n.khoiDiem).dinh;
+    for (const t0 of thu) {
+      const p1 = t0 <= mot ? t0 : Math.ceil(t0 / 10) * 5, p2 = t0 - p1, dai = t0 + (p2 ? 10 : 0);
+      for (const g of khoangHo(n.ds)) {
+        if (g.o !== 'nha') continue;
+        for (let t = tron5(Math.max(g.tu + (g.truoc && !['phuc_hoi', 'nghi'].includes(g.truoc.loai) ? 5 : 0), tu)); t + dai <= Math.min(g.den - 5, den); t += 5) {
+          if (n.giu?.some(([x, y]) => t < y && t + dai > x)) continue;
+          const moi = [...n.ds];
+          const dat = (a: number, l: number, j: number) => {
+            const v = viecHoc(c, n.d, i + j);
+            chen(moi, khoi(a, a + l, 'bai_tap', `Giờ học: ${v.ten}`, { o: 'nha', uuTien: 1, honHop: [...v.honHop], lyDo: 'Phần Học tập của Family Bar trong ngày nghỉ; con chọn làm việc nào trước.' }));
+          };
+          dat(t, p1, 0);
+          if (p2) { chen(moi, khoi(t + p1, t + p1 + 10, 'nghi', 'Nghỉ giữa hai phiên học', { o: 'nha', lyDo: 'Nghỉ ngắn giữa hai phiên học.' })); dat(t + p1 + 10, p2, 1); }
+          if (viPhamC3(moi).length > soC3 || phutChoi(moi) < 120 || (sc && tinhThung(moi, n.khoiDiem).dinh >= Math.max(sc * 0.75, dinhCu + 0.1))) continue;
+          n.ds = moi;
+          i += p2 ? 2 : 1;
+          return true;
+        }
+      }
+    }
+    return false;
+  };
+  for (const [tu, den] of [[480, 690], [780, 960], [1140, n.diNgu - 30], [600, 690], [780, 1080]]) cum(tu, den);
 }

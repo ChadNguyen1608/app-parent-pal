@@ -1,9 +1,10 @@
-# packages/algo: bộ xếp lịch v0.9
+# packages/algo: bộ xếp lịch v0.11
 
 Bộ xếp lịch cho kế hoạch nhiều tuần, viết theo `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` (v0.9). Hàm thuần: không gọi mạng, không đọc đồng hồ, cùng đầu vào thì cùng kết quả.
 
 - `src/types.ts`: hợp đồng dữ liệu vào và ra. Đổi ở đây thì phải đổi cả bộ mô phỏng.
 - `src/index.ts`: `xepLich(yeuCau)`, `deXuatDotXuat(...)` và `loTrinh(...)`.
+- `src/family-bar.ts`: Family Bar (QD-70, QD-71): tỷ lệ mặc định ba loại ngày, mỗi khối thuộc phần nào, phút nên có của từng phần.
 - `src/ky-nang.ts`: kỹ năng con đã có, câu hỏi còn thiếu, chỗ rèn kỹ năng bắt buộc (QD-63, QD-64). Dữ liệu: `data/kiem-ky-nang.v1.json` (nháp, người soạn AI).
 - `src/lo-trinh.ts`: lộ trình nhiều năm (QD-65). Mốc du học: `data/lo-trinh-du-hoc.v1.json` (nháp, người soạn AI).
 - `data/dot-giao-trinh.v1.json`: các đợt của giáo trình kỹ năng mềm, sinh bằng `data/sinh-dot-giao-trinh.py`. Không sửa tay.
