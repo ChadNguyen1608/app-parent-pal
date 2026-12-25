@@ -1,6 +1,6 @@
-# Thuật toán gợi ý hoạt động và xếp lịch · v0.7
+# Thuật toán gợi ý hoạt động và xếp lịch · v0.8
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 52 quyết định đã chốt (mục 9: QD-01..46 và QD-48..53; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), còn một câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 57 quyết định đã chốt (mục 9: QD-01..46 và QD-48..58; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
@@ -675,12 +675,12 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | HO-01 | Nét đặc điểm của hoạt động | P1 | ✅ `net`, `net_chinh`. Nét chính chỉ nét nội dung (QD-42) |
 | HO-02 | Cấp tương đồng CTD-1..7 | P1 | ✅ `knowledge.cap_tuong_dong.v1.json`; script tham chiếu `cap-tuong-dong.py` |
 | HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
-| HO-04 | Biến thể | P1 | ✅ 176 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, còn lại là biến thể mặc định tối thiểu) |
+| HO-04 | Biến thể | P1 | ✅ 176 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, 13 thêm theo D-107, còn lại là biến thể mặc định tối thiểu) |
 | HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
 | HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` đã xóa khỏi kho 24/12/2026 (D-97) |
 | HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |
 | HO-08 | Family bar | P1 | Quy tắc D0–D6; tham số TS-16 chưa có nguồn |
-| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 114 giai đoạn cho 64 biến thể; `moc_tim_hieu` ở cả 163 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
+| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 114 giai đoạn cho 64 biến thể; `moc_tim_hieu` ở cả 176 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
 | HO-10 | Nếm thử tháng đầu | P2 | `nhom_trai_nghiem` có ở 73/106 hoạt động; 33 hoạt động để trống có chủ đích (việc rèn hằng ngày, không vào nếm thử và xoay nhóm, vẫn được gợi ý) |
 | HO-11 | Dải chi phí và môi trường | P2 | ✅ `space` đủ 106/106 |
 | HO-12 | Trẻ 0–5 tuổi | P3 | Chưa |
