@@ -15,7 +15,7 @@ import { sucChua, tinhThung } from './thung.ts';
 import type { DeSau, GiaDinh, HoSoCon, NgayTuan, TrangThai, YeuCau } from './types.ts';
 
 /** `tuanGd` chỉ khác 0 khi có hoạt động đang chạy đổi giai đoạn. */
-export interface KhoaTuan { loai: LoaiTuan; chang: number; hoiTham: boolean; viecNhe: boolean; tuanGd: number }
+export interface KhoaTuan { loai: LoaiTuan; chang: number; hoiTham: boolean; viecNhe: boolean; tuanGd: number; /** Xếp thử: không cần lựa chọn thay thế. */ boLuaChon?: boolean }
 export const khoaMuc = (k: { dot?: { ma: string }; bienThe?: string; ten: string }) => (k.dot ? `dot:${k.dot.ma}` : k.bienThe ?? `ten:${k.ten}`);
 
 export interface YeuCauBuoi { khoa: string; ten: string; nhip: number; nhipMin: number; uuTien: number; dot?: Dot }
@@ -59,7 +59,7 @@ function khungCon(yc: YeuCau, c: HoSoCon, khoa: KhoaTuan, dots: MucTieuTrong['do
   let dayTruoc = false, ngaySau = false;
   const soDay: number[] = [];
   const ngay = NGAY.map((d): Ngay => {
-    const dung = (lui: number): Ngay => ({ ...dungKhung(yc, c, d, khoa.loai, lui), d, khoiDiem: 0, daCo: new Set(c.lopNgoai.filter((l) => l.ngay === d && l.bienThe).map((l) => l.bienThe!.split(':')[0])), soCauTruc: 0, loaiTuan: khoa.loai, chang: khoa.chang });
+    const dung = (lui: number): Ngay => ({ ...dungKhung(yc, c, d, khoa.loai, lui), d, khoiDiem: 0, daCo: new Set(c.lopNgoai.filter((l) => l.ngay === d && l.bienThe && (!l.chiHe || khoa.loai === 'he')).map((l) => l.bienThe!.split(':')[0])), soCauTruc: 0, loaiTuan: khoa.loai, chang: khoa.chang, botViec: c.botViec?.includes(d) && khoa.loai !== 'he' });
     const khoiDiem = (n: Ngay) => {
       if (!sc) return;
       let kd = n.diHoc && c.hocHaiBuoi ? 0.25 * sc : 0;
@@ -535,6 +535,7 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
     }) : [];
     if (lech.length) ct.trangThai.push({ muc: 'cam', ma: 'lech_family_bar', con: c.id, noiDung: `Phần Rèn luyện lệch so với tỷ lệ bố mẹ đặt: ${lech.join('; ')}.`, phuongAn: ['Chỉnh lại tỷ lệ cho sát lịch thật', 'Đổi số lớp hoặc hoạt động'] });
 
+    if (khoa.boLuaChon) continue;
     const pool = khoUngVien(c, yc.giaDinh);
     for (const n of ngay) for (const x of n.ds) if (x.loai === 'hoat_dong') x.luaChon = taoLuaChon(yc.giaDinh, c, mt, pool, n, x);
   }
@@ -551,6 +552,6 @@ function baoChoi(yc: YeuCau, tuan: Map<string, ConTuan>): void {
       if (choi < san) ct.trangThai.push({ muc: 'cam', ma: 'thieu_choi_tu_do', con: c.id, ngay: n.d, noiDung: `${TEN_NGAY[n.d]}: lịch cố định không còn đủ ${san} phút chơi tự do.`, phuongAn: ['Bớt một lớp hoặc đổi giờ lớp'] });
       else if (n.diHoc && choi < 60) it.push(TEN_NGAY[n.d]);
     }
-    if (it.length) ct.trangThai.push({ muc: 'cam', ma: 'it_choi_ngay_hoc', con: c.id, noiDung: `Chơi tự do dưới 1 giờ: ${it.join(', ')}.`, phuongAn: ['Bớt hoặc dời một lớp', 'Bỏ một hoạt động trong ngày đó'] });
+    if (it.length) ct.trangThai.push({ muc: 'cam', ma: 'it_choi_ngay_hoc', con: c.id, noiDung: `Chơi tự do dưới 1 giờ: ${it.join(', ')}.`, phuongAn: ['Xem đề xuất xếp lại và duyệt', 'Giữ nguyên lịch'] });
   }
 }

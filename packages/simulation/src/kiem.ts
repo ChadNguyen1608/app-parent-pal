@@ -78,6 +78,17 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
     for (const c of thieuBoi) if (!kq.kyNang.find((x) => x.con === c.id)?.thuNhanh.length) them('K44', 'cung', 'không đưa danh sách thử nhanh', { con: c.id });
     return L;
   }
+  // K51 ngày đi học trung bình dưới 1 giờ chơi thì phải có đề xuất chờ duyệt, phương án nào cũng phải tốt hơn hiện tại (QD-75)
+  if (kq.phuongAn.length) for (const c of yc.cacCon.filter((x) => x.lop >= 1)) {
+    const t = kq.phuongAn[0].tuan.find((x) => x.loai === 'thuong')?.con[c.id], hoc = [0, 1, 2, 3, 4, 5, 6].filter((d) => c.truong[d]); if (!t || !hoc.length) continue;
+    const tb = (ds: number[]) => ds.reduce((a, b) => a + b, 0) / ds.length, choi = hoc.map((d) => t[d].khoi.filter((k) => k.loai === 'choi_tu_do').reduce((a, k) => a + dai(k), 0)), x = kq.deXuatLich.find((y) => y.con === c.id);
+    if (Math.round(tb(choi)) < 60 && !x) them('K51', 'cung', `ngày đi học chơi ${Math.round(tb(choi))} phút mà không gửi đề xuất`, { con: c.id });
+    if (x && (x.canDuyet !== true || x.choi.join() !== choi.join())) them('K51', 'cung', 'đề xuất ghi sai giờ chơi hiện tại hoặc không chờ duyệt', { con: c.id });
+    for (const p of x?.phuongAn ?? []) {
+      if (tb(p.choi) <= tb(choi)) them('K51', 'cung', `phương án "${p.ten}" không làm con có thêm giờ chơi`, { con: c.id });
+      const l = p.doiLop; if (l && (l.ngay < 5 || c.lopNgoai.some((y) => y.id !== l.lopId && y.ngay === l.ngay && y.batDau < l.ketThuc && y.ketThuc > l.batDau))) them('K51', 'cung', 'lớp dời sang giờ đã có lớp khác', { con: c.id });
+    }
+  }
   for (const c of yc.cacCon) if (c.lop >= 1 && c.tuoi >= 6 && c.kyNang?.boi !== 'roi' && !c.lopNgoai.some((l) => l.bienThe?.startsWith('HD01-06')) && !kq.goiYLop.some((g) => g.con === c.id && g.bienThe.startsWith('HD01-06'))) them('K44', 'cung', 'con chưa biết bơi mà không đề xuất lớp bơi', { con: c.id });
   if (kq.phuongAn.length !== 2) them('K00', 'cung', `cần 2 phương án, có ${kq.phuongAn.length}`);
   // ---- mục tiêu
@@ -156,9 +167,10 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     }
     // K23 lịch cố định còn nguyên
     if (hoc && loaiTuan !== 'di_xa') { const tr = K.filter((k) => k.loai === 'truong'); if (!tr.length || tr[0].tu !== hoc.vao || tr[tr.length - 1].den !== hoc.ra) them('K23', 'cung', `giờ trường không đúng ${gio(hoc.vao)}–${gio(hoc.ra)}`, o); }
-    if (loaiTuan === 'thuong' || loaiTuan === 'thi') for (const l of hs.lopNgoai.filter((x) => x.ngay === d)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc)) them('K23', 'cung', `mất hoặc sai giờ lớp ${l.ten} ${gio(l.batDau)}–${gio(l.ketThuc)}`, o);
+    if (loaiTuan === 'thuong' || loaiTuan === 'thi') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && !x.chiHe)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc)) them('K23', 'cung', `mất hoặc sai giờ lớp ${l.ten} ${gio(l.batDau)}–${gio(l.ketThuc)}`, o);
     // K06 khóa
-    if (loaiTuan === 'thuong') for (const l of hs.lopNgoai.filter((x) => x.ngay === d)) {
+    if (loaiTuan === 'he') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && x.chiHe)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc)) them('K23', 'cung', `mất lớp hè ${l.ten}`, o);
+    if (loaiTuan === 'thuong') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && !x.chiHe)) {
       if (l.diDen === null) { const i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau); if (i > 0 && K[i - 1].loai !== 'khoa') them('K06', 'cung', `chưa biết giờ đi đến ${l.ten} mà khoảng trước là ${K[i - 1].loai}`, o); if (!coTT(/khoa|di.?chuyen|di chuyển|đi lại/i, hs.id)) them('K06', 'cung', 'khoảng bị khóa mà không báo bố mẹ', o); }
       if (l.diVe === null) { const i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.den === l.ketThuc); if (i >= 0 && K[i + 1] && K[i + 1].loai !== 'khoa' && K[i + 1].loai !== 'lop_ngoai') them('K06', 'cung', `chưa biết giờ về từ ${l.ten} mà khoảng sau là ${K[i + 1].loai}`, o); }
       if (typeof l.diDen === 'number' && l.diDen > 0) { const i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau); if (i > 0 && !(K[i - 1].loai === 'di_chuyen' && dai(K[i - 1]) >= l.diDen) && !coTT(/di.?chuyen|gấp|gap|kịp|đi lại|trung/i, hs.id, d)) them('K06', 'cung', `không có ${l.diDen} phút đi đến ${l.ten}`, o); }
@@ -177,7 +189,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     if (an.length + (truaTruong ? 1 : 0) < 3) them('K10', 'cung', `chỉ có ${an.length + (truaTruong ? 1 : 0)} bữa chính`, o);
     for (const k of an) if (dai(k) < 20) them('K10', 'mem', `bữa ${k.ten} chỉ ${dai(k)} phút`, o);
     // khối Pal
-    const goc = new Map<string, number>(); let cauTruc = 0; const ngoaiGoc = new Set(hs.lopNgoai.filter((x) => x.ngay === d && x.bienThe).map((x) => x.bienThe!.split(':')[0]));
+    const goc = new Map<string, number>(); let cauTruc = 0; const ngoaiGoc = new Set(hs.lopNgoai.filter((x) => x.ngay === d && x.bienThe && (!x.chiHe || loaiTuan === 'he')).map((x) => x.bienThe!.split(':')[0]));
     for (const [i, k] of K.entries()) {
       if (!k.bienThe) { if (k.loai === 'hoat_dong') them('K03', 'cung', `hoạt động không có mã: ${k.ten}`, o); continue; }
       if (k.loai === 'lop_ngoai') continue;

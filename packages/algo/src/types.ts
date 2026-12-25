@@ -36,6 +36,8 @@ export interface LopNgoai {
   diDen: Phut | null;
   diVe: Phut | null;
   cachDi?: 'deo' | 'dap_xe' | 'di_bo';
+  /** Lớp hè: chỉ có trong các tuần hè (QD-76). */
+  chiHe?: boolean;
   /** Người đưa: 'nguoi_lon' chiếm một người lớn của nhà trong lúc đi; 'tu_di' thì không. */
   aiDua?: 'nguoi_lon' | 'tu_di';
 }
@@ -81,6 +83,8 @@ export interface HoSoCon {
   kyNang?: Record<string, MucKyNang>;
   /** Xem trước bài hôm sau vào buổi tối; false = bố mẹ tắt (QD-62). */
   xemTruocBai?: boolean;
+  /** Bố mẹ đã duyệt đề xuất bớt việc: những ngày đi học không xếp hoạt động (QD-75). */
+  botViec?: NgayTuan[];
   /** Hỏi thăm theo ngày trong tuần đầu; thiếu = 'on'. */
   hoiTham?: Partial<Record<NgayTuan, HoiTham>>;
 }
@@ -219,7 +223,7 @@ export interface KyNangCon {
   trenLich: { ut: string; ten: string; o: string }[];
 }
 /** Lớp nên đăng ký; Pal không tự thêm vào lịch (E2), chỉ nêu khung còn trống. */
-export interface GoiYLop { con: string; ten: string; bienThe: string; lyDo: string; khungTrong: { ngay: NgayTuan; tu: Phut; den: Phut }[] }
+export interface GoiYLop { con: string; loai?: 'boi' | 'he'; /** Vài lớp hợp tuổi để bố mẹ chọn (lớp hè). */ chon?: string[]; ten: string; bienThe: string; lyDo: string; khungTrong: { ngay: NgayTuan; tu: Phut; den: Phut }[] }
 
 export interface HoatDongKeHoach {
   bienThe?: string; dot?: string; ten: string;
@@ -277,12 +281,26 @@ export interface HoiMoiTuan {
   daDuoc: NgayTuan[];
 }
 
+/** Đề xuất xếp lại khi ngày đi học quá ít giờ chơi (QD-75). Bố mẹ duyệt thì nơi gọi áp `doiLop` hoặc `botViec` vào hồ sơ rồi xếp lại. */
+export interface DeXuatLich {
+  con: string;
+  canDuyet: true;
+  lyDo: string;
+  /** Các ngày đi học và phút tự chơi hiện tại của từng ngày. */
+  ngay: NgayTuan[];
+  choi: number[];
+  /** Phương án tốt hơn đứng trước; rỗng khi không phương án nào có tác dụng. `choi` = phút tự chơi sau khi áp. */
+  phuongAn: { ma: 'doi_lop' | 'bot_viec'; ten: string; buoc: string[]; choi: number[]; doiLop?: { lopId: string; ngay: NgayTuan; batDau: Phut; ketThuc: Phut }; botViec?: NgayTuan[] }[];
+}
+
 export interface KetQua {
   kiem: { ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu'; thieu: string[]; cauHoiTiep: string[]; khoangBiKhoa: { con: string; ngay: NgayTuan; tu: Phut; den: Phut; lyDo: string }[] };
   giaDinh: { truong: string; giaTri: unknown; lyDo: string }[];
   mucTieu: MucTieuCon[];
   kyNang: KyNangCon[];
   goiYLop: GoiYLop[];
+  /** Rỗng khi ngày đi học đủ giờ chơi. App không tự đổi lịch. */
+  deXuatLich: DeXuatLich[];
   /** Tài khoản không subscribe: mảng rỗng (QD-13). */
   phuongAn: PhuongAn[];
   /** Rỗng khi bố mẹ luôn tham gia được. */
@@ -294,7 +312,7 @@ export interface KetQua {
   muaSam: MuaSam[];
   /** Tổng chi dự kiến mỗi tháng của kế hoạch (4 tuần một tháng). */
   nganSach?: { moiThang: number; thang: { thang: number; chi: [number, number] }[] };
-  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.9'; hopDong: 'v2'; duLieu: string; thamSo: string } };
+  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.12'; hopDong: 'v2'; duLieu: string; thamSo: string } };
 }
 
 /** Thay đổi đột xuất (HĐ-5): chỉ trả đề xuất, không đổi lịch gốc. */

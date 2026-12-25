@@ -8,7 +8,7 @@ import { writeFileSync } from 'node:fs';
 import { loTrinh, xepLich } from '../../algo/src/index.ts';
 import type { HoSoCon, Khoi, MucKyNang, NgayKetQua, NgayTuan, SuKienTuan, YeuCau } from '../../algo/src/types.ts';
 import { kho } from '../../algo/src/du-lieu.ts';
-import { barMacDinh, mucBar, phutBar } from '../../algo/src/family-bar.ts';
+import { barMacDinh, mucBar, phanBar, phutBar } from '../../algo/src/family-bar.ts';
 import { laTapThe } from '../../algo/src/choi-tap-the.ts';
 import { BOI_CUA, caDaiHan, daDangKyBoi } from './ba-ca.ts';
 import { laHd, ngan, soPhut } from './bao-cao.ts';
@@ -55,19 +55,25 @@ function yeuCau(d: Doan, i: number): YeuCau {
   const trong = goc.giaDinh.trong.map((n, k) => (k < 5 && he ? [{ tu: 0, den: H(7, 45), cheDo: 'bo_me' as const }, { tu: H(7, 45), den: H(17), cheDo: 'nguoi_trong' as const }, { tu: H(17), den: 1440, cheDo: 'bo_me' as const }] : n));
   const yc: YeuCau = { ...goc, ngayBatDau: bd, soTuan: tuanSo - (tuanSo >= 4 ? nghi : 0), cacCon: [c], giaDinh: { ...goc.giaDinh, choiTapThe: 'duoc', trong, tuanDacBiet: dacBiet } };
   // Lớp bơi tới giữa tháng 8/2027, khi dự kiến bơi được 25 m.
-  return bd < '2027-08-09' ? daDangKyBoi(yc, BOI_CUA.Khang) : yc;
+  const coBoi = bd < '2027-08-09' ? daDangKyBoi(yc, BOI_CUA.Khang) : yc;
+  // Hè lớp 1: giả định bố mẹ nhận gợi ý lớp hè, võ thứ Hai, Tư, Sáu 8:30–9:30 (QD-76). Các hè sau chưa đăng ký.
+  return bd >= '2027-04-01' && bd < '2027-09-01' ? { ...coBoi, cacCon: coBoi.cacCon.map((x) => ({ ...x, lopNgoai: [...x.lopNgoai, ...([0, 2, 4] as NgayTuan[]).map((ngay) => ({ ...goc.cacCon[0].lopNgoai[0], id: `he${ngay}`, ten: 'Võ (lớp hè)', loai: 'tap_luyen' as const, bienThe: 'HD01-07:mac_dinh', ngay, batDau: H(8, 30), ketThuc: H(9, 30), chiHe: true }))] })) } : coBoi;
 }
 
 const T = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 const VAI = { muc_tieu_chinh: 0, ho_tro: 0, so_thich: 1, nen: 2, kham_pha: 3, viec_nhe: 3 } as const;
 interface TuanCo { tu: number; doan: Doan; loai: string; ngay: NgayKetQua[] }
 
-const loi: string[] = [], tuanCo: TuanCo[] = [];
+const loi: string[] = [], tuanCo: TuanCo[] = [], lopHe: string[] = [];
+/** Đề xuất chờ bố mẹ duyệt (QD-75, QD-76): chỉ in ra, lịch trong báo cáo chưa áp. */
+const deXuat: { tu: string; lop: number; truoc: number[]; phuongAn: { ten: string; buoc: string[]; sau: number[] }[] }[] = [];
 cacDoan().forEach((d, i) => {
   const yc = yeuCau(d, i), kq = xepLich(yc);
   // XEM=<ngày đầu đoạn> in hai ngày cuối tuần; LOI=1 in từng lỗi.
   if (process.env.XEM === iso(d.tu)) for (const g of kq.phuongAn[0].tuan[0].con[yc.cacCon[0].id].slice(5)) console.log(g.khoi.map((k) => `${gio(k.tu)} ${k.loai} ${k.ten}`).join(' | '));
   if (!kq.phuongAn.length) throw new Error(`${iso(d.tu)}: ${kq.kiem.cauHoiTiep}`);
+  for (const x of kq.deXuatLich) deXuat.push({ tu: iso(d.tu), lop: yc.cacCon[0].lop, truoc: x.choi, phuongAn: x.phuongAn.map((p) => ({ ten: p.ten, buoc: p.buoc, sau: p.choi })) });
+  for (const x of kq.goiYLop) if (x.loai === 'he') lopHe.push(`${iso(d.tu)} lớp ${yc.cacCon[0].lop}: ${x.chon!.join('; ')} | ${x.lyDo}`);
   loi.push(...kiem(yc, kq).map((x) => `${iso(d.tu)} ${d.ten} ${x.muc} ${x.ma} ${x.moTa}`));
   // Tuần thi dùng phương án Nhẹ.
   const pa = kq.phuongAn[d.thi ? 1 : 0];
@@ -137,7 +143,10 @@ for (const x of hd) {
   if (cu && cu.den === x.thang - 1 && thang[x.thang].slice(5) !== '09') { cu.den = x.thang; cu.nhom = Math.min(cu.nhom, x.nhom); } else thanh.push({ tu: x.thang, den: x.thang, nhom: x.nhom, ten: x.ten, ngay: x.ngay });
 }
 const ra = process.argv[2];
-if (ra) { writeFileSync(`${ra}/tuan.csv`, csv(dongTuan)); writeFileSync(`${ra}/hoat-dong.csv`, csv(thanh)); writeFileSync(`${ra}/thang.csv`, csv(dongThang)); }
+/** Một tuần đủ mọi khối của năm lớp 3 để chủ sản phẩm xem kỹ: tuần học đầu tháng 10/2028. */
+const PHAN = { ngu: 'Ngủ', sinh_hoat: 'Sinh hoạt', hoc_tap: 'Học tập', ren_luyen: 'Rèn luyện', giai_tri: 'Giải trí' } as const;
+const tuanL3 = tuanCo.find((w) => iso(w.tu) === '2028-10-02')!.ngay.flatMap((n) => n.khoi.map((k) => ({ ngay: n.ngay, tu: k.tu, den: k.den, phan: PHAN[phanBar(k)], ten: k.loai === 'buoi_dot' ? k.ten.replace(/ \(.*\)$/, '') : laTapThe(k) ? k.ten : k.loai === 'an' && k.diaDiem === 'truong' ? 'Ăn trưa ở trường' : ngan(k.ten) })));
+if (ra) { writeFileSync(`${ra}/tuan-lop-3.csv`, csv(tuanL3)); writeFileSync(`${ra}/tuan.csv`, csv(dongTuan)); writeFileSync(`${ra}/hoat-dong.csv`, csv(thanh)); writeFileSync(`${ra}/thang.csv`, csv(dongThang)); }
 if (process.env.LOI) console.log([...new Set(loi)].join('\n'));
 console.log('lỗi', loi.length, Object.entries(loi.reduce((r: Record<string, number>, x) => { const k = x.split(" ").find((y) => /^K\d/.test(y))! + (x.includes(" cung ") ? " cứng" : " mềm"); r[k] = (r[k] ?? 0) + 1; return r; }, {})));
 for (const [k, v] of tb) console.log(k, { ren: Math.round(v.ren / v.n), hoc: Math.round(v.hoc / v.n), choi: Math.round(v.choi / v.n) });
@@ -148,3 +157,5 @@ for (const [ten, ds, loai] of [['ngày học', tuanCo.slice(0, 8).flatMap((w) =>
   console.log(ten, tb2((n) => phutBar(n.khoi)), 'nên có', tb2((n) => ({ ...mucBar(n.khoi, barMacDinh(1)![loai], loai === 'ngayHoc') })));
 }
 console.log(dongTuan.length, thanh.length, dongThang.length);
+console.log('LỚP HÈ\n' + lopHe.join('\n'));
+for (const x of deXuat) console.log('ĐỀ XUẤT', x.tu, `lớp ${x.lop}`, x.truoc.join('/'), x.phuongAn.map((p) => `\n   ${p.ten}: ${p.sau.join('/')} · ${p.buoc.join(' · ')}`).join(''));

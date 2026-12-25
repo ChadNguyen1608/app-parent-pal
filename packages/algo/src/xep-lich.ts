@@ -10,6 +10,7 @@ import type { LoaiTuan } from './khung.ts';
 import { ghiAnhEm, lyDoLoai, thuTuBienThe, tuXepDuoc, VUOT_CHI } from './loc-cung.ts';
 import { giaiDoanO, thoiLuong } from './chon-hoat-dong.ts';
 import { khungTod } from './dat-khoi.ts';
+import { deXuatChoi, goiYLopHe } from './de-xuat.ts';
 import { danhSach, goiYBoi, HOP, noiDungHop, thieuBatBuoc, tomTat } from './ky-nang.ts';
 import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
 import { MAN_HINH, mucCua, sucChua, tinhThung } from './thung.ts';
@@ -275,17 +276,28 @@ function gopTrangThai(ds: TrangThai[]): TrangThai[] {
   });
 }
 
+/** Xếp lịch, rồi thử các phương án xếp lại cho con nào quá ít giờ chơi ngày đi học (QD-75). */
 export function xepLich(yc: YeuCau): KetQua {
+  const kq = xepMotLan(yc);
+  if (yc.taiKhoan !== 'subscribe' || !kq.phuongAn.length) return kq;
+  const deXuatLich = yc.cacCon.flatMap((c) => deXuatChoi(yc, c, kq, (x) => xepMotLan(x, true)) ?? []);
+  // Lần xếp thử ghi đè thông tin anh chị em; trả lại đúng hồ sơ gốc.
+  if (deXuatLich.length) ghiAnhEm(yc.cacCon, yc.ngayBatDau);
+  return { ...kq, deXuatLich };
+}
+
+/** `thuNhanh` = chỉ xếp tới tuần học đầu tiên, để thử phương án. */
+function xepMotLan(yc: YeuCau, thuNhanh = false): KetQua {
   ghiAnhEm(yc.cacCon, yc.ngayBatDau);
   const sub = yc.taiKhoan === 'subscribe';
-  const tuanLoai = danhSachTuan(yc);
+  const tuanDu = danhSachTuan(yc), tuanLoai = thuNhanh ? tuanDu.slice(0, tuanDu.indexOf('thuong') + 1) : tuanDu;
   const mts = new Map(yc.cacCon.map((c) => [c.id, mucTieu(c, yc.ngayBatDau)]));
-  const viecNhe = yc.tuyChon?.viecNheTruCot !== false && tuanLoai.length >= 8;
+  const viecNhe = yc.tuyChon?.viecNheTruCot !== false && tuanDu.length >= 8;
   const { thieu, hoi, giaDinh } = kiemDauVao(yc);
-  const phienBan = { spec: 'v0.9', hopDong: 'v2', duLieu: 'hoat_dong.v5, bien_the.v1, giai_doan.v1, dot-giao-trinh.v1, kiem-ky-nang.v1', thamSo: 'tham_so_lich.v1' } as const;
+  const phienBan = { spec: 'v0.12', hopDong: 'v2', duLieu: 'hoat_dong.v5, bien_the.v1, giai_doan.v1, dot-giao-trinh.v1, kiem-ky-nang.v1', thamSo: 'tham_so_lich.v1' } as const;
   // HĐ-R03: thiếu câu bắt buộc thì chưa xếp, trả câu hỏi và danh sách thử nhanh.
   if (sub && yc.cacCon.some((c) => thieuBatBuoc(c).length)) return {
-    kiem: { ketQua: 'thieu', thieu, cauHoiTiep: hoi, khoangBiKhoa: [] }, giaDinh, mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai), kyNang: yc.cacCon.map((c) => tomTat(c, undefined)), goiYLop: [],
+    kiem: { ketQua: 'thieu', thieu, cauHoiTiep: hoi, khoangBiKhoa: [] }, giaDinh, mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai), kyNang: yc.cacCon.map((c) => tomTat(c, undefined)), goiYLop: [], deXuatLich: [],
     phuongAn: [], hoiMoiTuan: [], keHoach: [], trangThai: [], deSau: [], muaSam: [], nhatKy: { lyDo: ['Chưa xếp lịch: còn thiếu câu trả lời bắt buộc.'], duLieuNhap: [], phienBan },
   };
 
@@ -306,7 +318,7 @@ export function xepLich(yc: YeuCau): KetQua {
       const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x).ma ?? '')).join();
       let tuanGd = Math.floor(w / 4) * 4;
       while (gd(tuanGd) !== gd(w)) tuanGd++;
-      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd };
+      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true } : {}) };
     };
     const mau = (w: number) => {
       const key = JSON.stringify(khoaCua(w));
@@ -381,8 +393,11 @@ export function xepLich(yc: YeuCau): KetQua {
   if (!sub) lyDoNhatKy.push('Tài khoản không subscribe: chỉ kiểm lịch cố định, không tự xếp.');
 
   const goiYLop = sub ? yc.cacCon.flatMap((c) => goiYBoi(yc.giaDinh, c, r.mau(0).get(c.id)!.ngay) ?? []) : [];
-  for (const x of goiYLop) trangThai.push({ muc: 'cam', ma: 'nen_hoc_boi', con: x.con, noiDung: `${x.lyDo} Nên đăng ký lớp bơi; ${x.khungTrong.length ? `khung còn trống: ${x.khungTrong.map((k) => `${TEN_NGAY[k.ngay]} ${gioPhut(k.tu)}–${gioPhut(k.den)}`).join(', ')}` : 'tuần này chưa còn khung đủ dài'}.`, phuongAn: ['Đăng ký lớp có huấn luyện viên rồi báo giờ học, thời gian đi lại', 'Hỏi trường về chương trình dạy bơi', 'Chưa học được ngay: người lớn luôn ở sát bên khi con gần nước'] });
-  const phuong = r.canBang ? [r.canBang, phuongAn(yc, 'nhe', tuanLoai, r.mau, mts)] : [];
+  const tuanHe = tuanLoai.indexOf('he');
+  if (sub && tuanHe >= 0) for (const c of yc.cacCon) { const x = goiYLopHe(yc, c, r.mau(tuanHe).get(c.id)!.ngay); if (x) goiYLop.push(x); }
+  for (const x of goiYLop.filter((y) => y.loai === 'he')) trangThai.push({ muc: 'cam', ma: 'nen_co_lop_he', con: x.con, noiDung: `${x.lyDo} Nên thêm một lớp hè 2–3 buổi sáng mỗi tuần, ví dụ: ${x.chon!.join('; ')}. Bố mẹ quyết.`, phuongAn: ['Đăng ký rồi báo giờ học, thời gian đi lại', 'Hỏi lớp năng khiếu hè ở Nhà thiếu nhi', 'Giữ lịch ở nhà'] });
+  for (const x of goiYLop.filter((y) => y.loai === 'boi')) trangThai.push({ muc: 'cam', ma: 'nen_hoc_boi', con: x.con, noiDung: `${x.lyDo} Nên đăng ký lớp bơi; ${x.khungTrong.length ? `khung còn trống: ${x.khungTrong.map((k) => `${TEN_NGAY[k.ngay]} ${gioPhut(k.tu)}–${gioPhut(k.den)}`).join(', ')}` : 'tuần này chưa còn khung đủ dài'}.`, phuongAn: ['Đăng ký lớp có huấn luyện viên rồi báo giờ học, thời gian đi lại', 'Hỏi trường về chương trình dạy bơi', 'Chưa học được ngay: người lớn luôn ở sát bên khi con gần nước'] });
+  const phuong = r.canBang ? thuNhanh ? [r.canBang] : [r.canBang, phuongAn(yc, 'nhe', tuanLoai, r.mau, mts)] : [];
   const met = yc.cacCon.some((c) => Object.values(c.hoiTham ?? {}).includes('rat_met'));
   return {
     kiem: { ketQua: thieu.length ? 'thieu' : giaDinh.length ? 'du_voi_gia_dinh' : 'du', thieu, cauHoiTiep: hoi, khoangBiKhoa: biKhoa },
@@ -390,6 +405,7 @@ export function xepLich(yc: YeuCau): KetQua {
     mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai),
     kyNang: yc.cacCon.map((c) => tomTat(c, r.canBang?.tuan.find((t) => t.loai === 'thuong')?.con[c.id])),
     goiYLop,
+    deXuatLich: [],
     phuongAn: phuong,
     hoiMoiTuan: r.hoi,
     ...(sub ? { chonSan: tuanLoai[0] === 'thi' || met ? 'nhe' as const : 'can_bang' as const } : {}),

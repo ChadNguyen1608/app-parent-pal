@@ -20,6 +20,8 @@ export interface Ngay extends Khung {
   chang: number;
   /** Giờ tự chơi giữ riêng (cuối tuần): không đặt hoạt động vào đây. */
   giu?: [number, number][];
+  /** Bố mẹ đã duyệt bớt việc ngày này (QD-75). */
+  botViec?: boolean;
 }
 
 export interface Muc {
@@ -92,6 +94,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
   // Nếp cũng tránh cắt đôi giờ tự chơi giữ riêng; chỉ việc 5' được chen vào khi hết chỗ khác.
   if (m.loai === 'nep' && n.giu?.length && !m.tranhGiu && !dung) { const k = datMuc(g, c, n, { ...m, tranhGiu: true }); if (k || m.daiToiThieu > 5) return k; }
   const bt = m.bt;
+  if (n.botViec && m.loai === 'hoat_dong') return null;
   if (bt && n.daCo.has(bt.ma_hd)) return null;
   if (bt && (!soCua(g).duoc(bt, n.chang) || (['kham_pha', 'nen'].includes(m.vaiTro) && !soCua(g).duocThu(bt, n.chang)))) return null;
   if (bt?.loai_ngay === 'cuoi_tuan' && n.d < 5 && !m.ngayThuong) return null;
