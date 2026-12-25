@@ -1,0 +1,8 @@
+{
+  "name": "@parent-pal/algo",
+  "private": true,
+  "type": "module",
+  "version": "0.7.0",
+  "main": "src/index.ts",
+  "scripts": { "test": "node --experimental-strip-types --test \"test/**/*.test.ts\"" }
+}

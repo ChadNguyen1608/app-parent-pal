@@ -1,0 +1,234 @@
+/**
+ * Hợp đồng dữ liệu giữa bộ xếp lịch v0.7 và nơi gọi (app, Pal, bộ mô phỏng).
+ * Theo spec app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md (v0.7).
+ * Quy ước: giờ là số phút tính từ 0:00 của ngày; ngày trong tuần 0 = thứ Hai … 6 = Chủ nhật; ngày lịch là 'YYYY-MM-DD'.
+ */
+export type Phut = number;
+export type NgayTuan = 0 | 1 | 2 | 3 | 4 | 5 | 6;
+export type CheDoTrong = 'bo_me' | 'nguoi_trong' | 'tu_o_nha';
+export type DiaDiem = 'nha' | 'truong' | 'trung_tam' | 'noi_khac';
+export type LoaiTai = 'dau_oc' | 'the_chat' | 'nhe';
+export type HoiTham = 'on' | 'hoi_met' | 'rat_met';
+/** [rèn luyện, giải trí, nghỉ], tổng 100. */
+export type HonHop = [number, number, number];
+
+export interface KhungGio { tu: Phut; den: Phut }
+
+export interface SucKhoe {
+  loai: 'han_che_van_dong' | 'chan_thuong' | 'can_nang_cao';
+  /** Bắt buộc với chan_thuong; cùng bộ giá trị với `vung_chiu_tai` của kho (co_chan, goi, co_tay, vai, lung…). */
+  vung?: string;
+  /** Chỉ nhận thông tin sức khỏe do bố mẹ khai (D-89). Nguồn khác: bỏ qua và ghi nhật ký. */
+  nguon: 'bo_me_noi' | 'con_noi' | 'pal_suy_ra';
+}
+
+export interface LopNgoai {
+  id: string;
+  ten: string;
+  loai: 'hoc_them' | 'tap_luyen' | 'nang_khieu';
+  /** Mã biến thể trong kho nếu có (ví dụ HD01-06:hoc); dùng để tránh trùng nội dung và lấy hỗn hợp. */
+  bienThe?: string;
+  ngay: NgayTuan;
+  batDau: Phut;
+  ketThuc: Phut;
+  diaDiem: DiaDiem;
+  /** Phút đi từ khối trước đến lớp, và từ lớp về nhà. null = chưa biết → khoảng hở bị khóa (DV-R12), không coi là 0. */
+  diDen: Phut | null;
+  diVe: Phut | null;
+  cachDi?: 'deo' | 'dap_xe' | 'di_bo';
+  /** Người đưa: 'nguoi_lon' chiếm một người lớn của nhà trong lúc đi; 'tu_di' thì không. */
+  aiDua?: 'nguoi_lon' | 'tu_di';
+}
+
+export interface HoSoCon {
+  id: string;
+  tuoi: number;
+  /** 0 = mầm non; 1–12. */
+  lop: number;
+  sucKhoe: SucKhoe[];
+  /** Khớp với `dieu_kien_tranh` của kho, ví dụ di_ung_long_dong_vat. */
+  dieuKienTranh: string[];
+  /** Mã biến thể con thích (0–3). Trống → nếm thử. */
+  thich: string[];
+  nguoiCungChoi?: 'bo_me' | 'anh_chi_em' | 'ban' | 'mot_minh';
+  /** Mã hoạt động gốc (HDxx-yy) con không thích. */
+  khongThich: string[];
+  dangChay: { bienThe: string; giaiDoan?: string; soBuoiDaLam: number }[];
+  mucTieu: {
+    /** Mã UT bố mẹ muốn; trống → thuật toán tự lấy theo UT-R03 (QD-49). */
+    boMe?: string[];
+    /** Đợt bố mẹ chọn; 'bo' = bố mẹ bỏ đợt học kỳ này; trống → Pal tự đề xuất. */
+    dot?: string;
+    dotDaHoc: string[];
+    utDaDat: string[];
+    /** Bố mẹ muốn làm trong bao nhiêu tuần; ngắn hơn đợt thì ra hai gói (QD-52). */
+    soTuanMongMuon?: number;
+  };
+  /** 7 phần tử; null = không đi học ngày đó. `ra` là giờ con thực sự ra khỏi trường. */
+  truong: ({ vao: Phut; ra: Phut } | null)[];
+  /** Phút đi giữa nhà và trường, mỗi chiều. null = chưa biết. */
+  diTruong: Phut | null;
+  hocHaiBuoi: boolean;
+  lopNgoai: LopNgoai[];
+  /** Khối bài tập buổi tối ngày đi học và cuối tuần, số phút (0 = không có). */
+  baiTap: { ngayHoc: Phut; cuoiTuan: Phut };
+  /** Giờ thức dậy ngày học / ngày nghỉ. Giờ đi ngủ tính từ familyBar.ngu. */
+  thucDay: { ngayHoc: Phut; ngayNghi: Phut };
+  /** Hỏi thăm theo ngày trong tuần đầu; thiếu = 'on'. */
+  hoiTham?: Partial<Record<NgayTuan, HoiTham>>;
+}
+
+export interface FamilyBar {
+  /** Phần trăm, tổng 100, chia phần giờ thức ngoài trường (đã trừ ăn uống, vệ sinh, di chuyển). */
+  hocTap: number;
+  renLuyen: number;
+  thuGian: number;
+  /** Phút ngủ mỗi đêm bố mẹ đặt; trống → Standard bar. */
+  ngu?: { ngayHoc: Phut; ngayNghi: Phut };
+}
+
+export type SuKienTuan = 'nghi_tet' | 'thi' | 'di_xa' | 'he';
+
+export interface GiaDinh {
+  /** 7 phần tử; mỗi ngày là các khung chế độ trông, phủ giờ con ở nhà. */
+  trong: { tu: Phut; den: Phut; cheDo: CheDoTrong }[][];
+  khuAnToan: boolean;
+  /** 0–3, so với `cost_level` của kho. */
+  mucChi: 0 | 1 | 2 | 3;
+  /** Nhà có sân hoặc công viên gần. */
+  coSanChoi: boolean;
+  /** m² chỗ trống trong nhà, so với `space` của kho. */
+  choTrongNha: number;
+  oQue?: boolean;
+  /** Trống → Standard bar theo tuổi. */
+  familyBar?: FamilyBar;
+  /** Khung bố mẹ chơi cùng được mỗi ngày (7 phần tử); trống → sau bữa tối khi có bo_me. */
+  choiCung?: (KhungGio | null)[];
+  soNguoiDua: number;
+  /** Tuần đặc biệt, tính theo số thứ tự tuần của kế hoạch (0 = tuần đầu). */
+  tuanDacBiet: { tuan: number; loai: SuKienTuan }[];
+}
+
+export interface YeuCau {
+  hopDong: 'v1';
+  loai: 'lich_tuan';
+  taiKhoan: 'subscribe' | 'khong';
+  /** Thứ Hai của tuần đầu. */
+  ngayBatDau: string;
+  soTuan: number;
+  cacCon: HoSoCon[];
+  giaDinh: GiaDinh;
+  tuyChon?: {
+    /** CH-19, chưa chốt: kế hoạch ≥ 12 tuần có ít nhất một việc nhẹ cho mỗi trụ cột. Mặc định true. */
+    viecNheTruCot?: boolean;
+    /** Ngày mưa (tuần đầu) để thử phương án thay thế. */
+    ngayMua?: NgayTuan[];
+  };
+}
+
+// ---------------------------------------------------------------- Kết quả
+
+export type LoaiKhoi =
+  | 'ngu' | 've_sinh' | 'an' | 'truong' | 'di_chuyen' | 'lop_ngoai'
+  | 'phuc_hoi'      // C2, sau giờ trường
+  | 'nghi'          // nghỉ thật giữa hai khối, đệm
+  | 'bai_tap'       // khối bài tập buổi tối, mức 1
+  | 'buoi_dot'      // buổi rèn ở nhà của đợt nhóm B, mức 2
+  | 'hoat_dong'     // hoạt động có cấu trúc Pal đề xuất, mức 3–5
+  | 'nep'           // la_nep = true, việc nhẹ hằng ngày
+  | 'choi_cung'     // 10–15' riêng với bố mẹ
+  | 'choi_tu_do'    // không lấp
+  | 'goi_y_ngan'    // gợi ý ngắn, tự do, không cam kết
+  | 'khoa';         // chưa rõ di chuyển
+
+export interface LuaChon { bienThe: string; ten: string; phut: Phut; kieu: 'gan_giong' | 'khac_hon'; cap: number; renMucTieu: boolean; lyDo: string }
+
+export interface Khoi {
+  tu: Phut;
+  den: Phut;
+  loai: LoaiKhoi;
+  ten: string;
+  diaDiem: DiaDiem | 'tren_duong';
+  bienThe?: string;
+  /** Mã đợt và số thứ tự buổi của đợt (từ 1). */
+  dot?: { ma: string; buoi: number };
+  honHop: HonHop;
+  loaiTai: LoaiTai;
+  /** Mức ưu tiên 5.12; 1–5. */
+  uuTien?: 1 | 2 | 3 | 4 | 5;
+  vaiTro?: 'nen' | 'muc_tieu_chinh' | 'ho_tro' | 'so_thich' | 'kham_pha' | 'viec_nhe';
+  luaChon?: LuaChon[];
+  /** Một câu lý do đọc được, tiếng Việt. */
+  lyDo?: string;
+  /** Anh chị em làm chung (id). */
+  cungCon?: string[];
+  /** Có người lớn tham gia. */
+  coNguoiLon?: boolean;
+}
+
+export type MucThung = 'thoang' | 'day_dan' | 'gan_day' | 'day';
+
+export interface NgayKetQua {
+  ngay: NgayTuan;
+  /** Phủ kín 0–1440, không chồng nhau, theo thứ tự thời gian. */
+  khoi: Khoi[];
+  thung: { sucChua: number | null; khoiDiem: number; dinh: number; muc: MucThung | null };
+}
+
+export interface TrangThai { muc: 'cam' | 'do'; ma: string; con?: string; tuan?: number; ngay?: NgayTuan; noiDung: string; phuongAn?: string[] }
+
+export interface DeSau { con: string; bienThe?: string; ten: string; mucUuTien: number; lyDo: string }
+
+export interface MucTieuCon {
+  con: string;
+  hangNgay: { ut: string; ten: string }[];
+  /** 1, tối đa 2 (QD-52). Trống chỉ khi bố mẹ bỏ đợt hoặc tuổi mầm non chưa có mốc. */
+  chinh: { ut: string; ten: string; nguon: 'bo_me' | 'tu_lay'; dot?: string; lyDo: string }[];
+  hoTro: string[];
+  /** Câu Pal nói khi tự lấy mục tiêu. */
+  cauPal?: string;
+}
+
+export interface HoatDongKeHoach {
+  bienThe?: string; dot?: string; ten: string;
+  vaiTro: NonNullable<Khoi['vaiTro']>; uuTien: 2 | 3 | 4 | 5;
+  /** Tuần đầu và tuần cuối chạy (0-based, gồm cả hai đầu). */
+  tuTuan: number; denTuan: number;
+  buoiMoiTuan: number;
+  phut: Phut;
+  laNep: boolean;
+}
+
+export interface KeHoachCon {
+  con: string;
+  hoatDong: HoatDongKeHoach[];
+  tuanNghi: number[];
+  /** Số buổi cần và số buổi xếp được ở từng tuần (không tính nếp). */
+  tuan: { tuan: number; can: number; xep: number }[];
+  /** Rỗng khi tuần nào cũng đủ. */
+  tuanThieu: { tuan: number; thieu: number; hoatDong: string[] }[];
+  deXuat: { loai: 'giam_nhip' | 'keo_dai' | 'bot_hoat_dong'; noiDung: string }[];
+  /** Khi thời gian mong muốn ngắn hơn đợt. */
+  haiGoi?: { botNoiDung: { soTuan: number; soBuoi: number; noiDung: string }; keoDai: { soTuan: number; soBuoi: number; noiDung: string } };
+  doPhuTruCot: Record<string, string[]>;
+  truCotTrong: { truCot: string; lyDo: string }[];
+}
+
+export interface PhuongAn { ten: 'can_bang' | 'nhe'; tuan: { tuan: number; loai: 'thuong' | SuKienTuan; con: Record<string, NgayKetQua[]> }[] }
+
+export interface KetQua {
+  kiem: { ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu'; thieu: string[]; cauHoiTiep: string[]; khoangBiKhoa: { con: string; ngay: NgayTuan; tu: Phut; den: Phut; lyDo: string }[] };
+  giaDinh: { truong: string; giaTri: unknown; lyDo: string }[];
+  mucTieu: MucTieuCon[];
+  /** Tài khoản không subscribe: mảng rỗng (QD-13). */
+  phuongAn: PhuongAn[];
+  chonSan?: 'can_bang' | 'nhe';
+  keHoach: KeHoachCon[];
+  trangThai: TrangThai[];
+  deSau: DeSau[];
+  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.7'; hopDong: 'v1'; duLieu: string; thamSo: string } };
+}
+
+/** Thay đổi đột xuất (HĐ-5): chỉ trả đề xuất, không đổi lịch gốc. */
+export interface DotXuat { con: string; ngay: NgayTuan; loai: 'lop_nghi' | 'mua' | 'om' | 've_muon' | 've_som'; lopId?: string; tuGio: Phut; ve?: Phut }
+export interface KetQuaDotXuat { canDuyet: true; ngayMoi: NgayKetQua; thayDoi: string[]; lyDo: string; trangThai: TrangThai[] }

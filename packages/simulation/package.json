@@ -1,0 +1,8 @@
+{
+  "name": "@parent-pal/simulation",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "main": "src/chay.ts",
+  "scripts": { "test": "node --experimental-strip-types --test \"test/**/*.test.ts\"" }
+}

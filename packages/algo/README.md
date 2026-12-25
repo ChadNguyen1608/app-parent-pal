@@ -1,0 +1,16 @@
+# packages/algo: bộ xếp lịch v0.7
+
+Bộ xếp lịch cho kế hoạch nhiều tuần, viết theo `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` (v0.7). Hàm thuần: không gọi mạng, không đọc đồng hồ, cùng đầu vào thì cùng kết quả.
+
+- `src/types.ts`: hợp đồng dữ liệu vào và ra. Đổi ở đây thì phải đổi cả bộ mô phỏng.
+- `src/index.ts`: `xepLich(yeuCau)` và `deXuatDotXuat(...)`.
+- `data/dot-giao-trinh.v1.json`: các đợt của giáo trình kỹ năng mềm, sinh bằng `data/sinh-dot-giao-trinh.py`. Không sửa tay.
+- Hoạt động, biến thể, Target, tham số đọc thẳng từ kho JSON trong `app-design-document/Database-design-document/`.
+
+Khác `packages/scheduler`: gói đó xếp **một ngày** theo quy tắc lập lịch và đang chạy trong app nấc 1. Gói này chọn hoạt động và xếp **cả kế hoạch**, chưa nối vào app.
+
+Quy tắc đổi ở spec trước, rồi mới sửa mã. Bản thử đang dùng một số mặc định chạy thử, xem bảng TS-17 đến TS-20 và CH-19 trong spec.
+
+```
+node --experimental-strip-types --test packages/algo/test/*.test.ts
+```
