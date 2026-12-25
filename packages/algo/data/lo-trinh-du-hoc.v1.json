@@ -1,0 +1,95 @@
+{
+ "_ghi_chu": "Mốc chuẩn bị du học dùng cho lộ trình dài (chuyên đề CDE-01). thang_truoc = số tháng trước ngày nhập học; lop = hết lớp đó. Người soạn: AI, nháp. Mốc tiếng Anh cho tuổi 16 là đề xuất nội bộ, suy từ yêu cầu đầu vào của vài trường ở Anh (chưa kiểm chứng), sớm hơn mốc CM-03 của kho.",
+ "moc": [
+  {
+   "loai": "tieng_anh",
+   "lop": 5,
+   "noi_dung": "Tiếng Anh A2",
+   "nguon": "CM-01"
+  },
+  {
+   "loai": "tieng_anh",
+   "thang_truoc": 38,
+   "noi_dung": "Tiếng Anh B1",
+   "nguon": "đề xuất nội bộ"
+  },
+  {
+   "loai": "tieng_anh",
+   "thang_truoc": 13,
+   "noi_dung": "Tiếng Anh B2, thi chứng chỉ trong hè",
+   "nguon": "đề xuất nội bộ; PL-601"
+  },
+  {
+   "loai": "tu_lap",
+   "lop": 5,
+   "noi_dung": "Trại 3 ngày, tự soạn đồ, tự giặt đồ cơ bản",
+   "nguon": "CM-01, YC-05"
+  },
+  {
+   "loai": "tu_lap",
+   "thang_truoc": 37,
+   "noi_dung": "Một tuần xa nhà, tự giữ tiền tiêu",
+   "nguon": "đề xuất nội bộ; YC-05"
+  },
+  {
+   "loai": "tu_lap",
+   "thang_truoc": 25,
+   "noi_dung": "Hai tuần xa nhà: tự lo ăn, giặt, đi lại",
+   "nguon": "UT-A01 mốc du học"
+  },
+  {
+   "loai": "quyet_dinh",
+   "thang_truoc": 39,
+   "noi_dung": "Con có thật sự muốn đi? Thử nêu 2–3 nước",
+   "nguon": "CM-03: con cùng chọn"
+  },
+  {
+   "loai": "quyet_dinh",
+   "thang_truoc": 21,
+   "noi_dung": "Chốt đi năm 16 tuổi, đi muộn hơn hay học trong nước; chốt nước và ngân sách",
+   "nguon": "CM-03, LC-07"
+  },
+  {
+   "loai": "ho_so",
+   "thang_truoc": 18,
+   "den": 12,
+   "noi_dung": "Lập danh sách trường",
+   "nguon": "PL-601"
+  },
+  {
+   "loai": "ho_so",
+   "thang_truoc": 12,
+   "den": 8,
+   "noi_dung": "Nộp hồ sơ: học bạ, bài luận, thư giới thiệu",
+   "nguon": "PL-602"
+  },
+  {
+   "loai": "ho_so",
+   "thang_truoc": 6,
+   "den": 4,
+   "noi_dung": "Nhận thư mời, đặt cọc",
+   "nguon": "PL-603"
+  },
+  {
+   "loai": "ho_so",
+   "thang_truoc": 5,
+   "den": 3,
+   "noi_dung": "Chứng minh tài chính, xin visa, giấy tờ người giám hộ",
+   "nguon": "PL-604, LC-07"
+  }
+ ],
+ "san_sang": [
+  {
+   "yeu_to": "DS-04",
+   "noi_dung": "Tự lo sinh hoạt hai tuần không cần nhắc"
+  },
+  {
+   "yeu_to": "DS-03",
+   "noi_dung": "Kế hoạch đổi thì tự đưa phương án khác"
+  },
+  {
+   "yeu_to": "TAM-04",
+   "noi_dung": "Căng thẳng thì biết nói ra và tìm người giúp"
+  }
+ ]
+}

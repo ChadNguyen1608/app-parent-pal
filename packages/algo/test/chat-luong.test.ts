@@ -16,7 +16,7 @@ test('A1: di chuyển chỉ phần nghỉ mới làm vơi thùng, khối khóa k
 });
 
 test('A2: ngủ thiếu chỉ cộng 25% sức chứa vào khởi điểm', () => {
-  const c = con(8, { haiBuoi: false });
+  const c = con(8, { haiBuoi: false, xemTruocBai: false });
   const yc = yeuCau([c]);
   yc.giaDinh.familyBar = { hocTap: 50, renLuyen: 30, thuGian: 20, ngu: { ngayHoc: 480, ngayNghi: 480 } };
   const thu4 = xepLich(yc).phuongAn[0].tuan[0].con.c8[2];
@@ -94,7 +94,7 @@ test('B2: mục tiêu chính có hoạt động rèn ngoài buổi của đợt'
 
 test('B5: bài tập chia phiên theo F4, giữa hai phiên có nghỉ', () => {
   for (const [l, toiDa] of [[2, 30], [5, 40], [8, 45], [11, 45]] as const) {
-    const c = con(l, { baiTap: { ngayHoc: 90, cuoiTuan: 90 } });
+    const c = con(l, { xemTruocBai: false, baiTap: { ngayHoc: 90, cuoiTuan: 90 } });
     for (const n of tuan(xepLich(yeuCau([c])), `c${l}`)) {
       const bt = n.filter((k) => k.loai === 'bai_tap');
       assert.equal(bt.reduce((s, k) => s + dai(k), 0), 90, `lớp ${l}: ${n.map((k) => `${k.tu}-${k.den} ${k.loai}`).join(', ')}`);

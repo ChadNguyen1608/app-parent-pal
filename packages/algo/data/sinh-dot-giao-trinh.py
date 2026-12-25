@@ -19,6 +19,21 @@ TEN_UT = [('Tự nhận thức', 'UT-B05'), ('Quản lý cảm xúc', 'UT-B05'),
 PHUT = {'THCS-A1': [15, 30], 'THCS-B5': [15, 30]}
 # Thứ tự dấu hiệu theo lúc bài tương ứng được học (giáo trình THCS-A4 xếp dấu hiệu khác thứ tự bài).
 THU_TU = {'THCS-A4': [1, 0, 2, 3]}
+# Việc hằng ngày của đợt (dòng "Mỗi ngày" trong giáo trình), chỉ ghi việc có giờ cố định buổi tối; việc "khi có dịp" hoặc "không bắt buộc" thì bỏ. Phút lấy cận trên, tối đa 5.
+HANG_NGAY = {'MN-A1': 'Hỏi "Hôm nay con thấy thế nào?"', 'MN-A3': 'Cất đồ chơi cùng nhau', 'MN-C4': 'Ôn thẻ hình', 'MN-C5': 'Nhìn, nghĩ, thắc mắc', 'MN-B1': 'Hỏi "Bạn ấy thấy sao?" khi đọc truyện',
+             'TH-A1': 'Xem bảng buổi tối', 'TH-A2': 'Ba câu cảm xúc', 'TH-A3': 'Kể một chuyện hôm nay', 'TH-A4': 'Mỗi người một phần sau bữa tối', 'TH-B1': 'Thẻ hỏi đáp', 'TH-B2': 'Chuyện 1 phút',
+             'TH-B3': 'Ba điều khó nhất hôm nay', 'TH-B4': 'Hỏi "Họ muốn mình làm gì?"', 'TH-B5': 'Một việc tốt 5 phút', 'TH-L5H': 'Kế hoạch A, kế hoạch B', 'THCS-A4': 'Hỏi "Ai nói? Bằng chứng đâu?"',
+             'THCS-B1': 'Gấp sách, kể ba điều', 'THPT-10.1': 'Nhật ký đã làm được gì', 'THPT-10.2': 'Gấp sách, tự hỏi', 'THPT-11.10': 'Một dòng nhật ký kế hoạch'}
+def lop_cua(ma, part):
+    if ma.startswith('THPT-'): return [int(ma[5:7])] if len(ma) > 7 else [10, 11, 12]
+    d = re.search(r'Tuổi/lớp: ([^·\n]*)', part)
+    if not d or ma.startswith('MN'): return []
+    t = re.sub(r'lớp 6\)?\s*$', '', d[1]) if ma == 'TH-L5H' else d[1].split(';')[0]
+    if ma == 'TH-L5H': return [5]
+    k = re.search(r'lớp (\d+)(?:–| đến lớp )(\d+)', t)
+    if k: return list(range(int(k[1]), int(k[2]) + 1))
+    x = sorted({int(a) for a in re.findall(r'lớp (\d+)', t)} | {int(b) for b in re.findall(r'lớp \d+ và (\d+)', t)})
+    return [9] if '-L9-' in ma else x
 out = []
 for f, cap in (('05-giao-trinh-mam-non', 'MN'), ('06-giao-trinh-tieu-hoc', 'TH'), ('07-giao-trinh-thcs', 'THCS'), ('08-giao-trinh-thpt', 'THPT')):
     s = open(f'{G}/knowledge/soft-skills/content-{f}.md').read()
@@ -42,6 +57,7 @@ for f, cap in (('05-giao-trinh-mam-non', 'MN'), ('06-giao-trinh-tieu-hoc', 'TH')
         bai = [(int(a), b.strip()) for a, b in re.findall(r'#### Bài \d+ \(tuần (\d+)[^)]*\): ([^\n]*?) — ', part)]
         out.append({'ma': ma, 'cap': cap, 'ten': ten or rest, 'ky_nang_kem': kem or None, 'thang': [int(th[1]), int(th[2] or th[1])] if th else None,
                     'so_tuan': int(tuan[1]) if tuan else 8, 'phut': PHUT.get(ma) or [int(ph[1]), int(ph[2] or ph[1])] if ph else [15, 20], 'buoi_moi_tuan': 1, 'dau_hieu': [dau[i] for i in THU_TU[ma]] if ma in THU_TU else dau, 'bai': bai,
+                    'lop': lop_cua(ma, part), **({'hang_ngay': {'ten': HANG_NGAY[ma], 'phut': 5}} if ma in HANG_NGAY else {}),
                     'ut': ut, 'ut_suy_ra': suy, 'he': 'Hè' in rest or 'hè' in rest or 'Sau thi' in rest, 'an_toan_mo_dau': ma.endswith('-0'),
                     'nhom_b': any(u.startswith('UT-B') for u in ut)})
 json.dump(out, open(os.path.join(os.path.dirname(__file__), 'dot-giao-trinh.v1.json'), 'w'), ensure_ascii=False, indent=1)

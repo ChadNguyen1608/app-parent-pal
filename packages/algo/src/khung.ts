@@ -14,6 +14,8 @@ export interface Khung {
   diHoc: boolean;
   nguDem: number;
   baiTap: number;
+  /** Hôm sau có đi học (để xem trước bài). */
+  maiDiHoc: boolean;
 }
 
 const truongCua = (c: HoSoCon, d: number, loai: LoaiTuan) => (loai === 'nghi_tet' || loai === 'di_xa' || loai === 'he' ? null : c.truong[d] ?? null);
@@ -212,5 +214,5 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
     bao('cam', 'bua_trua_mot_minh', 'con ở nhà một mình buổi trưa, bố mẹ chọn trước phương án bữa trưa.', ['Đồ nấu sẵn chỉ việc ăn', 'Nhờ người thân', 'Con ăn ở trường']);
 
   const baiTap = loai === 'he' || nghiHoc || capHoc(c) === 'MN' && !c.baiTap.ngayHoc && !c.baiTap.cuoiTuan ? 0 : truong ? c.baiTap.ngayHoc : d >= 5 ? c.baiTap.cuoiTuan : 0;
-  return { ds, trangThai: tt, biKhoa, thucDay: dayLuc, diNgu, diHoc: !!truong, nguDem: nguThat, baiTap };
+  return { ds, trangThai: tt, biKhoa, thucDay: dayLuc, diNgu, diHoc: !!truong, nguDem: nguThat, baiTap, maiDiHoc: loai !== 'he' && !nghiHoc && !!c.truong[(d + 1) % 7] };
 }

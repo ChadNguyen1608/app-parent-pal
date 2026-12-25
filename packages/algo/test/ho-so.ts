@@ -8,7 +8,7 @@ export function con(lop: number, them: Partial<HoSoCon> & { haiBuoi?: boolean } 
   const gio = lop <= 0 ? { vao: h(8), ra: h(16) } : haiBuoi ? { vao: h(7, 30), ra: h(16, 30) } : { vao: h(7), ra: h(11, 15) };
   return {
     id: `c${lop}`, tuoi: lop <= 0 ? 4 : lop + 5, lop, sucKhoe: [], dieuKienTranh: [], thich: [], khongThich: [], dangChay: [],
-    mucTieu: { dotDaHoc: [], utDaDat: [] },
+    mucTieu: { dotDaHoc: [], utDaDat: [] }, kyNang: { boi: 'roi' },
     truong: [gio, gio, gio, gio, gio, null, null], diTruong: 15, hocHaiBuoi: haiBuoi, lopNgoai: [],
     baiTap: { ngayHoc: lop <= 0 ? 0 : lop <= 5 ? 30 : lop <= 9 ? 60 : 90, cuoiTuan: lop <= 0 ? 0 : 45 },
     thucDay: { ngayHoc: h(6, 15), ngayNghi: h(7) },
@@ -31,5 +31,5 @@ export function nha(them: Partial<GiaDinh> = {}, chieu: CheDoTrong = 'bo_me'): G
 }
 
 export const yeuCau = (cacCon: HoSoCon[], them: Partial<YeuCau> = {}): YeuCau => ({
-  hopDong: 'v1', loai: 'lich_tuan', taiKhoan: 'subscribe', ngayBatDau: '2027-01-04', soTuan: 4, cacCon, giaDinh: nha(), ...them,
+  hopDong: 'v2', loai: 'lich_tuan', taiKhoan: 'subscribe', ngayBatDau: '2027-01-04', soTuan: 4, cacCon, giaDinh: nha(), ...them,
 });

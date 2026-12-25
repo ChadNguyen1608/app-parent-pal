@@ -1,0 +1,243 @@
+{
+ "_ghi_chu": "Danh sách thử nhanh kỹ năng nhóm A (bắt buộc theo tuổi) để biết con đã có gì trước khi xếp lịch. Mốc lấy từ knowledge.muc_tieu_luong_3.v3 (UT-A01..A05) và Target THAN-05, DS-07 của Bảng 1; cách thử là đề xuất nội bộ. Người soạn: AI, nháp, chưa duyệt. Chỉ để quan sát, không chấm điểm.",
+ "TH": [
+  {
+   "ma": "boi",
+   "ut": "UT-A04",
+   "ten": "Tự nổi và bơi được khoảng 25 m",
+   "cach_thu": "Bơi thử ở bể có cứu hộ, người lớn ở ngay bên cạnh",
+   "neu_chua": "Đăng ký lớp bơi có huấn luyện viên",
+   "bat_buoc_hoi": true,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "qua_duong",
+   "ut": "UT-A04",
+   "ten": "Qua đường an toàn",
+   "cach_thu": "Đi cùng con một đoạn quen, để con nói khi nào dừng, nhìn và đi",
+   "neu_chua": "Tập lại trên đường đi học",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "khi_lac",
+   "ut": "UT-A04",
+   "ten": "Biết làm gì khi bị lạc",
+   "cach_thu": "Hỏi: nếu lạc bố mẹ ở siêu thị thì con làm gì? Con đọc số điện thoại của bố hoặc mẹ",
+   "neu_chua": "Học thuộc một số điện thoại, đóng vai tìm người giúp",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "noi_khong",
+   "ut": "UT-A04",
+   "ten": "Nói \"không\" và kể với người lớn tin cậy",
+   "cach_thu": "Con kể tên hai người lớn mà con sẽ kể khi có chuyện",
+   "neu_chua": "Đóng vai nói \"không\", vẽ bản đồ người lớn tin cậy",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "thoat_chay",
+   "ut": "UT-A04",
+   "ten": "Biết thoát ra khi nhà có cháy",
+   "cach_thu": "Con chỉ lối ra và chỗ cả nhà hẹn gặp bên ngoài",
+   "neu_chua": "Đi thử lối ra một lần cùng cả nhà",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "mang",
+   "ut": "UT-A04",
+   "ten": "Không đưa tên, trường, ảnh cho người lạ trên mạng",
+   "cach_thu": "Hỏi: có người lạ nhắn xin ảnh thì con làm gì?",
+   "neu_chua": "Thống nhất quy tắc: không trả lời, kể với bố mẹ",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tu_phuc_vu",
+   "ut": "UT-A01",
+   "ten": "Tự tắm gội, soạn cặp, không cần nhắc",
+   "cach_thu": "Để ý ba tối liền, đếm số lần phải nhắc",
+   "neu_chua": "Làm theo danh sách việc buổi tối",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "viec_nha",
+   "ut": "UT-A02",
+   "ten": "Có một việc nhà của riêng mình",
+   "cach_thu": "Hỏi con việc nào trong nhà là của con",
+   "neu_chua": "Con chọn một việc nhỏ và giữ cả tháng",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tien",
+   "ut": "UT-A05",
+   "ten": "Giữ tiền tiêu vặt được một tuần",
+   "cach_thu": "Đưa khoản nhỏ đầu tuần, cuối tuần cùng xem còn bao nhiêu",
+   "neu_chua": "Chia tiền làm ba phần: tiêu, để dành, cho",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "man_hinh",
+   "ut": "UT-A03",
+   "ten": "Tắt màn hình khi hết giờ, nhắc nhiều nhất một lần",
+   "cach_thu": "Để ý ba lần xem gần nhất",
+   "neu_chua": "Thống nhất giờ xem và chỗ cất máy",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  }
+ ],
+ "THCS": [
+  {
+   "ma": "boi",
+   "ut": "UT-A04",
+   "ten": "Tự nổi và bơi được khoảng 25 m",
+   "cach_thu": "Bơi thử ở bể có cứu hộ, người lớn ở ngay bên cạnh",
+   "neu_chua": "Đăng ký lớp bơi có huấn luyện viên",
+   "bat_buoc_hoi": true,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tu_choi",
+   "ut": "UT-A04",
+   "ten": "Từ chối khi bị rủ rê, nhờ giúp đúng lúc",
+   "cach_thu": "Con nói thử một câu từ chối, kể hai người lớn sẽ tìm",
+   "neu_chua": "Con chọn sẵn một câu từ chối của mình",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "mang",
+   "ut": "UT-A04",
+   "ten": "Tự giữ an toàn trên mạng",
+   "cach_thu": "Con chỉ chỗ đặt riêng tư, cách chặn và báo cáo",
+   "neu_chua": "Cùng đặt mật khẩu và chế độ riêng tư",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "so_cuu",
+   "ut": "UT-A04",
+   "ten": "Xử lý vết đứt tay, bỏng nhẹ, biết lúc nào phải gọi người lớn",
+   "cach_thu": "Hỏi: con bị bỏng nhẹ thì làm gì trước?",
+   "neu_chua": "Học một tình huống sơ cứu mỗi tuần",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tu_phuc_vu",
+   "ut": "UT-A01",
+   "ten": "Tự lo vệ sinh tuổi dậy thì, tự soạn đồ đi xa",
+   "cach_thu": "Để con tự soạn đồ cho một chuyến đi ngắn",
+   "neu_chua": "Con lập danh sách đồ của mình",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "viec_nha",
+   "ut": "UT-A02",
+   "ten": "Nấu được một bữa đơn giản cho cả nhà",
+   "cach_thu": "Con nấu một bữa, bố mẹ chỉ đứng gần",
+   "neu_chua": "Mỗi tuần nấu một món cùng bố mẹ",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tien",
+   "ut": "UT-A05",
+   "ten": "Lập kế hoạch tiêu tiền có ngân sách",
+   "cach_thu": "Đưa ngân sách cho một việc nhỏ, con tự tính",
+   "neu_chua": "Con tự giữ tiền tiêu vặt theo tháng",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "man_hinh",
+   "ut": "UT-A03",
+   "ten": "Tự đặt giới hạn màn hình, để điện thoại ngoài phòng ngủ",
+   "cach_thu": "Xem giờ dùng máy của tuần trước cùng con",
+   "neu_chua": "Con tự đặt giới hạn và tự xem lại",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  }
+ ],
+ "THPT": [
+  {
+   "ma": "boi",
+   "ut": "UT-A04",
+   "ten": "Tự nổi và bơi được khoảng 25 m",
+   "cach_thu": "Bơi thử ở bể có cứu hộ, người lớn ở ngay bên cạnh",
+   "neu_chua": "Đăng ký lớp bơi có huấn luyện viên",
+   "bat_buoc_hoi": true,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "mang",
+   "ut": "UT-A04",
+   "ten": "Nhận ra lừa đảo trên mạng",
+   "cach_thu": "Đưa một tin nhắn lạ, con chỉ ba dấu hiệu đáng ngờ",
+   "neu_chua": "Mỗi tuần xem một kiểu lừa đảo",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "so_cuu",
+   "ut": "UT-A04",
+   "ten": "Sơ cứu cơ bản, biết gọi giúp đỡ",
+   "cach_thu": "Hỏi một tình huống khẩn, con nói các bước",
+   "neu_chua": "Học một lớp sơ cứu",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "di_xe",
+   "ut": "UT-A04",
+   "ten": "Đi xe đúng luật, luôn đội mũ bảo hiểm",
+   "cach_thu": "Đi cùng con một đoạn đường quen",
+   "neu_chua": "Ôn luật và đi thử cùng người lớn",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tu_phuc_vu",
+   "ut": "UT-A01",
+   "ten": "Tự lo ăn, giặt, đi lại khi ở một mình vài ngày",
+   "cach_thu": "Con tự lo trọn một ngày cuối tuần",
+   "neu_chua": "Mỗi tuần con tự lo trọn một buổi",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "viec_nha",
+   "ut": "UT-A02",
+   "ten": "Nấu được vài bữa, giặt đồ, dọn bếp",
+   "cach_thu": "Con nấu và dọn trọn một bữa",
+   "neu_chua": "Con nhận một bữa mỗi tuần",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "tien",
+   "ut": "UT-A05",
+   "ten": "Chi tiêu trong ngân sách hai tuần",
+   "cach_thu": "Xem ghi chép chi tiêu hai tuần của con",
+   "neu_chua": "Ghi chép chi tiêu hai tuần",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  },
+  {
+   "ma": "man_hinh",
+   "ut": "UT-A03",
+   "ten": "Tự điều chỉnh khi màn hình lấn giờ ngủ, giờ học",
+   "cach_thu": "Hỏi con tuần này máy có lấn giờ ngủ không",
+   "neu_chua": "Con tự chọn một thay đổi nhỏ để thử",
+   "bat_buoc_hoi": false,
+   "hoi_tu_tuoi": 6
+  }
+ ]
+}

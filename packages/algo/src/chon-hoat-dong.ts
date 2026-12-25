@@ -132,10 +132,10 @@ export function renMotMucTieu(c: HoSoCon, g: GiaDinh, yeuTo: Set<string>, bo: Se
     Math.min(k.giaiDoan.get(u.bt.ma)?.[0]?.nhip_mac_dinh ?? u.bt.w_min ?? 1, 3), undefined, u.dieuKien));
 }
 
-export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number, tuan: number, deSau: DeSau[]): { can: MucTuan[]; khamPha: MucTuan[]; soKhamPha: number; hoTro: MucTuan[][] } {
+export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number, tuan: number, deSau: DeSau[], daCo = new Set<string>()): { can: MucTuan[]; khamPha: MucTuan[]; soKhamPha: number; hoTro: MucTuan[][] } {
   const k = kho();
   const can: MucTuan[] = [];
-  const daLay = new Set<string>(c.lopNgoai.flatMap((l) => (l.bienThe ? [l.bienThe.split(':')[0]] : [])));
+  const daLay = new Set<string>([...daCo, ...c.lopNgoai.flatMap((l) => (l.bienThe ? [l.bienThe.split(':')[0]] : []))]);
   const trung = trungVoiDot(mt);
   const boQua = (ma: string, ten: string, muc: number, lyDo: string) => deSau.push({ con: c.id, bienThe: ma, ten, mucUuTien: muc, lyDo });
 

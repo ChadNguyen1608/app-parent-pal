@@ -14,10 +14,13 @@ export interface BienThe {
   moc_tim_hieu: number | null; nhom_trai_nghiem: string[] | null; to_chuc: string | null; tinh_chat: string | null; dong_tinh: string | null; age_min: number; age_max: number | null;
 }
 export interface GiaiDoan { ma: string; ma_bien_the: string; thu_tu: number; ten: string; cach_nhan_biet_xong: string | null; nhip_mac_dinh: number; thoi_luong_du_kien: number | null; phut_th: string | number | null; phut_thcs: string | number | null; phut_thpt: string | number | null; thoi_gian_chuan_bi: number | null; thoi_gian_don_dep: number | null }
-export interface Dot { ma: string; cap: 'MN' | 'TH' | 'THCS' | 'THPT'; ten: string; thang: [number, number] | null; so_tuan: number; phut: [number, number]; buoi_moi_tuan: number; ut: string[]; he: boolean; nhom_b: boolean; dau_hieu?: string[]; bai?: [number, string][] }
+export interface Dot { ma: string; cap: 'MN' | 'TH' | 'THCS' | 'THPT'; ten: string; thang: [number, number] | null; so_tuan: number; phut: [number, number]; buoi_moi_tuan: number; ut: string[]; he: boolean; nhom_b: boolean; dau_hieu?: string[]; bai?: [number, string][]; lop: number[]; hang_ngay?: { ten: string; phut: number } }
 export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]; muc_theo_cap: Record<string, string> }
 
+export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string; neu_chua: string; bat_buoc_hoi: boolean; hoi_tu_tuoi: number }
+
 export interface Kho {
+  kyNang: Record<'TH' | 'THCS' | 'THPT', KyNang[]>;
   bienThe: Map<string, BienThe>;
   dsBienThe: BienThe[];
   theoHd: Map<string, BienThe[]>;
@@ -73,7 +76,7 @@ export function kho(): Kho {
   for (const u of doc(`${KHO}uu_tien_ky_nang.v1.json`).ut) ut.set(u.ma_UT, u);
   luu = {
     bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting,
-    truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'),
+    truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'), kyNang: doc('../data/kiem-ky-nang.v1.json'),
   };
   return luu;
 }

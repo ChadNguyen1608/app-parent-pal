@@ -2,6 +2,8 @@
 
 Cập nhật: 25/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
 
+**Thay đổi 25/12/2026 (lần 2)** theo QD-61..64 (sổ quyết định D-109): G4 áp cho cả cuối tuần, thêm phần xem trước bài hôm sau và việc 5 phút của đợt; B1 thêm kỹ năng con đã có.
+
 **Thay đổi 25/12/2026** theo QD-49..53 (sổ quyết định D-103 đến D-105): F3 có công thức thùng tải; F4 thêm phiên tự học THPT; F8 giữ tối thiểu 30′ chơi tự do; F9 thêm quy tắc không trùng và bớt gì khi thiếu giờ; F11 luân phiên khi nhà nhiều con; F12 mới: kế hoạch dài kiểm đều theo tuần; H8 mới: bữa trưa khi con ở nhà một mình; J2 không áp cho ôn thi lớp 12; S6 cờ chấn thương bỏ khi bố mẹ xác nhận.
 
 **Thay đổi 15/12/2026** theo QD-41..44 (sổ quyết định D-91..94, chủ sản phẩm chốt 14/12): C6 chỉ áp cho màn hình dùng chính; F8 thêm cờ nếp hằng ngày `la_nep` và cách tính thời lượng một buổi; F10 thay "số buổi tối thiểu" bằng mốc tìm hiểu. Mục P thêm việc chờ code đọc tuổi theo biến thể (14/12).
@@ -52,7 +54,7 @@ Căn cứ chi tiết về tải và phục hồi: `algo.tai-va-phuc-hoi-trong-ng
 
 | ID | Quy tắc |
 |---|---|
-| B1 | Bắt buộc: tuổi/lớp, giờ vào học và tan học, bán trú hay không. |
+| B1 | Bắt buộc: tuổi/lớp, giờ vào học và tan học, bán trú hay không. Từ 6 tuổi: con đã tự nổi và bơi được khoảng 25 m chưa (QD-63; "chưa rõ" là một câu trả lời, xếp như chưa biết). |
 | B2 | Hỏi trước khi lập lịch (tối đa 2 câu ngắn mỗi lượt): sức khỏe (bệnh nền, dị ứng, thuốc, hạn chế vận động, **chấn thương đang có**); thể lực và lúc hay mệt; giấc ngủ; tính cách (phản ứng khi đổi lịch, dễ nản, cần yên tĩnh hay chạy nhảy, tập trung lâu không); môn mạnh và môn khó; thời khóa biểu; **hoạt động ngoài giờ hiện tại**; giờ đi lại; mục tiêu của bố mẹ; **nơi ở (tỉnh/thành)**; **ăn uống ở trường** (giờ ăn trưa, bữa phụ chiều, con hay kêu đói lúc nào); **khung giờ không có bố mẹ thì con ở với ai** (mục R); **thời gian di chuyển** của từng lịch ngoài nhà, hỏi ngay khi bố mẹ thêm lịch đó (E1). Danh sách đầy đủ: `algo.dau-vao-goi-y-xep-lich.md`. |
 | B3 | Ghi đúng lời bố mẹ vào hồ sơ. Các trường: tuoi_lop, gio_hoc, noi_o, an_uong, hoc_them, suc_khoe, the_luc, giac_ngu, tinh_cach, hoc_tap, so_thich, khong_thich, muc_tieu_bo_me, **che_do_trong** (theo khung giờ: `bo_me` / `nguoi_trong` / `tu_o_nha`), **khu_an_toan** (có khu vui chơi an toàn con tự ra được không), **suc_khoe_van_dong** (`can_nang_cao` theo bác sĩ, `han_che_van_dong` theo bác sĩ, `chan_thuong:<vùng>`). Trường sức khỏe **chỉ ghi theo lời bố mẹ** (khai trong hồ sơ hoặc kể trực tiếp); không suy ra từ lời con, hỏi thăm, hoạt động hay số đo (D-89). |
 | B4 | Bố mẹ muốn nhanh thì đặt giả định hợp lý, nói ngắn giả định chính, lập lịch rồi mời bổ sung. |
@@ -147,7 +149,7 @@ Standard bar mặc định theo tuổi [MĐ] (ăn uống và vệ sinh chỉ đ�
 | G1 | Tính giờ dậy theo giờ phải có mặt ở trường, rồi lùi ra giờ tắt đèn. Thứ Hai phải đến sớm thì tối Chủ Nhật ngủ sớm tương ứng. | [NC] AASM |
 | G2 | Vận động buổi sáng 15–25′: khởi động, phần chính nhẹ, giãn cơ. Có phương án trong nhà. Trẻ dưới 12 tuổi đạp xe ngoài đường phải có người lớn đi cùng và đội mũ bảo hiểm. | [MĐ] |
 | G3 | Vừa về nhà: khối 10′ ghi lại việc được giao và hỏi thăm (Ổn / Hơi mệt / Rất mệt), rồi phục hồi 20–30′ (ăn nhẹ trước, rồi chơi tự do do con chọn, không giao việc, không màn hình). Con báo "Rất mệt" thì **app không tự đổi lịch** (D-10). App hỏi con có muốn nhắn bố mẹ đổi lịch không; nếu có thì đi qua bước đề xuất (L3), có điền sẵn gợi ý: phục hồi thêm khoảng 15′, bớt phần học theo định hướng của bố mẹ hôm đó. Câu nói với con không được hứa đổi lịch. | [NC] NT-01; thời lượng [MĐ] |
-| G4 | Buổi tối theo thứ tự: **khối bài tập buổi tối** (lịch cố định hằng ngày, ưu tiên mức 1 ở F9; việc cô giao trước, rồi học theo định hướng bố mẹ), **soạn cặp ngay sau ôn bài**, tự do (màn hình nếu có, kết thúc ≥60′ trước giờ ngủ), vệ sinh, đọc sách 15′ và nhật ký 2–3 câu trên giấy, tắt đèn. | [NC] NT-06; còn lại [MĐ] |
+| G4 | Buổi tối theo thứ tự: **khối bài tập buổi tối** (lịch cố định hằng ngày, ưu tiên mức 1 ở F9; việc cô giao trước, rồi học theo định hướng bố mẹ, rồi **con tự xem trước bài hôm sau** nếu mai đi học), việc 5′ của đợt nếu có, **soạn cặp ngay sau ôn bài**, tự do (màn hình nếu có, kết thúc ≥60′ trước giờ ngủ), vệ sinh, đọc sách 15′ và nhật ký 2–3 câu trên giấy, tắt đèn. **Cuối tuần cũng có khối học buổi tối** cho phiếu và học bổ sung (QD-62). Phần xem trước bài bỏ ở ngày đã Đầy, bố mẹ tắt được. | [NC] NT-06; còn lại [MĐ] |
 | G5 | Nhìn theo chuỗi hai ngày: tối nay và sáng mai là một chuỗi liền. Dời việc sang hôm sau thì cập nhật cả hai ngày. | [MĐ] |
 | G6 | Soạn cặp có thể dời sang sáng hôm sau nếu buổi sáng còn ≥10′ trống mà không cắt vận động, ăn sáng hay giờ ngủ. Tối hôm trước vẫn giữ 2–3′ "Xem sổ việc". Nói rõ đánh đổi: buổi sáng gấp hơn, dễ quên đồ. | [MĐ] |
 | G7 | Ngày có học thêm buổi tối: bữa phụ chắc sau giờ học, giờ ngủ lùi tối đa 15–30′, hỏi bố mẹ có muốn bớt học ở nhà không. | [MĐ] |

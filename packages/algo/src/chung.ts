@@ -4,7 +4,8 @@ export const NGAY: NgayTuan[] = [0, 1, 2, 3, 4, 5, 6];
 export const TEN_NGAY = ['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu', 'thứ Bảy', 'Chủ nhật'];
 
 /** Khối nội bộ: `o` = con đang ở đâu sau khối này (quyết định khoảng hở kế tiếp có ở nhà không). */
-export type KhoiTrong = Khoi & { o?: 'nha' | 'ngoai' };
+/** `cuaDot` = việc hằng ngày của đợt nào, hết đợt thì bỏ. */
+export type KhoiTrong = Khoi & { o?: 'nha' | 'ngoai'; cuaDot?: string };
 
 export type Cap = 'MN' | 'TH' | 'THCS' | 'THPT';
 export const capHoc = (c: HoSoCon): Cap => (c.lop <= 0 ? 'MN' : c.lop <= 5 ? 'TH' : c.lop <= 9 ? 'THCS' : 'THPT');
@@ -52,6 +53,11 @@ export const laHocThuan = (k: Khoi) =>
 
 const NGHI_THAT = new Set(['nghi', 'choi_tu_do', 'choi_cung', 'phuc_hoi', 'goi_y_ngan']);
 /** F4: độ dài tối đa một phiên học ở nhà. */
+/** QD-61: số việc tối đa một ngày cuối tuần (tính cả buổi của đợt, họp gia đình và lớp ngoài). */
+export const viecCuoiTuan = (c: HoSoCon) => (c.lop <= 5 ? 5 : 6);
+export const laViec = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'lop_ngoai';
+/** QD-62 [suy ra]: phút xem trước bài hôm sau. */
+export const phutXemTruoc = (c: HoSoCon) => (c.lop <= 0 || c.xemTruocBai === false ? 0 : c.lop <= 3 ? 5 : c.lop <= 5 ? 10 : 15);
 export const phienToiDa = (c: HoSoCon) => (c.lop <= 3 ? 30 : c.lop <= 5 ? 40 : 45);
 /** Số cặp khối học thuần liên tiếp không có 15' nghỉ thật liền mạch (di chuyển, bữa ăn không tính). */
 export function viPhamC3(ds: KhoiTrong[]): [KhoiTrong, KhoiTrong][] {

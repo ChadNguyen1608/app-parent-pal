@@ -1,10 +1,12 @@
 /**
  * Xuất hai phần bắt buộc của mỗi ca trong báo cáo thử (D-108): timeline cả kế hoạch và bảng thời gian theo ngày.
- * node … src/bao-cao.ts <An|Minh|Vy|tong> [svg|bang]. Dán vào tab báo cáo; không sửa số bằng tay.
+ * node … src/bao-cao.ts <An|Minh|Vy|Khang|tong> [svg|bang|hoi]. Thêm "+boi" (Minh+boi) để chạy bản đã đăng ký lớp bơi.
+ * hoi = lượt hỏi lại thông tin còn thiếu và cách mỗi kỹ năng bắt buộc nằm trên lịch (QD-63).
+ * Dán vào tab báo cáo; không sửa số bằng tay.
  */
 import { xepLich } from '../../algo/src/index.ts';
 import type { Khoi, NgayKetQua } from '../../algo/src/types.ts';
-import { baCa } from './ba-ca.ts';
+import { baCa, BOI_CUA, caDaiHan, daDangKyBoi, luotMot } from './ba-ca.ts';
 import { gio, kiem } from './kiem.ts';
 
 /** Tên rút gọn cho báo cáo; kho chưa có cột tên hiển thị. */
@@ -16,6 +18,7 @@ const NGAN: [RegExp, string][] = [
   [/^Lắp ráp.*/, 'Lắp Lego'], [/^Gấp giấy.*/, 'Gấp giấy'], [/^Mộc mini.*/, 'Mộc nhỏ'], [/^Lên kế hoạch chuyến.*/, 'Kế hoạch đi chơi'], [/^Nhảy dây.*/, 'Nhảy dây'], [/^Sudoku.*/, 'Sudoku'],
   [/^Bài tập sức mạnh.*/, 'Bài sức mạnh tay không'], [/^Đóng kịch.*/, 'Đóng kịch'], [/^Viết thư.*/, 'Viết thư'], [/^Sáng tác truyện.*/, 'Vẽ truyện'], [/^Đọc và vẽ bản đồ.*/, 'Vẽ bản đồ'],
   [/^Trò chơi vận động dân gian.*/, 'Trò dân gian'], [/^Thiết kế đồ họa.*/, 'Dựng video'], [/^Gõ nhịp.*/, 'Gõ nhịp, hát'], [/^Nghe ông bà.*/, 'Nghe ông bà kể'], [/^Câu lạc bộ tranh biện.*/, 'Tranh biện'],
+  [/^Đọc sách.*/, 'Đọc sách cùng bố mẹ'], [/^Dự án kinh doanh.*/, 'Bán hàng nhỏ'], [/^Giải mật thư.*/, 'Truy tìm kho báu'], [/^Giờ thư giãn.*/, 'Thư giãn, thở chậm'], [/^Đi kiểu con thú.*/, 'Đi kiểu con thú'], [/^Yoga.*/, 'Yoga, giãn cơ'], [/^Vẽ tự do.*/, 'Vẽ tự do'],
   [/^Lập trình trực quan.*/, 'Dự án Scratch'], [/^Đá cầu.*/, 'Đá cầu'], [/^Thuyết trình.*/, 'Podcast gia đình'], [/^Tự nhảy.*/, 'Tự nhảy theo nhạc'], [/^Con làm chủ.*/, 'Làm chủ việc nhà'],
 ];
 export const ngan = (ten: string) => { for (const [r, t] of NGAN) if (r.test(ten)) return ten.replace(r, t); return ten; };
@@ -26,12 +29,13 @@ const tong = (n: NgayKetQua, f: (k: Khoi) => boolean) => n.khoi.filter(f).reduce
 const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot';
 /** Số phút của một ngày. `dai` = các khoảng chơi từ 45 phút. */
 const soPhut = (n: NgayKetQua) => ({
-  hd: tong(n, laHd), hoc: tong(n, (k) => k.loai === 'bai_tap' || k.loai === 'lop_ngoai'), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),
+  hd: tong(n, (k) => laHd(k) || (k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat')), hoc: tong(n, (k) => k.loai === 'bai_tap' || (k.loai === 'lop_ngoai' && k.loaiTai !== 'the_chat')), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),
 });
 const chu = (n: NgayKetQua) => JSON.stringify(n.khoi.filter((k) => laHd(k) || k.loai === 'choi_tu_do').map((k) => [k.tu, k.den, k.ten]));
 
-function chay(ten: string) {
-  const c = baCa().find((x) => x.ten === ten)!;
+function chay(tenCa: string) {
+  const [ten, boi] = tenCa.split('+');
+  const c0 = [...baCa(), caDaiHan()].find((x) => x.ten === ten)!, c = boi ? { ...c0, yc: daDangKyBoi(c0.yc, BOI_CUA[ten]) } : c0;
   const kq = xepLich(c.yc), id = c.yc.cacCon[0].id, tuan = kq.phuongAn[0].tuan;
   // Chặng: dãy tuần liền nhau có lịch giống nhau; tuần Tết, đi xa tách riêng.
   const chang: { tu: number; den: number; nghi: boolean }[] = [];
@@ -48,10 +52,10 @@ const ngayThang = (bd: string, tuan: number, them = 0) => { const d = new Date(D
 function bang(x: Ca): string {
   return x.chang.filter((g) => !g.nghi).map((g) => {
     const dong = x.tuan[g.tu].con[x.id].map((n) => {
-      const p = soPhut(n);
-      const hd = n.khoi.filter(laHd).map((k) => `${gio(k.tu).replace(/^0/, '')} ${k.loai === 'buoi_dot' ? 'Buổi của đợt' : ngan(k.ten)} ${phut(k)}′`).join('; ') || 'Để trống';
-      const lop = n.khoi.filter((k) => k.loai === 'lop_ngoai').map((k) => `${k.ten} ${phut(k)}′ + `).join('');
-      return `| ${TEN_NGAY[n.ngay]} | ${hd} | ${p.hd}′ | ${lop}${p.hoc - tong(n, (k) => k.loai === 'lop_ngoai')}′ | ${p.choi}′ |`;
+      const p = soPhut(n), boi = n.khoi.filter((k) => k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat');
+      const hd = [...boi.map((k) => `${gio(k.tu).replace(/^0/, '')} ${k.ten} ${phut(k)}′`), ... n.khoi.filter(laHd).map((k) => `${gio(k.tu).replace(/^0/, '')} ${k.loai === 'buoi_dot' ? 'Buổi của đợt' : ngan(k.ten)} ${phut(k)}′`)].sort((a, b) => parseInt(a) - parseInt(b)).join('; ') || 'Để trống';
+      const lop = n.khoi.filter((k) => k.loai === 'lop_ngoai' && k.loaiTai !== 'the_chat').map((k) => `${k.ten} ${phut(k)}′ + `).join('');
+      return `| ${TEN_NGAY[n.ngay]} | ${hd} | ${p.hd}′ | ${lop}${tong(n, (k) => k.loai === 'bai_tap')}′ | ${p.choi}′ |`;
     });
     return `**Tuần ${g.tu + 1}–${g.den + 1}**\n\n| Ngày | Hoạt động đề xuất | Hoạt động | Bài tập | Chơi tự do |\n| --- | --- | --- | --- | --- |\n${dong.join('\n')}`;
   }).join('\n\n');
@@ -74,9 +78,9 @@ function svg(x: Ca, tieuDe: string): string {
     if (g.nghi) continue;
     const theo = new Map<string, { nhom: number; d: number[] }>();
     for (const n of x.tuan[g.tu].con[x.id]) for (const k of n.khoi) {
-      if (!laHd(k)) continue;
+      if (!laHd(k) && !(k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat')) continue;
       const v = theo.get(ngan(k.ten)) ?? { nhom: 9, d: [] };
-      v.nhom = Math.min(v.nhom, VAI[k.vaiTro ?? 'nen']);
+      v.nhom = Math.min(v.nhom, k.loai === 'lop_ngoai' ? 2 : VAI[k.vaiTro ?? 'nen']);
       if (!v.d.includes(n.ngay)) v.d.push(n.ngay);
       theo.set(ngan(k.ten), v);
     }
@@ -110,7 +114,7 @@ function svg(x: Ca, tieuDe: string): string {
     }
     y += 8;
   });
-  ten.push(chuSvg(24, y + 14, 'Nếp hằng ngày')); o.push(`['n',${X0 + 2},${y},616]`); nhan.push(chuSvg(X0 + 310, y + 14, 'Việc nhỏ 5–10′ và chơi cùng bố mẹ, mỗi ngày'));
+  ten.push(chuSvg(24, y + 14, 'Nếp hằng ngày')); o.push(`['n',${X0 + 2},${y},616]`); nhan.push(chuSvg(X0 + 310, y + 14, 'Giờ học tối, việc nhỏ 5–10′, chơi cùng bố mẹ, mỗi ngày'));
   y += 34; ten.push(chuSvg(24, y + 12, 'Mốc xem lại'));
   const m = x.kq.keHoach[0].moc, mocNhan = m.map((k) => chuSvg(X(k.tuan + 1) - 12, y + 32, `Hết tuần ${k.tuan + 1}`)).join('');
   const nghi = x.chang.filter((g) => g.nghi).map((g) => `<rect x='${X(g.tu)}' y='80' width='${X(g.den + 1) - X(g.tu)}' height='${y - 48 - 80 + 4}' fill='var(--cds-chart-reference-tint)'/>`).join('');
@@ -119,9 +123,21 @@ function svg(x: Ca, tieuDe: string): string {
 
 const [, , ca, kieu] = process.argv;
 if (ca === 'tong') {
-  for (const c of baCa()) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
+  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
 } else if (ca) {
   const x = chay(ca);
+  if (kieu === 'hoi') {
+    const mot = xepLich(luotMot(x.c.yc)), k = xepLich(x.c.yc);
+    console.log('LƯỢT 1', mot.kiem.ketQua, '| phương án:', mot.phuongAn.length, '\n ', mot.kiem.cauHoiTiep.join('\n  '));
+    for (const t of mot.kyNang[0].thuNhanh) console.log('  thử nhanh:', t.ten, '·', t.cachThu);
+    console.log('LƯỢT 2 đã có:', k.kyNang[0].daCo.join('; '), '\n  cần rèn:', k.kyNang[0].canRen.map((r) => r.ten).join('; '), '\n  thử lại:', k.kyNang[0].thuNhanh.map((r) => r.ten).join('; '));
+    for (const g of k.goiYLop) console.log('  lớp nên học:', g.ten, g.lyDo, g.khungTrong.map((f) => `${TEN_NGAY[f.ngay]} ${gio(f.tu)}–${gio(f.den)}`).join(', '));
+    console.log('TRÊN LỊCH', x.kq.kyNang[0].trenLich.map((r) => `\n  ${r.ten}: ${r.o}`).join(''));
+    for (const t of x.tuan) console.log(`  họp tuần ${t.tuan + 1}:`, t.con[x.id].flatMap((n) => n.khoi).find((r) => r.bienThe?.startsWith('HD05-12'))?.noiDung?.[1] ?? 'nghỉ');
+    for (const m of x.kq.keHoach[0].moc) console.log(`  mốc tuần ${m.tuan + 1}:`, m.baiDaHoc.join(' + '), '·', m.dauHieu.map((r) => r.noiDung).join(' / '));
+    console.log('LỖI', x.loi.map((r) => `${r.muc} ${r.ma} ${r.moTa}`), 'mua', x.kq.muaSam.map((m) => `tháng ${m.thang + 1} ${m.mon} ${m.gia.join('–')}`));
+  } else {
   if (kieu !== 'bang') console.log(svg(x, process.argv[4] ?? `Kế hoạch của ${ca}`));
   if (kieu !== 'svg') console.log(bang(x));
+  }
 }
