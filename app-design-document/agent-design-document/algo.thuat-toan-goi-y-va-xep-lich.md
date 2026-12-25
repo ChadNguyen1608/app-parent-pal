@@ -1,6 +1,6 @@
 # Thuật toán gợi ý hoạt động và xếp lịch · v0.8
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 57 quyết định đã chốt (mục 9: QD-01..46 và QD-48..58; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 59 quyết định đã chốt (mục 9: QD-01..46 và QD-48..60; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
@@ -185,6 +185,7 @@ Trẻ nào cũng có mục tiêu, kể cả khi bố mẹ không nêu.
 - Mỗi hoạt động có hai loại tiền: mua đồ một lần và chi mỗi tháng (`packages/algo/data/chi-phi.v1.json`, lấy từ ghi chú chi phí của kho). Đồ nhà đã có thì tính 0.
 - **Con thích mà nhà chưa có đồ thì đề xuất mua**, nêu tên món và khoảng giá, và giữ tiền cho món này trước. Vượt ngân sách thì vẫn đề xuất mua; trong lúc chờ, lịch dùng hoạt động gần giống.
 - [suy ra] Hoạt động chỉ để thử hoặc để vận động: mỗi tháng tối đa một món mới, giá không quá 20% ngân sách tháng.
+- **Ngân sách còn dư** (QD-60): gợi ý tối đa một lớp có phí mỗi hai tháng, nêu giá. Chỉ là gợi ý: không tự đưa vào lịch, mua hay đăng ký là bố mẹ quyết.
 - Chưa có số tiền thì dùng mức chi 0–3 như trước.
 
 ## 5. Lớp xếp lịch
@@ -549,6 +550,8 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-56 | (25/12, D-107) Cuối tuần khoảng 2 giờ tự chơi chia sáng, chiều; còn lại có hoạt động (5.11) |
 | QD-57 | (25/12, D-107) Buổi cần tập trung không dài hơn một phiên học ở nhà của lớp (F4: 30, 40, 45 phút, chưa tính chuẩn bị và dọn). Trẻ nhỏ dùng biến thể ngắn hơn |
 | QD-58 | (25/12, D-107, đóng CH-19) Mỗi trụ cột có ít nhất một việc nhẹ 5–15 phút. [suy ra] Áp từ kế hoạch 8 tuần, vì 2 tháng là độ dài mặc định |
+| QD-59 | (25/12, D-108) **Tuổi Phù Hợp**: khoảng tuổi app tự gợi ý hoạt động, tách khỏi tuổi bắt đầu. Ngoài khoảng vẫn làm được khi con thích hoặc bố mẹ chọn. Chờ duyệt bản nháp rồi mới nhập kho; tới lúc đó code dùng quy tắc tạm trong `loc-cung.ts` |
+| QD-60 | (25/12, D-108) Ngân sách tháng còn dư: app gợi ý tối đa một lớp có phí mỗi hai tháng, bố mẹ quyết (4.8). Chưa có trong code |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
