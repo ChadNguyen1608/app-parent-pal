@@ -4302,7 +4302,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD05-21",
   "nhom_trai_nghiem": [
    "nghe_kinh_doanh"
   ],
@@ -4493,7 +4493,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD05-19",
   "nhom_trai_nghiem": [
    "nghe_kinh_doanh"
   ],
@@ -5383,7 +5383,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD02-17",
   "nhom_trai_nghiem": [
    "cong_dong"
   ],
@@ -5581,7 +5581,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD02-16",
   "nhom_trai_nghiem": [
    "nghe_kinh_doanh"
   ],
@@ -5680,7 +5680,7 @@
   "van_dong_nhe": false,
   "mang_theo_duoc": false,
   "phut_tam_sau": 10,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD01-02",
   "nhom_trai_nghiem": [
    "the_thao"
   ],
@@ -5873,7 +5873,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD01-16",
   "nhom_trai_nghiem": [],
   "lam_chung_anh_chi_em": "duoc",
   "net": [],
@@ -7696,7 +7696,7 @@
   "van_dong_nhe": false,
   "mang_theo_duoc": false,
   "phut_tam_sau": 15,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD01-16",
   "nhom_trai_nghiem": [
    "the_thao"
   ],
@@ -8494,7 +8494,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD02-09",
   "nhom_trai_nghiem": [
    "cong_dong"
   ],
@@ -9462,7 +9462,7 @@
   "van_dong_nhe": true,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD02-21",
   "nhom_trai_nghiem": [
    "cong_dong"
   ],
@@ -9560,7 +9560,7 @@
   "van_dong_nhe": false,
   "mang_theo_duoc": false,
   "phut_tam_sau": 0,
-  "phuong_an_mua": null,
+  "phuong_an_mua": "HD02-16",
   "nhom_trai_nghiem": [
    "cong_dong"
   ],

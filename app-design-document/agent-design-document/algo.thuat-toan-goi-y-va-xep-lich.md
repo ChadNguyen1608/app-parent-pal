@@ -400,7 +400,7 @@ Mỗi hoạt động (hoặc biến thể) có **lộ trình nhiều giai đoạ
 
 Đổi được áp dụng từ buổi kế tiếp, tuần sau hoặc tháng sau, tùy chương trình (QD-05). **Nếm thử tháng đầu** là trường hợp riêng: 1 buổi hiểu luật + 1 buổi chơi; con muốn làm tiếp thì chuyển sang giai đoạn 1 và đếm mốc tìm hiểu từ đầu.
 
-**Biến thể chưa có giai đoạn** (84 biến thể mặc định ngoài 20 hoạt động thí điểm, QD-45): coi như một giai đoạn mở, nhịp theo `w_min`–`w_max`, thời lượng theo `s_min`–`s_max`; nhật ký ghi rõ để báo kho. Nhịp và thời lượng của giai đoạn là nguồn chính cho số buổi mỗi tuần và độ dài mỗi khối trong lịch.
+**Biến thể chưa có giai đoạn** (84 biến thể mặc định ngoài 20 hoạt động thí điểm, QD-45, và 28 biến thể thêm 25/12): coi như một giai đoạn mở, nhịp theo `w_min`–`w_max`, thời lượng theo `s_min`–`s_max`; nhật ký ghi rõ để báo kho. Nhịp và thời lượng của giai đoạn là nguồn chính cho số buổi mỗi tuần và độ dài mỗi khối trong lịch.
 
 ---
 
@@ -651,12 +651,12 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | HO-01 | Nét đặc điểm của hoạt động | P1 | ✅ `net`, `net_chinh`. Nét chính chỉ nét nội dung (QD-42) |
 | HO-02 | Cấp tương đồng CTD-1..7 | P1 | ✅ `knowledge.cap_tuong_dong.v1.json`; script tham chiếu `cap-tuong-dong.py` |
 | HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
-| HO-04 | Biến thể | P1 | ✅ 135 biến thể (51 cho thí điểm, còn lại là biến thể mặc định tối thiểu) |
+| HO-04 | Biến thể | P1 | ✅ 163 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, còn lại là biến thể mặc định tối thiểu) |
 | HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
 | HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` đã xóa khỏi kho 24/12/2026 (D-97) |
 | HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |
 | HO-08 | Family bar | P1 | Quy tắc D0–D6; tham số TS-16 chưa có nguồn |
-| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 85 giai đoạn cho 51 biến thể; `moc_tim_hieu` ở cả 135 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
+| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 85 giai đoạn cho 51 biến thể; `moc_tim_hieu` ở cả 163 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
 | HO-10 | Nếm thử tháng đầu | P2 | `nhom_trai_nghiem` có ở 73/106 hoạt động; 33 hoạt động để trống có chủ đích (việc rèn hằng ngày, không vào nếm thử và xoay nhóm, vẫn được gợi ý) |
 | HO-11 | Dải chi phí và môi trường | P2 | ✅ `space` đủ 106/106 |
 | HO-12 | Trẻ 0–5 tuổi | P3 | Chưa |
