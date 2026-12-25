@@ -137,6 +137,8 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
       if (!dung && m.loaiTai === 'the_chat' && n.ds.some((k) => k.loai === 'an' && tu >= k.tu && tu < k.den + 30)) continue;
       if (m.loai !== 'nep' && n.giu?.some(([x, y]) => tu < y && den > x)) continue;
       if (m.dem && n.ds.some((k) => (k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap' || k.ten === CHO_TAP_THE) && tu < k.den + m.dem! && den + m.dem! > k.tu)) continue;
+      // Chơi tập thể luôn có 15' nghỉ trước và sau, kể cả khi ngày đã chật (QD-68).
+      if (m.loai !== 'nep' && n.ds.some((k) => k.ten === CHO_TAP_THE && tu < k.den + 15 && den + 15 > k.tu)) continue;
       if (!neo && m.trongKhung && (tu < m.trongKhung[0] || tu > m.trongKhung[1])) continue;
       if (tranhNang && tu < 960 && den > 600 && !(trongNha(bt!) && !ngoaiTroi(bt!))) {
         if (!trongNha(bt!)) continue;

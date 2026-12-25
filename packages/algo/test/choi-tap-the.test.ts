@@ -47,3 +47,11 @@ test('bố mẹ vắng cuối tuần nhưng có mặt buổi tối: họp gia đ
   assert.equal(hop.length, 1);
   assert.ok(hop[0].ngay < 5);
 });
+
+test('trước và sau giờ chơi tập thể nghỉ ít nhất 15 phút', () => {
+  for (const lop of [1, 4, 7]) for (const d of [5, 6]) {
+    const ks = xepLich(yeuCau([con(lop)])).phuongAn[0].tuan[0].con[`c${lop}`][d].khoi;
+    const tt = ks.find((k) => k.ten.startsWith('Cả nhà: '))!;
+    assert.ok(!ks.some((k) => k.loai === 'hoat_dong' && k.tu < tt.den + 15 && k.den + 15 > tt.tu), `lớp ${lop} ngày ${d}`);
+  }
+});

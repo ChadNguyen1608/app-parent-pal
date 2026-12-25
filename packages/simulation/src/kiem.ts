@@ -260,6 +260,8 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     const tt = ds.slice(5).flatMap((g) => g.khoi.filter((k) => /^(Cả nhà|Cùng người thân): /.test(k.ten)).map((k) => ({ ...k, ngay: g.ngay })));
     if (!tt.length && !coTT(/cả nhà chơi/i, hs.id)) them('K48', 'cung', 'cuối tuần không có việc tập thể mà không báo', o0);
     for (const k of tt) {
+      const sat = ds[k.ngay].khoi.find((x) => x.loai === 'hoat_dong' && x.tu < k.den + 15 && x.den + 15 > k.tu);
+      if (sat) them('K48', 'mem', `${sat.ten} sát giờ chơi tập thể, cần nghỉ 15 phút`, o0);
       if (dai(k) < 40 || dai(k) > 60) them('K48', 'cung', `việc tập thể ${dai(k)} phút, cần 40–60`, o0);
       const boMe = gd.trong[k.ngay].some((x) => x.cheDo === 'bo_me' && x.tu <= k.tu && x.den >= k.den), nhan = gd.tuanChoiTapThe?.some((x) => x.tuan === o0.tuan && x.ngay.includes(k.ngay as never));
       if (/^Cả nhà/.test(k.ten) && !boMe && !nhan) them('K48', 'cung', 'ghi là cả nhà chơi mà bố mẹ vắng', o0);

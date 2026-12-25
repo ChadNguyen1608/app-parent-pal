@@ -1,6 +1,6 @@
 /** Dựng một "tuần mẫu" cho cả nhà (chưa lấp khoảng trống); các tuần cùng loại, cùng chặng dùng chung. */
 import { giuKhungTapThe } from './choi-tap-the.ts';
-import { chen, khoangHo, khoi, laViec, nguKhuyenNghi, phutChoi, tron5, viecCuoiTuan, viPhamC3, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
+import { CHO_TAP_THE, chen, khoangHo, khoi, laViec, nguKhuyenNghi, phutChoi, tron5, viecCuoiTuan, viPhamC3, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { chonMuc, mucHoatDong, thoiLuong, khoUngVien, trungVoiDot, vanDongNen, type MucTuan } from './chon-hoat-dong.ts';
 import { datBaiTap, datMuc, khungTod, tinhGioiHan, type Ngay } from './dat-khoi.ts';
 import { kho, type Dot } from './du-lieu.ts';
@@ -211,7 +211,7 @@ function gianChieu(b: Boi, n: Ngay): void {
     const doi = new Map<KhoiTrong, KhoiTrong>();
     for (const k of ds) { doi.set(k, { ...k, tu: t, den: t + k.den - k.tu }); t += k.den - k.tu + nghi; }
     const moi = n.ds.map((k) => doi.get(k) ?? k).sort((x, y) => x.tu - y.tu);
-    if (moi.some((k, i) => i && k.tu < moi[i - 1].den) || viPhamC3(moi).length > viPhamC3(n.ds).length || (sc && tinhThung(moi, n.khoiDiem).dinh >= sc)) continue;
+    if (moi.some((k, i) => i && k.tu < moi[i - 1].den) || moi.some((k) => k.ten === CHO_TAP_THE && moi.some((x) => x.loai === 'hoat_dong' && x.tu < k.den + 15 && x.den + 15 > k.tu)) || viPhamC3(moi).length > viPhamC3(n.ds).length || (sc && tinhThung(moi, n.khoiDiem).dinh >= sc)) continue;
     if ([...doi].some(([k, m]) => cheDo(b.yc.giaDinh, n.d, k.tu, k.den) !== cheDo(b.yc.giaDinh, n.d, m.tu, m.den) || !khungTod(kho().bienThe.get(k.bienThe!)!.tod).some(([x, y]) => m.tu >= x && m.tu < y))) continue;
     n.ds = moi;
     for (const [k, m] of doi) { const x = b.daDat.find((y) => y.k === k); if (x) x.k = m; }
