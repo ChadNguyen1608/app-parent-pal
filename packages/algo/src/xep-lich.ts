@@ -1,4 +1,5 @@
 /** Ghép các tuần thành kế hoạch và hai phương án. Hàm thuần: cùng đầu vào, cùng đầu ra. */
+import { tenHienThi } from './ten.ts';
 import { chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
 import type { Ngay } from './dat-khoi.ts';
@@ -48,7 +49,7 @@ function ngayMua(yc: YeuCau, c: HoSoCon, ds: KhoiTrong[]): KhoiTrong[] {
         && khungTod(x.bt.tod).some(([tu, den]) => k.tu >= tu && k.tu < den) && thoiLuong(c, x.bt).toiThieu <= k.den - k.tu);
     if (!u) return khoi(k.tu, k.den, 'choi_tu_do', 'Chơi tự do trong nhà', { o: 'nha', lyDo: 'Trời mưa nên chuyển thành chơi trong nhà.' });
     daCo.add(u.bt.ma_hd);
-    return { ...k, bienThe: u.bt.ma, ten: u.bt.tenHd, diaDiem: 'nha' as const, loaiTai: (u.bt.loai_tai ?? k.loaiTai) as KhoiTrong['loaiTai'], luaChon: [], lyDo: `Trời mưa nên đổi sang hoạt động trong nhà.${u.dieuKien ? ` Điều kiện khi thử: ${u.dieuKien}.` : ''}` };
+    return { ...k, bienThe: u.bt.ma, ten: tenHienThi(u.bt), diaDiem: 'nha' as const, loaiTai: (u.bt.loai_tai ?? k.loaiTai) as KhoiTrong['loaiTai'], luaChon: [], lyDo: `Trời mưa nên đổi sang hoạt động trong nhà.${u.dieuKien ? ` Điều kiện khi thử: ${u.dieuKien}.` : ''}` };
   });
 }
 
@@ -59,10 +60,23 @@ function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (
     const nhe = ten === 'nhe' || loai === 'thi';
     const con: Record<string, NgayKetQua[]> = {};
     for (const c of yc.cacCon) {
+      // Bản nhẹ bỏ mức 4–5 nhưng vẫn giữ đủ 3 ngày vận động.
+      const giu = new Set<KhoiTrong>();
+      if (nhe) {
+        const vanDong = (k: KhoiTrong) => k.loaiTai === 'the_chat' && k.den - k.tu >= 20 && (k.loai === 'lop_ngoai' || k.loai === 'hoat_dong');
+        const bo = (k: KhoiTrong) => k.loai === 'hoat_dong' && (k.uuTien ?? 5) >= 4;
+        const ngay = m.get(c.id)!.ngay;
+        let co = ngay.filter((n) => n.ds.some((k) => vanDong(k) && !bo(k))).length;
+        for (const n of ngay) {
+          if (co >= 3 || n.ds.some((k) => vanDong(k) && !bo(k))) continue;
+          const k = n.ds.find((x) => vanDong(x) && bo(x));
+          if (k) { giu.add(k); co++; }
+        }
+      }
       con[c.id] = m.get(c.id)!.ngay.map((n: Ngay) => {
         let ds: KhoiTrong[] = [];
         for (const k of n.ds) {
-          if (nhe && k.loai === 'hoat_dong' && (k.uuTien ?? 5) >= 4) continue;
+          if (nhe && k.loai === 'hoat_dong' && (k.uuTien ?? 5) >= 4 && !giu.has(k)) continue;
           const moi: KhoiTrong = { ...k, honHop: [...k.honHop], ...(k.luaChon ? { luaChon: k.luaChon.map((x) => ({ ...x })) } : {}), ...(k.cungCon ? { cungCon: [...k.cungCon] } : {}) };
           if (MAN_HINH.has(k)) MAN_HINH.add(moi);
           if (k.dot) {
@@ -242,7 +256,7 @@ function gopTrangThai(ds: TrangThai[]): TrangThai[] {
 }
 
 export function xepLich(yc: YeuCau): KetQua {
-  ghiAnhEm(yc.cacCon);
+  ghiAnhEm(yc.cacCon, yc.ngayBatDau);
   const sub = yc.taiKhoan === 'subscribe';
   const tuanLoai = danhSachTuan(yc);
   const mts = new Map(yc.cacCon.map((c) => [c.id, mucTieu(c, yc.ngayBatDau)]));

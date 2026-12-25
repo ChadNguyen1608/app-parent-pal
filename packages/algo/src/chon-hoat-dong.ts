@@ -1,13 +1,15 @@
 /** Lớp gợi ý: mục cần xếp cho một con trong một chặng 4 tuần. */
+import { tenHienThi } from './ten.ts';
 import { capHoc } from './chung.ts';
 import { kho, type BienThe, type GiaiDoan } from './du-lieu.ts';
-import { lyDoLoai, ngoaiTroi, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { bam, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { capTuongDong } from './tuong-dong.ts';
 import type { Muc } from './dat-khoi.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import type { DeSau, GiaDinh, HoSoCon } from './types.ts';
 
-export interface MucTuan extends Muc { nhip: number; nhipMin: number }
+/** `thay` = phương án thử lần lượt khi mục chính không đặt được (sở thích). */
+export interface MucTuan extends Muc { nhip: number; nhipMin: number; thay?: MucTuan[] }
 
 /** Giai đoạn đang chạy ở tuần `tuan`: hết giai đoạn thì sang giai đoạn kế của kho (chưa qua mốc tìm hiểu thì giữ). */
 export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number): { ma?: string; nhip?: number } {
@@ -58,7 +60,7 @@ export function mucHoatDong(c: HoSoCon, bt: BienThe, vaiTro: MucTuan['vaiTro'], 
   const t = thoiLuong(c, bt, giaiDoan);
   dieuKien ??= bt.tuoi_tu !== null && c.tuoi < bt.tuoi_tu ? bt.dieu_kien_thu ?? undefined : undefined;
   return {
-    loai: bt.la_nep ? 'nep' : 'hoat_dong', ten: bt.mac_dinh ? bt.tenHd : bt.ten, bt, dai: t.dai, daiToiThieu: t.toiThieu,
+    loai: bt.la_nep ? 'nep' : 'hoat_dong', ten: tenHienThi(bt), bt, dai: t.dai, daiToiThieu: t.toiThieu,
     honHop: [bt.hon_hop_ren_luyen ?? 30, bt.hon_hop_giai_tri ?? 60, bt.hon_hop_nghi ?? 10], loaiTai: (bt.loai_tai ?? 'nhe') as Muc['loaiTai'],
     vaiTro, uuTien, nhip, nhipMin: bt.w_min ?? 1, lyDo: dieuKien ? `${lyDo} Điều kiện khi thử: ${dieuKien}` : lyDo,
   };
@@ -80,33 +82,52 @@ export const renMucTieu = (mt: MucTieuTrong, maHd: string) => coChung(kho().prim
 /** Mọi biến thể Pal tự xếp được (kể cả biến thể không mặc định, để hợp chế độ trông). */
 const moiBienThe = (c: HoSoCon, g: GiaDinh) =>
   [...kho().theoHd.keys()].sort().flatMap((ma) => thuTuBienThe(c, g, ma).filter((u) => tuXepDuoc(g, u.bt)));
-const canRaNgoai = (b: BienThe) => /bảo tàng|siêu thị|đi chợ/i.test(b.ten);
+const canRaNgoai = (b: BienThe) => !trongNha(b) && !ngoaiTroi(b);
+/** So hai dãy khóa. */
+const soSanh = (a: number[], b: number[]) => a.reduce((r, x, i) => r || x - b[i], 0);
+/** Bỏ loại lệch tuổi khi còn đủ loại hợp hơn. */
+function hopTuoi<T extends { bt: BienThe }>(c: HoSoCon, ds: T[], toiThieu: number): T[] {
+  const hop = ds.filter((u) => phuHop(c, u.bt) < 2);
+  return new Set(hop.map((u) => u.bt.ma_hd)).size >= toiThieu ? hop : ds;
+}
+/** Gần sở thích (cấp 1–3) được ưu tiên; còn lại ngang nhau. */
+const bacThich = (c: HoSoCon, b: BienThe) => (ganSoThich(c, b) <= 3 ? 0 : 1);
 
-/** Ứng viên vận động nền: gần sở thích trước, rồi ít tốn, ít cần chỗ; xoay theo chặng. */
+/** Ứng viên vận động nền (buổi từ 20'): hợp tuổi, gần sở thích, còn lại xoay theo hồ sơ và theo chặng. */
 export function vanDongNen(c: HoSoCon, g: GiaDinh, chang: number, nha: Set<string>): MucTuan[] {
-  const ds = moiBienThe(c, g).filter((u) => u.bt.loai_tai === 'the_chat' && !u.bt.la_nep && !nha.has(u.bt.ma_hd))
-    .map((u) => ({ ...u, diem: [ganSoThich(c, u.bt), u.bt.loai_ngay === 'cuoi_tuan' ? 1 : 0, u.bt.cost_level ?? 0, ngoaiTroi(u.bt) ? 1 : 0, u.bt.s_min] }))
-    .sort((a, b) => a.diem.reduce((r, x, i) => r || x - b.diem[i], 0) || a.bt.ma.localeCompare(b.bt.ma));
+  const tatCa = moiBienThe(c, g).filter((u) => u.bt.loai_tai === 'the_chat' && !u.bt.la_nep && !nha.has(u.bt.ma_hd) && thoiLuong(c, u.bt).dai >= 20);
+  const ds = hopTuoi(c, tatCa, 3)
+    .map((u) => ({ ...u, diem: [u.bt.loai_ngay === 'cuoi_tuan' ? 1 : 0, phuHop(c, u.bt), bacThich(c, u.bt), bam(c, u.bt.ma_hd)] }))
+    .sort((a, b) => soSanh(a.diem, b.diem) || a.bt.ma.localeCompare(b.bt.ma));
   const goc = [...new Set(ds.map((u) => u.bt.ma_hd))];
-  const xoay = goc.length ? (chang * 2) % goc.length : 0;
+  const xoay = goc.length ? (chang * 3) % goc.length : 0;
   const thuTu = [...goc.slice(xoay), ...goc.slice(0, xoay)];
-  return thuTu.flatMap((ma) => ds.filter((u) => u.bt.ma_hd === ma))
-    .map((u) => mucHoatDong(c, u.bt, 'nen', 3, 'Vận động nền để con đủ buổi vận động trong tuần.', 1, undefined, u.dieuKien));
+  // Mỗi gốc một biến thể đứng trước; biến thể khác để dành khi biến thể đầu không đặt được.
+  const theoGoc = thuTu.map((ma) => ds.filter((u) => u.bt.ma_hd === ma).sort((a, b) => bam(c, a.bt.ma) - bam(c, b.bt.ma)));
+  return [...theoGoc.map((x) => x[0]), ...theoGoc.flatMap((x) => x.slice(1))].map((u) => {
+    const m = mucHoatDong(c, u.bt, 'nen', 3, 'Vận động nền để con đủ buổi vận động trong tuần.', 1, undefined, u.dieuKien);
+    return { ...m, dai: Math.max(m.dai, 20), daiToiThieu: Math.max(m.daiToiThieu, 20) };
+  });
 }
 
-/** 1–3 hoạt động rèn một mục tiêu (primary trước, supporting sau), xếp từ dễ đến khó. */
-export function renMotMucTieu(c: HoSoCon, g: GiaDinh, yeuTo: Set<string>, bo: Set<string>): MucTuan[] {
+/** Hoạt động rèn một mục tiêu: primary trước, supporting sau; mỗi chặng lấy cửa sổ kế tiếp, xếp từ dễ đến khó. */
+export function renMotMucTieu(c: HoSoCon, g: GiaDinh, yeuTo: Set<string>, bo: Set<string>, chang: number): MucTuan[] {
   const k = kho();
-  const ds = [...k.theoHd.keys()].sort().flatMap((ma) => {
+  const tatCa = [...k.theoHd.keys()].sort().flatMap((ma) => {
     if (bo.has(ma)) return [];
     const muc = coChung(k.primary.get(ma), yeuTo) ? 0 : coChung(k.supporting.get(ma), yeuTo) ? 1 : -1;
     const u = muc < 0 ? undefined : thuTuBienThe(c, g, ma).find((x) => tuXepDuoc(g, x.bt) && !canRaNgoai(x.bt));
-    return u ? [{ ...u, muc, gan: ganSoThich(c, u.bt) }] : [];
-  }).sort((a, b) => a.muc - b.muc || a.gan - b.gan || Number(a.bt.loai_ngay === 'cuoi_tuan') - Number(b.bt.loai_ngay === 'cuoi_tuan') || a.bt.ma.localeCompare(b.bt.ma));
+    return u ? [{ ...u, muc }] : [];
+  });
   const kho3 = (b: BienThe) => [b.hon_hop_ren_luyen ?? 0, b.tuoi_tu ?? 0, b.s_min];
-  return ds.slice(0, 6).map((u) => mucHoatDong(c, u.bt, 'ho_tro', 3, u.muc === 0 ? 'Hoạt động này rèn chính mục tiêu đang theo.' : 'Hoạt động này hỗ trợ mục tiêu đang theo.',
-    Math.min(k.giaiDoan.get(u.bt.ma)?.[0]?.nhip_mac_dinh ?? u.bt.w_min ?? 1, 3), undefined, u.dieuKien))
-    .sort((a, b) => kho3(a.bt!).reduce((r, x, i) => r || x - kho3(b.bt!)[i], 0));
+  const cuaSo = (muc: number) => {
+    const ds = hopTuoi(c, tatCa.filter((u) => u.muc === muc), 2)
+      .sort((a, b) => soSanh([phuHop(c, a.bt), bacThich(c, a.bt), bam(c, a.bt.ma_hd)], [phuHop(c, b.bt), bacThich(c, b.bt), bam(c, b.bt.ma_hd)]));
+    const tu = ds.length ? (chang * 2) % ds.length : 0;
+    return [...ds.slice(tu), ...ds.slice(0, tu)].slice(0, 3).sort((a, b) => soSanh(kho3(a.bt), kho3(b.bt)));
+  };
+  return [...cuaSo(0), ...cuaSo(1)].slice(0, 4).map((u) => mucHoatDong(c, u.bt, 'ho_tro', 3, u.muc === 0 ? 'Hoạt động này rèn chính mục tiêu đang theo.' : 'Hoạt động này hỗ trợ mục tiêu đang theo.',
+    Math.min(k.giaiDoan.get(u.bt.ma)?.[0]?.nhip_mac_dinh ?? u.bt.w_min ?? 1, 3), undefined, u.dieuKien));
 }
 
 export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number, tuan: number, deSau: DeSau[]): { can: MucTuan[]; khamPha: MucTuan[]; soKhamPha: number; hoTro: MucTuan[][] } {
@@ -116,52 +137,65 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
   const trung = trungVoiDot(mt);
   const boQua = (ma: string, ten: string, muc: number, lyDo: string) => deSau.push({ con: c.id, bienThe: ma, ten, mucUuTien: muc, lyDo });
 
+  const dungDuocBt = (b: BienThe) => lyDoLoai(c, g, b) === null && tuXepDuoc(g, b) && !trung.has(b.ma_hd);
   const nguoiDung = (ma: string, vaiTro: 'ho_tro' | 'so_thich', uu: 3 | 4, giaiDoan?: string, nhipGd?: number) => {
     const goc = k.bienThe.get(ma);
     if (!goc || daLay.has(goc.ma_hd)) return;
-    const loai = lyDoLoai(c, g, goc);
-    let bt = loai === null ? goc : thuTuBienThe(c, g, goc.ma_hd)[0]?.bt;
-    if (!bt) return boQua(ma, goc.ten, uu, `Chưa xếp vì ${loai}.`);
+    if (trung.has(goc.ma_hd)) return boQua(goc.ma, goc.ten, uu, 'Trùng việc với buổi của đợt đang chạy nên để sau.');
+    // Thử lần lượt: đúng biến thể → biến thể khác cùng gốc → loại rất gần (cấp 1–2, chỉ với sở thích).
+    const cungGoc = [goc, ...thuTuBienThe(c, g, goc.ma_hd).map((u) => u.bt).filter((b) => b.ma !== goc.ma)].filter(dungDuocBt);
+    const gan = uu !== 4 ? [] : k.dsBienThe.filter((b) => b.ma_hd !== goc.ma_hd && !b.la_nep && !daLay.has(b.ma_hd) && capTuongDong(goc.ma, b.ma) <= 2 && dungDuocBt(b) && !canRaNgoai(b))
+      .sort((a, b) => soSanh([capTuongDong(goc.ma, a.ma), phuHop(c, a), bam(c, a.ma)], [capTuongDong(goc.ma, b.ma), phuHop(c, b), bam(c, b.ma)])).slice(0, 4);
     const boMe = uu === 4 && c.nguoiCungChoi === 'bo_me';
-    if (boMe) bt = thuTuBienThe(c, g, goc.ma_hd).map((u) => u.bt).find((b) => b.can_nguoi_choi_cung === 'nguoi_lon' && tuXepDuoc(g, b)) ?? bt;
-    if (!tuXepDuoc(g, bt)) return boQua(ma, goc.ten, uu, 'Cần đăng ký lớp hoặc đi đến nơi tổ chức; bố mẹ thêm vào lịch cố định khi đã có.');
-    if (trung.has(bt.ma_hd)) return boQua(bt.ma, bt.ten, uu, 'Trùng việc với buổi của đợt đang chạy nên để sau.');
-    const nhip = nhipGd ?? k.giaiDoan.get(bt.ma)?.[0]?.nhip_mac_dinh ?? bt.w_min ?? 1;
-    daLay.add(bt.ma_hd);
-    const m = mucHoatDong(c, bt, vaiTro, uu, uu === 3 ? 'Con đang làm dở giai đoạn này nên giữ nhịp.' : boMe ? 'Con thích hoạt động này và muốn chơi cùng bố mẹ.' : 'Con thích hoạt động này.', Math.min(nhip, uu === 3 ? 5 : 2), giaiDoan);
-    if (boMe) m.canBoMe = true;
-    can.push(m);
+    if (boMe) cungGoc.sort((a, b) => Number(b.can_nguoi_choi_cung === 'nguoi_lon') - Number(a.can_nguoi_choi_cung === 'nguoi_lon'));
+    const ds = [...cungGoc, ...gan];
+    if (!ds.length) {
+      const loai = lyDoLoai(c, g, goc);
+      return boQua(goc.ma, goc.ten, uu, loai ? `Chưa xếp vì ${loai}; chưa có loại gần giống hợp với nhà.` : 'Cần đăng ký lớp hoặc đi đến nơi tổ chức; bố mẹ thêm vào lịch cố định khi đã có.');
+    }
+    daLay.add(goc.ma_hd);
+    const [m, ...thay] = ds.map((bt) => {
+      const nhip = (bt.ma === goc.ma ? nhipGd : undefined) ?? k.giaiDoan.get(bt.ma)?.[0]?.nhip_mac_dinh ?? bt.w_min ?? 1;
+      const lyDo = uu === 3 ? 'Con đang làm dở giai đoạn này nên giữ nhịp.' : bt.ma_hd !== goc.ma_hd ? `Gần giống hoạt động con thích (${goc.tenHd}), hợp điều kiện của nhà.`
+        : boMe && bt.can_nguoi_choi_cung === 'nguoi_lon' ? 'Con thích hoạt động này và muốn chơi cùng bố mẹ.' : 'Con thích hoạt động này.';
+      const x = mucHoatDong(c, bt, vaiTro, uu, lyDo, Math.min(nhip, uu === 3 ? 5 : 2), bt.ma === goc.ma ? giaiDoan : undefined);
+      if (boMe && bt.can_nguoi_choi_cung === 'nguoi_lon') x.canBoMe = true;
+      return x;
+    });
+    // Sở thích phải thay hoặc chưa hợp: ghi lý do thật của chính hoạt động con thích.
+    const viSao = uu === 4 && m.bt!.ma_hd !== goc.ma_hd ? lyDoLoai(c, g, goc) ?? 'cần đăng ký lớp hoặc đi đến nơi tổ chức' : null;
+    if (viSao) boQua(goc.ma, goc.tenHd, 4, `Chưa xếp vì ${viSao}; thử thay bằng loại gần giống (${m.bt!.tenHd}).`);
+    can.push({ ...m, thay });
   };
   for (const h of c.dangChay) { const gd = giaiDoanO(h, tuan); nguoiDung(h.bienThe, 'ho_tro', 3, gd.ma, gd.nhip); }
   for (const t of c.thich) nguoiDung(t, 'so_thich', 4);
 
-  // Mỗi mục tiêu chính: một hoạt động chính theo chặng, thêm một hoạt động khác mỗi tuần một buổi.
+  // Mỗi mục tiêu chính: hoạt động primary trước, supporting sau; hoạt động sau chỉ một buổi mỗi tuần.
   const hoTro = mt.raNgoai.chinh.map((x) => {
-    const ds = renMotMucTieu(c, g, new Set(k.ut.get(x.ut)?.yeu_to ?? []), new Set([...daLay, ...trung])).slice(0, 3);
-    const xoay = ds.length ? chang % ds.length : 0;
-    const ra = [...ds.slice(xoay), ...ds.slice(0, xoay)];
-    for (const m of ra) daLay.add(m.bt!.ma_hd);
-    return ra.map((m, i) => (i ? { ...m, nhip: 1 } : m));
+    const ds = renMotMucTieu(c, g, new Set(k.ut.get(x.ut)?.yeu_to ?? []), new Set([...daLay, ...trung]), chang);
+    for (const m of ds) daLay.add(m.bt!.ma_hd);
+    return ds.map((m, i) => (i ? { ...m, nhip: 1 } : m));
   });
 
-  const pool = khoUngVien(c, g).filter((u) => !u.bt.la_nep && !trung.has(u.bt.ma_hd) && !daLay.has(u.bt.ma_hd) && !canRaNgoai(u.bt));
-  const diem = (u: { bt: BienThe }) => [renMucTieu(mt, u.bt.ma_hd) ? 0 : coChung(k.supporting.get(u.bt.ma_hd), mt.yeuTo) ? 1 : 2,
-    ganSoThich(c, u.bt), u.bt.hon_hop_ren_luyen ?? 0, u.bt.cost_level ?? 0];
-  const xep = [...pool].sort((a, b) => { const x = diem(a), y = diem(b); return x.reduce((r, v, i) => r || v - y[i], 0) || a.bt.ma.localeCompare(b.bt.ma); });
+  // Khám phá: không lấy hoạt động rèn chính mục tiêu (đó là hỗ trợ mục tiêu).
+  const tatCa = khoUngVien(c, g).filter((u) => !u.bt.la_nep && !trung.has(u.bt.ma_hd) && !daLay.has(u.bt.ma_hd) && !canRaNgoai(u.bt) && !renMucTieu(mt, u.bt.ma_hd));
+  const diem = (u: { bt: BienThe }) => [phuHop(c, u.bt), bacThich(c, u.bt), bam(c, u.bt.ma_hd)];
+  const xep = hopTuoi(c, tatCa, 8).sort((a, b) => soSanh(diem(a), diem(b)) || a.bt.ma.localeCompare(b.bt.ma));
 
   const nemThu = c.tuoi >= 1 && c.lop <= 3 && !c.thich.length;
   const soKhamPha = c.tuoi < 1 ? 0 : nemThu ? 3 : 1;
+  // Xoay theo nhóm trải nghiệm (nếm thử) hoặc nhóm hoạt động, để chặng sau đổi nhóm.
   const theoNhom = new Map<string, typeof xep>();
   for (const u of xep) {
-    const nhom = u.bt.nhom_trai_nghiem?.[0];
+    const nhom = nemThu ? u.bt.nhom_trai_nghiem?.[0] : u.bt.group;
     if (nhom) theoNhom.set(nhom, [...(theoNhom.get(nhom) ?? []), u]);
   }
-  const nhom = [...theoNhom.keys()].sort();
+  const nhom = [...theoNhom.keys()].sort((a, b) => bam(c, a) - bam(c, b));
   const khamPha: MucTuan[] = [];
   for (let vong = 0; vong < 5; vong++) {
     for (let i = 0; i < nhom.length; i++) {
       const ds = theoNhom.get(nhom[(i + chang * Math.max(1, soKhamPha)) % nhom.length])!;
-      const u = ds[(chang + vong) % ds.length];
+      const u = ds[(Math.floor(chang / nhom.length) + vong) % ds.length];
       if (khamPha.some((x) => x.bt!.ma === u.bt.ma)) continue;
       khamPha.push(mucHoatDong(c, u.bt, 'kham_pha', 5, nemThu ? 'Con chưa có sở thích rõ nên nếm thử một nhóm trải nghiệm mới.' : 'Một trải nghiệm mới để con thử.', 1, undefined, u.dieuKien));
     }

@@ -6,7 +6,7 @@ const N = Number(process.argv[2] ?? 400);
 const nhom = (t: number) => (t < 6 ? 'MN' : t <= 10 ? 'TH' : t <= 14 ? 'THCS' : 'THPT');
 const dem: Record<string, Map<string, number>> = {}, tong: Record<string, number> = {};
 let vdNgan = 0, vdTuan = 0, tuan = 0, ct = 0, ctTrong = 0, thich = 0, thichCo = 0, boi = 0; const nenPhut: number[] = [];
-for (const c of ngauNhien(N)) {
+for (const c of ngauNhien(N, Number(process.argv[3] ?? 2026))) {
   if (c.yc.taiKhoan === 'khong') continue; const k = xepLich(c.yc); const w = k.phuongAn[0].tuan.find((x) => x.loai === 'thuong'); if (!w) continue;
   for (const hs of c.yc.cacCon) {
     const g = nhom(hs.tuoi); dem[g] ??= new Map(); tong[g] = (tong[g] ?? 0) + 1; tuan++;

@@ -1,0 +1,21 @@
+# packages/simulation: thử bộ xếp lịch trên gia đình giả lập
+
+Mọi gia đình ở đây là dữ liệu tự sinh, không có dữ liệu thật của trẻ.
+
+| File | Việc |
+|---|---|
+| `src/sinh.ts` | Sinh gia đình: 25 ca bắt buộc (spec 13.3), 5 kiểu khai báo, 65 ca phủ cặp, ca ngẫu nhiên có hạt giống |
+| `src/kiem.ts` | Bộ kiểm **độc lập**: tự tính lại từ khối trên lịch và từ kho. `cung` là hỏng ca, `mem` là chưa tốt |
+| `src/chay.ts` | Chạy tất cả, in tỉ lệ đạt và lỗi theo nhóm |
+| `src/da-dang.ts` | Hoạt động nào bị đề xuất cho mọi nhà, sở thích có được xếp không, số buổi vận động |
+| `src/on-dinh.ts` | Đổi nhẹ đầu vào thì lịch giữ được bao nhiêu phần |
+| `src/xem.ts` | In lịch của một ca để đọc tay |
+
+```
+cd packages/simulation
+mkdir -p .tam && python3 src/sinh-cap.py > .tam/cap.json     # một lần, và mỗi khi kho đổi
+node --experimental-strip-types --no-warnings src/chay.ts 1000
+node --experimental-strip-types --no-warnings src/xem.ts "An lớp 2" 0 c1
+```
+
+**Bộ kiểm không được import mã của `packages/algo` ngoài kiểu dữ liệu**: hai bên phải tính riêng thì mới bắt được lỗi của nhau. Đạt hết luật cứng chưa có nghĩa là lịch hay; luôn đọc tay vài lịch và xem `da-dang.ts`.

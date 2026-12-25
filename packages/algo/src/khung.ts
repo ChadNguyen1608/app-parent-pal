@@ -27,7 +27,8 @@ const nguChuan = (c: HoSoCon, hocMai: boolean) => nguKhuyenNghi(c) + (hocMai ? 3
 
 interface SuKien { tu: number; den: number; lop?: LopNgoai }
 
-export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan): Khung {
+/** `lui` = lùi giờ đi ngủ tối (phút) cho riêng ngày này (D4). */
+export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, lui = 0): Khung {
   const ds: KhoiTrong[] = [], tt: TrangThai[] = [], biKhoa: Khung['biKhoa'] = [];
   const bao = (muc: 'cam' | 'do', ma: string, noiDung: string, phuongAn?: string[]) =>
     tt.push({ muc, ma, con: c.id, ngay: d, noiDung: `${TEN_NGAY[d]}: ${noiDung}`, ...(phuongAn ? { phuongAn } : {}) });
@@ -63,6 +64,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan): 
     const cuoi = Math.max(...sk.map((s) => s.den));
     if (cuoi > diNgu) { diNgu = Math.min(1440, cuoi); bao('do', 'ngu_duoi_nguong', 'lịch cố định kết thúc quá muộn, không giữ được giờ ngủ tối thiểu.'); }
   }
+  diNgu = Math.min(1440, diNgu + lui);
   const nguThat = dayMai + 1440 - diNgu;
   const kn = nguKhuyenNghi(c);
   // Đã báo dưới ngưỡng cứng cho ngày này thì không nhắc thêm mức khuyến nghị.

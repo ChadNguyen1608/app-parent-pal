@@ -1,4 +1,5 @@
 /** Thay đổi đột xuất (7.2): đề xuất lịch mới cho ngày đó, chờ bố mẹ duyệt. Không sửa đầu vào. */
+import { tenHienThi } from './ten.ts';
 import { chen, khoangHo, khoi, tron5, viPhamC3, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
 import { cheDo, choDat, thuTuBienThe, tuXepDuoc, ghiAnhEm } from './loc-cung.ts';
@@ -9,7 +10,7 @@ import type { DotXuat, Khoi, KetQuaDotXuat, NgayKetQua, TrangThai, YeuCau } from
 const LAP = new Set<Khoi['loai']>(['nghi', 'choi_tu_do', 'goi_y_ngan']);
 
 export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat): KetQuaDotXuat {
-  ghiAnhEm(yc.cacCon);
+  ghiAnhEm(yc.cacCon, yc.ngayBatDau);
   const c = yc.cacCon.find((x) => x.id === su.con);
   if (!c) throw new Error(`Không có con ${su.con} trong yêu cầu`);
   const thayDoi: string[] = [], tt: TrangThai[] = [];
@@ -83,8 +84,8 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
         .find((v) => tuXepDuoc(yc.giaDinh, v.bt) && choDat(yc.giaDinh, cheDo(yc.giaDinh, su.ngay, x.tu, x.den), v.bt) === 'nha'
           && !ds.some((y) => y !== x && y.bienThe?.split(':')[0] === v.bt.ma_hd));
       if (!u) { bo(x, 'trời mưa'); continue; }
-      thayDoi.push(`Đổi "${x.ten}" sang "${u.bt.tenHd}" trong nhà vì trời mưa.`);
-      Object.assign(x, { bienThe: u.bt.ma, ten: u.bt.tenHd, diaDiem: 'nha', luaChon: [], lyDo: 'Trời mưa nên chuyển vào trong nhà.' });
+      thayDoi.push(`Đổi "${x.ten}" sang "${tenHienThi(u.bt)}" trong nhà vì trời mưa.`);
+      Object.assign(x, { bienThe: u.bt.ma, ten: tenHienThi(u.bt), diaDiem: 'nha', luaChon: [], lyDo: 'Trời mưa nên chuyển vào trong nhà.' });
     }
   }
 

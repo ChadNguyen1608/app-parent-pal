@@ -13,9 +13,30 @@ export const trongNha = (b: BienThe) => noi(b).some((x) => x === 'o_nha' || x ==
 export const ngoaiTroi = (b: BienThe) => noi(b).includes('ngoai_troi');
 
 /** Anh chị em trong nhà. Kho chưa có trường "cần có anh chị em" nên đọc theo tên biến thể. */
-const anhEm = new WeakMap<HoSoCon, { co: boolean; emNho: boolean }>();
-export function ghiAnhEm(cacCon: HoSoCon[]): void {
-  for (const c of cacCon) anhEm.set(c, { co: cacCon.length > 1, emNho: cacCon.some((x) => x !== c && x.tuoi < c.tuoi) });
+const anhEm = new WeakMap<HoSoCon, { co: boolean; emNho: boolean; hat: string }>();
+export function ghiAnhEm(cacCon: HoSoCon[], ngayBatDau: string): void {
+  for (const c of cacCon) anhEm.set(c, { co: cacCon.length > 1, emNho: cacCon.some((x) => x !== c && x.tuoi < c.tuoi), hat: `${c.id}|${c.tuoi}|${c.lop}|${c.thich.join(',')}|${ngayBatDau}` });
+}
+
+/** Phá hòa tất định theo hồ sơ (FNV-1a); không băm giờ giấc để lịch ổn định khi đổi giờ. */
+export function bam(c: HoSoCon, khoa: string): number {
+  let h = 2166136261;
+  for (const x of `${anhEm.get(c)?.hat}|${khoa}`) h = Math.imul(h ^ x.charCodeAt(0), 16777619);
+  h ^= h >>> 15;
+  h = Math.imul(h, 2246822519);
+  return (h ^ (h >>> 13)) >>> 0;
+}
+
+/**
+ * [suy ra] Độ hợp tuổi: 0 giữa khoảng, 1 sát mép, 2 lệch (vùng thử, hoặc hoạt động trẻ nhỏ với con lớn).
+ * Kho phần lớn để trống tuổi trên, nên hoạt động bắt đầu từ ≤ 4 tuổi coi là hợp đến 11, từ 5 tuổi đến 14.
+ */
+export function phuHop(c: HoSoCon, b: BienThe): number {
+  const tu = b.tuoi_tu ?? 3;
+  if (c.tuoi < tu) return 2;
+  const den = b.tuoi_den ?? (tu <= 4 ? 11 : tu === 5 ? 14 : 99);
+  if (c.tuoi > den) return 2;
+  return c.tuoi === tu || (b.tuoi_den !== null && c.tuoi === den) ? 1 : 0;
 }
 
 /** null = bị loại bởi lớp cứng; chuỗi = lý do. */

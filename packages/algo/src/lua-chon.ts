@@ -1,4 +1,5 @@
 /** Lựa chọn kèm theo một đề xuất (QD-50): khoảng 2 gần giống (cấp 1–3) và 1 khác hơn (cấp ≥ 4). */
+import { tenHienThi } from './ten.ts';
 import { khoUngVien, renMucTieu, thoiLuong, trungVoiDot } from './chon-hoat-dong.ts';
 import { kho, type BienThe } from './du-lieu.ts';
 import { khungTod, type Ngay } from './dat-khoi.ts';
@@ -32,7 +33,7 @@ export function taoLuaChon(g: GiaDinh, c: HoSoCon, mt: MucTieuTrong, pool: Retur
     .sort((a, b) => Number(b.ren) - Number(a.ren) || a.cap - b.cap || a.bt.ma.localeCompare(b.bt.ma));
   const gocRen = renMucTieu(mt, goc.ma_hd);
   const ra = (u: (typeof ds)[number], kieu: LuaChon['kieu']): LuaChon => ({
-    bienThe: u.bt.ma, ten: u.bt.mac_dinh ? u.bt.tenHd : u.bt.ten, phut: Math.min(Math.max(dai, thoiLuong(c, u.bt).toiThieu), thoiLuong(c, u.bt).dai), kieu, cap: u.cap, renMucTieu: u.ren,
+    bienThe: u.bt.ma, ten: tenHienThi(u.bt), phut: Math.min(Math.max(dai, thoiLuong(c, u.bt).toiThieu), thoiLuong(c, u.bt).dai), kieu, cap: u.cap, renMucTieu: u.ren,
     lyDo: (kieu === 'gan_giong' ? 'Gần giống hoạt động đề xuất.' : 'Khác hơn để con đổi gió.')
       + (gocRen && !u.ren ? ' Lựa chọn này không rèn mục tiêu chính.' : '') + (u.dieuKien ? ` Điều kiện khi thử: ${u.dieuKien}` : ''),
   });
