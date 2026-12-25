@@ -134,3 +134,12 @@ test('Family bar đặt được cho tuần có cuối tuần ở nhà: không d
     assert.equal(xepLich(yc).phuongAn[0].tuan.length, 2);
   }
 });
+
+test('QD-66: phần rèn luyện từ 40% thì thêm việc và bớt giờ chơi, vẫn giữ sàn chơi', () => {
+  const chay = (fb?: { hocTap: number; renLuyen: number; thuGian: number }) => tuan(xepLich(yeuCau([con(2)], { soTuan: 1, giaDinh: nha(fb ? { familyBar: fb } : {}) })), 'c2');
+  const phut = (ds: Khoi[][], loai: Khoi['loai']) => ds.flat().filter((k) => k.loai === loai).reduce((s, k) => s + dai(k), 0);
+  const thuong = chay(), ren = chay({ hocTap: 20, renLuyen: 40, thuGian: 40 });
+  assert.ok(phut(ren, 'hoat_dong') > phut(thuong, 'hoat_dong') && phut(ren, 'choi_tu_do') < phut(thuong, 'choi_tu_do'));
+  ren.forEach((ds, d) => assert.ok(phut([ds], 'choi_tu_do') >= (d < 5 ? 30 : 120), `ngày ${d}`));
+  assert.equal(phut(ren, 'bai_tap'), phut(thuong, 'bai_tap'));
+});

@@ -6,7 +6,7 @@ export interface YeuCauLoTrinh {
   /** `ngaySinh` YYYY-MM; `lop` là lớp đang học ở `tuNgay`. */
   con: { id: string; ngaySinh: string; lop: number };
   tuNgay: string;
-  dich: { loai: 'du_hoc'; tuoi: number; nuoc?: string; hinhThuc?: string } | { loai: 'chung'; denLop: number };
+  dich: { loai: 'du_hoc'; /** Trống → 18 tuổi, và hỏi lại bố mẹ. */ tuoi?: number; nuoc?: string; hinhThuc?: string } | { loai: 'chung'; denLop: number };
   tiengAnh?: string;
   /** Đợt bố mẹ thêm vào chỗ để trống. */
   them?: { ma: string; tu: string }[];
@@ -34,15 +34,17 @@ const oCua = (d: Dot) => (d.ma.endsWith('-0') ? '0' : d.thang ? String(d.thang[0
 export function loTrinh(yc: YeuCauLoTrinh): LoTrinh {
   const du = yc.dich.loai === 'du_hoc' ? JSON.parse(readFileSync(new URL('../data/lo-trinh-du-hoc.v1.json', import.meta.url), 'utf8')) : undefined;
   const thang = Number(yc.tuNgay.slice(5, 7)), y0 = Number(yc.tuNgay.slice(0, 4)) - (thang >= 9 ? 0 : 1);
+  const tuoiDi = yc.dich.loai === 'du_hoc' ? yc.dich.tuoi ?? 18 : 0;
   // Ngày nhập học: đầu tháng 9 đầu tiên khi con đã đủ tuổi.
   let ngayDi: string | undefined;
-  if (yc.dich.loai === 'du_hoc') { let y = Number(yc.con.ngaySinh.slice(0, 4)) + yc.dich.tuoi; if (tuoiLuc(yc.con.ngaySinh, `${y}-09-01`) < yc.dich.tuoi) y++; ngayDi = `${y}-09-01`; }
+  if (yc.dich.loai === 'du_hoc') { let y = Number(yc.con.ngaySinh.slice(0, 4)) + tuoiDi; if (tuoiLuc(yc.con.ngaySinh, `${y}-09-01`) < tuoiDi) y++; ngayDi = `${y}-09-01`; }
   const lopCuoi = ngayDi ? yc.con.lop + Number(ngayDi.slice(0, 4)) - 1 - y0 : (yc.dich as { denLop: number }).denLop;
   const lan = new Map<string, number>(), nam: NamLoTrinh[] = [];
   for (let lop = yc.con.lop; lop <= lopCuoi; lop++) {
     const y = y0 + lop - yc.con.lop, khung = khungNam(y), cuoiCap = lop === 5 || lop === 9;
     const n: NamLoTrinh = { namHoc: `${y}–${y + 1}`, lop, tuoi: tuoiLuc(yc.con.ngaySinh, `${y}-09-01`), chiTiet: lop === yc.con.lop ? 'lich' : lop === yc.con.lop + 1 ? 'dot' : 'khung', dot: [], deTrong: [], moc: [] };
     const cua = kho().dot.filter((d) => d.cap === capCua(lop) && d.lop.includes(lop) && !/-N\d$/.test(d.ma));
+    if (lop === 11) n.deTrong.push({ tu: iso(khung[1][1]), den: iso(khung[4][2] - NGAY), lyDo: 'Lớp 11: con tự chọn đợt và thời điểm trong 13 đợt của giáo trình' });
     for (const [o, tu, den] of khung) {
       if (den <= Date.parse(yc.tuNgay)) continue;
       let ds = cua.filter((d) => oCua(d) === o);
@@ -64,10 +66,11 @@ export function loTrinh(yc: YeuCauLoTrinh): LoTrinh {
   if (du && ngayDi) {
     const namCua = (ngay: string) => nam.find((n) => ngay >= `${n.namHoc.slice(0, 4)}-09-01` && ngay < `${n.namHoc.slice(5)}-09-01`);
     for (const m of du.moc) {
+      if (tuoiDi < (m.tuoi_tu ?? 0) || tuoiDi > (m.tuoi_den ?? 99)) continue;
       const n9 = m.lop ? nam.find((n) => n.lop === m.lop) : undefined;
       let tu: string | undefined = m.lop ? n9 && `${n9.namHoc.slice(5)}-08-01` : thangTruoc(ngayDi, m.thang_truoc), den: string | undefined = m.den ? thangTruoc(ngayDi, m.den) : tu;
       // Việc hồ sơ rơi vào mùa ôn thi cuối cấp thì dời lên ba tháng đầu năm đó và nói rõ.
-      const thi = m.loai === 'ho_so' && nam.filter((x) => x.lop === 9 || x.lop === 12).find((x) => tu! <= `${x.namHoc.slice(5)}-06-30` && den! >= `${x.namHoc.slice(5)}-04-01`);
+      const thi = m.loai === 'ho_so' && !m.khong_doi && nam.filter((x) => x.lop === 9 || x.lop === 12).find((x) => tu! <= `${x.namHoc.slice(5)}-06-30` && den! >= `${x.namHoc.slice(5)}-04-01`);
       if (thi) { tu = `${thi.namHoc.slice(5)}-01-01`; den = `${thi.namHoc.slice(5)}-03-31`; }
       const n = tu && namCua(tu);
       if (!tu || !den || !n || tu < yc.tuNgay) continue;
@@ -90,6 +93,7 @@ export function loTrinh(yc: YeuCauLoTrinh): LoTrinh {
       .map((u) => ({ cap: TEN_CAP[cap], ut: u.ma_UT, ten: u.ten, dot: [...new Set(ds.filter((d) => kho().dot.find((x) => x.ma === d.ma)!.ut.includes(u.ma_UT)).map((d) => d.ma))] }));
   });
   const cauHoi = yc.dich.loai !== 'du_hoc' ? [] : [
+    ...(yc.dich.tuoi ? [] : ['Nhà mình muốn con đi năm bao nhiêu tuổi? [18, vào đại học] [16, học cấp 3] [Chưa rõ]']),
     ...(yc.dich.nuoc ? [] : ['Nhà mình đang nghĩ tới nước nào? [Chưa rõ]']),
     ...(yc.dich.hinhThuc ? [] : ['Nhà mình tính đi theo cách nào? [Tự túc] [Học bổng] [Trao đổi một năm] [Chưa rõ]']),
     ...(yc.tiengAnh ? [] : ['Tiếng Anh của con đang ở mức nào? [Mới bắt đầu] [Nói được câu ngắn] [Có chứng chỉ] [Chưa rõ]']),

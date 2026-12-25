@@ -1,4 +1,4 @@
-import type { HoSoCon, Khoi, NgayTuan } from './types.ts';
+import type { GiaDinh, HoSoCon, Khoi, NgayTuan } from './types.ts';
 
 export const NGAY: NgayTuan[] = [0, 1, 2, 3, 4, 5, 6];
 export const TEN_NGAY = ['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu', 'thứ Bảy', 'Chủ nhật'];
@@ -54,9 +54,11 @@ export const laHocThuan = (k: Khoi) =>
 const NGHI_THAT = new Set(['nghi', 'choi_tu_do', 'choi_cung', 'phuc_hoi', 'goi_y_ngan']);
 /** F4: độ dài tối đa một phiên học ở nhà. */
 /** QD-61: số việc tối đa một ngày cuối tuần (tính cả buổi của đợt, họp gia đình và lớp ngoài). */
+export const viecCuoiTuan = (c: HoSoCon, g: GiaDinh) => (c.lop <= 5 ? 5 : 6) + (nghiengRen(g) ? 1 : 0);
+/** QD-66 (chờ duyệt): bố mẹ đặt phần rèn luyện từ 40% thì ngày đi học và cuối tuần nhận thêm một việc; sàn chơi, ngủ, nghỉ giữ nguyên. */
+export const nghiengRen = (g: GiaDinh) => (g.familyBar?.renLuyen ?? 0) >= 40 && g.familyBar!.thuGian < 45;
 /** Tên tạm của khung chơi tập thể trong tuần mẫu (QD-68); tên thật điền theo từng tuần. */
 export const CHO_TAP_THE = 'Chơi tập thể';
-export const viecCuoiTuan = (c: HoSoCon) => (c.lop <= 5 ? 5 : 6);
 export const laViec = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'lop_ngoai';
 /** QD-62 [suy ra]: phút xem trước bài hôm sau. */
 export const phutXemTruoc = (c: HoSoCon) => (c.lop <= 0 || c.xemTruocBai === false ? 0 : c.lop <= 3 ? 5 : c.lop <= 5 ? 10 : 15);

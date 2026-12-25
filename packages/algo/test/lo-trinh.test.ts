@@ -28,3 +28,16 @@ test('lộ trình chung: không có đích du học thì không hỏi về du h�
   const l = loTrinh({ con: { id: 'm', ngaySinh: '2017-08', lop: 4 }, tuNgay: '2027-02-22', dich: { loai: 'chung', denLop: 5 } });
   assert.deepEqual([l.nam.length, l.cauHoi.length, l.ngayDi], [2, 0, undefined]);
 });
+
+test('không nêu tuổi đi thì lấy 18 và hỏi lại; IELTS nằm sau sinh nhật 16 và còn hạn 2 năm tới ngày nhập học', () => {
+  const l = duHoc({ dich: { loai: 'du_hoc' } }), ielts = l.nam.flatMap((n) => n.moc).filter((m) => /Thi IELTS/.test(m.noiDung));
+  assert.equal(l.ngayDi, '2038-09-01');
+  assert.match(l.cauHoi[0], /bao nhiêu tuổi/);
+  assert.equal(ielts.length, 2);
+  for (const m of ielts) assert.ok(m.tu >= '2036-09-01' && m.tu < l.ngayDi!, m.tu);
+  assert.ok(l.nam.find((n) => n.lop === 11)!.deTrong.some((x) => /con tự chọn/.test(x.lyDo)));
+});
+test('đi năm 16 tuổi: không bắt thi IELTS, nhắc hỏi trường nhận bài thi nào', () => {
+  const m = duHoc().nam.flatMap((n) => n.moc).filter((x) => x.loai === 'tieng_anh');
+  assert.ok(!m.some((x) => /^Thi IELTS/.test(x.noiDung)) && m.some((x) => /Hỏi trường nhận bài thi nào/.test(x.noiDung)));
+});

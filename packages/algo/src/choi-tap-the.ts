@@ -1,6 +1,6 @@
 /** QD-68: cuối tuần có 1–2 hoạt động tập thể cùng bố mẹ, mỗi hoạt động 40–60 phút. Bố mẹ không làm được thì xếp thay thế và hỏi lại mỗi tuần. */
 import { readFileSync } from 'node:fs';
-import { CHO_TAP_THE as CHO, chen, khoangHo, khoi, phutChoi, viPhamC3, TEN_NGAY, type KhoiTrong } from './chung.ts';
+import { CHO_TAP_THE as CHO, chen, khoangHo, khoi, phutChoi, viPhamC3, TEN_NGAY } from './chung.ts';
 import type { Ngay } from './dat-khoi.ts';
 import { kho } from './du-lieu.ts';
 import { cheDo, lyDoLoai } from './loc-cung.ts';
