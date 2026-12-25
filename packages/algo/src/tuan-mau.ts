@@ -1,5 +1,5 @@
 /** Dựng một "tuần mẫu" cho cả nhà (chưa lấp khoảng trống); các tuần cùng loại, cùng chặng dùng chung. */
-import { chen, khoangHo, khoi, laViec, nguKhuyenNghi, phutChoi, tron5, viecCuoiTuan, viPhamC3, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
+import { chen, khoangHo, khoi, laViec, nguKhuyenNghi, phutChoi, tron5, viecCuoiTuan, nghiengRen, viPhamC3, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { chonMuc, mucHoatDong, thoiLuong, khoUngVien, trungVoiDot, vanDongNen, type MucTuan } from './chon-hoat-dong.ts';
 import { datBaiTap, datMuc, khungTod, tinhGioiHan, type Ngay } from './dat-khoi.ts';
 import { kho, type Dot } from './du-lieu.ts';
@@ -158,9 +158,9 @@ function giuGioChoi(n: Ngay): void {
 function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number): void {
   const { yc, c, ngay, daDat } = b;
   const nhomCua = (k: KhoiTrong) => (k.bienThe ? kho().bienThe.get(k.bienThe)!.group : '');
-  for (const [tu, den, toiDa] of [[480, 690, 2], [780, 1110, c.lop <= 5 ? 3 : 4]] as [number, number, number][]) {
+  for (const [tu, den, toiDa] of [[480, 690, 2], [780, 1110, (c.lop <= 5 ? 3 : 4) + (nghiengRen(yc.giaDinh) ? 1 : 0)]] as [number, number, number][]) {
     const soTrong = () => n.ds.filter((k) => k.loai === 'hoat_dong' && k.tu >= tu && k.tu < den).length;
-    while (soTrong() < toiDa && soViecCuoiTuan(n) < viecCuoiTuan(c)) {
+    while (soTrong() < toiDa && soViecCuoiTuan(n) < viecCuoiTuan(c, yc.giaDinh)) {
       const coNgoai = n.ds.some((k) => k.loai === 'hoat_dong' && k.bienThe && ngoaiTroi(kho().bienThe.get(k.bienThe)!));
       const nhom = n.ds.filter((k) => k.loai === 'hoat_dong').map(nhomCua);
       const diem = (m: MucTuan) => [
@@ -280,6 +280,7 @@ function themMot(b: Boi, n: Ngay, ds: MucTuan[], daDung: Set<string>, them: Part
 function gioiHanNgay(yc: YeuCau, c: HoSoCon, n: Ngay): number {
   const fb = yc.taiKhoan === 'subscribe' ? yc.giaDinh.familyBar : undefined;
   let gh = c.lop <= 5 || (fb && fb.renLuyen < 15) ? 1 : 2;
+  if (n.diHoc && nghiengRen(yc.giaDinh)) gh += 1;
   // Cuối tuần có nhiều giờ nên nhận được nhiều việc hơn; phần còn lại lapCuoiTuan lo.
   if (!n.diHoc) gh = n.d >= 5 ? Math.max(gh + 1, fb && fb.thuGian >= 45 ? 2 : 4) : gh + 1;
   else {
@@ -437,14 +438,16 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       if (daKhamPha < Math.min(1, chon.soKhamPha) && khamPha[0]) ct.deSau.push({ con: c.id, bienThe: khamPha[0].bt!.ma, ten: khamPha[0].ten, mucUuTien: 5, lyDo: 'Các ngày trong tuần đã đủ việc nên phần nếm thử thêm để sau.' });
 
       // Ngày còn rộng mà chưa có gì thì đề xuất một việc, vẫn chừa ngày trống hẳn.
-      const duPhong = [...khamPha, ...chon.hoTro.flat().map((m) => ({ ...m, nhip: 1, uuTien: 5 as const, lyDo: `Con còn nhiều giờ trống nên thêm một buổi. ${m.lyDo}` }))];
+      const nghieng = nghiengRen(yc.giaDinh);
+      const themRen = chon.hoTro.flat().map((m) => ({ ...m, nhip: 1, uuTien: 5 as const, lyDo: `${nghieng ? 'Nhà mình đặt phần rèn luyện cao' : 'Con còn nhiều giờ trống'} nên thêm một buổi. ${m.lyDo}` }));
+      const duPhong = nghieng ? [...themRen, ...khamPha] : [...khamPha, ...themRen];
       for (const n of ngay) {
         const sc = sucChua(c);
         const rong = khoangHo(n.ds).some((g) => g.o === 'nha' && g.den - g.tu >= 75 && g.den > 720);
         if (n.diHoc && !coViec(n) && rong && (!sc || tinhThung(n.ds, n.khoiDiem).dinh < sc * 0.5) && duocMoThem(ngay, n, boi.chua)) themMot(boi, n, duPhong, daDung);
         // Gia đình ưu tiên phát triển: thêm đến sát phần đã đặt và giới hạn.
         const ren = renNgay(yc, n);
-        while (ren && fb!.renLuyen >= 30 && duocMoThem(ngay, n, boi.chua) && renNgay(yc, n)!.co < ren.muc - 30 && themMot(boi, n, duPhong, daDung));
+        while (ren && fb!.renLuyen >= 30 && duocMoThem(ngay, n, boi.chua) && renNgay(yc, n)!.co < ren.muc - 30 && themMot(boi, n, duPhong, nghieng ? new Set(n.daCo) : daDung));
       }
 
       // Cuối tuần: nếu gia đình không đặt thư giãn cao thì có một việc cùng nhau hoặc ngoài trời sau 15:30.

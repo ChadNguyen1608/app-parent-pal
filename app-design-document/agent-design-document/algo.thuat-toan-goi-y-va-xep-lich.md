@@ -1,12 +1,13 @@
-# Thuật toán gợi ý hoạt động và xếp lịch · v0.9
+# Thuật toán gợi ý hoạt động và xếp lịch · v0.10
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 64 quyết định đã chốt (mục 9: QD-01..46 và QD-48..65; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 65 quyết định đã chốt, 1 chờ duyệt (mục 9: QD-01..46 và QD-48..67; QD-66 chờ duyệt; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **v0.10 (25/12, D-111, D-112):** nhà đặt rèn luyện cao thì thêm một việc mỗi ngày (QD-66, chờ duyệt; 5.11); du học mặc định 18 tuổi, thêm mốc IELTS (QD-67; 5.15).
 - **v0.9 (25/12, D-109, D-110):** cuối tuần ít việc hơn, dài hơn, và có giờ học buổi tối (QD-61, QD-62; 5.11); xem trước bài hôm sau (QD-62); việc 5 phút mỗi ngày của đợt (QD-61); kiểm kỹ năng con đã có trước khi xếp, bơi là câu bắt buộc (QD-63; 4.9); mọi kỹ năng bắt buộc có chỗ trên lịch (QD-64; 4.9); lộ trình dài nhiều năm (QD-65; 5.15).
 - **v0.8 (25/12, D-107):** kế hoạch mặc định 2 tháng có mốc (5.14); ngân sách tháng và đề xuất mua đồ (4.8); cuối tuần khoảng 2 giờ tự chơi, còn lại có hoạt động (5.11); buổi cần tập trung không dài hơn một phiên của lớp (4.2); đóng CH-19 (QD-54 đến QD-58).
 - **v0.7 (25/12):** trẻ nào cũng có Mục Tiêu Phát Triển, kể cả lớp 1–3 (QD-49, 4.0 và 4.7); một đề xuất kèm lựa chọn (QD-50); công thức thùng tải (QD-51, 5.7); kế hoạch dài kiểm đều theo từng tuần (QD-52, 5.13); không trùng giờ, không trùng nội dung, bớt gì khi thiếu giờ (QD-53, 5.12). Nguồn: 3 ca thử với chủ sản phẩm 24–25/12, D-103 đến D-105.
@@ -344,6 +345,7 @@ khoảng trống dùng được
 - **Cuối tuần** (QD-56, QD-61): hai khoảng tự chơi liền, một buổi sáng, một buổi chiều. Tối đa **5 việc mỗi ngày cho lớp 1–5, 6 việc từ lớp 6**, tính cả buổi của đợt, họp gia đình và lớp ngoài. Ít việc hơn nhưng mỗi việc dài hơn: kéo tới thời lượng dài nhất của kho (`s_max`, không quá 90 phút phần làm), việc cần tập trung vẫn không quá một phiên (F4). [suy ra] Nghỉ 15–30 phút giữa hai việc buổi chiều; không quá 2 buổi vận động một ngày; nghỉ trưa 45 phút đến lớp 5, 30 phút từ lớp 6; ưu tiên một việc ngoài trời buổi chiều.
 - **Giờ học buổi tối cả tuần** (QD-62): cuối tuần cũng có, cho phiếu và học bổ sung, đặt sau bữa tối như ngày thường. Tối trước ngày đi học thêm phần **xem trước bài hôm sau**, con tự làm: lớp 1–3 5 phút, lớp 4–5 10 phút, từ lớp 6 15 phút [suy ra]. Ngày đã Đầy hoặc sát mức chơi tối thiểu thì bỏ phần này. Bố mẹ tắt được (DV-A14).
 - **Việc 5 phút mỗi ngày của đợt** (QD-61): đợt nào giáo trình có việc cố định mỗi tối (ví dụ thẻ hỏi đáp của TH-B1) thì đặt ngay sau giờ học tối, trừ ngày đã Đầy. Tiểu học làm cùng bố mẹ. Hết đợt thì thôi. Gia đình đặt thư giãn từ 45% trở lên thì không áp dụng.
+- **Nhà đặt rèn luyện cao** (QD-66, chờ duyệt): Family bar có rèn luyện từ 40% **và** thư giãn dưới 45%. Mỗi ngày được thêm một việc: ngày đi học tiểu học 2, THCS trở lên 3; cuối tuần lớp 1–5 tối đa 6, từ lớp 6 tối đa 7. Việc thêm ưu tiên hoạt động rèn mục tiêu của đợt, mỗi hoạt động không quá 2 buổi mỗi tuần. Vẫn chừa ít nhất một ngày đi học không có việc của Pal. **Không thêm giờ bài tập** (A5). Chơi tự do vẫn từ 30 phút ngày đi học, 2 giờ cuối tuần; ngủ và nghỉ giữ nguyên. Chạm trần mà chưa tới tỷ lệ đã đặt thì Pal nói rõ phần còn thiếu, không nhồi thêm.
 - **Số hoạt động có cấu trúc** Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2. Con trống cả buổi chiều (từ 4 giờ [MĐ]) và thùng còn Thoáng hoặc Đầy dần thì thêm được một hoạt động nữa (D-105). Không tính lịch cố định, khối bài tập buổi tối, buổi nhóm B, nền sức khỏe và nếp sinh hoạt. Nếp sinh hoạt nhận biết bằng cờ `la_nep` (QD-43): `la_nep = true` thì không tính vào giới hạn này, nhưng vẫn chiếm giờ trên lịch và tính vào Family bar theo `khoi_lich`.
 - **Thời lượng một buổi** khi so với khoảng trống = `s_min` + chuẩn bị + dọn dẹp + `phut_tam_sau` (chưa tính đi lại); dọn dẹp không gồm tắm.
 - Không cắt ngắn hoạt động xuống dưới thời lượng tối thiểu để lấp chỗ. Biến thể ngắn 5–10 phút (`bien_the_ngan`) chỉ dùng khi bố mẹ hỏi.
@@ -422,7 +424,10 @@ Dùng khi bố mẹ có đích xa, ví dụ con lớp 1 và muốn đi du học 
 - **Khung mỗi năm học:** 2 tuần an toàn đầu năm, bốn đợt trong năm, một đợt hè, lấy từ giáo trình đúng lớp của con. Đợt đầu năm dương lịch cộng 2 tuần Tết. Đợt học lần hai thì làm mức khó hơn.
 - **Năm cuối cấp (lớp 5, lớp 9) để trống tháng 3–5** để ôn và bù. Bố mẹ tự thêm đợt vào chỗ trống được.
 - **Kiểm độ phủ theo cấp:** hết mỗi cấp, năm kỹ năng ưu tiên cao đều phải có đợt. Đi sớm nên cấp cuối học dở thì thay một đợt thường của năm cuối.
-- **Đích du học** (chuyên đề CDE-01, chỉ khi bố mẹ nêu): tính lùi từ ngày nhập học. Mốc ở `packages/algo/data/lo-trinh-du-hoc.v1.json`. Việc hồ sơ trùng mùa ôn thi cuối cấp thì dời lên ba tháng đầu năm. Hè trước khi đi học quản lý tiền và sống xa nhà.
+- **Đích du học** (chuyên đề CDE-01, chỉ khi bố mẹ nêu): tính lùi từ ngày nhập học. Mốc ở `packages/algo/data/lo-trinh-du-hoc.v1.json`. Lập danh sách trường và nộp hồ sơ trùng mùa ôn thi cuối cấp thì dời lên ba tháng đầu năm; nhận thư mời, visa theo hạn của trường và lãnh sự nên không dời. Hè trước khi đi học quản lý tiền và sống xa nhà.
+- **Tuổi đi** (QD-67): bố mẹ không nêu thì lấy **18 tuổi** (vào đại học) và hỏi lại. Đi sớm hơn thì các mốc dời lên và nhắc yêu cầu người giám hộ.
+- **IELTS** (QD-67): kết quả có giá trị 2 năm và khuyên thi từ 16 tuổi, nên không xếp thi sớm. Đi năm 18 tuổi: thi lần đầu hè lớp 11, thi lại đầu lớp 12. Đi năm 16 tuổi: con chưa đủ 16 khi nộp hồ sơ, nên nhắc bố mẹ hỏi trường nhận bài thi nào (bài của trường, B2 First hay IELTS). Nguồn ở hàng đợi CK, chưa kiểm chứng độc lập.
+- **Lớp 11** để con tự chọn đợt và thời điểm, theo giáo trình THPT.
 - **Không khóa hướng sớm:** trước lớp 10 vẫn giữ vòng trải nghiệm rộng (L3-06). Có thời điểm hỏi lại con có muốn đi không, và luôn có phương án đi muộn hơn hoặc học trong nước.
 - Xem lại lộ trình mỗi 6 tháng. Dữ kiện về visa, học phí, điều kiện đầu vào phải tra lại khi tới gần, không dùng số tra sớm nhiều năm.
 
@@ -591,6 +596,8 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-63 | (25/12, D-109) Trước khi xếp phải biết con đã có kỹ năng nào; thiếu thì hỏi lại và đưa danh sách thử nhanh. Từ 6 tuổi, câu về bơi là bắt buộc (4.9). Mốc bơi thuộc nhóm sinh tồn (UT-A04) |
 | QD-64 | (25/12, D-109) Mọi kỹ năng bắt buộc theo tuổi có chỗ trên lịch mỗi tuần, phần lớn gộp vào họp gia đình (4.9) |
 | QD-65 | (25/12, D-110) App lập lộ trình dài nhiều năm theo đích của bố mẹ; năm cuối cấp để trống tháng 3–5, bố mẹ tự thêm được (5.15) |
+| QD-66 | (25/12, D-111, **chờ duyệt**) Family bar đặt rèn luyện từ 40% và thư giãn dưới 45% thì mỗi ngày nhận thêm một việc; sàn chơi, ngủ, nghỉ và bài tập giữ nguyên (5.11) |
+| QD-67 | (25/12, D-112) Đích du học không nêu tuổi thì lấy 18 tuổi và hỏi lại; lộ trình ghi rõ thời điểm thi IELTS (5.15) |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 

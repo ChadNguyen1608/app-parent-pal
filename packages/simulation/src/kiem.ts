@@ -229,7 +229,9 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     const choi = K.filter((k) => k.loai === 'choi_tu_do' || k.loai === 'goi_y_ngan').reduce((a, k) => a + dai(k), 0); const can = hoc ? 30 : 120; const palThem = K.filter((k) => ['hoat_dong', 'buoi_dot'].includes(k.loai)).reduce((a, k) => a + dai(k), 0);
     if (choi < can) { if (palThem > 0) them('K14', 'cung', `chơi tự do ${choi} phút (cần ${can}) mà Pal thêm ${palThem} phút`, o); else if (!coTT(/choi|chơi/i, hs.id)) them('K14', 'mem', `chơi tự do ${choi} phút do lịch cố định, không báo`, o); }
     // K15 giới hạn
-    if (hoc) { const chieu = hoc.ra <= 780; const gh = (hs.lop <= 5 ? 1 : 2) + (chieu ? 1 : 0); if (cauTruc > gh) them('K15', 'cung', `${cauTruc} hoạt động có cấu trúc, giới hạn ${gh}`, o); }
+    // QD-66: rèn luyện từ 40% và thư giãn dưới 45% thì được thêm một việc; sàn chơi (K14) không đổi
+    const nghieng = (gd.familyBar?.renLuyen ?? 0) >= 40 && gd.familyBar!.thuGian < 45 ? 1 : 0;
+    if (hoc) { const chieu = hoc.ra <= 780; const gh = (hs.lop <= 5 ? 1 : 2) + (chieu ? 1 : 0) + nghieng; if (cauTruc > gh) them('K15', 'cung', `${cauTruc} hoạt động có cấu trúc, giới hạn ${gh}`, o); }
     // K35 phiên học ở nhà theo F4
     const phien = hs.lop <= 3 ? 30 : hs.lop <= 5 ? 40 : hs.lop <= 9 ? 45 : 50; for (const k of K) if (k.loai === 'bai_tap' && dai(k) > phien) them('K35', 'mem', `phiên bài tập ${dai(k)} phút liền, F4 tối đa ${phien}`, o);
     // K43 việc cần tập trung không dài hơn một phiên của lớp; K40 cuối tuần có hai khoảng tự chơi thật
@@ -240,7 +242,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
       const ct = choiCT(K.filter((k) => k.tu < 1110)); if (ct > 360) them('K40', 'mem', `ban ngày cuối tuần còn ${ct} phút tự chơi`, o);
     }
     // K45 cuối tuần: số việc tối đa (QD-61); K46 có giờ học buổi tối, tối trước ngày đi học có xem trước bài trừ ngày Đầy (QD-62)
-    if (d >= 5 && !hoc) { const pal = K.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot').length, so = pal + K.filter((k) => k.loai === 'lop_ngoai').length, tran = hs.lop <= 5 ? 5 : 6; if (pal && so > tran) them('K45', 'cung', `cuối tuần ${so} việc, tối đa ${tran}`, o); }
+    if (d >= 5 && !hoc) { const pal = K.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot').length, so = pal + K.filter((k) => k.loai === 'lop_ngoai').length, tran = (hs.lop <= 5 ? 5 : 6) + nghieng; if (pal && so > tran) them('K45', 'cung', `cuối tuần ${so} việc, tối đa ${tran}`, o); }
     if (loaiTuan === 'thuong' && hs.lop >= 1 && pa.ten === 'can_bang') {
       const bt = K.filter((k) => k.loai === 'bai_tap');
       if (d >= 5 && !hoc && hs.baiTap.cuoiTuan > 0 && !hs.lopNgoai.some((l) => l.ngay === d) && !bt.some((k) => k.tu >= 1050)) them('K46', 'cung', 'cuối tuần không có giờ học buổi tối', o);

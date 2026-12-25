@@ -1,12 +1,13 @@
 /**
  * Xuất hai phần bắt buộc của mỗi ca trong báo cáo thử (D-108): timeline cả kế hoạch và bảng thời gian theo ngày.
  * node … src/bao-cao.ts <An|Minh|Vy|Khang|tong> [svg|bang|hoi]. Thêm "+boi" (Minh+boi) để chạy bản đã đăng ký lớp bơi.
+ * Thêm "+ren" (Khang+boi+ren) để chạy phương án nhà đặt phần rèn luyện 40% (QD-66).
  * hoi = lượt hỏi lại thông tin còn thiếu và cách mỗi kỹ năng bắt buộc nằm trên lịch (QD-63).
  * Dán vào tab báo cáo; không sửa số bằng tay.
  */
 import { xepLich } from '../../algo/src/index.ts';
 import type { Khoi, NgayKetQua } from '../../algo/src/types.ts';
-import { baCa, BOI_CUA, caDaiHan, daDangKyBoi, luotMot } from './ba-ca.ts';
+import { baCa, BOI_CUA, caDaiHan, daDangKyBoi, luotMot, nghiengVeRen } from './ba-ca.ts';
 import { gio, kiem } from './kiem.ts';
 
 /** Tên rút gọn cho báo cáo; kho chưa có cột tên hiển thị. */
@@ -19,7 +20,7 @@ const NGAN: [RegExp, string][] = [
   [/^Bài tập sức mạnh.*/, 'Bài sức mạnh tay không'], [/^Đóng kịch.*/, 'Đóng kịch'], [/^Viết thư.*/, 'Viết thư'], [/^Sáng tác truyện.*/, 'Vẽ truyện'], [/^Đọc và vẽ bản đồ.*/, 'Vẽ bản đồ'],
   [/^Trò chơi vận động dân gian.*/, 'Trò dân gian'], [/^Thiết kế đồ họa.*/, 'Dựng video'], [/^Gõ nhịp.*/, 'Gõ nhịp, hát'], [/^Nghe ông bà.*/, 'Nghe ông bà kể'], [/^Câu lạc bộ tranh biện.*/, 'Tranh biện'],
   [/^Đọc sách.*/, 'Đọc sách cùng bố mẹ'], [/^Tiếng Anh qua.*/, 'Tiếng Anh qua truyện, bài hát'], [/^Dự án kinh doanh.*/, 'Bán hàng nhỏ'], [/^Giải mật thư.*/, 'Truy tìm kho báu'], [/^Giờ thư giãn.*/, 'Thư giãn, thở chậm'], [/^Đi kiểu con thú.*/, 'Đi kiểu con thú'], [/^Yoga.*/, 'Yoga, giãn cơ'], [/^Vẽ tự do.*/, 'Vẽ tự do'],
-  [/^Lập trình trực quan.*/, 'Dự án Scratch'], [/^Đá cầu.*/, 'Đá cầu'], [/^Thuyết trình.*/, 'Podcast gia đình'], [/^Tự nhảy.*/, 'Tự nhảy theo nhạc'], [/^Con làm chủ.*/, 'Làm chủ việc nhà'],
+  [/^Lập trình trực quan.*/, 'Dự án Scratch'], [/^Đồng ý hay không.*/, 'Đồng ý hay không'], [/^Đá cầu.*/, 'Đá cầu'], [/^Thuyết trình.*/, 'Podcast gia đình'], [/^Tự nhảy.*/, 'Tự nhảy theo nhạc'], [/^Con làm chủ.*/, 'Làm chủ việc nhà'],
 ];
 export const ngan = (ten: string) => { for (const [r, t] of NGAN) if (r.test(ten)) return ten.replace(r, t); return ten; };
 const TEN_NGAY = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
@@ -34,8 +35,10 @@ const soPhut = (n: NgayKetQua) => ({
 const chu = (n: NgayKetQua) => JSON.stringify(n.khoi.filter((k) => laHd(k) || k.loai === 'choi_tu_do').map((k) => [k.tu, k.den, k.ten]));
 
 function chay(tenCa: string) {
-  const [ten, boi] = tenCa.split('+');
-  const c0 = [...baCa(), caDaiHan()].find((x) => x.ten === ten)!, c = boi ? { ...c0, yc: daDangKyBoi(c0.yc, BOI_CUA[ten]) } : c0;
+  const [ten, ...them] = tenCa.split('+');
+  const c0 = [...baCa(), caDaiHan()].find((x) => x.ten === ten)!, c = { ...c0 };
+  if (them.includes('boi')) c.yc = daDangKyBoi(c.yc, BOI_CUA[ten]);
+  if (them.includes('ren')) c.yc = nghiengVeRen(c.yc);
   const kq = xepLich(c.yc), id = c.yc.cacCon[0].id, tuan = kq.phuongAn[0].tuan;
   // Chặng: dãy tuần liền nhau có lịch giống nhau; tuần Tết, đi xa tách riêng.
   const chang: { tu: number; den: number; nghi: boolean }[] = [];
@@ -116,7 +119,7 @@ function svg(x: Ca, tieuDe: string): string {
 
 const [, , ca, kieu] = process.argv;
 if (ca === 'tong') {
-  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
+  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }, { ten: 'Khang+boi+ren' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
 } else if (ca) {
   const x = chay(ca);
   if (kieu === 'hoi') {

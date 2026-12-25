@@ -96,7 +96,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
   if (phutChoi(n.ds) < san) return null;
   if (bt && m.loai === 'hoat_dong' && n.daCo.has(bt.ma_hd)) return null;
   if (m.loai === 'buoi_dot' && n.ds.some((k) => k.loai === 'buoi_dot')) return null;
-  if (m.loai !== 'nep' && n.d >= 5 && !n.diHoc && n.ds.filter(laViec).length >= viecCuoiTuan(c)) return null;
+  if (m.loai !== 'nep' && n.d >= 5 && !n.diHoc && n.ds.filter(laViec).length >= viecCuoiTuan(c, g)) return null;
   const soC3 = viPhamC3(n.ds).length;
   // Buổi sáng ngày đi học không đặt gì của Pal; cuối tuần bắt đầu từ 8:00.
   let somNhat = n.thucDay + 45;
