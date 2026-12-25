@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 10/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **25/12 (lần 3):** thêm DV-B12 cuối tuần bố mẹ chơi cùng (QD-68).
 - **25/12 (lần 2):** thêm DV-A13 kỹ năng con đã có, trong đó câu về bơi bắt buộc từ 6 tuổi (QD-63); DV-A14 xem trước bài (QD-62).
 - **25/12:** DV-A12 không còn chờ bố mẹ chọn mới có đợt (QD-49).
 - **Dùng cho:** AI Pal. Trước khi gợi ý cho khoảng trống hoặc đưa bản đề xuất lịch, Pal dùng file này để kiểm đầu vào đã đủ chưa, hỏi phần còn thiếu, và ghi giả định cho phần dùng mặc định.
@@ -91,6 +92,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-B09 | Family bar | tỷ lệ học tập / rèn luyện-phát triển / thư giãn; **giờ ngủ** nằm trong Family bar | L | Standard bar theo tuổi | Không hỏi; bố mẹ chỉnh trong cài đặt | Bố mẹ | Giờ ngủ **không nhận số dưới ngưỡng cứng**: tiểu học 8 giờ, THCS 7 giờ, THPT 6 giờ. Từ ngưỡng cứng đến dưới mức khuyến nghị (C1): nhận, kèm dòng trạng thái cam / đỏ (QD-34) |
 | DV-B10 | Preset đang dùng | Bình thường / Thi cử / Nghỉ lễ / Hè | L | Suy từ lịch năm học; ghi giả định | "Tuần sau con có kiểm tra không?" (chỉ hỏi gần mùa kiểm tra) | Bố mẹ | — |
 | DV-B11 | Khung bố mẹ chơi cùng được | khung giờ | L | Buổi tối sau bữa ăn; ghi giả định | "Bố mẹ thường rảnh chơi với con lúc nào?" | Bố mẹ | Mỗi con 10–15 phút/ngày |
+| DV-B12 | Cuối tuần bố mẹ chơi cùng con được không | `duoc` / `hoi_moi_tuan`; kèm câu trả lời từng tuần (tuần, ngày) | L | Suy từ DV-B02 cuối tuần; ghi giả định | "Cuối tuần bố mẹ chơi cùng con 1–2 lần, mỗi lần 40–60 phút được không?" [Được] [Tuần được tuần không] [Đi làm xa]. Hai câu trả lời sau: hỏi lại mỗi thứ Năm | Bố mẹ | QD-68. Không phán xét khi bố mẹ không tham gia được |
 
 ### 3.3 Lịch cố định (C)
 
@@ -136,7 +138,7 @@ Mỗi lượt tối đa 3 câu có nút. Dừng ngay khi đủ cho tính năng b
 | 3b (ngay khi DV-C02 có lịch ngoài nhà) | DV-B05 đoạn đến · DV-B05 đoạn về · DV-B04 | Di chuyển, khoảng nghỉ; mở khóa các khoảng hở |
 | 3c (nếu cần lịch, từ lớp 1) | DV-A13: bơi · danh sách thử nhanh · DV-A12 kỹ năng bố mẹ coi trọng | Biết con đã có gì, chọn đợt đầu |
 | 4 (nếu cần lịch) | DV-B02 các khung còn lại · DV-C05 · DV-C06 | Đề xuất lịch |
-| Sau | DV-B06, DV-B07, DV-B11, DV-A12 | Hỏi dần khi gợi ý cần đến; trước đó dùng mặc định |
+| Sau | DV-B06, DV-B07, DV-B11, DV-B12, DV-A12 | Hỏi dần khi gợi ý cần đến; trước đó dùng mặc định |
 
 Nhà nhiều con: làm lượt 1 cho từng con trước, rồi hỏi chung các trường gia đình.
 

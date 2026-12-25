@@ -115,6 +115,10 @@ export interface GiaDinh {
   familyBar?: FamilyBar;
   /** Khung bố mẹ chơi cùng được mỗi ngày (7 phần tử); trống → sau bữa tối khi có bo_me. */
   choiCung?: (KhungGio | null)[];
+  /** DV-B12: cuối tuần bố mẹ chơi cùng con được không; trống → suy từ `trong`, hỏi lại sau (QD-68). */
+  choiTapThe?: 'duoc' | 'hoi_moi_tuan';
+  /** Câu trả lời "được" khi hỏi mỗi tuần: tuần (0 = tuần đầu) và những ngày bố mẹ chơi cùng được. */
+  tuanChoiTapThe?: { tuan: number; ngay: NgayTuan[] }[];
   soNguoiDua: number;
   /** Tuần đặc biệt, tính theo số thứ tự tuần của kế hoạch (0 = tuần đầu). */
   tuanDacBiet: { tuan: number; loai: SuKienTuan }[];
@@ -258,6 +262,19 @@ export interface KeHoachCon {
 
 export interface PhuongAn { ten: 'can_bang' | 'nhe'; tuan: { tuan: number; loai: 'thuong' | SuKienTuan; con: Record<string, NgayKetQua[]> }[] }
 
+/** Câu hỏi mỗi tuần cho nhà mà bố mẹ chưa chắc có mặt cuối tuần (QD-68). */
+export interface HoiMoiTuan {
+  tuan: number;
+  /** Hỏi vào thứ Năm để còn kịp đổi lịch. */
+  ngayHoi: NgayTuan;
+  cau: string;
+  khung: { ngay: NgayTuan; tu: Phut; den: Phut }[];
+  neuDuoc: string[];
+  thayThe: string[];
+  /** Những ngày bố mẹ đã nhận lời tuần này. */
+  daDuoc: NgayTuan[];
+}
+
 export interface KetQua {
   kiem: { ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu'; thieu: string[]; cauHoiTiep: string[]; khoangBiKhoa: { con: string; ngay: NgayTuan; tu: Phut; den: Phut; lyDo: string }[] };
   giaDinh: { truong: string; giaTri: unknown; lyDo: string }[];
@@ -266,6 +283,8 @@ export interface KetQua {
   goiYLop: GoiYLop[];
   /** Tài khoản không subscribe: mảng rỗng (QD-13). */
   phuongAn: PhuongAn[];
+  /** Rỗng khi bố mẹ luôn tham gia được. */
+  hoiMoiTuan: HoiMoiTuan[];
   chonSan?: 'can_bang' | 'nhe';
   keHoach: KeHoachCon[];
   trangThai: TrangThai[];

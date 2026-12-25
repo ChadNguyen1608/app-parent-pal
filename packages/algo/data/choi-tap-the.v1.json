@@ -1,0 +1,18 @@
+{
+ "_ghi_chu": "Hoạt động tập thể cùng bố mẹ cuối tuần (QD-68). Chỉ chọn từ kho hoạt động; tên ngắn để hiện trên lịch. nguoi_trong = ông bà, người trông chơi cùng được khi bố mẹ vắng. Tuổi lấy theo bản nháp Tuổi Phù Hợp. Người soạn: AI, nháp.",
+ "gan_nha": [
+  { "ma": "HD01-04:mac_dinh", "ten": "Đá bóng", "tuoi": [5, 18], "ngoai_troi": true, "nguoi_trong": false },
+  { "ma": "HD06-01:mac_dinh", "ten": "Khám phá công viên", "tuoi": [3, 12], "ngoai_troi": true, "nguoi_trong": true },
+  { "ma": "HD02-08:mac_dinh", "ten": "Truy tìm kho báu", "tuoi": [6, 12], "ngoai_troi": false, "nguoi_trong": false },
+  { "ma": "HD01-03:mac_dinh", "ten": "Trò chơi dân gian", "tuoi": [5, 12], "ngoai_troi": false, "nguoi_trong": true },
+  { "ma": "HD01-05:choi", "ten": "Cầu lông", "tuoi": [7, 18], "ngoai_troi": true, "nguoi_trong": false, "can_do": true },
+  { "ma": "HD05-02:mac_dinh", "ten": "Nấu một món", "tuoi": [5, 18], "ngoai_troi": false, "nguoi_trong": false },
+  { "ma": "HD01-12:mac_dinh", "ten": "Đạp xe", "tuoi": [6, 18], "ngoai_troi": true, "nguoi_trong": false, "can_do": true },
+  { "ma": "HD02-04:hop_tac", "ten": "Board game hợp tác", "tuoi": [7, 18], "ngoai_troi": false, "nguoi_trong": true, "can_do": true },
+  { "ma": "HD01-15:nhiem_vu", "ten": "Đi bộ có nhiệm vụ", "tuoi": [5, 18], "ngoai_troi": true, "nguoi_trong": true }
+ ],
+ "chuyen_dai": [
+  { "ma": "HD02-20:mac_dinh", "ten": "tham quan", "tuoi": [5, 18] },
+  { "ma": "HD06-03:mac_dinh", "ten": "cắm trại", "tuoi": [4, 18] }
+ ]
+}

@@ -154,7 +154,7 @@ Standard bar mặc định theo tuổi [MĐ] (ăn uống và vệ sinh chỉ đ�
 | G6 | Soạn cặp có thể dời sang sáng hôm sau nếu buổi sáng còn ≥10′ trống mà không cắt vận động, ăn sáng hay giờ ngủ. Tối hôm trước vẫn giữ 2–3′ "Xem sổ việc". Nói rõ đánh đổi: buổi sáng gấp hơn, dễ quên đồ. | [MĐ] |
 | G7 | Ngày có học thêm buổi tối: bữa phụ chắc sau giờ học, giờ ngủ lùi tối đa 15–30′, hỏi bố mẹ có muốn bớt học ở nhà không. | [MĐ] |
 | G8 | Trẻ 11–15 tuổi: ít khối hơn, con tự sắp xếp trong khối, xác nhận nhẹ hơn. Tuổi dậy thì nhịp ngủ lùi muộn: ưu tiên ngủ đủ, cuối tuần giữ giờ dậy gần ngày thường. | [NC] NT-07 |
-| G9 | Cuối tuần: việc học mới hoặc khó xếp buổi sáng, có buổi vận động vui dài, tối Chủ Nhật soạn đồ cho thứ Hai. | [MĐ] |
+| G9 | Cuối tuần: việc học mới hoặc khó xếp buổi sáng, có buổi vận động vui dài, tối Chủ Nhật soạn đồ cho thứ Hai. Có 1–2 hoạt động tập thể cùng bố mẹ, mỗi hoạt động 40–60′; bố mẹ không cố định được thì xếp thay thế và hỏi mỗi tuần (QD-68). | [MĐ] |
 | G10 | Không xếp việc nhà trừ khi bố mẹ yêu cầu. Tiểu học học 2 buổi/ngày thì không có bài tập về nhà (chỉ đạo của Bộ GD&ĐT), khối ôn bài là ôn nhẹ. | Bộ GD&ĐT |
 
 ## H. Bữa ăn

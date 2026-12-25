@@ -1,5 +1,5 @@
 /** Đặt khối vào chỗ trống theo 5.7, 5.11, C3, C5, C6. */
-import { chen, khoangHo, khoi, laHocThuan, laViec, phienToiDa, phutChoi, phutXemTruoc, tron5, viecCuoiTuan, viPhamC3, type KhoiTrong, type Khoang } from './chung.ts';
+import { CHO_TAP_THE, chen, khoangHo, khoi, laHocThuan, laViec, phienToiDa, phutChoi, phutXemTruoc, tron5, viecCuoiTuan, viPhamC3, type KhoiTrong, type Khoang } from './chung.ts';
 import type { BienThe } from './du-lieu.ts';
 import { soCua } from './chi-phi.ts';
 import { tenHienThi } from './ten.ts';
@@ -35,6 +35,8 @@ export interface Muc {
   lyDo: string;
   /** Cần bố mẹ cùng chơi (nguoiCungChoi = bo_me). */
   canBoMe?: boolean;
+  /** Cho việc vốn dành cho cuối tuần được đặt vào ngày thường. */
+  ngayThuong?: boolean;
   /** Khung giờ bắt đầu mong muốn (hè, việc nhẹ). */
   trongKhung?: [number, number];
   /** Nghỉ ít nhất bấy nhiêu phút trước và sau một hoạt động khác. */
@@ -87,7 +89,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
   const bt = m.bt;
   if (bt && n.daCo.has(bt.ma_hd)) return null;
   if (bt && (!soCua(g).duoc(bt, n.chang) || (['kham_pha', 'nen'].includes(m.vaiTro) && !soCua(g).duocThu(bt, n.chang)))) return null;
-  if (bt?.loai_ngay === 'cuoi_tuan' && n.d < 5) return null;
+  if (bt?.loai_ngay === 'cuoi_tuan' && n.d < 5 && !m.ngayThuong) return null;
   const hocThuan = m.loai === 'buoi_dot' || (m.honHop[0] >= 60 && m.loaiTai === 'dau_oc');
   const manHinh = bt?.dung_man_hinh === 'chinh';
   const sc = sucChua(c);
@@ -125,7 +127,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
         // Ngày hè ở nhà: ưu tiên nhịp một việc buổi sáng, một việc buổi chiều.
         if (n.loaiTuan === 'he' && !m.trongKhung && m.loai === 'hoat_dong') thu.push(540, 900, 960);
         const uu = m.trongKhung ? Math.max(s, m.trongKhung[0]) : !n.diHoc && s < 570 ? 570 : s;
-        thu.push(uu, s, s + 15, s + 30, s + 60, ...(m.loaiTai === 'the_chat' ? n.ds.filter((k) => k.loai === 'an').map((k) => tron5(k.den + 30)) : []), 870, 960, 1140, 1200, ...(n.giu ?? []).flatMap(([x, y]) => [y, y + 5, x - dai]), ...(m.dem ? n.ds.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap').flatMap((k) => [tron5(k.den + m.dem!), k.tu - m.dem! - dai]) : []), tron5(Math.min(tb, hi - dai) - 4));
+        thu.push(uu, s, s + 15, s + 30, s + 60, ...(m.loaiTai === 'the_chat' ? n.ds.filter((k) => k.loai === 'an').map((k) => tron5(k.den + 30)) : []), 870, 960, 1140, 1200, ...(n.giu ?? []).flatMap(([x, y]) => [y, y + 5, x - dai]), ...(m.dem ? n.ds.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap' || k.ten === CHO_TAP_THE).flatMap((k) => [tron5(k.den + m.dem!), k.tu - m.dem! - dai]) : []), tron5(Math.min(tb, hi - dai) - 4));
       }
     }
     for (const tu of thu) {
@@ -134,7 +136,9 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
       // Không vận động ngay sau bữa ăn [suy ra].
       if (!dung && m.loaiTai === 'the_chat' && n.ds.some((k) => k.loai === 'an' && tu >= k.tu && tu < k.den + 30)) continue;
       if (m.loai !== 'nep' && n.giu?.some(([x, y]) => tu < y && den > x)) continue;
-      if (m.dem && n.ds.some((k) => (k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap') && tu < k.den + m.dem! && den + m.dem! > k.tu)) continue;
+      if (m.dem && n.ds.some((k) => (k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap' || k.ten === CHO_TAP_THE) && tu < k.den + m.dem! && den + m.dem! > k.tu)) continue;
+      // Chơi tập thể luôn có 15' nghỉ trước và sau, kể cả khi ngày đã chật (QD-68).
+      if (m.loai !== 'nep' && n.ds.some((k) => k.ten === CHO_TAP_THE && tu < k.den + 15 && den + 15 > k.tu)) continue;
       if (!neo && m.trongKhung && (tu < m.trongKhung[0] || tu > m.trongKhung[1])) continue;
       if (tranhNang && tu < 960 && den > 600 && !(trongNha(bt!) && !ngoaiTroi(bt!))) {
         if (!trongNha(bt!)) continue;

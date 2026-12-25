@@ -191,7 +191,9 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
         if (ngoaiGoc.has(b.ma_hd)) them('K11', 'cung', `trùng với lớp ngoài cùng ngày: ${k.bienThe}`, o);
         if (dai(k) < daiNhoNhat(k.bienThe)) them('K12', 'cung', `${k.ten} (${k.bienThe}) ${dai(k)} phút, cần ít nhất ${daiNhoNhat(k.bienThe)}`, o);
         if (dai(k) > (b.s_max ?? 999) + 45) them('K12', 'mem', `${k.ten} ${dai(k)} phút, nhiều nhất ${b.s_max}`, o);
-        if (hoc && b.loai_ngay === 'cuoi_tuan') them('K30', 'mem', `${k.bienThe} chỉ hợp cuối tuần`, o);
+        // Bố mẹ vắng cả cuối tuần thì họp gia đình được đặt vào một buổi tối trong tuần (QD-68).
+        const hopToi = b.ma_hd === 'HD05-12' && [5, 6].every((x) => !gd.trong[x].some((y) => y.cheDo === 'bo_me'));
+        if (hoc && b.loai_ngay === 'cuoi_tuan' && !hopToi) them('K30', 'mem', `${k.bienThe} chỉ hợp cuối tuần`, o);
       }
       if (k.loai === 'hoat_dong') {
         dangTuan[k.bienThe] = (dangTuan[k.bienThe] ?? 0) + 1; if (b.la_nep !== true && !(k.vaiTro === 'nen' && b.loai_tai === 'the_chat' && dai(k) <= 20)) cauTruc++;
@@ -253,8 +255,20 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
   }
   // K13 tuần
   if (loaiTuan === 'thuong') { const lien = day.some((x) => day.includes(x + 1)); if ((day.length > 2 || lien) && !coTT(/day|đầy|tải|tai_/i, hs.id)) them('K13', 'cung', `ngày Đầy: ${day.map((x) => 'T' + (x + 2))}, không có dòng trạng thái`, o0); }
+  // K48 cuối tuần có 1–2 việc tập thể 40–60 phút, hoặc báo rõ; bố mẹ vắng thì không ghi là cả nhà (QD-68)
+  if (loaiTuan === 'thuong' && pa.ten === 'can_bang' && ds.slice(5).some((g) => !hs.truong[g.ngay])) {
+    const tt = ds.slice(5).flatMap((g) => g.khoi.filter((k) => /^(Cả nhà|Cùng người thân): /.test(k.ten)).map((k) => ({ ...k, ngay: g.ngay })));
+    if (!tt.length && !coTT(/cả nhà chơi/i, hs.id)) them('K48', 'cung', 'cuối tuần không có việc tập thể mà không báo', o0);
+    for (const k of tt) {
+      const sat = ds[k.ngay].khoi.find((x) => x.loai === 'hoat_dong' && x.tu < k.den + 15 && x.den + 15 > k.tu);
+      if (sat) them('K48', 'mem', `${sat.ten} sát giờ chơi tập thể, cần nghỉ 15 phút`, o0);
+      if (dai(k) < 40 || dai(k) > 60) them('K48', 'cung', `việc tập thể ${dai(k)} phút, cần 40–60`, o0);
+      const boMe = gd.trong[k.ngay].some((x) => x.cheDo === 'bo_me' && x.tu <= k.tu && x.den >= k.den), nhan = gd.tuanChoiTapThe?.some((x) => x.tuan === o0.tuan && x.ngay.includes(k.ngay as never));
+      if (/^Cả nhà/.test(k.ten) && !boMe && !nhan) them('K48', 'cung', 'ghi là cả nhà chơi mà bố mẹ vắng', o0);
+    }
+  }
   // K47 mỗi tuần có họp gia đình với nội dung an toàn và tiền (QD-64)
-  if (loaiTuan === 'thuong' && hs.lop >= 1 && !ds.some((g) => g.khoi.some((k) => k.bienThe?.startsWith('HD05-12') && k.noiDung?.some((x) => /tiền/.test(x)) && k.noiDung.length >= 3)) && ds.slice(5).every((g) => !hs.lopNgoai.some((l) => l.ngay === g.ngay))) them('K47', 'cung', 'tuần không có họp gia đình rèn kỹ năng bắt buộc', o0);
+  if (loaiTuan === 'thuong' && hs.lop >= 1 && !ds.some((g) => g.khoi.some((k) => k.bienThe?.startsWith('HD05-12') && k.noiDung?.some((x) => /tiền/.test(x)) && k.noiDung.length >= 3)) && !coTT(/họp gia đình/i, hs.id)) them('K47', 'cung', 'tuần không có họp gia đình rèn kỹ năng bắt buộc', o0);
   if (['thuong'].includes(loaiTuan)) {
     if (trongNhieu >= 3) them('K34', 'mem', `${trongNhieu} ngày học còn ≥ 100 phút trống liền, thùng Thoáng, mà không đề xuất gì`, o0);
     if (!ds.some((g) => g.khoi.some((k) => k.loai === 'choi_cung')) && gd.trong.some((n) => n.some((k) => k.cheDo === 'bo_me' && k.den > 1080))) them('K28', 'mem', 'cả tuần không có chơi cùng bố mẹ', o0);
