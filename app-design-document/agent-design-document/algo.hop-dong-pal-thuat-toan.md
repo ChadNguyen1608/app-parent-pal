@@ -54,7 +54,7 @@ Câu hỏi hành vi, cảm xúc (LH-02) không gọi thuật toán trực tiếp
 
 ```
 # Yêu cầu (Pal → thuật toán)
-hop_dong: v1
+hop_dong: v2
 loai: goi_y_khoang_trong            # một trong 7 loại ở mục 1
 ho_so: <mã hồ sơ con>               # không có tên (HĐ-R06)
 ngay: 2026-12-16                    # ngày theo giờ Việt Nam
@@ -64,7 +64,7 @@ truong:
   ...
 
 # Kết quả (thuật toán → Pal)
-hop_dong: v1
+hop_dong: v2
 loai: goi_y_khoang_trong
 kiem: {ket_qua: du | du_voi_gia_dinh | thieu, thieu: [DV-…], cau_hoi_tiep: [DV-…], khoang_bi_khoa: [...]}
 gia_dinh: [{truong: DV-…, gia_tri: …, ly_do: "chưa hỏi"}]
@@ -73,7 +73,7 @@ nhat_ky:
   ly_do: [...]                       # lý do từng lựa chọn, từng chỗ bỏ
   truong_bo_qua: [...]               # HĐ-R02
   du_lieu_nhap: [...]                # trường dữ liệu kho còn ô đỏ `ai_suy_ra` (QD-45)
-  phien_ban: {spec: v0.7, hop_dong: v1, du_lieu: <tên file knowledge.*.v*.json>, tham_so: TS v1}
+  phien_ban: {spec: v0.9, hop_dong: v2, du_lieu: <tên file knowledge.*.v*.json>, tham_so: TS v1}
 ```
 
 ---
@@ -113,7 +113,7 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 
 | | Trường |
 |---|---|
-| Bắt buộc | Như HĐ-1 (bỏ "khung đang xét"), cộng: DV-A03 tỉnh · DV-B01 các con · DV-B02 chế độ trông **cả tuần** · DV-C01 thời khóa biểu · DV-C05 giờ ngủ, giờ dậy · khi có hoạt động ngoài nhà: DV-C02 đủ giờ và địa điểm, DV-B04, DV-B05 từng đoạn · nhà nhiều con: DV-B01, DV-B04 cho từng con |
+| Bắt buộc | Như HĐ-1 (bỏ "khung đang xét"), cộng: DV-A03 tỉnh · DV-B01 các con · DV-B02 chế độ trông **cả tuần** · DV-C01 thời khóa biểu · DV-C05 giờ ngủ, giờ dậy · **DV-A13 câu về bơi, từ 6 tuổi** (QD-63) · khi có hoạt động ngoài nhà: DV-C02 đủ giờ và địa điểm, DV-B04, DV-B05 từng đoạn · nhà nhiều con: DV-B01, DV-B04 cho từng con |
 | Tùy chọn | Các trường tùy chọn của HĐ-1 · DV-B09, DV-B10, DV-B11 · DV-C03, DV-C04, DV-C06 · DH-05 kế hoạch định hướng hiện hành (để lấy hoạt động của học kỳ này; khi chưa có thì gợi ý theo khoảng trống như hiện nay) |
 | Không nhận | DH-01, DH-02, DH-03, DH-04 (đã nằm trong DH-05) |
 | Kết quả | Gói trả phí: hai phương án Cân bằng / Nhẹ, Pal chọn sẵn một. Bố mẹ tự xếp (`che_do: tu_xep`): chỉ cần lịch bố mẹ đã xếp và DV-A01, trả dòng trạng thái cam / đỏ |
@@ -169,3 +169,4 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | Phiên bản | Ngày | Thay đổi |
 |---|---|---|
 | v1 | 16/12/2026 | Bản đầu: 7 loại tư vấn, quy tắc HĐ-R01..R09, trường DH-01..06 |
+| v2 | 25/12/2026 | HĐ-4: thêm trường bắt buộc DV-A13 (câu về bơi, từ 6 tuổi), trường tùy chọn DV-A14; kết quả thêm danh sách thử nhanh kỹ năng và lớp nên học (QD-62, QD-63). Mới áp trong `packages/algo`; pal-agent nối sau |

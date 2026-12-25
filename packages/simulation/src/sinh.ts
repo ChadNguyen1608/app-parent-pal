@@ -68,6 +68,7 @@ export function dungCon(d: Dong, id: string, lop: number, r: () => number): HoSo
     thich: THICH[d.soThich as string].filter((x) => BT.has(x)).slice(0, 1), khongThich: r() < 0.3 ? ['HD02-02', 'HD01-01'] : [], dangChay: [],
     mucTieu: { boMe: mt.startsWith('UT') ? [mt] : undefined, dot: mt === 'bo' ? 'bo' : undefined, dotDaHoc: [], utDaDat: [], soTuanMongMuon: d.soTuan === 4 && mt === 'UT-B03' ? 4 : undefined },
     truong: [0, 1, 2, 3, 4, 5, 6].map((i) => (i < 5 && !he ? { vao, ra } : null)), diTruong: d.diLai === 'thieu' && r() < 0.3 ? null : 15, hocHaiBuoi: hai,
+    kyNang: { boi: (['roi', 'roi', 'chua', 'chua_ro', 'chut_it'] as const)[Math.floor(r() * 5)] },
     lopNgoai, baiTap: { ngayHoc: he || cap === 'MN' ? 0 : cap === 'TH' ? (hai ? 20 : 40) : cap === 'THCS' ? 70 : 100, cuoiTuan: cap === 'MN' || he ? 0 : cap === 'TH' ? 30 : 60 },
     thucDay: { ngayHoc: vao - 75, ngayNghi: H(7) },
   };
@@ -86,7 +87,7 @@ export function dungYeuCau(d: Dong, seed: number): YeuCau {
   const r = rng(seed * 7919 + 13); const l0 = d.lop as number; const con: HoSoCon[] = [];
   for (let i = 0; i < (d.soCon as number); i++) { const lop = i === 0 ? l0 : Math.max(0, Math.min(12, l0 + (i === 1 ? -3 : 3))); con.push(dungCon({ ...d, soLop: (i === 0 ? d.soLop : Math.min(2, d.soLop as number)) as any, sucKhoe: i === 0 ? d.sucKhoe : 'khong', soThich: i === 0 ? d.soThich : 'khong', mucTieu: i === 0 ? d.mucTieu : 'khong' } as Dong, `c${i + 1}`, lop, r)); }
   const ngay = d.tuan === 'he' ? '2027-06-07' : d.tuan === 'tet' ? (d.soTuan === 1 ? '2027-02-01' : '2027-01-11') : ['2026-09-07', '2026-11-02', '2027-01-11', '2027-03-15'][Math.floor(r() * 4)];
-  return { hopDong: 'v1', loai: 'lich_tuan', taiKhoan: d.taiKhoan as any, ngayBatDau: ngay, soTuan: d.soTuan as number, cacCon: con, giaDinh: dungNha(d, l0), tuyChon: { ngayMua: r() < 0.3 ? [2 as NgayTuan] : undefined } };
+  return { hopDong: 'v2', loai: 'lich_tuan', taiKhoan: d.taiKhoan as any, ngayBatDau: ngay, soTuan: d.soTuan as number, cacCon: con, giaDinh: dungNha(d, l0), tuyChon: { ngayMua: r() < 0.3 ? [2 as NgayTuan] : undefined } };
 }
 
 export function ngauNhien(n: number, seed = 2026): { ten: string; dong: Dong; yc: YeuCau }[] {

@@ -70,6 +70,15 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
   const L: Loi[] = []; const them = (ma: string, muc: Loi['muc'], moTa: string, o: Partial<Loi> = {}) => L.push({ ma, muc, moTa, ...o });
   const coTT = (ma: RegExp, con?: string, ngay?: number) => kq.trangThai.some((t) => ma.test(t.ma + ' ' + t.noiDung) && (con === undefined || t.con === undefined || t.con === con) && (ngay === undefined || t.ngay === undefined || t.ngay === ngay));
   if (yc.taiKhoan === 'khong') { if (kq.phuongAn.length) them('K26', 'cung', 'tài khoản miễn phí vẫn được xếp lịch hộ'); return L; }
+  // K44 đầu vào: từ 6 tuổi chưa biết con bơi được chưa thì phải hỏi lại và chưa xếp lịch (QD-63)
+  const thieuBoi = yc.cacCon.filter((c) => c.lop >= 1 && c.tuoi >= 6 && c.kyNang?.boi === undefined);
+  if (thieuBoi.length) {
+    if (kq.phuongAn.length) them('K44', 'cung', 'thiếu câu trả lời về bơi mà vẫn xếp lịch');
+    if (kq.kiem.ketQua !== 'thieu' || !/bơi/.test(kq.kiem.cauHoiTiep[0] ?? '') || kq.kiem.cauHoiTiep.length > 3) them('K44', 'cung', 'thiếu câu trả lời về bơi mà không hỏi lại đúng cách');
+    for (const c of thieuBoi) if (!kq.kyNang.find((x) => x.con === c.id)?.thuNhanh.length) them('K44', 'cung', 'không đưa danh sách thử nhanh', { con: c.id });
+    return L;
+  }
+  for (const c of yc.cacCon) if (c.lop >= 1 && c.tuoi >= 6 && c.kyNang?.boi !== 'roi' && !c.lopNgoai.some((l) => l.bienThe?.startsWith('HD01-06')) && !kq.goiYLop.some((g) => g.con === c.id && g.bienThe.startsWith('HD01-06'))) them('K44', 'cung', 'con chưa biết bơi mà không đề xuất lớp bơi', { con: c.id });
   if (kq.phuongAn.length !== 2) them('K00', 'cung', `cần 2 phương án, có ${kq.phuongAn.length}`);
   // ---- mục tiêu
   for (const hs of yc.cacCon) {
@@ -228,13 +237,24 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     if (d >= 5 && !hoc && loaiTuan === 'thuong' && !hs.lopNgoai.some((l) => l.ngay === d) && pa.ten === 'can_bang' && (gd.familyBar?.thuGian ?? 0) < 45) {
       const kh = (a: number, b: number) => Math.max(0, ...K.filter((k) => k.loai === 'choi_tu_do').map((k) => Math.min(k.den, b) - Math.max(k.tu, a)));
       if (kh(420, 720) < 45 || kh(720, 1110) < 45) them('K40', 'cung', `tự chơi liền: sáng ${kh(420, 720)}, chiều ${kh(720, 1110)} phút`, o);
-      if (choiCT(K) > 270) them('K40', 'mem', `cuối tuần còn ${choiCT(K)} phút tự chơi, muốn khoảng 120`, o);
+      const ct = choiCT(K.filter((k) => k.tu < 1110)); if (ct > 360) them('K40', 'mem', `ban ngày cuối tuần còn ${ct} phút tự chơi`, o);
+    }
+    // K45 cuối tuần: số việc tối đa (QD-61); K46 có giờ học buổi tối, tối trước ngày đi học có xem trước bài trừ ngày Đầy (QD-62)
+    if (d >= 5 && !hoc) { const pal = K.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot').length, so = pal + K.filter((k) => k.loai === 'lop_ngoai').length, tran = hs.lop <= 5 ? 5 : 6; if (pal && so > tran) them('K45', 'cung', `cuối tuần ${so} việc, tối đa ${tran}`, o); }
+    if (loaiTuan === 'thuong' && hs.lop >= 1 && pa.ten === 'can_bang') {
+      const bt = K.filter((k) => k.loai === 'bai_tap');
+      if (d >= 5 && !hoc && hs.baiTap.cuoiTuan > 0 && !hs.lopNgoai.some((l) => l.ngay === d) && !bt.some((k) => k.tu >= 1050)) them('K46', 'cung', 'cuối tuần không có giờ học buổi tối', o);
+      const xem = bt.some((k) => k.noiDung?.some((x) => /^Xem trước bài/.test(x)));
+      if (xem && !hs.truong[(d + 1) % 7]) them('K46', 'cung', 'xem trước bài mà hôm sau không đi học', o);
+      if (!xem && hs.truong[(d + 1) % 7] && hs.xemTruocBai !== false && t.muc !== 'day' && K.some((k) => k.loai === 'choi_tu_do' && k.tu >= 1110 && dai(k) >= 45)) them('K46', 'mem', 'tối còn rộng mà không có phần xem trước bài', o);
     }
     // K34 ngày còn nhiều chỗ mà không có gì
     if (hoc && t.muc === 'thoang' && !palThem && K.some((k) => k.loai === 'choi_tu_do' && k.tu >= hoc.ra && dai(k) >= 100)) trongNhieu++;
   }
   // K13 tuần
   if (loaiTuan === 'thuong') { const lien = day.some((x) => day.includes(x + 1)); if ((day.length > 2 || lien) && !coTT(/day|đầy|tải|tai_/i, hs.id)) them('K13', 'cung', `ngày Đầy: ${day.map((x) => 'T' + (x + 2))}, không có dòng trạng thái`, o0); }
+  // K47 mỗi tuần có họp gia đình với nội dung an toàn và tiền (QD-64)
+  if (loaiTuan === 'thuong' && hs.lop >= 1 && !ds.some((g) => g.khoi.some((k) => k.bienThe?.startsWith('HD05-12') && k.noiDung?.some((x) => /tiền/.test(x)) && k.noiDung.length >= 3)) && ds.slice(5).every((g) => !hs.lopNgoai.some((l) => l.ngay === g.ngay))) them('K47', 'cung', 'tuần không có họp gia đình rèn kỹ năng bắt buộc', o0);
   if (['thuong'].includes(loaiTuan)) {
     if (trongNhieu >= 3) them('K34', 'mem', `${trongNhieu} ngày học còn ≥ 100 phút trống liền, thùng Thoáng, mà không đề xuất gì`, o0);
     if (!ds.some((g) => g.khoi.some((k) => k.loai === 'choi_cung')) && gd.trong.some((n) => n.some((k) => k.cheDo === 'bo_me' && k.den > 1080))) them('K28', 'mem', 'cả tuần không có chơi cùng bố mẹ', o0);

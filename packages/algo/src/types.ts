@@ -40,6 +40,9 @@ export interface LopNgoai {
   aiDua?: 'nguoi_lon' | 'tu_di';
 }
 
+/** 'chua_ro' là một câu trả lời: xếp như chưa biết và nhắc bố mẹ thử lại. */
+export type MucKyNang = 'roi' | 'chut_it' | 'chua' | 'chua_ro';
+
 export interface HoSoCon {
   id: string;
   tuoi: number;
@@ -74,6 +77,10 @@ export interface HoSoCon {
   baiTap: { ngayHoc: Phut; cuoiTuan: Phut };
   /** Giờ thức dậy ngày học / ngày nghỉ. Giờ đi ngủ tính từ familyBar.ngu. */
   thucDay: { ngayHoc: Phut; ngayNghi: Phut };
+  /** DV-A13: con đã có kỹ năng bắt buộc nào (mã ở data/kiem-ky-nang.v1.json). Thiếu mã `boi` từ 6 tuổi thì chưa xếp lịch, hỏi lại trước (QD-63). */
+  kyNang?: Record<string, MucKyNang>;
+  /** Xem trước bài hôm sau vào buổi tối; false = bố mẹ tắt (QD-62). */
+  xemTruocBai?: boolean;
   /** Hỏi thăm theo ngày trong tuần đầu; thiếu = 'on'. */
   hoiTham?: Partial<Record<NgayTuan, HoiTham>>;
 }
@@ -114,7 +121,7 @@ export interface GiaDinh {
 }
 
 export interface YeuCau {
-  hopDong: 'v1';
+  hopDong: 'v2';
   loai: 'lich_tuan';
   taiKhoan: 'subscribe' | 'khong';
   /** Thứ Hai của tuần đầu. */
@@ -164,6 +171,8 @@ export interface Khoi {
   luaChon?: LuaChon[];
   /** Một câu lý do đọc được, tiếng Việt. */
   lyDo?: string;
+  /** Các phần nhỏ trong khối: khối học tối, họp gia đình. */
+  noiDung?: string[];
   /** Anh chị em làm chung (id). */
   cungCon?: string[];
   /** Có người lớn tham gia. */
@@ -192,6 +201,19 @@ export interface MucTieuCon {
   /** Câu Pal nói khi tự lấy mục tiêu. */
   cauPal?: string;
 }
+
+/** Kỹ năng bắt buộc (nhóm A) của một con: đã có, cần thử lại, và chỗ rèn trên lịch. */
+export interface KyNangCon {
+  con: string;
+  daCo: string[];
+  /** Danh sách thử nhanh cho bố mẹ: kỹ năng chưa khai hoặc chưa rõ. */
+  thuNhanh: { ma: string; ten: string; cachThu: string }[];
+  canRen: { ma: string; ten: string; viec: string }[];
+  /** Mỗi kỹ năng nhóm A đang được rèn ở đâu. */
+  trenLich: { ut: string; ten: string; o: string }[];
+}
+/** Lớp nên đăng ký; Pal không tự thêm vào lịch (E2), chỉ nêu khung còn trống. */
+export interface GoiYLop { con: string; ten: string; bienThe: string; lyDo: string; khungTrong: { ngay: NgayTuan; tu: Phut; den: Phut }[] }
 
 export interface HoatDongKeHoach {
   bienThe?: string; dot?: string; ten: string;
@@ -240,6 +262,8 @@ export interface KetQua {
   kiem: { ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu'; thieu: string[]; cauHoiTiep: string[]; khoangBiKhoa: { con: string; ngay: NgayTuan; tu: Phut; den: Phut; lyDo: string }[] };
   giaDinh: { truong: string; giaTri: unknown; lyDo: string }[];
   mucTieu: MucTieuCon[];
+  kyNang: KyNangCon[];
+  goiYLop: GoiYLop[];
   /** Tài khoản không subscribe: mảng rỗng (QD-13). */
   phuongAn: PhuongAn[];
   chonSan?: 'can_bang' | 'nhe';
@@ -249,7 +273,7 @@ export interface KetQua {
   muaSam: MuaSam[];
   /** Tổng chi dự kiến mỗi tháng của kế hoạch (4 tuần một tháng). */
   nganSach?: { moiThang: number; thang: { thang: number; chi: [number, number] }[] };
-  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.7'; hopDong: 'v1'; duLieu: string; thamSo: string } };
+  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.9'; hopDong: 'v2'; duLieu: string; thamSo: string } };
 }
 
 /** Thay đổi đột xuất (HĐ-5): chỉ trả đề xuất, không đổi lịch gốc. */

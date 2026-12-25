@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 10/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **25/12 (lần 2):** thêm DV-A13 kỹ năng con đã có, trong đó câu về bơi bắt buộc từ 6 tuổi (QD-63); DV-A14 xem trước bài (QD-62).
 - **25/12:** DV-A12 không còn chờ bố mẹ chọn mới có đợt (QD-49).
 - **Dùng cho:** AI Pal. Trước khi gợi ý cho khoảng trống hoặc đưa bản đề xuất lịch, Pal dùng file này để kiểm đầu vào đã đủ chưa, hỏi phần còn thiếu, và ghi giả định cho phần dùng mặc định.
 - **Nguồn chuẩn duy nhất** cho danh sách đầu vào. `algo.thuat-toan-goi-y-va-xep-lich.md` mục 3 chỉ tóm tắt và trỏ về đây.
@@ -72,6 +73,8 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-A10 | Chuyên đề kích hoạt | mã CDE | G | Không có | **Không hỏi** (LT-11) | Bố mẹ tự nhắc | — |
 | DV-A11 | Điều chỉnh cách dẫn theo tuổi | sớm / theo lớp / muộn | G | Theo lớp | Không hỏi chủ động | Bố mẹ | — |
 | DV-A12 | Đợt nhóm B của học kỳ | mã đợt giáo trình | G L | Gợi ý theo UT-R03 | "Học kỳ này bố mẹ muốn con tập thêm kỹ năng nào?" kèm 2–3 đợt gợi ý | Bố mẹ | Mỗi học kỳ ít nhất một đợt (UT-R03), mọi lớp; bố mẹ chưa chọn thì Pal đề xuất sẵn và nói rõ (QD-49); đợt có buổi được xếp như một buổi học (QD-35) |
+| DV-A13 | Kỹ năng bắt buộc con đã có | mã kỹ năng → `roi` / `chut_it` / `chua` / `chua_ro` (danh sách theo cấp ở `packages/algo/data/kiem-ky-nang.v1.json`) | L | **Bơi: không có mặc định từ 6 tuổi**, thiếu thì chưa xếp lịch. Kỹ năng khác thiếu thì coi như chưa rõ | "Con đã tự nổi và bơi được khoảng 25 m chưa?" [Được rồi] [Biết chút ít] [Chưa biết] [Chưa rõ]; rồi "Con đã tự làm được việc nào dưới đây?" kèm danh sách thử nhanh | Bố mẹ | Chỉ để quan sát, không chấm điểm; hỏi lại khi con lên cấp học mới |
+| DV-A14 | Xem trước bài hôm sau | có / không | L | Có | Không hỏi; bố mẹ tắt trong cài đặt | Bố mẹ | — |
 
 ### 3.2 Hồ sơ gia đình (B)
 
@@ -131,6 +134,7 @@ Mỗi lượt tối đa 3 câu có nút. Dừng ngay khi đủ cho tính năng b
 | 2 | DV-B02 cho khoảng đang xét · DV-B03 · DV-A06 | Gợi ý đầy đủ, có nét con thích |
 | 3 (nếu cần lịch) | DV-C01 (ảnh, giờ đón) · DV-C02 · DV-A03 | Khung lịch tuần |
 | 3b (ngay khi DV-C02 có lịch ngoài nhà) | DV-B05 đoạn đến · DV-B05 đoạn về · DV-B04 | Di chuyển, khoảng nghỉ; mở khóa các khoảng hở |
+| 3c (nếu cần lịch, từ lớp 1) | DV-A13: bơi · danh sách thử nhanh · DV-A12 kỹ năng bố mẹ coi trọng | Biết con đã có gì, chọn đợt đầu |
 | 4 (nếu cần lịch) | DV-B02 các khung còn lại · DV-C05 · DV-C06 | Đề xuất lịch |
 | Sau | DV-B06, DV-B07, DV-B11, DV-A12 | Hỏi dần khi gợi ý cần đến; trước đó dùng mặc định |
 

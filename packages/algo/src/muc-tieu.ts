@@ -19,10 +19,12 @@ export function dotCuaLop(c: HoSoCon): Dot[] {
 
 const trongThang = (d: Dot, t: number) => !!d.thang && (d.thang[0] <= d.thang[1] ? t >= d.thang[0] && t <= d.thang[1] : t >= d.thang[0] || t <= d.thang[1]);
 
-function xepDot(ds: Dot[], thang: number): Dot[] {
+/** Đợt đúng tháng đứng trước, rồi đợt soạn đúng cho lớp của con, rồi kỹ năng ưu tiên cao. */
+function xepDot(ds: Dot[], thang: number, lop: number): Dot[] {
+  const sai = (d: Dot) => (d.lop.length && !d.lop.includes(lop) ? 1 : 0);
   const cao = (d: Dot) => (d.ut.some((u) => kho().ut.get(u)?.muc_theo_cap[d.cap] === 'B-cao') ? 0 : 1);
   const cho = (d: Dot) => (trongThang(d, thang) ? 0 : d.thang ? (d.thang[0] - thang + 12) % 12 : 0.5);
-  return [...ds].sort((a, b) => cho(a) - cho(b) || cao(a) - cao(b) || a.ma.localeCompare(b.ma));
+  return [...ds].sort((a, b) => cho(a) - cho(b) || sai(a) - sai(b) || cao(a) - cao(b) || a.ma.localeCompare(b.ma));
 }
 
 export function mucTieu(c: HoSoCon, ngayBatDau: string): MucTieuTrong {
@@ -42,11 +44,11 @@ export function mucTieu(c: HoSoCon, ngayBatDau: string): MucTieuTrong {
   let cauPal: string | undefined, thieuDot: string | undefined;
   if (c.mucTieu.boMe?.length) {
     for (const ut of c.mucTieu.boMe.slice(0, 2)) {
-      const d = bo ? undefined : chiDinh?.ut.includes(ut) ? chiDinh : xepDot(ds.filter((x) => x.ut.includes(ut) && !dots.includes(x)), thang)[0];
+      const d = bo ? undefined : chiDinh?.ut.includes(ut) ? chiDinh : xepDot(ds.filter((x) => x.ut.includes(ut) && !dots.includes(x)), thang, c.lop)[0];
       them(ut, 'bo_me', d, 'Bố mẹ chọn mục tiêu này.');
     }
   } else if (!bo && !(c.lop <= 0 && c.tuoi < 3)) {
-    const ungVien = xepDot(ds.filter((x) => x.nhom_b), thang).filter((x) => x.ut.some((u) => u.startsWith('UT-B') && !dat.has(u)));
+    const ungVien = xepDot(ds.filter((x) => x.nhom_b), thang, c.lop).filter((x) => x.ut.some((u) => u.startsWith('UT-B') && !dat.has(u)));
     // Chỉ tự lấy đợt đúng tháng (đợt không ghi tháng thì con chọn lúc nào cũng được).
     const d = chiDinh ?? ungVien.find((x) => !x.thang || trongThang(x, thang));
     const ke = d ?? ungVien[0];

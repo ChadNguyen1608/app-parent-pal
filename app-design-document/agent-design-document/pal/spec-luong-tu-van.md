@@ -89,7 +89,7 @@ L3-06, L3-08, L3-12, L3-15 (nếm thử, vòng trải nghiệm, rộng trước 
    - Mặc định khi bố mẹ không trả lời. Giả định: 0 đồng, trong nhà, dưới 15 phút.
    - Nơi lưu kế hoạch dài. Giả định: thẻ trong app.
 3. **Chờ chuyên gia duyệt:**
-   - Mốc bơi 25 m, mức tiếng Anh cho hướng du học, các mốc tự phục vụ, tự lập và tiền theo tuổi.
+   - Mốc bơi 25 m (nhóm sinh tồn, UT-A04, D-109), mức tiếng Anh cho hướng du học, các mốc tự phục vụ, tự lập và tiền theo tuổi.
    - Giáo trình kỹ năng mềm chưa quy định năm nào là năm A, năm nào là năm B. Trang mẫu đang giả định năm A bắt đầu từ học kỳ 2 lớp 3; cần chốt khi nạp dữ liệu.
 4. **Bảng ưu tiên v1.1:** đã duyệt 3 đề xuất ngày 29/11 (`spec-bang-uu-tien-ky-nang.md` mục 9). Bảng mục tiêu luồng 3 có thêm phần "Đàm phán, dẫn dắt" ngay sau nhóm B. Luồng 2 ghi rõ đợt nhóm B của học kỳ và nhóm A nằm trong phần nền.
 5. **Lỗ hổng dữ liệu** (bảng UT mục 8):
