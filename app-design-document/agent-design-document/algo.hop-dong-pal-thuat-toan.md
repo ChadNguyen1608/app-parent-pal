@@ -22,10 +22,10 @@ Quy trình tư vấn của chủ sản phẩm (16/12/2026) có 4 bước. Mỗi 
 
 | Mã | Loại tư vấn (`loai`) | Ví dụ câu hỏi | Trạng thái thuật toán |
 |---|---|---|---|
-| HĐ-1 | `goi_y_khoang_trong` | "Tối nay con chơi gì?" | Có trong spec v0.6 (mục 4, 5.11) |
+| HĐ-1 | `goi_y_khoang_trong` | "Tối nay con chơi gì?" | Có trong spec v0.7 (mục 4, 5.11) |
 | HĐ-2 | `danh_muc_hoat_dong` | "Con 8 tuổi hợp với hoạt động nào?", "Con nhút nhát, nên cho con làm gì?" | Chưa có; spec ở bước tiếp theo |
 | HĐ-3 | `lo_trinh_dinh_huong` | "Định hướng cho con lớp 6 đến hết cấp 2" | Chưa có; spec sau HĐ-2 |
-| HĐ-4 | `lich_tuan` (gồm `dong_trang_thai` khi bố mẹ tự xếp) | "Xếp lịch tuần cho con", "Lịch mình tự xếp có ổn không?" | Có trong spec v0.6 (mục 5) |
+| HĐ-4 | `lich_tuan` (gồm `dong_trang_thai` khi bố mẹ tự xếp) | "Xếp lịch tuần cho con", "Lịch mình tự xếp có ổn không?" | Có trong spec v0.7 (mục 5) |
 | HĐ-5 | `thay_doi_dot_xuat` | "Chiều nay lớp bơi nghỉ" | Có (mục 7.2) |
 | HĐ-6 | `chuyen_giai_doan` | "Con học cờ 2 tháng rồi, tiếp thế nào?" | Có (mục 6) |
 | HĐ-7 | `he` | "Hè này con về quê 1 tháng" | Có (mục 7.3) |
@@ -73,7 +73,7 @@ nhat_ky:
   ly_do: [...]                       # lý do từng lựa chọn, từng chỗ bỏ
   truong_bo_qua: [...]               # HĐ-R02
   du_lieu_nhap: [...]                # trường dữ liệu kho còn ô đỏ `ai_suy_ra` (QD-45)
-  phien_ban: {spec: v0.6, hop_dong: v1, du_lieu: <tên file knowledge.*.v*.json>, tham_so: TS v1}
+  phien_ban: {spec: v0.7, hop_dong: v1, du_lieu: <tên file knowledge.*.v*.json>, tham_so: TS v1}
 ```
 
 ---

@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 10/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **25/12:** DV-A12 không còn chờ bố mẹ chọn mới có đợt (QD-49).
 - **Dùng cho:** AI Pal. Trước khi gợi ý cho khoảng trống hoặc đưa bản đề xuất lịch, Pal dùng file này để kiểm đầu vào đã đủ chưa, hỏi phần còn thiếu, và ghi giả định cho phần dùng mặc định.
 - **Nguồn chuẩn duy nhất** cho danh sách đầu vào. `algo.thuat-toan-goi-y-va-xep-lich.md` mục 3 chỉ tóm tắt và trỏ về đây.
 - **Căn cứ:** `algo.thuat-toan-goi-y-va-xep-lich.md` (v0.5), `pal/spec-luong-tu-van.md` (LT-01 đến LT-11), `algo.luong-va-uu-tien.md` (LT-12, L2-, UT-R), `algo.quy-tac-lap-lich.md` (R2, G1, G3, G4, C2), `spec-quy-thoi-gian-va-tab-cua-con.md` (mục 2.3), `algo.tai-va-phuc-hoi-trong-ngay.md` mục 4.2, `spec-dau-hieu-an-toan.md`.
@@ -70,7 +71,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-A09 | Ưu tiên kỹ năng lớp gia đình | mã UT, mức, học kỳ | G | Mức hệ thống (bảng UT) | Không hỏi chủ động; ghi khi bố mẹ nêu mong muốn cho con | Bố mẹ | Nhóm A chỉ được nâng (UT-R02) |
 | DV-A10 | Chuyên đề kích hoạt | mã CDE | G | Không có | **Không hỏi** (LT-11) | Bố mẹ tự nhắc | — |
 | DV-A11 | Điều chỉnh cách dẫn theo tuổi | sớm / theo lớp / muộn | G | Theo lớp | Không hỏi chủ động | Bố mẹ | — |
-| DV-A12 | Đợt nhóm B của học kỳ | mã đợt giáo trình | G L | Gợi ý theo UT-R03 | "Học kỳ này bố mẹ muốn con tập thêm kỹ năng nào?" kèm 2–3 đợt gợi ý | Bố mẹ | Mỗi học kỳ ít nhất một đợt (UT-R03); đợt có buổi được xếp như một buổi học (QD-35) |
+| DV-A12 | Đợt nhóm B của học kỳ | mã đợt giáo trình | G L | Gợi ý theo UT-R03 | "Học kỳ này bố mẹ muốn con tập thêm kỹ năng nào?" kèm 2–3 đợt gợi ý | Bố mẹ | Mỗi học kỳ ít nhất một đợt (UT-R03), mọi lớp; bố mẹ chưa chọn thì Pal đề xuất sẵn và nói rõ (QD-49); đợt có buổi được xếp như một buổi học (QD-35) |
 
 ### 3.2 Hồ sơ gia đình (B)
 

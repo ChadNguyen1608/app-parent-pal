@@ -191,7 +191,7 @@
   "tham_so": "Chơi tự do không lấp",
   "nhom_tuoi": "Ngày đi học",
   "gia_tri": "30–45 phút",
-  "khoang": "Cuối tuần 2 giờ",
+  "khoang": "Cuối tuần 2 giờ. Tối thiểu 30 phút cả khi gia đình ưu tiên phát triển (QD-53)",
   "quy_tac": "F8",
   "nguon": "NG-675, NG-014",
   "muc_can_cu": "[MĐ]",
@@ -265,6 +265,78 @@
   "trang_thai": "nhap",
   "ai_suy_ra": [
    "ghi_chu",
+   "muc_can_cu"
+  ]
+ },
+ {
+  "ma": "TS-17",
+  "tham_so": "Sức chứa thùng tải đầu óc mỗi ngày, ngoài giờ trường (phút tập trung)",
+  "nhom_tuoi": "Lớp 1–3 / 4–5 / 6–9 / 10–12",
+  "gia_tri": "60 / 90 / 120 / 180",
+  "khoang": "Trẻ chưa vào lớp 1 chưa đặt",
+  "quy_tac": "Spec thuật toán 5.7, QD-51",
+  "nguon": "",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Chủ sản phẩm duyệt làm mặc định chạy thử 25/12/2026 (D-104). Số nội bộ, chưa có nghiên cứu.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "gia_tri",
+   "khoang",
+   "muc_can_cu"
+  ]
+ },
+ {
+  "ma": "TS-18",
+  "tham_so": "Cách cộng, trừ thùng tải",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "Cộng phút × rèn luyện × hệ số (đầu óc 1, nhẹ 0,5, thể chất 0); trừ phút × (giải trí + nghỉ) ÷ 3; không dưới 0",
+  "khoang": "Màn hình giải trí không trừ phần giải trí",
+  "quy_tac": "Spec thuật toán 5.7, QD-51",
+  "nguon": "",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Chủ sản phẩm duyệt làm mặc định chạy thử 25/12/2026 (D-104). Số nội bộ, chưa có nghiên cứu.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "gia_tri",
+   "khoang",
+   "muc_can_cu"
+  ]
+ },
+ {
+  "ma": "TS-19",
+  "tham_so": "Mốc bốn mức của thùng tải",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "< 50% Thoáng; 50–75% Đầy dần; 75–100% Gần đầy; ≥ 100% Đầy",
+  "khoang": "Tối đa 2 ngày Đầy mỗi tuần, không liền nhau",
+  "quy_tac": "Spec thuật toán 5.7, 5.8, QD-51",
+  "nguon": "",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Chủ sản phẩm duyệt làm mặc định chạy thử 25/12/2026 (D-104). Số nội bộ, chưa có nghiên cứu.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "gia_tri",
+   "khoang",
+   "muc_can_cu"
+  ]
+ },
+ {
+  "ma": "TS-20",
+  "tham_so": "Khởi điểm thùng tải sau giờ trường",
+  "nhom_tuoi": "Mọi cấp",
+  "gia_tri": "25% sức chứa nếu học hai buổi; 0 nếu học một buổi",
+  "khoang": "Cộng 25% khi con báo \"Rất mệt\" hoặc đêm trước ngủ thiếu; 50% sau ngày Đầy",
+  "quy_tac": "Spec thuật toán 5.7, QD-51",
+  "nguon": "",
+  "muc_can_cu": "[MĐ]",
+  "ghi_chu": "Chủ sản phẩm duyệt làm mặc định chạy thử 25/12/2026 (D-104). Số nội bộ, chưa có nghiên cứu.",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "ghi_chu",
+   "gia_tri",
+   "khoang",
    "muc_can_cu"
   ]
  }
