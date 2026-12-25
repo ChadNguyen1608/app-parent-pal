@@ -143,3 +143,14 @@ test('QD-66: phần rèn luyện từ 40% thì thêm việc và bớt giờ chơ
   ren.forEach((ds, d) => assert.ok(phut([ds], 'choi_tu_do') >= (d < 5 ? 30 : 120), `ngày ${d}`));
   assert.equal(phut(ren, 'bai_tap'), phut(thuong, 'bai_tap'));
 });
+
+test('QD-68: nhà đặt rèn luyện cao thì mỗi ngày cuối tuần có một buổi cả nhà ra ngoài, vẫn còn ít nhất 2 giờ tự chơi', () => {
+  const chay = (fb?: { hocTap: number; renLuyen: number; thuGian: number }) => tuan(xepLich(yeuCau([con(2)], { soTuan: 1, giaDinh: nha(fb ? { familyBar: fb } : {}) })), 'c2').slice(5);
+  const ra = (ds: Khoi[]) => ds.filter((k) => k.ten === 'Cả nhà ra ngoài');
+  for (const ds of chay({ hocTap: 20, renLuyen: 40, thuGian: 40 })) {
+    assert.equal(ra(ds).length, 1);
+    assert.ok(ra(ds)[0].coNguoiLon && ra(ds)[0].noiDung?.length === 1);
+    assert.ok(ds.filter((k) => k.loai === 'choi_tu_do').reduce((s, k) => s + dai(k), 0) >= 120);
+  }
+  assert.ok(chay().every((ds) => !ra(ds).length));
+});

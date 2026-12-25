@@ -27,7 +27,7 @@ const TEN_NGAY = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sá
 const T = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 const phut = (k: Khoi) => k.den - k.tu;
 const tong = (n: NgayKetQua, f: (k: Khoi) => boolean) => n.khoi.filter(f).reduce((s, k) => s + phut(k), 0);
-const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot';
+const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.ten === 'Cả nhà ra ngoài';
 /** Số phút của một ngày. `dai` = các khoảng chơi từ 45 phút. */
 const soPhut = (n: NgayKetQua) => ({
   hd: tong(n, (k) => laHd(k) || (k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat')), hoc: tong(n, (k) => k.loai === 'bai_tap' || (k.loai === 'lop_ngoai' && k.loaiTai !== 'the_chat')), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),

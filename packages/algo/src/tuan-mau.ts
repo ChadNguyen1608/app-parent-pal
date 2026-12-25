@@ -127,6 +127,25 @@ function datChoiCung(yc: YeuCau, cons: HoSoCon[], tuan: Map<string, ConTuan>, ch
   }
 }
 
+export const CA_NHA = 'Cả nhà ra ngoài';
+/** QD-68 (chờ duyệt): chiều cuối tuần có một buổi cả nhà đi cùng nhau, tính cả đi lại. Không tính là việc rèn luyện; vẫn chừa hai khoảng tự chơi. */
+function datCaNha(yc: YeuCau, cons: HoSoCon[], tuan: Map<string, ConTuan>): void {
+  if (!nghiengRen(yc.giaDinh)) return;
+  for (const [d, muon] of [[5, 120], [6, 90]] as const) {
+    const ds = cons.map((c) => tuan.get(c.id)!.ngay[d]);
+    if (ds.some((n) => n.diHoc || n.loaiTuan !== 'thuong')) continue;
+    tim: for (const dai of [muon, 90, 60]) for (let t = 825; t + dai <= 1095; t += 15) {
+      if (cheDo(yc.giaDinh, d, t, t + dai) !== 'bo_me') continue;
+      const moi = ds.map((n) => [...n.ds]);
+      if (!ds.every((n) => khoangHo(n.ds).some((g) => g.o === 'nha' && g.tu <= t && g.den >= t + dai))) continue;
+      moi.forEach((x) => chen(x, khoi(t, t + dai, 'choi_cung', CA_NHA, { coNguoiLon: true, o: 'nha', lyDo: 'Buổi cả nhà đi cùng nhau, đã tính đi lại. Đi đâu là nhà mình chọn.' })));
+      if (moi.some((x) => phutChoi(x) < 150)) continue;
+      ds.forEach((n, i) => { n.ds = moi[i]; });
+      break tim;
+    }
+  }
+}
+
 type DaDat = { con: HoSoCon; d: NgayTuan; k: KhoiTrong }[];
 
 const coViec = (n: Ngay) => n.ds.some((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot');
@@ -300,6 +319,7 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
   if (yc.taiKhoan !== 'subscribe') { baoChoi(yc, tuan); return tuan; }
   const cons = [...yc.cacCon].sort((a, b) => a.tuoi - b.tuoi || a.id.localeCompare(b.id));
   datChoiCung(yc, cons, tuan, khoa.viecNhe ? 5 : 0);
+  datCaNha(yc, cons, tuan);
   const daDat: DaDat = [];
   const k = kho();
 

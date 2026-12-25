@@ -12,7 +12,7 @@ import { khungTod } from './dat-khoi.ts';
 import { danhSach, goiYBoi, HOP, noiDungHop, thieuBatBuoc, tomTat } from './ky-nang.ts';
 import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
 import { MAN_HINH, mucCua, sucChua, tinhThung } from './thung.ts';
-import { dungTuan, khoaMuc, type ConTuan, type KhoaTuan } from './tuan-mau.ts';
+import { dungTuan, khoaMuc, type ConTuan, type KhoaTuan, CA_NHA } from './tuan-mau.ts';
 import type { HoSoCon, HoatDongKeHoach, KeHoachCon, KetQua, Khoi, NgayKetQua, NgayTuan, PhuongAn, TrangThai, YeuCau } from './types.ts';
 
 const gioPhut = (p: number) => `${Math.floor(p / 60)}:${String(p % 60).padStart(2, '0')}`;
@@ -87,6 +87,7 @@ function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (
           // Hết đợt thì thôi việc hằng ngày của đợt.
           if (k.cuaDot) { const dot = mts.get(c.id)!.dots.find((x) => x?.ma === k.cuaDot)!; if ((dem.get(`${c.id}|${dot.ma}`) ?? 0) >= dot.so_tuan * dot.buoi_moi_tuan) continue; }
           if (k.bienThe?.startsWith(HOP)) moi.noiDung = noiDungHop(c, w);
+          if (k.ten === CA_NHA) moi.noiDung = [['Đi công viên, vườn cây', 'Thăm ông bà, họ hàng', 'Đi bảo tàng, di tích', 'Con chọn nơi đi'][w % 4]];
           if (k.dot) {
             const dot = mts.get(c.id)!.dots.find((x) => x?.ma === k.dot!.ma)!;
             const khoaDem = `${c.id}|${dot.ma}`, so = (dem.get(khoaDem) ?? 0) + 1;
