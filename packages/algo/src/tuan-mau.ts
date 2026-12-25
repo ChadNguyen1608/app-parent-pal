@@ -426,10 +426,11 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       let daKhamPha = 0;
       for (const m of khamPha) {
         if (daKhamPha >= (thuGian ? 1 : chon.soKhamPha)) break;
+        // Family bar chỉ áp ngày đi học; ngày cuối tuần không có tỷ lệ nên bỏ qua phép so.
         const ren = ngay.map((n) => renNgay(yc, n));
         if (daDung.has(m.bt!.ma_hd)) continue;
-        if (ren[0]) {
-          const n = ngay.find((x) => ren[x.d]!.co + m.daiToiThieu <= ren[x.d]!.muc + 30 && x.soCauTruc < boi.gioiHan[x.d] && duocMoThem(ngay, x, boi.chua) && datMuc(yc.giaDinh, c, x, m));
+        if (ren.some(Boolean)) {
+          const n = ngay.find((x) => (!ren[x.d] || ren[x.d]!.co + m.daiToiThieu <= ren[x.d]!.muc + 30) && x.soCauTruc < boi.gioiHan[x.d] && duocMoThem(ngay, x, boi.chua) && datMuc(yc.giaDinh, c, x, m));
           if (n) { daKhamPha++; daDung.add(m.bt!.ma_hd); daDat.push({ con: c, d: n.d, k: n.ds.find((k) => k.bienThe === m.bt!.ma)! }); }
         } else if (them(m)) { daKhamPha++; daDung.add(m.bt!.ma_hd); }
       }

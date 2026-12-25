@@ -127,3 +127,10 @@ test('nhiều ngày cùng một điều thì gộp một dòng; không xếp "ch
   const nho = xepLich(yeuCau([con(2)], { soTuan: 12 }));
   for (let w = 0; w < 12; w++) assert.ok(!tatCa(nho, 'c2', w).some((k) => k.bienThe?.startsWith('HD05-14')));
 });
+
+test('Family bar đặt được cho tuần có cuối tuần ở nhà: không dừng giữa chừng ở mọi mức rèn luyện', () => {
+  for (const [hocTap, renLuyen, thuGian] of [[20, 15, 65], [20, 40, 40], [20, 60, 20]]) {
+    const yc = yeuCau([con(1), con(7)], { soTuan: 2, giaDinh: nha({ familyBar: { hocTap, renLuyen, thuGian } }) });
+    assert.equal(xepLich(yc).phuongAn[0].tuan.length, 2);
+  }
+});
