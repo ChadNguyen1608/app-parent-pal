@@ -200,7 +200,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
         if (kh.o !== 'nha') continue;
         for (let t = tron5(Math.max(kh.tu, mong, san)); t + l <= kh.den; t += 5) {
           const moi = [...n.ds];
-          chen(moi, khoi(t, t + l, 'bai_tap', 'Giờ học buổi tối', { o: 'nha', uuTien: 1, lyDo, ...(dai ? { noiDung: [viec] } : {}) }));
+          chen(moi, khoi(t, t + l, 'bai_tap', 'Giờ học buổi tối', { o: 'nha', uuTien: 1, lyDo, ...(dai && !sau ? { noiDung: [viec] } : {}) }));
           if (viPhamC3(moi).length > soC3) continue;
           n.ds = moi;
           return t + l;

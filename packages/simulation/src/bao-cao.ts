@@ -18,7 +18,7 @@ const NGAN: [RegExp, string][] = [
   [/^Lắp ráp.*/, 'Lắp Lego'], [/^Gấp giấy.*/, 'Gấp giấy'], [/^Mộc mini.*/, 'Mộc nhỏ'], [/^Lên kế hoạch chuyến.*/, 'Kế hoạch đi chơi'], [/^Nhảy dây.*/, 'Nhảy dây'], [/^Sudoku.*/, 'Sudoku'],
   [/^Bài tập sức mạnh.*/, 'Bài sức mạnh tay không'], [/^Đóng kịch.*/, 'Đóng kịch'], [/^Viết thư.*/, 'Viết thư'], [/^Sáng tác truyện.*/, 'Vẽ truyện'], [/^Đọc và vẽ bản đồ.*/, 'Vẽ bản đồ'],
   [/^Trò chơi vận động dân gian.*/, 'Trò dân gian'], [/^Thiết kế đồ họa.*/, 'Dựng video'], [/^Gõ nhịp.*/, 'Gõ nhịp, hát'], [/^Nghe ông bà.*/, 'Nghe ông bà kể'], [/^Câu lạc bộ tranh biện.*/, 'Tranh biện'],
-  [/^Đọc sách.*/, 'Đọc sách cùng bố mẹ'], [/^Dự án kinh doanh.*/, 'Bán hàng nhỏ'], [/^Giải mật thư.*/, 'Truy tìm kho báu'], [/^Giờ thư giãn.*/, 'Thư giãn, thở chậm'], [/^Đi kiểu con thú.*/, 'Đi kiểu con thú'], [/^Yoga.*/, 'Yoga, giãn cơ'], [/^Vẽ tự do.*/, 'Vẽ tự do'],
+  [/^Đọc sách.*/, 'Đọc sách cùng bố mẹ'], [/^Tiếng Anh qua.*/, 'Tiếng Anh qua truyện, bài hát'], [/^Dự án kinh doanh.*/, 'Bán hàng nhỏ'], [/^Giải mật thư.*/, 'Truy tìm kho báu'], [/^Giờ thư giãn.*/, 'Thư giãn, thở chậm'], [/^Đi kiểu con thú.*/, 'Đi kiểu con thú'], [/^Yoga.*/, 'Yoga, giãn cơ'], [/^Vẽ tự do.*/, 'Vẽ tự do'],
   [/^Lập trình trực quan.*/, 'Dự án Scratch'], [/^Đá cầu.*/, 'Đá cầu'], [/^Thuyết trình.*/, 'Podcast gia đình'], [/^Tự nhảy.*/, 'Tự nhảy theo nhạc'], [/^Con làm chủ.*/, 'Làm chủ việc nhà'],
 ];
 export const ngan = (ten: string) => { for (const [r, t] of NGAN) if (r.test(ten)) return ten.replace(r, t); return ten; };
@@ -91,14 +91,10 @@ function svg(x: Ca, tieuDe: string): string {
       hang.set(ten, h);
     }
   }
-  const X0 = 116, W = 620 / x.tuan.length, X = (t: number) => Math.round(X0 + t * W), giua = (tu: number, den: number) => (X(tu) + X(den + 1)) / 2;
-  let i = 0, y = 118;
-  const chuSvg = (cx: number, cy: number, s: string) => `<text data-claude-text-id='t${++i}' x='${cx}' y='${cy}'>${s}</text>`;
-  const dau = chuSvg(24, 28, tieuDe), o: string[] = [], ten: string[] = [], nhan: string[] = [];
-  const cot = x.chang.map((g, j) => chuSvg(giua(g.tu, g.den), 56, g.nghi ? 'Tết, nghỉ' : `Chặng ${x.chang.slice(0, j + 1).filter((v) => !v.nghi).length}`)).join('');
-  const ngay = x.chang.map((g) => chuSvg(giua(g.tu, g.den), 72, `${ngayThang(x.c.yc.ngayBatDau, g.tu)}–${ngayThang(x.c.yc.ngayBatDau, g.den, 6)}`)).join('');
-  const so = chuSvg(24, 94, 'Tuần') + x.tuan.map((_, t) => `<text data-claude-text-id='t${++i}' x='${Math.round(X(t) + W / 2)}' y='94' textAnchor='middle'>${t + 1}</text>`).join('');
-  y = 104;
+  const X0 = 116, W = 620 / x.tuan.length, X = (t: number) => Math.round(X0 + t * W), giua = (tu: number, den: number) => Math.round((X(tu) + X(den + 1)) / 2);
+  const thanh: [string, number, number, number, string][] = [], ten: [number, string][] = [];
+  const cot = x.chang.map((g, j) => [giua(g.tu, g.den), g.nghi ? 'Tết, nghỉ' : `Chặng ${x.chang.slice(0, j + 1).filter((v) => !v.nghi).length}`, `${ngayThang(x.c.yc.ngayBatDau, g.tu)}–${ngayThang(x.c.yc.ngayBatDau, g.den, 6)}`]);
+  let y = 104;
   NHOM.forEach((tenNhom, nh) => {
     const dong: Thanh[][] = [];
     const ds = [...hang.values()].filter((h) => h.nhom === nh).sort((a, b) => b.thanh.reduce((s, t) => s + t.den - t.tu, 0) - a.thanh.reduce((s, t) => s + t.den - t.tu, 0));
@@ -107,18 +103,15 @@ function svg(x: Ca, tieuDe: string): string {
       if (r < 0) r = dong.push([]) - 1;
       dong[r].push(...h.thanh);
     }
-    if (dong.length) ten.push(chuSvg(24, y + 14, tenNhom));
-    for (const d of dong) {
-      for (const t of d) { o.push(`['${MAU[nh]}',${X(t.tu) + 2},${y},${X(t.den + 1) - X(t.tu) - 4}]`); nhan.push(chuSvg(giua(t.tu, t.den), y + 14, t.nhan)); }
-      y += 24;
-    }
+    if (dong.length) ten.push([y + 14, tenNhom]);
+    for (const d of dong) { for (const t of d) thanh.push([MAU[nh], X(t.tu) + 2, y, X(t.den + 1) - X(t.tu) - 4, t.nhan]); y += 24; }
     y += 8;
   });
-  ten.push(chuSvg(24, y + 14, 'Nếp hằng ngày')); o.push(`['n',${X0 + 2},${y},616]`); nhan.push(chuSvg(X0 + 310, y + 14, 'Giờ học tối, việc nhỏ 5–10′, chơi cùng bố mẹ, mỗi ngày'));
-  y += 34; ten.push(chuSvg(24, y + 12, 'Mốc xem lại'));
-  const m = x.kq.keHoach[0].moc, mocNhan = m.map((k) => chuSvg(X(k.tuan + 1) - 12, y + 32, `Hết tuần ${k.tuan + 1}`)).join('');
-  const nghi = x.chang.filter((g) => g.nghi).map((g) => `<rect x='${X(g.tu)}' y='80' width='${X(g.den + 1) - X(g.tu)}' height='${y - 48 - 80 + 4}' fill='var(--cds-chart-reference-tint)'/>`).join('');
-  return `export default () => { const pick = k => k === 'a' ? 'var(--cds-chart-categorical-1)' : k === 'b' ? 'var(--cds-chart-categorical-2)' : k === 'c' ? 'var(--cds-chart-categorical-3)' : 'var(--cds-chart-axis)'; const bars = [${o.join(',')}]; const marks = [${m.map((k) => X(k.tuan + 1) - 12).join(',')}]; return <svg viewBox='0 0 760 ${y + 48}' role='img' aria-label='${tieuDe}'>${nghi}<g data-claude-anchor='thanh' strokeWidth='1.25'>{bars.map(([k, x, y, w], i) => <rect key={i} x={x} y={y} width={w} height='20' rx='6' fill={pick(k)} fillOpacity='0.16' stroke={pick(k)}/>)}</g><g data-claude-anchor='moc'>{marks.map(x => <path key={x} d={\`M\${x} ${y}l8 8l-8 8l-8 -8z\`} fill='var(--cds-text-secondary)'/>)}</g><g fontSize='15' fontWeight='600' fill='var(--cds-text-primary)'>${dau}</g><g fontSize='12.5' fontWeight='600' textAnchor='middle' fill='var(--cds-text-primary)'>${cot}</g><g fontSize='11' textAnchor='middle' fill='var(--cds-text-secondary)'>${ngay}${mocNhan}</g><g fontSize='11' fill='var(--cds-text-secondary)'>${so}</g><g fontSize='11.5' fontWeight='600' fill='var(--cds-text-primary)'>${ten.join('')}</g><g fontSize='11' textAnchor='middle' fill='var(--cds-text-primary)'>${nhan.join('')}</g></svg>; };`;
+  ten.push([y + 14, 'Nếp hằng ngày']); thanh.push(['n', X0 + 2, y, 616, 'Giờ học tối, việc nhỏ 5–10′, chơi cùng bố mẹ, mỗi ngày']);
+  y += 34; ten.push([y + 12, 'Mốc xem lại']);
+  const moc = x.kq.keHoach[0].moc.map((k) => [X(k.tuan + 1) - 12, k.tuan + 1]), nghi = x.chang.filter((g) => g.nghi).map((g) => [X(g.tu), X(g.den + 1) - X(g.tu)]);
+  const q = (v: unknown) => JSON.stringify(v).replace(/'/g, '’').replace(/"/g, "'");
+  return `export default () => { const pick = k => k === 'a' ? 'var(--cds-chart-categorical-1)' : k === 'b' ? 'var(--cds-chart-categorical-2)' : k === 'c' ? 'var(--cds-chart-categorical-3)' : 'var(--cds-chart-axis)'; const bars = ${q(thanh)}; const rows = ${q(ten)}; const cols = ${q(cot)}; const marks = ${q(moc)}; const off = ${q(nghi)}; const weeks = Array.from({ length: ${x.tuan.length} }, (_, i) => i + 1); return <svg viewBox='0 0 760 ${y + 48}' role='img' aria-label='${tieuDe}'>{off.map(([x, w]) => <rect key={x} x={x} y='80' width={w} height='${y - 90}' fill='var(--cds-chart-reference-tint)'/>)}<text data-claude-text-id='title' x='24' y='28' fontSize='15' fontWeight='600' fill='var(--cds-text-primary)'>${tieuDe}</text>{cols.map(([x, a, b]) => <g key={x} textAnchor='middle'><text x={x} y='56' fontSize='12.5' fontWeight='600' fill='var(--cds-text-primary)'>{a}</text><text x={x} y='72' fontSize='11' fill='var(--cds-text-secondary)'>{b}</text></g>)}<g fontSize='11' fill='var(--cds-text-secondary)'><text data-claude-text-id='tuan' x='24' y='94'>Tuần</text>{weeks.map(t => <text key={t} x={116 + (t - 0.5) * ${W.toFixed(1)}} y='94' textAnchor='middle'>{t}</text>)}</g><g data-claude-anchor='thanh' fontSize='11' textAnchor='middle' strokeWidth='1.25'>{bars.map(([k, x, y, w, s], i) => <g key={i}><rect x={x} y={y} width={w} height='20' rx='6' fill={pick(k)} fillOpacity='0.16' stroke={pick(k)}/><text x={x + w / 2} y={y + 14} fill='var(--cds-text-primary)'>{s}</text></g>)}</g><g fontSize='11.5' fontWeight='600' fill='var(--cds-text-primary)'>{rows.map(([y, s]) => <text key={y} x='24' y={y}>{s}</text>)}</g><g data-claude-anchor='moc' fontSize='11' textAnchor='middle' fill='var(--cds-text-secondary)'>{marks.map(([x, t]) => <g key={x}><path d={\`M\${x} ${y}l8 8l-8 8l-8 -8z\`}/><text x={x} y='${y + 32}'>{\`Hết tuần \${t}\`}</text></g>)}</g></svg>; };`;
 }
 
 const [, , ca, kieu] = process.argv;
