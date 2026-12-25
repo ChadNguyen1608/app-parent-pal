@@ -102,6 +102,10 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
     kiemDuaDon(yc, kq, pa, them);
   }
   kiemKeHoach(yc, kq, them);
+  // K37 dòng trạng thái lặp nguyên văn
+  const thay = new Map<string, number>(); for (const t of kq.trangThai) { const key = `${t.con}|${t.tuan ?? ''}|${t.noiDung}`; thay.set(key, (thay.get(key) ?? 0) + 1); }
+  const lap = [...thay.values()].filter((n) => n > 1).length; if (lap) them('K37', 'mem', `${lap} dòng trạng thái lặp nguyên văn`);
+  if (kq.trangThai.length > 12 * yc.cacCon.length) them('K37', 'mem', `quá nhiều dòng trạng thái (${kq.trangThai.length}), bố mẹ không đọc hết`);
   for (const [k, n] of demKhamPha) if (n > 4) them('K21', 'mem', `hoạt động khám phá lặp ${n} lần cùng khung trong 4 tuần đầu: ${k}`);
   return L;
 }
@@ -151,6 +155,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     for (const [i, k] of K.entries()) {
       if (!k.bienThe) { if (k.loai === 'hoat_dong') them('K03', 'cung', `hoạt động không có mã: ${k.ten}`, o); continue; }
       if (k.loai === 'lop_ngoai') continue;
+      if (hs.lop >= 1 && k.bienThe.startsWith('HD05-14')) them('K38', 'mem', `chuẩn bị vào lớp 1 cho con lớp ${hs.lop}`, o);
       const b = BT.get(k.bienThe); const v = viPhamCung(hs, k.bienThe); if (v) { them('K03', 'cung', `${k.ten} (${k.bienThe}): ${v}`, o); if (!b) continue; }
       if (b.thu_tu !== null && hs.tuoi < b.tuoi_tu && !(k.lyDo ?? '').toLowerCase().includes(String(b.dieu_kien_thu ?? 'điều kiện').toLowerCase().slice(0, 20))) them('K03', 'cung', `${k.bienThe} thử có điều kiện mà không ghi điều kiện`, o);
       const cd = phuHe(hs, d, k.tu, k.den, gd); const vt = viPhamTrong(k.bienThe, cd, gd, nhieu); if (vt) them('K05', 'cung', `${gio(k.tu)} ${k.ten} (${k.bienThe}), ${cd}: ${vt}`, o);
@@ -163,7 +168,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
         if (hoc && b.loai_ngay === 'cuoi_tuan') them('K30', 'mem', `${k.bienThe} chỉ hợp cuối tuần`, o);
       }
       if (k.loai === 'hoat_dong') {
-        dangTuan[k.bienThe] = (dangTuan[k.bienThe] ?? 0) + 1; if (b.la_nep !== true) cauTruc++;
+        dangTuan[k.bienThe] = (dangTuan[k.bienThe] ?? 0) + 1; if (b.la_nep !== true && !(k.vaiTro === 'nen' && b.loai_tai === 'the_chat' && dai(k) <= 20)) cauTruc++;
         const buoi = k.tu < 660 ? 'sang' : k.tu < 1080 ? 'chieu' : 'toi'; const tod = String(b.tod ?? '').split(/,\s*/);
         if (tod[0] && !tod.includes(buoi) && !(buoi === 'chieu' && tod.includes('giua_gio')) && !(buoi === 'toi' && tod.includes('truoc_ngu'))) them('K30', 'mem', `${k.bienThe} lúc ${gio(k.tu)}, kho ghi ${b.tod}`, o);
         if ((b.cost_level ?? 0) > gd.mucChi) them('K31', 'cung', `${k.bienThe} mức chi ${b.cost_level} > ${gd.mucChi}`, o);
@@ -217,7 +222,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
 function kiemDuaDon(yc: YeuCau, kq: KetQua, pa: PhuongAn, them: Function) {
   if (yc.cacCon.length < 2 || !pa.tuan.some((t) => t.loai === 'thuong' || t.loai === 'thi')) return; const n = yc.giaDinh.soNguoiDua;
   const lop = yc.cacCon.flatMap((c) => c.lopNgoai.filter((l) => l.aiDua !== 'tu_di').flatMap((l) => [{ c: c.id, d: l.ngay, a: l.batDau - (l.diDen ?? 0), b: l.batDau, dd: l.diaDiem, t: l.ten }, { c: c.id, d: l.ngay, a: l.ketThuc, b: l.ketThuc + (l.diVe ?? 0), dd: l.diaDiem, t: l.ten }]));
-  for (let i = 0; i < lop.length; i++) { const dong = lop.filter((x, j) => j !== i && x.c !== lop[i].c && x.d === lop[i].d && x.t !== lop[i].t && x.a < lop[i].b && x.b > lop[i].a); if (dong.length >= n && dong.length && !kq.trangThai.some((t) => /dua|đưa|đón/i.test(t.ma + t.noiDung))) { them('K22', 'cung', `trùng giờ đưa đón ${lop[i].t} và ${dong[0].t}, không báo`, { pa: pa.ten, ngay: lop[i].d }); return; } }
+  for (let i = 0; i < lop.length; i++) { const dong = [...new Map(lop.filter((x, j) => j !== i && x.c !== lop[i].c && x.d === lop[i].d && x.t !== lop[i].t && x.a < lop[i].b && x.b > lop[i].a).map((x) => [`${x.t}|${x.a}|${x.b}`, x])).values()]; if (dong.length >= n && dong.length && !kq.trangThai.some((t) => /dua|đưa|đón/i.test(t.ma + t.noiDung))) { them('K22', 'cung', `trùng giờ đưa đón ${lop[i].t} và ${dong[0].t}, không báo`, { pa: pa.ten, ngay: lop[i].d }); return; } }
 }
 
 function kiemKeHoach(yc: YeuCau, kq: KetQua, them: Function) {

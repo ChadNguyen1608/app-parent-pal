@@ -1,0 +1,341 @@
+/** Ghép các tuần thành kế hoạch và hai phương án. Hàm thuần: cùng đầu vào, cùng đầu ra. */
+import { chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
+import { kho } from './du-lieu.ts';
+import type { Ngay } from './dat-khoi.ts';
+import type { LoaiTuan } from './khung.ts';
+import { ghiAnhEm, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { giaiDoanO, thoiLuong } from './chon-hoat-dong.ts';
+import { khungTod } from './dat-khoi.ts';
+import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
+import { MAN_HINH, mucCua, sucChua, tinhThung } from './thung.ts';
+import { dungTuan, khoaMuc, type ConTuan, type KhoaTuan } from './tuan-mau.ts';
+import type { HoSoCon, HoatDongKeHoach, KeHoachCon, KetQua, Khoi, NgayKetQua, NgayTuan, PhuongAn, TrangThai, YeuCau } from './types.ts';
+
+/** Lấp khoảng hở bằng chơi tự do hoặc nghỉ rồi tính thùng. */
+export function hoanThien(c: HoSoCon, d: NgayTuan, ds: KhoiTrong[], khoiDiem: number): NgayKetQua {
+  const day = [...ds];
+  for (const g of khoangHo(ds)) {
+    const nha = g.o === 'nha', choi = nha && g.den - g.tu >= 15;
+    chen(day, khoi(g.tu, g.den, choi ? 'choi_tu_do' : 'nghi', choi ? 'Chơi tự do' : nha ? 'Chuyển tiếp' : 'Chờ, nghỉ', {
+      diaDiem: nha ? 'nha' : 'noi_khac', lyDo: choi ? 'Để trống cho con tự chọn, không lấp.' : 'Đệm nghỉ giữa hai việc.',
+    }));
+  }
+  const sc = sucChua(c);
+  const { dinh } = tinhThung(day, khoiDiem);
+  return { ngay: d, khoi: day.map(({ o: _o, ...k }) => k as Khoi), thung: { sucChua: sc, khoiDiem, dinh, muc: sc ? mucCua(dinh, sc) : null } };
+}
+
+function danhSachTuan(yc: YeuCau): LoaiTuan[] {
+  const ra: LoaiTuan[] = [];
+  let tong = yc.soTuan;
+  for (let w = 0; w < tong; w++) {
+    const loai = yc.giaDinh.tuanDacBiet.find((x) => x.tuan === w)?.loai ?? 'thuong';
+    ra.push(loai);
+    // Kế hoạch từ 1 tháng: tuần nghỉ được bù ở cuối.
+    if (yc.soTuan >= 4 && (loai === 'nghi_tet' || loai === 'di_xa')) tong++;
+  }
+  return ra;
+}
+
+/** Thay hoạt động ngoài trời bằng phương án trong nhà cho ngày mưa. */
+function ngayMua(yc: YeuCau, c: HoSoCon, ds: KhoiTrong[]): KhoiTrong[] {
+  const daCo = new Set(ds.flatMap((k) => (k.bienThe && !(k.diaDiem === 'noi_khac') ? [k.bienThe.split(':')[0]] : [])));
+  return ds.map((k) => {
+    if (!k.bienThe || (k.loai !== 'hoat_dong' && k.loai !== 'nep') || k.diaDiem !== 'noi_khac') return k;
+    const b = kho().bienThe.get(k.bienThe)!;
+    const u = [b.phuong_an_mua, 'HD01-16'].flatMap((ma) => (ma ? thuTuBienThe(c, yc.giaDinh, ma.split(':')[0]) : []))
+      .find((x) => tuXepDuoc(yc.giaDinh, x.bt) && x.bt.location !== 'ngoai_troi' && !daCo.has(x.bt.ma_hd)
+        && khungTod(x.bt.tod).some(([tu, den]) => k.tu >= tu && k.tu < den) && thoiLuong(c, x.bt).toiThieu <= k.den - k.tu);
+    if (!u) return khoi(k.tu, k.den, 'choi_tu_do', 'Chơi tự do trong nhà', { o: 'nha', lyDo: 'Trời mưa nên chuyển thành chơi trong nhà.' });
+    daCo.add(u.bt.ma_hd);
+    return { ...k, bienThe: u.bt.ma, ten: u.bt.tenHd, diaDiem: 'nha' as const, loaiTai: (u.bt.loai_tai ?? k.loaiTai) as KhoiTrong['loaiTai'], luaChon: [], lyDo: `Trời mưa nên đổi sang hoạt động trong nhà.${u.dieuKien ? ` Điều kiện khi thử: ${u.dieuKien}.` : ''}` };
+  });
+}
+
+function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (w: number) => Map<string, ConTuan>, mts: Map<string, MucTieuTrong>): PhuongAn {
+  const dem = new Map<string, number>();
+  const tuan = tuanLoai.map((loai, w) => {
+    const m = mau(w);
+    const nhe = ten === 'nhe' || loai === 'thi';
+    const con: Record<string, NgayKetQua[]> = {};
+    for (const c of yc.cacCon) {
+      con[c.id] = m.get(c.id)!.ngay.map((n: Ngay) => {
+        let ds: KhoiTrong[] = [];
+        for (const k of n.ds) {
+          if (nhe && k.loai === 'hoat_dong' && (k.uuTien ?? 5) >= 4) continue;
+          const moi: KhoiTrong = { ...k, honHop: [...k.honHop], ...(k.luaChon ? { luaChon: k.luaChon.map((x) => ({ ...x })) } : {}), ...(k.cungCon ? { cungCon: [...k.cungCon] } : {}) };
+          if (MAN_HINH.has(k)) MAN_HINH.add(moi);
+          if (k.dot) {
+            const dot = mts.get(c.id)!.dots.find((x) => x?.ma === k.dot!.ma)!;
+            const khoaDem = `${c.id}|${dot.ma}`, so = (dem.get(khoaDem) ?? 0) + 1;
+            if (so > dot.so_tuan * dot.buoi_moi_tuan) continue;
+            dem.set(khoaDem, so);
+            moi.dot = { ma: dot.ma, buoi: so };
+          }
+          ds.push(moi);
+        }
+        if (w === 0 && yc.tuyChon?.ngayMua?.includes(n.d)) ds = ngayMua(yc, c, ds);
+        return hoanThien(c, n.d, ds, n.khoiDiem);
+      });
+    }
+    // Chỉ giữ "làm chung" khi cả hai phía còn khối.
+    for (const d of NGAY) {
+      for (const c of yc.cacCon) {
+        for (const k of con[c.id][d].khoi) {
+          if (!k.cungCon) continue;
+          k.cungCon = k.cungCon.filter((id) => con[id]?.[d].khoi.some((x) => x.tu === k.tu && x.bienThe?.split(':')[0] === k.bienThe?.split(':')[0]));
+          if (!k.cungCon.length) delete k.cungCon;
+        }
+      }
+    }
+    return { tuan: w, loai, con };
+  });
+  return { ten, tuan };
+}
+
+function keHoachCon(yc: YeuCau, c: HoSoCon, pa: PhuongAn, mau: (w: number) => Map<string, ConTuan>, mt: MucTieuTrong): KeHoachCon {
+  const k = kho();
+  const hd = new Map<string, Omit<HoatDongKeHoach, 'tuTuan' | 'denTuan' | 'buoiMoiTuan'>>();
+  const theoTuan = new Map<string, Map<number, number>>();
+  const tuan: KeHoachCon['tuan'] = [], tuanThieu: KeHoachCon['tuanThieu'] = [], tuanNghi: number[] = [];
+  const daHoc = new Map<string, number>(), nhipThieu: { ten: string; nhip: number; nhipMin: number; uuTien: number }[] = [];
+  const truCot = new Map<string, Set<string>>(k.truCot.map((t) => [t, new Set()]));
+  for (const t of pa.tuan) {
+    const dem = new Map<string, number>(), demDong = new Map<string, number>(), khamPha: string[] = [];
+    for (const n of t.con[c.id]) {
+      for (const x of n.khoi) {
+        if (x.bienThe) for (const y of k.primary.get(x.bienThe.split(':')[0]) ?? []) truCot.get(k.truCotCuaYeuTo.get(y)!)?.add(x.ten);
+        if (x.loai !== 'buoi_dot' && x.loai !== 'hoat_dong' && x.loai !== 'nep') continue;
+        const khoa = khoaMuc(x);
+        // Buổi "nếp" tính riêng: không lẫn vào số buổi của cùng hoạt động.
+        const dongK = x.loai === 'nep' ? `${khoa}|nep` : khoa;
+        demDong.set(dongK, (demDong.get(dongK) ?? 0) + 1);
+        if (x.loai !== 'nep') dem.set(khoa, (dem.get(khoa) ?? 0) + 1);
+        if (x.vaiTro === 'kham_pha' && x.loai !== 'nep') khamPha.push(khoa);
+        const cu = hd.get(dongK);
+        if (cu) cu.phut = Math.max(cu.phut, x.den - x.tu);
+        else hd.set(dongK, { ...(x.dot ? { dot: x.dot.ma } : { bienThe: x.bienThe }), ten: x.ten, vaiTro: x.vaiTro ?? 'nen', uuTien: (x.uuTien && x.uuTien > 1 ? x.uuTien : x.loai === 'nep' ? 5 : 3) as 2 | 3 | 4 | 5, phut: x.den - x.tu, laNep: x.loai === 'nep' });
+      }
+    }
+    for (const [khoa, so] of demDong) {
+      if (!theoTuan.has(khoa)) theoTuan.set(khoa, new Map());
+      theoTuan.get(khoa)!.set(t.tuan, so);
+    }
+    if (t.loai === 'nghi_tet' || t.loai === 'di_xa') { tuanNghi.push(t.tuan); tuan.push({ tuan: t.tuan, can: 0, xep: 0 }); continue; }
+    // Buổi lấp thêm của một hoạt động đã nằm trong `can` thì không đếm hai lần.
+    const daHua = new Set(mau(t.tuan).get(c.id)!.can.map((y) => y.khoa));
+    const them = khamPha.filter((x) => !daHua.has(x)).length;
+    let can = them, xep = them, thieu = 0;
+    const ten: string[] = [];
+    // Một hoạt động được hứa từ hai phía (vận động nền, rèn mục tiêu) thì cộng nhịp thành một mục.
+    const gop = new Map<string, ConTuan['can'][number]>();
+    for (const y of mau(t.tuan).get(c.id)!.can) gop.set(y.khoa, gop.has(y.khoa) ? { ...gop.get(y.khoa)!, nhip: gop.get(y.khoa)!.nhip + y.nhip } : y);
+    for (const y of gop.values()) {
+      if (t.loai === 'thi' && y.uuTien >= 4) continue;
+      let nhip = y.nhip;
+      if (y.dot) nhip = Math.max(0, Math.min(nhip, y.dot.so_tuan * y.dot.buoi_moi_tuan - (daHoc.get(y.khoa) ?? 0)));
+      const duoc = Math.min(nhip, dem.get(y.khoa) ?? 0);
+      if (y.dot) daHoc.set(y.khoa, (daHoc.get(y.khoa) ?? 0) + duoc);
+      can += nhip;
+      xep += duoc;
+      if (duoc < nhip) {
+        thieu += nhip - duoc;
+        ten.push(y.ten);
+        if (!nhipThieu.some((z) => z.ten === y.ten)) nhipThieu.push({ ten: y.ten, nhip, nhipMin: y.nhipMin, uuTien: y.uuTien });
+      }
+    }
+    tuan.push({ tuan: t.tuan, can, xep });
+    if (thieu) tuanThieu.push({ tuan: t.tuan, thieu, hoatDong: ten });
+  }
+  // Mỗi dòng là một đoạn chạy liền với cùng số buổi; tuần nghỉ, tuần thi không cắt đoạn.
+  const dong: HoatDongKeHoach[] = [];
+  for (const [khoa, m] of theoTuan) {
+    let cu: HoatDongKeHoach | undefined;
+    for (const t of pa.tuan) {
+      const so = m.get(t.tuan) ?? 0;
+      if (t.loai === 'nghi_tet' || t.loai === 'di_xa' || (t.loai === 'thi' && cu)) { if (so && cu) cu.denTuan = t.tuan; continue; }
+      if (!so) { cu = undefined; continue; }
+      if (cu && cu.buoiMoiTuan === so) cu.denTuan = t.tuan;
+      else dong.push((cu = { ...hd.get(khoa)!, tuTuan: t.tuan, denTuan: t.tuan, buoiMoiTuan: so }));
+    }
+    // Hoạt động chỉ có trong tuần nghỉ (nếp) vẫn phải có một dòng.
+    if (!dong.some((x) => (x.dot ? `dot:${x.dot}` : x.laNep && khoa.endsWith('|nep') ? `${x.bienThe}|nep` : x.bienThe) === khoa)) {
+      const [w, so] = [...m][0];
+      dong.push({ ...hd.get(khoa)!, tuTuan: w, denTuan: w, buoiMoiTuan: so });
+    }
+  }
+  const deXuat: KeHoachCon['deXuat'] = [];
+  if (tuanThieu.length) {
+    const ds = tuanThieu.map((x) => `tuần ${x.tuan + 1} thiếu ${x.thieu} buổi`).join(', ');
+    for (const z of nhipThieu) if (z.nhip > Math.max(1, z.nhipMin)) deXuat.push({ loai: 'giam_nhip', noiDung: `Giảm "${z.ten}" còn ${z.nhip - 1} buổi mỗi tuần.` });
+    deXuat.push({ loai: 'keo_dai', noiDung: `Kéo dài kế hoạch thêm tuần để học đủ (${ds}); không dồn buổi.` });
+    deXuat.push({ loai: 'bot_hoat_dong', noiDung: `Bớt hoạt động ưu tiên thấp nhất: ${[...nhipThieu].sort((a, b) => b.uuTien - a.uuTien)[0].ten}.` });
+  }
+  const dot = mt.dots[0], mong = c.mucTieu.soTuanMongMuon;
+  return {
+    con: c.id, hoatDong: dong, tuanNghi, tuan, tuanThieu, deXuat,
+    ...(dot && mong && mong < dot.so_tuan ? { haiGoi: {
+      botNoiDung: { soTuan: mong, soBuoi: mong * dot.buoi_moi_tuan, noiDung: `Chọn ${mong} buổi cốt lõi của đợt "${dot.ten}", bỏ bớt phần luyện thêm.` },
+      keoDai: { soTuan: dot.so_tuan, soBuoi: dot.so_tuan * dot.buoi_moi_tuan, noiDung: `Học đủ đợt "${dot.ten}" trong ${dot.so_tuan} tuần.` },
+    } } : {}),
+    doPhuTruCot: Object.fromEntries([...truCot].map(([t, s]) => [t, [...s]])),
+    truCotTrong: [...truCot].filter(([, s]) => !s.size).map(([t]) => mau(0).get(c.id)!.truCotTrong.find((x) => x.truCot === t)
+      ?? { truCot: t, lyDo: pa.tuan.length < 12 ? 'Kế hoạch ngắn hơn 12 tuần nên chưa thêm việc nhẹ cho trụ cột này.' : 'Chưa có khung phù hợp cho một việc nhẹ của trụ cột này.' }),
+  };
+}
+
+function trungDuaDon(yc: YeuCau): TrangThai[] {
+  const ra: TrangThai[] = [];
+  for (const d of NGAY) {
+    const ds = yc.cacCon.flatMap((c) => c.lopNgoai.filter((l) => l.ngay === d && l.diaDiem !== 'nha').flatMap((l) => {
+      // [suy ra] không ghi người đưa thì tính là người lớn, trừ con từ lớp 6 tự đạp xe, đi bộ.
+      const nguoiLon = l.aiDua ? l.aiDua === 'nguoi_lon' : !(c.lop >= 6 && (l.cachDi === 'dap_xe' || l.cachDi === 'di_bo'));
+      if (!nguoiLon) return [];
+      return [
+        ...(l.diDen ? [{ c: c.id, tu: l.batDau - l.diDen, den: l.batDau, gom: `di|${l.ten}|${l.batDau}|${l.diDen}`, lop: l.ten }] : []),
+        ...(l.diVe ? [{ c: c.id, tu: l.ketThuc, den: l.ketThuc + l.diVe, gom: `ve|${l.ten}|${l.ketThuc}`, lop: l.ten }] : []),
+      ];
+    })).sort((a, b) => a.tu - b.tu);
+    for (const x of ds) {
+      const cung = ds.filter((y) => y.tu <= x.tu && y.den > x.tu);
+      if (new Set(cung.map((y) => y.gom)).size > yc.giaDinh.soNguoiDua && new Set(cung.map((y) => y.c)).size > 1) {
+        ra.push({ muc: 'cam', ma: 'trung_dua_don', ngay: d, noiDung: `${TEN_NGAY[d]}: trùng giờ đưa đón (${[...new Set(cung.map((y) => `"${y.lop}"`))].join(', ')}).`,
+          phuongAn: ['Nhờ thêm một người lớn đưa một con', 'Đổi giờ hoặc đổi ca một lớp'] });
+        break;
+      }
+    }
+  }
+  return ra;
+}
+
+function kiemDauVao(yc: YeuCau): { thieu: string[]; hoi: string[]; giaDinh: KetQua['giaDinh'] } {
+  const thieu: string[] = [], hoi: string[] = [], giaDinh: KetQua['giaDinh'] = [];
+  for (const c of yc.cacCon) {
+    if (c.diTruong === null && c.truong.some(Boolean)) { thieu.push(`${c.id}.diTruong`); hoi.push('Đi từ nhà đến trường mất khoảng bao lâu mỗi chiều?'); }
+    for (const l of c.lopNgoai) {
+      if (l.diaDiem !== 'nha' && (l.diDen === null || l.diVe === null)) { thieu.push(`${c.id}.lopNgoai.${l.id}.diChuyen`); hoi.push(`Đi và về lớp "${l.ten}" mất khoảng bao lâu?`); }
+    }
+  }
+  const g = yc.giaDinh;
+  if (yc.taiKhoan === 'subscribe' && !g.familyBar) giaDinh.push({ truong: 'familyBar', giaTri: 'standard_bar', lyDo: 'Bố mẹ chưa đặt nên dùng mức tiêu chuẩn theo tuổi.' });
+  if (yc.taiKhoan === 'subscribe' && !g.choiCung) giaDinh.push({ truong: 'choiCung', giaTri: 'sau_bua_toi', lyDo: 'Chưa có khung chơi cùng nên đặt sau bữa tối khi có bố mẹ.' });
+  if (g.trong.some((d) => !d?.length)) giaDinh.push({ truong: 'trong', giaTri: 'tu_o_nha', lyDo: 'Giờ chưa khai người trông được coi là con tự ở nhà để giữ an toàn.' });
+  return { thieu, hoi: [...new Set(hoi)].slice(0, 3), giaDinh };
+}
+
+/** Cùng một điều ở nhiều ngày (cùng con, cùng tuần) thì gộp một dòng cho bố mẹ dễ đọc; dòng gộp không ghi `ngay`. */
+function gopTrangThai(ds: TrangThai[]): TrangThai[] {
+  const nhom = new Map<string, { t: TrangThai; than: string; ngay: number[] }>();
+  for (const t of ds) {
+    const dau = t.ngay === undefined ? '' : `${TEN_NGAY[t.ngay]}: `;
+    const than = dau && t.noiDung.startsWith(dau) ? t.noiDung.slice(dau.length) : t.noiDung;
+    const k = `${t.ma}|${t.muc}|${t.con}|${t.tuan}|${than}`;
+    if (!nhom.has(k)) nhom.set(k, { t, than, ngay: [] });
+    if (t.ngay !== undefined && !nhom.get(k)!.ngay.includes(t.ngay)) nhom.get(k)!.ngay.push(t.ngay);
+  }
+  return [...nhom.values()].map(({ t, than, ngay }) => {
+    if (!ngay.length) return t;
+    const { ngay: _, ...con } = t;
+    const noiDung = `${ngay.sort((a, b) => a - b).map((d) => TEN_NGAY[d]).join(', ')}: ${than}`;
+    return ngay.length === 1 ? { ...t, noiDung } : { ...con, noiDung };
+  });
+}
+
+export function xepLich(yc: YeuCau): KetQua {
+  ghiAnhEm(yc.cacCon);
+  const sub = yc.taiKhoan === 'subscribe';
+  const tuanLoai = danhSachTuan(yc);
+  const mts = new Map(yc.cacCon.map((c) => [c.id, mucTieu(c, yc.ngayBatDau)]));
+  const viecNhe = yc.tuyChon?.viecNheTruCot !== false && tuanLoai.length >= 12;
+  const { thieu, hoi, giaDinh } = kiemDauVao(yc);
+
+  const chay = () => {
+    const nho = new Map<string, Map<string, ConTuan>>();
+    const khoaCua = (w: number): KhoaTuan => {
+      const l = tuanLoai[w];
+      // Tuần đầu tiên có cùng bộ giai đoạn đại diện cho các tuần giống nó trong chặng.
+      const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x).ma ?? '')).join();
+      let tuanGd = Math.floor(w / 4) * 4;
+      while (gd(tuanGd) !== gd(w)) tuanGd++;
+      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd };
+    };
+    const mau = (w: number) => {
+      const key = JSON.stringify(khoaCua(w));
+      let m = nho.get(key);
+      if (!m) { m = dungTuan(yc, mts, khoaCua(w)); nho.set(key, m); }
+      return m;
+    };
+    tuanLoai.forEach((_, w) => mau(w));
+    const canBang = sub ? phuongAn(yc, 'can_bang', tuanLoai, mau, mts) : null;
+    const keHoach = canBang ? yc.cacCon.map((c) => keHoachCon(yc, c, canBang, mau, mts.get(c.id)!)) : [];
+    return { nho, mau, canBang, keHoach };
+  };
+
+  let r = chay();
+  const boMucTieu: KetQua['deSau'] = [];
+  // Mục tiêu chính thứ hai chỉ giữ khi mọi tuần còn đủ chỗ (5.13).
+  for (const kh of r.keHoach) {
+    const mt = mts.get(kh.con)!;
+    if (mt.raNgoai.chinh.length < 2 || !kh.tuanThieu.length) continue;
+    const [bo] = mt.raNgoai.chinh.splice(1, 1);
+    mt.dots.splice(1, 1);
+    mt.yeuTo = new Set(kho().ut.get(mt.raNgoai.chinh[0].ut)?.yeu_to ?? []);
+    boMucTieu.push({ con: kh.con, ten: `Mục tiêu "${bo.ten}"`, mucUuTien: 2, lyDo: 'Có tuần không đủ chỗ cho hai mục tiêu chính nên làm mục tiêu thứ nhất trước.' });
+  }
+  if (boMucTieu.length) r = chay();
+
+  // Trạng thái và để sau: gộp từ các tuần mẫu, không lặp.
+  const deSau: KetQua['deSau'] = [...boMucTieu];
+  const daSau = new Set<string>();
+  const gom = new Map<string, { t: TrangThai; tuan: Set<number> }>();
+  tuanLoai.forEach((_, w) => {
+    for (const c of yc.cacCon) {
+      const ct = r.mau(w).get(c.id)!;
+      for (const t of ct.trangThai) {
+        const k = `${t.ma}|${t.con}|${t.ngay}|${t.noiDung}`;
+        if (!gom.has(k)) gom.set(k, { t, tuan: new Set() });
+        gom.get(k)!.tuan.add(w);
+      }
+      for (const d of ct.deSau) {
+        const k = `${d.con}|${d.bienThe}`;
+        if (!daSau.has(k)) { daSau.add(k); deSau.push(d); }
+      }
+    }
+  });
+  // Đúng cho mọi tuần thì không ghi `tuan`; chỉ một số tuần thì ghi tuần đầu và kể đủ trong nội dung.
+  const trangThai: TrangThai[] = [...gom.values()].map(({ t, tuan }) => (tuan.size === tuanLoai.length ? t
+    : { ...t, tuan: Math.min(...tuan), noiDung: `${t.noiDung} (tuần ${[...tuan].map((w) => w + 1).join(', ')})` }));
+  const themTt = (t: TrangThai) => trangThai.push(t);
+  trungDuaDon(yc).forEach(themTt);
+  for (const kh of r.keHoach) {
+    if (kh.tuanThieu.length) themTt({ muc: 'cam', ma: 'tuan_thieu_buoi', con: kh.con, tuan: kh.tuanThieu[0].tuan, noiDung: `Có ${kh.tuanThieu.length} tuần chưa xếp đủ buổi.`, phuongAn: kh.deXuat.map((x) => x.noiDung) });
+  }
+
+  const biKhoa = yc.cacCon.flatMap((c) => r.mau(0).get(c.id)!.ngay.flatMap((n) => n.biKhoa.map((b) => ({ con: c.id, ngay: n.d, ...b }))));
+  const lyDoNhatKy: string[] = [], duLieuNhap = new Set<string>();
+  for (const c of yc.cacCon) {
+    for (const s of c.sucKhoe) if (s.nguon !== 'bo_me_noi') lyDoNhatKy.push(`${c.id}: bỏ qua thông tin sức khỏe "${s.loai}" vì không do bố mẹ khai.`);
+    for (const m of r.keHoach.find((x) => x.con === c.id)?.hoatDong ?? []) {
+      if (m.bienThe && !kho().giaiDoan.has(m.bienThe)) duLieuNhap.add(`${m.bienThe}: chưa có giai đoạn, dùng nhịp và thời lượng của biến thể.`);
+    }
+    for (const x of r.canBang?.tuan[0]?.con[c.id].flatMap((n) => n.khoi) ?? []) {
+      if (x.luaChon && x.luaChon.length < 3) lyDoNhatKy.push(`${c.id}: "${x.ten}" chỉ có ${x.luaChon.length} lựa chọn vì không còn hoạt động khác vừa khung, hợp chế độ trông.`);
+    }
+  }
+  for (const m of mts.values()) if (m.thieuDot) lyDoNhatKy.push(m.thieuDot);
+  if (!sub) lyDoNhatKy.push('Tài khoản không subscribe: chỉ kiểm lịch cố định, không tự xếp.');
+
+  const phuong = r.canBang ? [r.canBang, phuongAn(yc, 'nhe', tuanLoai, r.mau, mts)] : [];
+  const met = yc.cacCon.some((c) => Object.values(c.hoiTham ?? {}).includes('rat_met'));
+  return {
+    kiem: { ketQua: thieu.length ? 'thieu' : giaDinh.length ? 'du_voi_gia_dinh' : 'du', thieu, cauHoiTiep: hoi, khoangBiKhoa: biKhoa },
+    giaDinh,
+    mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai),
+    phuongAn: phuong,
+    ...(sub ? { chonSan: tuanLoai[0] === 'thi' || met ? 'nhe' as const : 'can_bang' as const } : {}),
+    keHoach: r.keHoach,
+    trangThai: gopTrangThai(trangThai),
+    deSau: sub ? deSau : [],
+    nhatKy: { lyDo: [...new Set(lyDoNhatKy)], duLieuNhap: [...duLieuNhap].sort(), phienBan: { spec: 'v0.7', hopDong: 'v1', duLieu: 'hoat_dong.v5, bien_the.v1, giai_doan.v1, dot-giao-trinh.v1', thamSo: 'tham_so_lich.v1' } },
+  };
+}
