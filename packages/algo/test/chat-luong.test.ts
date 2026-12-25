@@ -18,7 +18,7 @@ test('A1: di chuyển chỉ phần nghỉ mới làm vơi thùng, khối khóa k
 test('A2: ngủ thiếu chỉ cộng 25% sức chứa vào khởi điểm', () => {
   const c = con(8, { haiBuoi: false, xemTruocBai: false });
   const yc = yeuCau([c]);
-  yc.giaDinh.familyBar = { hocTap: 50, renLuyen: 30, thuGian: 20, ngu: { ngayHoc: 480, ngayNghi: 480 } };
+  yc.giaDinh.familyBar = { ngu: { ngayHoc: 480, ngayNghi: 480 } };
   const thu4 = xepLich(yc).phuongAn[0].tuan[0].con.c8[2];
   assert.equal(thu4.thung.sucChua, 120);
   assert.ok(thu4.thung.dinh < 60, `đỉnh ${thu4.thung.dinh}`);
@@ -96,7 +96,7 @@ test('B5: bài tập chia phiên theo F4, giữa hai phiên có nghỉ', () => {
   for (const [l, toiDa] of [[2, 30], [5, 40], [8, 45], [11, 45]] as const) {
     const c = con(l, { xemTruocBai: false, baiTap: { ngayHoc: 90, cuoiTuan: 90 } });
     for (const n of tuan(xepLich(yeuCau([c])), `c${l}`)) {
-      const bt = n.filter((k) => k.loai === 'bai_tap');
+      const bt = n.filter((k) => k.ten === 'Giờ học buổi tối');
       assert.equal(bt.reduce((s, k) => s + dai(k), 0), 90, `lớp ${l}: ${n.map((k) => `${k.tu}-${k.den} ${k.loai}`).join(', ')}`);
       assert.ok(bt.every((k) => dai(k) <= toiDa), `lớp ${l}: ${bt.map(dai)}`);
       bt.slice(1).forEach((k, i) => assert.ok(k.tu - bt[i].den >= 5));
@@ -129,8 +129,8 @@ test('nhiều ngày cùng một điều thì gộp một dòng; không xếp "ch
 });
 
 test('Family bar đặt được cho tuần có cuối tuần ở nhà: không dừng giữa chừng ở mọi mức rèn luyện', () => {
-  for (const [hocTap, renLuyen, thuGian] of [[20, 15, 65], [20, 40, 40], [20, 60, 20]]) {
-    const yc = yeuCau([con(1), con(7)], { soTuan: 2, giaDinh: nha({ familyBar: { hocTap, renLuyen, thuGian } }) });
+  for (const [hocTap, ren2, renLuyen, giaiTri] of [[10, 15, 2, 28], [20, 45, 5, 20], [20, 60, 15, 10]]) {
+    const yc = yeuCau([con(1), con(7)], { soTuan: 2, giaDinh: nha({ familyBar: { ngayHoc: { hocTap: 100 - renLuyen - giaiTri, renLuyen, giaiTri }, cuoiTuan: { hocTap, renLuyen: ren2, giaiTri: 100 - hocTap - ren2 } } }) });
     assert.equal(xepLich(yc).phuongAn[0].tuan.length, 2);
   }
 });

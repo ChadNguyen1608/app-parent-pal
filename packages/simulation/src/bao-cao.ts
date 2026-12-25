@@ -7,6 +7,7 @@
  */
 import { xepLich } from '../../algo/src/index.ts';
 import { laTapThe } from '../../algo/src/choi-tap-the.ts';
+import { phutBar } from '../../algo/src/family-bar.ts';
 import type { Khoi, NgayKetQua } from '../../algo/src/types.ts';
 import { baCa, BOI_CUA, caDaiHan, boMeDiXa, daDangKyBoi, luotMot } from './ba-ca.ts';
 import { gio, kiem } from './kiem.ts';
@@ -35,9 +36,9 @@ const T = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 const phut = (k: Khoi) => k.den - k.tu;
 const tong = (n: NgayKetQua, f: (k: Khoi) => boolean) => n.khoi.filter(f).reduce((s, k) => s + phut(k), 0);
 export const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || laTapThe(k);
-/** Số phút của một ngày. `dai` = các khoảng chơi từ 45 phút. */
+/** Số phút của một ngày theo Family Bar (QD-70): hd = Rèn luyện, gồm cả lớp ngoài; hoc = học ở nhà; `dai` = các khoảng chơi từ 45 phút. */
 export const soPhut = (n: NgayKetQua) => ({
-  hd: tong(n, (k) => laHd(k) || (k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat')), hoc: tong(n, (k) => k.loai === 'bai_tap' || (k.loai === 'lop_ngoai' && k.loaiTai !== 'the_chat')), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),
+  hd: phutBar(n.khoi).ren_luyen, hoc: tong(n, (k) => k.loai === 'bai_tap'), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),
 });
 const chu = (n: NgayKetQua) => JSON.stringify(n.khoi.filter((k) => laHd(k) || k.loai === 'choi_tu_do').map((k) => [k.tu, k.den, laTapThe(k) ? 'tap_the' : k.ten]));
 
@@ -62,12 +63,11 @@ const ngayThang = (bd: string, tuan: number, them = 0) => { const d = new Date(D
 function bang(x: Ca): string {
   return x.chang.filter((g) => !g.nghi).map((g) => {
     const dong = x.tuan[g.tu].con[x.id].map((n) => {
-      const p = soPhut(n), boi = n.khoi.filter((k) => k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat');
+      const p = soPhut(n), boi = n.khoi.filter((k) => k.loai === 'lop_ngoai');
       const hd = [...boi.map((k) => `${gio(k.tu).replace(/^0/, '')} ${k.ten} ${phut(k)}′`), ... n.khoi.filter(laHd).map((k) => `${gio(k.tu).replace(/^0/, '')} ${k.loai === 'buoi_dot' ? 'Buổi của đợt' : ngan(k.ten)} ${phut(k)}′`)].sort((a, b) => parseInt(a) - parseInt(b)).join('; ') || 'Để trống';
-      const lop = n.khoi.filter((k) => k.loai === 'lop_ngoai' && k.loaiTai !== 'the_chat').map((k) => `${k.ten} ${phut(k)}′ + `).join('');
-      return `| ${TEN_NGAY[n.ngay]} | ${hd} | ${p.hd}′ | ${lop}${tong(n, (k) => k.loai === 'bai_tap')}′ | ${p.choi}′ |`;
+      return `| ${TEN_NGAY[n.ngay]} | ${hd} | ${p.hd}′ | ${p.hoc}′ | ${p.choi}′ |`;
     });
-    return `**Tuần ${g.tu + 1}–${g.den + 1}**\n\n| Ngày | Hoạt động đề xuất | Hoạt động | Bài tập | Chơi tự do |\n| --- | --- | --- | --- | --- |\n${dong.join('\n')}`;
+    return `**Tuần ${g.tu + 1}–${g.den + 1}**\n\n| Ngày | Hoạt động đề xuất | Rèn luyện | Học ở nhà | Chơi tự do |\n| --- | --- | --- | --- | --- |\n${dong.join('\n')}`;
   }).join('\n\n');
 }
 

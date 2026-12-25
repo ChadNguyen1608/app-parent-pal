@@ -85,11 +85,13 @@ export interface HoSoCon {
   hoiTham?: Partial<Record<NgayTuan, HoiTham>>;
 }
 
+/** Phần trăm, tổng 100, của thời gian còn lại trong ngày sau khi trừ ngủ và sinh hoạt (ăn, tắm, di chuyển). */
+export interface TyLe { hocTap: number; renLuyen: number; giaiTri: number }
+/** Ba loại ngày, trống loại nào thì dùng tỷ lệ mặc định theo lớp (QD-71, `family-bar.ts`). */
 export interface FamilyBar {
-  /** Phần trăm, tổng 100, chia phần giờ thức ngoài trường (đã trừ ăn uống, vệ sinh, di chuyển). */
-  hocTap: number;
-  renLuyen: number;
-  thuGian: number;
+  ngayHoc?: TyLe;
+  cuoiTuan?: TyLe;
+  he?: TyLe;
   /** Phút ngủ mỗi đêm bố mẹ đặt; trống → Standard bar. */
   ngu?: { ngayHoc: Phut; ngayNghi: Phut };
 }
@@ -147,7 +149,7 @@ export type LoaiKhoi =
   | 'ngu' | 've_sinh' | 'an' | 'truong' | 'di_chuyen' | 'lop_ngoai'
   | 'phuc_hoi'      // C2, sau giờ trường
   | 'nghi'          // nghỉ thật giữa hai khối, đệm
-  | 'bai_tap'       // khối bài tập buổi tối, mức 1
+  | 'bai_tap'       // khối bài tập buổi tối và giờ học ban ngày của ngày nghỉ, mức 1
   | 'buoi_dot'      // buổi rèn ở nhà của đợt nhóm B, mức 2
   | 'hoat_dong'     // hoạt động có cấu trúc Pal đề xuất, mức 3–5
   | 'nep'           // la_nep = true, việc nhẹ hằng ngày
