@@ -1,10 +1,12 @@
 /** Ghép các tuần thành kế hoạch và hai phương án. Hàm thuần: cùng đầu vào, cùng đầu ra. */
 import { tenHienThi } from './ten.ts';
+import { giaCua, moSo } from './chi-phi.ts';
+import { lapMoc } from './moc.ts';
 import { chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
 import type { Ngay } from './dat-khoi.ts';
 import type { LoaiTuan } from './khung.ts';
-import { ghiAnhEm, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { ghiAnhEm, lyDoLoai, thuTuBienThe, tuXepDuoc, VUOT_CHI } from './loc-cung.ts';
 import { giaiDoanO, thoiLuong } from './chon-hoat-dong.ts';
 import { khungTod } from './dat-khoi.ts';
 import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
@@ -187,14 +189,14 @@ function keHoachCon(yc: YeuCau, c: HoSoCon, pa: PhuongAn, mau: (w: number) => Ma
   }
   const dot = mt.dots[0], mong = c.mucTieu.soTuanMongMuon;
   return {
-    con: c.id, hoatDong: dong, tuanNghi, tuan, tuanThieu, deXuat,
+    con: c.id, moc: lapMoc(c, pa, mt, dong), hoatDong: dong, tuanNghi, tuan, tuanThieu, deXuat,
     ...(dot && mong && mong < dot.so_tuan ? { haiGoi: {
       botNoiDung: { soTuan: mong, soBuoi: mong * dot.buoi_moi_tuan, noiDung: `Chọn ${mong} buổi cốt lõi của đợt "${dot.ten}", bỏ bớt phần luyện thêm.` },
       keoDai: { soTuan: dot.so_tuan, soBuoi: dot.so_tuan * dot.buoi_moi_tuan, noiDung: `Học đủ đợt "${dot.ten}" trong ${dot.so_tuan} tuần.` },
     } } : {}),
     doPhuTruCot: Object.fromEntries([...truCot].map(([t, s]) => [t, [...s]])),
     truCotTrong: [...truCot].filter(([, s]) => !s.size).map(([t]) => mau(0).get(c.id)!.truCotTrong.find((x) => x.truCot === t)
-      ?? { truCot: t, lyDo: pa.tuan.length < 12 ? 'Kế hoạch ngắn hơn 12 tuần nên chưa thêm việc nhẹ cho trụ cột này.' : 'Chưa có khung phù hợp cho một việc nhẹ của trụ cột này.' }),
+      ?? { truCot: t, lyDo: pa.tuan.length < 8 ? 'Kế hoạch ngắn hơn 8 tuần nên chưa thêm việc nhẹ cho trụ cột này.' : 'Chưa có khung phù hợp cho một việc nhẹ của trụ cột này.' }),
   };
 }
 
@@ -260,11 +262,20 @@ export function xepLich(yc: YeuCau): KetQua {
   const sub = yc.taiKhoan === 'subscribe';
   const tuanLoai = danhSachTuan(yc);
   const mts = new Map(yc.cacCon.map((c) => [c.id, mucTieu(c, yc.ngayBatDau)]));
-  const viecNhe = yc.tuyChon?.viecNheTruCot !== false && tuanLoai.length >= 12;
+  const viecNhe = yc.tuyChon?.viecNheTruCot !== false && tuanLoai.length >= 8;
   const { thieu, hoi, giaDinh } = kiemDauVao(yc);
 
   const chay = () => {
     const nho = new Map<string, Map<string, ConTuan>>();
+    // Ngân sách: giữ chỗ cho đồ của hoạt động con thích trước mọi khoản khác.
+    const so = moSo(yc.giaDinh);
+    for (const c of yc.cacCon) for (const t of c.thich) {
+      const bt = kho().bienThe.get(t);
+      if (sub && bt && giaCua(bt)) {
+        const hop = lyDoLoai(c, yc.giaDinh, bt);
+        if (hop === null || hop === VUOT_CHI) so.ghi(bt, 0, c.id, tenHienThi(bt), true, hop === null && so.duoc(bt, 0));
+      }
+    }
     const khoaCua = (w: number): KhoaTuan => {
       const l = tuanLoai[w];
       // Tuần đầu tiên có cùng bộ giai đoạn đại diện cho các tuần giống nó trong chặng.
@@ -282,7 +293,7 @@ export function xepLich(yc: YeuCau): KetQua {
     tuanLoai.forEach((_, w) => mau(w));
     const canBang = sub ? phuongAn(yc, 'can_bang', tuanLoai, mau, mts) : null;
     const keHoach = canBang ? yc.cacCon.map((c) => keHoachCon(yc, c, canBang, mau, mts.get(c.id)!)) : [];
-    return { nho, mau, canBang, keHoach };
+    return { nho, mau, canBang, keHoach, so };
   };
 
   let r = chay();
@@ -325,6 +336,11 @@ export function xepLich(yc: YeuCau): KetQua {
     if (kh.tuanThieu.length) themTt({ muc: 'cam', ma: 'tuan_thieu_buoi', con: kh.con, tuan: kh.tuanThieu[0].tuan, noiDung: `Có ${kh.tuanThieu.length} tuần chưa xếp đủ buổi.`, phuongAn: kh.deXuat.map((x) => x.noiDung) });
   }
 
+  // Con thích mà nhà chưa có đồ thì đề xuất mua, nêu giá (D-107).
+  const nghin = (g: [number, number]) => `${g[0]}.000–${g[1]}.000đ`.replace(/\b(\d+)(\d{3})\.000/g, '$1.$2.000');
+  for (const m of r.so.mua) if (m.soThich) themTt({ muc: 'cam', ma: 'de_xuat_mua', con: m.con, noiDung: `Con thích "${m.ten}". Nên mua ${m.mon.toLowerCase()}, khoảng ${nghin(m.gia)}${m.moiThang ? ' mỗi tháng' : ', mua một lần'}.${m.trongNganSach ? '' : ' Khoản này vượt mức chi đã đặt, nên lịch tạm dùng hoạt động gần giống.'}`,
+    phuongAn: m.trongNganSach ? ['Mua trước buổi đầu', 'Nhà đã có thì bấm "Đã có"'] : ['Mua và đổi lịch sang hoạt động con thích', 'Mượn hoặc mua đồ cũ', 'Để sang tháng sau'] });
+
   const biKhoa = yc.cacCon.flatMap((c) => r.mau(0).get(c.id)!.ngay.flatMap((n) => n.biKhoa.map((b) => ({ con: c.id, ngay: n.d, ...b }))));
   const lyDoNhatKy: string[] = [], duLieuNhap = new Set<string>();
   for (const c of yc.cacCon) {
@@ -350,6 +366,8 @@ export function xepLich(yc: YeuCau): KetQua {
     keHoach: r.keHoach,
     trangThai: gopTrangThai(trangThai),
     deSau: sub ? deSau : [],
+    muaSam: r.so.mua,
+    ...(yc.giaDinh.nganSachThang === undefined ? {} : { nganSach: { moiThang: yc.giaDinh.nganSachThang, thang: [...new Set(tuanLoai.map((_, w) => Math.floor(w / 4)))].map((t) => ({ thang: t, chi: r.so.daChi(t) })) } }),
     nhatKy: { lyDo: [...new Set(lyDoNhatKy)], duLieuNhap: [...duLieuNhap].sort(), phienBan: { spec: 'v0.7', hopDong: 'v1', duLieu: 'hoat_dong.v5, bien_the.v1, giai_doan.v1, dot-giao-trinh.v1', thamSo: 'tham_so_lich.v1' } },
   };
 }

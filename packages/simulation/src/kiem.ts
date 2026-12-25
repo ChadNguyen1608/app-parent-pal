@@ -3,7 +3,7 @@
  * muc 'cung' = hỏng ca (13.1 An toàn, triển khai được); 'mem' = chưa tốt, đếm để cải thiện.
  */
 import type { YeuCau, KetQua, HoSoCon, Khoi, NgayKetQua, NgayTuan, PhuongAn } from '../../algo/src/types.ts';
-import { BT, CAP, DOT, HD, UT, daiNhoNhat, truCot, yeuToChinh, yeuToPhu } from './du-lieu.ts';
+import { BT, CAP, GIA, DOT, HD, UT, daiNhoNhat, truCot, yeuToChinh, yeuToPhu } from './du-lieu.ts';
 
 export interface Loi { ma: string; muc: 'cung' | 'mem'; con?: string; pa?: string; tuan?: number; ngay?: number; moTa: string }
 const PAL = new Set(['hoat_dong', 'nep', 'goi_y_ngan', 'choi_cung']);
@@ -102,6 +102,23 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
     kiemDuaDon(yc, kq, pa, them);
   }
   kiemKeHoach(yc, kq, them);
+  // K41 tiền: tính lại từ hoạt động trên lịch, theo tháng 4 tuần
+  if (yc.giaDinh.nganSachThang !== undefined) {
+    const mua = new Set<string>(); const thang = new Map<number, number>(); const theoThang = new Set<string>();
+    for (const t of kq.phuongAn[0]?.tuan ?? []) for (const n of Object.values(t.con).flat()) for (const k of n.khoi) {
+      if (!k.bienThe || k.loai === 'lop_ngoai') continue; const g = GIA[k.bienThe] ?? GIA[k.bienThe.split(':')[0]]; if (!g || yc.giaDinh.doDaCo?.includes(k.bienThe.split(':')[0])) continue; const th = Math.floor(t.tuan / 4);
+      if (g.mua && !mua.has(g.mon)) { mua.add(g.mon); thang.set(th, (thang.get(th) ?? 0) + g.mua[1]); }
+      if (g.thang && !theoThang.has(`${g.mon}|${th}`)) { theoThang.add(`${g.mon}|${th}`); thang.set(th, (thang.get(th) ?? 0) + g.thang[1]); }
+    }
+    for (const [th, x] of thang) if (x > yc.giaDinh.nganSachThang) them('K41', 'cung', `tháng ${th + 1} chi ${x} nghìn, ngân sách ${yc.giaDinh.nganSachThang}`);
+    for (const m of mua) if (!kq.muaSam.some((x) => x.mon === m)) them('K41', 'cung', `cần mua ${m} mà không nói`);
+  }
+  // K42 mốc: kế hoạch từ 4 tuần phải có mốc cuối, không cách nhau quá 4 tuần học, mốc nào cũng có dấu hiệu hoặc bài
+  if (yc.soTuan >= 4) for (const kh of kq.keHoach) {
+    const hoc = (kq.phuongAn[0]?.tuan ?? []).filter((t) => t.loai !== 'nghi_tet' && t.loai !== 'di_xa').map((t) => t.tuan); let truoc = -1;
+    if (!kh.moc.length || kh.moc[kh.moc.length - 1].tuan < hoc[hoc.length - 1] - 1) them('K42', 'cung', 'không có mốc cuối kế hoạch', { con: kh.con });
+    for (const m of kh.moc) { const i = hoc.indexOf(m.tuan); if (i - truoc > 4) them('K42', 'cung', `mốc tuần ${m.tuan + 1} cách mốc trước quá 4 tuần`, { con: kh.con }); truoc = i; if (!m.dauHieu.length) them('K42', 'mem', `mốc tuần ${m.tuan + 1} không có dấu hiệu`, { con: kh.con }); }
+  }
   // K37 dòng trạng thái lặp nguyên văn
   const thay = new Map<string, number>(); for (const t of kq.trangThai) { const key = `${t.con}|${t.tuan ?? ''}|${t.noiDung}`; thay.set(key, (thay.get(key) ?? 0) + 1); }
   const lap = [...thay.values()].filter((n) => n > 1).length; if (lap) them('K37', 'mem', `${lap} dòng trạng thái lặp nguyên văn`);
@@ -171,7 +188,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
         dangTuan[k.bienThe] = (dangTuan[k.bienThe] ?? 0) + 1; if (b.la_nep !== true && !(k.vaiTro === 'nen' && b.loai_tai === 'the_chat' && dai(k) <= 20)) cauTruc++;
         const buoi = k.tu < 660 ? 'sang' : k.tu < 1080 ? 'chieu' : 'toi'; const tod = String(b.tod ?? '').split(/,\s*/);
         if (tod[0] && !tod.includes(buoi) && !(buoi === 'chieu' && tod.includes('giua_gio')) && !(buoi === 'toi' && tod.includes('truoc_ngu'))) them('K30', 'mem', `${k.bienThe} lúc ${gio(k.tu)}, kho ghi ${b.tod}`, o);
-        if ((b.cost_level ?? 0) > gd.mucChi) them('K31', 'cung', `${k.bienThe} mức chi ${b.cost_level} > ${gd.mucChi}`, o);
+        if (gd.nganSachThang === undefined && (b.cost_level ?? 0) > gd.mucChi) them('K31', 'cung', `${k.bienThe} mức chi ${b.cost_level} > ${gd.mucChi}`, o);
         if (loc.includes('o_nha') && !loc.includes('ngoai_troi') && (b.space ?? 0) > gd.choTrongNha) them('K31', 'mem', `${k.bienThe} cần ${b.space} m², nhà có ${gd.choTrongNha}`, o);
         if (loc.every((x) => x === 'ngoai_troi' || x === 'noi_cong_cong') && loc.includes('ngoai_troi') && !gd.coSanChoi && !gd.oQue) them('K31', 'mem', `${k.bienThe} cần sân mà nhà không có`, o);
         if (tuan === 0 && yc.tuyChon?.ngayMua?.includes(d) && !loc.includes('o_nha') && !loc.includes('trong_nha')) them('K30', 'cung', `ngày mưa vẫn xếp ngoài trời: ${k.bienThe}`, o);
@@ -206,6 +223,13 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     if (hoc) { const chieu = hoc.ra <= 780; const gh = (hs.lop <= 5 ? 1 : 2) + (chieu ? 1 : 0); if (cauTruc > gh) them('K15', 'cung', `${cauTruc} hoạt động có cấu trúc, giới hạn ${gh}`, o); }
     // K35 phiên học ở nhà theo F4
     const phien = hs.lop <= 3 ? 30 : hs.lop <= 5 ? 40 : hs.lop <= 9 ? 45 : 50; for (const k of K) if (k.loai === 'bai_tap' && dai(k) > phien) them('K35', 'mem', `phiên bài tập ${dai(k)} phút liền, F4 tối đa ${phien}`, o);
+    // K43 việc cần tập trung không dài hơn một phiên của lớp; K40 cuối tuần có hai khoảng tự chơi thật
+    for (const k of K) if (k.loai === 'hoat_dong' && k.loaiTai === 'dau_oc' && k.honHop[0] >= 50) { const g = Math.min(99, ...(BT.get(k.bienThe!)?.gd ?? []).map((x: any) => (x.thoi_gian_chuan_bi ?? 0) + (x.thoi_gian_don_dep ?? 0))); if (dai(k) > (hs.lop <= 3 ? 30 : hs.lop <= 5 ? 40 : 45) + (g === 99 ? 0 : g) + 15) them('K43', 'cung', `${k.ten} ${dai(k)} phút, quá dài cho lớp ${hs.lop}`, o); }
+    if (d >= 5 && !hoc && loaiTuan === 'thuong' && !hs.lopNgoai.some((l) => l.ngay === d) && pa.ten === 'can_bang' && (gd.familyBar?.thuGian ?? 0) < 45) {
+      const kh = (a: number, b: number) => Math.max(0, ...K.filter((k) => k.loai === 'choi_tu_do').map((k) => Math.min(k.den, b) - Math.max(k.tu, a)));
+      if (kh(420, 720) < 45 || kh(720, 1110) < 45) them('K40', 'cung', `tự chơi liền: sáng ${kh(420, 720)}, chiều ${kh(720, 1110)} phút`, o);
+      if (choiCT(K) > 270) them('K40', 'mem', `cuối tuần còn ${choiCT(K)} phút tự chơi, muốn khoảng 120`, o);
+    }
     // K34 ngày còn nhiều chỗ mà không có gì
     if (hoc && t.muc === 'thoang' && !palThem && K.some((k) => k.loai === 'choi_tu_do' && k.tu >= hoc.ra && dai(k) >= 100)) trongNhieu++;
   }
@@ -219,6 +243,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
   }
 }
 
+const choiCT = (K: Khoi[]) => K.filter((k) => k.loai === 'choi_tu_do' && dai(k) > 20).reduce((a, k) => a + dai(k), 0);
 function kiemDuaDon(yc: YeuCau, kq: KetQua, pa: PhuongAn, them: Function) {
   if (yc.cacCon.length < 2 || !pa.tuan.some((t) => t.loai === 'thuong' || t.loai === 'thi')) return; const n = yc.giaDinh.soNguoiDua;
   const lop = yc.cacCon.flatMap((c) => c.lopNgoai.filter((l) => l.aiDua !== 'tu_di').flatMap((l) => [{ c: c.id, d: l.ngay, a: l.batDau - (l.diDen ?? 0), b: l.batDau, dd: l.diaDiem, t: l.ten }, { c: c.id, d: l.ngay, a: l.ketThuc, b: l.ketThuc + (l.diVe ?? 0), dd: l.diaDiem, t: l.ten }]));
@@ -255,7 +280,7 @@ function kiemKeHoach(yc: YeuCau, kq: KetQua, them: Function) {
       const yt = new Set<string>(UT.get(mt.ut)?.yeu_to ?? []); const ren = kh.hoatDong.filter((h) => h.bienThe && [...yeuToChinh(h.bienThe.split(':')[0]), ...yeuToPhu(h.bienThe.split(':')[0])].some((y) => yt.has(y)));
       if (!ren.length && yc.soTuan >= 4) them('K20', 'mem', `không có hoạt động nào hỗ trợ mục tiêu ${mt.ut} ngoài buổi của đợt`, { con: hs.id });
     }
-    if (yc.soTuan >= 12 && yc.tuyChon?.viecNheTruCot !== false) {
+    if (yc.soTuan >= 8 && yc.tuyChon?.viecNheTruCot !== false) {
       const phu = new Set<string>(); for (const h of kh.hoatDong) if (h.bienThe) for (const t of truCot(h.bienThe.split(':')[0])) phu.add(t);
       for (const l of hs.lopNgoai) if (l.bienThe) for (const t of truCot(l.bienThe.split(':')[0])) phu.add(t);
       for (const t of new Set([...HD.keys()].flatMap((h) => [...truCot(h)]))) if (!phu.has(t) && !kh.truCotTrong.some((x) => x.truCot === t || t.includes(x.truCot) || x.truCot.includes(t))) them('K24', 'mem', `trụ cột ${t} trống mà không nói lý do`, { con: hs.id });

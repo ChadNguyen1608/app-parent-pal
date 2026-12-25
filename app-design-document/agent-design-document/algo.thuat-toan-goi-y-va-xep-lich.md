@@ -7,6 +7,7 @@
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **v0.8 (25/12, D-107):** kế hoạch mặc định 2 tháng có mốc (5.14); ngân sách tháng và đề xuất mua đồ (4.8); cuối tuần khoảng 2 giờ tự chơi, còn lại có hoạt động (5.11); buổi cần tập trung không dài hơn một phiên của lớp (4.2); đóng CH-19 (QD-54 đến QD-58).
 - **v0.7 (25/12):** trẻ nào cũng có Mục Tiêu Phát Triển, kể cả lớp 1–3 (QD-49, 4.0 và 4.7); một đề xuất kèm lựa chọn (QD-50); công thức thùng tải (QD-51, 5.7); kế hoạch dài kiểm đều theo từng tuần (QD-52, 5.13); không trùng giờ, không trùng nội dung, bớt gì khi thiếu giờ (QD-53, 5.12). Nguồn: 3 ca thử với chủ sản phẩm 24–25/12, D-103 đến D-105.
 - **Vị trí:** `app-design-document/agent-design-document/`, cạnh `algo.quy-tac-lap-lich.md`. Bản sao trên project Parent-Pal: `algo.thuat-toan-goi-y-va-xep-lich.md`.
 - **Đầu vào:** `app-design-document/agent-design-document/algo.dau-vao-goi-y-xep-lich.md` (mã DV-). **Loại tư vấn nào dùng trường nào:** `algo.hop-dong-pal-thuat-toan.md` (QD-46). **Dữ liệu từ kho, trạng thái HO- và cách đọc dữ liệu:** Phụ lục A cuối file này (thay cho `handoff-du-lieu-thuat-toan-goi-y-xep-lich-v3.md`, đã xóa 15/12/2026).
@@ -177,6 +178,15 @@ Trẻ nào cũng có mục tiêu, kể cả khi bố mẹ không nêu.
 
 ---
 
+### 4.8 Ngân sách và đề xuất mua đồ (QD-55)
+
+- App **không hỏi thu nhập** (DV-R06). App chỉ hỏi nhà dành bao nhiêu mỗi tháng cho hoạt động của các con. Bản giả lập suy ra số này từ thu nhập × 5–10%.
+- Ngân sách chưa gồm tiền lớp học thêm đã đăng ký [suy ra]. Mỗi tháng tính 4 tuần. Cộng tiền theo **giá cận trên**.
+- Mỗi hoạt động có hai loại tiền: mua đồ một lần và chi mỗi tháng (`packages/algo/data/chi-phi.v1.json`, lấy từ ghi chú chi phí của kho). Đồ nhà đã có thì tính 0.
+- **Con thích mà nhà chưa có đồ thì đề xuất mua**, nêu tên món và khoảng giá, và giữ tiền cho món này trước. Vượt ngân sách thì vẫn đề xuất mua; trong lúc chờ, lịch dùng hoạt động gần giống.
+- [suy ra] Hoạt động chỉ để thử hoặc để vận động: mỗi tháng tối đa một món mới, giá không quá 20% ngân sách tháng.
+- Chưa có số tiền thì dùng mức chi 0–3 như trước.
+
 ## 5. Lớp xếp lịch
 
 ### 5.1 Standard bar và Family bar (QD-14, QD-16, QD-34)
@@ -315,6 +325,7 @@ khoảng trống dùng được
 
 **Giới hạn chống nhồi nhét** [MĐ]:
 - Giữ phần **chơi tự do không lấp** mỗi ngày: ngày đi học ít nhất 30–45 phút, cuối tuần ít nhất 2 giờ. Gia đình ưu tiên phát triển thì phần này giảm trước, nhưng **không dưới 30 phút** mỗi ngày đi học (QD-53). Hè theo Family bar của gia đình cho ngày hè.
+- **Cuối tuần** (QD-56): khoảng 2 giờ tự chơi theo sở thích, chia hai khoảng liền: một khoảng buổi sáng, một khoảng buổi chiều. Phần còn lại có hoạt động. [suy ra] Làm bài tập đầu buổi sáng; nghỉ trưa 45 phút đến lớp 5, 30 phút từ lớp 6; nghỉ ít nhất 15 phút giữa hai hoạt động lấp thêm; tối đa 2 hoạt động buổi sáng, 4 buổi chiều, 1 buổi tối, cả ngày không quá 7; ưu tiên một việc ngoài trời buổi chiều. Gia đình đặt thư giãn từ 45% trở lên thì không áp dụng.
 - **Số hoạt động có cấu trúc** Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2. Con trống cả buổi chiều (từ 4 giờ [MĐ]) và thùng còn Thoáng hoặc Đầy dần thì thêm được một hoạt động nữa (D-105). Không tính lịch cố định, khối bài tập buổi tối, buổi nhóm B, nền sức khỏe và nếp sinh hoạt. Nếp sinh hoạt nhận biết bằng cờ `la_nep` (QD-43): `la_nep = true` thì không tính vào giới hạn này, nhưng vẫn chiếm giờ trên lịch và tính vào Family bar theo `khoi_lich`.
 - **Thời lượng một buổi** khi so với khoảng trống = `s_min` + chuẩn bị + dọn dẹp + `phut_tam_sau` (chưa tính đi lại); dọn dẹp không gồm tắm.
 - Không cắt ngắn hoạt động xuống dưới thời lượng tối thiểu để lấp chỗ. Biến thể ngắn 5–10 phút (`bien_the_ngan`) chỉ dùng khi bố mẹ hỏi.
@@ -371,6 +382,14 @@ Hoạt động không vừa khung bị dời sang ngày khác hoặc để sau, 
 **Thời gian bố mẹ muốn ngắn hơn đợt** (ví dụ 1 tháng, đợt 8 tuần): Pal đưa hai gói, bớt nội dung cho vừa thời gian, hoặc kéo dài cho đủ đợt.
 
 ---
+
+### 5.14 Kế hoạch hai tháng và mốc xem lại (QD-54)
+
+- Kế hoạch mặc định dài **8 tuần học**; tuần Tết, tuần đi xa không tính và được bù ở cuối.
+- Cứ **2 tuần học** có một mốc: tuần 2 và 6 xem nhanh, tuần 4 hết chặng, tuần 8 kết thúc.
+- Mỗi mốc ghi: bài của đợt đã học; vài dấu hiệu để bố mẹ nhìn; làm gì khi đã thấy và khi chưa thấy.
+- Dấu hiệu của mục tiêu lấy từ mục "Cuối đợt, con có thể" của giáo trình. Dấu hiệu của hoạt động lấy từ `cach_nhan_biet_xong` của giai đoạn. Không tự viết dấu hiệu mới.
+- Mốc chỉ để quyết định đi tiếp hay ở lại. **Không chấm điểm**, không so với trẻ khác. Chưa thấy dấu hiệu thì ở lại thêm 1–2 tuần và làm dễ hơn, không thêm buổi.
 
 ## 6. Vòng đời hoạt động: giai đoạn, mục tiêu, khi nào đổi (QD-28)
 
@@ -525,6 +544,11 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-51 | (25/12, D-104) Công thức và sức chứa thùng tải (5.7) làm mặc định để chạy thử |
 | QD-52 | (25/12, D-104) Kế hoạch dài phải đủ chỗ ở từng tuần, không chỉ đủ tổng số buổi (5.13); đợt dài hơn thời gian bố mẹ muốn thì đưa hai gói |
 | QD-53 | (25/12, D-103 đến D-105) Không trùng giờ, không trùng nội dung. Thiếu giờ thì bớt phần gia đình ưu tiên thấp nhất; chơi tự do không dưới 30 phút mỗi ngày đi học |
+| QD-54 | (25/12, D-107) Kế hoạch mặc định 2 tháng, có mốc xem lại (5.14) |
+| QD-55 | (25/12, D-107) Dùng ngân sách tháng; con thích mà chưa có đồ thì đề xuất mua (4.8) |
+| QD-56 | (25/12, D-107) Cuối tuần khoảng 2 giờ tự chơi chia sáng, chiều; còn lại có hoạt động (5.11) |
+| QD-57 | (25/12, D-107) Buổi cần tập trung không dài hơn một phiên học ở nhà của lớp (F4: 30, 40, 45 phút, chưa tính chuẩn bị và dọn). Trẻ nhỏ dùng biến thể ngắn hơn |
+| QD-58 | (25/12, D-107, đóng CH-19) Mỗi trụ cột có ít nhất một việc nhẹ 5–15 phút. [suy ra] Áp từ kế hoạch 8 tuần, vì 2 tháng là độ dài mặc định |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
@@ -532,7 +556,7 @@ Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04
 
 ## 10. Câu hỏi còn chờ chủ sản phẩm
 
-- **CH-19:** kế hoạch từ 3 tháng có cần ít nhất một việc nhẹ (5–15 phút, nếp sẵn có trong nhà) cho mỗi trụ cột không? Đề xuất: có; chỉ để trống khi kho không có hoạt động hợp, và nói lý do.
+- Không còn câu hỏi mở về việc nhẹ: CH-19 đã chốt "có" ngày 25/12 (QD-58).
 
 Riêng ngưỡng cứng giờ ngủ (QD-34) cần chuyên gia nhi xem trước khi phát hành (HO-16).
 
@@ -651,12 +675,12 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | HO-01 | Nét đặc điểm của hoạt động | P1 | ✅ `net`, `net_chinh`. Nét chính chỉ nét nội dung (QD-42) |
 | HO-02 | Cấp tương đồng CTD-1..7 | P1 | ✅ `knowledge.cap_tuong_dong.v1.json`; script tham chiếu `cap-tuong-dong.py` |
 | HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
-| HO-04 | Biến thể | P1 | ✅ 163 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, còn lại là biến thể mặc định tối thiểu) |
+| HO-04 | Biến thể | P1 | ✅ 176 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, còn lại là biến thể mặc định tối thiểu) |
 | HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
 | HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` đã xóa khỏi kho 24/12/2026 (D-97) |
 | HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |
 | HO-08 | Family bar | P1 | Quy tắc D0–D6; tham số TS-16 chưa có nguồn |
-| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 85 giai đoạn cho 51 biến thể; `moc_tim_hieu` ở cả 163 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
+| HO-09 | Giai đoạn, thời lượng, mốc tìm hiểu | P1 | ✅ 114 giai đoạn cho 64 biến thể; `moc_tim_hieu` ở cả 163 biến thể. Biến thể mặc định chưa có giai đoạn (QD-45) |
 | HO-10 | Nếm thử tháng đầu | P2 | `nhom_trai_nghiem` có ở 73/106 hoạt động; 33 hoạt động để trống có chủ đích (việc rèn hằng ngày, không vào nếm thử và xoay nhóm, vẫn được gợi ý) |
 | HO-11 | Dải chi phí và môi trường | P2 | ✅ `space` đủ 106/106 |
 | HO-12 | Trẻ 0–5 tuổi | P3 | Chưa |

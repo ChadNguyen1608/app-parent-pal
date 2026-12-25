@@ -1,5 +1,7 @@
 /** Lớp cứng và chế độ trông. */
 import { kho, type BienThe } from './du-lieu.ts';
+import { giaThangDau } from './chi-phi.ts';
+import { phienToiDa } from './chung.ts';
 import type { CheDoTrong, GiaDinh, HoSoCon } from './types.ts';
 
 export interface UngVien { bt: BienThe; dieuKien?: string }
@@ -39,11 +41,16 @@ export function phuHop(c: HoSoCon, b: BienThe): number {
   return c.tuoi === tu || (b.tuoi_den !== null && c.tuoi === den) ? 1 : 0;
 }
 
+export const VUOT_CHI = 'vượt mức chi của nhà';
+/** F4 mở rộng: việc cần tập trung không dài hơn một phiên học ở nhà của lớp (30/40/45 phút). */
+const qua = (c: HoSoCon, b: BienThe) => b.loai_tai === 'dau_oc' && (b.hon_hop_ren_luyen ?? 0) >= 50 && b.s_min > phienToiDa(c);
+
 /** null = bị loại bởi lớp cứng; chuỗi = lý do. */
 export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
   const thu = b.thu_co_dieu_kien_tu;
   if (/anh chị em/i.test(b.ten) && !anhEm.get(c)?.co) return 'cần có anh chị em cùng chơi';
   if (/chuẩn bị vào lớp 1/i.test(b.ten) && c.lop >= 1) return 'đã vào lớp 1';
+  if (/\(lớp 1\)/i.test(b.ten) && c.lop > 1) return 'dành cho lớp 1';
   if (/em nhỏ/i.test(b.ten) && !anhEm.get(c)?.emNho) return 'cần có em nhỏ trong nhà';
   if (b.tuoi_den !== null && c.tuoi > b.tuoi_den) return 'ngoài độ tuổi của biến thể';
   if (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu && !(thu !== null && c.tuoi >= thu && b.dieu_kien_thu)) return 'chưa đến tuổi';
@@ -58,7 +65,8 @@ export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
   }
   if (b.dieu_kien_tranh.some((x) => c.dieuKienTranh.includes(x))) return 'thuộc điều kiện cần tránh';
   if (c.khongThich.includes(b.ma_hd) || c.khongThich.includes(b.ma)) return 'con không thích';
-  if ((b.cost_level ?? 0) > g.mucChi) return 'vượt mức chi của nhà';
+  if (qua(c, b)) return 'một buổi dài hơn sức tập trung của lớp con';
+  if (g.nganSachThang === undefined ? (b.cost_level ?? 0) > g.mucChi && !g.doDaCo?.includes(b.ma_hd) : giaThangDau(g, b) > g.nganSachThang) return VUOT_CHI;
   return null;
 }
 

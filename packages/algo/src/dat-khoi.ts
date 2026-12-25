@@ -2,6 +2,8 @@ import type { BienThe } from './du-lieu.ts';
 /** Đặt khối vào chỗ trống theo 5.7, 5.11, C3, C5, C6. */
 import { chen, khoangHo, khoi, laHocThuan, phienToiDa, phutChoi, tron5, viPhamC3, type KhoiTrong, type Khoang } from './chung.ts';
 import type { BienThe } from './du-lieu.ts';
+import { soCua } from './chi-phi.ts';
+import { tenHienThi } from './ten.ts';
 import { choDat, cheDo, ngoaiTroi, trongNha } from './loc-cung.ts';
 import { MAN_HINH, sucChua, tinhThung } from './thung.ts';
 import type { Khung, LoaiTuan } from './khung.ts';
@@ -14,6 +16,10 @@ export interface Ngay extends Khung {
   daCo: Set<string>;
   soCauTruc: number;
   loaiTuan: LoaiTuan;
+  /** Chặng 4 tuần, cũng là tháng tính ngân sách. */
+  chang: number;
+  /** Giờ tự chơi giữ riêng (cuối tuần): không đặt hoạt động vào đây. */
+  giu?: [number, number][];
 }
 
 export interface Muc {
@@ -32,6 +38,8 @@ export interface Muc {
   canBoMe?: boolean;
   /** Khung giờ bắt đầu mong muốn (hè, việc nhẹ). */
   trongKhung?: [number, number];
+  /** Nghỉ ít nhất bấy nhiêu phút trước và sau một hoạt động khác. */
+  dem?: number;
 }
 
 /** Vận động nền buổi ngắn (≤ 20') không tính vào giới hạn hoạt động có cấu trúc [suy ra]. */
@@ -77,6 +85,7 @@ function gioNeo(n: Ngay, bt: BienThe, dai: number): number[] | null {
 export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: number; den: number }): KhoiTrong | null {
   const bt = m.bt;
   if (bt && n.daCo.has(bt.ma_hd)) return null;
+  if (bt && (!soCua(g).duoc(bt, n.chang) || (['kham_pha', 'nen'].includes(m.vaiTro) && !soCua(g).duocThu(bt, n.chang)))) return null;
   if (bt?.loai_ngay === 'cuoi_tuan' && n.d < 5) return null;
   const hocThuan = m.loai === 'buoi_dot' || (m.honHop[0] >= 60 && m.loaiTai === 'dau_oc');
   const manHinh = bt?.dung_man_hinh === 'chinh';
@@ -114,7 +123,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
         // Ngày hè ở nhà: ưu tiên nhịp một việc buổi sáng, một việc buổi chiều.
         if (n.loaiTuan === 'he' && !m.trongKhung && m.loai === 'hoat_dong') thu.push(540, 900, 960);
         const uu = m.trongKhung ? Math.max(s, m.trongKhung[0]) : !n.diHoc && s < 570 ? 570 : s;
-        thu.push(uu, s, s + 15, s + 30, s + 60, ...(m.loaiTai === 'the_chat' ? n.ds.filter((k) => k.loai === 'an').map((k) => tron5(k.den + 30)) : []), 870, 960, 1140, 1200, tron5(Math.min(tb, hi - dai) - 4));
+        thu.push(uu, s, s + 15, s + 30, s + 60, ...(m.loaiTai === 'the_chat' ? n.ds.filter((k) => k.loai === 'an').map((k) => tron5(k.den + 30)) : []), 870, 960, 1140, 1200, ...(n.giu ?? []).flatMap(([x, y]) => [y, y + 5, x - dai]), ...(m.dem ? n.ds.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap').flatMap((k) => [tron5(k.den + m.dem!), k.tu - m.dem! - dai]) : []), tron5(Math.min(tb, hi - dai) - 4));
       }
     }
     for (const tu of thu) {
@@ -122,6 +131,8 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
       if (tu < lo || den > hi || den - tu < m.daiToiThieu || !tod.some(([x, y]) => tu >= x && tu < y)) continue;
       // Không vận động ngay sau bữa ăn [suy ra].
       if (!dung && m.loaiTai === 'the_chat' && n.ds.some((k) => k.loai === 'an' && tu >= k.tu && tu < k.den + 30)) continue;
+      if (m.loai !== 'nep' && n.giu?.some(([x, y]) => tu < y && den > x)) continue;
+      if (m.dem && n.ds.some((k) => (k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'bai_tap') && tu < k.den + m.dem! && den + m.dem! > k.tu)) continue;
       if (!neo && m.trongKhung && (tu < m.trongKhung[0] || tu > m.trongKhung[1])) continue;
       if (tranhNang && tu < 960 && den > 600 && !(trongNha(bt!) && !ngoaiTroi(bt!))) {
         if (!trongNha(bt!)) continue;
@@ -150,7 +161,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
       }
       if (phutChoi(moi) < san || viPhamC3(moi).length > soC3) continue;
       n.ds = moi;
-      if (bt) n.daCo.add(bt.ma_hd);
+      if (bt) { n.daCo.add(bt.ma_hd); soCua(g).ghi(bt, n.chang, c.id, tenHienThi(bt), false, true, ['kham_pha', 'nen'].includes(m.vaiTro)); }
       if (tinhGioiHan(k)) n.soCauTruc++;
       return k;
     }
@@ -166,7 +177,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
   const ph = n.ds.filter((k) => k.loai === 'phuc_hoi').pop();
   const raTruong = Math.max(0, ...n.ds.filter((k) => k.loai === 'truong').map((k) => k.den));
   const san = Math.max(ph?.den ?? 0, raTruong, n.thucDay + (n.diHoc ? 0 : 60));
-  let moc = n.diHoc ? [toi?.den ?? 1140, san] : [540, 840, toi?.den ?? 1140, san];
+  let moc = n.diHoc ? [toi?.den ?? 1140, san] : [480, 540, 840, toi?.den ?? 1140, san]; // Cuối tuần làm bài đầu buổi sáng để phần còn lại liền mạch.
   const phien = (tong: number): number[] => {
     const so = Math.ceil(tong / phienToiDa(c));
     const ra: number[] = [];

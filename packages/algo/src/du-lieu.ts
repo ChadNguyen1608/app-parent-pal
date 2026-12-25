@@ -13,8 +13,8 @@ export interface BienThe {
   vung_chiu_tai: string[]; dieu_kien_tranh: string[]; contra: string; equipment: string; cost_level: number; space: number;
   moc_tim_hieu: number | null; nhom_trai_nghiem: string[] | null; to_chuc: string | null; tinh_chat: string | null; dong_tinh: string | null; age_min: number; age_max: number | null;
 }
-export interface GiaiDoan { ma: string; ma_bien_the: string; thu_tu: number; nhip_mac_dinh: number; thoi_luong_du_kien: number | null; phut_th: string | number | null; phut_thcs: string | number | null; phut_thpt: string | number | null; thoi_gian_chuan_bi: number | null; thoi_gian_don_dep: number | null }
-export interface Dot { ma: string; cap: 'MN' | 'TH' | 'THCS' | 'THPT'; ten: string; thang: [number, number] | null; so_tuan: number; phut: [number, number]; buoi_moi_tuan: number; ut: string[]; he: boolean; nhom_b: boolean }
+export interface GiaiDoan { ma: string; ma_bien_the: string; thu_tu: number; ten: string; cach_nhan_biet_xong: string | null; nhip_mac_dinh: number; thoi_luong_du_kien: number | null; phut_th: string | number | null; phut_thcs: string | number | null; phut_thpt: string | number | null; thoi_gian_chuan_bi: number | null; thoi_gian_don_dep: number | null }
+export interface Dot { ma: string; cap: 'MN' | 'TH' | 'THCS' | 'THPT'; ten: string; thang: [number, number] | null; so_tuan: number; phut: [number, number]; buoi_moi_tuan: number; ut: string[]; he: boolean; nhom_b: boolean; dau_hieu?: string[]; bai?: [number, string][] }
 export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]; muc_theo_cap: Record<string, string> }
 
 export interface Kho {

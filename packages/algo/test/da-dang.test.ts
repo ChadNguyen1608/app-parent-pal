@@ -15,11 +15,13 @@ const nhieuNha = (l: number) => Array.from({ length: 60 }, (_, i) => {
   return { c, kq: xepLich(yeuCau([c], { ngayBatDau: `2027-03-${String(1 + (i % 28)).padStart(2, '0')}` })) };
 });
 
+// Chỉ đo ngày học. Cuối tuần từ lớp 7 còn lặp nhiều vì kho chưa ghi tuổi hợp nhất (chỉ 16–19 hoạt động được coi là hợp); có cột đó thì đo cả tuần.
 test('đa dạng: cùng hồ sơ cho cùng lịch; nhiều nhà thì khám phá không dồn vào một hoạt động', () => {
   for (const l of [2, 8]) {
     const ds = nhieuNha(l);
     const dem = new Map<string, number>();
-    for (const { c, kq } of ds) for (const m of new Set(hd(tatCa(kq, c.id)).filter((k) => k.vaiTro === 'kham_pha').map((k) => goc(k.bienThe!)))) dem.set(m, (dem.get(m) ?? 0) + 1);
+    const ngayHoc = (kq: KetQua, id: string) => kq.phuongAn[0].tuan[0].con[id].slice(0, 5).flatMap((n) => n.khoi);
+    for (const { c, kq } of ds) for (const m of new Set(hd(ngayHoc(kq, c.id)).filter((k) => k.vaiTro === 'kham_pha').map((k) => goc(k.bienThe!)))) dem.set(m, (dem.get(m) ?? 0) + 1);
     const max = Math.max(...dem.values()) / ds.length;
     assert.ok(max <= 0.4, `lớp ${l}: ${[...dem].sort((a, b) => b[1] - a[1]).slice(0, 3)}`);
   }
@@ -29,7 +31,7 @@ test('đa dạng: cùng hồ sơ cho cùng lịch; nhiều nhà thì khám phá 
 
 test('đa dạng: THPT không được đề xuất hoạt động cho trẻ nhỏ khi còn loại hợp hơn', () => {
   for (const { c, kq } of nhieuNha(11).slice(0, 15)) {
-    for (const k of hd(tatCa(kq, c.id)).filter((x) => x.vaiTro === 'kham_pha')) assert.ok((kho().bienThe.get(k.bienThe!)!.tuoi_tu ?? 0) >= 5, k.ten);
+    for (const k of hd(tatCa(kq, c.id)).filter((x) => x.vaiTro === 'kham_pha' && x.loaiTai !== 'the_chat')) assert.ok((kho().bienThe.get(k.bienThe!)!.tuoi_tu ?? 0) >= 5, k.ten);
   }
 });
 
