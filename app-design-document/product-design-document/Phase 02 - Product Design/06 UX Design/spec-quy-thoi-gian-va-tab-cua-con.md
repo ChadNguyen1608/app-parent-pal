@@ -32,7 +32,7 @@ Thanh dưới có 3 tab:
 
 ## 2. Quỹ thời gian: 6 nhóm
 
-> **26/12/2026 (QD-70):** bảng 6 nhóm dưới đây dùng để nhập số liệu và cảnh báo. Khi hiện Family bar thì gộp thành 5 phần: Ngủ; Sinh hoạt (ăn, tắm, di chuyển); Học tập (cả giờ ở trường, bài tập, học ở nhà); Rèn luyện (hoạt động đề xuất, học thêm, tập luyện, chơi cả nhà cuối tuần); Giải trí (chơi tự do kể cả màn hình, nghỉ ở nhà). Chỗ nào khác nhau thì theo `algo.quy-tac-lap-lich.md` mục D.
+> **26/12/2026 (QD-70):** bảng 6 nhóm dưới đây dùng để nhập số liệu và cảnh báo. Khi hiện Family bar thì gộp thành 5 phần: Ngủ; Sinh hoạt (ăn, tắm, di chuyển); Học tập (cả giờ ở trường, bài tập, học ở nhà); Rèn luyện (hoạt động đề xuất, học thêm, tập luyện, chơi cả nhà cuối tuần); Giải trí (chơi tự do kể cả màn hình, nghỉ ở nhà). Thanh hiện cả Sinh hoạt, mỗi phần ghi số giờ và phần trăm giờ thức; Ngủ ghi riêng (QD-74). Chỗ nào khác nhau thì theo `algo.quy-tac-lap-lich.md` mục D.
 
 | Nhóm | Gồm | Không gồm |
 |---|---|---|

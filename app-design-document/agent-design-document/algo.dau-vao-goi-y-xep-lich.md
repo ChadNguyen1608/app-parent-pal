@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 26/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **26/12 (lần 2):** DV-C02 thêm cờ lớp chỉ học hè (QD-76).
 - **26/12:** DV-B09 có tỷ lệ cho ba loại ngày, định nghĩa mới (QD-70, QD-71).
 - **25/12 (lần 3):** thêm DV-B12 cuối tuần bố mẹ chơi cùng (QD-68).
 - **25/12 (lần 2):** thêm DV-A13 kỹ năng con đã có, trong đó câu về bơi bắt buộc từ 6 tuổi (QD-63); DV-A14 xem trước bài (QD-62).
@@ -100,7 +101,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | Mã | Trường | Giá trị | Cần cho | Mặc định khi thiếu | Cách thu | Kiểm hợp lệ |
 |---|---|---|---|---|---|---|
 | DV-C01 | Thời khóa biểu ở trường | giờ vào, giờ tan theo ngày; học một hay hai buổi; **giờ con thực sự ra khỏi trường** nếu khác giờ tan (bán trú, chờ đón) | L | — (bắt buộc) | Ảnh thời khóa biểu hoặc nhập tay; hỏi thêm "Con thường được đón lúc mấy giờ?" | Mỗi ngày đi học có giờ vào và giờ ra |
-| DV-C02 | Học thêm, CLB, hoạt động ngoài nhà | tên, ngày trong tuần, **giờ bắt đầu, giờ kết thúc**, địa điểm, khóa (từ ngày đến ngày), **đi lại** | L | Không có | "Con có đi học thêm hay CLB nào không?" Khi có: hỏi ngay DV-B04, DV-B05 cho đoạn đến và đoạn về (DV-R11) | Có giờ kết thúc; có địa điểm thì phải có DV-B05 |
+| DV-C02 | Học thêm, CLB, hoạt động ngoài nhà | tên, ngày trong tuần, **giờ bắt đầu, giờ kết thúc**, địa điểm, khóa (từ ngày đến ngày; lớp chỉ học hè thì ghi rõ, QD-76), **đi lại** | L | Không có | "Con có đi học thêm hay CLB nào không?" Khi có: hỏi ngay DV-B04, DV-B05 cho đoạn đến và đoạn về (DV-R11) | Có giờ kết thúc; có địa điểm thì phải có DV-B05 |
 | DV-C03 | Kỳ kiểm tra, nghỉ lễ, sự kiện gia đình | ngày | L | Lịch năm học của tỉnh (DV-A03) | Tự lấy; bố mẹ bổ sung | — |
 | DV-C04 | Việc cô giao có hạn | việc, hạn | L Đ | Không có | Con chụp sổ khi về nhà (G3) | Được làm trong khối bài tập buổi tối (DV-C06) |
 | DV-C05 | Giờ ngủ, giờ dậy hiện tại | giờ | L | Tính từ giờ vào học (G1) | "Con thường đi ngủ và dậy lúc mấy giờ?" | Kiểm với mức khuyến nghị (C1) và ngưỡng cứng (DV-B09); dưới C1 thì dòng trạng thái, không chặn; dưới ngưỡng cứng thì hỏi lại |
