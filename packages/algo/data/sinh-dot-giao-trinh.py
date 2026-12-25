@@ -34,8 +34,12 @@ for f, cap in (('05-giao-trinh-mam-non', 'MN'), ('06-giao-trinh-tieu-hoc', 'TH')
         ut = sorted(ma_ut.get(ma, set())); suy = False
         if not ut:
             ut = [u for t, u in TEN_UT if ten.startswith(t)]; suy = bool(ut)
+        # Dấu hiệu cuối đợt: mục "Cuối đợt, con có thể" của giáo trình, bỏ phần hoàn cảnh thường thấy.
+        muc = re.search(r'\*\*Cuối[^\n]*con có thể[^\n]*\n((?:- [^\n]*\n)+)', part)
+        dau = [re.split(r'\s*(?:\(thường thấy|\(Thường thấy|\.\s*Thường thấy|Thường thấy|,\s*thường thấy)', x[2:])[0].replace('**', '').strip().rstrip('.') + '.' for x in muc[1].strip().split('\n')] if muc else []
+        bai = [(int(a), b.strip()) for a, b in re.findall(r'#### Bài \d+ \(tuần (\d+)[^)]*\): ([^\n]*?) — ', part)]
         out.append({'ma': ma, 'cap': cap, 'ten': ten or rest, 'ky_nang_kem': kem or None, 'thang': [int(th[1]), int(th[2] or th[1])] if th else None,
-                    'so_tuan': int(tuan[1]) if tuan else 8, 'phut': PHUT.get(ma) or [int(ph[1]), int(ph[2] or ph[1])] if ph else [15, 20], 'buoi_moi_tuan': 1,
+                    'so_tuan': int(tuan[1]) if tuan else 8, 'phut': PHUT.get(ma) or [int(ph[1]), int(ph[2] or ph[1])] if ph else [15, 20], 'buoi_moi_tuan': 1, 'dau_hieu': dau, 'bai': bai,
                     'ut': ut, 'ut_suy_ra': suy, 'he': 'Hè' in rest or 'hè' in rest or 'Sau thi' in rest, 'an_toan_mo_dau': ma.endswith('-0'),
                     'nhom_b': any(u.startswith('UT-B') for u in ut)})
 json.dump(out, open(os.path.join(os.path.dirname(__file__), 'dot-giao-trinh.v1.json'), 'w'), ensure_ascii=False, indent=1)

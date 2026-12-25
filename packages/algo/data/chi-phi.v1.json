@@ -1,0 +1,446 @@
+{
+ "HD01-01": {
+  "mon": "Dây nhảy",
+  "mua": [
+   50,
+   150
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "< 150.000đ"
+ },
+ "HD01-05": {
+  "mon": "Vợt, cầu",
+  "mua": [
+   300,
+   800
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "300.000 – 800.000đ (vợt, cầu)"
+ },
+ "HD01-05:tang": {
+  "mon": "Vợt, cầu",
+  "mua": [
+   300,
+   800
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "300.000 – 800.000đ (vợt, cầu)"
+ },
+ "HD01-11": {
+  "mon": "Vợt, bóng bàn",
+  "mua": [
+   200,
+   500
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "Vợt, bóng: thấp; bàn hoặc phí CLB: cần bổ sung"
+ },
+ "HD01-13": {
+  "mon": "Giày patin hoặc ván, đồ bảo hộ",
+  "mua": [
+   500,
+   1500
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "500.000 – 1.500.000đ (giày, bảo hộ)"
+ },
+ "HD01-14:day_khang_luc": {
+  "mon": "Dây kháng lực",
+  "mua": [
+   100,
+   250
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "Phí phòng tập theo tháng"
+ },
+ "HD01-14:gym": {
+  "mon": "Phòng tập",
+  "mua": null,
+  "thang": [
+   300,
+   800
+  ],
+  "uoc_tinh": true,
+  "ghi_chu_kho": "Phí phòng tập theo tháng"
+ },
+ "HD01-19": {
+  "mon": "Quả cầu",
+  "mua": [
+   20,
+   50
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Quả cầu vài chục nghìn đồng"
+ },
+ "HD02-01": {
+  "mon": "Sách (0 đồng nếu mượn thư viện)",
+  "mua": null,
+  "thang": [
+   0,
+   200
+  ],
+  "uoc_tinh": false,
+  "ghi_chu_kho": "0đ (thư viện) – dưới 200.000đ/tháng"
+ },
+ "HD02-02": {
+  "mon": "Sổ nhật ký",
+  "mua": [
+   30,
+   150
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "0 – 150.000đ"
+ },
+ "HD02-03:vua": {
+  "mon": "Bộ cờ vua",
+  "mua": [
+   100,
+   300
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "100.000 – 300.000đ (bộ cờ dùng nhiều năm)"
+ },
+ "HD02-03:tuong": {
+  "mon": "Bộ cờ tướng",
+  "mua": [
+   100,
+   300
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "100.000 – 300.000đ (bộ cờ dùng nhiều năm)"
+ },
+ "HD02-03:vay": {
+  "mon": "Bộ cờ vây",
+  "mua": [
+   100,
+   300
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "100.000 – 300.000đ (bộ cờ dùng nhiều năm)"
+ },
+ "HD02-03:the_co": {
+  "mon": "Bộ cờ",
+  "mua": [
+   100,
+   300
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "100.000 – 300.000đ (bộ cờ dùng nhiều năm)"
+ },
+ "HD02-04:doi_khang": {
+  "mon": "Bộ board game",
+  "mua": [
+   200,
+   600
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "200.000 – 600.000đ (bộ board game)"
+ },
+ "HD02-04:hop_tac": {
+  "mon": "Bộ board game",
+  "mua": [
+   200,
+   600
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "200.000 – 600.000đ (bộ board game)"
+ },
+ "HD02-04:uno": {
+  "mon": "Bộ Uno",
+  "mua": [
+   50,
+   150
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "200.000 – 600.000đ (bộ board game)"
+ },
+ "HD02-04:meo_no": {
+  "mon": "Bộ Mèo nổ",
+  "mua": [
+   100,
+   250
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "200.000 – 600.000đ (bộ board game)"
+ },
+ "HD02-04:co_ty_phu": {
+  "mon": "Bộ cờ tỷ phú",
+  "mua": [
+   100,
+   300
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "200.000 – 600.000đ (bộ board game)"
+ },
+ "HD02-04:bai_tay": {
+  "mon": "Bộ bài",
+  "mua": [
+   10,
+   30
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "200.000 – 600.000đ (bộ board game)"
+ },
+ "HD02-05": {
+  "mon": "Đồ thí nghiệm nhỏ",
+  "mua": null,
+  "thang": [
+   50,
+   200
+  ],
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 200.000đ/tháng"
+ },
+ "HD02-10:rubik": {
+  "mon": "Rubik",
+  "mua": [
+   50,
+   200
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Rubik, sách Sudoku: dưới 200.000đ"
+ },
+ "HD02-10:sudoku": {
+  "mon": "Sách Sudoku",
+  "mua": [
+   30,
+   100
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Rubik, sách Sudoku: dưới 200.000đ"
+ },
+ "HD02-10:tangram": {
+  "mon": "Bộ Tangram",
+  "mua": [
+   30,
+   100
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Rubik, sách Sudoku: dưới 200.000đ"
+ },
+ "HD02-11": {
+  "mon": "Sách tranh (0 đồng nếu mượn thư viện)",
+  "mua": null,
+  "thang": [
+   0,
+   150
+  ],
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Sách tranh 50.000 – 150.000đ hoặc thư viện"
+ },
+ "HD03-01": {
+  "mon": "Nhạc cụ nhỏ (ukulele, sáo)",
+  "mua": [
+   300,
+   1000
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "300.000đ (ukulele, sáo) – vài triệu (piano, guitar); thường thêm học phí hằng tháng"
+ },
+ "HD03-03": {
+  "mon": "Giấy, màu vẽ",
+  "mua": [
+   50,
+   200
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 200.000đ"
+ },
+ "HD03-03:so": {
+  "mon": "Sổ vẽ, bút",
+  "mua": [
+   30,
+   100
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 200.000đ"
+ },
+ "HD03-05": {
+  "mon": "Đất nặn, đất sét",
+  "mua": [
+   100,
+   400
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "100.000 – 400.000đ; lớp gốm tính riêng"
+ },
+ "HD03-06": {
+  "mon": "Giấy, keo, kéo",
+  "mua": [
+   30,
+   100
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 100.000đ"
+ },
+ "HD03-06:may_bay_giay": {
+  "mon": "",
+  "mua": null,
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 100.000đ"
+ },
+ "HD03-07": {
+  "mon": "Sổ, bút vẽ truyện",
+  "mua": [
+   30,
+   100
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 100.000đ"
+ },
+ "HD04-01": {
+  "mon": "Bộ lắp ráp cơ bản",
+  "mua": [
+   200,
+   500
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "0 – 500.000đ (khối gỗ rẻ; Lego Technic đắt hơn)"
+ },
+ "HD04-01:xep_coc": {
+  "mon": "Cốc giấy",
+  "mua": [
+   20,
+   50
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "0 – 500.000đ (khối gỗ rẻ; Lego Technic đắt hơn)"
+ },
+ "HD04-01:nha_la_bai": {
+  "mon": "Bộ bài",
+  "mua": [
+   10,
+   30
+  ],
+  "thang": null,
+  "uoc_tinh": true,
+  "ghi_chu_kho": "0 – 500.000đ (khối gỗ rẻ; Lego Technic đắt hơn)"
+ },
+ "HD04-01:xep_do": {
+  "mon": "",
+  "mua": null,
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "0 – 500.000đ (khối gỗ rẻ; Lego Technic đắt hơn)"
+ },
+ "HD04-02": {
+  "mon": "Bộ kit mạch điện",
+  "mua": [
+   500,
+   1500
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Từ 500.000đ (bộ kit); CLB STEM: mức 3"
+ },
+ "HD04-03": {
+  "mon": "Kim, chỉ, vải",
+  "mua": [
+   50,
+   100
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 100.000đ"
+ },
+ "HD04-04": {
+  "mon": "Bộ dụng cụ mộc nhỏ",
+  "mua": [
+   200,
+   500
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "200.000 – 500.000đ (bộ dụng cụ)"
+ },
+ "HD05-05": {
+  "mon": "Vốn ban đầu",
+  "mua": [
+   200,
+   500
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "200.000 – 500.000đ vốn khởi điểm"
+ },
+ "HD05-09": {
+  "mon": "Đồ góc bình yên",
+  "mua": [
+   50,
+   200
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Dưới 200.000đ"
+ },
+ "HD05-17": {
+  "mon": "Bình nước",
+  "mua": [
+   100,
+   200
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "Bình nước 100.000 – 200.000đ"
+ },
+ "HD06-03": {
+  "mon": "Mỗi chuyến cắm trại",
+  "mua": null,
+  "thang": [
+   300,
+   1500
+  ],
+  "uoc_tinh": false,
+  "ghi_chu_kho": "300.000 – 1.500.000đ"
+ },
+ "HD06-05": {
+  "mon": "Chậu, đất, hạt giống",
+  "mua": [
+   50,
+   200
+  ],
+  "thang": null,
+  "uoc_tinh": false,
+  "ghi_chu_kho": "50.000 – 200.000đ"
+ },
+ "HD06-06:mac_dinh": {
+  "mon": "Thức ăn, chăm vật nuôi",
+  "mua": null,
+  "thang": [
+   200,
+   1000
+  ],
+  "uoc_tinh": false,
+  "ghi_chu_kho": "200.000 – 1.000.000đ/tháng"
+ }
+}

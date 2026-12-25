@@ -14,6 +14,21 @@
    10
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói \"con không muốn ôm\" hoặc chọn cách chào khác (vẫy tay, khoanh tay chào, đập tay) khi không muốn ôm hôn.",
+   "Làm lại ba động tác \"Nói – Đi – Kể\" khi bố mẹ hỏi \"Nếu có ai làm con khó chịu, con làm gì?\".",
+   "Kể được với ít nhất một người lớn tin cậy (bố, mẹ, ông bà hoặc cô giáo) khi thấy khó chịu."
+  ],
+  "bai": [
+   [
+    1,
+    "Không ôm, mình vẫy tay"
+   ],
+   [
+    2,
+    "Nói – Đi – Kể"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -35,6 +50,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chỉ vào thẻ hoặc nói \"vui\", \"buồn\" (và có thể \"giận\", \"sợ\") khi được hỏi.",
+   "Nói một lý do rất ngắn gắn với cảm xúc (\"Con buồn vì bạn lấy xe\").",
+   "Chỉ ra cảm xúc của nhân vật trong truyện (\"Bạn thỏ buồn\").",
+   "Kể một lần \"con cũng thấy như vậy\" bằng một câu ngắn."
+  ],
+  "bai": [
+   [
+    1,
+    "Làm hai khuôn mặt, mẹ nói trước"
+   ],
+   [
+    2,
+    "Chọn thẻ vui hay buồn"
+   ],
+   [
+    3,
+    "Truyện, bạn ấy vui hay buồn"
+   ],
+   [
+    4,
+    "Thêm thẻ giận và sợ"
+   ],
+   [
+    5,
+    "Thú bông bị buồn"
+   ],
+   [
+    6,
+    "Truyện, điều gì làm bạn đổi cảm xúc"
+   ],
+   [
+    7,
+    "Con đoán cảm xúc của mẹ"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -58,6 +113,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Dừng lại khi nghe tín hiệu \"dừng\" trong trò chơi (nhạc tắt, \"đèn đỏ\").",
+   "Thở chậm một hơi khi được nhắc, hoặc làm theo bố mẹ.",
+   "Nói \"con giận\" hoặc \"con tức\" bằng lời, ít đánh hoặc ném hơn trước (không phải không bao giờ).",
+   "Chọn một cách làm khi giận (đòi lại bằng lời, ôm gấu, đi ra góc yên) khi bố mẹ gợi ý hai cách."
+  ],
+  "bai": [
+   [
+    1,
+    "Mẹ dừng – thở – nói trước"
+   ],
+   [
+    2,
+    "Đèn đỏ, đèn xanh"
+   ],
+   [
+    3,
+    "Dừng lại và thở khi nhạc tắt"
+   ],
+   [
+    4,
+    "Gấu giận, mẹ nghe trước"
+   ],
+   [
+    5,
+    "Đèn đỏ, đèn vàng, đèn xanh"
+   ],
+   [
+    6,
+    "Đổi tín hiệu, cả nhà cùng chơi"
+   ],
+   [
+    7,
+    "Con chọn cách giải quyết"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -81,6 +176,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Làm một phần việc trong việc chung và nói con làm gì (\"Con cất xe\").",
+   "Chờ lượt khi chơi 2 người, nghe \"đến lượt con\" và đưa mảnh cho người kia.",
+   "Dùng lời thay cho giật đồ ít lần hơn trước, ví dụ \"Con muốn chơi tiếp\" (với sự giúp đỡ của người lớn).",
+   "Chấp nhận một cách chia (chia lượt, đổi món) sau khi người lớn gợi ý."
+  ],
+  "bai": [
+   [
+    1,
+    "Cất đồ chơi cùng nhau, mẹ làm mẫu"
+   ],
+   [
+    2,
+    "Ghép tranh chung, bản dễ"
+   ],
+   [
+    3,
+    "Chờ lượt khi ghép tranh"
+   ],
+   [
+    4,
+    "\"Con muốn … Con buồn khi …\""
+   ],
+   [
+    5,
+    "Con tự nghĩ cách chia lượt"
+   ],
+   [
+    6,
+    "Tìm cách khác khi cùng muốn một món"
+   ],
+   [
+    7,
+    "Làm cùng người khác, bố mẹ lùi"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B08"
   ],
@@ -104,6 +239,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Thử một cách khác sau khi cách đầu chưa được, thay vì bỏ ngay.",
+   "Nói \"chưa được\" hoặc \"con thử lại\" thay vì chỉ khóc hoặc ném.",
+   "Nêu một ý của mình cho \"bước tiếp theo\" của nhân vật hoặc của việc đang làm (\"Chú thỏ nhảy qua\").",
+   "Chờ vài giây trước khi xin giúp, và xin giúp bằng lời (\"Mẹ chỉ con với\")."
+  ],
+  "bai": [
+   [
+    1,
+    "Mẹ thử lại cho con xem"
+   ],
+   [
+    2,
+    "Xây cầu cho xe đi qua, bản dễ"
+   ],
+   [
+    3,
+    "Hộp ghép hình ít mảnh"
+   ],
+   [
+    4,
+    "Truyện \"Và sau đó thì sao?\", bản dễ"
+   ],
+   [
+    5,
+    "Xây cầu, bản khó"
+   ],
+   [
+    6,
+    "Truyện bản khó và đồ chơi khác"
+   ],
+   [
+    7,
+    "Thử thách của con"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B07"
   ],
@@ -127,6 +302,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Dùng cùng một món đồ theo nhiều cách và đặt tên cho thứ con làm (\"Cái này là con tàu\").",
+   "Nhìn một hình ngẫu nhiên (vết màu) rồi nói nó giống gì và kể thêm một câu.",
+   "Chủ động làm một việc nhỏ giúp người khác cùng người lớn (\"Con tưới cây cho bà\").",
+   "Nói được một cảm xúc của người được giúp hoặc của mình khi cho đi (\"Bà vui\", \"Con thích\")."
+  ],
+  "bai": [
+   [
+    1,
+    "Hộp đồ vật bí mật, 3 món"
+   ],
+   [
+    2,
+    "Vẽ con vật từ vết màu, bản dễ"
+   ],
+   [
+    3,
+    "Giúp bà tưới cây"
+   ],
+   [
+    4,
+    "Hộp đồ vật bí mật, thêm yêu cầu"
+   ],
+   [
+    5,
+    "Chọn đồ chơi cũ để tặng"
+   ],
+   [
+    6,
+    "Tranh vết màu làm quà"
+   ],
+   [
+    7,
+    "Con tự chuẩn bị bình nước"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B07"
   ],
@@ -150,6 +365,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Gọi tên được vui, buồn, giận, sợ trên nét mặt trong tranh hoặc trên mặt người lớn, và chỉ ra một chi tiết (\"bạn ấy miệng xệ xuống\").",
+   "Nói được một điều một bạn trong truyện hoặc đồ chơi có thể đang nghĩ, dù khác với điều con nghĩ.",
+   "Kể tiếp một câu chuyện của mình khi được hỏi \"Rồi sao nữa?\", và sửa lại khi bố mẹ nhắc sai (\"Không phải, bạn ấy làm rơi cái cầu trượt cơ\").",
+   "Làm hoặc nói một việc nhỏ khi thấy người khác buồn (đưa gấu, hỏi \"Bạn có sao không?\"), dù chưa phải lần nào cũng làm."
+  ],
+  "bai": [
+   [
+    1,
+    "Mẹ nói cảm xúc của mình, chơi \"vui – buồn\""
+   ],
+   [
+    2,
+    "Gương mặt cảm xúc, đủ bốn thẻ"
+   ],
+   [
+    3,
+    "Hỏi lại cho con kể tiếp"
+   ],
+   [
+    4,
+    "Gấu bông bị buồn"
+   ],
+   [
+    5,
+    "Gấu bông, góc nhìn của bạn kia"
+   ],
+   [
+    6,
+    "Con làm người đoán với ông bà, anh chị"
+   ],
+   [
+    7,
+    "Giúp bạn khá hơn"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -171,6 +426,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Xếp đồ theo một luật (màu), rồi đổi sang luật khác (hình) khi bố mẹ nói \"Đổi luật\", và nói được luật mới.",
+   "Đổi vai hoặc kịch bản khi trò chơi bất ngờ thay đổi (\"Trời mưa rồi, mình đi nhà mới\"), không bỏ chơi.",
+   "Dừng tay, chờ nghe luật mới rồi mới làm, ít nhất trong lúc chơi (tự kiềm chế).",
+   "Chấp nhận một thay đổi nhỏ trong ngày (đổi món, đổi chỗ chơi) với ít khóc, la hơn so với đầu đợt, nhất là khi được báo trước."
+  ],
+  "bai": [
+   [
+    1,
+    "Đổi luật lần đầu"
+   ],
+   [
+    2,
+    "Con tự nói luật mới"
+   ],
+   [
+    3,
+    "Phân loại đổi luật, lần nữa"
+   ],
+   [
+    4,
+    "Đi chợ rồi trời mưa"
+   ],
+   [
+    5,
+    "Đổi luật bằng lời, không làm mẫu"
+   ],
+   [
+    6,
+    "Đổi giữa chừng nhiều lần, đổi vai với anh chị, ông bà"
+   ],
+   [
+    7,
+    "Kế hoạch B trong ngày thật"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B09"
   ],
@@ -194,6 +489,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Kể một việc trong ngày bằng 2–3 câu và kể tiếp khi được hỏi \"Rồi sao nữa?\".",
+   "Nói về hình trong truyện: chỉ, gọi tên, nói vì sao nhân vật buồn, đoán trang sau.",
+   "Đề nghị đổi đồ chơi bằng lời (\"Con đổi xe lấy gấu được không?\") và chấp nhận khi bạn nói \"không\".",
+   "Chọn một trong hai phương án và nói được một lý do (\"Con chọn áo xanh vì con thích\")."
+  ],
+  "bai": [
+   [
+    1,
+    "Giờ kể chuyện sau bữa tối"
+   ],
+   [
+    2,
+    "Đọc truyện đối thoại, chỉ hình và gọi tên"
+   ],
+   [
+    3,
+    "Hỏi vì sao và đoán trang sau"
+   ],
+   [
+    4,
+    "Đổi đồ chơi \"Con đổi gì lấy gì?\""
+   ],
+   [
+    5,
+    "Chọn một trong hai"
+   ],
+   [
+    6,
+    "Đổi đồ chơi với anh chị, bạn; con kể lại truyện"
+   ],
+   [
+    7,
+    "Kể cho ông bà nghe, tự đưa hai phương án"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B06"
   ],
@@ -217,6 +552,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chọn một trong hai (hoặc ba) lựa chọn an toàn và nói được một điều về lựa chọn đó (\"Con chọn áo xanh vì…\").",
+   "Dừng khi nghe tín hiệu và chờ nghĩ một chút trước khi làm (đèn đỏ), rồi đổi ý khi có tín hiệu mới (đèn vàng).",
+   "Bắt đầu việc dọn đồ chơi khi nghe nhạc và cố dọn xong trong lúc bài hát còn chạy.",
+   "Quay lại sửa lựa chọn, hoặc nói \"lần sau con chọn cái khác\" khi chọn chưa vừa ý."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn một trong hai, bố mẹ nghĩ thành tiếng"
+   ],
+   [
+    2,
+    "Dọn đồ trước khi hết bài hát"
+   ],
+   [
+    3,
+    "Đèn xanh – đèn đỏ, đèn chậm"
+   ],
+   [
+    4,
+    "Chọn rồi nhìn lại"
+   ],
+   [
+    5,
+    "Thêm đèn vàng và lựa chọn thứ ba"
+   ],
+   [
+    6,
+    "Con làm đèn, con chọn cho cả nhà"
+   ],
+   [
+    7,
+    "Lịch buổi tối bằng hình, con chọn thứ tự"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B10"
   ],
@@ -240,6 +615,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói được một điểm giống và một điểm khác giữa nhà mình và nhà khác (món ăn, cách chào, ngôn ngữ, ai sống chung) mà không gọi điểm khác là \"xấu\" hay \"lạ\".",
+   "Dùng lời tôn trọng khi nói về người khác (\"Bạn có tóc dài, mình có tóc ngắn\").",
+   "Đưa một chỉ dẫn rõ cho người khác (\"Xe vào hộp đỏ, gấu vào hộp xanh\") và chờ người đó làm.",
+   "Chấp nhận khi người khác làm khác chỉ dẫn của mình một chút, và hỏi \"Bạn cần giúp gì không?\"."
+  ],
+  "bai": [
+   [
+    1,
+    "Truyện về các gia đình khác nhau"
+   ],
+   [
+    2,
+    "Ai giống con, ai khác con?"
+   ],
+   [
+    3,
+    "Điểm khác về sở thích, vì sao người ta làm vậy"
+   ],
+   [
+    4,
+    "Gặp người khác, món khác, cách chào khác"
+   ],
+   [
+    5,
+    "Con làm người dẫn việc dọn đồ chơi"
+   ],
+   [
+    6,
+    "Simon nói, con làm Simon"
+   ],
+   [
+    7,
+    "Con dẫn nhiều người, mỗi người một cách"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": true,
@@ -261,6 +676,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chỉ đúng thẻ \"việc tiếp theo\" trong buổi sáng (đánh răng, mặc đồ, ăn sáng, đi học) và làm việc đó, ngày càng ít cần nhắc.",
+   "Kể lại vài chi tiết của một truyện vừa nghe hoặc hôm qua đã nghe (\"Con thỏ đi tìm cà rốt\"), có gợi ý nhỏ.",
+   "Nhớ tên vài thẻ hình (con vật, đồ vật, số) sau 1–2 ngày ôn ngắn, và nói \"con quên rồi\" mà không khóc.",
+   "Tự soạn một vài món đồ của mình theo hình (khăn, bình nước, áo khoác) để chuẩn bị đi học."
+  ],
+  "bai": [
+   [
+    1,
+    "Làm thẻ lịch hình buổi sáng, hai thẻ đầu"
+   ],
+   [
+    2,
+    "Lịch hình đủ 4 thẻ"
+   ],
+   [
+    3,
+    "Hỏi lại truyện đã đọc"
+   ],
+   [
+    4,
+    "Thẻ hình ôn ngắn, cách 2 ngày"
+   ],
+   [
+    5,
+    "Lịch hình có thời gian và tự soạn đồ"
+   ],
+   [
+    6,
+    "Con làm cô giáo, lịch ở nhà ông bà"
+   ],
+   [
+    7,
+    "Buổi sáng thử như đi học lớp 1"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B04"
   ],
@@ -284,6 +739,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói điều mình thấy (mô tả) tách khỏi điều mình nghĩ (đoán), và nói một điều mình thắc mắc.",
+   "Giải thích một câu \"vì sao\" ngắn cho điều mình nghĩ (\"Con nghĩ bạn buồn vì bạn khóc\").",
+   "Hỏi \"Ai làm ra cái này?\" và \"Họ muốn mình làm gì?\" khi xem một vỏ hộp, tờ rơi, quảng cáo.",
+   "Nói \"Con chưa chắc\" hoặc \"Mình hỏi thêm nhé\" thay vì tin ngay hoặc cãi lại."
+  ],
+  "bai": [
+   [
+    1,
+    "Nhìn – Nghĩ – Thắc mắc với một bức tranh"
+   ],
+   [
+    2,
+    "Thêm \"Con nghĩ gì?\""
+   ],
+   [
+    3,
+    "Thêm \"Con thắc mắc gì?\" và hộp câu hỏi"
+   ],
+   [
+    4,
+    "So hai bức tranh"
+   ],
+   [
+    5,
+    "Ai làm ra cái này?"
+   ],
+   [
+    6,
+    "Họ muốn mình làm gì? Kể chuyện hay bán hàng?"
+   ],
+   [
+    7,
+    "Đi siêu thị làm thám tử"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B02"
   ],
@@ -307,6 +802,22 @@
    10
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói lại quy tắc: \"Không ai được nhìn hoặc chạm vào vùng riêng tư của con khi con không muốn\".",
+   "Cho ví dụ một cái chạm ổn và một cái chạm không ổn bằng lời của con.",
+   "Kể tên ít nhất hai người lớn con có thể kể chuyện, trong đó có một người ngoài bố mẹ.",
+   "Biết rằng kể ra thì không bị trách."
+  ],
+  "bai": [
+   [
+    1,
+    "Chạm nào ổn, chạm nào không ổn"
+   ],
+   [
+    2,
+    "Bản đồ người lớn tin cậy"
+   ]
+  ],
   "ut": [
    "UT-A04"
   ],
@@ -330,6 +841,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nhìn thời gian biểu và nói được việc nào làm trước, việc nào làm sau.",
+   "Chọn thứ tự hai hoặc ba việc và nói lý do bằng lời của mình, ví dụ \"làm bài trước vì tối còn đi tắm\".",
+   "Chờ đến lượt và dừng lại nghĩ một lát trước khi đi nước cờ hoặc trước khi làm việc gấp.",
+   "Tự đánh dấu việc đã làm trên bảng, ít nhất 4 ngày mỗi tuần."
+  ],
+  "bai": [
+   [
+    1,
+    "Làm bảng buổi tối cùng con"
+   ],
+   [
+    2,
+    "Thời gian biểu tuần bằng biểu tượng"
+   ],
+   [
+    3,
+    "Việc nào làm trước?"
+   ],
+   [
+    4,
+    "Cờ có luật, chờ lượt"
+   ],
+   [
+    5,
+    "Ba việc có thời hạn"
+   ],
+   [
+    6,
+    "Đội nhà và thẻ dừng 30 giây"
+   ],
+   [
+    7,
+    "Bảng ở nhà ông bà, chơi cờ với ông bà"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B04"
   ],
@@ -353,6 +904,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Gọi tên ít nhất 4–5 cảm xúc khác nhau, không chỉ \"vui\" và \"buồn\".",
+   "Kể được một việc gây ra cảm xúc và một dấu hiệu trên cơ thể (\"tim đập nhanh\", \"nắm tay chặt\").",
+   "Kể được ba việc con làm được và một việc con đang học, kèm ví dụ cụ thể.",
+   "Chọn một việc làm dịu trong kế hoạch \"khi con giận\" thay vì đánh, la hoặc ném đồ."
+  ],
+  "bai": [
+   [
+    1,
+    "Ba câu cảm xúc, bố mẹ viết trước"
+   ],
+   [
+    2,
+    "Cơ thể báo cảm xúc"
+   ],
+   [
+    3,
+    "Con làm được gì, con đang học gì"
+   ],
+   [
+    4,
+    "Thang cảm xúc bằng hình vẽ"
+   ],
+   [
+    5,
+    "Kế hoạch \"khi con giận thì làm gì\""
+   ],
+   [
+    6,
+    "Diễn tập kế hoạch bằng đóng vai"
+   ],
+   [
+    7,
+    "Kể cho bà nghe, mang thang đi học"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -376,6 +967,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Kể hết một chuyện khoảng 2–3 phút mà không bị ngắt, và sửa khi người nghe tóm tắt sai.",
+   "Nghe người khác kể mà không chen ngang trong ít nhất 2 phút, và nhắc lại một ý họ nói.",
+   "Nói được một điều nhân vật hoặc một người khác có thể nghĩ hoặc cảm thấy, kèm lý do.",
+   "Làm một việc tử tế nhỏ cho người ít được chú ý, và kể lại người ấy phản ứng thế nào."
+  ],
+  "bai": [
+   [
+    1,
+    "Bố mẹ nghe mẫu, con kể 2 phút"
+   ],
+   [
+    2,
+    "Đi bộ về nhà, kể một chuyện"
+   ],
+   [
+    3,
+    "Đọc truyện, \"Bạn ấy đang nghĩ gì?\""
+   ],
+   [
+    4,
+    "Nghe, tóm tắt, hỏi một câu mở"
+   ],
+   [
+    5,
+    "Hai nhân vật, hai cách nghĩ"
+   ],
+   [
+    6,
+    "Việc tử tế cho người ít được chú ý"
+   ],
+   [
+    7,
+    "Nghe ông bà kể, con tóm tắt lại"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B06"
   ],
@@ -399,6 +1030,46 @@
    40
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nhận một phần việc trong việc chung của cả nhà và làm xong phần của mình.",
+   "Hỏi bạn hoặc người nhà \"Phần của bạn còn gì không? Mình giúp được gì?\" khi xong việc của mình.",
+   "Kể chuyện của mình bằng lời, nghe người kia kể, và nhắc lại ý người kia (\"Em nói là anh không cho em chơi, đúng không?\").",
+   "Đề xuất ít nhất một cách giải quyết khi cãi nhau thay vì đánh hoặc mách ngay."
+  ],
+  "bai": [
+   [
+    1,
+    "Luật nhà và việc chung của cả nhà"
+   ],
+   [
+    2,
+    "Nấu bữa phụ cùng nhau"
+   ],
+   [
+    3,
+    "Tập hòa giải bốn bước bằng chuyện nhỏ"
+   ],
+   [
+    4,
+    "Đội việc nhà có vai trò"
+   ],
+   [
+    5,
+    "Vẽ chuyện của em và của bạn"
+   ],
+   [
+    6,
+    "Con dẫn cuộc nói chuyện"
+   ],
+   [
+    7,
+    "Làm việc nhóm với ông bà, họ hàng, bạn"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B08"
   ],
@@ -422,6 +1093,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói được một vấn đề bằng lời đơn giản (\"buổi sáng mình hay vội, không kịp ăn sáng\") và vì sao nó làm con khó chịu.",
+   "Nghĩ ra ít nhất ba cách cho một vấn đề, kể cả cách ngộ nghĩnh, rồi chọn một cách.",
+   "Thử lại bằng cách khác khi cách đầu không được.",
+   "Nói được điều bạn kia có thể nghĩ hoặc cảm thấy trong tình huống đóng vai, và đề xuất một cách để cả hai đều ổn."
+  ],
+  "bai": [
+   [
+    1,
+    "Họp nhỏ giải quyết một việc cả nhà"
+   ],
+   [
+    2,
+    "Robot các-tông, thiết kế trước"
+   ],
+   [
+    3,
+    "Robot các-tông, ghép và sửa"
+   ],
+   [
+    4,
+    "Đóng vai tình huống bạn bè"
+   ],
+   [
+    5,
+    "Kể chuyện nối tiếp, viết lại kết thúc"
+   ],
+   [
+    6,
+    "Họp nhỏ lần hai, cho điểm từng cách giải"
+   ],
+   [
+    7,
+    "Họp cho chuyến đi, robot giải quyết một việc thật"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B07"
   ],
@@ -445,6 +1156,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chọn một mục tiêu nhỏ cho tuần và chia thành các bước làm trong từng ngày.",
+   "Khi gặp việc khó, nói \"con làm bước nhỏ hơn\" hoặc \"con thử cách khác\" thay vì bỏ ngang.",
+   "Tự kiểm tra bằng thẻ: trả lời trước, lật đáp án sau.",
+   "Nói được điều mình đoán, điều thật sự xảy ra và chỗ mình sửa lại."
+  ],
+  "bai": [
+   [
+    1,
+    "\"Chia nhỏ\""
+   ],
+   [
+    2,
+    "Mục tiêu tuần, mỗi ngày một bước"
+   ],
+   [
+    3,
+    "Thẻ hỏi-đáp tự kiểm tra"
+   ],
+   [
+    4,
+    "Thang thử thách tăng dần"
+   ],
+   [
+    5,
+    "Dự đoán, kiểm tra, sửa"
+   ],
+   [
+    6,
+    "Mục tiêu ngoài học, kế hoạch \"nếu… thì…\""
+   ],
+   [
+    7,
+    "Con làm \"cô giáo thẻ\""
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B01",
    "UT-B03"
@@ -469,6 +1220,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Kể một chuyện ngắn có mở đầu, ba ý và kết thúc.",
+   "Nhìn người nghe và nói to vừa đủ.",
+   "Hỏi lại một câu khi người khác kể (\"sao vậy ạ?\").",
+   "Nói \"không\" lịch sự khi chưa muốn, và nói được người lớn nào con kể khi có chuyện làm con không ổn."
+  ],
+  "bai": [
+   [
+    1,
+    "\"Mở đầu, ba ý, kết thúc\""
+   ],
+   [
+    2,
+    "Thuyết trình 2 phút trước gia đình"
+   ],
+   [
+    3,
+    "Người nghe giỏi, hỏi một câu"
+   ],
+   [
+    4,
+    "Thư gửi người thân ở xa"
+   ],
+   [
+    5,
+    "Chạm nào ổn, chạm nào không ổn"
+   ],
+   [
+    6,
+    "Bản đồ người lớn tin cậy"
+   ],
+   [
+    7,
+    "Kể cho ông bà qua điện thoại và \"nói không lịch sự\""
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B06"
   ],
@@ -492,6 +1283,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói được phần cơ thể nào đang căng (vai, bụng, tay).",
+   "Kể được một điều làm mình căng trong ngày và nói con muốn \"chỉ kể\" hay \"cần giúp\".",
+   "Tự làm một cách làm dịu ngắn (thở chậm, thả lỏng vai, uống nước, đi bộ) khi thấy căng.",
+   "Khi kế hoạch đổi (mưa không đi chơi, đổi lịch học thêm, khách đến nhà), con nói được \"con hơi buồn, nhưng con chọn cách khác\"."
+  ],
+  "bai": [
+   [
+    1,
+    "Ba điều khó nhất hôm nay"
+   ],
+   [
+    2,
+    "Quét cơ thể một phút"
+   ],
+   [
+    3,
+    "Thở \"ngửi hoa, thổi nến\""
+   ],
+   [
+    4,
+    "Simon Says đổi luật"
+   ],
+   [
+    5,
+    "Ngày đổi kế hoạch"
+   ],
+   [
+    6,
+    "Hộp làm dịu của con"
+   ],
+   [
+    7,
+    "Đổi kế hoạch ở nhà ông bà hoặc khi đi chơi"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05",
    "UT-B09"
@@ -516,6 +1347,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói được quảng cáo muốn mình làm gì (mua gì, xem gì, bấm gì).",
+   "Phân biệt \"đúng\", \"sai\" và \"chưa đủ bằng chứng\", nói được mình biết điều đó từ đâu.",
+   "Khi chọn giữa hai thứ, nêu được một lý do và một điều xảy ra sau lựa chọn.",
+   "Đổi ý khi có lý do, và nói được vì điều gì."
+  ],
+  "bai": [
+   [
+    1,
+    "Thám tử quảng cáo, hai câu hỏi"
+   ],
+   [
+    2,
+    "Thám tử quảng cáo, đủ năm bước"
+   ],
+   [
+    3,
+    "Đúng – Sai – Chưa đủ bằng chứng (3 câu)"
+   ],
+   [
+    4,
+    "Đúng – Sai – Chưa đủ bằng chứng (5 câu, có số liệu)"
+   ],
+   [
+    5,
+    "\"Nhân vật có chọn đúng không?\""
+   ],
+   [
+    6,
+    "Tiền tiêu vặt, chọn hai món trong 20.000 đồng"
+   ],
+   [
+    7,
+    "Tin nhắn gia đình và quảng cáo ngoài đời"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B02",
    "UT-B10"
@@ -540,6 +1411,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Tự nhận một việc nhỏ trong nhà hoặc khu phố và làm xong.",
+   "Vẽ hoặc kể về những người khác con trong khu phố (ông bán báo, cô lao công, bạn mới chuyển đến, bạn ở quê ra) và nói được họ cần gì.",
+   "Chào người mới và hỏi \"bạn có cần giúp gì không\".",
+   "Nói với người lớn \"con nhận việc này\" và giữ lời trong một buổi."
+  ],
+  "bai": [
+   [
+    1,
+    "Khu phố của mình có ai?"
+   ],
+   [
+    2,
+    "Bức tranh nhiều màu"
+   ],
+   [
+    3,
+    "Dọn một góc nhỏ"
+   ],
+   [
+    4,
+    "Dọn khu vực công cộng cùng gia đình"
+   ],
+   [
+    5,
+    "Chào bạn mới"
+   ],
+   [
+    6,
+    "Tình nguyện một buổi ở thư viện hoặc điểm đọc sách"
+   ],
+   [
+    7,
+    "Con tự nghĩ một việc cho khu phố"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": true,
@@ -561,6 +1472,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chấp nhận khi kế hoạch trong ngày đổi và nói được cách điều chỉnh.",
+   "Tự đề xuất phương án khi kế hoạch đổi, ít nhất một phương án.",
+   "Xếp thứ tự ba đến bốn việc có thời hạn, đoán thời gian mỗi việc và nói lý do.",
+   "Chuẩn bị cặp và đồ dùng theo lịch cho ngày mai, không cần nhắc nhiều lần."
+  ],
+  "bai": [
+   [
+    1,
+    "Ngày đổi kế hoạch, bố mẹ làm mẫu"
+   ],
+   [
+    2,
+    "Việc nào làm trước? Ba việc có thời hạn"
+   ],
+   [
+    3,
+    "Con tự đề xuất phương án khi đổi"
+   ],
+   [
+    4,
+    "Lịch một buổi sáng kiểu lớp 6"
+   ],
+   [
+    5,
+    "Thử đường đến trường, chuẩn bị cặp theo lịch"
+   ],
+   [
+    6,
+    "Ngày đổi kế hoạch ở nơi khác"
+   ],
+   [
+    7,
+    "Một ngày con làm chủ lịch"
+   ],
+   [
+    8,
+    "Nhìn lại và nhìn về lớp 6"
+   ]
+  ],
   "ut": [
    "UT-B09"
   ],
@@ -581,6 +1532,30 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói rõ mình muốn gì và vì sao.",
+   "Nghe được điều bố mẹ (hoặc bạn) lo, và nhắc lại bằng lời mình.",
+   "Đề nghị hoặc chọn giữa hai cách cả hai cùng ổn.",
+   "Giữ thỏa thuận một tuần, và cùng xem lại khi chưa giữ được."
+  ],
+  "bai": [
+   [
+    1,
+    "Bình tĩnh trước, nghe lợi ích sau"
+   ],
+   [
+    2,
+    "Thương lượng giờ chơi điện tử"
+   ],
+   [
+    3,
+    "Chợ đồ chơi"
+   ],
+   [
+    4,
+    "Con tự đề xuất thỏa thuận và nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-C01"
   ],
@@ -601,6 +1576,30 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Đề xuất một việc cho nhóm và chia việc cho từng người.",
+   "Chỉ cho em nhỏ làm một việc và đổi cách giải thích khi em chưa hiểu.",
+   "Lắng nghe ý của bạn trước khi quyết.",
+   "Cuối buổi nói được \"việc nào làm tốt, lần sau đổi gì\"."
+  ],
+  "bai": [
+   [
+    1,
+    "Con dẫn bố mẹ làm một việc"
+   ],
+   [
+    2,
+    "Làm bạn đồng hành cho em nhỏ hơn"
+   ],
+   [
+    3,
+    "Dự án nhóm nhỏ, lập kế hoạch"
+   ],
+   [
+    4,
+    "Làm dự án nhóm và nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-C02"
   ],
@@ -621,6 +1620,21 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói được một câu từ chối ngắn, rõ, bằng giọng của mình.",
+   "Nói được ít nhất hai người lớn con sẽ tìm khi gặp chuyện khó.",
+   "Nhờ giúp bằng một câu cụ thể (\"Con chưa hiểu phần này, nhờ thầy/cô giải thích giúp con\")."
+  ],
+  "bai": [
+   [
+    1,
+    "Đóng vai từ chối bạn rủ rê"
+   ],
+   [
+    2,
+    "Nhờ giúp đỡ đúng lúc"
+   ]
+  ],
   "ut": [
    "UT-A04"
   ],
@@ -644,6 +1658,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nêu được ít nhất hai cách hiểu cho một hành vi của bạn hoặc thầy cô.",
+   "Nói ra cách làm cũ còn dùng được hay không khi luật đổi.",
+   "Tự ghi lịch tuần và chia việc ôn thành 2–4 buổi ngắn.",
+   "Đặt được 2–3 mốc cho một việc nhỏ và đánh dấu từng mốc."
+  ],
+  "bai": [
+   [
+    1,
+    "Lịch tuần đầu tiên, bố mẹ làm mẫu"
+   ],
+   [
+    2,
+    "Ba cách hiểu một hành vi"
+   ],
+   [
+    3,
+    "Lịch ôn ngắn và cách quãng"
+   ],
+   [
+    4,
+    "Đổi chiến thuật khi luật đổi"
+   ],
+   [
+    5,
+    "Lịch ôn có tự kiểm tra"
+   ],
+   [
+    6,
+    "Dự án nhỏ có mốc thời gian, bắt đầu"
+   ],
+   [
+    7,
+    "Khi kế hoạch vỡ"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B04",
    "UT-B09"
@@ -668,6 +1722,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói một câu từ chối ngắn, rõ, rồi giữ nguyên khi bị rủ thêm.",
+   "Đề xuất một việc khác thay thế (\"Mai mình đi ăn nhé\").",
+   "Nhờ giúp bằng một câu cụ thể với người lớn hoặc bạn.",
+   "Nêu lý do và phương án khác khi cùng quyết định một việc."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn câu từ chối của con"
+   ],
+   [
+    2,
+    "Đóng vai từ chối, một câu"
+   ],
+   [
+    3,
+    "Nhờ giúp đỡ trong nhà"
+   ],
+   [
+    4,
+    "Họp gia đình, quyết định cuối tuần"
+   ],
+   [
+    5,
+    "Đóng vai có áp lực"
+   ],
+   [
+    6,
+    "Nhật ký quyết định và kết quả"
+   ],
+   [
+    7,
+    "Nhờ bạn hoặc thầy cô; con điều hành họp"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B10"
   ],
@@ -691,6 +1785,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Kể lại một việc làm mình khó chịu theo chuỗi \"sự việc, suy nghĩ, cảm xúc, phản ứng\".",
+   "Nói được phần nào mình hiểu rõ và phần nào chưa rõ sau một bài kiểm tra.",
+   "Đưa ra một cách hiểu khác cho cùng một việc và nói cảm xúc đổi thế nào.",
+   "Dùng tín hiệu \"con cần nghỉ 10 phút\" thay vì cãi hay bỏ đi sầm sập."
+  ],
+  "bai": [
+   [
+    1,
+    "Thỏa thuận tín hiệu \"con cần nghỉ 10 phút\""
+   ],
+   [
+    2,
+    "Nhật ký bốn bước, bản ngắn"
+   ],
+   [
+    3,
+    "Phản tư ngắn sau bài kiểm tra"
+   ],
+   [
+    4,
+    "Đổi cách hiểu một việc"
+   ],
+   [
+    5,
+    "Nhật ký đầy đủ, thêm \"cách hiểu khác\""
+   ],
+   [
+    6,
+    "Phản tư có cảm xúc"
+   ],
+   [
+    7,
+    "Dùng tín hiệu trong chuyện thật"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -714,6 +1848,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Rời khỏi trang đang đọc để tìm xem trang đó là ai và có nơi nào khác nói giống không.",
+   "Dùng bốn câu hỏi (địa chỉ trang, nhiều quan điểm, có trích nguồn, ai được lợi) để nhận ra chỗ thiếu trong một bài viết.",
+   "Viết ba dòng về một chuyện trong tuần và đặt một câu hỏi lại cho bố mẹ.",
+   "Nói ba phút có mở đầu, hai ý chính, phần kết."
+  ],
+  "bai": [
+   [
+    1,
+    "\"Ai nói? Bằng chứng đâu?\" với một tin quen"
+   ],
+   [
+    2,
+    "Bảng kiểm bốn câu hỏi, hai câu đầu"
+   ],
+   [
+    3,
+    "Đọc ngang với hai nguồn có sẵn"
+   ],
+   [
+    4,
+    "Nhật ký trao đổi hai chiều"
+   ],
+   [
+    5,
+    "Bảng kiểm đủ bốn câu và đọc ngang tự tìm nguồn"
+   ],
+   [
+    6,
+    "Podcast ba phút"
+   ],
+   [
+    7,
+    "Kiểm tra một tin và nói khéo"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B02",
    "UT-B06",
@@ -739,6 +1913,46 @@
    40
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nhận một vai trong nhóm ba người và báo cáo đúng phần việc của mình.",
+   "Động viên đồng đội trong lúc làm việc chung.",
+   "Tự liên hệ một đơn vị cộng đồng (thư viện, trung tâm văn hóa, nhóm tình nguyện) với sự hỗ trợ lần đầu của bố mẹ.",
+   "Soạn năm câu hỏi, hỏi người khác, tổng hợp ba vấn đề và viết một đề xuất ngắn."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn việc hè cùng con; họp nhóm đầu tiên"
+   ],
+   [
+    2,
+    "Đội tiếp sức và luật chơi chung"
+   ],
+   [
+    3,
+    "Chuyến đi nhỏ"
+   ],
+   [
+    4,
+    "Chuyến đi nhỏ"
+   ],
+   [
+    5,
+    "Ngày chuyến đi và nhìn lại sau chuyến"
+   ],
+   [
+    6,
+    "Tình nguyện"
+   ],
+   [
+    7,
+    "Khảo sát khu phố hoặc buổi tình nguyện thứ hai"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B08"
   ],
@@ -762,6 +1976,46 @@
    25
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Tự viết vài câu hỏi từ bài đang học rồi trả lời mà không nhìn sách.",
+   "Chỉ ra được một phần mình chưa chắc và nói được cách ôn lại.",
+   "Đặt một mục tiêu nhỏ về cách học (ví dụ \"tự kiểm tra Toán 3 buổi một tuần\") và xem lại sau vài tuần.",
+   "Nói ra một trở ngại hay gặp (điện thoại, buồn ngủ, mệt sau học thêm) và có sẵn một câu \"Nếu… thì…\" để đối phó."
+  ],
+  "bai": [
+   [
+    1,
+    "Gấp sách, mình nhớ được gì?"
+   ],
+   [
+    2,
+    "Bố mẹ hỏi hai câu, con trả lời"
+   ],
+   [
+    3,
+    "Con tự viết năm câu hỏi"
+   ],
+   [
+    4,
+    "Mục tiêu một môn, một tháng"
+   ],
+   [
+    5,
+    "WOOP một trở ngại"
+   ],
+   [
+    6,
+    "Ba dòng phản tư"
+   ],
+   [
+    7,
+    "Dùng \"Nếu… thì…\" ở việc khác"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B01",
    "UT-B03"
@@ -786,6 +2040,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Dừng lại khi đang giận và nói \"Con cần nghỉ, tối con nói tiếp\" thay vì cãi tiếp hoặc đóng cửa.",
+   "Viết ba dòng (chuyện gì, mình thấy gì, mình muốn gì) và đọc lại khi nói chuyện.",
+   "Nói điều mình cần (ví dụ \"con cần có thời gian ôn bài\") thay vì chỉ nói điều mình đòi (\"con đòi chơi game đến 10 giờ\").",
+   "Nghĩ ra ít nhất ba phương án cho một bất đồng và chọn một cùng người kia."
+  ],
+  "bai": [
+   [
+    1,
+    "Bất đồng bình thường và chuyện cần người lớn can thiệp"
+   ],
+   [
+    2,
+    "Ba dòng và giờ quay lại"
+   ],
+   [
+    3,
+    "Người lớn đóng vai cả hai bên"
+   ],
+   [
+    4,
+    "Bàn tròn: nói điều cần, không nói điều đòi"
+   ],
+   [
+    5,
+    "Thỏa thuận có điều kiện bằng văn bản"
+   ],
+   [
+    6,
+    "Dùng với bạn bè"
+   ],
+   [
+    7,
+    "Họp gia đình 15 phút do con điều hành"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-C01"
   ],
@@ -809,6 +2103,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói được cảm xúc và điều người khác có thể đang nghĩ, ít nhất hai người khác nhau trong cùng một tình huống.",
+   "Viết lại một chuyện của mình từ góc nhìn người kia và chỉ ra một điều giống, một điều khác.",
+   "Hỏi người khác về cách sống, món ăn, phong tục của họ với thái độ tò mò, không chê.",
+   "Nhận ra khi một video hoặc tin gán nhãn cho một nhóm người, và viết được một câu phản hồi lịch sự."
+  ],
+  "bai": [
+   [
+    1,
+    "Người trong tin nghĩ gì?"
+   ],
+   [
+    2,
+    "Cảm xúc của một người trong tình huống"
+   ],
+   [
+    3,
+    "Tranh luận tình huống: ai bị ảnh hưởng?"
+   ],
+   [
+    4,
+    "Nhật ký đổi vai bằng hai khuôn mặt"
+   ],
+   [
+    5,
+    "Nhật ký đổi vai bằng chữ"
+   ],
+   [
+    6,
+    "Nấu và ăn món của một cộng đồng khác"
+   ],
+   [
+    7,
+    "Ai bị gán nhãn trong tin hoặc video?"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -830,6 +2164,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nêu một vấn đề rõ ràng và nghĩ ra ít nhất ba cách trước khi chọn.",
+   "Làm một thử nghiệm đơn giản, chỉ đổi một yếu tố mỗi lần, và sửa dự đoán theo kết quả.",
+   "Lập kế hoạch có ngân sách (ai làm gì, lúc nào, cần gì) và nhận ra mình phải đánh đổi.",
+   "Tạo nhiều ý tưởng mà chưa chê, rồi chọn một ý và làm thử."
+  ],
+  "bai": [
+   [
+    1,
+    "Nghĩ ba cách, thử một cách, xem lại"
+   ],
+   [
+    2,
+    "Mười cách dùng một vật, bản dễ"
+   ],
+   [
+    3,
+    "Mười cách dùng một vật, ba phút"
+   ],
+   [
+    4,
+    "Thí nghiệm viên đá"
+   ],
+   [
+    5,
+    "Kế hoạch một buổi trong ngân sách"
+   ],
+   [
+    6,
+    "Viết kịch bản và quay video ngắn"
+   ],
+   [
+    7,
+    "Con lo một việc nhỏ của nhà theo ngân sách, có phương án B"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-A05",
    "UT-B07"
@@ -854,6 +2228,46 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nhận một việc trọn vẹn (bữa tối, một buổi tập, một dự án nhỏ), tự chia thành bước và làm đến hết.",
+   "Hỏi lại đủ thông tin khi nhận việc (làm cái gì, xong lúc nào, cần giúp thì hỏi ai) và xin giúp đúng lúc.",
+   "Hỏi ý kiến cả nhóm trước khi chia việc, ví dụ \"ai chưa nói ý kiến?\".",
+   "Nhìn lại việc mình làm: nói được một điều ổn và một điều muốn đổi lần sau."
+  ],
+  "bai": [
+   [
+    1,
+    "Bảng Yes–No–Maybe cho mùa hè"
+   ],
+   [
+    2,
+    "Con phụ trách một món trong bữa tối"
+   ],
+   [
+    3,
+    "Con phụ trách cả bữa tối"
+   ],
+   [
+    4,
+    "Dẫn một buổi tập nhỏ cho em"
+   ],
+   [
+    5,
+    "Giao một dự án nhỏ cho con"
+   ],
+   [
+    6,
+    "Điều phối nhóm bạn trong một dự án hè"
+   ],
+   [
+    7,
+    "Con chọn việc, con lo; bố mẹ lùi"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-A02",
    "UT-C02"
@@ -878,6 +2292,46 @@
    25
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nhận ra dấu hiệu căng thẳng của mình (đau bụng, khó ngủ, cáu, không muốn học) và nói được \"con cần nghỉ\" hoặc \"con cần mẹ nghe\".",
+   "Giữ lịch vận động hai buổi mỗi tuần theo ý mình chọn.",
+   "Làm một việc học 25 phút liền mà không bị ngắt bởi điện thoại, rồi ghi lại việc đã làm.",
+   "Nói rõ mình cần gì khi bố mẹ hỏi: \"con cần được nghe\", \"con cần ý kiến\", hoặc \"con cần giúp một việc\"."
+  ],
+  "bai": [
+   [
+    1,
+    "Bản đồ áp lực và ba việc giữ nhịp"
+   ],
+   [
+    2,
+    "Lắng nghe trước, không khuyên ngay, bản dễ"
+   ],
+   [
+    3,
+    "Lịch vận động, đi bộ"
+   ],
+   [
+    4,
+    "25 phút một mạch"
+   ],
+   [
+    5,
+    "Cùng nghĩ ba cách làm nhẹ bớt"
+   ],
+   [
+    6,
+    "Dùng ở nơi khác"
+   ],
+   [
+    7,
+    "Tuần thi thử do con tự lập"
+   ],
+   [
+    8,
+    "Nhìn lại và chuẩn bị đợt mùa thi"
+   ]
+  ],
   "ut": [
    "UT-B04",
    "UT-B05"
@@ -902,6 +2356,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Giữ giờ ngủ gần đều trong tuần ôn thi.",
+   "Có sẵn một việc làm dịu và dùng khi căng.",
+   "Dùng một câu \"Nếu… thì…\" khi gặp trở ngại (buồn ngủ, lo, điện thoại rung).",
+   "Nói được \"con cần nghỉ\", \"con cần nghe\" hoặc \"con cần giúp\" khi thấy quá sức."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn ba việc giữ và bố mẹ nói điều mình sẽ bớt"
+   ],
+   [
+    2,
+    "Giờ ngủ"
+   ],
+   [
+    3,
+    "Việc làm dịu"
+   ],
+   [
+    4,
+    "Kế hoạch \"Nếu… thì…\" cho trở ngại"
+   ],
+   [
+    5,
+    "Tuần thi thử"
+   ],
+   [
+    6,
+    "Ngày thi diễn ra thế nào"
+   ],
+   [
+    7,
+    "Tuần trước thi, bố mẹ lùi"
+   ],
+   [
+    8,
+    "Sau thi, nghe, không chấm điểm"
+   ]
+  ],
   "ut": [
    "UT-A03"
   ],
@@ -925,6 +2419,46 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Mô tả một thay đổi lớn cụ thể (hết cấp 2, chia tay lớp, đổi trường, bạn thân học trường khác) và cảm xúc của mình ở thời điểm đầu.",
+   "Nêu một điều mới mình mong đợi hoặc thích ở hoàn cảnh sắp tới, và một việc còn khó cùng một cách thử.",
+   "Có sẵn một kế hoạch nhỏ cho tuần đầu lớp 10 (đi lại, đồ dùng, lịch học, cách làm quen bạn).",
+   "Nói được \"điều gì giúp con quen hơn\" khi bố mẹ hỏi mở."
+  ],
+  "bai": [
+   [
+    1,
+    "Nghỉ trước, gọi tên thay đổi"
+   ],
+   [
+    2,
+    "Nhật ký, cảm xúc lúc đầu"
+   ],
+   [
+    3,
+    "Nhật ký, điều mới mình mong đợi"
+   ],
+   [
+    4,
+    "Nhật ký, một việc còn khó và một cách thử"
+   ],
+   [
+    5,
+    "Thay đổi người khác gây ra cho mình"
+   ],
+   [
+    6,
+    "Đi thử đường và nhìn trường mới"
+   ],
+   [
+    7,
+    "Kế hoạch tuần đầu lớp 10 do con lập"
+   ],
+   [
+    8,
+    "Nhìn lại và hẹn viết tiếp ngày khai giảng"
+   ]
+  ],
   "ut": [
    "UT-B09"
   ],
@@ -945,6 +2479,21 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chỉ ra ít nhất ba dấu hiệu đáng ngờ khi một người lạ nhắn tin xin ảnh hoặc hứa quà.",
+   "Viết sẵn một câu từ chối và biết cách chặn hoặc ngừng trả lời.",
+   "Kể tên ít nhất ba người (hoặc nơi) con tìm khi cần giúp và cách liên lạc với từng người."
+  ],
+  "bai": [
+   [
+    1,
+    "Người lạ nhắn xin ảnh"
+   ],
+   [
+    2,
+    "Ai tôi tìm khi cần giúp"
+   ]
+  ],
   "ut": [
    "UT-A04"
   ],
@@ -968,6 +2517,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Mô tả cụ thể một thay đổi lớn khi lên lớp 10 (trường mới, bạn mới, lịch học mới) và nói được một điều mới con thích hoặc đã học.",
+   "Có một lịch tuần với giờ cố định (ngủ, học trên lớp, ăn, việc nhà) và 1–2 khung trống cho việc phát sinh.",
+   "Thử một cách học khác trong hai tuần và nói được vì sao giữ, bỏ hoặc đổi.",
+   "Khi kế hoạch lệch, điều chỉnh tuần sau thay vì bỏ cả lịch."
+  ],
+  "bai": [
+   [
+    1,
+    "Gọi tên thay đổi"
+   ],
+   [
+    2,
+    "Điều còn khó và một cách thử"
+   ],
+   [
+    3,
+    "Dựng khung lịch tuần"
+   ],
+   [
+    4,
+    "Xem lại lịch, chỉnh thay vì bỏ"
+   ],
+   [
+    5,
+    "Chọn một cách học để thử hai tuần"
+   ],
+   [
+    6,
+    "Giữa chặng thử nghiệm"
+   ],
+   [
+    7,
+    "Giữ, bỏ hay đổi; kế hoạch B"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B04",
    "UT-B09"
@@ -992,6 +2581,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Dùng \"gấp sách rồi tự trả lời\" ít nhất vài buổi mỗi tuần cho một môn.",
+   "Tự soạn một đề ngắn (5–10 câu) từ tài liệu, làm lại sau vài ngày và đưa phần sai vào lịch ôn.",
+   "Chọn một mục tiêu của chính con (không do bố mẹ đặt), chia ba bước nhỏ và tự xem lại mỗi cuối tuần.",
+   "Sau một lần chưa đạt (bài kiểm tra, mục tiêu), viết được nguyên nhân có thể thay đổi và chọn bước tiếp."
+  ],
+  "bai": [
+   [
+    1,
+    "Cách học nào đang hiệu quả?"
+   ],
+   [
+    2,
+    "Mục tiêu của con và ba bước nhỏ"
+   ],
+   [
+    3,
+    "Tự soạn đề 10 câu"
+   ],
+   [
+    4,
+    "Làm đề và lịch ôn cách quãng"
+   ],
+   [
+    5,
+    "Giải thích cho bố mẹ nghe"
+   ],
+   [
+    6,
+    "Khi chưa đạt: phản tư"
+   ],
+   [
+    7,
+    "Học nhóm giải thích cho nhau"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B01",
    "UT-B03"
@@ -1016,6 +2645,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nói quyết định của mình trong một câu và nêu được hệ quả ngắn hạn lẫn dài hạn.",
+   "Có một câu từ chối và một \"tín hiệu thoát\" đã thỏa thuận với người tin cậy.",
+   "Lập kế hoạch hai tuần cho một mục tiêu cá nhân, tự kiểm tra sau một tuần và chỉnh.",
+   "Truy được một con số về nguồn và phân biệt nguồn gốc với bài chép lại."
+  ],
+  "bai": [
+   [
+    1,
+    "Đóng vai: bạn rủ đi chơi"
+   ],
+   [
+    2,
+    "Hệ quả ngắn hạn, dài hạn và tín hiệu thoát"
+   ],
+   [
+    3,
+    "Mục tiêu hai tuần, ba bước"
+   ],
+   [
+    4,
+    "Kiểm tra giữa kế hoạch và chỉnh"
+   ],
+   [
+    5,
+    "Kiểm tra một con số qua ba nguồn"
+   ],
+   [
+    6,
+    "Phân tích lập luận một quảng cáo"
+   ],
+   [
+    7,
+    "Một quyết định thật của con"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B02",
    "UT-B10"
@@ -1040,6 +2709,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nêu một nhu cầu hoặc ý kiến cụ thể trong họp gia đình, nghe người khác nói không ngắt lời và đề xuất một phương án.",
+   "Viết một tin nhắn đề nghị với thầy cô hoặc người lớn có ba phần (việc, lý do, đề xuất) và giọng bình tĩnh.",
+   "Chuẩn bị trước khi thương lượng bằng ba cột (quan trọng nhất, linh hoạt, không thương lượng).",
+   "Nói được điều mình thật sự quan tâm (lợi ích) chứ không chỉ điều mình đòi (vị trí)."
+  ],
+  "bai": [
+   [
+    1,
+    "Luật họp gia đình và tập nhắc lại"
+   ],
+   [
+    2,
+    "Họp gia đình thật về một vấn đề"
+   ],
+   [
+    3,
+    "Tin nhắn đề nghị với thầy cô"
+   ],
+   [
+    4,
+    "Xem lại thỏa thuận và điền ba cột"
+   ],
+   [
+    5,
+    "Thương lượng thật bằng ba cột"
+   ],
+   [
+    6,
+    "Lợi ích chứ không chỉ vị trí"
+   ],
+   [
+    7,
+    "Thương lượng ngoài nhà, con tự làm"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B06",
    "UT-C01"
@@ -1064,6 +2773,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Lập kế hoạch một trang cho một hoạt động nhỏ cho người khác (mục tiêu, người tham gia, địa điểm, việc cần làm).",
+   "Điều hành buổi đầu tiên có người lớn đi cùng và tổng kết với người tham gia.",
+   "Viết ba cột về vai trò của mình sau dự án (việc đã làm, việc giúp nhóm đi đúng hướng, việc cần học thêm).",
+   "Đường A: tham gia đều đặn một nhóm và tự đặt một mục tiêu đóng góp. Đường B: lập kế hoạch chi trong ngân sách và nhận ra đánh đổi."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn việc con muốn dẫn"
+   ],
+   [
+    2,
+    "Kế hoạch một trang"
+   ],
+   [
+    3,
+    "Xin phép, thỏa thuận an toàn, bắt đầu đường đi kèm"
+   ],
+   [
+    4,
+    "Điều hành buổi đầu"
+   ],
+   [
+    5,
+    "Tổng kết với người tham gia"
+   ],
+   [
+    6,
+    "Ba cột về vai trò của mình"
+   ],
+   [
+    7,
+    "Mục tiêu đóng góp (Đường A) / khoản vui, khoản hối tiếc (Đường B)"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-C02"
   ],
@@ -1084,6 +2833,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Viết ra được 3–5 điều quan trọng với mình theo ý mình, không theo ý người lớn.",
+   "Chỉ ra được một việc trong tuần của mình trùng với điều mình quý và một việc không trùng.",
+   "Chọn và thử một thay đổi nhỏ trong tuần.",
+   "Nói được với cha mẹ mình đang cần gì: nghe, khuyên, hay giúp việc cụ thể."
+  ],
+  "bai": [
+   [
+    1,
+    "Năm điều quan trọng"
+   ],
+   [
+    2,
+    "Tuần của con đã đi đâu"
+   ],
+   [
+    3,
+    "Một thay đổi nhỏ"
+   ],
+   [
+    4,
+    "Con đang cần gì?"
+   ],
+   [
+    5,
+    "Cột \"đánh đổi\" và nói nhu cầu với người khác"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -1104,6 +2885,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Kể được 2–3 tình huống thường làm mình nổi giận, cụ thể.",
+   "Có sẵn ít nhất 1–3 cách làm khi giận và đã thử ít nhất một cách.",
+   "Chờ khoảng 10 phút trước khi trả lời tin nhắn gây bực, ít nhất vài lần trong đợt.",
+   "Nói được cách mình viết lại một câu cho bớt gay gắt mà vẫn giữ ý."
+  ],
+  "bai": [
+   [
+    1,
+    "Ba tình huống làm mình giận"
+   ],
+   [
+    2,
+    "Ba việc có thể làm"
+   ],
+   [
+    3,
+    "Tin nhắn nháp 10 phút"
+   ],
+   [
+    4,
+    "Ghi cảm xúc trước và sau"
+   ],
+   [
+    5,
+    "Viết lại cho tôn trọng hơn"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -1124,6 +2937,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chia một việc đang làm mình căng thành 3–5 bước nhỏ và bắt đầu bước đầu tiên.",
+   "Có một cách thư giãn do mình chọn và đã thử vài lần.",
+   "Ghi lại được \"Sau khi làm ___, mình thấy ___\" và quyết định giữ, bỏ hay đổi.",
+   "Nhận ra dấu hiệu mình đang quá tải sớm hơn, và nói với người tin cậy."
+  ],
+  "bai": [
+   [
+    1,
+    "Việc nào đang làm mình căng?"
+   ],
+   [
+    2,
+    "Một bước 25 phút"
+   ],
+   [
+    3,
+    "Ba hoạt động làm mình dễ chịu"
+   ],
+   [
+    4,
+    "Ghi \"sau khi làm, mình thấy\""
+   ],
+   [
+    5,
+    "Đoán vướng mắc và nói với người tin cậy"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -1144,6 +2989,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nhận ra lúc mình mất tập trung và nói được vì sao.",
+   "Chọn một yếu tố gây xao nhãng để giảm và thử giảm.",
+   "Tự dừng đúng giờ đã đặt khi chơi trò chiến thuật.",
+   "Kể lại được một quyết định đã nghĩ kỹ khi chơi."
+  ],
+  "bai": [
+   [
+    1,
+    "Chuông 30 phút"
+   ],
+   [
+    2,
+    "Nhìn lại sổ và chọn một yếu tố"
+   ],
+   [
+    3,
+    "Trò chiến thuật có giờ"
+   ],
+   [
+    4,
+    "Kể lại một quyết định"
+   ],
+   [
+    5,
+    "Kế hoạch trước, dùng ở bối cảnh khác"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B04"
   ],
@@ -1164,6 +3041,38 @@
    15
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Đặt 2–3 câu hỏi mở và không khuyên trong lúc hỏi.",
+   "Tóm tắt lại điều nghe được bằng lời của mình.",
+   "Nói được với cha mẹ \"mẹ đoán đúng hay chưa đúng\" về mình.",
+   "Khi bạn kể chuyện, con ít chen lời hơn đầu đợt."
+  ],
+  "bai": [
+   [
+    1,
+    "Con hỏi, bố mẹ kể"
+   ],
+   [
+    2,
+    "Tóm tắt \"để con hiểu đúng nhé\""
+   ],
+   [
+    3,
+    "Nhật ký lắng nghe của cha mẹ"
+   ],
+   [
+    4,
+    "\"Mẹ đoán đúng hay sai?\""
+   ],
+   [
+    5,
+    "Câu hỏi nối tiếp và nghe người ngoài nhà"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B06"
   ],
@@ -1184,6 +3093,38 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Viết được ít nhất hai góc nhìn khác nhau về cùng một tin.",
+   "Nhận ra mình còn thiếu thông tin về một góc nhìn.",
+   "Tham gia ít nhất một lần hoạt động tình nguyện an toàn và viết \"Hôm nay mình thấy ..., mình đoán người ấy cần ...\".",
+   "Đề xuất bước tiếp theo cho lần sau."
+  ],
+  "bai": [
+   [
+    1,
+    "Ba góc nhìn từ một tin"
+   ],
+   [
+    2,
+    "Thảo luận và chốt"
+   ],
+   [
+    3,
+    "Chọn và đi tình nguyện"
+   ],
+   [
+    4,
+    "Nhật ký \"mình thấy, mình đoán người ấy cần\""
+   ],
+   [
+    5,
+    "Kế hoạch lần sau"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -1202,6 +3143,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chuẩn bị 5 câu hỏi mở và phỏng vấn một người có hoàn cảnh khác mình mà không ngắt lời.",
+   "Viết lại 3 điều học được và 1 điều còn thắc mắc.",
+   "Nêu được cảm xúc của một nhân vật có hoàn cảnh khác mình trong sách.",
+   "Chọn một hành động nhỏ để thể hiện sự tôn trọng trong tuần."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn người và chuẩn bị 5 câu hỏi"
+   ],
+   [
+    2,
+    "Phỏng vấn 20–30 phút"
+   ],
+   [
+    3,
+    "Viết 3 điều học được và chia sẻ"
+   ],
+   [
+    4,
+    "Đọc một chương hồi ký"
+   ],
+   [
+    5,
+    "Thảo luận và viết phản hồi nhân vật"
+   ],
+   [
+    6,
+    "Một hành động nhỏ và nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B02"
   ],
@@ -1222,6 +3195,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Cùng nhóm thống nhất mục tiêu và chia vai rõ ràng.",
+   "Tự nói được phần mình đã làm và phần còn thiếu.",
+   "Nói một điều hay và một điều cần đổi khi xem bản thô của cả nhóm.",
+   "Đề xuất một thay đổi cho bảng việc nhà tuần sau và theo dõi."
+  ],
+  "bai": [
+   [
+    1,
+    "Thống nhất mục tiêu và chia vai"
+   ],
+   [
+    2,
+    "Làm phần mình và viết \"đã làm, còn thiếu\""
+   ],
+   [
+    3,
+    "Họp xem bản thô, hoàn thiện"
+   ],
+   [
+    4,
+    "Họp gia đình phân việc"
+   ],
+   [
+    5,
+    "Họp xem lại và đề xuất thay đổi"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B08"
   ],
@@ -1242,6 +3247,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Nêu nhu cầu cụ thể của mình trong 2 phút khi bàn một quy tắc chung.",
+   "Đề xuất ít nhất một phương án và nghe phương án của người khác.",
+   "Đề nghị tạm nghỉ khi căng và quay lại nói chuyện.",
+   "Nói một câu về điều mình cần khi quay lại, thay vì im lặng hoặc cãi."
+  ],
+  "bai": [
+   [
+    1,
+    "Mỗi người nói điều mình cần"
+   ],
+   [
+    2,
+    "Ba phương án"
+   ],
+   [
+    3,
+    "Chọn quy tắc, ghi, cách xem lại"
+   ],
+   [
+    4,
+    "Đi bộ để nói chuyện khi đang giận"
+   ],
+   [
+    5,
+    "Con đề nghị và dẫn"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -1260,6 +3297,38 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chọn một vấn đề nhỏ có thật của mình và viết vì sao nó là vấn đề.",
+   "Nghĩ ra ít nhất 3–5 cách giải quyết, kể cả cách chưa thực tế.",
+   "Lập kế hoạch hai tuần: làm gì, khi nào, đo bằng gì, rồi ghi \"điều gì hiệu quả, điều gì cần đổi\".",
+   "Gỡ một lỗi nhỏ ở thiết bị bằng cách thử từng giả thuyết một và ghi lại."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn vấn đề và viết vì sao"
+   ],
+   [
+    2,
+    "Ít nhất năm cách và chọn một"
+   ],
+   [
+    3,
+    "Theo dõi hai tuần"
+   ],
+   [
+    4,
+    "Gỡ lỗi một thiết bị"
+   ],
+   [
+    5,
+    "Viết bài học và dùng ở chỗ khác"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B03",
    "UT-B07"
@@ -1281,6 +3350,38 @@
    60
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Xác định một vấn đề thật trong nhà hoặc trường và đề xuất ba phương án thiết kế.",
+   "Làm mẫu, thử một tuần và ghi lại điều xảy ra.",
+   "Làm ít nhất ba bản nháp poster, hỏi ba người xem \"con thấy gì đầu tiên?\" và sửa theo phản hồi.",
+   "Giải thích được vì sao chọn phương án này."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn vấn đề, vẽ ba phương án"
+   ],
+   [
+    2,
+    "Chọn một, làm mẫu, thử một tuần"
+   ],
+   [
+    3,
+    "Thiết kế giải quyết được gì?"
+   ],
+   [
+    4,
+    "Poster, ba bản nháp"
+   ],
+   [
+    5,
+    "Hỏi ba người xem và sửa"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B07"
   ],
@@ -1301,6 +3402,38 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Hỏi đủ ba điều trước khi nhận việc: ngân sách, hạn, hỏi ai khi gặp khó.",
+   "Nói phạm vi việc mình sẽ làm và điều mình không làm.",
+   "Nêu một rủi ro và cách xử lý.",
+   "Cùng người giao việc nhìn lại sau khi xong."
+  ],
+  "bai": [
+   [
+    1,
+    "Yes, Maybe, No"
+   ],
+   [
+    2,
+    "Đóng vai hỏi ba câu"
+   ],
+   [
+    3,
+    "Nêu phạm vi và rủi ro"
+   ],
+   [
+    4,
+    "Làm việc thật"
+   ],
+   [
+    5,
+    "Đánh giá cùng nhau"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -1319,6 +3452,38 @@
    30
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chọn một vấn đề có thật quanh mình và kiểm bằng 2–3 nguồn.",
+   "Soạn kiến nghị năm câu, rõ vấn đề, địa điểm và điều đề nghị.",
+   "Gửi đúng đơn vị có thẩm quyền và ghi lại phản hồi.",
+   "Nói được điều mình sẽ kiểm tra trước lần đăng sau."
+  ],
+  "bai": [
+   [
+    1,
+    "Chọn vấn đề có thật"
+   ],
+   [
+    2,
+    "Kiểm bằng 2–3 nguồn"
+   ],
+   [
+    3,
+    "Soạn kiến nghị năm câu"
+   ],
+   [
+    4,
+    "Gửi đúng đơn vị"
+   ],
+   [
+    5,
+    "Theo dõi phản hồi, điều chỉnh"
+   ],
+   [
+    6,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B02"
   ],
@@ -1342,6 +3507,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Chia một việc đang làm con quá tải thành 3–5 bước và bắt đầu bước đầu trong 25 phút.",
+   "Tự chọn một cách thư giãn hợp với mình và thử đều hai tuần.",
+   "Nói được với một người tin cậy khi thấy quá sức.",
+   "Có sẵn kế hoạch \"nếu… thì…\" cho ngày nặng."
+  ],
+  "bai": [
+   [
+    1,
+    "Gọi tên cái đang làm con căng"
+   ],
+   [
+    2,
+    "Cắt nhỏ và chọn bước đầu"
+   ],
+   [
+    3,
+    "Hẹn giờ 25 phút và ghi lại"
+   ],
+   [
+    4,
+    "Ba cách thư giãn, chọn một"
+   ],
+   [
+    5,
+    "Thử hai tuần và ghi một câu"
+   ],
+   [
+    6,
+    "Giữa chặng; nói với người tin cậy"
+   ],
+   [
+    7,
+    "Kế hoạch \"nếu… thì…\" cho ngày nặng"
+   ],
+   [
+    8,
+    "Nhìn lại"
+   ]
+  ],
   "ut": [
    "UT-B05"
   ],
@@ -1365,6 +3570,8 @@
    10
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [],
+  "bai": [],
   "ut": [],
   "ut_suy_ra": false,
   "he": false,
@@ -1386,6 +3593,46 @@
    20
   ],
   "buoi_moi_tuan": 1,
+  "dau_hieu": [
+   "Lập kế hoạch chi tiêu trong một ngân sách, ghi chép hai tuần và nói được khoản nào vui, khoản nào hối tiếc.",
+   "Hỏi đủ thông tin trước khi nhận một việc (ngân sách, hạn chót, hỏi ai khi gặp khó).",
+   "Tự làm một số việc sống xa nhà: nấu một vài bữa đơn giản, giặt đồ, dọn bếp sau khi nấu.",
+   "Biết những việc về sức khỏe, giấy tờ, an toàn khi ở một mình, và biết hỏi ai."
+  ],
+  "bai": [
+   [
+    1,
+    "Danh sách việc con sẽ tự làm khi xa nhà"
+   ],
+   [
+    2,
+    "Đặt ngân sách và lập kế hoạch chi"
+   ],
+   [
+    3,
+    "Chạy thử ngân sách hai tuần"
+   ],
+   [
+    4,
+    "Nhận việc, hỏi ba câu"
+   ],
+   [
+    5,
+    "Khoản vui, khoản hối tiếc"
+   ],
+   [
+    6,
+    "Nấu, giặt, dọn: con tự làm một tuần"
+   ],
+   [
+    7,
+    "Sức khỏe, giấy tờ, an toàn và người tin cậy"
+   ],
+   [
+    8,
+    "Nhìn lại và thỏa thuận mới"
+   ]
+  ],
   "ut": [
    "UT-A01",
    "UT-A02",

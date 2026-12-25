@@ -2002,7 +2002,7 @@
   "net_chinh": [
    "doi_khang"
   ],
-  "tuoi_nho_nhat_bien_the": 5,
+  "tuoi_nho_nhat_bien_the": 6,
   "tuoi_lon_nhat_bien_the": null
  },
  {
@@ -2958,7 +2958,7 @@
   "net_chinh": [
    "doc_y_nguoi_khac"
   ],
-  "tuoi_nho_nhat_bien_the": 3,
+  "tuoi_nho_nhat_bien_the": 4,
   "tuoi_lon_nhat_bien_the": null
  },
  {
@@ -5788,7 +5788,7 @@
   "net_chinh": [
    "van_dong"
   ],
-  "tuoi_nho_nhat_bien_the": 5,
+  "tuoi_nho_nhat_bien_the": 4,
   "tuoi_lon_nhat_bien_the": null
  },
  {
@@ -7506,7 +7506,7 @@
   "net_chinh": [
    "van_dong"
   ],
-  "tuoi_nho_nhat_bien_the": 10,
+  "tuoi_nho_nhat_bien_the": 5,
   "tuoi_lon_nhat_bien_the": null
  },
  {
