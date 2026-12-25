@@ -2,6 +2,7 @@
 
 - **Ngày:** 16/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp; nội dung các quy tắc giữ nguyên, chỉ chuyển chỗ (chủ sản phẩm 16/12/2026)
 - **Chuyển từ:** `pal/spec-luong-tu-van.md` (LT-12, L2-, L3-06/08/12/15, việc mở về luật Q) và `Database-design-document/spec-bang-uu-tien-ky-nang.md` (UT-R01..R06, UT-R10). Mã quy tắc giữ nguyên.
+- **25/12/2026:** UT-R03 áp cho mọi lớp, Pal tự đề xuất đợt, bố mẹ đổi hoặc bỏ được (QD-49, D-103).
 - **Quan hệ:** quy tắc lập lịch chuẩn ở `algo.quy-tac-lap-lich.md`; cách chạy ở `algo.thuat-toan-goi-y-va-xep-lich.md`. Hai file khác nhau thì theo `algo.quy-tac-lap-lich.md`.
 
 ## 1. Ai làm gì
@@ -48,7 +49,7 @@ Luồng là đầu vào của thuật toán, Pal không tự xếp lịch. Luồ
 | LT-12 | **Mức ưu tiên kỹ năng lấy từ bảng UT**, theo thứ tự hệ thống → chuyên đề (nếu kích hoạt) → gia đình (UT-R01). Nhóm A chỉ được nâng, không được hạ (UT-R02). Khi chọn hoạt động, bài luyện ở cả 3 luồng, Pal ưu tiên những cái có yếu tố nhóm A, B |
 | UT-R01 | Thứ tự xác định mức cuối: hệ thống (bảng UT) → chuyên đề nếu đang kích hoạt (UTN) → gia đình (hồ sơ định hướng, Bảng 06). Lớp sau ghi đè lớp trước. |
 | UT-R02 | Nhóm A chỉ được nâng (sớm hơn, mốc cao hơn), không lớp nào được hạ hay bỏ. |
-| UT-R03 | Mỗi học kỳ có ít nhất một đợt nhóm B. Chọn đợt có yếu tố "Ưu tiên cao" chưa đạt trước, rồi đến "Ưu tiên tiếp theo". "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 (`knowledge.muc_tieu_luong_3.v3.json`) chưa được bố mẹ xác nhận, hoặc con chưa học đợt đó (D-90). Buổi của đợt đang chạy được xếp lịch như một buổi học, ưu tiên mức 2 (QD-29, QD-35; F9 trong `algo.quy-tac-lap-lich.md`). |
+| UT-R03 | Mỗi học kỳ có ít nhất một đợt nhóm B, **ở mọi lớp, kể cả lớp 1–3**; Pal tự đưa vào đề xuất theo dữ liệu, bố mẹ đổi hoặc bỏ được (QD-49). Chọn đợt có yếu tố "Ưu tiên cao" chưa đạt trước, rồi đến "Ưu tiên tiếp theo". "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 (`knowledge.muc_tieu_luong_3.v3.json`) chưa được bố mẹ xác nhận, hoặc con chưa học đợt đó (D-90). Buổi của đợt đang chạy được xếp lịch như một buổi học, ưu tiên mức 2 (QD-29, QD-35; F9 trong `algo.quy-tac-lap-lich.md`). |
 | UT-R04 | Nhóm A rèn trong nếp hằng ngày, không tính khi kiểm cân đối của luật Q (luật Q không còn tỷ lệ cứng, QD-09) (giống phần nền). |
 | UT-R05 | Nhóm C chỉ vào kế hoạch khi bố mẹ hoặc con nêu nhu cầu, có tình huống cụ thể, hoặc chuyên đề nâng mức. |
 | UT-R06 | Nhóm D không xếp hạng, không đặt đợt riêng; Pal nêu nó đi kèm trong đợt hoặc việc nhà có liên quan. |
