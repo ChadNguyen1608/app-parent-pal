@@ -1,0 +1,1399 @@
+[
+ {
+  "ma": "MN-0",
+  "cap": "MN",
+  "ten": "Nền an toàn cơ thể — nói \"không\" và \"Nói – Đi – Kể\"",
+  "ky_nang_kem": null,
+  "thang": [
+   9,
+   9
+  ],
+  "so_tuan": 2,
+  "phut": [
+   10,
+   10
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": true,
+  "nhom_b": false
+ },
+ {
+  "ma": "MN-A1",
+  "cap": "MN",
+  "ten": "Tự nhận thức",
+  "ky_nang_kem": "Lắng nghe",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-A2",
+  "cap": "MN",
+  "ten": "Quản lý cảm xúc",
+  "ky_nang_kem": "Tự kiềm chế",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-A3",
+  "cap": "MN",
+  "ten": "Làm việc nhóm",
+  "ky_nang_kem": "Giải quyết xung đột",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B08"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-A4",
+  "cap": "MN",
+  "ten": "Giải quyết vấn đề",
+  "ky_nang_kem": "Kiên trì",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B07"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-A5",
+  "cap": "MN",
+  "ten": "Sáng tạo",
+  "ky_nang_kem": "Tham gia, đóng góp",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B07"
+  ],
+  "ut_suy_ra": true,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-B1",
+  "cap": "MN",
+  "ten": "Thấu cảm",
+  "ky_nang_kem": "Lắng nghe",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "MN-B2",
+  "cap": "MN",
+  "ten": "Thích ứng, linh hoạt",
+  "ky_nang_kem": "Tự kiềm chế",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B09"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-B3",
+  "cap": "MN",
+  "ten": "Giao tiếp",
+  "ky_nang_kem": "Đàm phán",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B06"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-B4",
+  "cap": "MN",
+  "ten": "Ra quyết định",
+  "ky_nang_kem": "Quản lý thời gian",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B10"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-B5",
+  "cap": "MN",
+  "ten": "Tôn trọng khác biệt",
+  "ky_nang_kem": "Lãnh đạo (con dẫn một việc nhỏ)",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "MN-C4",
+  "cap": "MN",
+  "ten": "Quản lý thời gian",
+  "ky_nang_kem": "Tự học (chuẩn bị vào lớp 1)",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B04"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "MN-C5",
+  "cap": "MN",
+  "ten": "Tư duy phản biện (hỏi \"vì sao, ai nói, dựa vào đâu\")",
+  "ky_nang_kem": "Giao tiếp (đặt câu hỏi)",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B02"
+  ],
+  "ut_suy_ra": true,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-0",
+  "cap": "TH",
+  "ten": "Nền an toàn — chạm nào ổn, người lớn nào tin cậy",
+  "ky_nang_kem": null,
+  "thang": [
+   9,
+   9
+  ],
+  "so_tuan": 2,
+  "phut": [
+   10,
+   10
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A04"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": true,
+  "nhom_b": false
+ },
+ {
+  "ma": "TH-A1",
+  "cap": "TH",
+  "ten": "Quản lý thời gian",
+  "ky_nang_kem": "Tự kiềm chế",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B04"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-A2",
+  "cap": "TH",
+  "ten": "Tự nhận thức",
+  "ky_nang_kem": "Quản lý cảm xúc",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-A3",
+  "cap": "TH",
+  "ten": "Lắng nghe",
+  "ky_nang_kem": "Thấu cảm",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B06"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-A4",
+  "cap": "TH",
+  "ten": "Làm việc nhóm",
+  "ky_nang_kem": "Giải quyết xung đột",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   40
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B08"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-A5",
+  "cap": "TH",
+  "ten": "Giải quyết vấn đề",
+  "ky_nang_kem": "Sáng tạo",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B07"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-B1",
+  "cap": "TH",
+  "ten": "Kiên trì và đặt mục tiêu",
+  "ky_nang_kem": "Tự học",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B01",
+   "UT-B03"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-B2",
+  "cap": "TH",
+  "ten": "Giao tiếp",
+  "ky_nang_kem": "Tự khẳng định",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B06"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-B3",
+  "cap": "TH",
+  "ten": "Ứng phó căng thẳng",
+  "ky_nang_kem": "Thích ứng",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05",
+   "UT-B09"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-B4",
+  "cap": "TH",
+  "ten": "Tư duy phản biện",
+  "ky_nang_kem": "Ra quyết định",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B02",
+   "UT-B10"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-B5",
+  "cap": "TH",
+  "ten": "Tham gia, đóng góp",
+  "ky_nang_kem": "Tôn trọng khác biệt",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "TH-L5H",
+  "cap": "TH",
+  "ten": "Thích ứng",
+  "ky_nang_kem": "Quản lý thời gian (mức khó), chuẩn bị lên lớp 6",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B09"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "TH-N1",
+  "cap": "TH",
+  "ten": "Đàm phán và thuyết phục",
+  "ky_nang_kem": null,
+  "thang": null,
+  "so_tuan": 4,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-C01"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "TH-N2",
+  "cap": "TH",
+  "ten": "Lãnh đạo",
+  "ky_nang_kem": null,
+  "thang": null,
+  "so_tuan": 4,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-C02"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THCS-0",
+  "cap": "THCS",
+  "ten": "Nền an toàn — nói \"không\" và nhờ giúp đúng lúc",
+  "ky_nang_kem": null,
+  "thang": null,
+  "so_tuan": 2,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A04"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": true,
+  "nhom_b": false
+ },
+ {
+  "ma": "THCS-A1",
+  "cap": "THCS",
+  "ten": "Thích ứng",
+  "ky_nang_kem": "Quản lý thời gian",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B04",
+   "UT-B09"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-A2",
+  "cap": "THCS",
+  "ten": "Tự khẳng định, nói \"không\"",
+  "ky_nang_kem": "Ra quyết định",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B10"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-A3",
+  "cap": "THCS",
+  "ten": "Tự nhận thức",
+  "ky_nang_kem": "Quản lý cảm xúc",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   5,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-A4",
+  "cap": "THCS",
+  "ten": "Tư duy phản biện",
+  "ky_nang_kem": "Giao tiếp",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   20,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B02",
+   "UT-B06",
+   "UT-C03"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-A5",
+  "cap": "THCS",
+  "ten": "Làm việc nhóm",
+  "ky_nang_kem": "Tham gia, đóng góp",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   20,
+   40
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B08"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-B1",
+  "cap": "THCS",
+  "ten": "Tự học",
+  "ky_nang_kem": "Kiên trì và đặt mục tiêu",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   25
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B01",
+   "UT-B03"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-B2",
+  "cap": "THCS",
+  "ten": "Giải quyết xung đột",
+  "ky_nang_kem": "Đàm phán",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-C01"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THCS-B3",
+  "cap": "THCS",
+  "ten": "Thấu cảm",
+  "ky_nang_kem": "Tôn trọng khác biệt",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THCS-B4",
+  "cap": "THCS",
+  "ten": "Giải quyết vấn đề",
+  "ky_nang_kem": "Sáng tạo",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A05",
+   "UT-B07"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-B5",
+  "cap": "THCS",
+  "ten": "Lãnh đạo",
+  "ky_nang_kem": "Giao việc",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A02",
+   "UT-C02"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THCS-L9-3",
+  "cap": "THCS",
+  "ten": "Ứng phó căng thẳng",
+  "ky_nang_kem": "Tự kiềm chế",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   25
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B04",
+   "UT-B05"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THCS-L9-4",
+  "cap": "THCS",
+  "ten": "Duy trì — không học kỹ năng mới",
+  "ky_nang_kem": null,
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A03"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THCS-L9-H",
+  "cap": "THCS",
+  "ten": "Thích ứng — chuẩn bị lên lớp 10",
+  "ky_nang_kem": null,
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B09"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-0",
+  "cap": "THPT",
+  "ten": "Nền an toàn trên mạng và người tin cậy — không có kỹ năng đi kèm",
+  "ky_nang_kem": null,
+  "thang": null,
+  "so_tuan": 2,
+  "phut": [
+   20,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A04"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": true,
+  "nhom_b": false
+ },
+ {
+  "ma": "THPT-10.1",
+  "cap": "THPT",
+  "ten": "Thích ứng và linh hoạt",
+  "ky_nang_kem": "Quản lý thời gian",
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B04",
+   "UT-B09"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-10.2",
+  "cap": "THPT",
+  "ten": "Tự học",
+  "ky_nang_kem": "Kiên trì và đặt mục tiêu",
+  "thang": [
+   11,
+   12
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B01",
+   "UT-B03"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-10.3",
+  "cap": "THPT",
+  "ten": "Ra quyết định",
+  "ky_nang_kem": "Tư duy phản biện",
+  "thang": [
+   1,
+   3
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B02",
+   "UT-B10"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-10.4",
+  "cap": "THPT",
+  "ten": "Giao tiếp",
+  "ky_nang_kem": "Đàm phán",
+  "thang": [
+   3,
+   5
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B06",
+   "UT-C01"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-10.5",
+  "cap": "THPT",
+  "ten": "Lãnh đạo",
+  "ky_nang_kem": "Tham gia hoặc Giao việc (con chọn)",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-C02"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THPT-11.01",
+  "cap": "THPT",
+  "ten": "Tự nhận thức",
+  "ky_nang_kem": "Lắng nghe",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": true,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.02",
+  "cap": "THPT",
+  "ten": "Quản lý cảm xúc",
+  "ky_nang_kem": "Giao tiếp",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.03",
+  "cap": "THPT",
+  "ten": "Ứng phó căng thẳng",
+  "ky_nang_kem": "Quản lý thời gian",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.04",
+  "cap": "THPT",
+  "ten": "Tự kiềm chế và tập trung",
+  "ky_nang_kem": "Ra quyết định",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B04"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.05",
+  "cap": "THPT",
+  "ten": "Lắng nghe",
+  "ky_nang_kem": "Giao tiếp",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   15
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B06"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.06",
+  "cap": "THPT",
+  "ten": "Thấu cảm",
+  "ky_nang_kem": "Tham gia và đóng góp",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   20,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THPT-11.07",
+  "cap": "THPT",
+  "ten": "Tôn trọng khác biệt",
+  "ky_nang_kem": "Tư duy phản biện",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B02"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.08",
+  "cap": "THPT",
+  "ten": "Làm việc nhóm",
+  "ky_nang_kem": "Giao việc và ủy quyền",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B08"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.09",
+  "cap": "THPT",
+  "ten": "Giải quyết xung đột",
+  "ky_nang_kem": "Tự khẳng định và nói \"không\"",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THPT-11.10",
+  "cap": "THPT",
+  "ten": "Giải quyết vấn đề",
+  "ky_nang_kem": "Kiên trì và đặt mục tiêu",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   30,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B03",
+   "UT-B07"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.11",
+  "cap": "THPT",
+  "ten": "Sáng tạo",
+  "ky_nang_kem": "Giao tiếp",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   30,
+   60
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B07"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-11.12",
+  "cap": "THPT",
+  "ten": "Giao việc và ủy quyền",
+  "ky_nang_kem": "Quản lý thời gian",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   20,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THPT-11.13",
+  "cap": "THPT",
+  "ten": "Tham gia và đóng góp",
+  "ky_nang_kem": "Tư duy phản biện",
+  "thang": null,
+  "so_tuan": 6,
+  "phut": [
+   20,
+   30
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B02"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-12.1",
+  "cap": "THPT",
+  "ten": "Ứng phó căng thẳng và phục hồi — không có kỹ năng đi kèm",
+  "ky_nang_kem": null,
+  "thang": [
+   9,
+   10
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-B05"
+  ],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": true
+ },
+ {
+  "ma": "THPT-12.M",
+  "cap": "THPT",
+  "ten": "Kế hoạch duy trì mùa thi — không học kỹ năng mới",
+  "ky_nang_kem": null,
+  "thang": [
+   11,
+   11
+  ],
+  "so_tuan": 8,
+  "phut": [
+   10,
+   10
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [],
+  "ut_suy_ra": false,
+  "he": false,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ },
+ {
+  "ma": "THPT-12.S",
+  "cap": "THPT",
+  "ten": "Giao việc và quản lý tiền",
+  "ky_nang_kem": "chuẩn bị sống xa nhà",
+  "thang": [
+   6,
+   8
+  ],
+  "so_tuan": 8,
+  "phut": [
+   15,
+   20
+  ],
+  "buoi_moi_tuan": 1,
+  "ut": [
+   "UT-A01",
+   "UT-A02",
+   "UT-A05"
+  ],
+  "ut_suy_ra": false,
+  "he": true,
+  "an_toan_mo_dau": false,
+  "nhom_b": false
+ }
+]
