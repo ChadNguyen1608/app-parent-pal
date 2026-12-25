@@ -280,14 +280,14 @@ function gopTrangThai(ds: TrangThai[]): TrangThai[] {
 export function xepLich(yc: YeuCau): KetQua {
   const kq = xepMotLan(yc);
   if (yc.taiKhoan !== 'subscribe' || !kq.phuongAn.length) return kq;
-  const deXuatLich = yc.cacCon.flatMap((c) => deXuatChoi(yc, c, kq, (x) => xepMotLan(x, true)) ?? []);
+  const deXuatLich = yc.cacCon.flatMap((c) => deXuatChoi(yc, c, kq, (x) => xepMotLan(x, c.id)) ?? []);
   // Lần xếp thử ghi đè thông tin anh chị em; trả lại đúng hồ sơ gốc.
   if (deXuatLich.length) ghiAnhEm(yc.cacCon, yc.ngayBatDau);
   return { ...kq, deXuatLich };
 }
 
-/** `thuNhanh` = chỉ xếp tới tuần học đầu tiên, để thử phương án. */
-function xepMotLan(yc: YeuCau, thuNhanh = false): KetQua {
+/** `thuNhanh` = mã của con đang thử phương án: chỉ xếp tới tuần học đầu tiên. */
+function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
   ghiAnhEm(yc.cacCon, yc.ngayBatDau);
   const sub = yc.taiKhoan === 'subscribe';
   const tuanDu = danhSachTuan(yc), tuanLoai = thuNhanh ? tuanDu.slice(0, tuanDu.indexOf('thuong') + 1) : tuanDu;
@@ -318,7 +318,7 @@ function xepMotLan(yc: YeuCau, thuNhanh = false): KetQua {
       const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x).ma ?? '')).join();
       let tuanGd = Math.floor(w / 4) * 4;
       while (gd(tuanGd) !== gd(w)) tuanGd++;
-      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true } : {}) };
+      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true, ...(tuanLoai.length === 1 ? { chiCon: thuNhanh } : {}) } : {}) };
     };
     const mau = (w: number) => {
       const key = JSON.stringify(khoaCua(w));

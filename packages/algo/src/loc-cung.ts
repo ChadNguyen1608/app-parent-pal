@@ -10,14 +10,25 @@ const coChu = (s: string, tu: string) => new RegExp(`(^|[^\\p{L}])(${tu})($|[^\\
 /** [suy ra] Kho chưa có cờ "dụng cụ sắc"; đoán từ mô tả dụng cụ. */
 const coDungCuSac = (b: BienThe) => coChu(b.equipment ?? '', 'dao|kéo|kim|cưa|búa|đục') || ['HD04-03', 'HD04-04'].includes(b.ma_hd);
 const coBep = (b: BienThe) => (b.ma_hd === 'HD05-02' || b.ma_hd === 'HD05-16') && !b.ma.endsWith(':khong_bep');
-const noi = (b: BienThe) => (b.location ?? 'o_nha').split(',').map((x) => x.trim());
-export const trongNha = (b: BienThe) => noi(b).some((x) => x === 'o_nha' || x === 'trong_nha');
-export const ngoaiTroi = (b: BienThe) => noi(b).includes('ngoai_troi');
+/** Đặc điểm cố định của biến thể, đọc từ chữ trong kho một lần. */
+const nhoBt = new WeakMap<BienThe, { trong: boolean; ngoai: boolean; canAnhEm: boolean; canEmNho: boolean; truocLop1: boolean; lop1: boolean }>();
+function dacDiem(b: BienThe) {
+  let x = nhoBt.get(b);
+  if (!x) {
+    const noi = (b.location ?? 'o_nha').split(',').map((y) => y.trim());
+    x = { trong: noi.includes('o_nha') || noi.includes('trong_nha'), ngoai: noi.includes('ngoai_troi'),
+      canAnhEm: /anh chị em/i.test(b.ten), canEmNho: /em nhỏ/i.test(b.ten), truocLop1: /chuẩn bị vào lớp 1/i.test(b.ten), lop1: /\(lớp 1\)/i.test(b.ten) };
+    nhoBt.set(b, x);
+  }
+  return x;
+}
+export const trongNha = (b: BienThe) => dacDiem(b).trong;
+export const ngoaiTroi = (b: BienThe) => dacDiem(b).ngoai;
 
 /** Anh chị em trong nhà. Kho chưa có trường "cần có anh chị em" nên đọc theo tên biến thể. */
-const anhEm = new WeakMap<HoSoCon, { co: boolean; emNho: boolean; hat: string }>();
+const anhEm = new WeakMap<HoSoCon, { co: boolean; emNho: boolean; hat: string; g?: GiaDinh; ungVien: Map<string, UngVien[]> }>();
 export function ghiAnhEm(cacCon: HoSoCon[], ngayBatDau: string): void {
-  for (const c of cacCon) anhEm.set(c, { co: cacCon.length > 1, emNho: cacCon.some((x) => x !== c && x.tuoi < c.tuoi), hat: `${c.id}|${c.tuoi}|${c.lop}|${c.thich.join(',')}|${ngayBatDau}` });
+  for (const c of cacCon) anhEm.set(c, { co: cacCon.length > 1, emNho: cacCon.some((x) => x !== c && x.tuoi < c.tuoi), hat: `${c.id}|${c.tuoi}|${c.lop}|${c.thich.join(',')}|${ngayBatDau}`, ungVien: new Map() });
 }
 
 /** Phá hòa tất định theo hồ sơ (FNV-1a); không băm giờ giấc để lịch ổn định khi đổi giờ. */
@@ -42,10 +53,11 @@ const qua = (c: HoSoCon, b: BienThe) => b.loai_tai === 'dau_oc' && (b.hon_hop_re
 /** null = bị loại bởi lớp cứng; chuỗi = lý do. */
 export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
   const thu = b.thu_co_dieu_kien_tu;
-  if (/anh chị em/i.test(b.ten) && !anhEm.get(c)?.co) return 'cần có anh chị em cùng chơi';
-  if (/chuẩn bị vào lớp 1/i.test(b.ten) && c.lop >= 1) return 'đã vào lớp 1';
-  if (/\(lớp 1\)/i.test(b.ten) && c.lop > 1) return 'dành cho lớp 1';
-  if (/em nhỏ/i.test(b.ten) && !anhEm.get(c)?.emNho) return 'cần có em nhỏ trong nhà';
+  const dd = dacDiem(b);
+  if (dd.canAnhEm && !anhEm.get(c)?.co) return 'cần có anh chị em cùng chơi';
+  if (dd.truocLop1 && c.lop >= 1) return 'đã vào lớp 1';
+  if (dd.lop1 && c.lop > 1) return 'dành cho lớp 1';
+  if (dd.canEmNho && !anhEm.get(c)?.emNho) return 'cần có em nhỏ trong nhà';
   if (b.tuoi_den !== null && c.tuoi > b.tuoi_den) return 'ngoài độ tuổi của biến thể';
   if (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu && !(thu !== null && c.tuoi >= thu && b.dieu_kien_thu)) return 'chưa đến tuổi';
   const sk = c.sucKhoe.filter((s) => s.nguon === 'bo_me_noi');
@@ -65,7 +77,16 @@ export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
 }
 
 /** Mỗi hoạt động một biến thể hợp tuổi: mặc định → biến thể phù hợp khác → vùng thử có điều kiện (4.2). */
-export function thuTuBienThe(c: HoSoCon, g: GiaDinh, maHd: string): UngVien[] {
+export function thuTuBienThe(c: HoSoCon, g: GiaDinh, maHd: string): readonly UngVien[] {
+  // Trong một lần xếp, hồ sơ con và gia đình không đổi nên dùng lại; `ghiAnhEm` đầu mỗi lần xếp xóa kết quả cũ.
+  const nho = anhEm.get(c);
+  if (!nho) return tinhThuTu(c, g, maHd);
+  if (nho.g !== g) { nho.g = g; nho.ungVien.clear(); }
+  let ra = nho.ungVien.get(maHd);
+  if (!ra) { ra = tinhThuTu(c, g, maHd); nho.ungVien.set(maHd, ra); }
+  return ra;
+}
+function tinhThuTu(c: HoSoCon, g: GiaDinh, maHd: string): UngVien[] {
   const hop = (kho().theoHd.get(maHd) ?? []).filter((b) => lyDoLoai(c, g, b) === null);
   const hang = (b: BienThe) => (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu ? 2 : phuHop(c, b) === 2 ? 1.5 : b.mac_dinh ? 0 : 1);
   return hop.sort((a, b) => hang(a) - hang(b) || a.ma.localeCompare(b.ma))
