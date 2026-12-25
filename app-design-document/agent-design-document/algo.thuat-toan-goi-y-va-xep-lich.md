@@ -400,7 +400,7 @@ Mỗi hoạt động (hoặc biến thể) có **lộ trình nhiều giai đoạ
 
 Đổi được áp dụng từ buổi kế tiếp, tuần sau hoặc tháng sau, tùy chương trình (QD-05). **Nếm thử tháng đầu** là trường hợp riêng: 1 buổi hiểu luật + 1 buổi chơi; con muốn làm tiếp thì chuyển sang giai đoạn 1 và đếm mốc tìm hiểu từ đầu.
 
-**Biến thể chưa có giai đoạn** (84 biến thể mặc định ngoài 20 hoạt động thí điểm, QD-45): coi như một giai đoạn mở, nhịp theo `w_min`–`w_max`, thời lượng theo `s_min`–`s_max`; nhật ký ghi rõ để báo kho. Nhịp và thời lượng của giai đoạn là nguồn chính cho số buổi mỗi tuần và độ dài mỗi khối trong lịch.
+**Biến thể chưa có giai đoạn** (84 biến thể mặc định ngoài 20 hoạt động thí điểm, QD-45, và 28 biến thể thêm 25/12): coi như một giai đoạn mở, nhịp theo `w_min`–`w_max`, thời lượng theo `s_min`–`s_max`; nhật ký ghi rõ để báo kho. Nhịp và thời lượng của giai đoạn là nguồn chính cho số buổi mỗi tuần và độ dài mỗi khối trong lịch.
 
 ---
 
