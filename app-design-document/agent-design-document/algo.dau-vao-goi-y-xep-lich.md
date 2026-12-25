@@ -20,7 +20,7 @@
 | DV-R03 | Mỗi lượt tối đa **3 câu có nút bấm**, hoặc **1 câu** để bố mẹ tự viết (LT-02). |
 | DV-R04 | **Hỏi đúng lúc cần**, không hỏi hết một lần. Chỉ hỏi các trường mà tính năng đang dùng thật sự cần (mục 2). |
 | DV-R05 | Trường có mặc định mà chưa hỏi được: dùng mặc định và **ghi rõ là giả định** để bố mẹ sửa (LT-03). |
-| DV-R06 | Không hỏi thu nhập (L3-02). Ngân sách chỉ hỏi theo mức chi cho hoạt động. |
+| DV-R06 | Không hỏi thu nhập (L3-02). Ngân sách chỉ hỏi số tiền mỗi tháng nhà dành cho hoạt động của các con (QD-55); chưa trả lời thì dùng mức chi 0–3. |
 | DV-R07 | Không gợi ý chuyên đề khi bố mẹ chưa nhắc (LT-11). Không hỏi về chuyên đề. |
 | DV-R08 | Ghi **nguồn** của từng trường: con nói / bố mẹ nói / bố mẹ quan sát / Pal suy ra / mặc định. |
 | DV-R09 | Lời con kể (hỏi thăm, câu phụ) không chép nguyên văn cho bố mẹ, trừ khi có dấu hiệu nguy hiểm; Pal chỉ báo xu hướng (ref tải và phục hồi, mục 4.2). |

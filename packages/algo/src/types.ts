@@ -95,6 +95,10 @@ export interface GiaDinh {
   khuAnToan: boolean;
   /** 0–3, so với `cost_level` của kho. */
   mucChi: 0 | 1 | 2 | 3;
+  /** Nghìn đồng mỗi tháng nhà dành cho hoạt động của các con (không tính lớp đã đăng ký). Có số này thì thay `mucChi`. Không hỏi thu nhập (DV-R06). */
+  nganSachThang?: number;
+  /** Hoạt động gốc nhà đã có đồ, ví dụ HD04-01 (Lego), HD01-05 (vợt). */
+  doDaCo?: string[];
   /** Nhà có sân hoặc công viên gần. */
   coSanChoi: boolean;
   /** m² chỗ trống trong nhà, so với `space` của kho. */
@@ -199,8 +203,24 @@ export interface HoatDongKeHoach {
   laNep: boolean;
 }
 
+/** Mốc xem lại: nhìn dấu hiệu, không chấm điểm. */
+export interface Moc {
+  /** Cuối tuần này (0-based). */
+  tuan: number;
+  loai: 'xem_nhanh' | 'cuoi_chang' | 'ket_thuc';
+  dauHieu: { ve: 'muc_tieu' | 'van_dong' | 'so_thich' | 'ho_tro'; ten: string; noiDung: string }[];
+  /** Bài của đợt đã học tới mốc này. */
+  baiDaHoc: string[];
+  neuDat: string;
+  neuChua: string;
+}
+
+/** Đồ nên mua; giá nghìn đồng, [thấp, cao]. */
+export interface MuaSam { con: string; mon: string; bienThe: string; ten: string; thang: number; gia: [number, number]; moiThang: boolean; soThich: boolean; trongNganSach: boolean; uocTinh: boolean }
+
 export interface KeHoachCon {
   con: string;
+  moc: Moc[];
   hoatDong: HoatDongKeHoach[];
   tuanNghi: number[];
   /** Số buổi cần và số buổi xếp được ở từng tuần (không tính nếp). */
@@ -226,6 +246,9 @@ export interface KetQua {
   keHoach: KeHoachCon[];
   trangThai: TrangThai[];
   deSau: DeSau[];
+  muaSam: MuaSam[];
+  /** Tổng chi dự kiến mỗi tháng của kế hoạch (4 tuần một tháng). */
+  nganSach?: { moiThang: number; thang: { thang: number; chi: [number, number] }[] };
   nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.7'; hopDong: 'v1'; duLieu: string; thamSo: string } };
 }
 

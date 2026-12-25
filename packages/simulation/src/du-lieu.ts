@@ -37,3 +37,5 @@ export function daiNhoNhat(ma: string): number {
   const g = b.gd.length ? Math.min(...b.gd.map((x: any) => (x.thoi_gian_chuan_bi ?? 0) + (x.thoi_gian_don_dep ?? 0))) : 0;
   return (b.s_min ?? 0) + g + (b.phut_tam_sau ?? 0);
 }
+
+export const GIA: Record<string, { mon: string; mua: [number, number] | null; thang: [number, number] | null }> = JSON.parse(readFileSync(new URL('../../algo/data/chi-phi.v1.json', import.meta.url), 'utf8'));

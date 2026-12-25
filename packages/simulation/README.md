@@ -4,6 +4,7 @@ Mọi gia đình ở đây là dữ liệu tự sinh, không có dữ liệu th�
 
 | File | Việc |
 |---|---|
+| `src/ba-ca.ts`, `src/chay-ba-ca.ts` | **Bản thử mặc định:** An, Minh, Vy; kế hoạch 2 tháng, có mốc và ngân sách |
 | `src/sinh.ts` | Sinh gia đình: 25 ca bắt buộc (spec 13.3), 5 kiểu khai báo, 65 ca phủ cặp, ca ngẫu nhiên có hạt giống |
 | `src/kiem.ts` | Bộ kiểm **độc lập**: tự tính lại từ khối trên lịch và từ kho. `cung` là hỏng ca, `mem` là chưa tốt |
 | `src/chay.ts` | Chạy tất cả, in tỉ lệ đạt và lỗi theo nhóm |
@@ -14,7 +15,8 @@ Mọi gia đình ở đây là dữ liệu tự sinh, không có dữ liệu th�
 ```
 cd packages/simulation
 mkdir -p .tam && python3 src/sinh-cap.py > .tam/cap.json     # một lần, và mỗi khi kho đổi
-node --experimental-strip-types --no-warnings src/chay.ts 1000
+node --experimental-strip-types --no-warnings src/chay-ba-ca.ts
+node --experimental-strip-types --no-warnings src/chay.ts 1000   # chỉ khi chủ sản phẩm yêu cầu (D-107)
 node --experimental-strip-types --no-warnings src/xem.ts "An lớp 2" 0 c1
 ```
 

@@ -4552,7 +4552,7 @@
   "hon_hop_nghi": null,
   "dung_man_hinh": null,
   "mang_theo_duoc": null,
-  "tuoi_tu": null,
+  "tuoi_tu": 11,
   "tuoi_den": null,
   "thu_co_dieu_kien_tu": null,
   "dieu_kien_thu": null,
@@ -4581,7 +4581,8 @@
    "mac_dinh",
    "mo_ta",
    "moc_tim_hieu",
-   "ten"
+   "ten",
+   "tuoi_tu"
   ]
  },
  {
@@ -6041,7 +6042,7 @@
   "hon_hop_nghi": null,
   "dung_man_hinh": null,
   "mang_theo_duoc": null,
-  "tuoi_tu": null,
+  "tuoi_tu": 10,
   "tuoi_den": null,
   "thu_co_dieu_kien_tu": null,
   "dieu_kien_thu": null,
@@ -6070,7 +6071,8 @@
    "mac_dinh",
    "mo_ta",
    "moc_tim_hieu",
-   "ten"
+   "ten",
+   "tuoi_tu"
   ]
  },
  {

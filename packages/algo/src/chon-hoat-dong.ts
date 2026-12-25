@@ -1,6 +1,6 @@
 /** Lớp gợi ý: mục cần xếp cho một con trong một chặng 4 tuần. */
 import { tenHienThi } from './ten.ts';
-import { capHoc } from './chung.ts';
+import { capHoc, phienToiDa } from './chung.ts';
 import { kho, type BienThe, type GiaiDoan } from './du-lieu.ts';
 import { bam, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { capTuongDong } from './tuong-dong.ts';
@@ -32,7 +32,7 @@ export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number): { ma?: 
 const ganSoThich = (c: HoSoCon, bt: BienThe) => Math.min(7, ...c.thich.filter((t) => kho().bienThe.has(t)).map((t) => capTuongDong(t, bt.ma)));
 
 /** Đợt đang chạy thì việc trùng cách rèn để sau (4.5, 5.12). */
-const TRUNG_DOT: Record<string, string[]> = { 'UT-B03': ['HD05-08', 'HD05-25', 'HD05-13'], 'UT-B04': ['HD05-08', 'HD05-26'] };
+const TRUNG_DOT: Record<string, string[]> = { 'UT-B03': ['HD05-08', 'HD05-25', 'HD05-13'], 'UT-B04': ['HD05-08', 'HD05-26'], 'UT-B05': ['HD02-32'] };
 export const trungVoiDot = (mt: MucTieuTrong): Set<string> =>
   new Set(mt.dots.flatMap((d) => d?.ut.flatMap((u) => TRUNG_DOT[u] ?? []) ?? []));
 
@@ -45,15 +45,17 @@ function phutGiaiDoan(c: HoSoCon, g: GiaiDoan | undefined): number[] | null {
 }
 
 /** Thời lượng một buổi = phần làm + chuẩn bị + dọn dẹp + tắm. */
-export function thoiLuong(c: HoSoCon, bt: BienThe, giaiDoan?: string): { dai: number; toiThieu: number } {
+export function thoiLuong(c: HoSoCon, bt: BienThe, giaiDoan?: string, cuoiTuan = false): { dai: number; toiThieu: number } {
   const ds = kho().giaiDoan.get(bt.ma) ?? [];
   const g = ds.find((x) => x.ma === giaiDoan || String(x.thu_tu) === giaiDoan) ?? ds[0];
   const phu = (g?.thoi_gian_chuan_bi ?? 0) + (g?.thoi_gian_don_dep ?? 0) + (bt.phut_tam_sau ?? 0);
   const p = phutGiaiDoan(c, g);
   const it = Math.max(p ? p[0] : 0, bt.s_min);
-  const thuong = p ? p[1] ?? p[0] : Math.min(bt.s_max ?? bt.s_min, Math.max(bt.s_min, 30));
+  const thuong = cuoiTuan ? Math.min(bt.s_max ?? bt.s_min, 90) : p ? p[1] ?? p[0] : Math.min(bt.s_max ?? bt.s_min, Math.max(bt.s_min, 30));
   const lam = (x: number) => Math.ceil((x + phu) / 5) * 5;
-  return { dai: lam(Math.max(thuong, it)), toiThieu: lam(it) };
+  // Việc cần tập trung không kéo dài quá một phiên học ở nhà của lớp (F4).
+  const tran = bt.loai_tai === 'dau_oc' && (bt.hon_hop_ren_luyen ?? 0) >= 50 ? phienToiDa(c) : 999;
+  return { dai: lam(Math.max(Math.min(thuong, tran), it)), toiThieu: lam(it) };
 }
 
 export function mucHoatDong(c: HoSoCon, bt: BienThe, vaiTro: MucTuan['vaiTro'], uuTien: MucTuan['uuTien'], lyDo: string, nhip = 1, giaiDoan?: string, dieuKien?: string): MucTuan {

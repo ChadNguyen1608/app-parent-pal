@@ -17,6 +17,8 @@ TEN_UT = [('Tự nhận thức', 'UT-B05'), ('Quản lý cảm xúc', 'UT-B05'),
           ('Thích ứng', 'UT-B09'), ('Giao tiếp', 'UT-B06'), ('Ra quyết định', 'UT-B10'), ('Quản lý thời gian', 'UT-B04'), ('Tư duy phản biện', 'UT-B02')]
 # Dòng "Mỗi tuần" của hai đợt này ghi hạt nhân trước bài học; sửa theo phần bài học.
 PHUT = {'THCS-A1': [15, 30], 'THCS-B5': [15, 30]}
+# Thứ tự dấu hiệu theo lúc bài tương ứng được học (giáo trình THCS-A4 xếp dấu hiệu khác thứ tự bài).
+THU_TU = {'THCS-A4': [1, 0, 2, 3]}
 out = []
 for f, cap in (('05-giao-trinh-mam-non', 'MN'), ('06-giao-trinh-tieu-hoc', 'TH'), ('07-giao-trinh-thcs', 'THCS'), ('08-giao-trinh-thpt', 'THPT')):
     s = open(f'{G}/knowledge/soft-skills/content-{f}.md').read()
@@ -39,7 +41,7 @@ for f, cap in (('05-giao-trinh-mam-non', 'MN'), ('06-giao-trinh-tieu-hoc', 'TH')
         dau = [re.split(r'\s*(?:\(thường thấy|\(Thường thấy|\.\s*Thường thấy|Thường thấy|,\s*thường thấy)', x[2:])[0].replace('**', '').strip().rstrip('.') + '.' for x in muc[1].strip().split('\n')] if muc else []
         bai = [(int(a), b.strip()) for a, b in re.findall(r'#### Bài \d+ \(tuần (\d+)[^)]*\): ([^\n]*?) — ', part)]
         out.append({'ma': ma, 'cap': cap, 'ten': ten or rest, 'ky_nang_kem': kem or None, 'thang': [int(th[1]), int(th[2] or th[1])] if th else None,
-                    'so_tuan': int(tuan[1]) if tuan else 8, 'phut': PHUT.get(ma) or [int(ph[1]), int(ph[2] or ph[1])] if ph else [15, 20], 'buoi_moi_tuan': 1, 'dau_hieu': dau, 'bai': bai,
+                    'so_tuan': int(tuan[1]) if tuan else 8, 'phut': PHUT.get(ma) or [int(ph[1]), int(ph[2] or ph[1])] if ph else [15, 20], 'buoi_moi_tuan': 1, 'dau_hieu': [dau[i] for i in THU_TU[ma]] if ma in THU_TU else dau, 'bai': bai,
                     'ut': ut, 'ut_suy_ra': suy, 'he': 'Hè' in rest or 'hè' in rest or 'Sau thi' in rest, 'an_toan_mo_dau': ma.endswith('-0'),
                     'nhom_b': any(u.startswith('UT-B') for u in ut)})
 json.dump(out, open(os.path.join(os.path.dirname(__file__), 'dot-giao-trinh.v1.json'), 'w'), ensure_ascii=False, indent=1)

@@ -109,7 +109,7 @@ Standard bar mặc định theo tuổi [MĐ] (ăn uống và vệ sinh chỉ đ�
 - Ăn uống và vệ sinh: 1h45 ngày đi học, 2 giờ cuối tuần.
 - Ngủ: mức tối thiểu + 30′ ngày đi học, + 60′ cuối tuần.
 - Màn hình: 30′ ngày đi học / 1 giờ cuối tuần với trẻ ≤10 tuổi; 1 giờ / 2 giờ với trẻ lớn hơn.
-- Chơi tự do không lấp: ít nhất 30–45′ ngày đi học, 2 giờ cuối tuần (F8).
+- Chơi tự do không lấp: ít nhất 30–45′ ngày đi học; cuối tuần khoảng 2 giờ, chia một khoảng sáng và một khoảng chiều, phần còn lại có hoạt động (F8, D-107).
 
 ## E. Hoạt động cố định của con
 

@@ -1,10 +1,11 @@
-/** Chạy: node --experimental-strip-types src/chay.ts [số ca ngẫu nhiên=1000] [hạt giống=2026] ; ghi kết quả vào .tam/ */
+/** Chạy: node --experimental-strip-types src/chay.ts <số ca ngẫu nhiên> [hạt giống=2026] ; ghi kết quả vào .tam/ */
 import { writeFileSync } from 'node:fs';
 import { xepLich } from '../../algo/src/index.ts';
 import type { KetQua, YeuCau } from '../../algo/src/types.ts';
 import { caBatBuoc, dungYeuCau, namKieu, ngauNhien, phuCap } from './sinh.ts';
 import { kiem, type Loi } from './kiem.ts';
-const N = Number(process.argv[2] ?? 1000); const HAT = Number(process.argv[3] ?? 2026);
+if (!process.argv[2]) { console.log('Chạy số lượng lớn chỉ khi chủ sản phẩm yêu cầu (D-107). Bản thử thường: src/chay-ba-ca.ts. Muốn chạy thì ghi số ca, ví dụ: src/chay.ts 1000'); process.exit(0); }
+const N = Number(process.argv[2]); const HAT = Number(process.argv[3] ?? 2026);
 const cap = phuCap(); const ca: { nhom: string; ten: string; yc: YeuCau; dong?: any; kyVong?: (k: any) => string[] }[] = [
   ...caBatBuoc().map((c) => ({ nhom: 'bat_buoc', ...c })), ...namKieu().map((c) => ({ nhom: 'nam_kieu', ...c })),
   ...cap.map((d, i) => ({ nhom: 'phu_cap', ten: `PC-${i + 1}`, dong: d, yc: dungYeuCau(d, i) })), ...ngauNhien(N, HAT).map((c) => ({ nhom: 'ngau_nhien', ...c }))];
