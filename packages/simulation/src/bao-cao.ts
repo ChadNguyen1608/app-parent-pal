@@ -1,0 +1,127 @@
+/**
+ * Xuất hai phần bắt buộc của mỗi ca trong báo cáo thử (D-108): timeline cả kế hoạch và bảng thời gian theo ngày.
+ * node … src/bao-cao.ts <An|Minh|Vy|tong> [svg|bang]. Dán vào tab báo cáo; không sửa số bằng tay.
+ */
+import { xepLich } from '../../algo/src/index.ts';
+import type { Khoi, NgayKetQua } from '../../algo/src/types.ts';
+import { baCa } from './ba-ca.ts';
+import { gio, kiem } from './kiem.ts';
+
+/** Tên rút gọn cho báo cáo; kho chưa có cột tên hiển thị. */
+const NGAN: [RegExp, string][] = [
+  [/^Buổi "(.+)" .*/, 'Buổi của đợt: $1'], [/^Múa, nhảy.*/, 'Múa, nhảy'], [/^Đọc truyện về cảm xúc.*/, 'Đọc truyện cảm xúc'], [/^Quan sát thiên văn.*/, 'Quan sát trời, cây, con vật'],
+  [/^Dự án tìm hiểu.*/, 'Dự án tự chọn'], [/^Leo, đu.*/, 'Leo, đu ở sân chơi'], [/^Lập trình không (máy|dùng).*/, 'Lập trình không máy'], [/^Viết phản tư.*/, 'Viết nhật ký'], [/^Chạy bộ.*/, 'Chạy bộ'],
+  [/^Nhiếp ảnh.*/, 'Chụp ảnh'], [/^May vá.*/, 'May vá'], [/^Chợ đồ chơi.*/, 'Chợ đồ chơi'], [/^Ném đáo.*/, 'Ném đáo'], [/^Nặn đất.*/, 'Nặn đất'], [/^Thám tử.*/, 'Thám tử tin tức'], [/^Bếp núc.*/, 'Nấu ăn'],
+  [/^Đóng vai với thú.*/, 'Đóng vai thú bông'], [/^Thử một việc mới.*/, 'Thử một việc mới'], [/^Đạp xe.*/, 'Đạp xe'], [/^Họp gia đình.*/, 'Họp gia đình'], [/^Trò chơi dừng.*/, 'Trò chơi đổi luật'],
+  [/^Lắp ráp.*/, 'Lắp Lego'], [/^Gấp giấy.*/, 'Gấp giấy'], [/^Mộc mini.*/, 'Mộc nhỏ'], [/^Lên kế hoạch chuyến.*/, 'Kế hoạch đi chơi'], [/^Nhảy dây.*/, 'Nhảy dây'], [/^Sudoku.*/, 'Sudoku'],
+  [/^Bài tập sức mạnh.*/, 'Bài sức mạnh tay không'], [/^Đóng kịch.*/, 'Đóng kịch'], [/^Viết thư.*/, 'Viết thư'], [/^Sáng tác truyện.*/, 'Vẽ truyện'], [/^Đọc và vẽ bản đồ.*/, 'Vẽ bản đồ'],
+  [/^Trò chơi vận động dân gian.*/, 'Trò dân gian'], [/^Thiết kế đồ họa.*/, 'Dựng video'], [/^Gõ nhịp.*/, 'Gõ nhịp, hát'], [/^Nghe ông bà.*/, 'Nghe ông bà kể'], [/^Câu lạc bộ tranh biện.*/, 'Tranh biện'],
+  [/^Lập trình trực quan.*/, 'Dự án Scratch'], [/^Đá cầu.*/, 'Đá cầu'], [/^Thuyết trình.*/, 'Podcast gia đình'], [/^Tự nhảy.*/, 'Tự nhảy theo nhạc'], [/^Con làm chủ.*/, 'Làm chủ việc nhà'],
+];
+export const ngan = (ten: string) => { for (const [r, t] of NGAN) if (r.test(ten)) return ten.replace(r, t); return ten; };
+const TEN_NGAY = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
+const T = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
+const phut = (k: Khoi) => k.den - k.tu;
+const tong = (n: NgayKetQua, f: (k: Khoi) => boolean) => n.khoi.filter(f).reduce((s, k) => s + phut(k), 0);
+const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot';
+/** Số phút của một ngày. `dai` = các khoảng chơi từ 45 phút. */
+const soPhut = (n: NgayKetQua) => ({
+  hd: tong(n, laHd), hoc: tong(n, (k) => k.loai === 'bai_tap' || k.loai === 'lop_ngoai'), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),
+});
+const chu = (n: NgayKetQua) => JSON.stringify(n.khoi.filter((k) => laHd(k) || k.loai === 'choi_tu_do').map((k) => [k.tu, k.den, k.ten]));
+
+function chay(ten: string) {
+  const c = baCa().find((x) => x.ten === ten)!;
+  const kq = xepLich(c.yc), id = c.yc.cacCon[0].id, tuan = kq.phuongAn[0].tuan;
+  // Chặng: dãy tuần liền nhau có lịch giống nhau; tuần Tết, đi xa tách riêng.
+  const chang: { tu: number; den: number; nghi: boolean }[] = [];
+  tuan.forEach((t, i) => {
+    const nghi = t.loai !== 'thuong', cu = chang.at(-1);
+    if (cu && cu.nghi === nghi && (nghi || tuan[cu.tu].con[id].every((n, d) => chu(n) === chu(t.con[id][d])))) cu.den = i;
+    else chang.push({ tu: i, den: i, nghi });
+  });
+  return { c, kq, id, tuan, chang, loi: kiem(c.yc, kq) };
+}
+type Ca = ReturnType<typeof chay>;
+const ngayThang = (bd: string, tuan: number, them = 0) => { const d = new Date(Date.parse(bd) + (tuan * 7 + them) * 864e5); return `${d.getUTCDate()}/${d.getUTCMonth() + 1}`; };
+
+function bang(x: Ca): string {
+  return x.chang.filter((g) => !g.nghi).map((g) => {
+    const dong = x.tuan[g.tu].con[x.id].map((n) => {
+      const p = soPhut(n);
+      const hd = n.khoi.filter(laHd).map((k) => `${gio(k.tu).replace(/^0/, '')} ${k.loai === 'buoi_dot' ? 'Buổi của đợt' : ngan(k.ten)} ${phut(k)}′`).join('; ') || 'Để trống';
+      const lop = n.khoi.filter((k) => k.loai === 'lop_ngoai').map((k) => `${k.ten} ${phut(k)}′ + `).join('');
+      return `| ${TEN_NGAY[n.ngay]} | ${hd} | ${p.hd}′ | ${lop}${p.hoc - tong(n, (k) => k.loai === 'lop_ngoai')}′ | ${p.choi}′ |`;
+    });
+    return `**Tuần ${g.tu + 1}–${g.den + 1}**\n\n| Ngày | Hoạt động đề xuất | Hoạt động | Bài tập | Chơi tự do |\n| --- | --- | --- | --- | --- |\n${dong.join('\n')}`;
+  }).join('\n\n');
+}
+
+/** Trung bình một ngày trên mọi tuần học. */
+export function trungBinh(x: Ca, cuoiTuan: boolean) {
+  const ds = x.tuan.filter((t) => t.loai === 'thuong').flatMap((t) => t.con[x.id].filter((n) => (n.ngay >= 5) === cuoiTuan)).map(soPhut);
+  const tb = (f: (p: ReturnType<typeof soPhut>) => number) => Math.round(ds.reduce((s, p) => s + f(p), 0) / ds.length);
+  return { hd: tb((p) => p.hd), hoc: tb((p) => p.hoc), choi: tb((p) => p.choi), dai: tb((p) => p.dai) };
+}
+
+interface Thanh { tu: number; den: number; nhan: string }
+const NHOM = ['Rèn mục tiêu', 'Con thích', 'Vận động', 'Việc mới'], MAU = ['a', 'b', 'n', 'c'];
+const VAI = { muc_tieu_chinh: 0, ho_tro: 0, so_thich: 1, nen: 2, kham_pha: 3, viec_nhe: 3 } as const;
+/** Timeline cả kế hoạch: mỗi thanh một hoạt động, gộp theo nhóm; hàng cuối là mốc. Phút xem ở bảng. */
+function svg(x: Ca, tieuDe: string): string {
+  const hang = new Map<string, { nhom: number; thanh: Thanh[] }>();
+  for (const g of x.chang) {
+    if (g.nghi) continue;
+    const theo = new Map<string, { nhom: number; d: number[] }>();
+    for (const n of x.tuan[g.tu].con[x.id]) for (const k of n.khoi) {
+      if (!laHd(k)) continue;
+      const v = theo.get(ngan(k.ten)) ?? { nhom: 9, d: [] };
+      v.nhom = Math.min(v.nhom, VAI[k.vaiTro ?? 'nen']);
+      if (!v.d.includes(n.ngay)) v.d.push(n.ngay);
+      theo.set(ngan(k.ten), v);
+    }
+    for (const [ten, v] of theo) {
+      const h = hang.get(ten) ?? { nhom: v.nhom, thanh: [] }, nhan = `${ten} · ${v.d.map((d) => T[d]).join(', ')}`, cu = h.thanh.at(-1);
+      h.nhom = Math.min(h.nhom, v.nhom);
+      if (cu && cu.den === g.tu - 1 && cu.nhan === nhan) cu.den = g.den; else h.thanh.push({ tu: g.tu, den: g.den, nhan });
+      hang.set(ten, h);
+    }
+  }
+  const X0 = 116, W = 620 / x.tuan.length, X = (t: number) => Math.round(X0 + t * W), giua = (tu: number, den: number) => (X(tu) + X(den + 1)) / 2;
+  let i = 0, y = 118;
+  const chuSvg = (cx: number, cy: number, s: string) => `<text data-claude-text-id='t${++i}' x='${cx}' y='${cy}'>${s}</text>`;
+  const dau = chuSvg(24, 28, tieuDe), o: string[] = [], ten: string[] = [], nhan: string[] = [];
+  const cot = x.chang.map((g, j) => chuSvg(giua(g.tu, g.den), 56, g.nghi ? 'Tết, nghỉ' : `Chặng ${x.chang.slice(0, j + 1).filter((v) => !v.nghi).length}`)).join('');
+  const ngay = x.chang.map((g) => chuSvg(giua(g.tu, g.den), 72, `${ngayThang(x.c.yc.ngayBatDau, g.tu)}–${ngayThang(x.c.yc.ngayBatDau, g.den, 6)}`)).join('');
+  const so = chuSvg(24, 94, 'Tuần') + x.tuan.map((_, t) => `<text data-claude-text-id='t${++i}' x='${Math.round(X(t) + W / 2)}' y='94' textAnchor='middle'>${t + 1}</text>`).join('');
+  y = 104;
+  NHOM.forEach((tenNhom, nh) => {
+    const dong: Thanh[][] = [];
+    const ds = [...hang.values()].filter((h) => h.nhom === nh).sort((a, b) => b.thanh.reduce((s, t) => s + t.den - t.tu, 0) - a.thanh.reduce((s, t) => s + t.den - t.tu, 0));
+    for (const h of ds) {
+      let r = dong.findIndex((d) => h.thanh.every((t) => d.every((u) => u.den < t.tu || u.tu > t.den)));
+      if (r < 0) r = dong.push([]) - 1;
+      dong[r].push(...h.thanh);
+    }
+    if (dong.length) ten.push(chuSvg(24, y + 14, tenNhom));
+    for (const d of dong) {
+      for (const t of d) { o.push(`['${MAU[nh]}',${X(t.tu) + 2},${y},${X(t.den + 1) - X(t.tu) - 4}]`); nhan.push(chuSvg(giua(t.tu, t.den), y + 14, t.nhan)); }
+      y += 24;
+    }
+    y += 8;
+  });
+  ten.push(chuSvg(24, y + 14, 'Nếp hằng ngày')); o.push(`['n',${X0 + 2},${y},616]`); nhan.push(chuSvg(X0 + 310, y + 14, 'Việc nhỏ 5–10′ và chơi cùng bố mẹ, mỗi ngày'));
+  y += 34; ten.push(chuSvg(24, y + 12, 'Mốc xem lại'));
+  const m = x.kq.keHoach[0].moc, mocNhan = m.map((k) => chuSvg(X(k.tuan + 1) - 12, y + 32, `Hết tuần ${k.tuan + 1}`)).join('');
+  const nghi = x.chang.filter((g) => g.nghi).map((g) => `<rect x='${X(g.tu)}' y='80' width='${X(g.den + 1) - X(g.tu)}' height='${y - 48 - 80 + 4}' fill='var(--cds-chart-reference-tint)'/>`).join('');
+  return `export default () => { const pick = k => k === 'a' ? 'var(--cds-chart-categorical-1)' : k === 'b' ? 'var(--cds-chart-categorical-2)' : k === 'c' ? 'var(--cds-chart-categorical-3)' : 'var(--cds-chart-axis)'; const bars = [${o.join(',')}]; const marks = [${m.map((k) => X(k.tuan + 1) - 12).join(',')}]; return <svg viewBox='0 0 760 ${y + 48}' role='img' aria-label='${tieuDe}'>${nghi}<g data-claude-anchor='thanh' strokeWidth='1.25'>{bars.map(([k, x, y, w], i) => <rect key={i} x={x} y={y} width={w} height='20' rx='6' fill={pick(k)} fillOpacity='0.16' stroke={pick(k)}/>)}</g><g data-claude-anchor='moc'>{marks.map(x => <path key={x} d={\`M\${x} ${y}l8 8l-8 8l-8 -8z\`} fill='var(--cds-text-secondary)'/>)}</g><g fontSize='15' fontWeight='600' fill='var(--cds-text-primary)'>${dau}</g><g fontSize='12.5' fontWeight='600' textAnchor='middle' fill='var(--cds-text-primary)'>${cot}</g><g fontSize='11' textAnchor='middle' fill='var(--cds-text-secondary)'>${ngay}${mocNhan}</g><g fontSize='11' fill='var(--cds-text-secondary)'>${so}</g><g fontSize='11.5' fontWeight='600' fill='var(--cds-text-primary)'>${ten.join('')}</g><g fontSize='11' textAnchor='middle' fill='var(--cds-text-primary)'>${nhan.join('')}</g></svg>; };`;
+}
+
+const [, , ca, kieu] = process.argv;
+if (ca === 'tong') {
+  for (const c of baCa()) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
+} else if (ca) {
+  const x = chay(ca);
+  if (kieu !== 'bang') console.log(svg(x, process.argv[4] ?? `Kế hoạch của ${ca}`));
+  if (kieu !== 'svg') console.log(bang(x));
+}
