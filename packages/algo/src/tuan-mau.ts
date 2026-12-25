@@ -1,4 +1,5 @@
 /** Dựng một "tuần mẫu" cho cả nhà (chưa lấp khoảng trống); các tuần cùng loại, cùng chặng dùng chung. */
+import { giuKhungTapThe } from './choi-tap-the.ts';
 import { chen, khoangHo, khoi, laViec, nguKhuyenNghi, phutChoi, tron5, viecCuoiTuan, viPhamC3, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { chonMuc, mucHoatDong, thoiLuong, khoUngVien, trungVoiDot, vanDongNen, type MucTuan } from './chon-hoat-dong.ts';
 import { datBaiTap, datMuc, khungTod, tinhGioiHan, type Ngay } from './dat-khoi.ts';
@@ -299,6 +300,8 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
   if (yc.taiKhoan !== 'subscribe') { baoChoi(yc, tuan); return tuan; }
   const cons = [...yc.cacCon].sort((a, b) => a.tuoi - b.tuoi || a.id.localeCompare(b.id));
   datChoiCung(yc, cons, tuan, khoa.viecNhe ? 5 : 0);
+  if (!nghiDai(khoa.loai) && !giuKhungTapThe(yc, (c) => tuan.get(c.id)!.ngay)) tuan.get(cons[0].id)!.trangThai.push({ muc: 'cam', ma: 'thieu_choi_tap_the', con: cons[0].id,
+    noiDung: 'Cuối tuần chưa có khung nào để cả nhà chơi cùng nhau.', phuongAn: ['Đổi giờ một lớp cuối tuần', 'Bố mẹ chọn một khung 40–60 phút'] });
   const daDat: DaDat = [];
   const k = kho();
 
@@ -345,14 +348,17 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       if (hop) {
         const m = mucHoatDong(c, hop.bt, 'nen', 3, 'Cả nhà xem bảng tuần và tập một kỹ năng cần có theo tuổi.');
         const chung = daDat.find((x) => x.k.bienThe?.startsWith(HOP));
-        for (const [n, khung] of [...(chung ? [[ngay[chung.d], undefined] as const] : []), [ngay[6], [1020, 1170]], [ngay[5], [1020, 1170]], [ngay[6], undefined], [ngay[5], undefined]] as [Ngay, [number, number] | undefined][]) {
-          const kk = datMuc(yc.giaDinh, c, n, { ...m, ...(khung ? { trongKhung: khung } : {}) }, chung && n.d === chung.d && !khung ? chung.k : undefined);
+        for (const [n, khung] of [...(chung ? [[ngay[chung.d], undefined] as const] : []), [ngay[6], [1020, 1170]], [ngay[5], [1020, 1170]], [ngay[6], undefined], [ngay[5], undefined],
+          // Cuối tuần bố mẹ vắng thì họp vào một buổi tối trong tuần.
+          ...[4, 3, 1, 2, 0].map((d) => [ngay[d], [1110, 1290]] as const)] as [Ngay, [number, number] | undefined][]) {
+          const kk = datMuc(yc.giaDinh, c, n, { ...m, ...(khung ? { trongKhung: khung } : {}), ...(n.d < 5 ? { ngayThuong: true, dai: m.daiToiThieu } : {}) }, chung && n.d === chung.d && !khung ? chung.k : undefined);
           if (!kk) continue;
           if (chung && chung.k.tu === kk.tu && chung.d === n.d) { kk.cungCon = [chung.con.id]; chung.k.cungCon = [...new Set([...(chung.k.cungCon ?? []), c.id])]; }
           daDat.push({ con: c, d: n.d, k: kk });
           ct.can.push({ khoa: hop.bt.ma, ten: m.ten, nhip: 1, nhipMin: 1, uuTien: 3 });
           break;
         }
+        if (!nghiDai(khoa.loai) && !ngay.some((n) => n.ds.some((k) => k.bienThe?.startsWith(HOP)))) ct.trangThai.push({ muc: 'cam', ma: 'thieu_hop_gia_dinh', con: c.id, noiDung: 'Tuần này chưa có giờ họp gia đình để tập kỹ năng an toàn, tiền.', phuongAn: ['Bố mẹ gọi video họp cùng con 20 phút', 'Bố mẹ chọn một buổi tối trong tuần'] });
       }
 
       const chon = chonMuc(c, yc.giaDinh, mt, khoa.chang, khoa.tuanGd, ct.deSau, new Set(hop ? [HOP] : []));

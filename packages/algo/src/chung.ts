@@ -54,6 +54,8 @@ export const laHocThuan = (k: Khoi) =>
 const NGHI_THAT = new Set(['nghi', 'choi_tu_do', 'choi_cung', 'phuc_hoi', 'goi_y_ngan']);
 /** F4: độ dài tối đa một phiên học ở nhà. */
 /** QD-61: số việc tối đa một ngày cuối tuần (tính cả buổi của đợt, họp gia đình và lớp ngoài). */
+/** Tên tạm của khung chơi tập thể trong tuần mẫu (QD-68); tên thật điền theo từng tuần. */
+export const CHO_TAP_THE = 'Chơi tập thể';
 export const viecCuoiTuan = (c: HoSoCon) => (c.lop <= 5 ? 5 : 6);
 export const laViec = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'lop_ngoai';
 /** QD-62 [suy ra]: phút xem trước bài hôm sau. */
