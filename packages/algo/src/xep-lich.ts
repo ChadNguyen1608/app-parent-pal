@@ -1,5 +1,6 @@
 /** Ghép các tuần thành kế hoạch và hai phương án. Hàm thuần: cùng đầu vào, cùng đầu ra. */
 import { tenHienThi } from './ten.ts';
+import { cheDoTapThe, dienTapThe } from './choi-tap-the.ts';
 import { giaCua, moSo } from './chi-phi.ts';
 import { lapMoc } from './moc.ts';
 import { chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
@@ -12,7 +13,7 @@ import { khungTod } from './dat-khoi.ts';
 import { danhSach, goiYBoi, HOP, noiDungHop, thieuBatBuoc, tomTat } from './ky-nang.ts';
 import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
 import { MAN_HINH, mucCua, sucChua, tinhThung } from './thung.ts';
-import { dungTuan, khoaMuc, type ConTuan, type KhoaTuan, CA_NHA } from './tuan-mau.ts';
+import { dungTuan, khoaMuc, type ConTuan, type KhoaTuan } from './tuan-mau.ts';
 import type { HoSoCon, HoatDongKeHoach, KeHoachCon, KetQua, Khoi, NgayKetQua, NgayTuan, PhuongAn, TrangThai, YeuCau } from './types.ts';
 
 const gioPhut = (p: number) => `${Math.floor(p / 60)}:${String(p % 60).padStart(2, '0')}`;
@@ -58,7 +59,7 @@ function ngayMua(yc: YeuCau, c: HoSoCon, ds: KhoiTrong[]): KhoiTrong[] {
   });
 }
 
-function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (w: number) => Map<string, ConTuan>, mts: Map<string, MucTieuTrong>): PhuongAn {
+function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (w: number) => Map<string, ConTuan>, mts: Map<string, MucTieuTrong>, hoi: KetQua['hoiMoiTuan'] = []): PhuongAn {
   const dem = new Map<string, number>();
   const tuan = tuanLoai.map((loai, w) => {
     const m = mau(w);
@@ -87,7 +88,6 @@ function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (
           // Hết đợt thì thôi việc hằng ngày của đợt.
           if (k.cuaDot) { const dot = mts.get(c.id)!.dots.find((x) => x?.ma === k.cuaDot)!; if ((dem.get(`${c.id}|${dot.ma}`) ?? 0) >= dot.so_tuan * dot.buoi_moi_tuan) continue; }
           if (k.bienThe?.startsWith(HOP)) moi.noiDung = noiDungHop(c, w);
-          if (k.ten === CA_NHA) moi.noiDung = [['Đi công viên, vườn cây', 'Thăm ông bà, họ hàng', 'Đi bảo tàng, di tích', 'Con chọn nơi đi'][w % 4]];
           if (k.dot) {
             const dot = mts.get(c.id)!.dots.find((x) => x?.ma === k.dot!.ma)!;
             const khoaDem = `${c.id}|${dot.ma}`, so = (dem.get(khoaDem) ?? 0) + 1;
@@ -111,6 +111,8 @@ function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (
         }
       }
     }
+    const h = loai === 'nghi_tet' || loai === 'di_xa' ? null : dienTapThe(yc, w, con);
+    if (h) hoi.push(h);
     return { tuan: w, loai, con };
   });
   return { ten, tuan };
@@ -242,6 +244,7 @@ function kiemDauVao(yc: YeuCau): { thieu: string[]; hoi: string[]; giaDinh: KetQ
   const g = yc.giaDinh;
   if (yc.taiKhoan === 'subscribe' && !g.familyBar) giaDinh.push({ truong: 'familyBar', giaTri: 'standard_bar', lyDo: 'Bố mẹ chưa đặt nên dùng mức tiêu chuẩn theo tuổi.' });
   if (yc.taiKhoan === 'subscribe' && !g.choiCung) giaDinh.push({ truong: 'choiCung', giaTri: 'sau_bua_toi', lyDo: 'Chưa có khung chơi cùng nên đặt sau bữa tối khi có bố mẹ.' });
+  if (yc.taiKhoan === 'subscribe' && !g.choiTapThe) giaDinh.push({ truong: 'choiTapThe', giaTri: cheDoTapThe(g), lyDo: 'Bố mẹ chưa nói cuối tuần chơi cùng con được không nên suy từ giờ bố mẹ ở nhà.' });
   if (g.trong.some((d) => !d?.length)) giaDinh.push({ truong: 'trong', giaTri: 'tu_o_nha', lyDo: 'Giờ chưa khai người trông được coi là con tự ở nhà để giữ an toàn.' });
   // Kỹ năng con đã có (QD-63): câu bắt buộc hỏi trước, rồi danh sách thử nhanh, rồi mục tiêu.
   const dau: string[] = [], sau: string[] = [];
@@ -250,6 +253,7 @@ function kiemDauVao(yc: YeuCau): { thieu: string[]; hoi: string[]; giaDinh: KetQ
     if (danhSach(c).some((k) => !k.bat_buoc_hoi && c.kyNang?.[k.ma] === undefined)) sau.push('Con đã tự làm được việc nào trong danh sách thử nhanh? [Chọn nhiều]');
     if (!c.mucTieu.boMe?.length && !c.mucTieu.dot) sau.push('Bố mẹ coi trọng kỹ năng nào nhất lúc này? [Chọn tối đa 2]');
   }
+  if (yc.taiKhoan === 'subscribe' && !g.choiTapThe) sau.push('Cuối tuần bố mẹ chơi cùng con 1–2 lần, mỗi lần 40–60 phút được không? [Được] [Tuần được tuần không] [Đi làm xa]');
   return { thieu, hoi: [...new Set([...dau, ...hoi, ...sau])].slice(0, 3), giaDinh };
 }
 
@@ -282,7 +286,7 @@ export function xepLich(yc: YeuCau): KetQua {
   // HĐ-R03: thiếu câu bắt buộc thì chưa xếp, trả câu hỏi và danh sách thử nhanh.
   if (sub && yc.cacCon.some((c) => thieuBatBuoc(c).length)) return {
     kiem: { ketQua: 'thieu', thieu, cauHoiTiep: hoi, khoangBiKhoa: [] }, giaDinh, mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai), kyNang: yc.cacCon.map((c) => tomTat(c, undefined)), goiYLop: [],
-    phuongAn: [], keHoach: [], trangThai: [], deSau: [], muaSam: [], nhatKy: { lyDo: ['Chưa xếp lịch: còn thiếu câu trả lời bắt buộc.'], duLieuNhap: [], phienBan },
+    phuongAn: [], hoiMoiTuan: [], keHoach: [], trangThai: [], deSau: [], muaSam: [], nhatKy: { lyDo: ['Chưa xếp lịch: còn thiếu câu trả lời bắt buộc.'], duLieuNhap: [], phienBan },
   };
 
   const chay = () => {
@@ -311,9 +315,10 @@ export function xepLich(yc: YeuCau): KetQua {
       return m;
     };
     tuanLoai.forEach((_, w) => mau(w));
-    const canBang = sub ? phuongAn(yc, 'can_bang', tuanLoai, mau, mts) : null;
+    const hoi: KetQua['hoiMoiTuan'] = [];
+    const canBang = sub ? phuongAn(yc, 'can_bang', tuanLoai, mau, mts, hoi) : null;
     const keHoach = canBang ? yc.cacCon.map((c) => keHoachCon(yc, c, canBang, mau, mts.get(c.id)!)) : [];
-    return { nho, mau, canBang, keHoach, so };
+    return { nho, mau, canBang, keHoach, so, hoi };
   };
 
   let r = chay();
@@ -386,6 +391,7 @@ export function xepLich(yc: YeuCau): KetQua {
     kyNang: yc.cacCon.map((c) => tomTat(c, r.canBang?.tuan.find((t) => t.loai === 'thuong')?.con[c.id])),
     goiYLop,
     phuongAn: phuong,
+    hoiMoiTuan: r.hoi,
     ...(sub ? { chonSan: tuanLoai[0] === 'thi' || met ? 'nhe' as const : 'can_bang' as const } : {}),
     keHoach: r.keHoach,
     trangThai: gopTrangThai(trangThai),

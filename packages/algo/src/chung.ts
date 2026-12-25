@@ -57,6 +57,8 @@ const NGHI_THAT = new Set(['nghi', 'choi_tu_do', 'choi_cung', 'phuc_hoi', 'goi_y
 export const viecCuoiTuan = (c: HoSoCon, g: GiaDinh) => (c.lop <= 5 ? 5 : 6) + (nghiengRen(g) ? 1 : 0);
 /** QD-66 (chờ duyệt): bố mẹ đặt phần rèn luyện từ 40% thì ngày đi học và cuối tuần nhận thêm một việc; sàn chơi, ngủ, nghỉ giữ nguyên. */
 export const nghiengRen = (g: GiaDinh) => (g.familyBar?.renLuyen ?? 0) >= 40 && g.familyBar!.thuGian < 45;
+/** Tên tạm của khung chơi tập thể trong tuần mẫu (QD-68); tên thật điền theo từng tuần. */
+export const CHO_TAP_THE = 'Chơi tập thể';
 export const laViec = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'lop_ngoai';
 /** QD-62 [suy ra]: phút xem trước bài hôm sau. */
 export const phutXemTruoc = (c: HoSoCon) => (c.lop <= 0 || c.xemTruocBai === false ? 0 : c.lop <= 3 ? 5 : c.lop <= 5 ? 10 : 15);

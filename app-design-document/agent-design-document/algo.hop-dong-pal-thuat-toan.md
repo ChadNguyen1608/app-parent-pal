@@ -114,9 +114,9 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | | Trường |
 |---|---|
 | Bắt buộc | Như HĐ-1 (bỏ "khung đang xét"), cộng: DV-A03 tỉnh · DV-B01 các con · DV-B02 chế độ trông **cả tuần** · DV-C01 thời khóa biểu · DV-C05 giờ ngủ, giờ dậy · **DV-A13 câu về bơi, từ 6 tuổi** (QD-63) · khi có hoạt động ngoài nhà: DV-C02 đủ giờ và địa điểm, DV-B04, DV-B05 từng đoạn · nhà nhiều con: DV-B01, DV-B04 cho từng con |
-| Tùy chọn | Các trường tùy chọn của HĐ-1 · DV-B09, DV-B10, DV-B11 · DV-C03, DV-C04, DV-C06 · DH-05 kế hoạch định hướng hiện hành (để lấy hoạt động của học kỳ này; khi chưa có thì gợi ý theo khoảng trống như hiện nay) |
+| Tùy chọn | Các trường tùy chọn của HĐ-1 · DV-B09, DV-B10, DV-B11, DV-B12 · DV-C03, DV-C04, DV-C06 · DH-05 kế hoạch định hướng hiện hành (để lấy hoạt động của học kỳ này; khi chưa có thì gợi ý theo khoảng trống như hiện nay) |
 | Không nhận | DH-01, DH-02, DH-03, DH-04 (đã nằm trong DH-05) |
-| Kết quả | Gói trả phí: hai phương án Cân bằng / Nhẹ, Pal chọn sẵn một. Bố mẹ tự xếp (`che_do: tu_xep`): chỉ cần lịch bố mẹ đã xếp và DV-A01, trả dòng trạng thái cam / đỏ |
+| Kết quả | Gói trả phí: hai phương án Cân bằng / Nhẹ, Pal chọn sẵn một. Kèm `hoiMoiTuan` khi bố mẹ không cố định được cuối tuần: câu hỏi thứ Năm, trò nếu bố mẹ tham gia được, trò thay thế (QD-68); câu trả lời gửi lại qua DV-B12. Bố mẹ tự xếp (`che_do: tu_xep`): chỉ cần lịch bố mẹ đã xếp và DV-A01, trả dòng trạng thái cam / đỏ |
 
 ### HĐ-5 · Thay đổi đột xuất (`thay_doi_dot_xuat`)
 
@@ -170,3 +170,4 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 |---|---|---|
 | v1 | 16/12/2026 | Bản đầu: 7 loại tư vấn, quy tắc HĐ-R01..R09, trường DH-01..06 |
 | v2 | 25/12/2026 | HĐ-4: thêm trường bắt buộc DV-A13 (câu về bơi, từ 6 tuổi), trường tùy chọn DV-A14; kết quả thêm danh sách thử nhanh kỹ năng và lớp nên học (QD-62, QD-63). Mới áp trong `packages/algo`; pal-agent nối sau |
+| v2.1 | 25/12/2026 | HĐ-4: thêm trường tùy chọn DV-B12 (bố mẹ chơi cùng cuối tuần), kết quả thêm `hoiMoiTuan` (QD-68). Không đổi trường bắt buộc. Mới áp trong `packages/algo` |

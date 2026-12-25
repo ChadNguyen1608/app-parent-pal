@@ -37,6 +37,8 @@ export const luotMot = (yc: YeuCau): YeuCau => ({ ...yc, cacCon: yc.cacCon.map((
 export const daDangKyBoi = (yc: YeuCau, buoi: [NgayTuan, number, number][]): YeuCau => ({ ...yc, cacCon: yc.cacCon.map((c) => ({ ...c, lopNgoai: [...c.lopNgoai, ...buoi.map(([d, tu, den]) => ({ ...lop(d, 'Học bơi', tu, den, 15), loai: 'tap_luyen' as const, bienThe: 'HD01-06:hoc' }))] })) });
 /** Bố mẹ đẩy phần rèn luyện lên 40%, thư giãn còn 40% (QD-66). */
 export const nghiengVeRen = (yc: YeuCau): YeuCau => ({ ...yc, giaDinh: { ...yc.giaDinh, familyBar: { hocTap: 20, renLuyen: 40, thuGian: 40 } } });
+/** Bố mẹ đi làm xa: cuối tuần con ở với ông bà, mỗi tuần app hỏi lại; tuần 3 bố mẹ về được thứ Bảy (QD-68). */
+export const boMeDiXa = (yc: YeuCau): YeuCau => ({ ...yc, giaDinh: { ...yc.giaDinh, choiTapThe: 'hoi_moi_tuan', tuanChoiTapThe: [{ tuan: 2, ngay: [5] }], trong: yc.giaDinh.trong.map((n, d) => (d < 5 ? n : [{ tu: 0, den: 1440, cheDo: 'nguoi_trong' as const }])) } });
 export const BOI_CUA: Record<string, [NgayTuan, number, number][]> = { Minh: [[5, H(16, 15), H(17, 40)], [6, H(8, 25), H(9, 50)]], Khang: [[5, H(9), H(10, 15)], [6, H(9), H(10, 15)]] };
 
 /** Ca lộ trình dài: lớp 1, bố mẹ muốn con đi du học năm 16 tuổi. Chạy riêng, không nằm trong 3 ca mặc định. */

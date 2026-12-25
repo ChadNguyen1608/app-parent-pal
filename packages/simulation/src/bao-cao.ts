@@ -2,16 +2,19 @@
  * Xuất hai phần bắt buộc của mỗi ca trong báo cáo thử (D-108): timeline cả kế hoạch và bảng thời gian theo ngày.
  * node … src/bao-cao.ts <An|Minh|Vy|Khang|tong> [svg|bang|hoi]. Thêm "+boi" (Minh+boi) để chạy bản đã đăng ký lớp bơi.
  * Thêm "+ren" (Khang+boi+ren) để chạy phương án nhà đặt phần rèn luyện 40% (QD-66).
+ * Thêm "+xa" (Khang+boi+xa) cho ca bố mẹ đi làm xa cuối tuần (QD-68). `tapthe` = trò chơi tập thể từng tuần và câu hỏi mỗi tuần.
  * hoi = lượt hỏi lại thông tin còn thiếu và cách mỗi kỹ năng bắt buộc nằm trên lịch (QD-63).
  * Dán vào tab báo cáo; không sửa số bằng tay.
  */
 import { xepLich } from '../../algo/src/index.ts';
+import { laTapThe } from '../../algo/src/choi-tap-the.ts';
 import type { Khoi, NgayKetQua } from '../../algo/src/types.ts';
-import { baCa, BOI_CUA, caDaiHan, daDangKyBoi, luotMot, nghiengVeRen } from './ba-ca.ts';
+import { baCa, BOI_CUA, caDaiHan, boMeDiXa, daDangKyBoi, luotMot, nghiengVeRen } from './ba-ca.ts';
 import { gio, kiem } from './kiem.ts';
 
 /** Tên rút gọn cho báo cáo; kho chưa có cột tên hiển thị. */
 const NGAN: [RegExp, string][] = [
+  [/^Cả nhà: .*/, 'Cả nhà chơi cùng nhau'], [/^Cùng người thân: .*/, 'Chơi cùng người thân'],
   [/^Buổi "(.+)" .*/, 'Buổi của đợt: $1'], [/^Múa, nhảy.*/, 'Múa, nhảy'], [/^Đọc truyện về cảm xúc.*/, 'Đọc truyện cảm xúc'], [/^Quan sát thiên văn.*/, 'Quan sát trời, cây, con vật'],
   [/^Dự án tìm hiểu.*/, 'Dự án tự chọn'], [/^Leo, đu.*/, 'Leo, đu ở sân chơi'], [/^Lập trình không (máy|dùng).*/, 'Lập trình không máy'], [/^Viết phản tư.*/, 'Viết nhật ký'], [/^Chạy bộ.*/, 'Chạy bộ'],
   [/^Nhiếp ảnh.*/, 'Chụp ảnh'], [/^May vá.*/, 'May vá'], [/^Chợ đồ chơi.*/, 'Chợ đồ chơi'], [/^Ném đáo.*/, 'Ném đáo'], [/^Nặn đất.*/, 'Nặn đất'], [/^Thám tử.*/, 'Thám tử tin tức'], [/^Bếp núc.*/, 'Nấu ăn'],
@@ -27,18 +30,19 @@ const TEN_NGAY = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sá
 const T = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 const phut = (k: Khoi) => k.den - k.tu;
 const tong = (n: NgayKetQua, f: (k: Khoi) => boolean) => n.khoi.filter(f).reduce((s, k) => s + phut(k), 0);
-const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.ten === 'Cả nhà ra ngoài';
+const laHd = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || laTapThe(k);
 /** Số phút của một ngày. `dai` = các khoảng chơi từ 45 phút. */
 const soPhut = (n: NgayKetQua) => ({
   hd: tong(n, (k) => laHd(k) || (k.loai === 'lop_ngoai' && k.loaiTai === 'the_chat')), hoc: tong(n, (k) => k.loai === 'bai_tap' || (k.loai === 'lop_ngoai' && k.loaiTai !== 'the_chat')), choi: tong(n, (k) => k.loai === 'choi_tu_do'), dai: tong(n, (k) => k.loai === 'choi_tu_do' && phut(k) >= 45),
 });
-const chu = (n: NgayKetQua) => JSON.stringify(n.khoi.filter((k) => laHd(k) || k.loai === 'choi_tu_do').map((k) => [k.tu, k.den, k.ten]));
+const chu = (n: NgayKetQua) => JSON.stringify(n.khoi.filter((k) => laHd(k) || k.loai === 'choi_tu_do').map((k) => [k.tu, k.den, laTapThe(k) ? 'tap_the' : k.ten]));
 
 function chay(tenCa: string) {
   const [ten, ...them] = tenCa.split('+');
   const c0 = [...baCa(), caDaiHan()].find((x) => x.ten === ten)!, c = { ...c0 };
   if (them.includes('boi')) c.yc = daDangKyBoi(c.yc, BOI_CUA[ten]);
   if (them.includes('ren')) c.yc = nghiengVeRen(c.yc);
+  if (them.includes('xa')) c.yc = boMeDiXa(c.yc);
   const kq = xepLich(c.yc), id = c.yc.cacCon[0].id, tuan = kq.phuongAn[0].tuan;
   // Chặng: dãy tuần liền nhau có lịch giống nhau; tuần Tết, đi xa tách riêng.
   const chang: { tu: number; den: number; nghi: boolean }[] = [];
@@ -119,7 +123,7 @@ function svg(x: Ca, tieuDe: string): string {
 
 const [, , ca, kieu] = process.argv;
 if (ca === 'tong') {
-  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }, { ten: 'Khang+boi+ren' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
+  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }, { ten: 'Khang+boi+xa' }, { ten: 'Khang+boi+ren' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
 } else if (ca) {
   const x = chay(ca);
   if (kieu === 'hoi') {
@@ -132,6 +136,11 @@ if (ca === 'tong') {
     for (const t of x.tuan) console.log(`  họp tuần ${t.tuan + 1}:`, t.con[x.id].flatMap((n) => n.khoi).find((r) => r.bienThe?.startsWith('HD05-12'))?.noiDung?.[1] ?? 'nghỉ');
     for (const m of x.kq.keHoach[0].moc) console.log(`  mốc tuần ${m.tuan + 1}:`, m.baiDaHoc.join(' + '), '·', m.dauHieu.map((r) => r.noiDung).join(' / '));
     console.log('LỖI', x.loi.map((r) => `${r.muc} ${r.ma} ${r.moTa}`), 'mua', x.kq.muaSam.map((m) => `tháng ${m.thang + 1} ${m.mon} ${m.gia.join('–')}`));
+  } else if (kieu === 'tapthe') {
+    for (const t of x.tuan) {
+      const h = x.kq.hoiMoiTuan.find((r) => r.tuan === t.tuan);
+      console.log(`tuần ${t.tuan + 1}:`, t.con[x.id].flatMap((n) => n.khoi.filter(laTapThe).map((k) => `${TEN_NGAY[n.ngay]} ${gio(k.tu)} ${k.ten} ${phut(k)}′ | ${k.noiDung?.join(' ')}`)).join(' || '), h ? `\n   hỏi ${TEN_NGAY[h.ngayHoi]}: ${h.cau} → được: ${h.neuDuoc.join(', ')}; nhận lời: ${h.daDuoc.map((d) => TEN_NGAY[d]).join(', ') || 'chưa'}` : '');
+    }
   } else {
   if (kieu !== 'bang') console.log(svg(x, process.argv[4] ?? `Kế hoạch của ${ca}`));
   if (kieu !== 'svg') console.log(bang(x));
