@@ -1,4 +1,3 @@
-import type { BienThe } from './du-lieu.ts';
 /** Đặt khối vào chỗ trống theo 5.7, 5.11, C3, C5, C6. */
 import { chen, khoangHo, khoi, laHocThuan, laViec, phienToiDa, phutChoi, phutXemTruoc, tron5, viecCuoiTuan, viPhamC3, type KhoiTrong, type Khoang } from './chung.ts';
 import type { BienThe } from './du-lieu.ts';

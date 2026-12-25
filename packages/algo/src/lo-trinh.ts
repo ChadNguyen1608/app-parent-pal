@@ -65,12 +65,12 @@ export function loTrinh(yc: YeuCauLoTrinh): LoTrinh {
     const namCua = (ngay: string) => nam.find((n) => ngay >= `${n.namHoc.slice(0, 4)}-09-01` && ngay < `${n.namHoc.slice(5)}-09-01`);
     for (const m of du.moc) {
       const n9 = m.lop ? nam.find((n) => n.lop === m.lop) : undefined;
-      let tu = m.lop ? n9 && `${n9.namHoc.slice(5)}-08-01` : thangTruoc(ngayDi, m.thang_truoc), den = m.den ? thangTruoc(ngayDi, m.den) : tu;
+      let tu: string | undefined = m.lop ? n9 && `${n9.namHoc.slice(5)}-08-01` : thangTruoc(ngayDi, m.thang_truoc), den: string | undefined = m.den ? thangTruoc(ngayDi, m.den) : tu;
       // Việc hồ sơ rơi vào mùa ôn thi cuối cấp thì dời lên ba tháng đầu năm đó và nói rõ.
       const thi = m.loai === 'ho_so' && nam.filter((x) => x.lop === 9 || x.lop === 12).find((x) => tu! <= `${x.namHoc.slice(5)}-06-30` && den! >= `${x.namHoc.slice(5)}-04-01`);
       if (thi) { tu = `${thi.namHoc.slice(5)}-01-01`; den = `${thi.namHoc.slice(5)}-03-31`; }
       const n = tu && namCua(tu);
-      if (!n || tu < yc.tuNgay) continue;
+      if (!tu || !den || !n || tu < yc.tuNgay) continue;
       n.moc.push({ loai: m.loai, tu, den, noiDung: m.noi_dung, nguon: m.nguon, ...(thi ? { canhBao: `Dời sớm để tránh mùa ôn thi cuối lớp ${thi.lop}` } : {}) });
     }
     for (const n of nam) n.moc.sort((a, b) => a.tu.localeCompare(b.tu));
