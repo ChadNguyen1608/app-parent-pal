@@ -15,9 +15,7 @@ function traLoi(hs: HoSoNhap, q: CauHoi): void {
   else if (q.truong === 'DV-A04') c.sucKhoe = [];
   else if (q.truong === 'DV-A13') c.kyNang = { ...c.kyNang, boi: 'chua_ro' };
   else if (q.truong === 'DV-C01') c.truong = TRUONG;
-  else if (q.truong === 'DV-C05') c.gioNgu = GIO;
-  else if (q.truong === 'DV-B05') { c.diTruong ??= 15; c.lopNgoai?.forEach((l) => { l.diDen ??= 15; l.diVe ??= 15; }); }
-  else if (q.truong === 'DV-A03') g.tinh = 'Hà Nội';
+  else if (q.truong === 'DV-C02') c.lopNgoai ??= [];
   else if (q.truong === 'DV-B02') g.trong = { ngayHoc: BO_ME, ...g.trong, ...(/Cuối tuần/.test(q.cau) ? { cuoiTuan: BO_ME } : {}) };
   else assert.fail(`chưa biết trả lời ${q.truong}`);
 }
@@ -39,12 +37,13 @@ test('hồ sơ trống: hỏi tới khi đủ thì dừng, không hỏi lại, r
   assert.ok(luot <= 5, `${luot} lượt`);
   assert.equal(kq.ketQua, 'du_voi_gia_dinh');
   assert.ok(kq.giaDinh.every((x) => x.lyDo) && kq.nenHoiThem.length > 0);
+  assert.equal(cau.length, 7, 'tuổi, sức khỏe, giờ học, học thêm, ngày thường và cuối tuần con ở với ai, bơi');
   assert.ok(xepLich(kq.yeuCau!).phuongAn.length === 2);
 });
 
 test('biết sẵn nhiều thì hỏi ít hơn; biết đủ thì không hỏi câu nào', () => {
   const dai = hoiToiKhiDu(trong()).cau.length;
-  const mot = trong(7); mot.cacCon[0].sucKhoe = []; mot.cacCon[0].truong = TRUONG; mot.cacCon[0].diTruong = 15; mot.giaDinh.tinh = 'Hà Nội';
+  const mot = trong(7); mot.cacCon[0].sucKhoe = []; mot.cacCon[0].truong = TRUONG; mot.cacCon[0].diTruong = 15; mot.giaDinh.tinh = 'Hà Nội'; mot.cacCon[0].lopNgoai = [];
   const it = hoiToiKhiDu(mot).cau.length;
   assert.ok(it < dai && it > 0, `${it} so với ${dai}`);
   mot.cacCon[0].kyNang = { boi: 'roi' }; mot.cacCon[0].gioNgu = GIO; mot.giaDinh.trong = { ngayHoc: BO_ME, cuoiTuan: BO_ME };
@@ -54,10 +53,10 @@ test('biết sẵn nhiều thì hỏi ít hơn; biết đủ thì không hỏi c
 });
 
 test('có lớp học thêm thì mới hỏi giờ và đi lại; bố mẹ chưa biết đi lại thì để trống khoảng đó, không coi là 0', () => {
-  const hs = hoiToiKhiDu(trong()) && trong(7);
+  const hs = trong(7);
   hoiToiKhiDu(hs);
   hs.cacCon[0].lopNgoai = [{ id: 'l', ten: 'Vẽ', loai: 'nang_khieu', ngay: 1, diaDiem: 'trung_tam' }];
-  assert.deepEqual(kiemHoSo(hs).cauHoiTiep.filter((q) => q.batBuoc).map((q) => q.truong), ['DV-C02', 'DV-B05']);
+  assert.deepEqual(kiemHoSo(hs).cauHoiTiep.filter((q) => q.batBuoc).map((q) => q.truong), ['DV-C02']);
   Object.assign(hs.cacCon[0].lopNgoai[0], { batDau: h(17, 30), ketThuc: h(18, 30), diDen: null, diVe: null });
   const kq = kiemHoSo(hs);
   assert.equal(kq.yeuCau!.cacCon[0].lopNgoai[0].diDen, null);
@@ -77,9 +76,59 @@ test('dưới 6 tuổi không hỏi bơi; lớp lệch tuổi và giờ ngủ qu
 test('nhà hai con: mỗi con hỏi riêng, câu chung của nhà chỉ hỏi một lần; mỗi con giữ giờ ngủ của mình', () => {
   const hs: HoSoNhap = { ngayBatDau: '2027-02-22', soTuan: 2, cacCon: [{ id: 'a', tuoi: 7 }, { id: 'b', tuoi: 12 }], giaDinh: {} };
   const { cau } = hoiToiKhiDu(hs);
-  assert.equal(cau.filter((x) => /tỉnh/.test(x)).length, 1);
+  assert.equal(cau.filter((x) => /Cuối tuần con ở/.test(x)).length, 1);
   assert.equal(cau.filter((x) => /sức khỏe/.test(x)).length, 2);
+  hs.cacCon[0].gioNgu = GIO;
   hs.cacCon[1].gioNgu = { ngayHoc: { ngu: h(22), day: h(6) }, ngayNghi: { ngu: h(22, 30), day: h(7) } };
   const kq = xepLich(kiemHoSo(hs).yeuCau!), tat = (id: string) => kq.phuongAn[0].tuan[0].con[id][1].khoi.at(-1)!.tu;
   assert.deepEqual([tat('a'), tat('b')], [h(21), h(22)]);
+});
+
+test('bố mẹ chưa rõ thì không hỏi lại, vẫn xếp được và ghi giả định', () => {
+  const hs = trong(8); hoiToiKhiDu(hs);
+  const c = hs.cacCon[0], truoc = kiemHoSo(hs).nenHoiThem.map((q) => q.truong);
+  assert.ok(['DV-C05', 'DV-B05', 'DV-B06', 'DV-A15', 'DV-A16'].every((x) => truoc.includes(x)));
+  c.chuaRo = ['DV-C05', 'DV-B05', 'DV-A05', 'DV-A15', 'DV-A16']; hs.giaDinh.chuaRo = ['DV-B06', 'DV-A03'];
+  const kq = kiemHoSo(hs);
+  assert.equal(kq.ketQua, 'du_voi_gia_dinh');
+  assert.ok(!kq.nenHoiThem.some((q) => [...c.chuaRo!, ...hs.giaDinh.chuaRo!].includes(q.truong)));
+  assert.ok(['DV-C05', 'DV-B05', 'DV-B06', 'DV-A03'].every((x) => kq.giaDinh.some((g) => g.truong === x)));
+  const r = xepLich(kq.yeuCau!);
+  assert.ok(r.phuongAn[0].tuan[0].con.c[0].khoi.some((k) => k.loai === 'khoa'), 'chưa rõ đi lại thì để trống');
+  assert.ok(r.muaSam.length > 0, 'chưa rõ tiền vẫn đề xuất đồ nên mua');
+});
+
+test('trường bắt buộc không bỏ qua được bằng "chưa rõ"; bơi thì được', () => {
+  const hs = trong(8); hs.cacCon[0].chuaRo = ['DV-C02', 'DV-C01', 'DV-A13'];
+  const { cau, kq } = hoiToiKhiDu(hs);
+  assert.ok(cau.some((x) => /học thêm/.test(x)) && cau.some((x) => /vào học/.test(x)) && !cau.some((x) => /bơi/.test(x)));
+  assert.equal(kq.yeuCau!.cacCon[0].kyNang!.boi, 'chua_ro');
+});
+
+test('vấn đề hiện tại: hỏi hay gặp lúc nào rồi mới chọn kỹ năng; mệt thì không thêm kỹ năng', () => {
+  const hs = trong(8); hoiToiKhiDu(hs);
+  const c = hs.cacCon[0], ut = () => kiemHoSo(hs).yeuCau!.cacCon[0].mucTieu.boMe;
+  c.vanDe = { loai: 'mat_tap_trung' };
+  assert.ok(kiemHoSo(hs).nenHoiThem.some((q) => /mất tập trung nhiều nhất lúc nào/.test(q.cau)));
+  c.vanDe.khiNao = 'co_man_hinh'; assert.deepEqual(ut(), ['UT-B04']);
+  c.vanDe.khiNao = 'viec_kho'; assert.deepEqual(ut(), ['UT-B03']);
+  c.vanDe.khiNao = 'met'; assert.equal(ut(), undefined);
+  c.mucTieu = { boMe: ['UT-B06'], dotDaHoc: [], utDaDat: [] }; c.vanDe.khiNao = 'co_man_hinh';
+  assert.deepEqual(ut(), ['UT-B06'], 'bố mẹ đã nêu mục tiêu thì theo bố mẹ');
+});
+
+test('môn khó vào phiên học đầu tiên của ngày nghỉ và được nhắc ở giờ học tối', () => {
+  const hs = trong(8); hoiToiKhiDu(hs); hs.cacCon[0].monKho = ['Tiếng Việt'];
+  const tuan = xepLich(kiemHoSo(hs).yeuCau!).phuongAn[0].tuan[0].con.c;
+  const hoc = (d: number) => tuan[d].khoi.filter((k) => k.loai === 'bai_tap');
+  assert.ok(hoc(5)[0].noiDung?.some((x) => /Tiếng Việt/.test(x)));
+  assert.ok(hoc(1)[0].noiDung?.some((x) => /việc dễ.*Tiếng Việt/.test(x)));
+});
+
+test('bố mẹ mới nêu lớp thì suy ra tuổi, không hỏi lại', () => {
+  const hs = trong(); hs.cacCon[0].lop = 3;
+  const { cau, kq } = hoiToiKhiDu(hs);
+  assert.ok(!cau.some((x) => /mấy tuổi/.test(x)));
+  assert.equal(kq.yeuCau!.cacCon[0].tuoi, 8);
+  assert.ok(kq.giaDinh.some((g) => g.truong === 'DV-A01'));
 });

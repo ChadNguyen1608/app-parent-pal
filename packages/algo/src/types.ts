@@ -83,6 +83,8 @@ export interface HoSoCon {
   ngu?: { ngayHoc: Phut; ngayNghi: Phut };
   /** DV-A13: con đã có kỹ năng bắt buộc nào (mã ở data/kiem-ky-nang.v1.json). Thiếu mã `boi` từ 6 tuổi thì chưa xếp lịch, hỏi lại trước (QD-63). */
   kyNang?: Record<string, MucKyNang>;
+  /** DV-A15: môn con thấy khó, bố mẹ nói; xếp vào phiên học đầu tiên của ngày nghỉ và nhắc làm trước ở giờ học tối (QD-77). */
+  monKho?: string[];
   /** Xem trước bài hôm sau vào buổi tối; false = bố mẹ tắt (QD-62). */
   xemTruocBai?: boolean;
   /** Bố mẹ đã duyệt đề xuất bớt việc: những ngày đi học không xếp hoạt động (QD-75). */

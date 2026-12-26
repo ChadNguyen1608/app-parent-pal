@@ -239,7 +239,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
     return ra.filter((x) => x > 0);
   };
   const lyDo = 'Giờ học buổi tối gia đình đã khai.';
-  const viec = `${n.diHoc ? 'Bài tập, việc cô giao' : 'Phiếu cuối tuần, học bổ sung'} ${dai}′`;
+  const viec = [`${n.diHoc ? 'Bài tập, việc cô giao' : 'Phiếu cuối tuần, học bổ sung'} ${dai}′`, ...(c.monKho?.length ? [`Mở đầu bằng một việc dễ khoảng 5′, rồi tới môn khó: ${c.monKho.join(', ')}`] : [])];
   /** Đặt một phiên vào chỗ sớm nhất theo thứ tự mốc; `sau` = phiên trước đã xong lúc nào. */
   const dat = (l: number, sau: number): number | null => {
     const soC3 = viPhamC3(n.ds).length;
@@ -248,7 +248,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
         if (kh.o !== 'nha') continue;
         for (let t = tron5(Math.max(kh.tu, mong, san)); t + l <= kh.den; t += 5) {
           const moi = [...n.ds];
-          chen(moi, khoi(t, t + l, 'bai_tap', 'Giờ học buổi tối', { o: 'nha', uuTien: 1, lyDo, ...(dai && !sau ? { noiDung: [viec] } : {}) }));
+          chen(moi, khoi(t, t + l, 'bai_tap', 'Giờ học buổi tối', { o: 'nha', uuTien: 1, lyDo, ...(dai && !sau ? { noiDung: viec } : {}) }));
           if (viPhamC3(moi).length > soC3) continue;
           n.ds = moi;
           return t + l;
@@ -323,7 +323,7 @@ export function datHocNgay(c: HoSoCon, n: Ngay, muc: number): void {
           const moi = [...n.ds];
           const dat = (a: number, l: number, j: number) => {
             const v = viecHoc(c, n.d, i + j);
-            chen(moi, khoi(a, a + l, 'bai_tap', `Giờ học: ${v.ten}`, { o: 'nha', uuTien: 1, honHop: [...v.honHop], lyDo: 'Phần Học tập của Family Bar trong ngày nghỉ; con chọn làm việc nào trước.' }));
+            chen(moi, khoi(a, a + l, 'bai_tap', `Giờ học: ${v.ten}`, { o: 'nha', uuTien: 1, honHop: [...v.honHop], ...(v.kho ? { noiDung: [v.kho] } : {}), lyDo: 'Phần Học tập của Family Bar trong ngày nghỉ; con chọn làm việc nào trước.' }));
           };
           dat(t, p1, 0);
           if (p2) { chen(moi, khoi(t + p1, t + p1 + 10, 'nghi', 'Nghỉ giữa hai phiên học', { o: 'nha', lyDo: 'Nghỉ ngắn giữa hai phiên học.' })); dat(t + p1 + 10, p2, 1); }
