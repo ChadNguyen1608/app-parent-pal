@@ -38,6 +38,7 @@ export interface KetQuaKiem {
 const NGUOI = ['Bố mẹ', 'Người trông: ông bà, người giúp việc, anh chị lớn', 'Con tự ở nhà'];
 const DI = ['Dưới 10 phút', '10–20 phút', '20–40 phút', 'Trên 40 phút', 'Chưa biết'];
 const lopTheoTuoi = (tuoi: number) => Math.max(0, Math.min(12, tuoi - 5));
+const tuoiCua = (c: ConNhap) => c.tuoi ?? (c.lop ? c.lop + 5 : undefined);
 const phutNgu = (g: GioNgu) => 1440 - g.ngu + g.day;
 
 export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
@@ -47,8 +48,8 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     if (thieu && (batBuoc || !ro?.includes(truong))) hoi.push({ luot, thu: hoi.length, truong, ...(con ? { con } : {}), cau, nut, batBuoc });
   };
   hs.cacCon.forEach((c) => {
-    const lop = c.lop ?? (c.tuoi === undefined ? undefined : lopTheoTuoi(c.tuoi));
-    them(1, 'DV-A01', c.tuoi === undefined, true, 'Con năm nay mấy tuổi?', [], c.id);
+    const tuoi = tuoiCua(c), lop = c.lop ?? (c.tuoi === undefined ? undefined : lopTheoTuoi(c.tuoi));
+    them(1, 'DV-A01', tuoi === undefined, true, 'Con năm nay mấy tuổi?', [], c.id);
     // Lớp lệch tuổi quá 1 năm thì hỏi lại, không tự chọn bên nào.
     them(1, 'DV-A02', c.tuoi !== undefined && c.lop !== undefined && Math.abs(c.lop - lopTheoTuoi(c.tuoi)) > 1, true, `Con ${c.tuoi} tuổi mà đang học lớp ${c.lop}, bố mẹ xem lại giúp tuổi hoặc lớp nhé?`, [], c.id);
     them(1, 'DV-A05', c.thich === undefined, false, 'Con đang thích làm gì nhất lúc rảnh?', [], c.id);
@@ -61,9 +62,9 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
       them(4, 'DV-B05', l.diaDiem !== 'nha' && (l.diDen === undefined || l.diVe === undefined), false, `Đi đến lớp "${l.ten}" và về nhà mất khoảng bao lâu, tính cả lúc chờ đón?`, DI, c.id);
     }
     them(4, 'DV-B05', !!c.truong?.some(Boolean) && c.diTruong === undefined, false, 'Từ nhà đến trường mất khoảng bao lâu, tính cả lúc chờ đón?', DI, c.id);
-    if (c.tuoi !== undefined && lop !== undefined) {
-      const ds = danhSach({ lop, tuoi: c.tuoi } as HoSoCon);
-      for (const k of ds.filter((x) => x.bat_buoc_hoi && c.tuoi! >= x.hoi_tu_tuoi)) them(5, 'DV-A13', c.kyNang?.[k.ma] === undefined && !(c.chuaRo?.includes('DV-A13')), true, `Con đã ${k.ten.toLowerCase()} chưa?`, ['Được rồi', 'Biết chút ít', 'Chưa biết', 'Chưa rõ'], c.id);
+    if (tuoi !== undefined && lop !== undefined) {
+      const ds = danhSach({ lop, tuoi } as HoSoCon);
+      for (const k of ds.filter((x) => x.bat_buoc_hoi && tuoi >= x.hoi_tu_tuoi)) them(5, 'DV-A13', c.kyNang?.[k.ma] === undefined && !(c.chuaRo?.includes('DV-A13')), true, `Con đã ${k.ten.toLowerCase()} chưa?`, ['Được rồi', 'Biết chút ít', 'Chưa biết', 'Chưa rõ'], c.id);
       them(5, 'DV-A13', ds.some((k) => !k.bat_buoc_hoi && c.kyNang?.[k.ma] === undefined), false, 'Con đã tự làm được việc nào dưới đây?', ds.filter((k) => !k.bat_buoc_hoi).map((k) => k.ten), c.id);
     }
     them(5, 'DV-A12', !c.mucTieu?.boMe?.length && !c.mucTieu?.dot, false, 'Bố mẹ coi trọng kỹ năng nào nhất lúc này?', [], c.id);
@@ -96,10 +97,11 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
   const giaDinh: KetQuaKiem['giaDinh'] = [];
   const gia = <T>(truong: string, giaTri: T, lyDo: string, con?: string): T => { giaDinh.push({ truong, ...(con ? { con } : {}), giaTri, lyDo }); return giaTri; };
   const cacCon = hs.cacCon.map((c): HoSoCon => {
+    const tuoi = c.tuoi ?? gia('DV-A01', tuoiCua(c)!, 'Bố mẹ mới nêu lớp nên suy ra tuổi.', c.id);
     const lop = c.lop ?? gia('DV-A02', lopTheoTuoi(c.tuoi!), 'Bố mẹ chưa nêu lớp nên suy từ tuổi.', c.id);
     const chuaBiet = (x: number | null | undefined) => x ?? null;
     if ((c.diTruong ?? null) === null || c.lopNgoai?.some((l) => l.diaDiem !== 'nha' && ((l.diDen ?? null) === null || (l.diVe ?? null) === null))) gia('DV-B05', null, 'Chưa biết thời gian đi lại nên để trống các khoảng trước và sau, chưa xếp gì.', c.id);
-    const batBuoc = danhSach({ lop, tuoi: c.tuoi! } as HoSoCon).filter((k) => k.bat_buoc_hoi && c.tuoi! >= k.hoi_tu_tuoi && c.kyNang?.[k.ma] === undefined);
+    const batBuoc = danhSach({ lop, tuoi } as HoSoCon).filter((k) => k.bat_buoc_hoi && tuoi >= k.hoi_tu_tuoi && c.kyNang?.[k.ma] === undefined);
     const kyNang = { ...c.kyNang, ...Object.fromEntries(batBuoc.map((k) => [k.ma, 'chua_ro' as const])) };
     if (Object.values(kyNang).includes('chua_ro')) gia('DV-A13', 'chua', 'Kỹ năng bố mẹ chưa rõ thì xếp như con chưa biết.', c.id);
     const baiTap = c.baiTap ?? gia('DV-C06', { ngayHoc: lop * 10, cuoiTuan: lop * 10 }, 'Chưa rõ giờ học buổi tối nên lấy 10 phút nhân với số lớp.', c.id);
@@ -108,7 +110,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     if (!c.gioNgu) gia('DV-C05', { ngayHoc: day, ngayNghi: day + 45 }, 'Chưa rõ giờ ngủ nên tính theo tuổi và giờ vào học.', c.id);
     const utVanDe = c.vanDe && !c.mucTieu?.boMe?.length && !c.mucTieu?.dot ? utCua(c.vanDe) : undefined;
     return {
-      ...c, kyNang, tuoi: c.tuoi!, lop, sucKhoe: c.sucKhoe!, dieuKienTranh: c.dieuKienTranh ?? [], khongThich: c.khongThich ?? [], dangChay: c.dangChay ?? [],
+      ...c, kyNang, tuoi, lop, sucKhoe: c.sucKhoe!, dieuKienTranh: c.dieuKienTranh ?? [], khongThich: c.khongThich ?? [], dangChay: c.dangChay ?? [],
       thich: c.thich ?? gia('DV-A05', [], 'Chưa rõ con thích gì nên tháng đầu cho con thử nhiều nhóm.', c.id),
       mucTieu: { dotDaHoc: [], utDaDat: [], ...c.mucTieu, ...(utVanDe ? { boMe: [utVanDe] } : {}) }, truong: c.truong!, diTruong: chuaBiet(c.diTruong), hocHaiBuoi: c.hocHaiBuoi ?? c.truong!.some((t) => t && t.ra > 780),
       lopNgoai: c.lopNgoai!.map((l) => ({ ...l, batDau: l.batDau!, ketThuc: l.ketThuc!, diDen: l.diaDiem === 'nha' ? 0 : chuaBiet(l.diDen), diVe: l.diaDiem === 'nha' ? 0 : chuaBiet(l.diVe) })),

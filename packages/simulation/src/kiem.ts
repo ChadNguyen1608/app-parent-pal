@@ -212,7 +212,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
         dangTuan[k.bienThe] = (dangTuan[k.bienThe] ?? 0) + 1; if (b.la_nep !== true && !(k.vaiTro === 'nen' && b.loai_tai === 'the_chat' && dai(k) <= 20)) cauTruc++;
         const buoi = k.tu < 660 ? 'sang' : k.tu < 1080 ? 'chieu' : 'toi'; const tod = String(b.tod ?? '').split(/,\s*/);
         if (tod[0] && !tod.includes(buoi) && !(buoi === 'chieu' && tod.includes('giua_gio')) && !(buoi === 'toi' && tod.includes('truoc_ngu'))) them('K30', 'mem', `${k.bienThe} lúc ${gio(k.tu)}, kho ghi ${b.tod}`, o);
-        if (gd.nganSachThang === undefined && (b.cost_level ?? 0) > gd.mucChi) them('K31', 'cung', `${k.bienThe} mức chi ${b.cost_level} > ${gd.mucChi}`, o);
+        if (gd.nganSachThang === undefined && (b.cost_level ?? 0) > gd.mucChi && !gd.doDaCo?.includes(b.ma_hd)) them('K31', 'cung', `${k.bienThe} mức chi ${b.cost_level} > ${gd.mucChi}`, o);
         if (loc.includes('o_nha') && !loc.includes('ngoai_troi') && (b.space ?? 0) > gd.choTrongNha) them('K31', 'mem', `${k.bienThe} cần ${b.space} m², nhà có ${gd.choTrongNha}`, o);
         if (loc.every((x) => x === 'ngoai_troi' || x === 'noi_cong_cong') && loc.includes('ngoai_troi') && !gd.coSanChoi && !gd.oQue) them('K31', 'mem', `${k.bienThe} cần sân mà nhà không có`, o);
         if (tuan === 0 && yc.tuyChon?.ngayMua?.includes(d) && !loc.includes('o_nha') && !loc.includes('trong_nha')) them('K30', 'cung', `ngày mưa vẫn xếp ngoài trời: ${k.bienThe}`, o);

@@ -124,3 +124,11 @@ test('môn khó vào phiên học đầu tiên của ngày nghỉ và được n
   assert.ok(hoc(5)[0].noiDung?.some((x) => /Tiếng Việt/.test(x)));
   assert.ok(hoc(1)[0].noiDung?.some((x) => /việc dễ.*Tiếng Việt/.test(x)));
 });
+
+test('bố mẹ mới nêu lớp thì suy ra tuổi, không hỏi lại', () => {
+  const hs = trong(); hs.cacCon[0].lop = 3;
+  const { cau, kq } = hoiToiKhiDu(hs);
+  assert.ok(!cau.some((x) => /mấy tuổi/.test(x)));
+  assert.equal(kq.yeuCau!.cacCon[0].tuoi, 8);
+  assert.ok(kq.giaDinh.some((g) => g.truong === 'DV-A01'));
+});

@@ -22,7 +22,7 @@ Chủ sản phẩm duyệt 27/12/2026. **Có** = thiếu thì chưa xếp lịch
 
 | Chủ đề | Thông tin | Mã | Yêu cầu | Khi bố mẹ chưa rõ |
 |---|---|---|---|---|
-| **Về con** | Tuổi, lớp | DV-A01, A02 | **Có** | Biết tuổi thì suy ra lớp |
+| **Về con** | Tuổi, lớp | DV-A01, A02 | **Có** | Biết một trong hai thì suy ra cái kia |
 | | Sức khỏe cần lưu ý | DV-A04 | **Có** | Trả lời "không có" là đủ |
 | | Kỹ năng đã có (bơi, tự lập…) | DV-A13 | Không | Coi như chưa biết. Riêng bơi, từ 6 tuổi luôn phải hỏi một lần (QD-63) |
 | | Sở thích | DV-A05 | Không | Tháng đầu cho thử nhiều loại |
