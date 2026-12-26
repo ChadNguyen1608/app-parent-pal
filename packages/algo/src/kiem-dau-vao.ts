@@ -4,6 +4,7 @@
  * Bắt buộc (QD-77): tuổi, sức khỏe, giờ học, lớp học thêm, con ở với ai. Trường khác hỏi rồi mà bố mẹ chưa rõ thì ghi mã
  * vào `chuaRo`: không hỏi lại, vẫn xếp lịch bằng mặc định. Riêng bơi từ 6 tuổi phải hỏi một lần trước khi xếp (QD-63).
  */
+import { readFileSync } from 'node:fs';
 import { nguongNgu } from './chung.ts';
 import { danhSach } from './ky-nang.ts';
 import type { GiaDinh, HoSoCon, LopNgoai, YeuCau } from './types.ts';
@@ -15,9 +16,15 @@ const KHI_NAO = ['Khi việc khó', 'Khi không thích việc đó', 'Khi mệt,
 /** Mệt thì sửa giờ ngủ, giờ nghỉ, không thêm kỹ năng; việc khó thì rèn cách chia nhỏ và kiên trì. */
 const utCua = (v: VanDe): string | undefined => (v.khiNao === 'met' ? undefined : v.khiNao === 'viec_kho' && v.loai === 'mat_tap_trung' ? 'UT-B03' : VAN_DE[v.loai][1]);
 
+/** Chuyên đề bố mẹ tự nhắc tới (LT-11): du học, chuyển cấp (vào lớp 6 trường chất lượng cao…). Pal không tự hỏi có chuyên đề không. */
+export type MaChuyenDe = 'CDE-01' | 'CDE-02';
+interface CauChuyenDe { truong: string; ma: string; cau: string; nut: string[]; mot_lan: boolean }
+let cauChuyenDe: Record<MaChuyenDe, CauChuyenDe[]> | undefined;
+const hoiChuyenDe = (m: MaChuyenDe): CauChuyenDe[] => (cauChuyenDe ??= JSON.parse(readFileSync(new URL('../data/hoi-chuyen-de.v1.json', import.meta.url), 'utf8')) as Record<MaChuyenDe, CauChuyenDe[]>)[m] ?? [];
+
 export interface GioNgu { ngu: number; day: number }
 export type LopNhap = Omit<LopNgoai, 'batDau' | 'ketThuc' | 'diDen' | 'diVe'> & { batDau?: number; ketThuc?: number; diDen?: number | null; diVe?: number | null };
-export type ConNhap = Partial<Omit<HoSoCon, 'id' | 'thucDay' | 'lopNgoai'>> & { id: string; lopNgoai?: LopNhap[]; gioNgu?: { ngayHoc: GioNgu; ngayNghi: GioNgu }; vanDe?: VanDe; /** Mã trường đã hỏi mà bố mẹ chưa rõ, ví dụ DV-C05. */ chuaRo?: string[] };
+export type ConNhap = Partial<Omit<HoSoCon, 'id' | 'thucDay' | 'lopNgoai'>> & { id: string; lopNgoai?: LopNhap[]; gioNgu?: { ngayHoc: GioNgu; ngayNghi: GioNgu }; vanDe?: VanDe; /** DV-A10. */ chuyenDe?: MaChuyenDe[]; /** DV-A17: câu trả lời của chuyên đề, theo mã câu trong data/hoi-chuyen-de.v1.json. */ chuyenDeTl?: Record<string, string>; /** Mã trường đã hỏi mà bố mẹ chưa rõ, ví dụ DV-C05. */ chuaRo?: string[] };
 export type NhaNhap = Partial<Omit<GiaDinh, 'trong'>> & { tinh?: string; chuaRo?: string[]; trong?: { ngayHoc?: GiaDinh['trong'][number]; cuoiTuan?: GiaDinh['trong'][number] } };
 export interface HoSoNhap { ngayBatDau: string; soTuan?: number; cacCon: ConNhap[]; giaDinh: NhaNhap }
 
@@ -53,7 +60,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     // Lớp lệch tuổi quá 1 năm thì hỏi lại, không tự chọn bên nào.
     them(1, 'DV-A02', c.tuoi !== undefined && c.lop !== undefined && Math.abs(c.lop - lopTheoTuoi(c.tuoi)) > 1, true, `Con ${c.tuoi} tuổi mà đang học lớp ${c.lop}, bố mẹ xem lại giúp tuổi hoặc lớp nhé?`, [], c.id);
     them(1, 'DV-A05', c.thich === undefined, false, 'Con đang thích làm gì nhất lúc rảnh?', [], c.id);
-    them(1, 'DV-A04', c.sucKhoe === undefined, true, 'Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động vận động không?', ['Không có gì cần lưu ý', 'Đang chấn thương', 'Bác sĩ dặn hạn chế vận động', 'Khác'], c.id);
+    them(1, 'DV-A04', c.sucKhoe === undefined, true, 'Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động không?', ['Không có gì cần lưu ý', 'Cận thị hoặc mắt yếu', 'Đang chấn thương', 'Bác sĩ dặn hạn chế vận động', 'Khác'], c.id);
     them(1, 'DV-A04', !!c.sucKhoe?.some((s) => s.loai === 'chan_thuong' && !s.vung), true, 'Con đang đau hoặc chấn thương ở vùng nào?', ['Cổ chân', 'Gối', 'Cổ tay', 'Vai', 'Lưng', 'Khác'], c.id);
     them(3, 'DV-C01', !c.truong, true, 'Con vào học lúc mấy giờ, thường được đón lúc mấy giờ? Bố mẹ có thể gửi ảnh thời khóa biểu.', [], c.id);
     them(3, 'DV-C02', !c.lopNgoai, true, 'Con có đi học thêm hay CLB nào không?', ['Không có', 'Có, để thêm'], c.id);
@@ -71,6 +78,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     them(5, 'DV-A15', !c.monKho, false, 'Con học môn nào nhẹ nhàng, môn nào thấy khó?', [], c.id);
     them(5, 'DV-A16', !c.vanDe, false, 'Gần đây bố mẹ có lo điều gì ở con không?', ['Không', ...Object.values(VAN_DE).map(([t]) => t[0].toUpperCase() + t.slice(1)), 'Khác'], c.id);
     them(5, 'DV-A16', !!c.vanDe && !c.vanDe.khiNao, false, `Con ${c.vanDe ? VAN_DE[c.vanDe.loai][0] : ''} nhiều nhất lúc nào?`, KHI_NAO, c.id);
+    for (const x of (c.chuyenDe ?? []).flatMap(hoiChuyenDe)) them(5, x.truong, !(c.chuaRo?.includes(x.truong) || (x.truong === 'DV-A03' ? g.tinh || g.chuaRo?.includes('DV-A03') : c.chuyenDeTl?.[x.ma])), x.mot_lan, x.cau, x.nut, c.id);
     const duoi = c.gioNgu && lop !== undefined && Math.min(phutNgu(c.gioNgu.ngayHoc), phutNgu(c.gioNgu.ngayNghi)) < nguongNgu({ lop } as HoSoCon);
     them(6, 'DV-C05', !c.gioNgu, false, 'Con thường đi ngủ và dậy lúc mấy giờ, ngày đi học và ngày nghỉ?', [], c.id);
     them(6, 'DV-C05', !!duoi, true, 'Giờ ngủ này ngắn quá so với tuổi của con, bố mẹ xem lại giúp nhé?', [], c.id);
@@ -78,7 +86,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
   });
   them(2, 'DV-B02', !g.trong?.ngayHoc?.length, true, 'Ngày đi học, từ lúc tan trường tới tối con ở với ai?', NGUOI);
   them(2, 'DV-B03', g.khuAnToan === undefined, false, 'Gần nhà có khu vui chơi an toàn mà con tự ra chơi được không?', ['Có', 'Không']);
-  them(3, 'DV-A03', !g.tinh, false, 'Con học ở tỉnh, thành nào?');
+  them(3, 'DV-A03', !g.tinh && !hs.cacCon.some((c) => c.chuyenDe?.includes('CDE-02')), false, 'Con học ở tỉnh, thành nào?');
   them(6, 'DV-B02', !g.trong?.cuoiTuan?.length, true, 'Cuối tuần con ở với ai?', NGUOI);
   them(7, 'DV-B12', g.choiTapThe === undefined, false, 'Cuối tuần bố mẹ chơi cùng con 1–2 lần, mỗi lần 40–60 phút được không?', ['Được', 'Tuần được tuần không', 'Đi làm xa']);
   them(7, 'DV-B06', g.nganSachThang === undefined && g.mucChi === undefined, false, 'Mỗi tháng nhà mình dành khoảng bao nhiêu cho hoạt động của các con?', []);
@@ -118,7 +126,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
       ...(c.gioNgu ? { ngu: { ngayHoc: phutNgu(c.gioNgu.ngayHoc), ngayNghi: phutNgu(c.gioNgu.ngayNghi) } } : {}),
     };
   });
-  for (const c of cacCon) for (const k of ['gioNgu', 'vanDe', 'chuaRo'] as const) delete (c as Partial<ConNhap>)[k];
+  for (const c of cacCon) for (const k of ['gioNgu', 'vanDe', 'chuaRo', 'chuyenDe', 'chuyenDeTl'] as const) delete (c as Partial<ConNhap>)[k];
   if (!g.tinh) gia('DV-A03', null, 'Chưa rõ tỉnh, thành nên dùng lịch năm học chung.');
   const { tinh: _tinh, chuaRo: _ro, trong, ...nha } = g;
   const yeuCau: YeuCau = {

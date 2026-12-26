@@ -213,6 +213,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
   if (trua && cheDo(yc.giaDinh, d, trua.tu, trua.den) === 'tu_o_nha')
     bao('cam', 'bua_trua_mot_minh', 'con ở nhà một mình buổi trưa, bố mẹ chọn trước phương án bữa trưa.', ['Đồ nấu sẵn chỉ việc ăn', 'Nhờ người thân', 'Con ăn ở trường']);
 
-  const baiTap = loai === 'he' || nghiHoc || capHoc(c) === 'MN' && !c.baiTap.ngayHoc && !c.baiTap.cuoiTuan ? 0 : truong ? c.baiTap.ngayHoc : d >= 5 ? c.baiTap.cuoiTuan : 0;
-  return { ds, trangThai: tt, biKhoa, thucDay: dayLuc, diNgu, diHoc: !!truong, nguDem: nguThat, baiTap, maiDiHoc: loai !== 'he' && !nghiHoc && !!c.truong[(d + 1) % 7] };
+  const boHocToi = loai !== 'he' && !!truong && !!c.boHocToi?.includes(d as NgayTuan);
+  const baiTap = loai === 'he' || nghiHoc || boHocToi || capHoc(c) === 'MN' && !c.baiTap.ngayHoc && !c.baiTap.cuoiTuan ? 0 : truong ? c.baiTap.ngayHoc : d >= 5 ? c.baiTap.cuoiTuan : 0;
+  return { ds, trangThai: tt, biKhoa, thucDay: dayLuc, diNgu, diHoc: !!truong, nguDem: nguThat, baiTap, maiDiHoc: !boHocToi && loai !== 'he' && !nghiHoc && !!c.truong[(d + 1) % 7] };
 }

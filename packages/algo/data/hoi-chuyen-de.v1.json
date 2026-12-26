@@ -1,0 +1,12 @@
+{
+ "_ghi_chu": "Câu cần hỏi thêm khi bố mẹ tự nhắc tới một chuyên đề (LT-11, DV-R14). `mot_lan` = phải hỏi một lần trước khi đưa đề xuất của chuyên đề; bố mẹ chưa rõ thì vẫn đi tiếp. Không dùng khi chuyên đề chưa được kích hoạt. Người soạn: AI, nháp.",
+ "CDE-01": [
+  { "truong": "DV-A17", "ma": "tuoi", "cau": "Nhà mình muốn con đi năm bao nhiêu tuổi?", "nut": ["18, vào đại học", "16, học cấp 3", "Chưa rõ"], "mot_lan": false },
+  { "truong": "DV-A17", "ma": "nuoc", "cau": "Nhà mình đang nghĩ tới nước nào?", "nut": ["Chưa rõ"], "mot_lan": false },
+  { "truong": "DV-A17", "ma": "hinh_thuc", "cau": "Nhà mình tính đi theo cách nào?", "nut": ["Tự túc", "Học bổng", "Trao đổi một năm", "Chưa rõ"], "mot_lan": false }
+ ],
+ "CDE-02": [
+  { "truong": "DV-A03", "ma": "tinh", "cau": "Con học ở tỉnh, thành nào? Mỗi nơi tuyển sinh một cách nên mình cần biết để tư vấn đúng.", "nut": [], "mot_lan": true },
+  { "truong": "DV-A17", "ma": "truong_nham", "cau": "Nhà mình đã nhắm trường nào chưa?", "nut": ["Có, để thêm tên trường", "Chưa, muốn xem vài lựa chọn", "Chưa rõ"], "mot_lan": false }
+ ]
+}

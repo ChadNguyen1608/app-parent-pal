@@ -10,7 +10,7 @@ import type { LoaiTuan } from './khung.ts';
 import { ghiAnhEm, lyDoLoai, thuTuBienThe, tuXepDuoc, VUOT_CHI } from './loc-cung.ts';
 import { giaiDoanO, thoiLuong } from './chon-hoat-dong.ts';
 import { khungTod } from './dat-khoi.ts';
-import { deXuatChoi, goiYLopHe } from './de-xuat.ts';
+import { deXuatChoi, deXuatNgu, goiYLopHe } from './de-xuat.ts';
 import { danhSach, goiYBoi, HOP, noiDungHop, thieuBatBuoc, tomTat } from './ky-nang.ts';
 import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
 import { MAN_HINH, mucCua, sucChua, tinhThung } from './thung.ts';
@@ -280,7 +280,7 @@ function gopTrangThai(ds: TrangThai[]): TrangThai[] {
 export function xepLich(yc: YeuCau): KetQua {
   const kq = xepMotLan(yc);
   if (yc.taiKhoan !== 'subscribe' || !kq.phuongAn.length) return kq;
-  const deXuatLich = yc.cacCon.flatMap((c) => deXuatChoi(yc, c, kq, (x) => xepMotLan(x, c.id)) ?? []);
+  const deXuatLich = yc.cacCon.flatMap((c) => [deXuatChoi, deXuatNgu].flatMap((f) => f(yc, c, kq, (x) => xepMotLan(x, c.id)) ?? []));
   // Lần xếp thử ghi đè thông tin anh chị em; trả lại đúng hồ sơ gốc.
   if (deXuatLich.length) ghiAnhEm(yc.cacCon, yc.ngayBatDau);
   return { ...kq, deXuatLich };

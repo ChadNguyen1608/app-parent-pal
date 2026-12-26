@@ -2,14 +2,14 @@
 import { tenHienThi } from './ten.ts';
 import { capHoc, phienToiDa } from './chung.ts';
 import { kho, type BienThe, type GiaiDoan } from './du-lieu.ts';
-import { bam, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { bacHoSo, bam, tranhManHinh, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { capTuongDong } from './tuong-dong.ts';
 import type { Muc } from './dat-khoi.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import type { DeSau, GiaDinh, HoSoCon } from './types.ts';
 
 /** `thay` = phương án thử lần lượt khi mục chính không đặt được (sở thích). */
-export interface MucTuan extends Muc { nhip: number; nhipMin: number; thay?: MucTuan[] }
+export interface MucTuan extends Muc { /** Con thích và cũng rèn mục tiêu đang theo (QD-78). */ thichVaRen?: boolean; nhip: number; nhipMin: number; thay?: MucTuan[] }
 
 /** Giai đoạn đang chạy ở tuần `tuan`: hết giai đoạn thì sang giai đoạn kế của kho (chưa qua mốc tìm hiểu thì giữ). */
 export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number): { ma?: string; nhip?: number } {
@@ -72,7 +72,7 @@ export function mucHoatDong(c: HoSoCon, bt: BienThe, vaiTro: MucTuan['vaiTro'], 
 export function khoUngVien(c: HoSoCon, g: GiaDinh): { bt: BienThe; dieuKien?: string }[] {
   const ra: { bt: BienThe; dieuKien?: string }[] = [];
   for (const ma of [...kho().theoHd.keys()].sort()) {
-    const u = thuTuBienThe(c, g, ma).find((x) => tuXepDuoc(g, x.bt));
+    const u = thuTuBienThe(c, g, ma).find((x) => tuXepDuoc(g, x.bt) && !tranhManHinh(c, x.bt));
     if (u) ra.push(u);
   }
   return ra;
@@ -83,7 +83,7 @@ export const renMucTieu = (mt: MucTieuTrong, maHd: string) => coChung(kho().prim
 
 /** Mọi biến thể Pal tự xếp được (kể cả biến thể không mặc định, để hợp chế độ trông). */
 const moiBienThe = (c: HoSoCon, g: GiaDinh) =>
-  [...kho().theoHd.keys()].sort().flatMap((ma) => thuTuBienThe(c, g, ma).filter((u) => tuXepDuoc(g, u.bt)));
+  [...kho().theoHd.keys()].sort().flatMap((ma) => thuTuBienThe(c, g, ma).filter((u) => tuXepDuoc(g, u.bt) && !tranhManHinh(c, u.bt)));
 const canRaNgoai = (b: BienThe) => !trongNha(b) && !ngoaiTroi(b);
 /** So hai dãy khóa. */
 const soSanh = (a: number[], b: number[]) => a.reduce((r, x, i) => r || x - b[i], 0);
@@ -100,9 +100,11 @@ export function vanDongNen(c: HoSoCon, g: GiaDinh, chang: number, nha: Set<strin
     .sort((a, b) => soSanh(a.diem, b.diem) || a.bt.ma.localeCompare(b.bt.ma));
   const goc = [...new Set(ds.map((u) => u.bt.ma_hd))];
   const xoay = goc.length ? (chang * 3) % goc.length : 0;
-  const thuTu = [...goc.slice(xoay), ...goc.slice(0, xoay)];
+  // Xoay trước rồi mới xếp theo hồ sơ, để chặng sau vẫn đổi môn trong cùng bậc.
+  const bacGoc = new Map(goc.map((ma) => [ma, Math.min(...ds.filter((u) => u.bt.ma_hd === ma).map((u) => bacHoSo(c, u.bt)))]));
+  const thuTu = [...goc.slice(xoay), ...goc.slice(0, xoay)].sort((a, b) => bacGoc.get(a)! - bacGoc.get(b)!);
   // Mỗi gốc một biến thể đứng trước; biến thể khác để dành khi biến thể đầu không đặt được.
-  const theoGoc = thuTu.map((ma) => ds.filter((u) => u.bt.ma_hd === ma).sort((a, b) => bam(c, a.bt.ma) - bam(c, b.bt.ma)));
+  const theoGoc = thuTu.map((ma) => ds.filter((u) => u.bt.ma_hd === ma).sort((a, b) => bacHoSo(c, a.bt) - bacHoSo(c, b.bt) || bam(c, a.bt.ma) - bam(c, b.bt.ma)));
   return [...theoGoc.map((x) => x[0]), ...theoGoc.flatMap((x) => x.slice(1))].map((u) => {
     const m = mucHoatDong(c, u.bt, 'nen', 3, 'Vận động nền để con đủ buổi vận động trong tuần.', 1, undefined, u.dieuKien);
     return { ...m, dai: Math.max(m.dai, 20), daiToiThieu: Math.max(m.daiToiThieu, 20) };
@@ -115,13 +117,13 @@ export function renMotMucTieu(c: HoSoCon, g: GiaDinh, yeuTo: Set<string>, bo: Se
   const tatCa = [...k.theoHd.keys()].sort().flatMap((ma) => {
     if (bo.has(ma)) return [];
     const muc = coChung(k.primary.get(ma), yeuTo) ? 0 : coChung(k.supporting.get(ma), yeuTo) ? 1 : -1;
-    const u = muc < 0 ? undefined : thuTuBienThe(c, g, ma).find((x) => tuXepDuoc(g, x.bt) && !canRaNgoai(x.bt));
+    const u = muc < 0 ? undefined : thuTuBienThe(c, g, ma).find((x) => tuXepDuoc(g, x.bt) && !canRaNgoai(x.bt) && !tranhManHinh(c, x.bt));
     return u ? [{ ...u, muc }] : [];
   });
   const kho3 = (b: BienThe) => [b.hon_hop_ren_luyen ?? 0, b.tuoi_tu ?? 0, b.s_min];
   const cuaSo = (muc: number) => {
     const ds = hopTuoi(c, tatCa.filter((u) => u.muc === muc))
-      .sort((a, b) => soSanh([phuHop(c, a.bt), bacThich(c, a.bt), bam(c, a.bt.ma_hd)], [phuHop(c, b.bt), bacThich(c, b.bt), bam(c, b.bt.ma_hd)]));
+      .sort((a, b) => soSanh([phuHop(c, a.bt), bacThich(c, a.bt), bacHoSo(c, a.bt), bam(c, a.bt.ma_hd)], [phuHop(c, b.bt), bacThich(c, b.bt), bacHoSo(c, b.bt), bam(c, b.bt.ma_hd)]));
     const tu = ds.length ? (chang * 2) % ds.length : 0;
     return [...ds.slice(tu), ...ds.slice(0, tu)].slice(0, 3).sort((a, b) => soSanh(kho3(a.bt), kho3(b.bt)));
   };
@@ -168,6 +170,9 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
   };
   for (const h of c.dangChay) { const gd = giaiDoanO(h, tuan); nguoiDung(h.bienThe, 'ho_tro', 3, gd.ma, gd.nhip); }
   for (const t of c.thich) nguoiDung(t, 'so_thich', 4);
+  // Con thích mà cũng rèn mục tiêu đang theo thì đứng trước việc hỗ trợ khác (QD-78).
+  const renCa = (ma: string) => renMucTieu(mt, ma) || coChung(k.supporting.get(ma), mt.yeuTo);
+  for (const m of can) if (m.uuTien === 4 && renCa(m.bt!.ma_hd)) { m.thichVaRen = true; m.lyDo += ' Việc này cũng rèn mục tiêu đang theo.'; }
 
   // Mỗi mục tiêu chính: hoạt động primary trước, supporting sau; hoạt động sau chỉ một buổi mỗi tuần.
   const hoTro = mt.raNgoai.chinh.map((x) => {
@@ -178,7 +183,7 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
 
   // Khám phá: không lấy hoạt động rèn chính mục tiêu (đó là hỗ trợ mục tiêu).
   const tatCa = khoUngVien(c, g).filter((u) => !u.bt.la_nep && !trung.has(u.bt.ma_hd) && !daLay.has(u.bt.ma_hd) && !canRaNgoai(u.bt) && !renMucTieu(mt, u.bt.ma_hd));
-  const diem = (u: { bt: BienThe }) => [phuHop(c, u.bt), bacThich(c, u.bt), bam(c, u.bt.ma_hd)];
+  const diem = (u: { bt: BienThe }) => [phuHop(c, u.bt), bacThich(c, u.bt), bacHoSo(c, u.bt), bam(c, u.bt.ma_hd)];
   const xep = hopTuoi(c, tatCa).sort((a, b) => soSanh(diem(a), diem(b)) || a.bt.ma.localeCompare(b.bt.ma));
 
   const nemThu = c.tuoi >= 1 && c.lop <= 3 && !c.thich.length;

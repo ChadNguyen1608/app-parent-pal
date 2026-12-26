@@ -1,13 +1,14 @@
 /**
  * Đề xuất chờ bố mẹ duyệt, app không tự đổi lịch (QD-25):
  * - ngày đi học quá ít giờ chơi thì cảnh báo và gửi 1–2 phương án xếp lại (QD-75);
+ * - giờ học tối sau buổi học thêm dài làm con ngủ muộn thì đề xuất bỏ giờ học tối hôm đó; lịch bố mẹ khai không tự đổi (QD-79);
  * - hè ở nhà mà thiếu rèn luyện thì gợi ý một lớp hè buổi sáng (QD-76).
  */
 import { khoangHo, NGAY, TEN_NGAY } from './chung.ts';
 import type { Ngay } from './dat-khoi.ts';
 import { mucBar, phutBar, renLuyenCao, tyLe } from './family-bar.ts';
 import { kho, type BienThe } from './du-lieu.ts';
-import { cheDo, lyDoLoai, ngoaiTroi, phuHop, VUOT_CHI } from './loc-cung.ts';
+import { bacHoSo, cheDo, lyDoLoai, ngoaiTroi, phuHop, tranhManHinh, VUOT_CHI } from './loc-cung.ts';
 import { tenHienThi } from './ten.ts';
 import { capTuongDong } from './tuong-dong.ts';
 import type { DeXuatLich, GiaDinh, GoiYLop, HoSoCon, KetQua, NgayKetQua, NgayTuan, YeuCau } from './types.ts';
@@ -75,16 +76,36 @@ export function deXuatChoi(yc: YeuCau, c: HoSoCon, goc: KetQua, xep: (yc: YeuCau
   const y = bot({ ...c }, tuan);
   if (y.ds.length) phuongAn.push({ ma: 'bot_viec', ten: 'Bớt hoạt động ngày đi học, giữ giờ lớp', choi: choi(y.t), botViec: y.ds, buoc: buocBot(y.ds) });
   const duoc = phuongAn.filter((p) => tb(p.choi) >= tb(truoc) + 5).sort((a, b) => tb(b.choi) - tb(a.choi));
-  return { con: c.id, canDuyet: true, ngay: hoc, choi: truoc, phuongAn: duoc,
+  return { con: c.id, loai: 'it_choi', canDuyet: true, ngay: hoc, choi: truoc, phuongAn: duoc,
     lyDo: `Ngày đi học con chỉ còn trung bình ${tb(truoc)} phút tự chơi, dưới mức ${mucCan === 60 ? '1 giờ' : `${mucCan} phút`}.${duoc.length ? '' : ' Giờ trường, lớp và bài tập đã kín, nên chỉ bố mẹ bớt được bài tập hoặc lớp.'}` };
+}
+
+const gioNgu = (n: NgayKetQua) => n.khoi.findLast((k) => k.loai === 'ngu' && k.tu > 720)?.tu ?? 1440;
+
+/** Ngày đã học thêm từ 2 giờ mà giờ học tối đẩy giờ ngủ muộn từ 10 phút: đề xuất bỏ giờ học tối hôm đó, chờ duyệt. */
+export function deXuatNgu(yc: YeuCau, c: HoSoCon, goc: KetQua, xep: (yc: YeuCau) => KetQua): DeXuatLich | null {
+  const tuan = tuanThuong(goc, c.id);
+  if (c.lop < 1 || !tuan || !c.baiTap.ngayHoc) return null;
+  const hoc = NGAY.filter((d) => c.truong[d]);
+  const phutLop = (d: NgayTuan) => c.lopNgoai.filter((l) => l.ngay === d && l.loai === 'hoc_them' && !l.chiHe).reduce((s, l) => s + l.ketThuc - l.batDau, 0);
+  const nang = hoc.filter((d) => phutLop(d) >= 120 && tuan[d].khoi.some((k) => k.loai === 'bai_tap'));
+  if (!nang.length) return null;
+  const thu = (ds: NgayTuan[]) => tuanThuong(xep({ ...yc, giaDinh: { ...yc.giaDinh }, cacCon: yc.cacCon.map((x) => (x.id === c.id ? { ...c, boHocToi: ds } : { ...x })) }), c.id);
+  const boThu = thu(nang), ds = nang.filter((d) => boThu && gioNgu(tuan[d]) - gioNgu(boThu[d]) >= 10), sau = ds.length === nang.length ? boThu : ds.length ? thu(ds) : undefined;
+  if (!ds.length || !sau) return null;
+  const ten = ds.map((d) => TEN_NGAY[d]).join(', '), ngu = hoc.map((d) => gioNgu(tuan[d])), nguSau = hoc.map((d) => gioNgu(sau[d]));
+  return { con: c.id, loai: 'ngu_muon', canDuyet: true, ngay: hoc, choi: hoc.map((d) => phutChoi(tuan[d])), ngu,
+    lyDo: `${ten}: con đã học thêm từ 2 giờ rồi còn giờ học buổi tối, nên ngủ muộn hơn.`,
+    phuongAn: [{ ma: 'bo_hoc_toi', ten: 'Không xếp giờ học buổi tối ở ngày đã học thêm', choi: hoc.map((d) => phutChoi(sau[d])), ngu: nguSau, boHocToi: ds,
+      buoc: [...ds.map((d) => `${TEN_NGAY[d]}: ngủ ${gio(nguSau[hoc.indexOf(d)])} thay vì ${gio(ngu[hoc.indexOf(d)])}`), 'Bài cô giao phải nộp hôm sau thì làm trước khi đi học thêm; bài khác chuyển sang tối hôm trước hoặc cuối tuần'] }] };
 }
 
 /** Lớp có người dạy, hợp tuổi, mỗi nhóm hoạt động một lớp; gần sở thích đứng trước. */
 function lopHop(c: HoSoCon, g: GiaDinh): BienThe[] {
   const ganThich = (b: BienThe) => Math.min(9, ...c.thich.filter((t) => kho().bienThe.has(t)).map((t) => capTuongDong(t, b.ma)));
-  const ds = kho().dsBienThe.filter((b) => (b.khoi_lich === 'hoc_them' || b.supervision === 'huan_luyen_vien') && !b.ma.startsWith('HD01-06') && phuHop(c, b) < 2 && [null, VUOT_CHI].includes(lyDoLoai(c, g, b))
+  const ds = kho().dsBienThe.filter((b) => (b.khoi_lich === 'hoc_them' || b.supervision === 'huan_luyen_vien') && !b.ma.startsWith('HD01-06') && phuHop(c, b) < 2 && !tranhManHinh(c, b) && [null, VUOT_CHI].includes(lyDoLoai(c, g, b))
     // Ba buổi mỗi tuần thì chỉ lấy lớp kho ghi được từ 2 buổi; tránh nắng thì lớp trong nhà đứng trước.
-    && (b.w_max ?? 1) >= 2).sort((a, b) => Number(ngoaiTroi(a)) - Number(ngoaiTroi(b)) || ganThich(a) - ganThich(b) || a.ma.localeCompare(b.ma));
+    && (b.w_max ?? 1) >= 2).sort((a, b) => Number(ngoaiTroi(a)) - Number(ngoaiTroi(b)) || (c.nguoiCungChoi === 'ban' ? bacHoSo(c, a) - bacHoSo(c, b) : 0) || ganThich(a) - ganThich(b) || a.ma.localeCompare(b.ma));
   return ds.slice(0, 3);
 }
 

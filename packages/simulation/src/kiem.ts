@@ -81,7 +81,7 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
   // K51 ngày đi học trung bình dưới 1 giờ chơi thì phải có đề xuất chờ duyệt, phương án nào cũng phải tốt hơn hiện tại (QD-75)
   if (kq.phuongAn.length) for (const c of yc.cacCon.filter((x) => x.lop >= 1)) {
     const t = kq.phuongAn[0].tuan.find((x) => x.loai === 'thuong')?.con[c.id], hoc = [0, 1, 2, 3, 4, 5, 6].filter((d) => c.truong[d]); if (!t || !hoc.length) continue;
-    const tb = (ds: number[]) => ds.reduce((a, b) => a + b, 0) / ds.length, choi = hoc.map((d) => t[d].khoi.filter((k) => k.loai === 'choi_tu_do').reduce((a, k) => a + dai(k), 0)), x = kq.deXuatLich.find((y) => y.con === c.id);
+    const tb = (ds: number[]) => ds.reduce((a, b) => a + b, 0) / ds.length, choi = hoc.map((d) => t[d].khoi.filter((k) => k.loai === 'choi_tu_do').reduce((a, k) => a + dai(k), 0)), x = kq.deXuatLich.find((y) => y.con === c.id && y.loai === 'it_choi');
     const hocCao = (yc.giaDinh.familyBar?.ngayHoc?.renLuyen ?? 0) >= 10 && yc.giaDinh.familyBar!.ngayHoc!.giaiTri < 45; // QD-66: bố mẹ tự chọn thì mức báo là 30 phút
     if (Math.round(tb(choi)) < (hocCao ? 30 : 60) && !x) them('K51', 'cung', `ngày đi học chơi ${Math.round(tb(choi))} phút mà không gửi đề xuất`, { con: c.id });
     if (x && (x.canDuyet !== true || x.choi.join() !== choi.join())) them('K51', 'cung', 'đề xuất ghi sai giờ chơi hiện tại hoặc không chờ duyệt', { con: c.id });
