@@ -68,5 +68,7 @@ const VIEC = {
 } as const;
 export const viecHoc = (c: HoSoCon, d: number, i: number) => {
   const ds = c.lop <= 9 ? [VIEC.doc, VIEC.anh, VIEC.du_an, VIEC.on] : [VIEC.on, VIEC.anh, VIEC.doc, VIEC.du_an];
-  return ds[(d + i) % 4];
+  // Môn khó ôn ở phiên đầu tiên của ngày, lúc con tỉnh táo nhất (DV-A15); vẫn là ôn nhẹ, không dạy thêm.
+  if (c.monKho?.length && i === 0) return { ...VIEC.on, kho: `Ôn môn khó: ${c.monKho.join(', ')}` };
+  return { ...ds[(d + i) % 4], kho: undefined };
 };

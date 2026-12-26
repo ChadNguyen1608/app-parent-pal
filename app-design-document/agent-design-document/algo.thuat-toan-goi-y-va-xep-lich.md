@@ -1,12 +1,13 @@
 # Thuật toán gợi ý hoạt động và xếp lịch · v0.13
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 26/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 74 quyết định đã chốt (mục 9: QD-01..46, QD-48..68, QD-70..76; QD-69 đã gộp vào QD-70, QD-73; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 27/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 75 quyết định đã chốt (mục 9: QD-01..46, QD-48..68, QD-70..77; QD-69 đã gộp vào QD-70, QD-73; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **v0.13, bổ sung (27/12, D-120):** kiểm đầu vào còn 5 mục bắt buộc, bố mẹ chưa rõ mục khác vẫn xếp lịch; dùng môn khó và vấn đề hiện tại của con (QD-77; `algo.dau-vao-goi-y-xep-lich.md` mục 0).
 - **v0.13 (27/12, D-111, D-112):** nhà đặt rèn luyện cao thì có thêm hoạt động (QD-66, duyệt 27/12; 5.11); du học mặc định 18 tuổi, có mốc IELTS (QD-67; 5.15). Thay bản v0.10 của PR #159, viết lại theo Family bar mới.
 - **v0.12 (26/12, D-118):** thanh Family bar hiện cả Sinh hoạt (QD-74; 5.1); ngày đi học quá ít giờ chơi thì cảnh báo và gửi đề xuất xếp lại (QD-75; 5.11); gợi ý lớp hè buổi sáng (QD-76; 7.3).
 - **v0.11 (26/12, D-116, D-117):** Family bar mới: ngủ và sinh hoạt đứng riêng, phần còn lại chia Học tập / Rèn luyện / Giải trí theo ba loại ngày (QD-70, QD-71; 5.1); giờ học ban ngày của ngày nghỉ (QD-72; 5.11); chơi tự do 1–2 giờ ngày đi học, 2–3 giờ ngày nghỉ (QD-73; 5.11); Tuổi Phù Hợp đã duyệt và nhập kho (QD-59; 4.2).
@@ -632,6 +633,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-74 | (26/12, D-118) Thanh Family bar hiện cả Sinh hoạt, phần trăm tính trên giờ thức, kèm số giờ, để bố mẹ hình dung thời gian thật. Cách đặt tỷ lệ giữ như QD-70 |
 | QD-75 | (26/12, D-118) Ngày đi học trung bình dưới 1 giờ chơi: cảnh báo bố mẹ và gửi đề xuất xếp lịch để duyệt; app không tự đổi |
 | QD-76 | (26/12, D-118) Hè ở nhà thiếu rèn luyện thì gợi ý thêm một lớp hè 2–3 buổi sáng mỗi tuần, bố mẹ quyết |
+| QD-77 | (27/12, D-120) Đầu vào gom theo 4 chủ đề. Bắt buộc: tuổi, sức khỏe, giờ học, lớp học thêm, con ở với ai. Mục khác hỏi rồi mà bố mẹ chưa rõ thì vẫn xếp lịch và đề xuất. Thêm khả năng học tập (môn khó xếp lúc con tỉnh táo nhất) và vấn đề hiện tại (hỏi hay gặp lúc nào rồi mới chọn kỹ năng) |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
