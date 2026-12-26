@@ -46,6 +46,13 @@ export function phuHop(c: HoSoCon, b: BienThe): number {
   return c.tuoi === b.hop_den && b.hop_den < 18 ? 1 : 0;
 }
 
+const canThi = (c: HoSoCon) => c.sucKhoe.some((s) => s.loai === 'can_thi' && s.nguon === 'bo_me_noi');
+/** Con cận: app không tự gợi ý việc nhìn màn hình là chính. Con thích hoặc bố mẹ chọn thì vẫn xếp (QD-81). */
+export const tranhManHinh = (c: HoSoCon, b: BienThe) => canThi(c) && b.dung_man_hinh === 'chinh';
+/** Ưu tiên theo hồ sơ: chơi được với bạn khi con thích chơi cùng bạn (QD-80), ngoài trời khi con cận (QD-81). Nhỏ là đứng trước; con không có hai điều này thì mọi việc ngang nhau. */
+export const bacHoSo = (c: HoSoCon, b: BienThe): number =>
+  (c.nguoiCungChoi !== 'ban' || b.can_nguoi_choi_cung === 'nguoi_lon' ? c.nguoiCungChoi === 'ban' ? 2 : 0 : b.participants === 'nhom' ? 0 : b.participants === 'hai_nguoi' ? 1 : 2) + (canThi(c) && !ngoaiTroi(b) ? 1 : 0);
+
 export const VUOT_CHI = 'vượt mức chi của nhà';
 /** F4 mở rộng: việc cần tập trung không dài hơn một phiên học ở nhà của lớp (30/40/45 phút). */
 const qua = (c: HoSoCon, b: BienThe) => b.loai_tai === 'dau_oc' && (b.hon_hop_ren_luyen ?? 0) >= 50 && b.s_min > phienToiDa(c);

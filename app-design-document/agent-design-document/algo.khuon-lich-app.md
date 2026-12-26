@@ -41,7 +41,7 @@ Kiểu đầy đủ ở `packages/algo/src/cho-app.ts`. Tên trường tiếng A
 | `children[].bars` | Family Bar theo ba loại ngày: `ratio` bố mẹ đặt, `target` mức nên có, `actual` lịch thật |
 | `children[].goals`, `checkpoints` | Mục Tiêu Phát Triển và các mốc xem lại |
 | `alerts` | Cảnh báo, kèm nút |
-| `proposals` | Đề xuất xếp lại, chờ bố mẹ duyệt; có giờ chơi trước và sau |
+| `proposals` | Đề xuất xếp lại, chờ bố mẹ duyệt; có giờ chơi trước và sau. `code`: `move_class`, `fewer_activities`, `skip_evening_study` (27/12, bỏ giờ học tối; các bước ghi giờ ngủ mới). Gặp mã lạ thì vẫn hiện `title` và `steps` |
 | `classIdeas`, `purchases` | Gợi ý lớp, đồ cần mua. Chỉ gợi ý, bố mẹ quyết |
 | `weeklyQuestions` | Câu hỏi hằng tuần |
 | `assumptions` | Điều Pal đang giả định |

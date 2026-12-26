@@ -3,7 +3,7 @@ import { tenHienThi } from './ten.ts';
 import { khoUngVien, renMucTieu, thoiLuong, trungVoiDot } from './chon-hoat-dong.ts';
 import { kho, type BienThe } from './du-lieu.ts';
 import { khungTod, type Ngay } from './dat-khoi.ts';
-import { choDat, cheDo, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { choDat, cheDo, phuHop, thuTuBienThe, tranhManHinh, tuXepDuoc } from './loc-cung.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import { sucChua, tinhThung } from './thung.ts';
 import { capTuongDong } from './tuong-dong.ts';
@@ -12,7 +12,7 @@ import type { GiaDinh, HoSoCon, Khoi, LuaChon } from './types.ts';
 export function taoLuaChon(g: GiaDinh, c: HoSoCon, mt: MucTieuTrong, pool: ReturnType<typeof khoUngVien>, n: Ngay, k: Khoi): LuaChon[] {
   const goc = kho().bienThe.get(k.bienThe!)!;
   const trung = trungVoiDot(mt);
-  const cungGoc = thuTuBienThe(c, g, goc.ma_hd).filter((u) => u.bt.ma !== goc.ma && tuXepDuoc(g, u.bt));
+  const cungGoc = thuTuBienThe(c, g, goc.ma_hd).filter((u) => u.bt.ma !== goc.ma && tuXepDuoc(g, u.bt) && !tranhManHinh(c, u.bt));
   const sc = sucChua(c);
   const tai = sc ? tinhThung(n.ds, n.khoiDiem, k.tu).tai : 0;
   const cd = cheDo(g, n.d, k.tu, k.den);

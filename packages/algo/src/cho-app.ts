@@ -64,7 +64,7 @@ export interface AppPlan {
     checkpoints: { week: number; kind: 'quick' | 'stage' | 'end'; signs: { about: string; text: string }[]; ifSeen: string; ifNot: string }[] }[];
   alerts: { level: 'warn' | 'danger'; code: string; child?: string; week?: number; weekday?: number; text: string; actions: string[] }[];
   /** Chờ bố mẹ duyệt; lịch ở trên chưa áp. */
-  proposals: { child: string; reason: string; weekdays: number[]; before: number[]; options: { code: 'move_class' | 'fewer_activities'; title: string; steps: string[]; after: number[] }[] }[];
+  proposals: { child: string; reason: string; weekdays: number[]; before: number[]; options: { code: 'move_class' | 'fewer_activities' | 'skip_evening_study'; title: string; steps: string[]; after: number[] }[] }[];
   classIdeas: { child: string; kind: 'swim' | 'summer'; title: string; reason: string; ideas: string[]; slots: { weekday: number; start: number; end: number }[] }[];
   weeklyQuestions: { week: number; askWeekday: number; text: string }[];
   purchases: { child: string; item: string; activity: string; month: number; price: [number, number]; monthly: boolean; inBudget: boolean }[];
@@ -137,8 +137,8 @@ export function choApp(yc: YeuCau, kq: KetQua, giaDinhThem: { truong: string; co
     }),
     alerts: kq.trangThai.map((t) => ({ level: t.muc === 'do' ? 'danger' : 'warn', code: t.ma, ...(t.con ? { child: t.con } : {}), ...(t.tuan === undefined ? {} : { week: t.tuan }), ...(t.ngay === undefined ? {} : { weekday: t.ngay }), text: sach(t.noiDung),
       // Chưa có đề xuất nào cho con này thì không hiện nút dẫn tới đề xuất.
-      actions: (t.phuongAn ?? []).filter((x) => t.ma !== 'it_choi_ngay_hoc' || !/đề xuất/.test(x) || kq.deXuatLich.some((d) => d.con === t.con)) })),
-    proposals: kq.deXuatLich.map((d) => ({ child: d.con, reason: d.lyDo, weekdays: d.ngay, before: d.choi, options: d.phuongAn.map((p) => ({ code: p.ma === 'doi_lop' ? 'move_class' as const : 'fewer_activities' as const, title: p.ten, steps: p.buoc, after: p.choi })) })),
+      actions: (t.phuongAn ?? []).filter((x) => t.ma !== 'it_choi_ngay_hoc' || !/đề xuất/.test(x) || kq.deXuatLich.some((d) => d.con === t.con && d.loai === 'it_choi')) })),
+    proposals: kq.deXuatLich.map((d) => ({ child: d.con, reason: d.lyDo, weekdays: d.ngay, before: d.choi, options: d.phuongAn.map((p) => ({ code: ({ doi_lop: 'move_class', bot_viec: 'fewer_activities', bo_hoc_toi: 'skip_evening_study' } as const)[p.ma], title: p.ten, steps: p.buoc, after: p.choi })) })),
     classIdeas: kq.goiYLop.map((x) => ({ child: x.con, kind: x.loai === 'he' ? 'summer' as const : 'swim' as const, title: x.ten, reason: x.lyDo, ideas: x.chon ?? [], slots: x.khungTrong.map((k) => ({ weekday: k.ngay, start: k.tu, end: k.den })) })),
     weeklyQuestions: kq.hoiMoiTuan.map((h) => ({ week: h.tuan, askWeekday: h.ngayHoi, text: h.cau })),
     purchases: kq.muaSam.map((m) => ({ child: m.con, item: m.mon, activity: m.ten, month: m.thang, price: [m.gia[0] * 1000, m.gia[1] * 1000], monthly: m.moiThang, inBudget: m.trongNganSach })),

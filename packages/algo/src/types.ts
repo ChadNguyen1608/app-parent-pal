@@ -15,7 +15,8 @@ export type HonHop = [number, number, number];
 export interface KhungGio { tu: Phut; den: Phut }
 
 export interface SucKhoe {
-  loai: 'han_che_van_dong' | 'chan_thuong' | 'can_nang_cao';
+  /** `can_thi`: app không tự gợi ý việc nhìn màn hình là chính, ưu tiên ngoài trời (QD-81). */
+  loai: 'han_che_van_dong' | 'chan_thuong' | 'can_nang_cao' | 'can_thi';
   /** Bắt buộc với chan_thuong; cùng bộ giá trị với `vung_chiu_tai` của kho (co_chan, goi, co_tay, vai, lung…). */
   vung?: string;
   /** Chỉ nhận thông tin sức khỏe do bố mẹ khai (D-89). Nguồn khác: bỏ qua và ghi nhật ký. */
@@ -89,6 +90,8 @@ export interface HoSoCon {
   xemTruocBai?: boolean;
   /** Bố mẹ đã duyệt đề xuất bớt việc: những ngày đi học không xếp hoạt động (QD-75). */
   botViec?: NgayTuan[];
+  /** Bố mẹ đã duyệt: những ngày đi học không có giờ học buổi tối (QD-79). */
+  boHocToi?: NgayTuan[];
   /** Hỏi thăm theo ngày trong tuần đầu; thiếu = 'on'. */
   hoiTham?: Partial<Record<NgayTuan, HoiTham>>;
 }
@@ -285,16 +288,19 @@ export interface HoiMoiTuan {
   daDuoc: NgayTuan[];
 }
 
-/** Đề xuất xếp lại khi ngày đi học quá ít giờ chơi (QD-75). Bố mẹ duyệt thì nơi gọi áp `doiLop` hoặc `botViec` vào hồ sơ rồi xếp lại. */
+/** Đề xuất xếp lại khi ngày đi học quá ít giờ chơi (QD-75) hoặc giờ học tối làm con ngủ muộn (QD-79). Bố mẹ duyệt thì nơi gọi áp `doiLop`, `botViec` hoặc `boHocToi` vào hồ sơ rồi xếp lại. */
 export interface DeXuatLich {
   con: string;
+  loai: 'it_choi' | 'ngu_muon';
   canDuyet: true;
   lyDo: string;
   /** Các ngày đi học và phút tự chơi hiện tại của từng ngày. */
   ngay: NgayTuan[];
   choi: number[];
+  /** Giờ đi ngủ hiện tại từng ngày (chỉ với `ngu_muon`). */
+  ngu?: Phut[];
   /** Phương án tốt hơn đứng trước; rỗng khi không phương án nào có tác dụng. `choi` = phút tự chơi sau khi áp. */
-  phuongAn: { ma: 'doi_lop' | 'bot_viec'; ten: string; buoc: string[]; choi: number[]; doiLop?: { lopId: string; ngay: NgayTuan; batDau: Phut; ketThuc: Phut }; botViec?: NgayTuan[] }[];
+  phuongAn: { ma: 'doi_lop' | 'bot_viec' | 'bo_hoc_toi'; ten: string; buoc: string[]; choi: number[]; /** Giờ đi ngủ từng ngày sau khi áp (chỉ với `ngu_muon`). */ ngu?: Phut[]; boHocToi?: NgayTuan[]; doiLop?: { lopId: string; ngay: NgayTuan; batDau: Phut; ketThuc: Phut }; botViec?: NgayTuan[] }[];
 }
 
 export interface KetQua {

@@ -1,5 +1,6 @@
 # Cấu trúc chuyên đề (CDE-) cho Pal (v0.2, 29/11/2026)
 
+- 27/12/2026 (D-121): thêm trường `cau_hoi_them`; CDE-02 gồm trường chất lượng cao, có câu hỏi trước, nội dung làm sau.
 - v0.2: thêm mục 3 "Khi nào chuyên đề được kích hoạt", theo chốt của chủ sản phẩm ngày 29/11. Thêm trường `kich_hoat`.
 
 File duyệt chuyên đề đầu tiên: `human-review-table/chuyen-de-01-du-hoc.xlsx`. Dữ liệu: `ai-data-gen/knowledge.chuyen_de_du_hoc.v1.json`. Nội dung tra cứu: `content-chuyen-de-du-hoc.md`.
@@ -42,6 +43,7 @@ Mọi bản ghi đều dùng phong bì chung (`spec-khung-du-lieu-theo-lop-agent
 | `ma`, `ten` | Mã và tên chuyên đề |
 | `cau_hoi` | Câu hỏi thật của phụ huynh |
 | `kich_hoat` | Từ khóa và ý cho thấy bố mẹ đang nói tới chuyên đề (mục 3). Ví dụ CDE-01: du học, học ở nước ngoài, IELTS, TOEFL, SAT, học bổng nước ngoài, trường quốc tế, chương trình quốc tế, IB, A-level, AP, du học nghề, du học tại chỗ, visa du học |
+| `cau_hoi_them` | Câu cần hỏi bố mẹ khi chuyên đề được kích hoạt, câu nào phải hỏi một lần (D-121). Bản đang dùng: `packages/algo/data/hoi-chuyen-de.v1.json` |
 | `tuoi` | Tuổi áp dụng |
 | `luong` | Luồng 1, 2 hoặc 3 |
 | `nhom_ban_do` | Nhóm của bản đồ kiến thức |
@@ -120,7 +122,7 @@ Mọi bản ghi đều dùng phong bì chung (`spec-khung-du-lieu-theo-lop-agent
 | Mã | Chuyên đề | Trạng thái |
 |---|---|---|
 | CDE-01 | Du học | Nháp (29/11/2026) |
-| CDE-02 | Chuyển cấp (vào lớp 1, lớp 6, lớp 10) | Ứng viên |
+| CDE-02 | Chuyển cấp (vào lớp 1, lớp 6, lớp 10), gồm vào lớp 6 trường công chất lượng cao | Ứng viên, **nên làm tiếp theo**: đã có câu hỏi (27/12/2026), chưa có nội dung (GAP-001 ở `spec-bang-thieu-sot-kho.md`) |
 | CDE-03 | Định hướng nghề nghiệp | Ứng viên (đã có chủ đề ở Bảng 01b) |
 | CDE-04 | Dậy thì | Ứng viên |
 | CDE-05 | Điện thoại, mạng xã hội đầu tiên | Ứng viên |

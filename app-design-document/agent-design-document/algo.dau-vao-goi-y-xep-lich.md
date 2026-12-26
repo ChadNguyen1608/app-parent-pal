@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 27/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **27/12, lần 2 (QD-79..82, D-121):** DV-R14 câu hỏi của chuyên đề, thêm DV-A17; DV-A04 thêm cận thị; DV-A06 dùng cho hoạt động nhóm; DV-C06 là lịch cố định.
 - **27/12 (QD-77, D-120):** thêm mục 0 gom thông tin theo 4 chủ đề; chỉ còn 5 mục bắt buộc để đề xuất lịch; bố mẹ chưa rõ mục khác thì không hỏi lại, vẫn xếp lịch (DV-R13); thêm DV-A15 khả năng học tập, DV-A16 vấn đề hiện tại.
 - **26/12 (lần 2):** DV-C02 thêm cờ lớp chỉ học hè (QD-76).
 - **26/12:** DV-B09 có tỷ lệ cho ba loại ngày, định nghĩa mới (QD-70, QD-71).
@@ -28,6 +29,7 @@ Chủ sản phẩm duyệt 27/12/2026. **Có** = thiếu thì chưa xếp lịch
 | | Sở thích | DV-A05 | Không | Tháng đầu cho thử nhiều loại |
 | | Khả năng học tập: môn mạnh, môn khó | DV-A15 | Không | Xếp giờ học chung, không ưu tiên môn nào |
 | | Vấn đề hiện tại | DV-A16 | Không | Bỏ qua |
+| | Chuyên đề bố mẹ tự nhắc (du học, trường chất lượng cao) | DV-A10, A17 | Không, trừ câu ghi ở DV-R14 | Xếp lịch bình thường, nói rõ phần chưa tư vấn được |
 | **Lịch của con** | Giờ vào học, giờ tan học | DV-C01 | **Có** | Chưa xếp lịch |
 | | Lớp học thêm cố định: thứ, giờ | DV-C02 | **Có** | Trả lời "không có" là đủ |
 | | Thời gian đi lại | DV-B05 | Không | Để trống quãng trước và sau giờ học (DV-R12) |
@@ -62,6 +64,7 @@ Mã: `packages/algo/src/kiem-dau-vao.ts`.
 | DV-R11 | **Hỏi di chuyển ngay khi có lịch ngoài nhà mới.** Khi bố mẹ thêm một lớp học thêm, CLB, hay bất kỳ hoạt động nào ở địa điểm khác, Pal hỏi luôn trong cùng lượt: đi từ đâu đến, mất khoảng bao lâu, đi bằng gì, ai đưa. Không chờ đến lúc xếp lịch. |
 | DV-R12 | **Khoảng hở chưa rõ thì không phải thời gian trống.** Giữa hai khối ở hai địa điểm khác nhau mà chưa có thời gian di chuyển, khoảng hở bị khóa: Pal không gợi ý, không xếp gì vào, và hiện dòng trạng thái để hỏi bố mẹ. Ví dụ: tan học 16:00, học tiếng Anh 16:30 ở trung tâm; 30 phút này chưa phải thời gian trống. |
 | DV-R13 | **Hỏi rồi mà bố mẹ chưa rõ** thì ghi là "chưa rõ", không hỏi lại trong lần này, dùng mặc định và vẫn xếp lịch, vẫn đưa đề xuất (QD-77). Năm mục bắt buộc ở mục 0 không dùng được cách này. |
+| DV-R14 | **Chuyên đề có câu hỏi riêng** (QD-82). Chỉ khi bố mẹ tự nhắc tới (DV-R07). Danh sách: `packages/algo/data/hoi-chuyen-de.v1.json`. **Vào lớp 6 trường chất lượng cao (CDE-02): phải hỏi tỉnh, thành một lần**, vì mỗi nơi tuyển một cách; rồi hỏi trường đã nhắm. Du học (CDE-01): tuổi đi, nước, hình thức. Bố mẹ chưa rõ thì đi tiếp theo DV-R13. |
 
 ---
 
@@ -98,7 +101,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-A01 | Ngày sinh hoặc tuổi | ngày / số | G L T | — (bắt buộc) | "Con năm nay mấy tuổi?" | Bố mẹ | 0–18 tuổi; trên 18 dùng luồng người lớn |
 | DV-A02 | Lớp, năm học | MN, lớp 1–12 | G L | Suy từ tuổi, ghi giả định | "Con đang học lớp mấy?" | Bố mẹ | Khớp tuổi ±1 năm; lệch thì hỏi lại |
 | DV-A03 | Tỉnh, thành | danh sách | L | Lịch năm học chung của Bộ, ghi giả định | "Con học ở tỉnh, thành nào?" | Bố mẹ | — |
-| DV-A04 | Sức khỏe cần lưu ý khi vận động | `khong` / `han_che_van_dong` / `chan_thuong:<vùng>` / `can_nang_cao` / khác | G | — (hỏi một lần) | "Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động vận động không?" [Không có gì cần lưu ý] [Đang chấn thương] [Bác sĩ dặn hạn chế vận động] [Khác] | Bố mẹ | Chấn thương phải có vùng; hỏi thêm một câu nếu thiếu |
+| DV-A04 | Sức khỏe cần lưu ý khi vận động | `khong` / `han_che_van_dong` / `chan_thuong:<vùng>` / `can_nang_cao` / `can_thi` / khác | G | — (hỏi một lần) | "Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động không?" [Không có gì cần lưu ý] [Cận thị hoặc mắt yếu] [Đang chấn thương] [Bác sĩ dặn hạn chế vận động] [Khác] | Bố mẹ | Chấn thương phải có vùng; hỏi thêm một câu nếu thiếu |
 | DV-A05 | Hoạt động con thích | 0–3 hoạt động | G | Trống → nếm thử tháng đầu | "Con đang thích làm gì nhất lúc rảnh?" | Con hoặc bố mẹ | Ánh xạ được vào kho; không ánh xạ được thì ghi hàng chờ |
 | DV-A06 | Nét con thích ở hoạt động đó, và người con thích chơi cùng | danh sách nét nội dung (HO-01); `nguoi_cung_choi`: `bo_me` / `anh_chi_em` / `ban` / `mot_minh` (QD-42) | G | Nét chính của hoạt động; người cùng chơi để trống | Nút theo từng hoạt động ở `knowledge.net_con_thich.v1.json` (20 hoạt động thí điểm), ví dụ cờ: [Suy nghĩ, tính nước] [Thắng, thi đấu] [Được ngồi với bố mẹ] [Không rõ]. Nút về người cùng chơi chỉ ghi `nguoi_cung_choi`, không ghi nét | Bố mẹ; con từ 8 tuổi [MĐ] | — |
 | DV-A07 | Hoạt động con không thích hoặc đã bỏ | danh sách, kèm lý do nếu có | G | Trống | Không hỏi chủ động; ghi khi bố mẹ hoặc con nói | Con / bố mẹ | Một lần không thích không loại cả lĩnh vực |
@@ -111,6 +114,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-A14 | Xem trước bài hôm sau | có / không | L | Có | Không hỏi; bố mẹ tắt trong cài đặt | Bố mẹ | — |
 | DV-A15 | Khả năng học tập | môn học nhẹ nhàng, môn thấy khó (tên môn, theo lời bố mẹ hoặc con) | L | Trống: xếp giờ học chung | "Con học môn nào nhẹ nhàng, môn nào thấy khó?" | Bố mẹ / con | Không xếp loại, không so với bạn. Môn khó vào phiên học đầu tiên của ngày nghỉ; giờ học tối mở đầu bằng một việc dễ rồi tới môn khó (F7) |
 | DV-A16 | Vấn đề hiện tại | `mat_tap_trung` / `bo_do` / `nhut_nhat` / `nong_gian` / khác; kèm hay gặp lúc nào | L | Trống: bỏ qua | "Gần đây bố mẹ có lo điều gì ở con không?"; rồi "Con … nhiều nhất lúc nào?" [Khi việc khó] [Khi không thích việc đó] [Khi mệt, buồn ngủ] [Khi có màn hình, đồ chơi bên cạnh] [Chưa rõ] | Bố mẹ | Không gắn nhãn, không chẩn đoán. Chỉ dùng để chọn kỹ năng khi bố mẹ chưa nêu mục tiêu: việc khó → kiên trì (UT-B03); màn hình, không thích → tự chủ (UT-B04); mệt → xem lại giờ ngủ, không thêm kỹ năng. `đề xuất nội bộ`. Kéo dài, ảnh hưởng nhiều thì gợi ý trao đổi với giáo viên, bác sĩ |
+| DV-A17 | Câu trả lời của chuyên đề | theo mã câu (`tuoi`, `nuoc`, `hinh_thuc`, `truong_nham`) | L | Trống | Theo DV-R14 | Bố mẹ | Chỉ hỏi khi DV-A10 có chuyên đề |
 
 ### 3.2 Hồ sơ gia đình (B)
 

@@ -5286,5 +5286,13 @@
   "ly_do": "Con xin phép trước khi ghi, chụp và tránh câu hỏi gây khó xử.",
   "trang_thai": "da_duyet",
   "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD04-01",
+  "ma_target": "DT-02-067",
+  "vai_tro": "supporting",
+  "ly_do": "Con ngồi lắp theo hướng dẫn tới khi xong một phần, quên thì tìm lại đúng bước đang làm.",
+  "trang_thai": "cho_duyet",
+  "ai_suy_ra": []
  }
 ]

@@ -8,7 +8,7 @@ import { soCua } from './chi-phi.ts';
 import { dungKhung, type LoaiTuan } from './khung.ts';
 import { barCua, loaiNgay, mucBar, phutBar, renLuyenCao, tyLe } from './family-bar.ts';
 import { danhSach, HOP } from './ky-nang.ts';
-import { bam, cheDo, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { bacHoSo, bam, cheDo, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { taoLuaChon } from './lua-chon.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import { sucChua, tinhThung } from './thung.ts';
@@ -166,7 +166,7 @@ function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number): void {
   const nhomCua = (k: KhoiTrong) => (k.bienThe ? kho().bienThe.get(k.bienThe)!.group : '');
   // Phần không đổi trong cả ngày: tính một lần.
   const coSan = yc.giaDinh.coSanChoi || yc.giaDinh.khuAnToan;
-  const ung = ds.filter((m) => m.loai === 'hoat_dong' && m.dai >= 25).map((m) => ({ m, ngoai: ngoaiTroi(m.bt!), hop: phuHop(c, m.bt!), bam: bam(c, `ct${chang}${n.d}${m.bt!.ma_hd}`) }));
+  const ung = ds.filter((m) => m.loai === 'hoat_dong' && m.dai >= 25).map((m) => ({ m, ngoai: ngoaiTroi(m.bt!), hop: phuHop(c, m.bt!), bac: bacHoSo(c, m.bt!), bam: bam(c, `ct${chang}${n.d}${m.bt!.ma_hd}`) }));
   for (const [tu, den, toiDa] of [[480, 690, 2], [780, 1110, (c.lop <= 5 ? 3 : 4) + (n.themViec ? 1 : 0)], [1140, n.diNgu - 20, 1]] as [number, number, number][]) {
     const soTrong = () => n.ds.filter((k) => k.loai === 'hoat_dong' && k.tu >= tu && k.tu < den).length;
     while (soTrong() < toiDa && soViecCuoiTuan(n) < viecCuoiTuan(c, n.themViec)) {
@@ -179,12 +179,12 @@ function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number): void {
       const nhom = n.ds.filter((k) => k.loai === 'hoat_dong').map(nhomCua);
       const duVanDong = n.ds.filter(laVanDong).length >= 2;
       const thu: { m: MucTuan; d: number[] }[] = [];
-      for (const { m, ngoai, hop, bam: thuTu } of ung) {
+      for (const { m, ngoai, hop, bac, bam: thuTu } of ung) {
         if (n.daCo.has(m.bt!.ma_hd) || (duVanDong && m.loaiTai === 'the_chat') || (ren && ren.co + m.daiToiThieu > ren.muc + 30)) continue;
         const so = soHd(ngay, m.bt!.ma_hd);
         if (so >= Math.min(m.bt!.w_max ?? 7, Math.max(n.loaiTuan === 'he' ? 3 : 2, m.nhip)) || (m.vaiTro === 'kham_pha' && !soCua(yc.giaDinh).duocThu(m.bt!, chang))) continue;
         thu.push({ m, d: [tu === 780 && !coNgoai && coSan && ngoai ? 0 : 1, so, nhom.filter((x) => x === m.bt!.group).length >= 2 ? 1 : 0, canDai && m.dai < 40 ? 1 : 0,
-          m.vaiTro === 'so_thich' ? 0 : m.vaiTro === 'ho_tro' ? 1 : 2, hop, thuTu] });
+          m.vaiTro === 'so_thich' ? 0 : m.vaiTro === 'ho_tro' ? 1 : 2, hop, bac, thuTu] });
       }
       thu.sort((x, y) => x.d.reduce((r, v, i) => r || v - y.d[i], 0));
       let co = false;
@@ -435,12 +435,14 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       }
 
       // Hoạt động rèn mục tiêu: tối đa hai, primary đứng trước.
+      const thichVaRen = chon.can.filter((x) => x.uuTien === 4 && !laNen(x) && x.thichVaRen);
+      for (const m of thichVaRen) thich(m);
       for (const ds of chon.hoTro) {
-        let so = 0;
+        let so = thichVaRen.length ? 1 : 0;
         for (const m of ds) { if (so >= (ds.length > 1 ? 2 : 1)) break; const xong = them(m); if (xong) { so++; if (m.loai !== 'nep') ghiCan(m, xong); } }
         if (!so && ds[0]) hua(ds[0]);
       }
-      for (const m of chon.can.filter((x) => x.uuTien === 4 && !laNen(x))) thich(m);
+      for (const m of chon.can.filter((x) => x.uuTien === 4 && !laNen(x) && !x.thichVaRen)) thich(m);
 
       // Mức 5: khám phá. Hoạt động anh chị em đã có thì thử trước để làm chung.
       const coChung = (m: MucTuan) => (phuHop(c, m.bt!) === 0 && daDat.some((y) => y.k.bienThe?.split(':')[0] === m.bt!.ma_hd) ? 0 : 1);

@@ -114,7 +114,7 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | | Trường |
 |---|---|
 | Bắt buộc | DV-A01 tuổi · DV-A04 sức khỏe · DV-C01 giờ học ở trường · DV-C02 lớp học thêm (hoặc "không có"; có thì đủ giờ, địa điểm) · DV-B02 con ở với ai **cả tuần** · nhà nhiều con: DV-B01 cho từng con. **Câu về bơi (DV-A13), từ 6 tuổi, phải hỏi một lần**; "chưa rõ" là một câu trả lời (QD-63, QD-77) |
-| Tùy chọn | Các trường tùy chọn của HĐ-1 · DV-A03, DV-A15, DV-A16 · DV-B04, DV-B05, DV-B09, DV-B10, DV-B11, DV-B12 · DV-C03, DV-C04, DV-C05, DV-C06 · DH-05 kế hoạch định hướng hiện hành (để lấy hoạt động của học kỳ này; khi chưa có thì gợi ý theo khoảng trống như hiện nay). Bố mẹ chưa rõ thì gửi mã trường trong `chua_ro`, thuật toán dùng mặc định và không hỏi lại (DV-R13) |
+| Tùy chọn | Các trường tùy chọn của HĐ-1 · DV-A03, DV-A15, DV-A16, DV-A17 · DV-B04, DV-B05, DV-B09, DV-B10, DV-B11, DV-B12 · DV-C03, DV-C04, DV-C05, DV-C06 · DH-05 kế hoạch định hướng hiện hành (để lấy hoạt động của học kỳ này; khi chưa có thì gợi ý theo khoảng trống như hiện nay). Bố mẹ chưa rõ thì gửi mã trường trong `chua_ro`, thuật toán dùng mặc định và không hỏi lại (DV-R13) |
 | Không nhận | DH-01, DH-02, DH-03, DH-04 (đã nằm trong DH-05) |
 | Kết quả | Gói trả phí: hai phương án Cân bằng / Nhẹ, Pal chọn sẵn một. Kèm `hoiMoiTuan` khi bố mẹ không cố định được cuối tuần: câu hỏi thứ Năm, trò nếu bố mẹ tham gia được, trò thay thế (QD-68); câu trả lời gửi lại qua DV-B12. Bố mẹ tự xếp (`che_do: tu_xep`): chỉ cần lịch bố mẹ đã xếp và DV-A01, trả dòng trạng thái cam / đỏ |
 
@@ -172,3 +172,4 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | v2 | 25/12/2026 | HĐ-4: thêm trường bắt buộc DV-A13 (câu về bơi, từ 6 tuổi), trường tùy chọn DV-A14; kết quả thêm danh sách thử nhanh kỹ năng và lớp nên học (QD-62, QD-63). Mới áp trong `packages/algo`; pal-agent nối sau |
 | v2.1 | 25/12/2026 | HĐ-4: thêm trường tùy chọn DV-B12 (bố mẹ chơi cùng cuối tuần), kết quả thêm `hoiMoiTuan` (QD-68). Không đổi trường bắt buộc. Mới áp trong `packages/algo` |
 | v2.2 | 27/12/2026 | HĐ-4: còn 5 mục bắt buộc và câu bơi phải hỏi một lần; DV-A03, DV-B04, DV-B05, DV-C05 thành tùy chọn; DV-C02 thành bắt buộc; thêm DV-A15, DV-A16, danh sách `chua_ro` (QD-77). Khuôn yêu cầu gửi bộ xếp lịch không đổi. Mới áp trong `packages/algo` |
+| v2.3 | 27/12/2026 | HĐ-4: có chuyên đề CDE-02 thì DV-A03 phải hỏi một lần; thêm DV-A17, giá trị `can_thi` ở DV-A04, trường `boHocToi`; kết quả thêm loại đề xuất `ngu_muon` (QD-79..82). Mới áp trong `packages/algo` |

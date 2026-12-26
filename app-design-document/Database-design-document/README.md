@@ -87,6 +87,7 @@ Spec luồng tư vấn ── quy tắc Pal dùng tất cả các bảng trên �
 - Nội dung do AI soạn ghi `người soạn: AI`, không tự chuyển sang "đã duyệt".
 
 ## 5. Việc còn mở
+- **Danh sách nội dung kho còn thiếu** (GAP-) và thiết kế bảng ghi trong open beta: `spec-bang-thieu-sot-kho.md` (D-121, 27/12/2026).
 - Bước kiểm tra data: nguồn còn thiếu ở Bảng 3, 4; 8 dữ kiện du học trong hàng đợi CK-. Nguồn NG-652..690 đã vào kho nguồn mục 20 (11/12/2026). Bảng 2 đã dùng mã NG- thay mã tạm N1…N10 (14/12/2026; bảng đổi ở kho nguồn mục 20).
 - Lỗ hổng dữ liệu từ bảng ưu tiên: DS-04, TD-09 chưa có bài luyện. TAM-04 chưa có hoạt động rèn chính (Target Primary).
 - `DT-07-001` Self-Worth Recognition (TAM-02) chưa nối với hoạt động nào.
