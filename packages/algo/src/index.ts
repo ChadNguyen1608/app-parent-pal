@@ -4,3 +4,7 @@ export { deXuatDotXuat } from './dot-xuat.ts';
 export { capTuongDong } from './tuong-dong.ts';
 export { loTrinh } from './lo-trinh.ts';
 export type * from './lo-trinh.ts';
+export { kiemHoSo } from './kiem-dau-vao.ts';
+export type * from './kiem-dau-vao.ts';
+export { choApp } from './cho-app.ts';
+export type * from './cho-app.ts';

@@ -141,7 +141,7 @@ Standard bar mặc định khác theo tuổi [MĐ] (ăn uống và vệ sinh ch�
 | E3 | Đổi ngày giờ thì sửa; nghỉ hẳn thì xóa. Thay đổi chỉ trong tuần này (nghỉ một buổi, học bù) thì không sửa danh sách mà sửa lịch tuần đó. |
 | E4 | Đã có lịch tuần thì cùng lượt cập nhật các ngày bị ảnh hưởng (khối nhóm học thêm, gồm cả đi lại) và kiểm tra cân bằng. |
 | E5 | Bố mẹ tự sửa danh sách thì app hiện "Lịch tuần chưa cập nhật" kèm nút nhờ Pal xếp lại. Pal không tự xếp lại khi chưa được nhờ. |
-| E6 | Tập luyện có huấn luyện viên tính vào Học thêm. Vận động vui (bơi chơi, đạp xe dạo, đá bóng với bạn) là phục hồi, thuộc nhóm Chơi và nghỉ. |
+| E6 | Tập luyện có huấn luyện viên tính vào Học thêm khi so với các ngưỡng ở mục D; trên Family Bar thì thuộc phần Rèn luyện (D1b). Vận động vui do con tự chọn (bơi chơi, đạp xe dạo, đá bóng với bạn) là phục hồi, thuộc phần Giải trí. |
 | E7 | **Thay đổi đột xuất** (con ốm nhẹ, trời mưa, lớp nghỉ, về sớm hoặc muộn): **app không tự đổi lịch đã duyệt**. Tài khoản subscribe: Pal đề xuất lịch mới cho ngày đó, kèm một thông báo; bố mẹ duyệt, sửa hoặc bỏ qua. Mặc định của đề xuất khi có thêm thời gian: kéo khối bài tập và tắm lên trước, đẩy thời gian rảnh xuống tối (trừ khi sau đó còn vận động cần tắm lại); không kéo được thì để chơi tự do. Trong lúc chờ, khung bị hủy là khoảng trống, Pal không tự xếp vào. Tài khoản không subscribe: chỉ dòng trạng thái (QD-25; thuật toán 7.2). |
 
 ## F. Cấu trúc ngày, tải và độ tập trung

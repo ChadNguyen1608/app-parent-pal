@@ -8,6 +8,7 @@ Mọi gia đình ở đây là dữ liệu tự sinh, không có dữ liệu th�
 | `caDaiHan` trong `src/ba-ca.ts` | Ca Khang, lớp 1 đến du học năm 16 tuổi (D-110). Thêm `+xa` để xem khi bố mẹ không có mặt cuối tuần (QD-68); `tapthe` in trò chơi tập thể và câu hỏi từng tuần. Chạy riêng, không nằm trong ba ca mặc định |
 | `src/bao-cao.ts` | Xuất phần bắt buộc của báo cáo (D-108): timeline mỗi ca, bảng thời gian theo ngày, số trung bình của ba ca (`tong`) |
 | `src/theo-thang.ts` | Ca Khang xếp thử cả 114 tháng, từ lớp 1 đến 16 tuổi (D-115): tuần mẫu, hoạt động và kỹ năng mềm từng tháng, số trung bình từng lớp, Family Bar so với tỷ lệ. Các năm sau dùng giả định, chỉ để xem trước. Thêm thư mục ra để xuất CSV |
+| `src/mau-app.ts` | Xuất lịch mẫu của An, Minh, Vy, Khang theo khuôn app vào `mau-app/` |
 | `src/sinh.ts` | Sinh gia đình: 25 ca bắt buộc (spec 13.3), 5 kiểu khai báo, 65 ca phủ cặp, ca ngẫu nhiên có hạt giống |
 | `src/kiem.ts` | Bộ kiểm **độc lập**: tự tính lại từ khối trên lịch và từ kho. `cung` là hỏng ca, `mem` là chưa tốt |
 | `src/chay.ts` | Chạy tất cả, in tỉ lệ đạt và lỗi theo nhóm |

@@ -6,6 +6,8 @@ Repo này chứa **tài liệu** của Parent-Pal (thư mục `app-design-docume
 
 **Phương án A (app Expo cho 5 tính năng: nhắc giờ, vùng GPS, ghi âm, chụp ảnh, thông báo đẩy) tạm dừng từ 15/11/2026** (D-31). Mã trong `mobile/`, `supabase/` giữ để tham khảo, không dựng tiếp. Spec cũ: `app-design-document/product-design-document/Phase 04 - Pre-Development/11 Prototype and Validation/spec-phuong-an-a-app-android.md`.
 
+**App thật làm bằng Flutter, thuật toán chạy trên Supabase** (D-119, 27/12/2026); app Expo `apps/mobile` không dựng tiếp. Khuôn dữ liệu giữa hai bên: `app-design-document/agent-design-document/algo.khuon-lich-app.md`.
+
 Đang làm **nấc 1 của MVP (A-lite E1)**: phụ huynh điền biểu mẫu, thuật toán xếp lịch (không AI), lịch đồng bộ sang app của con (D-16). Tài liệu thiết kế ở `app-design-document/` (mục lục `app-design-document/README.md`: 4 nhóm product-design-document, Database-design-document, agent-design-document, build-document); quyết định ở `app-design-document/product-design-document/Owner_Decision_Log_20261115.md`.
 
 - Mỗi bước một nhánh, một PR. Không đẩy thẳng lên `main`.
