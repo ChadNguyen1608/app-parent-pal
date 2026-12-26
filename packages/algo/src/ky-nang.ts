@@ -66,6 +66,6 @@ export function goiYBoi(g: GiaDinh, c: HoSoCon, khung: Ngay[]): GoiYLop | null {
       if (x.o === 'nha' && den - tu >= 110 && cheDo(g, d, tu, den) === 'bo_me') ra.push({ ngay: d, tu, den });
     }
   }
-  return { con: c.id, ten: 'Học bơi có huấn luyện viên', bienThe: `${BOI}:hoc`, khungTrong: ra.slice(0, 4),
+  return { con: c.id, loai: 'boi', ten: 'Học bơi có huấn luyện viên', bienThe: `${BOI}:hoc`, khungTrong: ra.slice(0, 4),
     lyDo: c.kyNang?.boi === 'chua_ro' ? 'Chưa rõ con biết bơi chưa nên mình xếp như chưa biết. Bố mẹ cho con bơi thử ở bể có cứu hộ rồi báo lại.' : 'Con chưa bơi được 25 m. Đây là kỹ năng sinh tồn nên đứng trước sở thích và hoạt động mới.' };
 }

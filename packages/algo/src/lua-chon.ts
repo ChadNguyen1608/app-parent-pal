@@ -3,7 +3,7 @@ import { tenHienThi } from './ten.ts';
 import { khoUngVien, renMucTieu, thoiLuong, trungVoiDot } from './chon-hoat-dong.ts';
 import { kho, type BienThe } from './du-lieu.ts';
 import { khungTod, type Ngay } from './dat-khoi.ts';
-import { choDat, cheDo, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { choDat, cheDo, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import { sucChua, tinhThung } from './thung.ts';
 import { capTuongDong } from './tuong-dong.ts';
@@ -27,7 +27,7 @@ export function taoLuaChon(g: GiaDinh, c: HoSoCon, mt: MucTieuTrong, pool: Retur
     if ((b.dung_man_hinh === 'chinh' || b.intensity === 'manh') && n.diNgu - (k.tu + Math.max(dai, thoiLuong(c, b).toiThieu)) < 60) return false;
     return !sc || tai < sc * 0.75 || (b.hon_hop_giai_tri ?? 0) >= (b.hon_hop_ren_luyen ?? 0);
   };
-  const ds = [...cungGoc, ...pool.filter((u) => u.bt.ma_hd !== goc.ma_hd && !u.bt.la_nep)]
+  const ds = [...cungGoc, ...pool.filter((u) => u.bt.ma_hd !== goc.ma_hd && !u.bt.la_nep && phuHop(c, u.bt) < 2)]
     .filter((u) => hop(u.bt))
     .map((u) => ({ ...u, cap: capTuongDong(goc.ma, u.bt.ma), ren: renMucTieu(mt, u.bt.ma_hd) }))
     .sort((a, b) => Number(b.ren) - Number(a.ren) || a.cap - b.cap || a.bt.ma.localeCompare(b.bt.ma));

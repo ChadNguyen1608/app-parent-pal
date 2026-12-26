@@ -49,7 +49,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
   let diNgu = Math.min(1440, dayMai + 1440 - ngu);
 
   // Sự kiện ngoài nhà và lớp
-  const lop = nghiHoc ? [] : c.lopNgoai.filter((l) => l.ngay === d).sort((a, b) => a.batDau - b.batDau || a.id.localeCompare(b.id));
+  const lop = nghiHoc ? [] : c.lopNgoai.filter((l) => l.ngay === d && (!l.chiHe || loai === 'he')).sort((a, b) => a.batDau - b.batDau || a.id.localeCompare(b.id));
   const sk: SuKien[] = truong ? [{ tu: truong.vao, den: truong.ra }] : [];
   for (const l of lop) {
     if (l.ketThuc <= l.batDau || sk.some((s) => l.batDau < s.den && s.tu < l.ketThuc) || l.batDau < dayLuc) {

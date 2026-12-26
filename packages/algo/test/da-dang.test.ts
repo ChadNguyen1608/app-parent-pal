@@ -29,9 +29,9 @@ test('đa dạng: cùng hồ sơ cho cùng lịch; nhiều nhà thì khám phá 
   assert.deepEqual(xepLich(structuredClone(yc)), xepLich(structuredClone(yc)));
 });
 
-test('đa dạng: THPT không được đề xuất hoạt động cho trẻ nhỏ khi còn loại hợp hơn', () => {
+test('đa dạng: THPT không được đề xuất hoạt động đã qua Tuổi Phù Hợp', () => {
   for (const { c, kq } of nhieuNha(11).slice(0, 15)) {
-    for (const k of hd(tatCa(kq, c.id)).filter((x) => x.vaiTro === 'kham_pha' && x.loaiTai !== 'the_chat')) assert.ok((kho().bienThe.get(k.bienThe!)!.tuoi_tu ?? 0) >= 5, k.ten);
+    for (const k of hd(tatCa(kq, c.id)).filter((x) => x.vaiTro === 'kham_pha' && x.loaiTai !== 'the_chat')) assert.ok(kho().bienThe.get(k.bienThe!)!.hop_den >= c.tuoi, k.ten);
   }
 });
 

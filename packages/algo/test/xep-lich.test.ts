@@ -73,7 +73,7 @@ test('sức khỏe chỉ nhận từ bố mẹ; con không thích', () => {
 });
 
 test('ngủ đặt dưới ngưỡng cứng bị nâng lên, có trạng thái', () => {
-  const gd = nha({ familyBar: { hocTap: 60, renLuyen: 20, thuGian: 20, ngu: { ngayHoc: 300, ngayNghi: 600 } } });
+  const gd = nha({ familyBar: { ngu: { ngayHoc: 300, ngayNghi: 600 } } });
   const kq = sach(yeuCau([con(12, { lopNgoai: [lop(0, h(20, 30))] })], { giaDinh: gd }));
   assert.ok(kq.trangThai.some((x) => x.ma === 'ngu_duoi_nguong' && x.muc === 'do'));
 });

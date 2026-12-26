@@ -87,18 +87,15 @@ const moiBienThe = (c: HoSoCon, g: GiaDinh) =>
 const canRaNgoai = (b: BienThe) => !trongNha(b) && !ngoaiTroi(b);
 /** So hai dãy khóa. */
 const soSanh = (a: number[], b: number[]) => a.reduce((r, x, i) => r || x - b[i], 0);
-/** Bỏ loại lệch tuổi khi còn đủ loại hợp hơn. */
-function hopTuoi<T extends { bt: BienThe }>(c: HoSoCon, ds: T[], toiThieu: number): T[] {
-  const hop = ds.filter((u) => phuHop(c, u.bt) < 2);
-  return new Set(hop.map((u) => u.bt.ma_hd)).size >= toiThieu ? hop : ds;
-}
+/** App chỉ tự gợi ý trong Tuổi Phù Hợp (QD-59). */
+const hopTuoi = <T extends { bt: BienThe }>(c: HoSoCon, ds: T[]): T[] => ds.filter((u) => phuHop(c, u.bt) < 2);
 /** Gần sở thích (cấp 1–3) được ưu tiên; còn lại ngang nhau. */
 const bacThich = (c: HoSoCon, b: BienThe) => (ganSoThich(c, b) <= 3 ? 0 : 1);
 
 /** Ứng viên vận động nền (buổi từ 20'): hợp tuổi, gần sở thích, còn lại xoay theo hồ sơ và theo chặng. */
 export function vanDongNen(c: HoSoCon, g: GiaDinh, chang: number, nha: Set<string>): MucTuan[] {
   const tatCa = moiBienThe(c, g).filter((u) => u.bt.loai_tai === 'the_chat' && !u.bt.la_nep && !nha.has(u.bt.ma_hd) && thoiLuong(c, u.bt).dai >= 20);
-  const ds = hopTuoi(c, tatCa, 3)
+  const ds = hopTuoi(c, tatCa)
     .map((u) => ({ ...u, diem: [u.bt.loai_ngay === 'cuoi_tuan' ? 1 : 0, phuHop(c, u.bt), bacThich(c, u.bt), bam(c, u.bt.ma_hd)] }))
     .sort((a, b) => soSanh(a.diem, b.diem) || a.bt.ma.localeCompare(b.bt.ma));
   const goc = [...new Set(ds.map((u) => u.bt.ma_hd))];
@@ -123,7 +120,7 @@ export function renMotMucTieu(c: HoSoCon, g: GiaDinh, yeuTo: Set<string>, bo: Se
   });
   const kho3 = (b: BienThe) => [b.hon_hop_ren_luyen ?? 0, b.tuoi_tu ?? 0, b.s_min];
   const cuaSo = (muc: number) => {
-    const ds = hopTuoi(c, tatCa.filter((u) => u.muc === muc), 2)
+    const ds = hopTuoi(c, tatCa.filter((u) => u.muc === muc))
       .sort((a, b) => soSanh([phuHop(c, a.bt), bacThich(c, a.bt), bam(c, a.bt.ma_hd)], [phuHop(c, b.bt), bacThich(c, b.bt), bam(c, b.bt.ma_hd)]));
     const tu = ds.length ? (chang * 2) % ds.length : 0;
     return [...ds.slice(tu), ...ds.slice(0, tu)].slice(0, 3).sort((a, b) => soSanh(kho3(a.bt), kho3(b.bt)));
@@ -182,7 +179,7 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
   // Khám phá: không lấy hoạt động rèn chính mục tiêu (đó là hỗ trợ mục tiêu).
   const tatCa = khoUngVien(c, g).filter((u) => !u.bt.la_nep && !trung.has(u.bt.ma_hd) && !daLay.has(u.bt.ma_hd) && !canRaNgoai(u.bt) && !renMucTieu(mt, u.bt.ma_hd));
   const diem = (u: { bt: BienThe }) => [phuHop(c, u.bt), bacThich(c, u.bt), bam(c, u.bt.ma_hd)];
-  const xep = hopTuoi(c, tatCa, 8).sort((a, b) => soSanh(diem(a), diem(b)) || a.bt.ma.localeCompare(b.bt.ma));
+  const xep = hopTuoi(c, tatCa).sort((a, b) => soSanh(diem(a), diem(b)) || a.bt.ma.localeCompare(b.bt.ma));
 
   const nemThu = c.tuoi >= 1 && c.lop <= 3 && !c.thich.length;
   const soKhamPha = c.tuoi < 1 ? 0 : nemThu ? 3 : 1;

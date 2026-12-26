@@ -1,13 +1,15 @@
-# Thuật toán gợi ý hoạt động và xếp lịch · v0.10
+# Thuật toán gợi ý hoạt động và xếp lịch · v0.13
 
-- **Ngày:** 09/12/2026 · **Cập nhật:** 25/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 66 quyết định đã chốt, 2 chờ duyệt (mục 9: QD-01..46 và QD-48..69; QD-66, 69 chờ duyệt; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
+- **Ngày:** 09/12/2026 · **Cập nhật:** 26/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** sẵn sàng cho giai đoạn kiểm thử; 73 quyết định đã chốt, 1 chờ duyệt (mục 9: QD-01..46, QD-48..68, QD-70..76; **QD-66 chờ duyệt**; QD-69 đã gộp vào QD-70, QD-73; QD-47 giữ cho bộ chọn danh mục hoạt động, chưa viết), không còn câu hỏi mở (mục 10); các tham số [MĐ] chỉnh sau kiểm thử (mục 11)
 - **v0.1 (09/12):** chốt CH-13, 14, 16; thêm đầu vào/đầu ra, vòng đời hoạt động theo giai đoạn, bốn tình huống đặc biệt, menu theo khung giờ.
 - **v0.2 (09/12):** thay đổi đột xuất là đề xuất để bố mẹ duyệt (QD-25 sửa); nhóm B theo đợt giáo trình (QD-29); mọi chỉnh sửa của con qua bố mẹ duyệt (QD-30); danh sách đầu vào chuyển sang `algo.dau-vao-goi-y-xep-lich.md`.
 - **v0.3 (10/12):** khoảng trống dùng được và chống nhồi nhét; thời lượng tối thiểu; khoảng chưa rõ di chuyển bị khóa (QD-31, QD-32).
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
-- **v0.10 (25/12, D-111, D-112, D-114):** nhà đặt rèn luyện cao thì thêm một việc mỗi ngày (QD-66, chờ duyệt; 5.11); định nghĩa chơi tự do (QD-69, chờ duyệt; 5.11); du học mặc định 18 tuổi, thêm mốc IELTS (QD-67; 5.15).
+- **v0.13 (27/12, D-111, D-112):** nhà đặt rèn luyện cao thì có thêm hoạt động (QD-66, chờ duyệt; 5.11); du học mặc định 18 tuổi, có mốc IELTS (QD-67; 5.15). Thay bản v0.10 của PR #159, viết lại theo Family bar mới.
+- **v0.12 (26/12, D-118):** thanh Family bar hiện cả Sinh hoạt (QD-74; 5.1); ngày đi học quá ít giờ chơi thì cảnh báo và gửi đề xuất xếp lại (QD-75; 5.11); gợi ý lớp hè buổi sáng (QD-76; 7.3).
+- **v0.11 (26/12, D-116, D-117):** Family bar mới: ngủ và sinh hoạt đứng riêng, phần còn lại chia Học tập / Rèn luyện / Giải trí theo ba loại ngày (QD-70, QD-71; 5.1); giờ học ban ngày của ngày nghỉ (QD-72; 5.11); chơi tự do 1–2 giờ ngày đi học, 2–3 giờ ngày nghỉ (QD-73; 5.11); Tuổi Phù Hợp đã duyệt và nhập kho (QD-59; 4.2).
 - **v0.9.1 (25/12, D-113):** hoạt động tập thể cùng bố mẹ cuối tuần, hỏi mỗi tuần khi bố mẹ không cố định được (QD-68; 5.11).
 - **v0.9 (25/12, D-109, D-110):** cuối tuần ít việc hơn, dài hơn, và có giờ học buổi tối (QD-61, QD-62; 5.11); xem trước bài hôm sau (QD-62); việc 5 phút mỗi ngày của đợt (QD-61); kiểm kỹ năng con đã có trước khi xếp, bơi là câu bắt buộc (QD-63; 4.9); mọi kỹ năng bắt buộc có chỗ trên lịch (QD-64; 4.9); lộ trình dài nhiều năm (QD-65; 5.15).
 - **v0.8 (25/12, D-107):** kế hoạch mặc định 2 tháng có mốc (5.14); ngân sách tháng và đề xuất mua đồ (4.8); cuối tuần khoảng 2 giờ tự chơi, còn lại có hoạt động (5.11); buổi cần tập trung không dài hơn một phiên của lớp (4.2); đóng CH-19 (QD-54 đến QD-58).
@@ -130,6 +132,7 @@ Ba vùng `phu_hop` / `thu_co_dieu_kien` / `chua_phu_hop`. Vùng giữa không h�
 **Đọc theo biến thể** (bảng `knowledge.bien_the_hoat_dong.v1.json`; mỗi hoạt động có đúng 1 biến thể mặc định):
 - Mọi trường đọc theo giá trị đã ghép: biến thể trước, ô trống lấy của hoạt động gốc. `net`, `net_chinh` ghi đè cả tập.
 - Tuổi lọc ở cấp biến thể (`tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` kèm `dieu_kien_thu`). Thứ tự chọn: biến thể mặc định nếu ở vùng phù hợp → biến thể khác ở vùng phù hợp → biến thể ở vùng thử có điều kiện, luôn kèm điều kiện.
+- **Tuổi Phù Hợp** (QD-59, `tuoi_phu_hop_tu`, `tuoi_phu_hop_den` của hoạt động; biến thể có tuổi riêng thì theo biến thể): app chỉ **tự gợi ý** trong khoảng này (hỗ trợ mục tiêu, khám phá, vận động nền, nếp, lựa chọn thay). Ngoài khoảng vẫn được xếp khi con thích hoặc bố mẹ chọn, miễn qua lớp cứng.
 - `age_min` của hoạt động giữ nghĩa cũ cho tới khi code đọc biến thể và qua kiểm thử (`algo.quy-tac-lap-lich.md` mục P).
 
 ### 4.3 Độ xám: 5–7 cấp tương đồng
@@ -207,13 +210,19 @@ Trẻ nào cũng có mục tiêu, kể cả khi bố mẹ không nêu.
 
 ## 5. Lớp xếp lịch
 
-### 5.1 Standard bar và Family bar (QD-14, QD-16, QD-34)
+### 5.1 Standard bar và Family bar (QD-14, QD-16, QD-34, QD-70, QD-71)
 
-- **Standard bar:** mức tiêu chuẩn theo tuổi do app quy định: ngủ, vận động, chơi tự do, phục hồi sau giờ học, khoảng nghỉ giữa khối học, màn hình, tỷ lệ học tập / rèn luyện-phát triển / thư giãn, phần chơi tự do không lấp mỗi ngày. Mặc định của Family bar; căn cứ cảnh báo cho tài khoản không subscribe.
-- **Family bar (subscribe):** bố mẹ chỉnh tỷ lệ; app quy ra giờ theo ngày đi học và cuối tuần.
-  - **Ăn uống và vệ sinh nằm ngoài tỷ lệ.** Di chuyển cũng nằm ngoài tỷ lệ, hiện riêng trên thanh 24 giờ (L2-03).
-  - **Ngủ nằm trong Family bar.** Bố mẹ được đặt giờ ngủ thấp hơn mức khuyến nghị cho trường hợp đặc biệt (ôn thi, con lớn lên), nhưng không dưới **ngưỡng cứng** theo cấp học (5.3).
-  - Hoạt động hỗn hợp tính vào phần trội.
+- **Standard bar:** mức tiêu chuẩn theo tuổi do app quy định, gồm tỷ lệ mặc định của ba loại ngày. Mặc định của Family bar; căn cứ cảnh báo cho tài khoản không subscribe.
+- **Family bar (subscribe):** bố mẹ chỉnh tỷ lệ cho **ngày đi học, cuối tuần, hè**; app nhân ra giờ khi hiển thị.
+  - **Ngủ** đứng riêng. Bố mẹ được đặt thấp hơn mức khuyến nghị cho trường hợp đặc biệt (ôn thi, con lớn lên), nhưng không dưới **ngưỡng cứng** theo cấp học (5.3).
+  - **Sinh hoạt** (ăn, tắm, vệ sinh, di chuyển, nếp) đứng riêng, không chỉnh.
+  - Phần còn lại trong ngày là 100%, chia **Học tập / Rèn luyện / Giải trí**. Mỗi phần gồm gì và bảng tỷ lệ mặc định: quy tắc D1b và bảng tỷ lệ ở mục D của `algo.quy-tac-lap-lich.md` (QD-70, QD-71).
+  - **Cách hiện** (QD-74): thanh gồm Sinh hoạt, Học tập, Rèn luyện, Giải trí = cả giờ thức, mỗi phần ghi số giờ và phần trăm giờ thức. Ngủ ghi riêng bên cạnh. Tỷ lệ bố mẹ đặt vẫn tính trên phần còn lại sau sinh hoạt.
+- **Cách máy dùng tỷ lệ** (`packages/algo/src/family-bar.ts`):
+  - Ngày đi học: giờ trường và bài tập tính trước, phần còn lại chia Rèn luyện : Giải trí theo tỷ lệ [suy ra]. Việc khám phá chỉ thêm khi phần Rèn luyện của ngày còn chỗ (dung sai 30 phút).
+  - Ngày nghỉ: đặt giờ học tới đủ phần Học tập, rồi xếp hoạt động tới đủ phần Rèn luyện hoặc hết số việc tối đa, còn lại để con chơi.
+  - Bố mẹ tự đặt tỷ lệ mà trung bình Rèn luyện của một loại ngày lệch quá 30 phút thì có một dòng trạng thái.
+  - Mầm non chưa có tỷ lệ mặc định: giữ cách xếp cũ.
 
 ### 5.2 Hai chế độ (QD-10, QD-13)
 
@@ -342,17 +351,27 @@ khoảng trống dùng được
 | **Menu có cấu trúc** | 4–6 hoạt động theo 4.6 | Có |
 
 **Giới hạn chống nhồi nhét** [MĐ]:
-- Giữ phần **chơi tự do không lấp** mỗi ngày: ngày đi học ít nhất 30–45 phút, cuối tuần ít nhất 2 giờ. Gia đình ưu tiên phát triển thì phần này giảm trước, nhưng **không dưới 30 phút** mỗi ngày đi học (QD-53). Hè theo Family bar của gia đình cho ngày hè.
+- **Chơi tự do** (QD-73) là giờ con tự chọn việc bất kỳ, kể cả chơi với bạn hay màn hình trong trần. Mục tiêu 1–2 giờ ngày đi học, 2–3 giờ ngày nghỉ. Dưới 1 giờ ở ngày đi học thì Pal không thêm việc khám phá và báo bố mẹ một dòng, gộp các ngày. Cao hơn mục tiêu ở ngày nghỉ thì giữ làm đệm.
+- **Đề xuất xếp lại khi quá ít giờ chơi** (QD-75; `packages/algo/src/de-xuat.ts`): trung bình các ngày đi học dưới 1 giờ thì cảnh báo, kèm tối đa hai phương án **chờ bố mẹ duyệt**: (1) dời một buổi lớp học thêm sang cuối tuần rồi bớt hoạt động ở ngày còn dưới 1 giờ; (2) giữ giờ lớp, chỉ bớt hoạt động. Mỗi phương án ghi rõ việc đổi và số phút chơi từng ngày trước, sau.
+  - [suy ra] Dời buổi ở ngày ít giờ chơi nhất, ưu tiên sáng thứ Bảy; bố mẹ hỏi trung tâm có ca đó không. Vẫn giữ đủ 3 ngày vận động mỗi tuần, bài tập và nếp. Chỉ gửi phương án làm con có thêm từ 5 phút chơi mỗi ngày.
+  - Không phương án nào có tác dụng thì nói rõ: giờ trường, lớp và bài tập đã kín, chỉ bố mẹ bớt được (D5).
+  - Lịch đang dùng giữ nguyên cho tới khi bố mẹ duyệt (QD-25).
+- Giữ phần **chơi tự do không lấp** mỗi ngày: ngày đi học ít nhất 30–45 phút, ngày nghỉ ít nhất 2 giờ. Gia đình ưu tiên phát triển thì phần này giảm trước, nhưng **không dưới 30 phút** mỗi ngày đi học (QD-53). Hè theo Family bar của gia đình cho ngày hè.
 - **Cuối tuần** (QD-56, QD-61): hai khoảng tự chơi liền, một buổi sáng, một buổi chiều. Tối đa **5 việc mỗi ngày cho lớp 1–5, 6 việc từ lớp 6**, tính cả buổi của đợt, họp gia đình và lớp ngoài. Ít việc hơn nhưng mỗi việc dài hơn: kéo tới thời lượng dài nhất của kho (`s_max`, không quá 90 phút phần làm), việc cần tập trung vẫn không quá một phiên (F4). [suy ra] Nghỉ 15–30 phút giữa hai việc buổi chiều; không quá 2 buổi vận động một ngày; nghỉ trưa 45 phút đến lớp 5, 30 phút từ lớp 6; ưu tiên một việc ngoài trời buổi chiều.
 - **Giờ học buổi tối cả tuần** (QD-62): cuối tuần cũng có, cho phiếu và học bổ sung, đặt sau bữa tối như ngày thường. Tối trước ngày đi học thêm phần **xem trước bài hôm sau**, con tự làm: lớp 1–3 5 phút, lớp 4–5 10 phút, từ lớp 6 15 phút [suy ra]. Ngày đã Đầy hoặc sát mức chơi tối thiểu thì bỏ phần này. Bố mẹ tắt được (DV-A14).
+- **Giờ học ban ngày của ngày nghỉ** (QD-72), từ lớp 1: cuối tuần khoảng 2–3 giờ mỗi ngày, hè khoảng 4 giờ mỗi ngày thường, đã tính cả giờ học tối. Nội dung: đọc sách, tiếng Anh, dự án nhỏ, ôn nhẹ, con chọn thứ tự; không dạy thêm văn hóa cho tiểu học. [suy ra] Chia cụm tối đa hai phiên theo F4, nghỉ 10 phút ở giữa, mỗi buổi sáng, chiều, tối một cụm; không đặt vào giờ tự chơi giữ riêng, không làm thùng quá Gần đầy. Không đủ chỗ thì bớt, phần dư là giờ chơi.
 - **Việc 5 phút mỗi ngày của đợt** (QD-61): đợt nào giáo trình có việc cố định mỗi tối (ví dụ thẻ hỏi đáp của TH-B1) thì đặt ngay sau giờ học tối, trừ ngày đã Đầy. Tiểu học làm cùng bố mẹ. Hết đợt thì thôi. Gia đình đặt thư giãn từ 45% trở lên thì không áp dụng.
 - **Hoạt động tập thể cùng bố mẹ** (QD-68), để cả nhà gắn kết: mỗi cuối tuần ít nhất 1, thường 2 (mỗi ngày một), mỗi hoạt động 40–60 phút phần chơi. Trò lấy từ kho (đá bóng, khám phá công viên, truy tìm kho báu, nấu một món…; `packages/algo/data/choi-tap-the.v1.json`) và đổi theo tuần, hợp tuổi mọi con trong nhà. [suy ra] Ưu tiên chiều từ 15:30; không tính vào số việc tối đa; vẫn chừa ít nhất 2 giờ tự chơi.
   - **Chuyến dài** (cắm trại, tham quan) thường quá 60 phút: mỗi tháng gợi ý một lần, bố mẹ chọn thì Pal xếp lại ngày đó [suy ra].
   - **Bố mẹ không làm được** (đi làm xa, giờ cuối tuần không cố định; DV-B12): Pal xếp trò tương tự cùng ông bà hoặc người đang trông, và **hỏi mỗi tuần, vào thứ Năm** [suy ra]: "Cuối tuần này bố mẹ chơi cùng con được không?". Bố mẹ nhận lời ngày nào thì chỉ đổi ngày đó. Bố mẹ không trả lời thì giữ lịch thay thế, không nhắc lại trong tuần.
   - Bố mẹ vắng cả cuối tuần nhưng có mặt buổi tối: họp gia đình (4.9) dời sang một buổi tối trong tuần, rút còn khoảng 20 phút. Vắng cả tuần: báo và đề xuất gọi video.
   - Bố mẹ chưa nói gì: suy từ giờ bố mẹ ở nhà cuối tuần, ghi là giả định và hỏi.
-- **Nhà đặt rèn luyện cao** (QD-66, chờ duyệt): Family bar có rèn luyện từ 40% **và** thư giãn dưới 45%. Mỗi ngày được thêm một việc: ngày đi học tiểu học 2, THCS trở lên 3; cuối tuần lớp 1–5 tối đa 6, từ lớp 6 tối đa 7. Việc thêm ưu tiên hoạt động rèn mục tiêu của đợt, mỗi hoạt động không quá 2 buổi mỗi tuần. Vẫn chừa ít nhất một ngày đi học không có việc của Pal. **Không thêm giờ bài tập** (A5). Chơi tự do vẫn từ 30 phút ngày đi học, 2 giờ cuối tuần; ngủ và nghỉ giữ nguyên. Chạm trần mà chưa tới tỷ lệ đã đặt thì Pal nói rõ phần còn thiếu, không nhồi thêm.
-- **Chơi tự do là gì** (QD-69, chờ duyệt): phần giờ Pal không xếp gì, từ 15 phút trở lên; con tự chọn, kể cả xem tivi hay dùng máy tính bảng. Hoạt động lấy từ kho luôn tính ở phần Hoạt động. Màn hình giải trí nằm trong chơi tự do, trần theo Standard bar (30 phút ngày đi học, 60 phút cuối tuần với trẻ đến 10 tuổi [MĐ]) và C6. Báo cáo và lịch phải ghi trần này cạnh số phút chơi tự do. **Chưa có trong code:** lịch chưa hiện trần màn hình.
+- **Nhà đặt rèn luyện cao** (QD-66, **chờ duyệt**): bố mẹ **tự đặt** Rèn luyện của một loại ngày cao hơn mức mặc định từ 5 điểm phần trăm, và giải trí dưới 45%. Mức mặc định: ngày đi học 5%, cuối tuần 45%, hè 30%. Chỉ loại ngày đó thay đổi:
+  - Nhận thêm **một việc** mỗi ngày: ngày đi học tiểu học 2, THCS trở lên 3; ngày nghỉ lớp 1–5 tối đa 6, từ lớp 6 tối đa 7. Ngày đi học ưu tiên hoạt động rèn mục tiêu của đợt.
+  - Ngày nghỉ giữ **một** khoảng chơi liền sau bữa trưa thay vì hai. Buổi sáng nhường cho hoạt động.
+  - Không đổi: giờ ngủ, giờ nghỉ giữa hai việc, sàn chơi 30 phút ngày đi học và 2 giờ ngày nghỉ, một ngày đi học không có việc của Pal. **Không thêm bài tập** (A5).
+  - Mức cảnh báo và gửi đề xuất ngày đi học (QD-75) hạ từ 1 giờ xuống 30 phút, vì bố mẹ đã chủ động chọn (A2).
+  - Chạm giới hạn mà chưa tới tỷ lệ đã đặt thì Pal nói rõ phần còn thiếu, không nhồi thêm.
 - **Số hoạt động có cấu trúc** Pal đề xuất thêm mỗi ngày đi học: tiểu học 1, THCS 1–2, THPT 2. Con trống cả buổi chiều (từ 4 giờ [MĐ]) và thùng còn Thoáng hoặc Đầy dần thì thêm được một hoạt động nữa (D-105). Không tính lịch cố định, khối bài tập buổi tối, buổi nhóm B, nền sức khỏe và nếp sinh hoạt. Nếp sinh hoạt nhận biết bằng cờ `la_nep` (QD-43): `la_nep = true` thì không tính vào giới hạn này, nhưng vẫn chiếm giờ trên lịch và tính vào Family bar theo `khoi_lich`.
 - **Thời lượng một buổi** khi so với khoảng trống = `s_min` + chuẩn bị + dọn dẹp + `phut_tam_sau` (chưa tính đi lại); dọn dẹp không gồm tắm.
 - Không cắt ngắn hoạt động xuống dưới thời lượng tối thiểu để lấp chỗ. Biến thể ngắn 5–10 phút (`bien_the_ngan`) chỉ dùng khi bố mẹ hỏi.
@@ -498,7 +517,7 @@ Vì cần bố mẹ phản hồi nhanh, đề xuất này đi kèm **một thôn
 | Hướng | Pal làm gì |
 |---|---|
 | Gửi trung tâm, CLB hè | Gợi ý từ bảng CLB (CLB hè bán trú, quản lý học sinh hè tại trường, trại hè, lớp năng khiếu hè), kèm danh sách điều nên hỏi (R8). Lưu ý quy định hè không dạy thêm văn hóa cho tiểu học |
-| Ở nhà cả ngày | Đề xuất lịch cả ngày theo chế độ trông từng khung; dùng preset Hè; vẫn giữ phần chơi tự do không lấp |
+| Ở nhà cả ngày | Đề xuất lịch cả ngày theo chế độ trông từng khung và tỷ lệ Hè của Family bar (Học tập 35%, khoảng 4 giờ, gồm đọc sách, tiếng Anh, dự án, ôn nhẹ; QD-71, QD-72); vẫn giữ 2–3 giờ chơi tự do. Thứ Bảy, Chủ nhật theo tỷ lệ cuối tuần. Từ lớp 1, ngày thường còn thiếu trên 30 phút rèn luyện và buổi sáng chưa có lớp nào thì **gợi ý một lớp hè 2–3 buổi sáng mỗi tuần** (QD-76): nêu tối đa 3 lớp có người dạy, hợp tuổi, lớp trong nhà trước vì nắng [suy ra], kèm khung còn trống. Không tự thêm vào lịch (E2); bố mẹ đăng ký rồi báo giờ thì lớp chỉ nằm trong các tuần hè |
 | Về quê với ông bà | Người giám hộ là ông bà (chế độ `nguoi_trong`). Lịch nhẹ hơn; gợi ý bộ hoạt động hợp môi trường quê và hoạt động tự chơi mang theo. Bố mẹ ở xa vẫn xem được lịch |
 
 Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
@@ -596,17 +615,23 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-56 | (25/12, D-107) Cuối tuần khoảng 2 giờ tự chơi chia sáng, chiều; còn lại có hoạt động (5.11) |
 | QD-57 | (25/12, D-107) Buổi cần tập trung không dài hơn một phiên học ở nhà của lớp (F4: 30, 40, 45 phút, chưa tính chuẩn bị và dọn). Trẻ nhỏ dùng biến thể ngắn hơn |
 | QD-58 | (25/12, D-107, đóng CH-19) Mỗi trụ cột có ít nhất một việc nhẹ 5–15 phút. [suy ra] Áp từ kế hoạch 8 tuần, vì 2 tháng là độ dài mặc định |
-| QD-59 | (25/12, D-108) **Tuổi Phù Hợp**: khoảng tuổi app tự gợi ý hoạt động, tách khỏi tuổi bắt đầu. Ngoài khoảng vẫn làm được khi con thích hoặc bố mẹ chọn. Chờ duyệt bản nháp rồi mới nhập kho; tới lúc đó code dùng quy tắc tạm trong `loc-cung.ts` |
+| QD-59 | (25/12, D-108; **duyệt 26/12, D-117**) **Tuổi Phù Hợp**: khoảng tuổi app tự gợi ý hoạt động, tách khỏi tuổi bắt đầu. Ngoài khoảng vẫn làm được khi con thích hoặc bố mẹ chọn. Đã nhập kho (`tuoi_phu_hop_tu`, `tuoi_phu_hop_den`); biến thể có tuổi riêng thì theo biến thể |
 | QD-60 | (25/12, D-108) Ngân sách tháng còn dư: app gợi ý tối đa một lớp có phí mỗi hai tháng, bố mẹ quyết (4.8). Chưa có trong code |
 | QD-61 | (25/12, D-109) Cuối tuần tối đa 5 việc mỗi ngày cho lớp 1–5, 6 việc từ lớp 6, mỗi việc dài hơn. Xếp cả việc 5 phút mỗi ngày của đợt, trừ ngày đã Đầy (5.11) |
 | QD-62 | (25/12, D-109) Cuối tuần có giờ học buổi tối như ngày thường, cho phiếu và học bổ sung. Khuyến khích con tự xem trước bài hôm sau (5.11) |
 | QD-63 | (25/12, D-109) Trước khi xếp phải biết con đã có kỹ năng nào; thiếu thì hỏi lại và đưa danh sách thử nhanh. Từ 6 tuổi, câu về bơi là bắt buộc (4.9). Mốc bơi thuộc nhóm sinh tồn (UT-A04) |
 | QD-64 | (25/12, D-109) Mọi kỹ năng bắt buộc theo tuổi có chỗ trên lịch mỗi tuần, phần lớn gộp vào họp gia đình (4.9) |
 | QD-65 | (25/12, D-110) App lập lộ trình dài nhiều năm theo đích của bố mẹ; năm cuối cấp để trống tháng 3–5, bố mẹ tự thêm được (5.15) |
-| QD-66 | (25/12, D-111, **chờ duyệt**) Family bar đặt rèn luyện từ 40% và thư giãn dưới 45% thì mỗi ngày nhận thêm một việc; sàn chơi, ngủ, nghỉ và bài tập giữ nguyên (5.11) |
+| QD-66 | (25/12, viết lại 27/12, D-111, **chờ duyệt**) Bố mẹ tự đặt Rèn luyện cao hơn mặc định từ 5 điểm phần trăm thì loại ngày đó nhận thêm một việc, ngày nghỉ giữ một khoảng chơi liền thay vì hai; sàn chơi, ngủ, nghỉ, bài tập giữ nguyên (5.11) |
 | QD-67 | (25/12, D-112) Đích du học không nêu tuổi thì lấy 18 tuổi và hỏi lại; lộ trình ghi rõ thời điểm thi IELTS (5.15) |
 | QD-68 | (25/12, D-113) Cuối tuần có 1–2 hoạt động tập thể cùng bố mẹ, mỗi hoạt động 40–60 phút, cho mọi trẻ. Bố mẹ không làm được hoặc không cố định được thì xếp thay thế và hỏi lại mỗi tuần (5.11) |
-| QD-69 | (25/12, D-114, **chờ duyệt**) Chơi tự do là giờ con tự chọn làm gì, không lấy từ kho; màn hình nằm trong phần này và có trần (5.11) |
+| QD-70 | (26/12, D-116) Family bar: ngủ và sinh hoạt đứng riêng, phần còn lại là 100% chia Học tập / Rèn luyện / Giải trí. Cả giờ ở trường là học tập; học thêm là rèn luyện; chơi tự do kể cả màn hình là giải trí. Thay phần "ngủ nằm trong Family bar" của QD-34 (ngưỡng cứng giờ ngủ giữ nguyên) |
+| QD-71 | (26/12, D-116) Tỷ lệ mặc định: ngày đi học lớp 1–3 75/5/20, từ lớp 4 80/5/15; cuối tuần 20/45/35; hè 35/30/35. Dùng tỷ lệ, hiển thị ra giờ. Rèn luyện cuối tuần 45% **tạm giữ** làm mức hướng tới, phần thiếu để con chơi (D-118) |
+| QD-72 | (26/12, D-116) Cuối tuần học khoảng 2–3 giờ mỗi ngày, hè khoảng 4 giờ, phần còn lại cho chơi làm đệm |
+| QD-73 | (26/12, D-116) Chơi tự do 1–2 giờ ngày đi học, 2–3 giờ cuối tuần và hè. Màn hình nằm trong đó |
+| QD-74 | (26/12, D-118) Thanh Family bar hiện cả Sinh hoạt, phần trăm tính trên giờ thức, kèm số giờ, để bố mẹ hình dung thời gian thật. Cách đặt tỷ lệ giữ như QD-70 |
+| QD-75 | (26/12, D-118) Ngày đi học trung bình dưới 1 giờ chơi: cảnh báo bố mẹ và gửi đề xuất xếp lịch để duyệt; app không tự đổi |
+| QD-76 | (26/12, D-118) Hè ở nhà thiếu rèn luyện thì gợi ý thêm một lớp hè 2–3 buổi sáng mỗi tuần, bố mẹ quyết |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
