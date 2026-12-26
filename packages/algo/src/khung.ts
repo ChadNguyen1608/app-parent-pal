@@ -42,7 +42,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
 
   // Ngủ đêm
   const hocMai = !!truongCua(c, mai, loai);
-  const datNgu = yc.taiKhoan === 'subscribe' ? yc.giaDinh.familyBar?.ngu : undefined;
+  const datNgu = yc.taiKhoan === 'subscribe' ? c.ngu ?? yc.giaDinh.familyBar?.ngu : undefined;
   let ngu = datNgu ? (hocMai ? datNgu.ngayHoc : datNgu.ngayNghi) : nguChuan(c, hocMai);
   const san = nguongNgu(c);
   if (ngu < san) { bao('do', 'ngu_duoi_nguong', `giờ ngủ đặt dưới ngưỡng cứng, lịch giữ ${san / 60} giờ.`); ngu = san; }

@@ -5,6 +5,8 @@ Bộ xếp lịch cho kế hoạch nhiều tuần, viết theo `app-design-docum
 - `src/types.ts`: hợp đồng dữ liệu vào và ra. Đổi ở đây thì phải đổi cả bộ mô phỏng.
 - `src/index.ts`: `xepLich(yeuCau)`, `deXuatDotXuat(...)` và `loTrinh(...)`.
 - `src/de-xuat.ts`: đề xuất chờ duyệt khi ngày đi học quá ít giờ chơi (`deXuatLich`, QD-75) và gợi ý lớp hè (QD-76). Bố mẹ duyệt thì nơi gọi áp `doiLop`, `botViec` vào hồ sơ con rồi xếp lại.
+- `src/kiem-dau-vao.ts`: `kiemHoSo(hoSo)`: hồ sơ đã đủ để xếp chưa, còn thiếu thì hỏi gì tiếp (tối đa 3 câu mỗi lượt).
+- `src/cho-app.ts`: `choApp(yeuCau, ketQua)`: đổi kết quả thành khuôn cho app Flutter, xem `algo.khuon-lich-app.md`. `src/ten-ngan.ts`: tên ngắn cho ô lưới.
 - `src/family-bar.ts`: Family Bar (QD-70, QD-71): tỷ lệ mặc định ba loại ngày, mỗi khối thuộc phần nào, phút nên có của từng phần.
 - `src/ky-nang.ts`: kỹ năng con đã có, câu hỏi còn thiếu, chỗ rèn kỹ năng bắt buộc (QD-63, QD-64). Dữ liệu: `data/kiem-ky-nang.v1.json` (nháp, người soạn AI).
 - `src/lo-trinh.ts`: lộ trình nhiều năm (QD-65). Mốc du học: `data/lo-trinh-du-hoc.v1.json` (nháp, người soạn AI).

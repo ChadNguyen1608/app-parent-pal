@@ -79,6 +79,8 @@ export interface HoSoCon {
   baiTap: { ngayHoc: Phut; cuoiTuan: Phut };
   /** Giờ thức dậy ngày học / ngày nghỉ. Giờ đi ngủ tính từ familyBar.ngu. */
   thucDay: { ngayHoc: Phut; ngayNghi: Phut };
+  /** Phút ngủ mỗi đêm của riêng con này (DV-C05); trống → familyBar.ngu, rồi Standard bar. */
+  ngu?: { ngayHoc: Phut; ngayNghi: Phut };
   /** DV-A13: con đã có kỹ năng bắt buộc nào (mã ở data/kiem-ky-nang.v1.json). Thiếu mã `boi` từ 6 tuổi thì chưa xếp lịch, hỏi lại trước (QD-63). */
   kyNang?: Record<string, MucKyNang>;
   /** Xem trước bài hôm sau vào buổi tối; false = bố mẹ tắt (QD-62). */

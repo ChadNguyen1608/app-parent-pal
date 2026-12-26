@@ -2,10 +2,10 @@
  * Lịch dự kiến từng tháng của ca Khang, từ lớp 1 đến 16 tuổi (báo cáo lộ trình dài, D-115).
  * Đợt lấy từ `loTrinh`; mỗi đợt chạy `xepLich` một lần với tuổi, lớp, bài tập, lớp học thêm giả định của năm đó.
  * Hai tháng đầu trùng bản kế hoạch 2 tháng. Các tháng sau chỉ là dự kiến, để xem trước, không phải lịch đã duyệt.
- * node … src/theo-thang.ts [thư mục ra] → tuan.csv, hoat-dong.csv, thang.csv và số trung bình từng lớp.
+ * node … src/theo-thang.ts [thư mục ra] → tuan.csv, hoat-dong.csv, thang.csv, khang-lo-trinh.json (khuôn app) và số trung bình từng lớp.
  */
 import { writeFileSync } from 'node:fs';
-import { loTrinh, xepLich } from '../../algo/src/index.ts';
+import { loTrinh, xepLich, type AppRoadmap } from '../../algo/src/index.ts';
 import type { HoSoCon, Khoi, MucKyNang, NgayKetQua, NgayTuan, SuKienTuan, YeuCau } from '../../algo/src/types.ts';
 import { kho } from '../../algo/src/du-lieu.ts';
 import { barMacDinh, mucBar, phanBar, phutBar } from '../../algo/src/family-bar.ts';
@@ -28,10 +28,10 @@ const loaiTuan = (t: number, thi: boolean): SuKienTuan | undefined => {
   return thi ? 'thi' : undefined;
 };
 
+const lt = loTrinh({ con: { id: 'khang', ngaySinh: SINH, lop: 1 }, tuNgay: DAU, dich: { loai: 'du_hoc', tuoi: 16 } });
 interface Doan { tu: number; den: number; dot?: string; ten: string; thi: boolean }
 /** Dãy đoạn liền nhau: mỗi đợt một đoạn, chỗ hở là đoạn không có đợt. */
 function cacDoan(): Doan[] {
-  const lt = loTrinh({ con: { id: 'khang', ngaySinh: SINH, lop: 1 }, tuNgay: DAU, dich: { loai: 'du_hoc', tuoi: 16 } });
   const co: Doan[] = lt.nam.flatMap((n) => [...n.dot.map((d) => ({ tu: Date.parse(d.tu), den: Date.parse(d.den) + NGAY, dot: d.ma, ten: d.ten.split(' — ')[0], thi: false })), ...n.deTrong.map((d) => ({ tu: Date.parse(d.tu), den: Date.parse(d.den) + NGAY, ten: 'Để trống ôn thi', thi: true }))]).sort((a, b) => a.tu - b.tu);
   const ra: Doan[] = [];
   let t = Date.parse(DAU);
@@ -147,6 +147,15 @@ const ra = process.argv[2];
 const PHAN = { ngu: 'Ngủ', sinh_hoat: 'Sinh hoạt', hoc_tap: 'Học tập', ren_luyen: 'Rèn luyện', giai_tri: 'Giải trí' } as const;
 const tuanL3 = tuanCo.find((w) => iso(w.tu) === '2028-10-02')!.ngay.flatMap((n) => n.khoi.map((k) => ({ ngay: n.ngay, tu: k.tu, den: k.den, phan: PHAN[phanBar(k)], ten: k.loai === 'buoi_dot' ? k.ten.replace(/ \(.*\)$/, '') : laTapThe(k) ? k.ten : k.loai === 'an' && k.diaDiem === 'truong' ? 'Ăn trưa ở trường' : ngan(k.ten) })));
 if (ra) { writeFileSync(`${ra}/tuan-lop-3.csv`, csv(tuanL3)); writeFileSync(`${ra}/tuan.csv`, csv(dongTuan)); writeFileSync(`${ra}/hoat-dong.csv`, csv(thanh)); writeFileSync(`${ra}/thang.csv`, csv(dongThang)); }
+const tach = (s: unknown) => String(s ?? '').split('; ').filter(Boolean);
+const loTrinhApp: AppRoadmap = {
+  schema: 1, child: 'khang', from: thang[0], to: thang.at(-1)!, ...(lt.ngayDi ? { leaveDate: lt.ngayDi } : {}),
+  years: lt.nam.map((n) => ({ year: n.namHoc, grade: n.lop, age: n.tuoi, terms: n.dot.map((d) => ({ name: d.ten.split(' — ')[0], from: d.tu, to: d.den, priority: d.uuTien })), gaps: n.deTrong.map((d) => ({ from: d.tu, to: d.den, reason: d.lyDo })), milestones: n.moc.map((m) => ({ kind: m.loai, from: m.tu, to: m.den, text: m.noiDung, ...(m.canhBao ? { warning: m.canhBao } : {}) })) })),
+  months: dongThang.map((m, i) => ({ month: thang[i], grade: Number(m.lop), age: Number(m.tuoi), summer: m.he === 1, tet: m.tet === 1, term: String(m.dot), mainSkills: tach(m.mem_chinh), otherSkills: tach(m.mem_kem),
+    week: dongTuan.filter((x) => x.thang === i).map((x) => ({ weekday: Number(x.ngay), items: x.hoat_dong === 'Để trống' ? [] : tach(x.hoat_dong).map((v) => { const [, h, m, name, minutes] = /^(\d+):(\d\d) (.+) (\d+)′$/.exec(v)!; return { start: H(Number(h), Number(m)), name, minutes: Number(minutes) }; }), training: Number(x.phut), studyAtHome: Number(x.hoc), play: Number(x.choi) })) })),
+  activities: thanh.map((x) => ({ lane: (['goal', 'like', 'routine', 'new'] as const)[x.nhom], name: x.ten, from: thang[x.tu], to: thang[x.den], weekdays: x.ngay })),
+};
+if (ra) writeFileSync(`${ra}/khang-lo-trinh.json`, `${JSON.stringify(loTrinhApp)}\n`);
 if (process.env.LOI) console.log([...new Set(loi)].join('\n'));
 console.log('lỗi', loi.length, Object.entries(loi.reduce((r: Record<string, number>, x) => { const k = x.split(" ").find((y) => /^K\d/.test(y))! + (x.includes(" cung ") ? " cứng" : " mềm"); r[k] = (r[k] ?? 0) + 1; return r; }, {})));
 for (const [k, v] of tb) console.log(k, { ren: Math.round(v.ren / v.n), hoc: Math.round(v.hoc / v.n), choi: Math.round(v.choi / v.n) });
