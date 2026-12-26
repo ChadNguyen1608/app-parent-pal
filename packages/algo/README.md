@@ -1,4 +1,4 @@
-# packages/algo: bộ xếp lịch v0.12
+# packages/algo: bộ xếp lịch v0.13
 
 Bộ xếp lịch cho kế hoạch nhiều tuần, viết theo `app-design-document/agent-design-document/algo.thuat-toan-goi-y-va-xep-lich.md` (v0.9). Hàm thuần: không gọi mạng, không đọc đồng hồ, cùng đầu vào thì cùng kết quả.
 

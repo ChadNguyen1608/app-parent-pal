@@ -16,6 +16,11 @@ export const barMacDinh = (lop: number): Record<LoaiNgay, TyLe> | null => (lop <
 
 export const barCua = (yc: YeuCau): FamilyBar | undefined => (yc.taiKhoan === 'subscribe' ? yc.giaDinh.familyBar : undefined);
 export const tyLe = (yc: YeuCau, c: HoSoCon, loai: LoaiNgay): TyLe | null => (yc.taiKhoan === 'subscribe' ? barCua(yc)?.[loai] ?? barMacDinh(c.lop)?.[loai] ?? null : null);
+/** QD-66: bố mẹ tự đặt Rèn luyện của loại ngày này cao hơn mức mặc định từ 5 điểm phần trăm. Đặt giải trí từ 45% thì không tính. */
+export const renLuyenCao = (yc: YeuCau, c: HoSoCon, loai: LoaiNgay): boolean => {
+  const dat = barCua(yc)?.[loai], goc = barMacDinh(c.lop)?.[loai];
+  return !!dat && !!goc && dat.renLuyen >= goc.renLuyen + 5 && dat.giaiTri < 45;
+};
 /** [suy ra] Thứ Bảy, Chủ nhật trong hè dùng tỷ lệ cuối tuần. */
 export const loaiNgay = (d: number, diHoc: boolean, loaiTuan: string): LoaiNgay => (diHoc ? 'ngayHoc' : loaiTuan === 'he' && d < 5 ? 'he' : 'cuoiTuan');
 

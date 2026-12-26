@@ -5,7 +5,7 @@
  */
 import { khoangHo, NGAY, TEN_NGAY } from './chung.ts';
 import type { Ngay } from './dat-khoi.ts';
-import { mucBar, phutBar, tyLe } from './family-bar.ts';
+import { mucBar, phutBar, renLuyenCao, tyLe } from './family-bar.ts';
 import { kho, type BienThe } from './du-lieu.ts';
 import { cheDo, lyDoLoai, ngoaiTroi, phuHop, VUOT_CHI } from './loc-cung.ts';
 import { tenHienThi } from './ten.ts';
@@ -13,6 +13,8 @@ import { capTuongDong } from './tuong-dong.ts';
 import type { DeXuatLich, GiaDinh, GoiYLop, HoSoCon, KetQua, NgayKetQua, NgayTuan, YeuCau } from './types.ts';
 
 const MUC_CHOI = 60;
+/** Bố mẹ đã tự đặt rèn luyện ngày đi học cao thì app không khuyên ngược lại, chỉ lên tiếng khi chạm sàn 30 phút (QD-66, A2). */
+const mucChoi = (yc: YeuCau, c: HoSoCon) => (renLuyenCao(yc, c, 'ngayHoc') ? 30 : MUC_CHOI);
 const gio = (p: number) => `${Math.floor(p / 60)}:${String(p % 60).padStart(2, '0')}`;
 const phutChoi = (n: NgayKetQua) => n.khoi.filter((k) => k.loai === 'choi_tu_do').reduce((s, k) => s + k.den - k.tu, 0);
 const tuanThuong = (kq: KetQua, id: string) => kq.phuongAn[0]?.tuan.find((t) => t.loai === 'thuong')?.con[id];
@@ -39,15 +41,15 @@ export function deXuatChoi(yc: YeuCau, c: HoSoCon, goc: KetQua, xep: (yc: YeuCau
   if (c.lop < 1 || !tuan) return null;
   const hoc = NGAY.filter((d) => c.truong[d]), choi = (t: NgayKetQua[]) => hoc.map((d) => phutChoi(t[d]));
   const tb = (ds: number[]) => Math.round(ds.reduce((s, x) => s + x, 0) / ds.length);
-  const truoc = choi(tuan);
-  if (!hoc.length || tb(truoc) >= MUC_CHOI) return null;
+  const truoc = choi(tuan), mucCan = mucChoi(yc, c);
+  if (!hoc.length || tb(truoc) >= mucCan) return null;
   const thu = (moi: HoSoCon) => tuanThuong(xep({ ...yc, giaDinh: { ...yc.giaDinh }, cacCon: yc.cacCon.map((x) => (x.id === c.id ? moi : { ...x })) }), c.id) ?? tuan;
   const vdCan = Math.min(3, ngayVanDong(tuan));
   /** Bớt việc ở các ngày còn dưới 1 giờ; ngày nào cần cho đủ vận động thì giữ lại. */
   const bot = (goc2: HoSoCon, t0: NgayKetQua[]) => {
     let ds: NgayTuan[] = [], t = t0;
     for (let vong = 0; vong < 2; vong++) {
-      let them = hoc.filter((d) => !ds.includes(d) && phutChoi(t[d]) < MUC_CHOI && t[d].khoi.some(laHd)).sort((a, b) => phutChoi(t[a]) - phutChoi(t[b]));
+      let them = hoc.filter((d) => !ds.includes(d) && phutChoi(t[d]) < mucCan && t[d].khoi.some(laHd)).sort((a, b) => phutChoi(t[a]) - phutChoi(t[b]));
       // Thiếu ngày vận động thì trả lại dần ngày còn nhiều giờ chơi nhất.
       for (; them.length; them = them.slice(0, -1)) {
         const x = thu({ ...goc2, botViec: [...ds, ...them] });
@@ -74,7 +76,7 @@ export function deXuatChoi(yc: YeuCau, c: HoSoCon, goc: KetQua, xep: (yc: YeuCau
   if (y.ds.length) phuongAn.push({ ma: 'bot_viec', ten: 'Bớt hoạt động ngày đi học, giữ giờ lớp', choi: choi(y.t), botViec: y.ds, buoc: buocBot(y.ds) });
   const duoc = phuongAn.filter((p) => tb(p.choi) >= tb(truoc) + 5).sort((a, b) => tb(b.choi) - tb(a.choi));
   return { con: c.id, canDuyet: true, ngay: hoc, choi: truoc, phuongAn: duoc,
-    lyDo: `Ngày đi học con chỉ còn trung bình ${tb(truoc)} phút tự chơi, dưới mức 1 giờ.${duoc.length ? '' : ' Giờ trường, lớp và bài tập đã kín, nên chỉ bố mẹ bớt được bài tập hoặc lớp.'}` };
+    lyDo: `Ngày đi học con chỉ còn trung bình ${tb(truoc)} phút tự chơi, dưới mức ${mucCan === 60 ? '1 giờ' : `${mucCan} phút`}.${duoc.length ? '' : ' Giờ trường, lớp và bài tập đã kín, nên chỉ bố mẹ bớt được bài tập hoặc lớp.'}` };
 }
 
 /** Lớp có người dạy, hợp tuổi, mỗi nhóm hoạt động một lớp; gần sở thích đứng trước. */

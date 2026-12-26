@@ -22,6 +22,8 @@ export interface Ngay extends Khung {
   giu?: [number, number][];
   /** Bố mẹ đã duyệt bớt việc ngày này (QD-75). */
   botViec?: boolean;
+  /** Bố mẹ đặt rèn luyện cao cho loại ngày này: nhận thêm một việc (QD-66). */
+  themViec?: boolean;
 }
 
 export interface Muc {
@@ -121,12 +123,12 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
   const manHinh = bt?.dung_man_hinh === 'chinh';
   const sc = sucChua(c);
   const cu = soLieu(n);
-  // Ngày đi học: việc khám phá chỉ thêm khi vẫn còn 1 giờ tự chơi (QD-73).
-  const san = n.d >= 5 || !n.diHoc ? 120 : m.loai === 'nep' ? 30 : m.uuTien >= 5 && c.lop > 0 ? 60 : m.uuTien >= 4 ? 45 : 30;
+  // Ngày đi học: việc khám phá chỉ thêm khi vẫn còn 1 giờ tự chơi (QD-73); nhà đặt rèn luyện cao thì giữ sàn 30 phút (QD-53, QD-66).
+  const san = n.d >= 5 || !n.diHoc ? 120 : m.loai === 'nep' ? 30 : m.uuTien >= 5 && c.lop > 0 ? (n.themViec ? 30 : 60) : m.uuTien >= 4 ? 45 : 30;
   if (cu.choi < san) return null;
   if (bt && m.loai === 'hoat_dong' && n.daCo.has(bt.ma_hd)) return null;
   if (m.loai === 'buoi_dot' && n.ds.some((k) => k.loai === 'buoi_dot')) return null;
-  if (m.loai !== 'nep' && !n.diHoc && n.ds.filter(laViec).length >= viecCuoiTuan(c)) return null;
+  if (m.loai !== 'nep' && !n.diHoc && n.ds.filter(laViec).length >= viecCuoiTuan(c, n.themViec)) return null;
   // Ngày đã Đầy: chỉ còn phục hồi và nếp.
   if (sc && cu.dinh >= sc && m.loai !== 'nep') return null;
   const soC3 = cu.c3;

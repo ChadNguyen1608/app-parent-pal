@@ -82,7 +82,8 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
   if (kq.phuongAn.length) for (const c of yc.cacCon.filter((x) => x.lop >= 1)) {
     const t = kq.phuongAn[0].tuan.find((x) => x.loai === 'thuong')?.con[c.id], hoc = [0, 1, 2, 3, 4, 5, 6].filter((d) => c.truong[d]); if (!t || !hoc.length) continue;
     const tb = (ds: number[]) => ds.reduce((a, b) => a + b, 0) / ds.length, choi = hoc.map((d) => t[d].khoi.filter((k) => k.loai === 'choi_tu_do').reduce((a, k) => a + dai(k), 0)), x = kq.deXuatLich.find((y) => y.con === c.id);
-    if (Math.round(tb(choi)) < 60 && !x) them('K51', 'cung', `ngày đi học chơi ${Math.round(tb(choi))} phút mà không gửi đề xuất`, { con: c.id });
+    const hocCao = (yc.giaDinh.familyBar?.ngayHoc?.renLuyen ?? 0) >= 10 && yc.giaDinh.familyBar!.ngayHoc!.giaiTri < 45; // QD-66: bố mẹ tự chọn thì mức báo là 30 phút
+    if (Math.round(tb(choi)) < (hocCao ? 30 : 60) && !x) them('K51', 'cung', `ngày đi học chơi ${Math.round(tb(choi))} phút mà không gửi đề xuất`, { con: c.id });
     if (x && (x.canDuyet !== true || x.choi.join() !== choi.join())) them('K51', 'cung', 'đề xuất ghi sai giờ chơi hiện tại hoặc không chờ duyệt', { con: c.id });
     for (const p of x?.phuongAn ?? []) {
       if (tb(p.choi) <= tb(choi)) them('K51', 'cung', `phương án "${p.ten}" không làm con có thêm giờ chơi`, { con: c.id });
@@ -242,18 +243,19 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     // K14 chơi tự do
     const choi = K.filter((k) => k.loai === 'choi_tu_do' || k.loai === 'goi_y_ngan').reduce((a, k) => a + dai(k), 0); const can = hoc ? 30 : 120; const palThem = K.filter((k) => ['hoat_dong', 'buoi_dot'].includes(k.loai)).reduce((a, k) => a + dai(k), 0);
     if (choi < can) { if (palThem > 0) them('K14', 'cung', `chơi tự do ${choi} phút (cần ${can}) mà Pal thêm ${palThem} phút`, o); else if (!coTT(/choi|chơi/i, hs.id)) them('K14', 'mem', `chơi tự do ${choi} phút do lịch cố định, không báo`, o); }
-    // K15 giới hạn
-    if (hoc) { const chieu = hoc.ra <= 780; const gh = (hs.lop <= 5 ? 1 : 2) + (chieu ? 1 : 0); if (cauTruc > gh) them('K15', 'cung', `${cauTruc} hoạt động có cấu trúc, giới hạn ${gh}`, o); }
+    // K15 giới hạn. QD-66: bố mẹ tự đặt rèn luyện cao hơn mặc định từ 5 điểm và giải trí dưới 45% thì ngày đó được thêm một việc; sàn chơi (K14) không đổi
+    const loaiTL = hoc ? 'ngayHoc' : loaiTuan === 'he' && d < 5 ? 'he' : 'cuoiTuan', datTL = gd.familyBar?.[loaiTL as 'ngayHoc'], caoHon = hs.lop > 0 && yc.taiKhoan === 'subscribe' && datTL && datTL.giaiTri < 45 && datTL.renLuyen >= { ngayHoc: 5, he: 30, cuoiTuan: 45 }[loaiTL as 'ngayHoc'] + 5 ? 1 : 0;
+    if (hoc) { const chieu = hoc.ra <= 780; const gh = (hs.lop <= 5 ? 1 : 2) + (chieu ? 1 : 0) + caoHon; if (cauTruc > gh) them('K15', 'cung', `${cauTruc} hoạt động có cấu trúc, giới hạn ${gh}`, o); }
     // K35 phiên học ở nhà theo F4
     const phien = hs.lop <= 3 ? 30 : hs.lop <= 5 ? 40 : hs.lop <= 9 ? 45 : 50; for (const k of K) if (k.loai === 'bai_tap' && dai(k) > phien) them('K35', 'mem', `phiên bài tập ${dai(k)} phút liền, F4 tối đa ${phien}`, o);
     // K43 việc cần tập trung không dài hơn một phiên của lớp; K40 cuối tuần có hai khoảng tự chơi thật
     for (const k of K) if (k.loai === 'hoat_dong' && k.loaiTai === 'dau_oc' && k.honHop[0] >= 50) { const g = Math.min(99, ...(BT.get(k.bienThe!)?.gd ?? []).map((x: any) => (x.thoi_gian_chuan_bi ?? 0) + (x.thoi_gian_don_dep ?? 0))); if (dai(k) > (hs.lop <= 3 ? 30 : hs.lop <= 5 ? 40 : 45) + (g === 99 ? 0 : g) + 15) them('K43', 'cung', `${k.ten} ${dai(k)} phút, quá dài cho lớp ${hs.lop}`, o); }
     if (d >= 5 && !hoc && loaiTuan === 'thuong' && !hs.lopNgoai.some((l) => l.ngay === d) && pa.ten === 'can_bang' && (gd.familyBar?.cuoiTuan?.giaiTri ?? 0) < 45) {
       const kh = (a: number, b: number) => Math.max(0, ...K.filter((k) => k.loai === 'choi_tu_do').map((k) => Math.min(k.den, b) - Math.max(k.tu, a)));
-      if (kh(420, 720) < 45 || kh(720, 1110) < 45) them('K40', 'cung', `tự chơi liền: sáng ${kh(420, 720)}, chiều ${kh(720, 1110)} phút`, o);
+      if (caoHon ? kh(420, 1110) < 45 : kh(420, 720) < 45 || kh(720, 1110) < 45) them('K40', 'cung', `tự chơi liền: sáng ${kh(420, 720)}, chiều ${kh(720, 1110)} phút`, o);
     }
     // K45 cuối tuần: số việc tối đa (QD-61); K46 có giờ học buổi tối, tối trước ngày đi học có xem trước bài trừ ngày Đầy (QD-62)
-    if (d >= 5 && !hoc) { const pal = K.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot').length, so = pal + K.filter((k) => k.loai === 'lop_ngoai').length, tran = hs.lop <= 5 ? 5 : 6; if (pal && so > tran) them('K45', 'cung', `cuối tuần ${so} việc, tối đa ${tran}`, o); }
+    if (d >= 5 && !hoc) { const pal = K.filter((k) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot').length, so = pal + K.filter((k) => k.loai === 'lop_ngoai').length, tran = (hs.lop <= 5 ? 5 : 6) + caoHon; if (pal && so > tran) them('K45', 'cung', `cuối tuần ${so} việc, tối đa ${tran}`, o); }
     if (loaiTuan === 'thuong' && hs.lop >= 1 && pa.ten === 'can_bang') {
       const bt = K.filter((k) => k.loai === 'bai_tap');
       if (d >= 5 && !hoc && hs.baiTap.cuoiTuan > 0 && !hs.lopNgoai.some((l) => l.ngay === d) && !bt.some((k) => k.tu >= 1050)) them('K46', 'cung', 'cuối tuần không có giờ học buổi tối', o);

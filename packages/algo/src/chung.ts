@@ -56,7 +56,8 @@ const NGHI_THAT = new Set(['nghi', 'choi_tu_do', 'choi_cung', 'phuc_hoi', 'goi_y
 /** QD-61: số việc tối đa một ngày cuối tuần (tính cả buổi của đợt, họp gia đình và lớp ngoài). */
 /** Tên tạm của khung chơi tập thể trong tuần mẫu (QD-68); tên thật điền theo từng tuần. */
 export const CHO_TAP_THE = 'Chơi tập thể';
-export const viecCuoiTuan = (c: HoSoCon) => (c.lop <= 5 ? 5 : 6);
+/** `them`: nhà đặt rèn luyện cao thì ngày đó nhận thêm một việc (QD-66). */
+export const viecCuoiTuan = (c: HoSoCon, them = false) => (c.lop <= 5 ? 5 : 6) + (them ? 1 : 0);
 export const laViec = (k: Khoi) => k.loai === 'hoat_dong' || k.loai === 'buoi_dot' || k.loai === 'lop_ngoai';
 /** QD-62 [suy ra]: phút xem trước bài hôm sau. */
 export const phutXemTruoc = (c: HoSoCon) => (c.lop <= 0 || c.xemTruocBai === false ? 0 : c.lop <= 3 ? 5 : c.lop <= 5 ? 10 : 15);

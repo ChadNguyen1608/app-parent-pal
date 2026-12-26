@@ -294,7 +294,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
   const mts = new Map(yc.cacCon.map((c) => [c.id, mucTieu(c, yc.ngayBatDau)]));
   const viecNhe = yc.tuyChon?.viecNheTruCot !== false && tuanDu.length >= 8;
   const { thieu, hoi, giaDinh } = kiemDauVao(yc);
-  const phienBan = { spec: 'v0.12', hopDong: 'v2', duLieu: 'hoat_dong.v5, bien_the.v1, giai_doan.v1, dot-giao-trinh.v1, kiem-ky-nang.v1', thamSo: 'tham_so_lich.v1' } as const;
+  const phienBan = { spec: 'v0.13', hopDong: 'v2', duLieu: 'hoat_dong.v5, bien_the.v1, giai_doan.v1, dot-giao-trinh.v1, kiem-ky-nang.v1', thamSo: 'tham_so_lich.v1' } as const;
   // HĐ-R03: thiếu câu bắt buộc thì chưa xếp, trả câu hỏi và danh sách thử nhanh.
   if (sub && yc.cacCon.some((c) => thieuBatBuoc(c).length)) return {
     kiem: { ketQua: 'thieu', thieu, cauHoiTiep: hoi, khoangBiKhoa: [] }, giaDinh, mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai), kyNang: yc.cacCon.map((c) => tomTat(c, undefined)), goiYLop: [], deXuatLich: [],

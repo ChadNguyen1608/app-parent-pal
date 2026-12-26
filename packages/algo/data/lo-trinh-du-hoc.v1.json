@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "Mốc chuẩn bị du học dùng cho lộ trình dài (chuyên đề CDE-01). thang_truoc = số tháng trước ngày nhập học; lop = hết lớp đó. Người soạn: AI, nháp. Mốc tiếng Anh cho tuổi 16 là đề xuất nội bộ, suy từ yêu cầu đầu vào của vài trường ở Anh (chưa kiểm chứng), sớm hơn mốc CM-03 của kho.",
+ "_ghi_chu": "Mốc chuẩn bị du học dùng cho lộ trình dài (chuyên đề CDE-01). thang_truoc = số tháng trước ngày nhập học; lop = hết lớp đó; tuoi_tu, tuoi_den = chỉ dùng khi con đi ở tuổi đó. Người soạn: AI, nháp. Mốc tiếng Anh cho tuổi 16 là đề xuất nội bộ, suy từ yêu cầu đầu vào của vài trường ở Anh (chưa kiểm chứng), sớm hơn mốc CM-03 của kho. IELTS: kết quả có giá trị 2 năm, khuyên thi từ 16 tuổi (IDP, British Council; tra 25/12/2026, chưa kiểm chứng độc lập).",
  "moc": [
   {
    "loai": "tieng_anh",
@@ -15,8 +15,23 @@
   },
   {
    "loai": "tieng_anh",
+   "tuoi_den": 17,
    "thang_truoc": 13,
-   "noi_dung": "Tiếng Anh B2, thi chứng chỉ trong hè",
+   "noi_dung": "Tiếng Anh khoảng B2 (IELTS 5.5–6.0). Hỏi trường nhận bài thi nào: bài của trường, B2 First hay IELTS. IELTS khuyên thi từ 16 tuổi",
+   "nguon": "đề xuất nội bộ; PL-601"
+  },
+  {
+   "loai": "tieng_anh",
+   "tuoi_tu": 18,
+   "thang_truoc": 15,
+   "noi_dung": "Thi IELTS lần đầu, mục tiêu 6.0–6.5; nhắm học bổng thì 6.5–7.5",
+   "nguon": "L3-13, PL-601"
+  },
+  {
+   "loai": "tieng_anh",
+   "tuoi_tu": 18,
+   "thang_truoc": 11,
+   "noi_dung": "Thi IELTS lại nếu chưa đủ điểm",
    "nguon": "đề xuất nội bộ; PL-601"
   },
   {
@@ -46,7 +61,7 @@
   {
    "loai": "quyet_dinh",
    "thang_truoc": 21,
-   "noi_dung": "Chốt đi năm 16 tuổi, đi muộn hơn hay học trong nước; chốt nước và ngân sách",
+   "noi_dung": "Chốt đi theo kế hoạch, đi muộn hơn hay học trong nước; chốt nước và ngân sách",
    "nguon": "CM-03, LC-07"
   },
   {
@@ -68,14 +83,16 @@
    "thang_truoc": 6,
    "den": 4,
    "noi_dung": "Nhận thư mời, đặt cọc",
-   "nguon": "PL-603"
+   "nguon": "PL-603",
+   "khong_doi": true
   },
   {
    "loai": "ho_so",
    "thang_truoc": 5,
    "den": 3,
-   "noi_dung": "Chứng minh tài chính, xin visa, giấy tờ người giám hộ",
-   "nguon": "PL-604, LC-07"
+   "noi_dung": "Chứng minh tài chính, xin visa; con dưới 18 tuổi thì thêm giấy tờ người giám hộ",
+   "nguon": "PL-604, LC-07",
+   "khong_doi": true
   }
  ],
  "san_sang": [

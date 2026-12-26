@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { xepLich, type KetQua, type NgayKetQua } from '../src/index.ts';
+import { xepLich, type FamilyBar, type KetQua, type NgayKetQua } from '../src/index.ts';
 import { barMacDinh, mucBar, phanBar, phutBar } from '../src/family-bar.ts';
 import { kho } from '../src/du-lieu.ts';
 import { phuHop } from '../src/loc-cung.ts';
@@ -76,4 +76,17 @@ test('Tuổi Phù Hợp: app chỉ tự gợi ý trong khoảng, con thích thì
   const lon = con(8, { thich: ['HD02-19:mac_dinh'] });
   assert.equal(phuHop(lon, kho().bienThe.get('HD02-19:mac_dinh')!), 2);
   assert.ok(ngay(xepLich(yeuCau([lon])), 'c8').some((n) => n.khoi.some((k) => k.bienThe?.startsWith('HD02-19'))));
+});
+
+test('QD-66: bố mẹ đặt rèn luyện cao thì có thêm hoạt động, vẫn giữ sàn chơi, không thêm bài tập', () => {
+  const chay = (familyBar?: FamilyBar) => ngay(xepLich(yeuCau([con(2)], { soTuan: 2, giaDinh: nha(familyBar ? { familyBar } : {}) })), 'c2');
+  const cao: FamilyBar = { ngayHoc: { hocTap: 75, renLuyen: 10, giaiTri: 15 }, cuoiTuan: { hocTap: 20, renLuyen: 55, giaiTri: 25 } };
+  const phut = (ds: NgayKetQua[], loai: string) => ds.flatMap((n) => n.khoi).filter((k) => k.loai === loai).reduce((s, k) => s + k.den - k.tu, 0);
+  const thuong = chay(), ren = chay(cao);
+  for (const [a, b] of [[0, 5], [5, 7]]) assert.ok(phut(ren.slice(a, b), 'hoat_dong') > phut(thuong.slice(a, b), 'hoat_dong'), `ngày ${a}`);
+  ren.forEach((n, d) => assert.ok(phut([n], 'choi_tu_do') >= (d < 5 ? 30 : 120), `ngày ${d}`));
+  assert.ok(phut(ren.slice(0, 5), 'bai_tap') <= phut(thuong.slice(0, 5), 'bai_tap'));
+  // Chỉ lệch mặc định chút ít thì chưa phải "rèn luyện cao".
+  const nhe = chay({ cuoiTuan: { hocTap: 20, renLuyen: 48, giaiTri: 32 } });
+  assert.deepEqual(nhe.slice(0, 5), thuong.slice(0, 5));
 });

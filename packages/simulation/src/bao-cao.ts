@@ -2,6 +2,7 @@
  * Xuất hai phần bắt buộc của mỗi ca trong báo cáo thử (D-108): timeline cả kế hoạch và bảng thời gian theo ngày.
  * node … src/bao-cao.ts <An|Minh|Vy|Khang|tong> [svg|bang|hoi]. Thêm "+boi" (Minh+boi) để chạy bản đã đăng ký lớp bơi.
  * Thêm "+xa" (Khang+boi+xa) cho ca bố mẹ đi làm xa cuối tuần (QD-68). `tapthe` = trò chơi tập thể từng tuần và câu hỏi mỗi tuần.
+ * Thêm "+ren" (Khang+boi+ren) để chạy phương án nhà đặt rèn luyện cao (QD-66).
  * hoi = lượt hỏi lại thông tin còn thiếu và cách mỗi kỹ năng bắt buộc nằm trên lịch (QD-63).
  * Dán vào tab báo cáo; không sửa số bằng tay.
  */
@@ -9,7 +10,7 @@ import { xepLich } from '../../algo/src/index.ts';
 import { laTapThe } from '../../algo/src/choi-tap-the.ts';
 import { phutBar } from '../../algo/src/family-bar.ts';
 import type { Khoi, NgayKetQua } from '../../algo/src/types.ts';
-import { baCa, BOI_CUA, caDaiHan, boMeDiXa, daDangKyBoi, luotMot } from './ba-ca.ts';
+import { baCa, BOI_CUA, caDaiHan, boMeDiXa, daDangKyBoi, datRenLuyenCao, luotMot } from './ba-ca.ts';
 import { gio, kiem } from './kiem.ts';
 
 /** Tên rút gọn cho báo cáo; kho chưa có cột tên hiển thị. */
@@ -47,6 +48,7 @@ function chay(tenCa: string) {
   const c0 = [...baCa(), caDaiHan()].find((x) => x.ten === ten)!, c = { ...c0 };
   if (them.includes('boi')) c.yc = daDangKyBoi(c.yc, BOI_CUA[ten]);
   if (them.includes('xa')) c.yc = boMeDiXa(c.yc);
+  if (them.includes('ren')) c.yc = datRenLuyenCao(c.yc);
   const kq = xepLich(c.yc), id = c.yc.cacCon[0].id, tuan = kq.phuongAn[0].tuan;
   // Chặng: dãy tuần liền nhau có lịch giống nhau; tuần Tết, đi xa tách riêng.
   const chang: { tu: number; den: number; nghi: boolean }[] = [];
@@ -127,7 +129,7 @@ function svg(x: Ca, tieuDe: string): string {
 const [, tep, ca, kieu] = process.argv;
 const chinh = tep?.endsWith('bao-cao.ts');
 if (chinh && ca === 'tong') {
-  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }, { ten: 'Khang+boi+xa' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
+  for (const c of [...baCa(), { ten: 'Minh+boi' }, { ten: 'Khang+boi' }, { ten: 'Khang+boi+xa' }, { ten: 'Khang+boi+ren' }]) { const x = chay(c.ten); console.log(c.ten, 'ngày học', trungBinh(x, false), 'cuối tuần', trungBinh(x, true), 'lỗi', x.loi.length); }
 } else if (chinh && ca) {
   const x = chay(ca);
   if (kieu === 'hoi') {

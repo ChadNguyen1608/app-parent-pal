@@ -312,7 +312,7 @@ export interface KetQua {
   muaSam: MuaSam[];
   /** Tổng chi dự kiến mỗi tháng của kế hoạch (4 tuần một tháng). */
   nganSach?: { moiThang: number; thang: { thang: number; chi: [number, number] }[] };
-  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.12'; hopDong: 'v2'; duLieu: string; thamSo: string } };
+  nhatKy: { lyDo: string[]; duLieuNhap: string[]; phienBan: { spec: 'v0.13'; hopDong: 'v2'; duLieu: string; thamSo: string } };
 }
 
 /** Thay đổi đột xuất (HĐ-5): chỉ trả đề xuất, không đổi lịch gốc. */
