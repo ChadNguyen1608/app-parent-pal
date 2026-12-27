@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 27/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **28/12 (QD-84, D-122, chờ duyệt):** DV-C05 giờ dậy giả định không muộn hơn 7:00.
 - **27/12, lần 2 (QD-79..82, D-121):** DV-R14 câu hỏi của chuyên đề, thêm DV-A17; DV-A04 thêm cận thị; DV-A06 dùng cho hoạt động nhóm; DV-C06 là lịch cố định.
 - **27/12 (QD-77, D-120):** thêm mục 0 gom thông tin theo 4 chủ đề; chỉ còn 5 mục bắt buộc để đề xuất lịch; bố mẹ chưa rõ mục khác thì không hỏi lại, vẫn xếp lịch (DV-R13); thêm DV-A15 khả năng học tập, DV-A16 vấn đề hiện tại.
 - **26/12 (lần 2):** DV-C02 thêm cờ lớp chỉ học hè (QD-76).
@@ -141,7 +142,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-C02 | Học thêm, CLB, hoạt động ngoài nhà | tên, ngày trong tuần, **giờ bắt đầu, giờ kết thúc**, địa điểm, khóa (từ ngày đến ngày; lớp chỉ học hè thì ghi rõ, QD-76), **đi lại** | L | — (bắt buộc; "không có" là một câu trả lời) | "Con có đi học thêm hay CLB nào không?" Khi có: hỏi ngay DV-B04, DV-B05 cho đoạn đến và đoạn về (DV-R11) | Có giờ kết thúc; có địa điểm thì phải có DV-B05 |
 | DV-C03 | Kỳ kiểm tra, nghỉ lễ, sự kiện gia đình | ngày | L | Lịch năm học của tỉnh (DV-A03) | Tự lấy; bố mẹ bổ sung | — |
 | DV-C04 | Việc cô giao có hạn | việc, hạn | L Đ | Không có | Con chụp sổ khi về nhà (G3) | Được làm trong khối bài tập buổi tối (DV-C06) |
-| DV-C05 | Giờ ngủ, giờ dậy hiện tại | giờ | L | Dậy trước giờ rời nhà 60 phút (ngày nghỉ muộn hơn 45 phút), số giờ ngủ theo tuổi; ghi giả định | "Con thường đi ngủ và dậy lúc mấy giờ?" | Kiểm với mức khuyến nghị (C1) và ngưỡng cứng (DV-B09); dưới C1 thì dòng trạng thái, không chặn; dưới ngưỡng cứng thì hỏi lại |
+| DV-C05 | Giờ ngủ, giờ dậy hiện tại | giờ | L | Dậy trước giờ rời nhà 60 phút, **không muộn hơn 7:00** (con học ca chiều vẫn dậy buổi sáng; QD-84, chờ duyệt); ngày nghỉ muộn hơn 45 phút; số giờ ngủ theo tuổi; ghi giả định | "Con thường đi ngủ và dậy lúc mấy giờ?" | Kiểm với mức khuyến nghị (C1) và ngưỡng cứng (DV-B09); dưới C1 thì dòng trạng thái, không chặn; dưới ngưỡng cứng thì hỏi lại |
 | DV-C06 | Khối bài tập buổi tối | giờ bắt đầu, thời lượng, theo ngày | L | Theo G4: sau bữa tối, độ dài theo F4 và cấp học; ghi giả định | "Con thường làm bài tập lúc mấy giờ, khoảng bao lâu?" | Là lịch cố định hằng ngày (mức ưu tiên 1, QD-35); có phục hồi trước khối |
 | DV-C07 | Con đang ở đâu trong mỗi khoảng trống | ở nhà / gần trường / gần lớp học thêm / trên đường / nơi khác | G | Suy từ địa điểm của khối trước và khối sau; ghi giả định | Không hỏi riêng; chỉ hỏi khi không suy được ("Lúc 17:00–17:40 con ở đâu?") | Dùng cho yếu tố địa điểm khi lấp khoảng trống (spec 5.11) |
 

@@ -170,7 +170,7 @@ Standard bar mặc định khác theo tuổi [MĐ] (ăn uống và vệ sinh ch�
 
 | ID | Quy tắc | Căn cứ |
 |---|---|---|
-| G1 | Tính giờ dậy theo giờ phải có mặt ở trường, rồi lùi ra giờ tắt đèn. Thứ Hai phải đến sớm thì tối Chủ Nhật ngủ sớm tương ứng. | [NC] AASM |
+| G1 | Tính giờ dậy theo giờ phải có mặt ở trường, rồi lùi ra giờ tắt đèn. Thứ Hai phải đến sớm thì tối Chủ Nhật ngủ sớm tương ứng. Ngày nghỉ có lớp buổi sáng cũng vậy: dậy trước giờ rời nhà 45 phút để kịp ăn sáng, tối hôm trước ngủ sớm hơn, và báo cho bố mẹ (QD-84, chờ duyệt). | [NC] AASM |
 | G2 | Vận động buổi sáng 15–25′: khởi động, phần chính nhẹ, giãn cơ. Có phương án trong nhà. Trẻ dưới 12 tuổi đạp xe ngoài đường phải có người lớn đi cùng và đội mũ bảo hiểm. | [MĐ] |
 | G3 | Vừa về nhà: khối 10′ ghi lại việc được giao và hỏi thăm (Ổn / Hơi mệt / Rất mệt), rồi phục hồi 20–30′ (ăn nhẹ trước, rồi chơi tự do do con chọn, không giao việc, không màn hình). Con báo "Rất mệt" thì **app không tự đổi lịch** (D-10). App hỏi con có muốn nhắn bố mẹ đổi lịch không; nếu có thì đi qua bước đề xuất (L3), có điền sẵn gợi ý: phục hồi thêm khoảng 15′, bớt phần học theo định hướng của bố mẹ hôm đó. Câu nói với con không được hứa đổi lịch. | [NC] NT-01; thời lượng [MĐ] |
 | G4 | Buổi tối theo thứ tự: **khối bài tập buổi tối** (lịch cố định hằng ngày, ưu tiên mức 1 ở F9; việc cô giao trước, rồi học theo định hướng bố mẹ, rồi **con tự xem trước bài hôm sau** nếu mai đi học), việc 5′ của đợt nếu có, **soạn cặp ngay sau ôn bài**, tự do (màn hình nếu có, kết thúc ≥60′ trước giờ ngủ), vệ sinh, đọc sách 15′ và nhật ký 2–3 câu trên giấy, tắt đèn. **Cuối tuần cũng có khối học buổi tối** cho phiếu và học bổ sung (QD-62). Phần xem trước bài bỏ ở ngày đã Đầy, bố mẹ tắt được. | [NC] NT-06; còn lại [MĐ] |

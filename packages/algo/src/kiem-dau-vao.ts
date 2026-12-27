@@ -113,8 +113,8 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     const kyNang = { ...c.kyNang, ...Object.fromEntries(batBuoc.map((k) => [k.ma, 'chua_ro' as const])) };
     if (Object.values(kyNang).includes('chua_ro')) gia('DV-A13', 'chua', 'Kỹ năng bố mẹ chưa rõ thì xếp như con chưa biết.', c.id);
     const baiTap = c.baiTap ?? gia('DV-C06', { ngayHoc: lop * 10, cuoiTuan: lop * 10 }, 'Chưa rõ giờ học buổi tối nên lấy 10 phút nhân với số lớp.', c.id);
-    // Chưa rõ giờ ngủ: dậy trước giờ rời nhà 60 phút, ngày nghỉ muộn hơn 45 phút; số giờ ngủ theo mức của tuổi.
-    const vao = Math.min(...c.truong!.flatMap((t) => (t ? [t.vao] : []))), day = Number.isFinite(vao) ? Math.floor((vao - (c.diTruong ?? 15) - 60) / 15) * 15 : 405;
+    // Chưa rõ giờ ngủ: dậy trước giờ rời nhà 60 phút nhưng không muộn hơn 7:00 (con học ca chiều vẫn dậy buổi sáng), ngày nghỉ muộn hơn 45 phút; số giờ ngủ theo mức của tuổi.
+    const vao = Math.min(...c.truong!.flatMap((t) => (t ? [t.vao] : []))), day = Number.isFinite(vao) ? Math.min(420, Math.floor((vao - (c.diTruong ?? 15) - 60) / 15) * 15) : 405;
     if (!c.gioNgu) gia('DV-C05', { ngayHoc: day, ngayNghi: day + 45 }, 'Chưa rõ giờ ngủ nên tính theo tuổi và giờ vào học.', c.id);
     const utVanDe = c.vanDe && !c.mucTieu?.boMe?.length && !c.mucTieu?.dot ? utCua(c.vanDe) : undefined;
     return {

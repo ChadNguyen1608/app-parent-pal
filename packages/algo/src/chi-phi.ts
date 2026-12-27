@@ -11,10 +11,12 @@ export function giaCua(bt: { ma: string; ma_hd: string }): Gia | null {
   const g = bang![bt.ma] ?? bang![bt.ma_hd];
   return g && (g.mua || g.thang) ? g : null;
 }
+/** Giá thấp nhất là 0 (sách mượn thư viện): nhà ít tiền vẫn làm được, không loại vì chi phí. */
+const muonDuoc = (x: Gia) => (x.mua ?? x.thang)![0] === 0;
 /** Tiền phải bỏ ra ở tháng đầu, chưa xét đồ đã mua trong kế hoạch. */
 export const giaThangDau = (g: GiaDinh, bt: BienThe): number => {
   const x = giaCua(bt);
-  return !x || g.doDaCo?.includes(bt.ma_hd) ? 0 : (x.mua?.[1] ?? 0) + (x.thang?.[1] ?? 0);
+  return !x || g.doDaCo?.includes(bt.ma_hd) || muonDuoc(x) ? 0 : (x.mua?.[1] ?? 0) + (x.thang?.[1] ?? 0);
 };
 
 /** Sổ chi của một lần xếp: không để tháng nào vượt ngân sách. */
@@ -27,6 +29,7 @@ export class SoChi {
     const x = giaCua(bt);
     if (!x || this.g.doDaCo?.includes(bt.ma_hd)) return null;
     if (x.mua) return this.mua.some((m) => m.mon === x.mon && m.trongNganSach) ? null : { gia: x.mua, moiThang: false, x };
+    if (muonDuoc(x) && this.g.nganSachThang !== undefined && this.daChi(thang)[1] + x.thang![1] > this.g.nganSachThang) return null;
     return this.mua.some((m) => m.mon === x.mon && m.thang === thang) ? null : { gia: x.thang!, moiThang: true, x };
   }
   daChi(thang: number): [number, number] {

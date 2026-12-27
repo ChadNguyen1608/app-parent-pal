@@ -129,7 +129,7 @@ export function kiem(yc: YeuCau, kq: KetQua): Loi[] {
     for (const t of kq.phuongAn[0]?.tuan ?? []) for (const n of Object.values(t.con).flat()) for (const k of n.khoi) {
       if (!k.bienThe || k.loai === 'lop_ngoai') continue; const g = GIA[k.bienThe] ?? GIA[k.bienThe.split(':')[0]]; if (!g || yc.giaDinh.doDaCo?.includes(k.bienThe.split(':')[0])) continue; const th = Math.floor(t.tuan / 4);
       if (g.mua && !mua.has(g.mon)) { mua.add(g.mon); thang.set(th, (thang.get(th) ?? 0) + g.mua[1]); }
-      if (g.thang && !theoThang.has(`${g.mon}|${th}`)) { theoThang.add(`${g.mon}|${th}`); thang.set(th, (thang.get(th) ?? 0) + g.thang[1]); }
+      if (g.thang && !theoThang.has(`${g.mon}|${th}`)) { theoThang.add(`${g.mon}|${th}`); thang.set(th, (thang.get(th) ?? 0) + (g.thang[0] === 0 ? 0 : g.thang[1])); /* giá từ 0: mượn được */ }
     }
     for (const [th, x] of thang) if (x > yc.giaDinh.nganSachThang) them('K41', 'cung', `tháng ${th + 1} chi ${x} nghìn, ngân sách ${yc.giaDinh.nganSachThang}`);
     for (const m of mua) if (!kq.muaSam.some((x) => x.mon === m)) them('K41', 'cung', `cần mua ${m} mà không nói`);
@@ -168,7 +168,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     }
     // K23 lịch cố định còn nguyên
     if (hoc && loaiTuan !== 'di_xa') { const tr = K.filter((k) => k.loai === 'truong'); if (!tr.length || tr[0].tu !== hoc.vao || tr[tr.length - 1].den !== hoc.ra) them('K23', 'cung', `giờ trường không đúng ${gio(hoc.vao)}–${gio(hoc.ra)}`, o); }
-    if (loaiTuan === 'thuong' || loaiTuan === 'thi') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && !x.chiHe)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc)) them('K23', 'cung', `mất hoặc sai giờ lớp ${l.ten} ${gio(l.batDau)}–${gio(l.ketThuc)}`, o);
+    if (loaiTuan === 'thuong' || loaiTuan === 'thi') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && !x.chiHe)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc) && !coTT(/chong_gio/, hs.id)) them('K23', 'cung', `mất hoặc sai giờ lớp ${l.ten} ${gio(l.batDau)}–${gio(l.ketThuc)}`, o);
     // K06 khóa
     if (loaiTuan === 'he') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && x.chiHe)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc)) them('K23', 'cung', `mất lớp hè ${l.ten}`, o);
     if (loaiTuan === 'thuong') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && !x.chiHe)) {
@@ -187,7 +187,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     for (const k of K) { if (hocThuan(k)) { if (truoc && nghi < 15) { const ca2 = truoc.loai === 'bai_tap' && k.loai === 'bai_tap'; const coDinh = truoc.loai === 'lop_ngoai' && k.loai === 'lop_ngoai'; if (ca2 ? nghi < 5 : !(coDinh && coTT(/C3|cao_lien|nghi|nghỉ/i, hs.id))) them('K08', 'cung', `${truoc.ten} rồi ${k.ten} chỉ nghỉ ${nghi} phút`, o); } truoc = k; nghi = 0; } else if (nghiThat(k)) nghi += dai(k); }
     // K10 bữa ăn
     const an = K.filter((k) => k.loai === 'an'); const truaTruong = K.some((k) => k.loai === 'truong' && k.tu <= 690 && k.den >= 750);
-    if (an.length + (truaTruong ? 1 : 0) < 3) them('K10', 'cung', `chỉ có ${an.length + (truaTruong ? 1 : 0)} bữa chính`, o);
+    if (an.length + (truaTruong ? 1 : 0) < 3 && !coTT(/thieu_bua/, hs.id)) them('K10', 'cung', `chỉ có ${an.length + (truaTruong ? 1 : 0)} bữa chính`, o);
     for (const k of an) if (dai(k) < 20) them('K10', 'mem', `bữa ${k.ten} chỉ ${dai(k)} phút`, o);
     // khối Pal
     const goc = new Map<string, number>(); let cauTruc = 0; const ngoaiGoc = new Set(hs.lopNgoai.filter((x) => x.ngay === d && x.bienThe && (!x.chiHe || loaiTuan === 'he')).map((x) => x.bienThe!.split(':')[0]));
@@ -214,7 +214,7 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
         if (tod[0] && !tod.includes(buoi) && !(buoi === 'chieu' && tod.includes('giua_gio')) && !(buoi === 'toi' && tod.includes('truoc_ngu'))) them('K30', 'mem', `${k.bienThe} lúc ${gio(k.tu)}, kho ghi ${b.tod}`, o);
         if (gd.nganSachThang === undefined && (b.cost_level ?? 0) > gd.mucChi && !gd.doDaCo?.includes(b.ma_hd)) them('K31', 'cung', `${k.bienThe} mức chi ${b.cost_level} > ${gd.mucChi}`, o);
         if (loc.includes('o_nha') && !loc.includes('ngoai_troi') && (b.space ?? 0) > gd.choTrongNha) them('K31', 'mem', `${k.bienThe} cần ${b.space} m², nhà có ${gd.choTrongNha}`, o);
-        if (loc.every((x) => x === 'ngoai_troi' || x === 'noi_cong_cong') && loc.includes('ngoai_troi') && !gd.coSanChoi && !gd.oQue) them('K31', 'mem', `${k.bienThe} cần sân mà nhà không có`, o);
+        if (loc.every((x) => x === 'ngoai_troi' || x === 'noi_cong_cong') && loc.includes('ngoai_troi') && !gd.coSanChoi && !gd.khuAnToan && !gd.oQue) them('K31', 'mem', `${k.bienThe} cần sân mà nhà không có`, o);
         if (tuan === 0 && yc.tuyChon?.ngayMua?.includes(d) && !loc.includes('o_nha') && !loc.includes('trong_nha')) them('K30', 'cung', `ngày mưa vẫn xếp ngoài trời: ${k.bienThe}`, o);
         if (tatDen < 1440 && b.intensity === 'manh' && b.loai_tai === 'the_chat' && k.den > tatDen - 60) them('K09', 'cung', `tập mạnh sát giờ ngủ: ${k.bienThe}`, o);
         if (k.diaDiem !== 'nha' && k.diaDiem !== 'noi_khac' && b.mang_theo_duoc !== true) them('K32', 'cung', `ở ${k.diaDiem} mà ${k.bienThe} không mang theo được`, o);

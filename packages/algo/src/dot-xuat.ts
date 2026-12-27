@@ -2,8 +2,7 @@
 import { tenHienThi } from './ten.ts';
 import { chen, khoangHo, khoi, tron5, viPhamC3, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
-import { cheDo, choDat, thuTuBienThe, tuXepDuoc, ghiAnhEm } from './loc-cung.ts';
-import { MAN_HINH } from './thung.ts';
+import { cheDo, choDat, phuHop, thuTuBienThe, tuXepDuoc, ghiAnhEm } from './loc-cung.ts';
 import { hoanThien } from './xep-lich.ts';
 import type { DotXuat, Khoi, KetQuaDotXuat, NgayKetQua, TrangThai, YeuCau } from './types.ts';
 
@@ -80,7 +79,7 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
       if (x.den <= t) continue;
       const bt = x.bienThe ? kho().bienThe.get(x.bienThe) : undefined;
       if (!bt || x.loai === 'lop_ngoai' || (x.diaDiem !== 'noi_khac' && bt.location !== 'ngoai_troi')) continue;
-      const u = [bt.phuong_an_mua?.split(':')[0], 'HD01-16'].flatMap((m) => (m ? thuTuBienThe(c, yc.giaDinh, m) : []))
+      const u = [bt.phuong_an_mua?.split(':')[0], 'HD01-16'].flatMap((m) => (m ? thuTuBienThe(c, yc.giaDinh, m).filter((v) => phuHop(c, v.bt) < 2) : []))
         .find((v) => tuXepDuoc(yc.giaDinh, v.bt) && choDat(yc.giaDinh, cheDo(yc.giaDinh, su.ngay, x.tu, x.den), v.bt) === 'nha'
           && !ds.some((y) => y !== x && y.bienThe?.split(':')[0] === v.bt.ma_hd));
       if (!u) { bo(x, 'trời mưa'); continue; }
@@ -127,7 +126,6 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
 
   for (const x of ds) {
     if (x.bienThe && kho().bienThe.get(x.bienThe)?.dung_man_hinh === 'chinh') {
-      MAN_HINH.add(x);
       if (diNgu - x.den < 60) bao('cam', 'man_hinh_sat_gio_ngu', 'Màn hình kết thúc chưa đủ 60 phút trước giờ ngủ.');
     }
   }

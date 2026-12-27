@@ -19,10 +19,12 @@ export interface Khung {
 }
 
 const truongCua = (c: HoSoCon, d: number, loai: LoaiTuan) => (loai === 'nghi_tet' || loai === 'di_xa' || loai === 'he' ? null : c.truong[d] ?? null);
+const lopCua = (c: HoSoCon, d: number, loai: LoaiTuan) => (loai === 'nghi_tet' || loai === 'di_xa' ? [] : c.lopNgoai.filter((l) => l.ngay === d && (!l.chiHe || loai === 'he')));
+/** Lịch bố mẹ khai là cố định: có trường hoặc lớp buổi sáng thì dậy đủ sớm để ăn sáng và tới nơi, kể cả ngày nghỉ (QD-84). */
 function thucDay(c: HoSoCon, d: number, loai: LoaiTuan): number {
   const t = truongCua(c, d, loai);
-  if (!t) return c.thucDay.ngayNghi;
-  return Math.min(c.thucDay.ngayHoc, t.vao - (c.diTruong ?? 30) - 30);
+  const som = Math.min(...lopCua(c, d, loai).filter((l) => l.ketThuc > l.batDau).map((l) => l.batDau - (l.diaDiem === 'nha' ? 0 : l.diDen ?? 30) - 45));
+  return Math.min(t ? Math.min(c.thucDay.ngayHoc, t.vao - (c.diTruong ?? 30) - 30) : c.thucDay.ngayNghi, som);
 }
 /** Standard bar ngủ: mức tối thiểu + 30' ngày đi học, + 60' ngày nghỉ. */
 const nguChuan = (c: HoSoCon, hocMai: boolean) => nguKhuyenNghi(c) + (hocMai ? 30 : 60);
@@ -39,6 +41,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
   const mai = ((d + 1) % 7) as NgayTuan;
   const dayLuc = Math.max(0, thucDay(c, d, loai)), dayMai = Math.max(0, thucDay(c, mai, loai));
   if (truong && c.diTruong !== null && dayLuc < c.thucDay.ngayHoc) bao('cam', 'day_som_hon', 'giờ dậy đã khai không kịp đến trường, cần dậy sớm hơn.');
+  else if (!truong && dayLuc < c.thucDay.ngayNghi) bao('cam', 'day_som_hon', 'có lớp buổi sáng nên con dậy sớm hơn ngày nghỉ khác để kịp ăn sáng.');
 
   // Ngủ đêm
   const hocMai = !!truongCua(c, mai, loai);
@@ -49,7 +52,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
   let diNgu = Math.min(1440, dayMai + 1440 - ngu);
 
   // Sự kiện ngoài nhà và lớp
-  const lop = nghiHoc ? [] : c.lopNgoai.filter((l) => l.ngay === d && (!l.chiHe || loai === 'he')).sort((a, b) => a.batDau - b.batDau || a.id.localeCompare(b.id));
+  const lop = lopCua(c, d, loai).sort((a, b) => a.batDau - b.batDau || a.id.localeCompare(b.id));
   const sk: SuKien[] = truong ? [{ tu: truong.vao, den: truong.ra }] : [];
   for (const l of lop) {
     if (l.ketThuc <= l.batDau || sk.some((s) => l.batDau < s.den && s.tu < l.ketThuc) || l.batDau < dayLuc) {
@@ -59,7 +62,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
     sk.push({ tu: l.batDau, den: l.ketThuc, lop: l });
   }
   sk.sort((a, b) => a.tu - b.tu);
-  const muon = Math.max(0, ...sk.map((s) => s.den + (s.lop && s.lop.diaDiem !== 'nha' ? s.lop.diVe ?? 0 : 0)));
+  const muon = Math.max(0, ...sk.map((s) => s.den + (s.lop && s.lop.diaDiem !== 'nha' ? s.lop.diVe ?? 30 : 0)));
   if (muon + 20 > diNgu) {
     const moi = Math.min(Math.max(diNgu, muon + 20), dayMai + 1440 - san, 1440);
     if (moi > diNgu) { diNgu = moi; bao('cam', 'ngu_muon', 'lớp kết thúc muộn nên giờ đi ngủ lùi lại.'); }
@@ -119,7 +122,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
     veNha = !sau || sau.tu - s.den >= Math.max((diVe(s) ?? 30) + (diDen(sau) ?? 30) + 30, diVe(s) === null || diDen(sau) === null ? 90 : 0);
     if (sau && !veNha) {
       const t = diDen(sau);
-      if (t === null) khoaSau.push({ moc: s.den, lyDo: `chưa biết thời gian đi đến ${tenS(sau)}` });
+      if (t === null) { khoaSau.push({ moc: s.den, lyDo: `chưa biết thời gian đi đến ${tenS(sau)}` }); khoaTruoc.push({ moc: sau.tu, lyDo: `chưa biết thời gian đi đến ${tenS(sau)}` }); }
       else di(Math.max(s.den, sau.tu - t), sau.tu, `Đi đến ${tenS(sau)}`, 'ngoai');
       if (!s.lop) sauTruong = { ra: s.den, den: t === null ? undefined : sau.tu - t, cach: t === null ? 'khoa' : 'thang' };
     } else {
@@ -129,7 +132,9 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
       if (!s.lop) sauTruong = { ra: s.den, den: t === null ? undefined : s.den + t, cach: t === null ? 'khoa' : 'nha' };
     }
   });
-  const vungCam = (tu: number, den: number) => khoaSau.some((k) => tu < k.moc + 30 && den > k.moc) || khoaTruoc.some((k) => tu < k.moc && den > k.moc - 30);
+  /** Từ trường đi thẳng tới lớp: giữa hai nơi con không ở nhà, bữa ăn nếu có là ăn ngoài. */
+  const ngoaiNha = ngoai.flatMap((s, i) => { const sau = ngoai[i + 1]; return sau && ds.some((k) => k.loai === 'di_chuyen' && k.ten === 'Về nhà' && k.tu === s.den) ? [] : sau && !(sau.tu - s.den >= Math.max((diVe(s) ?? 30) + (diDen(sau) ?? 30) + 30, diVe(s) === null || diDen(sau) === null ? 90 : 0)) ? [{ tu: s.den, den: sau.tu, ro: diDen(sau) !== null }] : []; });
+  const vungCam = (tu: number, den: number) => ngoaiNha.some((k) => !k.ro && tu < k.den && den > k.tu && (tu < k.tu + 25 || den > k.den - 25)) || (!ngoaiNha.some((k) => !k.ro && tu >= k.tu && den <= k.den) && (khoaSau.some((k) => tu < k.moc + 30 && den > k.moc) || khoaTruoc.some((k) => tu < k.moc && den > k.moc - 30)));
 
   // Phục hồi sau giờ học (C2)
   const phucHoi = (tu: number, den: number, diaDiem: KhoiTrong['diaDiem']) =>
@@ -157,15 +162,16 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
       }
     }
     if (chon === null) return false;
-    chen(ds, khoi(chon, chon + dai, 'an', ten, { o: 'nha', uuTien: 1 }));
+    const c0 = chon, ra = ngoaiNha.some((k) => c0 < k.den && c0 + dai > k.tu);
+    chen(ds, khoi(chon, chon + dai, 'an', ten, ra ? { diaDiem: 'noi_khac', o: 'ngoai', uuTien: 1, lyDo: 'Con đi thẳng từ trường tới lớp nên ăn ngoài hoặc mang đồ theo.' } : { o: 'nha', uuTien: 1 }));
     return true;
   };
   const sauVs = dauVs?.den ?? dayLuc;
   const coBua = (ten: string, ds2: [number, number, number, number][]) => {
     if (!ds2.some(([m, a, b, l]) => bua(ten, m, a, b, l))) bao('cam', 'thieu_bua', `chưa có chỗ cho bữa ${ten.toLowerCase().replace('ăn ', '')}.`, ['Chuẩn bị sẵn đồ ăn mang theo', 'Đổi giờ lớp']);
   };
-  coBua('Ăn sáng', [[sauVs, sauVs, hanSang, 25], [sauVs, sauVs, truong ? truong.vao : 660, 20]]);
-  if (!ds.some((k) => k.loai === 'an' && k.tu >= 630 && k.tu < 840)) coBua('Ăn trưa', [[690, 660, 810, 30], [690, 630, 900, 20]]);
+  coBua('Ăn sáng', [[sauVs, sauVs, hanSang, 25], [sauVs, sauVs, Math.min(truong ? truong.vao : 600, 600), 20]]);
+  if (!ds.some((k) => k.loai === 'an' && k.ten.startsWith('Ăn trưa'))) coBua('Ăn trưa', [[690, 660, 810, 30], [690, 630, 900, 20]]);
   coBua('Ăn tối', [[1110, 1050, 1230, 30], [1110, 1020, diNgu - 20, 20], [1110, 960, diNgu, 20]]);
 
   // Chưa rõ đường về: phục hồi đặt sau bữa ăn ở nhà đầu tiên; lớp bắt đầu trước đó thì không khẳng định được con đã nghỉ.
@@ -176,7 +182,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
   }
 
   // Vệ sinh tối: muộn nhất có thể trước giờ ngủ
-  const g = khoangHo(ds).filter((x) => x.den <= diNgu && x.den - x.tu >= 10 && x.den > 1020).pop();
+  const g = khoangHo(ds).map((x) => { const k = khoaSau.find((y) => y.moc === x.tu); return k && x.den - x.tu >= 40 ? { ...x, tu: Math.min(x.den - 10, x.tu + 30) } : x; }).filter((x) => x.den <= diNgu && x.den - x.tu >= 10 && x.den > 1020).pop();
   if (g) chen(ds, khoi(Math.max(g.tu, g.den - 20), g.den, 've_sinh', 'Tắm, vệ sinh tối', { o: 'nha', uuTien: 1 }));
 
   // Mở rộng vùng khóa

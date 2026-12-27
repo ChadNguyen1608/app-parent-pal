@@ -69,7 +69,7 @@ function khungCon(yc: YeuCau, c: HoSoCon, khoa: KhoaTuan, dots: MucTieuTrong['do
       n.khoiDiem = kd;
     };
     const lam = (lui: number) => { const n = dung(lui); khoiDiem(n); const nghi = !n.diHoc && !nghiDai(khoa.loai); if (nghi) nghiTrua(c, n); datBaiTap(c, n); if (nghi) giuGioChoi(n);
-      const tl = nghi ? tyLe(yc, c, loaiNgay(d, false, khoa.loai)) : null;
+      const tl = nghi && c.lop > 0 ? tyLe(yc, c, loaiNgay(d, false, khoa.loai)) : null;
       if (tl) datHocNgay(c, n, mucBar(n.ds, tl, false).hocTap);
       return n; };
     // Thiếu: bài tập chưa đủ chỗ, hoặc ngày học không còn 30' chơi cộng 10' chơi cùng bố mẹ.
@@ -150,11 +150,11 @@ function giuGioChoi(n: Ngay): void {
   const an = n.ds.find((k) => k.ten === 'Ăn trưa')?.tu ?? 690;
   const gap = khoangHo(n.ds).filter((g) => g.o === 'nha');
   // Nhà đặt rèn luyện cao: chỉ giữ khoảng sau bữa trưa, buổi sáng nhường cho hoạt động (QD-66).
-  if (!n.themViec) for (const dai of [60, 45, 30]) {
+  if (!n.themViec) for (const dai of [60, 50, 45, 30]) {
     const g = gap.filter((x) => Math.min(x.den, an) - Math.max(x.tu, n.thucDay + 45) >= dai).pop();
     if (g) { const den = Math.min(g.den, an); giu.push([den - dai, den]); break; }
   }
-  for (const dai of [60, 45, 30]) {
+  for (const dai of [60, 50, 45, 30]) {
     const g = gap.find((x) => Math.min(x.den, 1110) - Math.max(x.tu, an + 30) >= dai);
     if (g) { const tu = tron5(Math.max(g.tu, an + 30)); giu.push([tu, tu + dai]); break; }
   }
@@ -317,7 +317,7 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
   if (yc.taiKhoan !== 'subscribe') { baoChoi(yc, tuan); return tuan; }
   const cons = [...yc.cacCon].sort((a, b) => a.tuoi - b.tuoi || a.id.localeCompare(b.id));
   datChoiCung(yc, cons, tuan, khoa.viecNhe ? 5 : 0);
-  if (!nghiDai(khoa.loai) && !giuKhungTapThe(yc, (c) => tuan.get(c.id)!.ngay)) tuan.get(cons[0].id)!.trangThai.push({ muc: 'cam', ma: 'thieu_choi_tap_the', con: cons[0].id,
+  if (!nghiDai(khoa.loai) && !giuKhungTapThe(yc, (c) => tuan.get(c.id)!.ngay)) tuan.get(cons[0].id)!.trangThai.push({ muc: 'cam', ma: 'thieu_choi_tap_the',
     noiDung: 'Cuối tuần chưa có khung nào để cả nhà chơi cùng nhau.', phuongAn: ['Đổi giờ một lớp cuối tuần', 'Bố mẹ chọn một khung 40–60 phút'] });
   const daDat: DaDat = [];
   const k = kho();
@@ -335,7 +335,12 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       for (const x of [m, ...(m.thay ?? [])]) {
         let xong = them(x);
         if (!xong && x.canBoMe) xong = them({ ...x, canBoMe: false });
-        if (xong) { if (x.loai !== 'nep') ghiCan(x, xong); return; }
+        if (xong) {
+          if (x.loai !== 'nep') ghiCan(x, xong);
+          // Con thích một việc mà lịch lại hiện việc khác thì nói rõ vì sao.
+          if (x.bt!.ma_hd !== m.bt!.ma_hd) ct.deSau.push({ con: c.id, bienThe: m.bt!.ma, ten: m.bt!.tenHd, mucUuTien: m.uuTien, lyDo: `Tuần này không còn khung hợp giờ và chế độ trông; tạm thay bằng loại gần giống (${x.ten}).` });
+          return;
+        }
       }
       hua(m);
     };
