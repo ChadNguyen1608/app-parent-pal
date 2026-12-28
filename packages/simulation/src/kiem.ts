@@ -172,10 +172,18 @@ function kiemTuan(yc: YeuCau, kq: KetQua, pa: PhuongAn, tuan: number, loaiTuan: 
     // K06 khóa
     if (loaiTuan === 'he') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && x.chiHe)) if (!K.some((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau && k.den === l.ketThuc)) them('K23', 'cung', `mất lớp hè ${l.ten}`, o);
     if (loaiTuan === 'thuong') for (const l of hs.lopNgoai.filter((x) => x.ngay === d && !x.chiHe)) {
-      if (l.diDen === null) { const i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau); if (i > 0 && K[i - 1].loai !== 'khoa') them('K06', 'cung', `chưa biết giờ đi đến ${l.ten} mà khoảng trước là ${K[i - 1].loai}`, o); if (!coTT(/khoa|di.?chuyen|di chuyển|đi lại/i, hs.id)) them('K06', 'cung', 'khoảng bị khóa mà không báo bố mẹ', o); }
-      if (l.diVe === null) { const i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.den === l.ketThuc); if (i >= 0 && K[i + 1] && K[i + 1].loai !== 'khoa' && K[i + 1].loai !== 'lop_ngoai') them('K06', 'cung', `chưa biết giờ về từ ${l.ten} mà khoảng sau là ${K[i + 1].loai}`, o); }
-      if (typeof l.diDen === 'number' && l.diDen > 0) { const i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau); if (i > 0 && !(K[i - 1].loai === 'di_chuyen' && dai(K[i - 1]) >= l.diDen) && !coTT(/di.?chuyen|gấp|gap|kịp|đi lại|trung/i, hs.id, d)) them('K06', 'cung', `không có ${l.diDen} phút đi đến ${l.ten}`, o); }
+      if (l.diaDiem === 'nha') continue;
+      // Chưa rõ đi lại: tạm tính 15 phút mỗi chiều và phải nhắc bố mẹ (QD-85).
+      const den = l.diDen ?? 15, ve = l.diVe ?? 15, i = K.findIndex((k) => k.loai === 'lop_ngoai' && k.tu === l.batDau); if (i < 0) continue;
+      if (den > 0 && i > 0 && !(K[i - 1].loai === 'di_chuyen' && dai(K[i - 1]) >= den) && !coTT(/khong_kip_gio|không kịp giờ/i, hs.id, d)) them('K06', 'cung', `không có ${den} phút đi đến ${l.ten}`, o);
+      const sau = K[i + 1]; if (ve > 0 && sau && sau.loai !== 'di_chuyen' && !hs.lopNgoai.some((x) => x.ngay === d && x.batDau >= l.ketThuc && x.batDau - l.ketThuc < 90)) them('K06', 'cung', `tan ${l.ten} mà không có đường về, khoảng sau là ${sau.loai}`, o);
+      if ((l.diDen === null || l.diVe === null) && !coTT(/tạm tính 15 phút/i, hs.id)) them('K06', 'cung', 'tạm tính đường đi mà không nhắc bố mẹ', o);
     }
+    if (hoc && loaiTuan === 'thuong') {
+      if (hs.diTruong === null && !coTT(/tạm tính 15 phút/i, hs.id)) them('K06', 'cung', 'tạm tính đường đến trường mà không nhắc bố mẹ', o);
+      const i = K.findIndex((k) => k.loai === 'truong'), di = hs.diTruong ?? 15; if (di > 0 && !(K[i - 1]?.loai === 'di_chuyen' && dai(K[i - 1]) >= di)) them('K06', 'cung', `không có ${di} phút đi đến trường`, o);
+    }
+    if (K.some((k) => (k.loai as string) === 'khoa')) them('K06', 'cung', 'còn khoảng bị khóa vì chưa rõ đi lại', o);
     // K07 phục hồi sau trường
     if (hoc) {
       const s = K.filter((k) => k.tu >= hoc.ra); let ph = 0; let den: Khoi | undefined;

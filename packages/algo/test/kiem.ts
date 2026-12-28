@@ -65,14 +65,10 @@ export function kiemNgay(yc: YeuCau, c: HoSoCon, n: NgayKetQua, kq: KetQua, loai
     const bua = n.khoi.filter((k) => k.loai === 'an');
     if (bua.length < 3 || bua.some((k) => k.den - k.tu < 20)) o(`bữa ăn ${bua.length}`);
   }
-  // Khoảng khóa không bị xếp
-  for (const b of kq.kiem.khoangBiKhoa.filter((b) => b.con === c.id && b.ngay === n.ngay && loaiTuan === 'thuong')) {
-    if (n.khoi.some((k) => k.loai !== 'khoa' && k.tu < b.den && b.tu < k.den)) o(`xếp vào khoảng khóa ${b.tu}-${b.den}`);
-  }
   // Chơi tự do
   const choi = n.khoi.filter((k) => k.loai === 'choi_tu_do').reduce((s, k) => s + k.den - k.tu, 0);
   const di = n.khoi.some((k) => k.loai === 'truong');
-  if (!co('thieu_choi_tu_do') && !co('khoa_di_chuyen') && choi < (di ? 30 : 120) && pal.length) o(`chơi tự do ${choi}`);
+  if (!co('thieu_choi_tu_do') && choi < (di ? 30 : 120) && pal.length) o(`chơi tự do ${choi}`);
   return loi;
 }
 

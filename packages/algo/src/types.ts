@@ -33,7 +33,7 @@ export interface LopNgoai {
   batDau: Phut;
   ketThuc: Phut;
   diaDiem: DiaDiem;
-  /** Phút đi từ khối trước đến lớp, và từ lớp về nhà. null = chưa biết → khoảng hở bị khóa (DV-R12), không coi là 0. */
+  /** Phút đi từ khối trước đến lớp, và từ lớp về nhà. null = chưa biết → tạm tính 15 phút và nhắc bố mẹ (QD-85), không coi là 0. */
   diDen: Phut | null;
   diVe: Phut | null;
   cachDi?: 'deo' | 'dap_xe' | 'di_bo';
@@ -72,7 +72,7 @@ export interface HoSoCon {
   };
   /** 7 phần tử; null = không đi học ngày đó. `ra` là giờ con thực sự ra khỏi trường. */
   truong: ({ vao: Phut; ra: Phut } | null)[];
-  /** Phút đi giữa nhà và trường, mỗi chiều. null = chưa biết. */
+  /** Phút đi giữa nhà và trường, mỗi chiều. null = chưa biết → tạm tính 15 phút (QD-85). */
   diTruong: Phut | null;
   hocHaiBuoi: boolean;
   lopNgoai: LopNgoai[];
@@ -167,7 +167,7 @@ export type LoaiKhoi =
   | 'choi_cung'     // 10–15' riêng với bố mẹ
   | 'choi_tu_do'    // không lấp
   | 'goi_y_ngan'    // gợi ý ngắn, tự do, không cam kết
-  | 'khoa';         // chưa rõ di chuyển
+  | 'khoa';         // từ QD-85 không còn sinh ra; giữ để không vỡ hợp đồng cũ
 
 export interface LuaChon { bienThe: string; ten: string; phut: Phut; kieu: 'gan_giong' | 'khac_hon'; cap: number; renMucTieu: boolean; lyDo: string }
 
@@ -304,7 +304,7 @@ export interface DeXuatLich {
 }
 
 export interface KetQua {
-  kiem: { ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu'; thieu: string[]; cauHoiTiep: string[]; khoangBiKhoa: { con: string; ngay: NgayTuan; tu: Phut; den: Phut; lyDo: string }[] };
+  kiem: { ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu'; thieu: string[]; cauHoiTiep: string[]; /** Từ QD-85 luôn rỗng. */ khoangBiKhoa: { con: string; ngay: NgayTuan; tu: Phut; den: Phut; lyDo: string }[] };
   giaDinh: { truong: string; giaTri: unknown; lyDo: string }[];
   mucTieu: MucTieuCon[];
   kyNang: KyNangCon[];

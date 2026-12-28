@@ -1,5 +1,5 @@
-/** Khung cố định một ngày (mức 1): ngủ, trường, lớp ngoài, di chuyển, khoảng khóa, phục hồi, bữa ăn, vệ sinh. */
-import { capHoc, chen, khoangHo, khoi, nguKhuyenNghi, nguongNgu, tron5, viPhamC3, TEN_NGAY, type KhoiTrong } from './chung.ts';
+/** Khung cố định một ngày (mức 1): ngủ, trường, lớp ngoài, di chuyển, phục hồi, bữa ăn, vệ sinh. */
+import { capHoc, chen, diDenLop, diTruongCua, diVeLop, khoangHo, khoi, nguKhuyenNghi, nguongNgu, PHUT_DI_TAM, tron5, viPhamC3, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
 import { cheDo } from './loc-cung.ts';
 import type { HoSoCon, LopNgoai, NgayTuan, SuKienTuan, TrangThai, YeuCau } from './types.ts';
@@ -8,7 +8,6 @@ export type LoaiTuan = 'thuong' | SuKienTuan;
 export interface Khung {
   ds: KhoiTrong[];
   trangThai: TrangThai[];
-  biKhoa: { tu: number; den: number; lyDo: string }[];
   thucDay: number;
   diNgu: number;
   diHoc: boolean;
@@ -23,8 +22,8 @@ const lopCua = (c: HoSoCon, d: number, loai: LoaiTuan) => (loai === 'nghi_tet' |
 /** Lịch bố mẹ khai là cố định: có trường hoặc lớp buổi sáng thì dậy đủ sớm để ăn sáng và tới nơi, kể cả ngày nghỉ (QD-84). */
 function thucDay(c: HoSoCon, d: number, loai: LoaiTuan): number {
   const t = truongCua(c, d, loai);
-  const som = Math.min(...lopCua(c, d, loai).filter((l) => l.ketThuc > l.batDau).map((l) => l.batDau - (l.diaDiem === 'nha' ? 0 : l.diDen ?? 30) - 45));
-  return Math.min(t ? Math.min(c.thucDay.ngayHoc, t.vao - (c.diTruong ?? 30) - 30) : c.thucDay.ngayNghi, som);
+  const som = Math.min(...lopCua(c, d, loai).filter((l) => l.ketThuc > l.batDau).map((l) => l.batDau - (l.diaDiem === 'nha' ? 0 : diDenLop(l)) - 45));
+  return Math.min(t ? Math.min(c.thucDay.ngayHoc, t.vao - diTruongCua(c) - 30) : c.thucDay.ngayNghi, som);
 }
 /** Standard bar ngủ: mức tối thiểu + 30' ngày đi học, + 60' ngày nghỉ. */
 const nguChuan = (c: HoSoCon, hocMai: boolean) => nguKhuyenNghi(c) + (hocMai ? 30 : 60);
@@ -33,14 +32,14 @@ interface SuKien { tu: number; den: number; lop?: LopNgoai }
 
 /** `lui` = lùi giờ đi ngủ tối (phút) cho riêng ngày này (D4). */
 export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, lui = 0): Khung {
-  const ds: KhoiTrong[] = [], tt: TrangThai[] = [], biKhoa: Khung['biKhoa'] = [];
+  const ds: KhoiTrong[] = [], tt: TrangThai[] = [];
   const bao = (muc: 'cam' | 'do', ma: string, noiDung: string, phuongAn?: string[]) =>
     tt.push({ muc, ma, con: c.id, ngay: d, noiDung: `${TEN_NGAY[d]}: ${noiDung}`, ...(phuongAn ? { phuongAn } : {}) });
   const nghiHoc = loai === 'nghi_tet' || loai === 'di_xa';
   const truong = truongCua(c, d, loai);
   const mai = ((d + 1) % 7) as NgayTuan;
   const dayLuc = Math.max(0, thucDay(c, d, loai)), dayMai = Math.max(0, thucDay(c, mai, loai));
-  if (truong && c.diTruong !== null && dayLuc < c.thucDay.ngayHoc) bao('cam', 'day_som_hon', 'giờ dậy đã khai không kịp đến trường, cần dậy sớm hơn.');
+  if (truong && dayLuc < c.thucDay.ngayHoc) bao('cam', 'day_som_hon', 'giờ dậy đã khai không kịp đến trường, cần dậy sớm hơn.');
   else if (!truong && dayLuc < c.thucDay.ngayNghi) bao('cam', 'day_som_hon', 'có lớp buổi sáng nên con dậy sớm hơn ngày nghỉ khác để kịp ăn sáng.');
 
   // Ngủ đêm
@@ -62,7 +61,7 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
     sk.push({ tu: l.batDau, den: l.ketThuc, lop: l });
   }
   sk.sort((a, b) => a.tu - b.tu);
-  const muon = Math.max(0, ...sk.map((s) => s.den + (s.lop && s.lop.diaDiem !== 'nha' ? s.lop.diVe ?? 30 : 0)));
+  const muon = Math.max(0, ...sk.map((s) => s.den + (s.lop && s.lop.diaDiem !== 'nha' ? diVeLop(s.lop) : 0)));
   if (muon + 20 > diNgu) {
     const moi = Math.min(Math.max(diNgu, muon + 20), dayMai + 1440 - san, 1440);
     if (moi > diNgu) { diNgu = moi; bao('cam', 'ngu_muon', 'lớp kết thúc muộn nên giờ đi ngủ lùi lại.'); }
@@ -103,62 +102,54 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
     } else them(khoi(s.tu, s.den, 'truong', 'Ở trường', { diaDiem: 'truong', o: 'ngoai', uuTien: 1 }));
   }
 
-  // Di chuyển; chưa biết thì ghi vùng khóa để mở rộng sau khi đặt bữa ăn
-  const di = (tu: number, den: number, ten: string, o: 'nha' | 'ngoai') => { if (den > tu) them(khoi(tu, den, 'di_chuyen', ten, { diaDiem: 'tren_duong', o, uuTien: 1 })); };
-  const khoaSau: { moc: number; lyDo: string }[] = [], khoaTruoc: { moc: number; lyDo: string }[] = [];
+  // Di chuyển; bố mẹ chưa cho biết thì tạm tính 15 phút mỗi chiều (QD-85)
+  const di = (tu: number, den: number, ten: string, o: 'nha' | 'ngoai', tam: boolean) => { if (den > tu) them(khoi(tu, den, 'di_chuyen', ten, { diaDiem: 'tren_duong', o, uuTien: 1, ...(tam ? { lyDo: `Tạm tính ${PHUT_DI_TAM} phút vì chưa rõ thời gian đi lại.` } : {}) })); };
   const ngoai = sk.filter((s) => !s.lop || s.lop.diaDiem !== 'nha');
-  const diDen = (s: SuKien) => (s.lop ? s.lop.diDen : c.diTruong);
-  const diVe = (s: SuKien) => (s.lop ? s.lop.diVe : c.diTruong);
+  const diDen = (s: SuKien) => (s.lop ? diDenLop(s.lop) : diTruongCua(c)), tamDen = (s: SuKien) => (s.lop ? s.lop.diDen : c.diTruong) === null;
+  const diVe = (s: SuKien) => (s.lop ? diVeLop(s.lop) : diTruongCua(c)), tamVe = (s: SuKien) => (s.lop ? s.lop.diVe : c.diTruong) === null;
   const tenS = (s: SuKien) => (s.lop ? `lớp "${s.lop.ten}"` : 'trường');
+  /** Đi thẳng từ nơi này tới nơi kế tiếp, không về nhà ở giữa. Bữa ăn trong lúc đó là ăn ngoài. */
+  const ngoaiNha: { tu: number; den: number }[] = [];
   let veNha = true;
-  let sauTruong: { ra: number; den?: number; cach: 'nha' | 'thang' | 'khoa' } | null = null;
+  let sauTruong: { ra: number; den: number; cach: 'nha' | 'thang' } | null = null;
   ngoai.forEach((s, i) => {
-    if (veNha) {
-      const t = diDen(s);
-      if (t === null) khoaTruoc.push({ moc: s.tu, lyDo: `chưa biết thời gian đi đến ${tenS(s)}` });
-      else di(s.tu - t, s.tu, `Đi đến ${tenS(s)}`, 'ngoai');
-    }
+    if (veNha) di(s.tu - diDen(s), s.tu, `Đi đến ${tenS(s)}`, 'ngoai', tamDen(s));
     const sau = ngoai[i + 1];
-    veNha = !sau || sau.tu - s.den >= Math.max((diVe(s) ?? 30) + (diDen(sau) ?? 30) + 30, diVe(s) === null || diDen(sau) === null ? 90 : 0);
+    veNha = !sau || sau.tu - s.den >= diVe(s) + diDen(sau) + 30;
     if (sau && !veNha) {
-      const t = diDen(sau);
-      if (t === null) { khoaSau.push({ moc: s.den, lyDo: `chưa biết thời gian đi đến ${tenS(sau)}` }); khoaTruoc.push({ moc: sau.tu, lyDo: `chưa biết thời gian đi đến ${tenS(sau)}` }); }
-      else di(Math.max(s.den, sau.tu - t), sau.tu, `Đi đến ${tenS(sau)}`, 'ngoai');
-      if (!s.lop) sauTruong = { ra: s.den, den: t === null ? undefined : sau.tu - t, cach: t === null ? 'khoa' : 'thang' };
+      const roi = Math.max(s.den, sau.tu - diDen(sau));
+      di(roi, sau.tu, `Đi đến ${tenS(sau)}`, 'ngoai', tamDen(sau));
+      ngoaiNha.push({ tu: s.den, den: sau.tu });
+      if (!s.lop) sauTruong = { ra: s.den, den: roi, cach: 'thang' };
     } else {
-      const t = diVe(s);
-      if (t === null) khoaSau.push({ moc: s.den, lyDo: `chưa biết thời gian từ ${tenS(s)} về nhà` });
-      else di(s.den, s.den + t, 'Về nhà', 'nha');
-      if (!s.lop) sauTruong = { ra: s.den, den: t === null ? undefined : s.den + t, cach: t === null ? 'khoa' : 'nha' };
+      di(s.den, s.den + diVe(s), 'Về nhà', 'nha', tamVe(s));
+      if (!s.lop) sauTruong = { ra: s.den, den: s.den + diVe(s), cach: 'nha' };
     }
   });
-  /** Từ trường đi thẳng tới lớp: giữa hai nơi con không ở nhà, bữa ăn nếu có là ăn ngoài. */
-  const ngoaiNha = ngoai.flatMap((s, i) => { const sau = ngoai[i + 1]; return sau && ds.some((k) => k.loai === 'di_chuyen' && k.ten === 'Về nhà' && k.tu === s.den) ? [] : sau && !(sau.tu - s.den >= Math.max((diVe(s) ?? 30) + (diDen(sau) ?? 30) + 30, diVe(s) === null || diDen(sau) === null ? 90 : 0)) ? [{ tu: s.den, den: sau.tu, ro: diDen(sau) !== null }] : []; });
-  const vungCam = (tu: number, den: number) => ngoaiNha.some((k) => !k.ro && tu < k.den && den > k.tu && (tu < k.tu + 25 || den > k.den - 25)) || (!ngoaiNha.some((k) => !k.ro && tu >= k.tu && den <= k.den) && (khoaSau.some((k) => tu < k.moc + 30 && den > k.moc) || khoaTruoc.some((k) => tu < k.moc && den > k.moc - 30)));
 
   // Phục hồi sau giờ học (C2)
   const phucHoi = (tu: number, den: number, diaDiem: KhoiTrong['diaDiem']) =>
     them(khoi(tu, den, 'phuc_hoi', 'Phục hồi sau giờ học: ăn nhẹ, nghỉ', { diaDiem, o: diaDiem === 'nha' ? 'nha' : 'ngoai', uuTien: 1, lyDo: 'Con cần nghỉ sau giờ học ở trường trước mọi việc học.' }));
   const thieuPhucHoi = () => bao('cam', 'thieu_phuc_hoi', 'sau giờ trường chưa đủ 15 phút phục hồi trước lớp kế tiếp.', ['Cho con ăn nhẹ, nghỉ trên đường', 'Đổi giờ lớp', 'Đổi người hoặc cách đưa đón']);
-  const st = sauTruong as { ra: number; den?: number; cach: 'nha' | 'thang' | 'khoa' } | null;
+  const st = sauTruong as { ra: number; den: number; cach: 'nha' | 'thang' } | null;
   if (st?.cach === 'thang') {
-    const p = phucHoi(st.ra, Math.min(st.ra + 30, st.den!), 'noi_khac');
+    const p = phucHoi(st.ra, Math.min(st.ra + 30, st.den), 'noi_khac');
     if (!p || p.den - p.tu < 15) thieuPhucHoi();
   } else if (st?.cach === 'nha') {
-    const p = phucHoi(st.den!, st.den! + 25, 'nha');
+    const p = phucHoi(st.den, st.den + 25, 'nha');
     const lopKe = sk.find((s) => s.lop && s.tu >= st.ra);
     if ((!p || p.den - p.tu < 15) && lopKe) thieuPhucHoi();
   }
 
   // Vệ sinh sáng, bữa ăn
-  const hanSang = truong ? Math.min(truong.vao - (c.diTruong ?? 30), dayLuc + 120) : dayLuc + 150;
+  const hanSang = truong ? Math.min(truong.vao - diTruongCua(c), dayLuc + 120) : dayLuc + 150;
   const dauVs = them(khoi(dayLuc, dayLuc + (hanSang - dayLuc >= 35 ? 15 : 10), 've_sinh', 'Dậy, vệ sinh cá nhân', { o: 'nha', uuTien: 1 }));
   /** Đặt bữa gần giờ mong muốn nhất trong cửa sổ. */
   const bua = (ten: string, mong: number, tu: number, den: number, dai: number): boolean => {
     let chon: number | null = null;
     for (const g of khoangHo(ds)) {
       for (let t = tron5(Math.max(g.tu, tu)); t + dai <= Math.min(g.den, den); t += 5) {
-        if (!vungCam(t, t + dai) && (chon === null || Math.abs(t - mong) < Math.abs(chon - mong))) chon = t;
+        if (chon === null || Math.abs(t - mong) < Math.abs(chon - mong)) chon = t;
       }
     }
     if (chon === null) return false;
@@ -174,32 +165,9 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
   if (!ds.some((k) => k.loai === 'an' && k.ten.startsWith('Ăn trưa'))) coBua('Ăn trưa', [[690, 660, 810, 30], [690, 630, 900, 20]]);
   coBua('Ăn tối', [[1110, 1050, 1230, 30], [1110, 1020, diNgu - 20, 20], [1110, 960, diNgu, 20]]);
 
-  // Chưa rõ đường về: phục hồi đặt sau bữa ăn ở nhà đầu tiên; lớp bắt đầu trước đó thì không khẳng định được con đã nghỉ.
-  if (st?.cach === 'khoa') {
-    const sauBua = ds.find((k) => k.loai === 'an' && k.o === 'nha' && k.tu >= st.ra);
-    const p = sauBua && phucHoi(sauBua.den, sauBua.den + 20, 'nha');
-    if (sk.some((s) => s.lop && s.tu >= st.ra && (!p || s.tu < p.den))) thieuPhucHoi();
-  }
-
   // Vệ sinh tối: muộn nhất có thể trước giờ ngủ
-  const g = khoangHo(ds).map((x) => { const k = khoaSau.find((y) => y.moc === x.tu); return k && x.den - x.tu >= 40 ? { ...x, tu: Math.min(x.den - 10, x.tu + 30) } : x; }).filter((x) => x.den <= diNgu && x.den - x.tu >= 10 && x.den > 1020).pop();
+  const g = khoangHo(ds).filter((x) => x.den <= diNgu && x.den - x.tu >= 10 && x.den > 1020).pop();
   if (g) chen(ds, khoi(Math.max(g.tu, g.den - 20), g.den, 've_sinh', 'Tắm, vệ sinh tối', { o: 'nha', uuTien: 1 }));
-
-  // Mở rộng vùng khóa
-  const khoa = (tu: number, den: number, lyDo: string) => {
-    if (den <= tu) return;
-    them(khoi(tu, den, 'khoa', 'Chưa rõ thời gian di chuyển', { diaDiem: 'tren_duong', lyDo: `Để trống vì ${lyDo}.` }));
-    biKhoa.push({ tu, den, lyDo });
-  };
-  for (const k of khoaSau) {
-    const g2 = khoangHo(ds).find((x) => x.tu === k.moc);
-    if (g2) khoa(g2.tu, g2.den, k.lyDo);
-  }
-  for (const k of khoaTruoc) {
-    const g2 = khoangHo(ds).find((x) => x.den === k.moc);
-    if (g2) khoa(g2.tu, g2.den, k.lyDo);
-  }
-  if (biKhoa.length) bao('cam', 'khoa_di_chuyen', 'còn khoảng chưa xếp được vì chưa rõ thời gian di chuyển.', ['Bố mẹ cho biết thời gian đi mỗi chiều']);
 
   if (viPhamC3(ds).length) bao('cam', 'hoc_sat_nhau', 'hai lớp học cách nhau chưa đủ 15 phút nghỉ thật.', ['Đổi giờ một lớp']);
   for (const k of ds) {
@@ -209,11 +177,11 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
 
   // Không đủ giờ đi đến lớp: giữ lớp, báo đỏ.
   for (const s of sk) {
-    if (!s.lop || s.lop.diaDiem === 'nha' || !s.lop.diDen) continue;
+    if (!s.lop || s.lop.diaDiem === 'nha' || !diDenLop(s.lop)) continue;
     const i = ds.findIndex((k) => k.loai === 'lop_ngoai' && k.tu === s.tu);
     const truocDo = ds[i - 1];
-    if (i > 0 && !(truocDo.loai === 'di_chuyen' && truocDo.den - truocDo.tu >= s.lop.diDen))
-      bao('do', 'khong_kip_gio', `không kịp giờ đến lớp "${s.lop.ten}" (cần ${s.lop.diDen} phút đi).`, ['Đổi giờ lớp', 'Xin cho con về sớm', 'Đổi người hoặc cách đưa đón']);
+    if (i > 0 && !(truocDo.loai === 'di_chuyen' && truocDo.den - truocDo.tu >= diDenLop(s.lop)))
+      bao('do', 'khong_kip_gio', `không kịp giờ đến lớp "${s.lop.ten}" (cần ${s.lop.diDen === null ? 'khoảng ' : ''}${diDenLop(s.lop)} phút đi).`, ['Đổi giờ lớp', 'Xin cho con về sớm', 'Đổi người hoặc cách đưa đón']);
   }
   const trua = ds.find((k) => k.loai === 'an' && k.o === 'nha' && k.ten === 'Ăn trưa');
   if (trua && cheDo(yc.giaDinh, d, trua.tu, trua.den) === 'tu_o_nha')
@@ -221,5 +189,5 @@ export function dungKhung(yc: YeuCau, c: HoSoCon, d: NgayTuan, loai: LoaiTuan, l
 
   const boHocToi = loai !== 'he' && !!truong && !!c.boHocToi?.includes(d as NgayTuan);
   const baiTap = loai === 'he' || nghiHoc || boHocToi || capHoc(c) === 'MN' && !c.baiTap.ngayHoc && !c.baiTap.cuoiTuan ? 0 : truong ? c.baiTap.ngayHoc : d >= 5 ? c.baiTap.cuoiTuan : 0;
-  return { ds, trangThai: tt, biKhoa, thucDay: dayLuc, diNgu, diHoc: !!truong, nguDem: nguThat, baiTap, maiDiHoc: !boHocToi && loai !== 'he' && !nghiHoc && !!c.truong[(d + 1) % 7] };
+  return { ds, trangThai: tt, thucDay: dayLuc, diNgu, diHoc: !!truong, nguDem: nguThat, baiTap, maiDiHoc: !boHocToi && loai !== 'he' && !nghiHoc && !!c.truong[(d + 1) % 7] };
 }

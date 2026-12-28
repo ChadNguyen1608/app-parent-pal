@@ -173,3 +173,4 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | v2.1 | 25/12/2026 | HĐ-4: thêm trường tùy chọn DV-B12 (bố mẹ chơi cùng cuối tuần), kết quả thêm `hoiMoiTuan` (QD-68). Không đổi trường bắt buộc. Mới áp trong `packages/algo` |
 | v2.2 | 27/12/2026 | HĐ-4: còn 5 mục bắt buộc và câu bơi phải hỏi một lần; DV-A03, DV-B04, DV-B05, DV-C05 thành tùy chọn; DV-C02 thành bắt buộc; thêm DV-A15, DV-A16, danh sách `chua_ro` (QD-77). Khuôn yêu cầu gửi bộ xếp lịch không đổi. Mới áp trong `packages/algo` |
 | v2.3 | 27/12/2026 | HĐ-4: có chuyên đề CDE-02 thì DV-A03 phải hỏi một lần; thêm DV-A17, giá trị `can_thi` ở DV-A04, trường `boHocToi`; kết quả thêm loại đề xuất `ngu_muon` (QD-79..82). Mới áp trong `packages/algo` |
+| v2.4 | 28/12/2026 | HĐ-4: DV-B05 chưa rõ thì tính 15 phút mỗi chiều; trạng thái `di_lai_tam_tinh` thay `khoa_di_chuyen`; `khoangBiKhoa` luôn rỗng, khối `khoa` không còn sinh ra (QD-85). Khuôn yêu cầu không đổi. Mới áp trong `packages/algo` |

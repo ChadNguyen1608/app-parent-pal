@@ -5,7 +5,7 @@
  * vào `chuaRo`: không hỏi lại, vẫn xếp lịch bằng mặc định. Riêng bơi từ 6 tuổi phải hỏi một lần trước khi xếp (QD-63).
  */
 import { readFileSync } from 'node:fs';
-import { nguongNgu } from './chung.ts';
+import { nguongNgu, PHUT_DI_TAM } from './chung.ts';
 import { danhSach } from './ky-nang.ts';
 import type { GiaDinh, HoSoCon, LopNgoai, YeuCau } from './types.ts';
 
@@ -108,13 +108,13 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     const tuoi = c.tuoi ?? gia('DV-A01', tuoiCua(c)!, 'Bố mẹ mới nêu lớp nên suy ra tuổi.', c.id);
     const lop = c.lop ?? gia('DV-A02', lopTheoTuoi(c.tuoi!), 'Bố mẹ chưa nêu lớp nên suy từ tuổi.', c.id);
     const chuaBiet = (x: number | null | undefined) => x ?? null;
-    if ((c.diTruong ?? null) === null || c.lopNgoai?.some((l) => l.diaDiem !== 'nha' && ((l.diDen ?? null) === null || (l.diVe ?? null) === null))) gia('DV-B05', null, 'Chưa biết thời gian đi lại nên để trống các khoảng trước và sau, chưa xếp gì.', c.id);
+    if ((c.diTruong ?? null) === null || c.lopNgoai?.some((l) => l.diaDiem !== 'nha' && ((l.diDen ?? null) === null || (l.diVe ?? null) === null))) gia('DV-B05', PHUT_DI_TAM, `Chưa rõ thời gian đi lại nên tạm tính ${PHUT_DI_TAM} phút mỗi chiều, nhắc bố mẹ sửa lại.`, c.id);
     const batBuoc = danhSach({ lop, tuoi } as HoSoCon).filter((k) => k.bat_buoc_hoi && tuoi >= k.hoi_tu_tuoi && c.kyNang?.[k.ma] === undefined);
     const kyNang = { ...c.kyNang, ...Object.fromEntries(batBuoc.map((k) => [k.ma, 'chua_ro' as const])) };
     if (Object.values(kyNang).includes('chua_ro')) gia('DV-A13', 'chua', 'Kỹ năng bố mẹ chưa rõ thì xếp như con chưa biết.', c.id);
     const baiTap = c.baiTap ?? gia('DV-C06', { ngayHoc: lop * 10, cuoiTuan: lop * 10 }, 'Chưa rõ giờ học buổi tối nên lấy 10 phút nhân với số lớp.', c.id);
     // Chưa rõ giờ ngủ: dậy trước giờ rời nhà 60 phút nhưng không muộn hơn 7:00 (con học ca chiều vẫn dậy buổi sáng), ngày nghỉ muộn hơn 45 phút; số giờ ngủ theo mức của tuổi.
-    const vao = Math.min(...c.truong!.flatMap((t) => (t ? [t.vao] : []))), day = Number.isFinite(vao) ? Math.min(420, Math.floor((vao - (c.diTruong ?? 15) - 60) / 15) * 15) : 405;
+    const vao = Math.min(...c.truong!.flatMap((t) => (t ? [t.vao] : []))), day = Number.isFinite(vao) ? Math.min(420, Math.floor((vao - (c.diTruong ?? PHUT_DI_TAM) - 60) / 15) * 15) : 405;
     if (!c.gioNgu) gia('DV-C05', { ngayHoc: day, ngayNghi: day + 45 }, 'Chưa rõ giờ ngủ nên tính theo tuổi và giờ vào học.', c.id);
     const utVanDe = c.vanDe && !c.mucTieu?.boMe?.length && !c.mucTieu?.dot ? utCua(c.vanDe) : undefined;
     return {

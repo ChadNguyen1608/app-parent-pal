@@ -28,10 +28,11 @@ test('Lớp sáng thứ Bảy: con dậy sớm hơn, đủ ba bữa, có báo ch
   assert.ok(kq.trangThai.some((t) => t.ma === 'day_som_hon'));
 });
 
-test('Tan trường đi thẳng tới lớp mà chưa rõ đường: bữa tối không ghi là ăn ở nhà, trước và sau lớp để trống', () => {
-  const kq = xepLich(yeuCau([con(6, { diTruong: null, truong: buoi(h(7, 30), h(17, 45)), lopNgoai: [lopO(1, h(19), h(20, 30), null)] })])), n = khoiNgay(kq, 'c6', 1), i = n.findIndex((k) => k.loai === 'lop_ngoai');
-  assert.equal(n[i - 1].loai, 'khoa'); assert.equal(n[i + 1].loai, 'khoa');
+test('Tan trường đi thẳng tới lớp, chưa rõ đường: tạm tính 15 phút, bữa ăn giữa chừng không ghi là ăn ở nhà', () => {
+  const kq = xepLich(yeuCau([con(6, { diTruong: null, truong: buoi(h(7, 30), h(17, 45)), lopNgoai: [lopO(1, h(18, 40), h(20, 10), null)] })])), n = khoiNgay(kq, 'c6', 1), i = n.findIndex((k) => k.loai === 'lop_ngoai');
+  assert.equal(n[i - 1].loai, 'di_chuyen'); assert.equal(n[i + 1].loai, 'di_chuyen');
   const toi = n.filter((k) => k.loai === 'an' && k.tu > h(17));
+  assert.equal(toi.length, 1);
   assert.ok(toi.every((k) => k.tu >= n[i].den || k.diaDiem !== 'nha'));
 });
 
