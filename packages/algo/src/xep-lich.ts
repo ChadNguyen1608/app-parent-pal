@@ -328,7 +328,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
       const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x).ma ?? '')).join();
       let tuanGd = Math.floor(w / 4) * 4;
       while (gd(tuanGd) !== gd(w)) tuanGd++;
-      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true, ...(tuanLoai.length === 1 ? { chiCon: thuNhanh } : {}) } : {}) };
+      return { loai: l === 'thi' ? 'thuong' : l, chang: (yc.tuyChon?.changDau ?? 0) + Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true, ...(tuanLoai.length === 1 ? { chiCon: thuNhanh } : {}) } : {}) };
     };
     const mau = (w: number) => {
       const key = JSON.stringify(khoaCua(w));
@@ -422,7 +422,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     trangThai: gopTrangThai([...trangThai, ...nhacDiLai(yc)]),
     deSau: sub ? deSau : [],
     muaSam: r.so.mua,
-    ...(yc.giaDinh.nganSachThang === undefined ? {} : { nganSach: { moiThang: yc.giaDinh.nganSachThang, thang: [...new Set(tuanLoai.map((_, w) => Math.floor(w / 4)))].map((t) => ({ thang: t, chi: r.so.daChi(t) })) } }),
+    ...(yc.giaDinh.nganSachThang === undefined ? {} : { nganSach: { moiThang: yc.giaDinh.nganSachThang, thang: [...new Set(tuanLoai.map((_, w) => (yc.tuyChon?.changDau ?? 0) + Math.floor(w / 4)))].map((t) => ({ thang: t, chi: r.so.daChi(t) })) } }),
     nhatKy: { lyDo: [...new Set(lyDoNhatKy)], duLieuNhap: [...duLieuNhap].sort(), phienBan },
   };
 }

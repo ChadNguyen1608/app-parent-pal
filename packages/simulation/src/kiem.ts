@@ -356,7 +356,7 @@ function kiemKeHoach(yc: YeuCau, kq: KetQua, them: Function) {
       const nghi = kh.tuanNghi.length; const phai = Math.min(d?.so_tuan ?? 8, yc.soTuan - nghi); if (d && ds.length < phai && !kh.tuanThieu.length && !kh.haiGoi) them('K29', 'mem', `đợt ${mt.dot} mới có ${ds.length}/${phai} buổi`, { con: hs.id });
       // hoạt động rèn mục tiêu
       const yt = new Set<string>(UT.get(mt.ut)?.yeu_to ?? []); const ren = kh.hoatDong.filter((h) => h.bienThe && [...yeuToChinh(h.bienThe.split(':')[0]), ...yeuToPhu(h.bienThe.split(':')[0])].some((y) => yt.has(y)));
-      if (!ren.length && yc.soTuan >= 4) them('K20', 'mem', `không có hoạt động nào hỗ trợ mục tiêu ${mt.ut} ngoài buổi của đợt`, { con: hs.id });
+      if (!ren.length && yc.soTuan >= 4) them('K20', 'mem', `không có hoạt động nào hỗ trợ mục tiêu ${mt.ut || mt.ten} ngoài buổi của đợt`, { con: hs.id });
     }
     if (yc.soTuan >= 8 && yc.tuyChon?.viecNheTruCot !== false) {
       const phu = new Set<string>(); for (const h of kh.hoatDong) if (h.bienThe) for (const t of truCot(h.bienThe.split(':')[0])) phu.add(t);

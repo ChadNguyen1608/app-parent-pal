@@ -99,7 +99,7 @@ export function hoSoDu(d: Dong, seed: number): HoSoNhap {
       thich, khongThich: r() < 0.25 ? ['HD02-02', 'HD01-08'].filter((x) => !thich.some((t) => t.startsWith(x))) : [], ...(p && d.choiVoi !== 'chua_ro' ? { nguoiCungChoi: d.choiVoi } : {}),
       dangChay: p && thich.length && r() < 0.25 && BT.get(thich[0])?.khoi_lich !== 'hoc_them' ? [{ bienThe: thich[0], soBuoiDaLam: 2 }] : [],
       mucTieu: { dotDaHoc: [], utDaDat: [], ...(p && d.mucTieu === 'bo' ? { dot: 'bo' } : p && d.mucTieu === 'hai' ? { boMe: ['UT-B03', 'UT-B06'] } : p && String(d.mucTieu).startsWith('UT') ? { boMe: [d.mucTieu] } : {}) },
-      ...(p && d.vanDe !== 'khong' ? { vanDe: d.vanDe === 'tap_trung_met' ? { loai: 'mat_tap_trung', khiNao: 'met' } : { loai: d.vanDe, khiNao: (['viec_kho', 'khong_thich', 'co_man_hinh', 'chua_ro'] as const)[Math.floor(r() * 4)] } } : {}),
+      ...(p && d.vanDe === 'me_man_hinh' ? { vanDe: { loai: 'me_man_hinh' } } : p && d.vanDe === 'hoc_qua_tai' ? { vanDe: { loai: 'hoc_qua_tai', khiNao: 'chua_ro' } } : p && d.vanDe === 'chan_hoc' ? { vanDe: { loai: 'hoc_qua_tai', khiNao: 'khong_thich' } } : p && d.vanDe !== 'khong' ? { vanDe: d.vanDe === 'tap_trung_met' ? { loai: 'mat_tap_trung', khiNao: 'met' } : { loai: d.vanDe, khiNao: (['viec_kho', 'khong_thich', 'co_man_hinh', 'chua_ro'] as const)[Math.floor(r() * 4)] } } : {}),
       kyNang: { boi: p ? d.boi : 'roi' }, monKho: r() < 0.4 ? ['Toán'] : [],
       truong: [0, 1, 2, 3, 4, 5, 6].map((i2) => (he ? null : i2 < (gt === 'sang_t7' ? 6 : 5) ? { vao, ra } : null)), diTruong: d.diLai === 'chua_biet' ? null : d.diLai, hocHaiBuoi: ra - vao > 360,
       lopNgoai: p ? lopThem(d, lop, r, `c${i + 1}`) : lopThem({ ...d, soLop: Math.min(1, d.soLop) }, lop, r, `c${i + 1}`),
@@ -134,7 +134,7 @@ export function loiKe(du: HoSoNhap, kieu: string, r: () => number): HoSoNhap {
 /** Bố mẹ trả lời một câu: lấy từ hồ sơ đủ, hoặc "chưa rõ" với câu tùy chọn. */
 function traLoi(h: HoSoNhap, du: HoSoNhap, q: CauHoi, chuaRo: boolean) {
   const g = h.giaDinh, gd = du.giaDinh, c = h.cacCon.find((x) => x.id === q.con), cd = du.cacCon.find((x) => x.id === q.con);
-  if (chuaRo && !q.batBuoc) { const o = c ?? g; (o.chuaRo ??= []).push(q.truong); return; }
+  if (chuaRo && (!q.batBuoc || q.truong === 'DV-A16')) { const o = c ?? g; (o.chuaRo ??= []).push(q.truong); return; }
   const chep = (k: keyof ConNhap, md?: unknown) => { (c as any)[k] = structuredClone((cd as any)[k] ?? md); if ((c as any)[k] === undefined) (c!.chuaRo ??= []).push(q.truong); };
   switch (q.truong) {
     case 'DV-A01': chep('tuoi'); chep('lop'); break;
@@ -142,7 +142,14 @@ function traLoi(h: HoSoNhap, du: HoSoNhap, q: CauHoi, chuaRo: boolean) {
     case 'DV-A03': g.tinh = gd.tinh ?? 'Hà Nội'; break;
     case 'DV-A04': chep('sucKhoe', []); break;
     case 'DV-A05': chep('thich', []); break;
-    case 'DV-A12': chep('mucTieu', undefined); (c!.chuaRo ??= []).push('DV-A12'); break;
+    case 'DV-A12': {
+      // Bố mẹ có sẵn ý thì theo ý đó; không thì chọn một trong các mục tiêu app đề xuất, hoặc để Pal chọn (giả lập, cố định theo hồ sơ).
+      const y = cd!.mucTieu; let n = 7; for (const x of JSON.stringify(cd)) n = (n * 31 + x.charCodeAt(0)) % 100003;
+      const chon = y?.boMe?.length || y?.dot ? undefined : q.chon?.[n % ((q.chon?.length ?? 0) + 1)];
+      c!.mucTieu = { dotDaHoc: [], utDaDat: [], ...y, ...(chon ? { boMe: [chon.ut] } : {}) };
+      if (!c!.mucTieu.boMe?.length && !c!.mucTieu.dot) (c!.chuaRo ??= []).push('DV-A12');
+      break;
+    }
     case 'DV-A13': c!.kyNang = { ...cd!.kyNang, ...c!.kyNang }; if (/việc nào/.test(q.cau)) (c!.chuaRo ??= []).push('DV-A13'); break;
     case 'DV-A15': chep('monKho', []); break;
     case 'DV-A16': chep('vanDe'); break;
@@ -206,8 +213,11 @@ export function caToHop(n: number): { ca: Ca[]; phu: ReturnType<typeof toHop> } 
 }
 /** Ca từ câu hỏi thật của bố mẹ: điều đã kể thì giữ, điều không nói thì giả định theo một gia đình thường gặp. Mỗi tình huống chạy ở hai hoàn cảnh nhà. File nguồn không nằm trong repo. */
 export function caThat(file: string): Ca[] {
-  const ds = JSON.parse(readFileSync(file, 'utf8')) as { id: string; tom_tat: string; de: Partial<Dong> }[], ra: Ca[] = [];
-  ds.forEach((x, i) => [0, 1].forEach((v) => {
+  const ds = JSON.parse(readFileSync(file, 'utf8')) as { id: string; tom_tat: string; de: Partial<Dong>; khong_ghi?: string }[], ra: Ca[] = [];
+  // Hai nỗi lo thêm ở QD-86: đọc từ ghi chú "mẫu hỏi chưa có chỗ" của tình huống.
+  const LO: Record<string, string> = { 'mê điện thoại, game': 'me_man_hinh', 'học quá tải': 'hoc_qua_tai', 'chán học, áp lực thi': 'hoc_qua_tai', 'không chịu học, chán học': 'chan_hoc' };
+  ds.forEach((goc, i) => [0, 1].forEach((v) => {
+    const lo = goc.khong_ghi && LO[goc.khong_ghi], x = lo && !goc.de.vanDe ? { ...goc, de: { ...goc.de, vanDe: lo } } : goc;
     const r = rng(i * 97 + v * 13 + 3), lay = (k: K) => YT[k][Math.floor(r() * YT[k].length)];
     const nen: Dong = { lop: 3, gioTruong: 'hai_buoi', soLop: v ? 2 : 0, lopKieu: 'chieu', diLai: v ? 'chua_biet' : 15, thich: lay('thich'), choiVoi: lay('choiVoi'), sucKhoe: 'khong', vanDe: 'khong', mucTieu: 'khong', boi: lay('boi'), gioNgu: v ? 'chua_ro' : 'chuan', baiTap: v ? 'chua_ro' : 'vua', soCon: '1', chieuVoi: v ? 'nguoi_trong' : 'bo_me', boMeVe: v ? H(18) : H(17), cuoiTuanVoi: 'bo_me', choiTapThe: v ? 'chua_ro' : 'duoc', tien: v ? 'chua_ro' : 500, nha: v ? 'hep' : 'san', bar: 'mac_dinh', mua: v ? 'hk1' : 'hk2', soTuan: v ? 4 : 8, khai: 'thieu_nhieu', chuyenDe: 'khong', ngayLe: 'khong' };
     const dong = { ...nen, ...x.de } as Dong, du = hoSoDu(dong, 1000 + i * 2 + v);

@@ -3,6 +3,7 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 27/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **30/12 (QD-86, D-124):** DV-A05, DV-A16, DV-A12 hỏi một lần trước khi xếp lịch; DV-A16 thêm "mê điện thoại, game" và "học quá tải, chán học"; DV-A12 kèm 2–3 mục tiêu có lý do.
 - **28/12 (QD-85, D-123):** chưa rõ thời gian đi lại (DV-B05) thì tạm tính 15 phút mỗi chiều và nhắc bố mẹ, không khóa khoảng hở nữa.
 - **28/12 (QD-84, D-122, chờ duyệt):** DV-C05 giờ dậy giả định không muộn hơn 7:00.
 - **27/12, lần 2 (QD-79..82, D-121):** DV-R14 câu hỏi của chuyên đề, thêm DV-A17; DV-A04 thêm cận thị; DV-A06 dùng cho hoạt động nhóm; DV-C06 là lịch cố định.
@@ -28,9 +29,9 @@ Chủ sản phẩm duyệt 27/12/2026. **Có** = thiếu thì chưa xếp lịch
 | **Về con** | Tuổi, lớp | DV-A01, A02 | **Có** | Biết một trong hai thì suy ra cái kia |
 | | Sức khỏe cần lưu ý | DV-A04 | **Có** | Trả lời "không có" là đủ |
 | | Kỹ năng đã có (bơi, tự lập…) | DV-A13 | Không | Coi như chưa biết. Riêng bơi, từ 6 tuổi luôn phải hỏi một lần (QD-63) |
-| | Sở thích | DV-A05 | Không | Tháng đầu cho thử nhiều loại |
+| | Sở thích | DV-A05 | Hỏi một lần (QD-86) | Tháng đầu cho thử nhiều loại |
 | | Khả năng học tập: môn mạnh, môn khó | DV-A15 | Không | Xếp giờ học chung, không ưu tiên môn nào |
-| | Vấn đề hiện tại | DV-A16 | Không | Bỏ qua |
+| | Vấn đề hiện tại | DV-A16 | Hỏi một lần khi chưa có mục tiêu (QD-86) | Bỏ qua |
 | | Chuyên đề bố mẹ tự nhắc (du học, trường chất lượng cao) | DV-A10, A17 | Không, trừ câu ghi ở DV-R14 | Xếp lịch bình thường, nói rõ phần chưa tư vấn được |
 | **Lịch của con** | Giờ vào học, giờ tan học | DV-C01 | **Có** | Chưa xếp lịch |
 | | Lớp học thêm cố định: thứ, giờ | DV-C02 | **Có** | Trả lời "không có" là đủ |
@@ -42,7 +43,7 @@ Chủ sản phẩm duyệt 27/12/2026. **Có** = thiếu thì chưa xếp lịch
 | | Thời gian bố mẹ chơi cùng con | DV-B11, B12 | Không | Suy từ giờ bố mẹ ở nhà |
 | | Vị trí: tỉnh, sân chơi gần nhà, đồ có sẵn | DV-A03, B03, B07 | Không | Lịch năm học chung; ưu tiên việc trong nhà |
 | | Tài chính: mỗi tháng chi bao nhiêu cho con | DV-B06 | Không | Chọn việc ít tốn, vẫn đề xuất đồ nên mua kèm giá. Không hỏi thu nhập |
-| **Mong muốn của bố mẹ** | Kỹ năng, mục tiêu muốn con rèn | DV-A12 | Không | Lấy theo lịch của cấp học |
+| **Mong muốn của bố mẹ** | Kỹ năng, mục tiêu muốn con rèn | DV-A12 | Hỏi một lần, kèm 2–3 mục tiêu đề xuất (QD-86) | Kỹ năng con còn yếu, rồi lịch của cấp học |
 | | Tỷ lệ học, rèn luyện, giải trí | DV-B09 | Không | Tỷ lệ mặc định (QD-71) |
 
 Mã: `packages/algo/src/kiem-dau-vao.ts`.
@@ -77,7 +78,7 @@ Trước khi chạy, Pal xác định tính năng đang dùng và kiểm đúng 
 | Tính năng | Bắt buộc (không có thì hỏi trước khi chạy) | Dùng mặc định được (ghi giả định) |
 |---|---|---|
 | **Gợi ý cho một khoảng trống** | DV-A01, DV-A04, DV-B02 (của khoảng đó), DV-C07 (con đang ở đâu); nếu khoảng nằm giữa hai địa điểm: DV-B05 của đoạn đó | DV-A02, DV-A05, DV-A06, DV-A09, DV-A12, DV-B03, DV-B06, DV-B07, DV-D01 |
-| **Đề xuất lịch tự động** (subscribe) | DV-A01, DV-A04, DV-B01, DV-B02 (cả tuần), DV-C01, DV-C02 (có lớp nào không); câu về bơi trong DV-A13 phải hỏi một lần | Mọi trường còn lại ở mục 0, cộng DV-B10, DV-C03 |
+| **Đề xuất lịch tự động** (subscribe) | DV-A01, DV-A04, DV-B01, DV-B02 (cả tuần), DV-C01, DV-C02 (có lớp nào không); câu về bơi trong DV-A13, DV-A05, DV-A16, DV-A12 phải hỏi một lần | Mọi trường còn lại ở mục 0, cộng DV-B10, DV-C03 |
 | ↳ khi có hoạt động ngoài nhà | DV-C02 đủ giờ bắt đầu, giờ kết thúc, địa điểm | DV-B04; DV-B05 (không giả định bằng 0; đoạn chưa rõ thì tạm tính 15 phút theo DV-R12) |
 | ↳ nhà nhiều con | DV-B01 cho từng con | DV-B04 |
 | **Dòng trạng thái cho lịch bố mẹ tự xếp** | Lịch bố mẹ đã xếp, DV-A01 | Standard bar theo tuổi |
@@ -111,11 +112,11 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-A09 | Ưu tiên kỹ năng lớp gia đình | mã UT, mức, học kỳ | G | Mức hệ thống (bảng UT) | Không hỏi chủ động; ghi khi bố mẹ nêu mong muốn cho con | Bố mẹ | Nhóm A chỉ được nâng (UT-R02) |
 | DV-A10 | Chuyên đề kích hoạt | mã CDE | G | Không có | **Không hỏi** (LT-11) | Bố mẹ tự nhắc | — |
 | DV-A11 | Điều chỉnh cách dẫn theo tuổi | sớm / theo lớp / muộn | G | Theo lớp | Không hỏi chủ động | Bố mẹ | — |
-| DV-A12 | Đợt nhóm B của học kỳ | mã đợt giáo trình | G L | Gợi ý theo UT-R03 | "Học kỳ này bố mẹ muốn con tập thêm kỹ năng nào?" kèm 2–3 đợt gợi ý | Bố mẹ | Mỗi học kỳ ít nhất một đợt (UT-R03), mọi lớp; bố mẹ chưa chọn thì Pal đề xuất sẵn và nói rõ (QD-49); đợt có buổi được xếp như một buổi học (QD-35) |
+| DV-A12 | Đợt nhóm B của học kỳ | mã đợt giáo trình | G L | Gợi ý theo UT-R03 | "Kỳ này bố mẹ muốn con rèn kỹ năng nào trước?" kèm 2–3 mục tiêu, mỗi mục một lý do, và nút "Pal cứ chọn giúp" (QD-86) | Bố mẹ | Mỗi học kỳ ít nhất một đợt (UT-R03), mọi lớp; bố mẹ chưa chọn thì Pal đề xuất sẵn và nói rõ (QD-49); đợt có buổi được xếp như một buổi học (QD-35) |
 | DV-A13 | Kỹ năng bắt buộc con đã có | mã kỹ năng → `roi` / `chut_it` / `chua` / `chua_ro` (danh sách theo cấp ở `packages/algo/data/kiem-ky-nang.v1.json`) | L | **Bơi: từ 6 tuổi phải hỏi một lần**; bố mẹ chưa rõ thì xếp như chưa biết. Kỹ năng khác thiếu thì coi như chưa rõ | "Con đã tự nổi và bơi được khoảng 25 m chưa?" [Được rồi] [Biết chút ít] [Chưa biết] [Chưa rõ]; rồi "Con đã tự làm được việc nào dưới đây?" kèm danh sách thử nhanh | Bố mẹ | Chỉ để quan sát, không chấm điểm; hỏi lại khi con lên cấp học mới |
 | DV-A14 | Xem trước bài hôm sau | có / không | L | Có | Không hỏi; bố mẹ tắt trong cài đặt | Bố mẹ | — |
 | DV-A15 | Khả năng học tập | môn học nhẹ nhàng, môn thấy khó (tên môn, theo lời bố mẹ hoặc con) | L | Trống: xếp giờ học chung | "Con học môn nào nhẹ nhàng, môn nào thấy khó?" | Bố mẹ / con | Không xếp loại, không so với bạn. Môn khó vào phiên học đầu tiên của ngày nghỉ; giờ học tối mở đầu bằng một việc dễ rồi tới môn khó (F7) |
-| DV-A16 | Vấn đề hiện tại | `mat_tap_trung` / `bo_do` / `nhut_nhat` / `nong_gian` / khác; kèm hay gặp lúc nào | L | Trống: bỏ qua | "Gần đây bố mẹ có lo điều gì ở con không?"; rồi "Con … nhiều nhất lúc nào?" [Khi việc khó] [Khi không thích việc đó] [Khi mệt, buồn ngủ] [Khi có màn hình, đồ chơi bên cạnh] [Chưa rõ] | Bố mẹ | Không gắn nhãn, không chẩn đoán. Chỉ dùng để chọn kỹ năng khi bố mẹ chưa nêu mục tiêu: việc khó → kiên trì (UT-B03); màn hình, không thích → tự chủ (UT-B04); mệt → xem lại giờ ngủ, không thêm kỹ năng. `đề xuất nội bộ`. Kéo dài, ảnh hưởng nhiều thì gợi ý trao đổi với giáo viên, bác sĩ |
+| DV-A16 | Vấn đề hiện tại | `mat_tap_trung` / `bo_do` / `nhut_nhat` / `nong_gian` / `me_man_hinh` (mê điện thoại, game) / `hoc_qua_tai` (học quá tải, chán học) / khác; kèm hay gặp lúc nào | L | Trống: bỏ qua | "Gần đây bố mẹ có lo điều gì ở con không?"; rồi "Con … nhiều nhất lúc nào?" [Khi việc khó] [Khi không thích việc đó] [Khi mệt, buồn ngủ] [Khi có màn hình, đồ chơi bên cạnh] [Chưa rõ] | Bố mẹ | Không gắn nhãn, không chẩn đoán. Chỉ dùng để chọn kỹ năng khi bố mẹ chưa nêu mục tiêu: việc khó → kiên trì (UT-B03); màn hình, không thích → tự chủ (UT-B04); mệt → xem lại giờ ngủ, không thêm kỹ năng; mê điện thoại, game → quản lý thời gian, tự kiềm chế (UT-B04); học quá tải → ứng phó căng thẳng (UT-B05), chán vì không thích → tự học (UT-B01). `đề xuất nội bộ`. Kéo dài, ảnh hưởng nhiều thì gợi ý trao đổi với giáo viên, bác sĩ |
 | DV-A17 | Câu trả lời của chuyên đề | theo mã câu (`tuoi`, `nuoc`, `hinh_thuc`, `truong_nham`) | L | Trống | Theo DV-R14 | Bố mẹ | Chỉ hỏi khi DV-A10 có chuyên đề |
 
 ### 3.2 Hồ sơ gia đình (B)

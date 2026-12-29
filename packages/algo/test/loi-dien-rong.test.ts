@@ -12,7 +12,7 @@ const lopO = (ngay: NgayTuan, tu: number, den: number, di: number | null = 15): 
 const buoi = (vao: number, ra: number) => [0, 1, 2, 3, 4, 5, 6].map((d) => (d < 5 ? { vao, ra } : null));
 
 test('Con học ca chiều, chưa khai giờ ngủ: vẫn dậy buổi sáng, lớp buổi sáng không bị bỏ', () => {
-  const hs: HoSoNhap = { ngayBatDau: '2027-02-22', cacCon: [{ id: 'a', lop: 1, sucKhoe: [], kyNang: { boi: 'roi' }, truong: buoi(h(13), h(17, 15)), diTruong: 15, lopNgoai: [lopO(1, h(8, 30), h(10))] }],
+  const hs: HoSoNhap = { ngayBatDau: '2027-02-22', cacCon: [{ id: 'a', lop: 1, chuaRo: ['DV-A05', 'DV-A12', 'DV-A16'], sucKhoe: [], kyNang: { boi: 'roi' }, truong: buoi(h(13), h(17, 15)), diTruong: 15, lopNgoai: [lopO(1, h(8, 30), h(10))] }],
     giaDinh: { tinh: 'Hà Nội', trong: { ngayHoc: [{ tu: 0, den: 1440, cheDo: 'bo_me' }], cuoiTuan: [{ tu: 0, den: 1440, cheDo: 'bo_me' }] } } };
   const yc = kiemHoSo(hs).yeuCau!;
   assert.ok(yc.cacCon[0].thucDay.ngayHoc <= h(7) && yc.cacCon[0].thucDay.ngayNghi <= h(7, 45));

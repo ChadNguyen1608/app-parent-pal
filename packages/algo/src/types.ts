@@ -63,6 +63,10 @@ export interface HoSoCon {
   mucTieu: {
     /** Mã UT bố mẹ muốn; trống → thuật toán tự lấy theo UT-R03 (QD-49). */
     boMe?: string[];
+    /** Lý do đi kèm `boMe` khi suy từ điều bố mẹ lo (DV-A16, QD-86). */
+    lyDoBoMe?: string;
+    /** Kỹ năng con còn yếu (DH-01, hoặc mốc xem lại chưa thấy dấu hiệu); đứng sau `boMe`, trước lịch cấp học (QD-86). */
+    utConYeu?: string[];
     /** Đợt bố mẹ chọn; 'bo' = bố mẹ bỏ đợt học kỳ này; trống → Pal tự đề xuất. */
     dot?: string;
     dotDaHoc: string[];
@@ -151,6 +155,8 @@ export interface YeuCau {
     viecNheTruCot?: boolean;
     /** Ngày mưa (tuần đầu) để thử phương án thay thế. */
     ngayMua?: NgayTuan[];
+    /** Số chặng 4 tuần đã chạy trước kế hoạch này, để hoạt động xoay tiếp thay vì lặp lại từ đầu (QD-87). */
+    changDau?: number;
   };
 }
 
@@ -218,6 +224,8 @@ export interface MucTieuCon {
   /** Câu Pal nói khi tự lấy mục tiêu. */
   cauPal?: string;
 }
+/** Một mục tiêu app đề xuất để bố mẹ chọn (QD-86). */
+export interface GoiYMucTieu { ut: string; ten: string; vi: 'con_yeu' | 'lich' | 'hoan_canh' | 'so_thich' | 'uu_tien'; lyDo: string }
 
 /** Kỹ năng bắt buộc (nhóm A) của một con: đã có, cần thử lại, và chỗ rèn trên lịch. */
 export interface KyNangCon {

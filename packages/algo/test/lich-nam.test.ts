@@ -1,0 +1,30 @@
+/** QD-87: lịch năm đầu và mục tiêu tới 18 tuổi. */
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { lichNam } from '../src/index.ts';
+import { con, yeuCau } from './ho-so.ts';
+
+const nam = (lop: number, ngay: string, boMe: string[]) => { const c = con(lop); return lichNam({ ...yeuCau([{ ...c, mucTieu: { ...c.mucTieu, boMe } }]), ngayBatDau: ngay }); };
+
+test('đủ 52 tuần liền nhau, có Tết, hè; mục tiêu bố mẹ chọn chạy đầu tiên', () => {
+  const l = nam(4, '2026-09-14', ['UT-B04']), id = Object.keys(l.loTrinh)[0];
+  assert.equal(l.tuan.length, 52);
+  l.tuan.slice(1).forEach((t, i) => assert.equal(Date.parse(t.bd) - Date.parse(l.tuan[i].bd), 7 * 864e5));
+  assert.deepEqual(l.tuan.filter((t) => t.loai === 'nghi_tet').map((t) => t.bd), ['2027-02-01', '2027-02-08']);
+  assert.ok(l.tuan.filter((t) => t.loai === 'he').length >= 12);
+  assert.equal(l.doan[0].dot[id]!.ma, 'TH-A1');
+  assert.ok(new Set(l.doan.map((d) => d.dot[id]?.ma)).size >= 5, 'đổi mục tiêu theo kỳ');
+});
+
+test('lộ trình tới hết lớp 12; đợt bị thay chuyển sang năm khác cùng cấp học, không mất', () => {
+  const l = nam(4, '2026-09-14', ['UT-B04']), lt = Object.values(l.loTrinh)[0];
+  assert.equal(lt.nam.at(-1)!.lop, 12);
+  assert.ok(lt.nam.at(-1)!.tuoi >= 17);
+  assert.ok(lt.nam.some((n) => n.dot.some((d) => d.ma === 'TH-B1' && d.vi === 'chuyen')));
+});
+
+test('hoạt động thử thay đổi qua các kỳ, không lặp lại y nguyên từ đầu', () => {
+  const l = nam(4, '2026-09-14', ['UT-B04']), id = Object.keys(l.loTrinh)[0];
+  const thu = l.doan.slice(0, 3).map((d) => new Set(l.tuan.slice(d.tu, d.den + 1).flatMap((t) => t.con[id].flatMap((n) => n.khoi.filter((k) => k.vaiTro === 'kham_pha').map((k) => k.bienThe)))));
+  assert.ok([...thu[1]].some((x) => !thu[0].has(x)) && [...thu[2]].some((x) => !thu[0].has(x)));
+});

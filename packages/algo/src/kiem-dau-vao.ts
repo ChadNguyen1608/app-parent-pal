@@ -2,19 +2,21 @@
  * Kiểm hồ sơ đã đủ để xếp lịch chưa (HĐ-4 của algo.hop-dong-pal-thuat-toan.md, trường DV- và thứ tự hỏi ở algo.dau-vao-goi-y-xep-lich.md mục 3, 4).
  * Số câu hỏi không cố định: hỏi tới khi đủ trường bắt buộc thì dừng, mỗi lượt tối đa 3 câu.
  * Bắt buộc (QD-77): tuổi, sức khỏe, giờ học, lớp học thêm, con ở với ai. Trường khác hỏi rồi mà bố mẹ chưa rõ thì ghi mã
- * vào `chuaRo`: không hỏi lại, vẫn xếp lịch bằng mặc định. Riêng bơi từ 6 tuổi phải hỏi một lần trước khi xếp (QD-63).
+ * vào `chuaRo`: không hỏi lại, vẫn xếp lịch bằng mặc định. Bốn câu phải hỏi một lần trước khi xếp: bơi từ 6 tuổi (QD-63), con thích gì, bố mẹ lo điều gì, mục tiêu muốn rèn (QD-86).
  */
 import { readFileSync } from 'node:fs';
 import { nguongNgu, PHUT_DI_TAM } from './chung.ts';
 import { danhSach } from './ky-nang.ts';
-import type { GiaDinh, HoSoCon, LopNgoai, YeuCau } from './types.ts';
+import { goiYMucTieu } from './muc-tieu.ts';
+import type { GoiYMucTieu, GiaDinh, HoSoCon, LopNgoai, YeuCau } from './types.ts';
 
 /** DV-A16: điều bố mẹ đang lo. Biết hay gặp lúc nào thì mới chọn kỹ năng để rèn. */
 export interface VanDe { loai: keyof typeof VAN_DE; khiNao?: 'viec_kho' | 'khong_thich' | 'met' | 'co_man_hinh' | 'chua_ro' }
-const VAN_DE = { mat_tap_trung: ['mất tập trung', 'UT-B04'], bo_do: ['hay bỏ dở', 'UT-B03'], nhut_nhat: ['nhút nhát', 'UT-B06'], nong_gian: ['dễ nóng giận', 'UT-B05'] } as const;
+const VAN_DE = { mat_tap_trung: ['mất tập trung', 'UT-B04'], bo_do: ['hay bỏ dở', 'UT-B03'], nhut_nhat: ['nhút nhát', 'UT-B06'], nong_gian: ['dễ nóng giận', 'UT-B05'],
+  me_man_hinh: ['mê điện thoại, game', 'UT-B04'], hoc_qua_tai: ['học quá tải, chán học', 'UT-B05'] } as const;
 const KHI_NAO = ['Khi việc khó', 'Khi không thích việc đó', 'Khi mệt, buồn ngủ', 'Khi có màn hình, đồ chơi bên cạnh', 'Chưa rõ'];
-/** Mệt thì sửa giờ ngủ, giờ nghỉ, không thêm kỹ năng; việc khó thì rèn cách chia nhỏ và kiên trì. */
-const utCua = (v: VanDe): string | undefined => (v.khiNao === 'met' ? undefined : v.khiNao === 'viec_kho' && v.loai === 'mat_tap_trung' ? 'UT-B03' : VAN_DE[v.loai][1]);
+/** Mệt thì sửa giờ ngủ, giờ nghỉ, không thêm kỹ năng; việc khó thì rèn cách chia nhỏ và kiên trì; chán học vì không thích thì rèn tự học. */
+const utCua = (v: VanDe): string | undefined => (v.khiNao === 'met' ? undefined : v.khiNao === 'viec_kho' && (v.loai === 'mat_tap_trung' || v.loai === 'hoc_qua_tai') ? 'UT-B03' : v.khiNao === 'khong_thich' && v.loai === 'hoc_qua_tai' ? 'UT-B01' : VAN_DE[v.loai][1]);
 
 /** Chuyên đề bố mẹ tự nhắc tới (LT-11): du học, chuyển cấp (vào lớp 6 trường chất lượng cao…). Pal không tự hỏi có chuyên đề không. */
 export type MaChuyenDe = 'CDE-01' | 'CDE-02';
@@ -24,11 +26,11 @@ const hoiChuyenDe = (m: MaChuyenDe): CauChuyenDe[] => (cauChuyenDe ??= JSON.pars
 
 export interface GioNgu { ngu: number; day: number }
 export type LopNhap = Omit<LopNgoai, 'batDau' | 'ketThuc' | 'diDen' | 'diVe'> & { batDau?: number; ketThuc?: number; diDen?: number | null; diVe?: number | null };
-export type ConNhap = Partial<Omit<HoSoCon, 'id' | 'thucDay' | 'lopNgoai'>> & { id: string; lopNgoai?: LopNhap[]; gioNgu?: { ngayHoc: GioNgu; ngayNghi: GioNgu }; vanDe?: VanDe; /** DV-A10. */ chuyenDe?: MaChuyenDe[]; /** DV-A17: câu trả lời của chuyên đề, theo mã câu trong data/hoi-chuyen-de.v1.json. */ chuyenDeTl?: Record<string, string>; /** Mã trường đã hỏi mà bố mẹ chưa rõ, ví dụ DV-C05. */ chuaRo?: string[] };
+export type ConNhap = Partial<Omit<HoSoCon, 'id' | 'thucDay' | 'lopNgoai'>> & { id: string; lopNgoai?: LopNhap[]; gioNgu?: { ngayHoc: GioNgu; ngayNghi: GioNgu }; /** null = bố mẹ không lo điều gì. */ vanDe?: VanDe | null; /** DV-A10. */ chuyenDe?: MaChuyenDe[]; /** DV-A17: câu trả lời của chuyên đề, theo mã câu trong data/hoi-chuyen-de.v1.json. */ chuyenDeTl?: Record<string, string>; /** Mã trường đã hỏi mà bố mẹ chưa rõ, ví dụ DV-C05. */ chuaRo?: string[] };
 export type NhaNhap = Partial<Omit<GiaDinh, 'trong'>> & { tinh?: string; chuaRo?: string[]; trong?: { ngayHoc?: GiaDinh['trong'][number]; cuoiTuan?: GiaDinh['trong'][number] } };
 export interface HoSoNhap { ngayBatDau: string; soTuan?: number; cacCon: ConNhap[]; giaDinh: NhaNhap }
 
-export interface CauHoi { truong: string; con?: string; cau: string; nut: string[]; batBuoc: boolean }
+export interface CauHoi { truong: string; con?: string; cau: string; nut: string[]; batBuoc: boolean; /** Chỉ với DV-A12: mục tiêu ứng với từng nút, trừ nút cuối "Pal cứ chọn giúp" (ghi DV-A12 vào `chuaRo`). */ chon?: GoiYMucTieu[] }
 export interface KetQuaKiem {
   ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu';
   /** Trường bắt buộc còn thiếu. */
@@ -50,16 +52,18 @@ const phutNgu = (g: GioNgu) => 1440 - g.ngu + g.day;
 
 export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
   const g = hs.giaDinh, hoi: (CauHoi & { luot: number; thu: number })[] = [];
-  const them = (luot: number, truong: string, thieu: boolean, batBuoc: boolean, cau: string, nut: string[] = [], con?: string) => {
+  const them = (luot: number, truong: string, thieu: boolean, batBuoc: boolean, cau: string, nut: string[] = [], con?: string, chon?: GoiYMucTieu[]) => {
     const ro = con ? hs.cacCon.find((x) => x.id === con)?.chuaRo : g.chuaRo;
-    if (thieu && (batBuoc || !ro?.includes(truong))) hoi.push({ luot, thu: hoi.length, truong, ...(con ? { con } : {}), cau, nut, batBuoc });
+    if (thieu && (batBuoc || !ro?.includes(truong))) hoi.push({ luot, thu: hoi.length, truong, ...(con ? { con } : {}), cau, nut, batBuoc, ...(chon ? { chon } : {}) });
   };
   hs.cacCon.forEach((c) => {
     const tuoi = tuoiCua(c), lop = c.lop ?? (c.tuoi === undefined ? undefined : lopTheoTuoi(c.tuoi));
     them(1, 'DV-A01', tuoi === undefined, true, 'Con năm nay mấy tuổi?', [], c.id);
     // Lớp lệch tuổi quá 1 năm thì hỏi lại, không tự chọn bên nào.
     them(1, 'DV-A02', c.tuoi !== undefined && c.lop !== undefined && Math.abs(c.lop - lopTheoTuoi(c.tuoi)) > 1, true, `Con ${c.tuoi} tuổi mà đang học lớp ${c.lop}, bố mẹ xem lại giúp tuổi hoặc lớp nhé?`, [], c.id);
-    them(1, 'DV-A05', c.thich === undefined, false, 'Con đang thích làm gì nhất lúc rảnh?', [], c.id);
+    // Hỏi một lần (QD-86): bố mẹ nói chưa rõ thì thôi, không hỏi lại.
+    const chuaHoi = (ma: string) => !c.chuaRo?.includes(ma);
+    them(1, 'DV-A05', c.thich === undefined && chuaHoi('DV-A05'), true, 'Con đang thích làm gì nhất lúc rảnh?', [], c.id);
     them(1, 'DV-A04', c.sucKhoe === undefined, true, 'Có điều gì về sức khỏe cần lưu ý khi chọn hoạt động không?', ['Không có gì cần lưu ý', 'Cận thị hoặc mắt yếu', 'Đang chấn thương', 'Bác sĩ dặn hạn chế vận động', 'Khác'], c.id);
     them(1, 'DV-A04', !!c.sucKhoe?.some((s) => s.loai === 'chan_thuong' && !s.vung), true, 'Con đang đau hoặc chấn thương ở vùng nào?', ['Cổ chân', 'Gối', 'Cổ tay', 'Vai', 'Lưng', 'Khác'], c.id);
     them(3, 'DV-C01', !c.truong, true, 'Con vào học lúc mấy giờ, thường được đón lúc mấy giờ? Bố mẹ có thể gửi ảnh thời khóa biểu.', [], c.id);
@@ -74,10 +78,15 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
       for (const k of ds.filter((x) => x.bat_buoc_hoi && tuoi >= x.hoi_tu_tuoi)) them(5, 'DV-A13', c.kyNang?.[k.ma] === undefined && !(c.chuaRo?.includes('DV-A13')), true, `Con đã ${k.ten.toLowerCase()} chưa?`, ['Được rồi', 'Biết chút ít', 'Chưa biết', 'Chưa rõ'], c.id);
       them(5, 'DV-A13', ds.some((k) => !k.bat_buoc_hoi && c.kyNang?.[k.ma] === undefined), false, 'Con đã tự làm được việc nào dưới đây?', ds.filter((k) => !k.bat_buoc_hoi).map((k) => k.ten), c.id);
     }
-    them(5, 'DV-A12', !c.mucTieu?.boMe?.length && !c.mucTieu?.dot, false, 'Bố mẹ coi trọng kỹ năng nào nhất lúc này?', [], c.id);
     them(5, 'DV-A15', !c.monKho, false, 'Con học môn nào nhẹ nhàng, môn nào thấy khó?', [], c.id);
-    them(5, 'DV-A16', !c.vanDe, false, 'Gần đây bố mẹ có lo điều gì ở con không?', ['Không', ...Object.values(VAN_DE).map(([t]) => t[0].toUpperCase() + t.slice(1)), 'Khác'], c.id);
-    them(5, 'DV-A16', !!c.vanDe && !c.vanDe.khiNao, false, `Con ${c.vanDe ? VAN_DE[c.vanDe.loai][0] : ''} nhiều nhất lúc nào?`, KHI_NAO, c.id);
+    const chuaChon = !c.mucTieu?.boMe?.length && !c.mucTieu?.dot;
+    them(5, 'DV-A16', c.vanDe === undefined && chuaHoi('DV-A16'), chuaChon, 'Gần đây bố mẹ có lo điều gì ở con không?', ['Không', ...Object.values(VAN_DE).map(([t]) => t[0].toUpperCase() + t.slice(1)), 'Khác'], c.id);
+    them(5, 'DV-A16', !!c.vanDe && !c.vanDe.khiNao && c.vanDe.loai !== 'me_man_hinh', false, `Con ${c.vanDe ? VAN_DE[c.vanDe.loai][0] : ''} nhiều nhất lúc nào?`, KHI_NAO, c.id);
+    // Mục tiêu hỏi sau cùng, khi đã biết điều con thích và điều bố mẹ lo, để đề xuất có lý do riêng của con (QD-86).
+    if (chuaChon && chuaHoi('DV-A12') && !(c.vanDe && utCua(c.vanDe)) && lop !== undefined && tuoi !== undefined && tuoi >= 3 && c.lopNgoai && c.truong && g.trong?.ngayHoc?.length && (c.thich || !chuaHoi('DV-A05')) && (c.vanDe !== undefined || !chuaHoi('DV-A16'))) {
+      const chon = goiYMucTieu({ lop, tuoi, thich: c.thich ?? [], lopNgoai: c.lopNgoai as LopNgoai[], mucTieu: c.mucTieu ?? {} }, hs.ngayBatDau, c.truong.some(Boolean) && g.trong.ngayHoc.some((x) => x.cheDo === 'tu_o_nha' && x.den > 660));
+      if (chon.length) them(6, 'DV-A12', true, true, 'Kỳ này bố mẹ muốn con rèn kỹ năng nào trước?', [...chon.map((x) => `${x.ten}. ${x.lyDo}`), 'Pal cứ chọn giúp'], c.id, chon);
+    }
     for (const x of (c.chuyenDe ?? []).flatMap(hoiChuyenDe)) them(5, x.truong, !(c.chuaRo?.includes(x.truong) || (x.truong === 'DV-A03' ? g.tinh || g.chuaRo?.includes('DV-A03') : c.chuyenDeTl?.[x.ma])), x.mot_lan, x.cau, x.nut, c.id);
     const duoi = c.gioNgu && lop !== undefined && Math.min(phutNgu(c.gioNgu.ngayHoc), phutNgu(c.gioNgu.ngayNghi)) < nguongNgu({ lop } as HoSoCon);
     them(6, 'DV-C05', !c.gioNgu, false, 'Con thường đi ngủ và dậy lúc mấy giờ, ngày đi học và ngày nghỉ?', [], c.id);
@@ -120,7 +129,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     return {
       ...c, kyNang, tuoi, lop, sucKhoe: c.sucKhoe!, dieuKienTranh: c.dieuKienTranh ?? [], khongThich: c.khongThich ?? [], dangChay: c.dangChay ?? [],
       thich: c.thich ?? gia('DV-A05', [], 'Chưa rõ con thích gì nên tháng đầu cho con thử nhiều nhóm.', c.id),
-      mucTieu: { dotDaHoc: [], utDaDat: [], ...c.mucTieu, ...(utVanDe ? { boMe: [utVanDe] } : {}) }, truong: c.truong!, diTruong: chuaBiet(c.diTruong), hocHaiBuoi: c.hocHaiBuoi ?? c.truong!.some((t) => t && t.ra > 780),
+      mucTieu: { dotDaHoc: [], utDaDat: [], ...c.mucTieu, ...(utVanDe ? { boMe: [utVanDe], lyDoBoMe: `Bố mẹ lo con ${VAN_DE[c.vanDe!.loai][0]} nên rèn kỹ năng này trước.` } : {}) }, truong: c.truong!, diTruong: chuaBiet(c.diTruong), hocHaiBuoi: c.hocHaiBuoi ?? c.truong!.some((t) => t && t.ra > 780),
       lopNgoai: c.lopNgoai!.map((l) => ({ ...l, batDau: l.batDau!, ketThuc: l.ketThuc!, diDen: l.diaDiem === 'nha' ? 0 : chuaBiet(l.diDen), diVe: l.diaDiem === 'nha' ? 0 : chuaBiet(l.diVe) })),
       baiTap, thucDay: c.gioNgu ? { ngayHoc: c.gioNgu.ngayHoc.day, ngayNghi: c.gioNgu.ngayNghi.day } : { ngayHoc: day, ngayNghi: day + 45 },
       ...(c.gioNgu ? { ngu: { ngayHoc: phutNgu(c.gioNgu.ngayHoc), ngayNghi: phutNgu(c.gioNgu.ngayNghi) } } : {}),

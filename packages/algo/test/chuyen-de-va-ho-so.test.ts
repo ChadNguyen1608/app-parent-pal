@@ -7,7 +7,7 @@ import { con, h, lop, nha, yeuCau } from './ho-so.ts';
 
 const nhap = (them: Partial<HoSoNhap['cacCon'][number]> = {}, tinh?: string): HoSoNhap => ({
   ngayBatDau: '2027-01-04',
-  cacCon: [{ id: 'a', lop: 3, sucKhoe: [], kyNang: { boi: 'roi' }, truong: [0, 1, 2, 3, 4, 5, 6].map((d) => (d < 5 ? { vao: h(7, 30), ra: h(16, 30) } : null)), lopNgoai: [], ...them }],
+  cacCon: [{ id: 'a', lop: 3, sucKhoe: [], thich: [], vanDe: null, mucTieu: { boMe: ['UT-B04'], dotDaHoc: [], utDaDat: [] }, kyNang: { boi: 'roi' }, truong: [0, 1, 2, 3, 4, 5, 6].map((d) => (d < 5 ? { vao: h(7, 30), ra: h(16, 30) } : null)), lopNgoai: [], ...them }],
   giaDinh: { ...(tinh ? { tinh } : {}), trong: { ngayHoc: [{ tu: 0, den: 1440, cheDo: 'bo_me' }], cuoiTuan: [{ tu: 0, den: 1440, cheDo: 'bo_me' }] } },
 });
 const hd = (kq: KetQua, id: string) => kq.phuongAn[0].tuan.flatMap((t) => t.con[id].flatMap((n) => n.khoi)).filter((k) => k.loai === 'hoat_dong');
