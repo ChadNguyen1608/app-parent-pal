@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://parentbestpal.local/schemas/schema-target-assessment-profile-v0.1.json",
+  "title": "ParentBestPal Target Assessment Profile",
+  "description": "Proposed evidence-first Target assessment output. Not an approved production contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile_id",
+    "target_id",
+    "assessment_window",
+    "evidence_status",
+    "indicator_results",
+    "coverage",
+    "attainment",
+    "limitations",
+    "schema_version"
+  ],
+  "properties": {
+    "profile_id": { "type": "string", "minLength": 1 },
+    "target_id": { "type": "string", "pattern": "^DT-[A-Z0-9-]+$" },
+    "assessment_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_date", "end_date"],
+      "properties": {
+        "start_date": { "type": "string", "format": "date" },
+        "end_date": { "type": "string", "format": "date" }
+      }
+    },
+    "evidence_status": {
+      "type": "string",
+      "enum": [
+        "NOT_ASSESSED",
+        "PARTIAL_EVIDENCE",
+        "SUFFICIENT_EVIDENCE",
+        "EVIDENCE_CONFLICT",
+        "NOT_APPLICABLE",
+        "STALE_EVIDENCE"
+      ]
+    },
+    "indicator_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "indicator_id",
+          "method_id",
+          "protocol_version",
+          "observation_status",
+          "interpretation_type"
+        ],
+        "properties": {
+          "indicator_id": { "type": "string", "minLength": 1 },
+          "method_id": { "type": "string", "minLength": 1 },
+          "protocol_version": { "type": "string", "minLength": 1 },
+          "observation_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "uniqueItems": true
+          },
+          "observation_status": {
+            "type": "string",
+            "enum": [
+              "NOT_ASSESSED",
+              "ASSESSMENT_REQUIRED",
+              "INVALID",
+              "NOT_APPLICABLE",
+              "VALID_RAW_ONLY",
+              "NORMALIZATION_UNAVAILABLE",
+              "VALID_NORM_REFERENCED",
+              "VALID_CRITERION_REFERENCED",
+              "VALID_PROVISIONAL_RUBRIC"
+            ]
+          },
+          "interpretation_type": {
+            "type": "string",
+            "enum": [
+              "RAW_ONLY",
+              "NORM_REFERENCED",
+              "CRITERION_REFERENCED",
+              "RUBRIC",
+              "NONE"
+            ]
+          },
+          "raw_result": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["value", "unit"],
+            "properties": {
+              "value": { "type": ["number", "integer", "string"] },
+              "unit": { "type": "string", "minLength": 1 }
+            }
+          },
+          "norm_result": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["reference_id", "reference_version", "metric", "value"],
+            "properties": {
+              "reference_id": { "type": "string" },
+              "reference_version": { "type": "string" },
+              "metric": {
+                "type": "string",
+                "enum": ["PERCENTILE", "Z_SCORE", "SOURCE_DEFINED"]
+              },
+              "value": { "type": "number" },
+              "age_convention": { "type": ["string", "null"] },
+              "population": { "type": ["string", "null"] }
+            }
+          },
+          "criterion_result": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["source_id", "criterion_code"],
+            "properties": {
+              "source_id": { "type": "string" },
+              "criterion_code": { "type": "string" },
+              "label": { "type": ["string", "null"] }
+            }
+          },
+          "rubric_result": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["rubric_id", "rubric_version", "level_code"],
+            "properties": {
+              "rubric_id": { "type": "string" },
+              "rubric_version": { "type": "string" },
+              "level_code": { "type": "string" },
+              "anchor_text": { "type": ["string", "null"] }
+            }
+          },
+          "assessed_at": { "type": ["string", "null"], "format": "date-time" },
+          "is_essential": { "type": "boolean" },
+          "evidence_quality": {
+            "type": "string",
+            "enum": ["NOT_RATED", "LOW", "MODERATE", "HIGH"]
+          },
+          "limitations": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required_indicator_count",
+        "assessed_indicator_count",
+        "essential_indicator_count",
+        "essential_assessed_count",
+        "coverage_status"
+      ],
+      "properties": {
+        "required_indicator_count": { "type": "integer", "minimum": 0 },
+        "assessed_indicator_count": { "type": "integer", "minimum": 0 },
+        "essential_indicator_count": { "type": "integer", "minimum": 0 },
+        "essential_assessed_count": { "type": "integer", "minimum": 0 },
+        "coverage_ratio": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "essential_coverage_ratio": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "coverage_status": {
+          "type": "string",
+          "enum": ["NONE", "PARTIAL", "ESSENTIAL_COMPLETE", "COMPLETE", "UNKNOWN"]
+        }
+      }
+    },
+    "attainment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "classification_type"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "ATTAINMENT_UNDETERMINED",
+            "SOURCE_DEFINED_CLASSIFICATION",
+            "RUBRIC_LEVEL_REPORTED",
+            "TARGET_RULE_SATISFIED",
+            "TARGET_RULE_NOT_SATISFIED",
+            "HUMAN_REVIEW_REQUIRED"
+          ]
+        },
+        "classification_type": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "NORM_REFERENCED",
+            "CRITERION_REFERENCED",
+            "RUBRIC",
+            "APPROVED_TARGET_SYNTHESIS"
+          ]
+        },
+        "source_classification": { "type": ["string", "null"] },
+        "synthesis_rule_id": { "type": ["string", "null"] },
+        "synthesis_rule_version": { "type": ["string", "null"] },
+        "uncertainty_note": { "type": ["string", "null"] }
+      }
+    },
+    "trend": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "NOT_COMPARABLE",
+            "INSUFFICIENT_OBSERVATIONS",
+            "OBSERVED_CHANGE",
+            "DETECTABLE_CHANGE",
+            "MEANINGFUL_CHANGE"
+          ]
+        },
+        "change_value": { "type": ["number", "null"] },
+        "change_unit": { "type": ["string", "null"] },
+        "sdc_mdc_reference": { "type": ["string", "null"] },
+        "meaningful_change_reference": { "type": ["string", "null"] },
+        "limitations": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "composite_score": {
+      "description": "Must remain null unless an approved, validated Target-specific composite rule exists.",
+      "type": ["number", "null"]
+    },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "schema_version": { "const": "0.1.0" }
+  }
+}
