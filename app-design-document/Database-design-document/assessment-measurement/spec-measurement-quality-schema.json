@@ -1,0 +1,24 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"ParentBestPal Measurement Quality Record",
+  "description":"Proposed research schema, not an application contract.",
+  "type":"object",
+  "required":["assessment_method_id","protocol_version","construct","population_evidence","validity","reliability","measurement_error","responsiveness","evidence_status"],
+  "properties":{
+    "assessment_method_id":{"type":"string"},
+    "protocol_version":{"type":"string"},
+    "construct":{"type":"string"},
+    "population_evidence":{"type":"object","required":["country_or_region","age_range","sample_description"],"properties":{"country_or_region":{"type":"string"},"age_range":{"type":"string"},"sex_stratification":{"type":["string","null"]},"sample_size":{"type":["integer","null"],"minimum":0},"sample_description":{"type":"string"},"collection_period":{"type":["string","null"]},"additionalProperties":false}},
+    "validity":{"type":"object","properties":{"content_validity":{"type":["string","null"]},"criterion_validity":{"type":["string","null"]},"construct_validity":{"type":["string","null"]},"cross_cultural_validity":{"type":["string","null"]},"evidence_refs":{"type":"array","items":{"type":"string"}}},"additionalProperties":false},
+    "reliability":{"type":"object","properties":{"test_retest":{"$ref":"#/$defs/reliabilityEstimate"},"inter_rater":{"$ref":"#/$defs/reliabilityEstimate"},"intra_rater":{"$ref":"#/$defs/reliabilityEstimate"}},"additionalProperties":false},
+    "measurement_error":{"type":"object","properties":{"sem":{"type":["number","null"],"minimum":0},"sdc_or_mdc":{"type":["number","null"],"minimum":0},"limits_of_agreement":{"type":["object","null"],"properties":{"lower":{"type":"number"},"upper":{"type":"number"},"unit":{"type":"string"}},"required":["lower","upper","unit"],"additionalProperties":false},"method_and_formula":{"type":["string","null"]}},"additionalProperties":false},
+    "responsiveness":{"type":"object","properties":{"evidence_summary":{"type":["string","null"]},"meaningful_change_threshold":{"type":["number","null"]},"threshold_type":{"type":["string","null"],"enum":["MDC","MCID","OTHER",null]}},"additionalProperties":false},
+    "feasibility_and_safety":{"type":"object","properties":{"equipment":{"type":"array","items":{"type":"string"}},"administration_time_minutes":{"type":["number","null"],"minimum":0},"training_required":{"type":["string","null"]},"safety_screening":{"type":["string","null"]},"stop_rules":{"type":["string","null"]},"accommodations":{"type":["string","null"]}},"additionalProperties":false},
+    "evidence_status":{"type":"string","enum":["ESTABLISHED_FOR_MATCHED_POPULATION","ESTABLISHED_WITH_TRANSFERABILITY_LIMITS","LIMITED_OR_INCONSISTENT","NOT_ESTABLISHED","NOT_REVIEWED"]},
+    "limitations":{"type":"array","items":{"type":"string"}},
+    "source_refs":{"type":"array","items":{"type":"string"}},
+    "reviewed_on":{"type":["string","null"],"format":"date"}
+  },
+  "$defs":{"reliabilityEstimate":{"type":["object","null"],"properties":{"statistic":{"type":"string","enum":["ICC","KAPPA","CV","OTHER"]},"estimate":{"type":"number"},"confidence_interval_95":{"type":["array","null"],"items":{"type":"number"},"minItems":2,"maxItems":2},"model_or_method":{"type":["string","null"]},"time_interval":{"type":["string","null"]},"sample_size":{"type":["integer","null"],"minimum":0}},"required":["statistic","estimate"],"additionalProperties":false}},
+  "additionalProperties":false
+}
