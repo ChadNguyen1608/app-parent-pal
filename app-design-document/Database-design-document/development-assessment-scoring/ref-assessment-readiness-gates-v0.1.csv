@@ -1,0 +1,6 @@
+release_tier,definition,minimum_gate,permitted_output,prohibited_output
+R0_NOT_OPERATIONALIZED,No approved Target operationalization card,Registry identity only,Target metadata,Assessment score or attainment claim
+R1_EVIDENCE_CAPTURE_ONLY,Raw evidence can be captured but interpretation is not validated,Method and protocol documented with provenance,Raw observations and limitations,Normative score or Target attainment
+R2_INDICATOR_INTERPRETABLE,Indicator interpretation is supported,Indicator validity and compatible reference/rubric,Indicator result with provenance,Target attainment without approved synthesis rule
+R3_TARGET_RULE_VALIDATED,Target-specific attainment rule validated and approved,Essential indicators plus synthesis/conflict/age/safety validation,Target evidence status and method-specific attainment,Unapproved Target composite or Component/Pillar total
+R4_TARGET_COMPOSITE_VALIDATED,Target-specific composite passes full validation and PO approval,All composite gates passed for exact scope,Scoped Target composite and underlying profile,Transfer of approval to other Targets or Pillars
