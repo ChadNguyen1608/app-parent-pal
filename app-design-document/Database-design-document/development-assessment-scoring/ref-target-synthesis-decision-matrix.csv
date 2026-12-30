@@ -1,0 +1,12 @@
+decision_area,default_proposal,allowed_alternative,required_evidence_or_gate,not_allowed
+raw_observation,Preserve immutable raw result,Audited correction with original retained,Method protocol and provenance,Overwrite raw result with normalized score
+interpretation,Keep norm criterion rubric separate,Multiple versioned interpretations,Compatible reference and method,Convert rubric to percentile by assumption
+missing_data,NOT_ASSESSED or PARTIAL_EVIDENCE,NOT_APPLICABLE under explicit rule,Applicability rule and assessment coverage,Convert missing to zero or low ability
+target_synthesis,Profile with evidence sufficiency,Single indicator or approved multi-indicator rule,Direct indicator mapping and Target-specific validation,Default arithmetic mean
+conflicting_indicators,EVIDENCE_CONFLICT,Approved rule resolves conflict,Construct model and decision rule,Silently average contradictory results
+age_adjustment,Interpret at indicator layer,Validated age-specific rubric/reference,Age convention and reference compatibility,Global age bonus/penalty
+component_output,Component Profile with Target evidence,Validated Component composite,Construct validity and composite gate,Unvalidated Component total
+pillar_output,Component profiles side by side,Validated Pillar composite,Separate Pillar construct validation and PO approval,Average Component scores
+progress,Observed/detectable/meaningful change separated,Target-specific validated meaningful-change rule,Comparable protocol plus SDC/MDC and meaningful-change evidence,Call every increase meaningful progress
+activity_link,Exposure and outcome tracked separately,Contribution estimate under suitable design,Activity dose plus valid outcome and causal design,Activity completion equals Target achievement
+agent_consumption,No contract change,Explicit later approved contract version,PO approval and compatibility tests,Implicitly wire profile into current Agent
