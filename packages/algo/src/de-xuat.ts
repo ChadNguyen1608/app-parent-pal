@@ -4,7 +4,7 @@
  * - giờ học tối sau buổi học thêm dài làm con ngủ muộn thì đề xuất bỏ giờ học tối hôm đó; lịch bố mẹ khai không tự đổi (QD-79);
  * - hè ở nhà mà thiếu rèn luyện thì gợi ý một lớp hè buổi sáng (QD-76).
  */
-import { khoangHo, NGAY, TEN_NGAY } from './chung.ts';
+import { diDenLop, diVeLop, khoangHo, NGAY, TEN_NGAY } from './chung.ts';
 import type { Ngay } from './dat-khoi.ts';
 import { mucBar, phutBar, renLuyenCao, tyLe } from './family-bar.ts';
 import { kho, type BienThe } from './du-lieu.ts';
@@ -22,10 +22,10 @@ const tuanThuong = (kq: KetQua, id: string) => kq.phuongAn[0]?.tuan.find((t) => 
 
 /** Chỗ cuối tuần còn trống cho một buổi lớp dời sang, tính cả đường đi và lớp khác. */
 function choCuoiTuan(c: HoSoCon, l: HoSoCon['lopNgoai'][number]): { ngay: NgayTuan; tu: number } | null {
-  const dai = l.ketThuc - l.batDau, di = l.diDen ?? 0, ve = l.diVe ?? 0;
+  const dai = l.ketThuc - l.batDau, di = diDenLop(l), ve = diVeLop(l);
   for (const tu of [510, 540, 600, 840, 900]) for (const ngay of [5, 6] as NgayTuan[]) {
     if (tu < 720 && tu + dai + ve > 690) continue;
-    if (c.lopNgoai.every((x) => x.ngay !== ngay || x.ketThuc + (x.diVe ?? 0) + 15 <= tu - di || x.batDau - (x.diDen ?? 0) - 15 >= tu + dai + ve)) return { ngay, tu };
+    if (c.lopNgoai.every((x) => x.ngay !== ngay || x.ketThuc + diVeLop(x) + 15 <= tu - di || x.batDau - diDenLop(x) - 15 >= tu + dai + ve)) return { ngay, tu };
   }
   return null;
 }

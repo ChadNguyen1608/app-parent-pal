@@ -46,13 +46,17 @@ test('2 và 3 con, trùng giờ đưa đón', () => {
   sach(yeuCau([con(0), con(4), con(9)]));
 });
 
-test('chưa biết di chuyển thì khóa, không xếp', () => {
+test('chưa biết di chuyển thì tạm tính 15 phút mỗi chiều và nhắc bố mẹ (QD-85)', () => {
   const c = con(2, { diTruong: null, lopNgoai: [lop(2, h(17, 30), { diDen: null, diVe: null })] });
   const kq = sach(yeuCau([c]));
-  assert.equal(kq.kiem.ketQua, 'thieu');
-  assert.ok(kq.kiem.khoangBiKhoa.length > 0);
-  assert.ok(kq.kiem.cauHoiTiep.length > 0);
-  assert.ok(kq.trangThai.some((x) => x.ma === 'khoa_di_chuyen'));
+  assert.equal(kq.kiem.ketQua, 'du_voi_gia_dinh');
+  assert.ok(kq.kiem.cauHoiTiep.some((x) => /mất khoảng bao lâu/.test(x)));
+  const nhac = kq.trangThai.filter((x) => x.ma === 'di_lai_tam_tinh');
+  assert.equal(nhac.length, 1, 'mỗi con một dòng nhắc');
+  assert.match(nhac[0].noiDung, /trường và lớp/);
+  const n = kq.phuongAn[0].tuan[0].con[c.id][2].khoi, tim = (loai: string) => n.findIndex((k) => k.loai === loai);
+  for (const i of [tim('truong') - 1, tim('lop_ngoai') - 1, tim('lop_ngoai') + 1]) { assert.equal(n[i].loai, 'di_chuyen'); assert.equal(n[i].den - n[i].tu, 15); assert.match(n[i].lyDo!, /Tạm tính/); }
+  assert.ok(!n.some((k) => k.loai === 'khoa'));
 });
 
 test('học thêm sát giờ tan trường: giữ lớp, có trạng thái phục hồi', () => {

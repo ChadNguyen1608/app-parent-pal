@@ -96,7 +96,7 @@ test('B5: bài tập chia phiên theo F4, giữa hai phiên có nghỉ', () => {
   for (const [l, toiDa] of [[2, 30], [5, 40], [8, 45], [11, 45]] as const) {
     const c = con(l, { xemTruocBai: false, baiTap: { ngayHoc: 90, cuoiTuan: 90 } });
     for (const n of tuan(xepLich(yeuCau([c])), `c${l}`)) {
-      const bt = n.filter((k) => k.ten === 'Giờ học buổi tối');
+      const bt = n.filter((k) => k.ten === 'Giờ học buổi tối' || k.ten === 'Giờ học: bài tập');
       assert.equal(bt.reduce((s, k) => s + dai(k), 0), 90, `lớp ${l}: ${n.map((k) => `${k.tu}-${k.den} ${k.loai}`).join(', ')}`);
       assert.ok(bt.every((k) => dai(k) <= toiDa), `lớp ${l}: ${bt.map(dai)}`);
       bt.slice(1).forEach((k, i) => assert.ok(k.tu - bt[i].den >= 5));

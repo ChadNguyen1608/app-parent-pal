@@ -1,9 +1,8 @@
 /** Thay đổi đột xuất (7.2): đề xuất lịch mới cho ngày đó, chờ bố mẹ duyệt. Không sửa đầu vào. */
 import { tenHienThi } from './ten.ts';
-import { chen, khoangHo, khoi, tron5, viPhamC3, type KhoiTrong } from './chung.ts';
+import { diDenLop, PHUT_DI_TAM, chen, khoangHo, khoi, tron5, viPhamC3, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
-import { cheDo, choDat, thuTuBienThe, tuXepDuoc, ghiAnhEm } from './loc-cung.ts';
-import { MAN_HINH } from './thung.ts';
+import { cheDo, choDat, phuHop, thuTuBienThe, tuXepDuoc, ghiAnhEm } from './loc-cung.ts';
 import { hoanThien } from './xep-lich.ts';
 import type { DotXuat, Khoi, KetQuaDotXuat, NgayKetQua, TrangThai, YeuCau } from './types.ts';
 
@@ -19,15 +18,14 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
   // Bỏ khối lấp; vị trí của con suy từ địa điểm khối.
   let ds: KhoiTrong[] = ngayDaDuyet.khoi.filter((k) => !LAP.has(k.loai)).map((k) => ({
     ...k, honHop: [...k.honHop] as Khoi['honHop'],
-    o: k.loai === 'di_chuyen' ? (k.ten === 'Về nhà' ? 'nha' as const : 'ngoai' as const) : k.loai === 'khoa' ? undefined : k.diaDiem === 'truong' || k.diaDiem === 'trung_tam' || (k.loai === 'lop_ngoai' && k.diaDiem !== 'nha') || (k.loai === 'phuc_hoi' && k.diaDiem !== 'nha') ? 'ngoai' as const : 'nha' as const,
+    o: k.loai === 'di_chuyen' ? (k.ten === 'Về nhà' ? 'nha' as const : 'ngoai' as const) : k.diaDiem === 'truong' || k.diaDiem === 'trung_tam' || (k.loai === 'lop_ngoai' && k.diaDiem !== 'nha') || (k.loai === 'phuc_hoi' && k.diaDiem !== 'nha') ? 'ngoai' as const : 'nha' as const,
   }));
   const diNgu = ds.filter((k) => k.loai === 'ngu' && k.tu > 720)[0]?.tu ?? 1440;
   const bo = (k: KhoiTrong, lyDo: string) => { ds = ds.filter((x) => x !== k); thayDoi.push(`Bỏ "${k.ten}": ${lyDo}.`); };
-  const themVeNha = (phut: number | null, tu: number) => {
-    if (phut === null) {
-      chen(ds, khoi(tu, Math.min(tu + 30, 1440), 'khoa', 'Chưa rõ thời gian di chuyển', { diaDiem: 'tren_duong', lyDo: 'Chưa biết thời gian về nhà.' }));
-      bao('cam', 'khoa_di_chuyen', 'Chưa biết thời gian về nhà, cần bố mẹ cho biết.');
-    } else if (phut > 0) chen(ds, khoi(tu, tu + phut, 'di_chuyen', 'Về nhà', { diaDiem: 'tren_duong', o: 'nha' }));
+  const themVeNha = (biet: number | null, tu: number) => {
+    const phut = biet ?? PHUT_DI_TAM;
+    if (biet === null) bao('cam', 'di_lai_tam_tinh', `Chưa rõ thời gian về nhà nên mình tạm tính ${PHUT_DI_TAM} phút, bố mẹ sửa lại giúp nhé.`);
+    if (phut > 0) chen(ds, khoi(tu, tu + phut, 'di_chuyen', 'Về nhà', { diaDiem: 'tren_duong', o: 'nha' }));
   };
   /** Cắt khối đang diễn ra tại giờ t, bỏ phần đi lại phía sau. */
   const roiSom = (loai: 'truong' | 'lop_ngoai', ve: number | null) => {
@@ -42,7 +40,7 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
     const lop = c.lopNgoai.find((l) => l.id === su.lopId) ?? c.lopNgoai.find((l) => l.ngay === su.ngay && l.ketThuc > t);
     const k = lop && ds.find((x) => x.loai === 'lop_ngoai' && x.tu === lop.batDau);
     if (lop && k) {
-      const roiNha = lop.batDau - (lop.diDen ?? 0);
+      const roiNha = lop.batDau - diDenLop(lop);
       const truocDo = ds.filter((x) => x.loai === 'di_chuyen' && x.den === k.tu), sauDo = ds.filter((x) => x.loai === 'di_chuyen' && x.tu === k.den);
       bo(k, 'lớp nghỉ');
       ds = ds.filter((x) => !sauDo.includes(x) && !(truocDo.includes(x) && x.tu >= t));
@@ -80,7 +78,7 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
       if (x.den <= t) continue;
       const bt = x.bienThe ? kho().bienThe.get(x.bienThe) : undefined;
       if (!bt || x.loai === 'lop_ngoai' || (x.diaDiem !== 'noi_khac' && bt.location !== 'ngoai_troi')) continue;
-      const u = [bt.phuong_an_mua?.split(':')[0], 'HD01-16'].flatMap((m) => (m ? thuTuBienThe(c, yc.giaDinh, m) : []))
+      const u = [bt.phuong_an_mua?.split(':')[0], 'HD01-16'].flatMap((m) => (m ? thuTuBienThe(c, yc.giaDinh, m).filter((v) => phuHop(c, v.bt) < 2) : []))
         .find((v) => tuXepDuoc(yc.giaDinh, v.bt) && choDat(yc.giaDinh, cheDo(yc.giaDinh, su.ngay, x.tu, x.den), v.bt) === 'nha'
           && !ds.some((y) => y !== x && y.bienThe?.split(':')[0] === v.bt.ma_hd));
       if (!u) { bo(x, 'trời mưa'); continue; }
@@ -127,7 +125,6 @@ export function deXuatDotXuat(yc: YeuCau, ngayDaDuyet: NgayKetQua, su: DotXuat):
 
   for (const x of ds) {
     if (x.bienThe && kho().bienThe.get(x.bienThe)?.dung_man_hinh === 'chinh') {
-      MAN_HINH.add(x);
       if (diNgu - x.den < 60) bao('cam', 'man_hinh_sat_gio_ngu', 'Màn hình kết thúc chưa đủ 60 phút trước giờ ngủ.');
     }
   }

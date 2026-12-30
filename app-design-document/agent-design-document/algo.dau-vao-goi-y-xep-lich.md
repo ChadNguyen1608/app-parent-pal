@@ -3,6 +3,8 @@
 - **Ngày:** 09/12/2026 · **Cập nhật:** 27/12/2026 · **Người soạn:** AI (Claude) · **Trạng thái:** nháp, chờ chủ sản phẩm duyệt
 - **10/12 (lần 1):** thời gian di chuyển hỏi ngay khi có lịch ngoài nhà mới (DV-R11); khoảng giữa hai địa điểm chưa có thời gian di chuyển bị khóa (DV-R12); DV-C01, DV-C02 thêm giờ đón thực tế, giờ kết thúc, đi lại.
 - **10/12 (lần 2, theo spec v0.4):** giờ ngủ trong Family bar có ngưỡng cứng theo cấp học (DV-B09); thêm khối bài tập buổi tối (DV-C06); thêm vị trí của con trong mỗi khoảng trống (DV-C07).
+- **28/12 (QD-85, D-123):** chưa rõ thời gian đi lại (DV-B05) thì tạm tính 15 phút mỗi chiều và nhắc bố mẹ, không khóa khoảng hở nữa.
+- **28/12 (QD-84, D-122, chờ duyệt):** DV-C05 giờ dậy giả định không muộn hơn 7:00.
 - **27/12, lần 2 (QD-79..82, D-121):** DV-R14 câu hỏi của chuyên đề, thêm DV-A17; DV-A04 thêm cận thị; DV-A06 dùng cho hoạt động nhóm; DV-C06 là lịch cố định.
 - **27/12 (QD-77, D-120):** thêm mục 0 gom thông tin theo 4 chủ đề; chỉ còn 5 mục bắt buộc để đề xuất lịch; bố mẹ chưa rõ mục khác thì không hỏi lại, vẫn xếp lịch (DV-R13); thêm DV-A15 khả năng học tập, DV-A16 vấn đề hiện tại.
 - **26/12 (lần 2):** DV-C02 thêm cờ lớp chỉ học hè (QD-76).
@@ -32,7 +34,7 @@ Chủ sản phẩm duyệt 27/12/2026. **Có** = thiếu thì chưa xếp lịch
 | | Chuyên đề bố mẹ tự nhắc (du học, trường chất lượng cao) | DV-A10, A17 | Không, trừ câu ghi ở DV-R14 | Xếp lịch bình thường, nói rõ phần chưa tư vấn được |
 | **Lịch của con** | Giờ vào học, giờ tan học | DV-C01 | **Có** | Chưa xếp lịch |
 | | Lớp học thêm cố định: thứ, giờ | DV-C02 | **Có** | Trả lời "không có" là đủ |
-| | Thời gian đi lại | DV-B05 | Không | Để trống quãng trước và sau giờ học (DV-R12) |
+| | Thời gian đi lại | DV-B05 | Không | Tạm tính 15 phút mỗi chiều, nhắc bố mẹ cho biết thời gian thật (DV-R12) |
 | | Giờ ngủ, giờ dậy | DV-C05 | Không | Tính theo tuổi và giờ vào học |
 | | Giờ học buổi tối | DV-C06 | Không | 10 phút × số lớp |
 | **Gia đình** | Người hỗ trợ: chiều và cuối tuần con ở với ai | DV-B02 | **Có** | Chưa xếp lịch |
@@ -62,7 +64,7 @@ Mã: `packages/algo/src/kiem-dau-vao.ts`.
 | DV-R09 | Lời con kể (hỏi thăm, câu phụ) không chép nguyên văn cho bố mẹ, trừ khi có dấu hiệu nguy hiểm; Pal chỉ báo xu hướng (ref tải và phục hồi, mục 4.2). |
 | DV-R10 | Câu hỏi về sức khỏe dùng từ trung tính, luôn có nút "Không có gì cần lưu ý". Thông tin sức khỏe **chỉ nhận từ bố mẹ** (khai trong hồ sơ hoặc trả lời trực tiếp); nguồn "Pal suy ra" và "con nói" không dùng cho trường sức khỏe (D-89). |
 | DV-R11 | **Hỏi di chuyển ngay khi có lịch ngoài nhà mới.** Khi bố mẹ thêm một lớp học thêm, CLB, hay bất kỳ hoạt động nào ở địa điểm khác, Pal hỏi luôn trong cùng lượt: đi từ đâu đến, mất khoảng bao lâu, đi bằng gì, ai đưa. Không chờ đến lúc xếp lịch. |
-| DV-R12 | **Khoảng hở chưa rõ thì không phải thời gian trống.** Giữa hai khối ở hai địa điểm khác nhau mà chưa có thời gian di chuyển, khoảng hở bị khóa: Pal không gợi ý, không xếp gì vào, và hiện dòng trạng thái để hỏi bố mẹ. Ví dụ: tan học 16:00, học tiếng Anh 16:30 ở trung tâm; 30 phút này chưa phải thời gian trống. |
+| DV-R12 | **Khoảng hở chưa rõ thì không phải thời gian trống.** Giữa hai khối ở hai địa điểm khác nhau mà chưa có thời gian di chuyển, Pal **tạm tính 15 phút mỗi chiều**, trừ phần đó khỏi khoảng hở, ghi rõ là tạm tính và nhắc bố mẹ cho biết thời gian thật. Ví dụ: tan học 16:00, học tiếng Anh 16:30 ở trung tâm; Pal tính 16:15–16:30 là đi đường, 16:00–16:15 để con nghỉ (QD-85, thay cách khóa cả khoảng hở trước đây). |
 | DV-R13 | **Hỏi rồi mà bố mẹ chưa rõ** thì ghi là "chưa rõ", không hỏi lại trong lần này, dùng mặc định và vẫn xếp lịch, vẫn đưa đề xuất (QD-77). Năm mục bắt buộc ở mục 0 không dùng được cách này. |
 | DV-R14 | **Chuyên đề có câu hỏi riêng** (QD-82). Chỉ khi bố mẹ tự nhắc tới (DV-R07). Danh sách: `packages/algo/data/hoi-chuyen-de.v1.json`. **Vào lớp 6 trường chất lượng cao (CDE-02): phải hỏi tỉnh, thành một lần**, vì mỗi nơi tuyển một cách; rồi hỏi trường đã nhắm. Du học (CDE-01): tuổi đi, nước, hình thức. Bố mẹ chưa rõ thì đi tiếp theo DV-R13. |
 
@@ -76,7 +78,7 @@ Trước khi chạy, Pal xác định tính năng đang dùng và kiểm đúng 
 |---|---|---|
 | **Gợi ý cho một khoảng trống** | DV-A01, DV-A04, DV-B02 (của khoảng đó), DV-C07 (con đang ở đâu); nếu khoảng nằm giữa hai địa điểm: DV-B05 của đoạn đó | DV-A02, DV-A05, DV-A06, DV-A09, DV-A12, DV-B03, DV-B06, DV-B07, DV-D01 |
 | **Đề xuất lịch tự động** (subscribe) | DV-A01, DV-A04, DV-B01, DV-B02 (cả tuần), DV-C01, DV-C02 (có lớp nào không); câu về bơi trong DV-A13 phải hỏi một lần | Mọi trường còn lại ở mục 0, cộng DV-B10, DV-C03 |
-| ↳ khi có hoạt động ngoài nhà | DV-C02 đủ giờ bắt đầu, giờ kết thúc, địa điểm | DV-B04; DV-B05 (không giả định bằng 0; đoạn chưa rõ thì khóa theo DV-R12) |
+| ↳ khi có hoạt động ngoài nhà | DV-C02 đủ giờ bắt đầu, giờ kết thúc, địa điểm | DV-B04; DV-B05 (không giả định bằng 0; đoạn chưa rõ thì tạm tính 15 phút theo DV-R12) |
 | ↳ nhà nhiều con | DV-B01 cho từng con | DV-B04 |
 | **Dòng trạng thái cho lịch bố mẹ tự xếp** | Lịch bố mẹ đã xếp, DV-A01 | Standard bar theo tuổi |
 | **Đề xuất lịch khi có thay đổi đột xuất** | DV-D02 | Lịch đã duyệt của ngày đó |
@@ -86,7 +88,7 @@ Trước khi chạy, Pal xác định tính năng đang dùng và kiểm đúng 
 Kết quả kiểm có 3 mức:
 - **Đủ:** chạy.
 - **Đủ với giả định:** chạy, kèm danh sách giả định ở cuối câu trả lời.
-- **Thiếu:** không chạy phần bị thiếu; hỏi các trường bắt buộc còn thiếu theo thứ tự ở mục 4. Các khoảng hở bị khóa (DV-R12) vẫn khóa cho đến khi có câu trả lời.
+- **Thiếu:** không chạy phần bị thiếu; hỏi các trường bắt buộc còn thiếu theo thứ tự ở mục 4.
 
 ---
 
@@ -124,7 +126,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-B02 | Chế độ trông theo khung giờ | `bo_me` / `nguoi_trong` / `tu_o_nha`, theo ngày đi học và cuối tuần | G L | — (bắt buộc cho khung đang xét) | R2: "Khung giờ này con ở với ai?" [Bố mẹ] [Người trông: ông bà, người giúp việc, anh chị lớn] [Con tự ở nhà] | Bố mẹ | Không đánh giá lựa chọn (R1) |
 | DV-B03 | Khu chơi an toàn gần nhà | có / không | G | Không | R2: "Gần nhà có khu vui chơi an toàn mà con tự ra chơi được không?" | Bố mẹ | — |
 | DV-B04 | Người đưa đón, phương tiện | theo ngày, theo đoạn đường | L | Bố mẹ, xe máy; ghi giả định | "Ai đưa con đến lớp tiếng Anh, đi bằng gì?" [Bố/mẹ đèo] [Ông bà đưa] [Xe đưa đón] [Con tự đi bộ/đạp xe] | Bố mẹ | Trẻ dưới 12 tuổi tự đạp xe ngoài đường: hỏi lại có người lớn đi cùng không (G2) |
-| DV-B05 | Thời gian di chuyển theo từng đoạn | đoạn (từ đâu → đến đâu) → phút, kể cả chờ đón | L G | **Không có mặc định.** Đoạn thiếu thì khoảng hở bị khóa (DV-R12) | Hỏi theo DV-R11: "Từ trường đến lớp tiếng Anh mất khoảng bao lâu, tính cả lúc chờ đón?" [Dưới 10 phút] [10–20 phút] [20–40 phút] [Trên 40 phút] | Bố mẹ | Chọn mức thì Pal dùng **cận trên** của mức; bố mẹ sửa được thành số cụ thể |
+| DV-B05 | Thời gian di chuyển theo từng đoạn | đoạn (từ đâu → đến đâu) → phút, kể cả chờ đón | L G | **15 phút mỗi chiều, chỉ là tạm tính** (DV-R12); nhắc bố mẹ tới khi có số thật | Hỏi theo DV-R11: "Từ trường đến lớp tiếng Anh mất khoảng bao lâu, tính cả lúc chờ đón?" [Dưới 10 phút] [10–20 phút] [20–40 phút] [Trên 40 phút] | Bố mẹ | Chọn mức thì Pal dùng **cận trên** của mức; bố mẹ sửa được thành số cụ thể |
 | DV-B06 | Mức chi cho hoạt động | `co_san` / `ton_it` / `co_the_chi_lop_hoc` | G | `ton_it`; ghi giả định | "Với hoạt động ngoài giờ, bố mẹ muốn Pal gợi ý loại nào?" [Có sẵn ở nhà] [Tốn ít] [Có thể đăng ký lớp] | Bố mẹ | Không hỏi thu nhập |
 | DV-B07 | Môi trường, dụng cụ có sẵn | danh sách | G | Cơ bản (trong nhà, giấy bút) | "Nhà mình có sẵn chỗ hoặc đồ nào sau đây?" [Sân, công viên gần] [Xe đạp] [Bàn cờ, board game] [Dụng cụ vẽ] | Bố mẹ | — |
 | DV-B08 | Loại tài khoản | subscribe / không | L T | Hệ thống tự biết | — | — | — |
@@ -141,7 +143,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-C02 | Học thêm, CLB, hoạt động ngoài nhà | tên, ngày trong tuần, **giờ bắt đầu, giờ kết thúc**, địa điểm, khóa (từ ngày đến ngày; lớp chỉ học hè thì ghi rõ, QD-76), **đi lại** | L | — (bắt buộc; "không có" là một câu trả lời) | "Con có đi học thêm hay CLB nào không?" Khi có: hỏi ngay DV-B04, DV-B05 cho đoạn đến và đoạn về (DV-R11) | Có giờ kết thúc; có địa điểm thì phải có DV-B05 |
 | DV-C03 | Kỳ kiểm tra, nghỉ lễ, sự kiện gia đình | ngày | L | Lịch năm học của tỉnh (DV-A03) | Tự lấy; bố mẹ bổ sung | — |
 | DV-C04 | Việc cô giao có hạn | việc, hạn | L Đ | Không có | Con chụp sổ khi về nhà (G3) | Được làm trong khối bài tập buổi tối (DV-C06) |
-| DV-C05 | Giờ ngủ, giờ dậy hiện tại | giờ | L | Dậy trước giờ rời nhà 60 phút (ngày nghỉ muộn hơn 45 phút), số giờ ngủ theo tuổi; ghi giả định | "Con thường đi ngủ và dậy lúc mấy giờ?" | Kiểm với mức khuyến nghị (C1) và ngưỡng cứng (DV-B09); dưới C1 thì dòng trạng thái, không chặn; dưới ngưỡng cứng thì hỏi lại |
+| DV-C05 | Giờ ngủ, giờ dậy hiện tại | giờ | L | Dậy trước giờ rời nhà 60 phút, **không muộn hơn 7:00** (con học ca chiều vẫn dậy buổi sáng; QD-84, chờ duyệt); ngày nghỉ muộn hơn 45 phút; số giờ ngủ theo tuổi; ghi giả định | "Con thường đi ngủ và dậy lúc mấy giờ?" | Kiểm với mức khuyến nghị (C1) và ngưỡng cứng (DV-B09); dưới C1 thì dòng trạng thái, không chặn; dưới ngưỡng cứng thì hỏi lại |
 | DV-C06 | Khối bài tập buổi tối | giờ bắt đầu, thời lượng, theo ngày | L | Theo G4: sau bữa tối, độ dài theo F4 và cấp học; ghi giả định | "Con thường làm bài tập lúc mấy giờ, khoảng bao lâu?" | Là lịch cố định hằng ngày (mức ưu tiên 1, QD-35); có phục hồi trước khối |
 | DV-C07 | Con đang ở đâu trong mỗi khoảng trống | ở nhà / gần trường / gần lớp học thêm / trên đường / nơi khác | G | Suy từ địa điểm của khối trước và khối sau; ghi giả định | Không hỏi riêng; chỉ hỏi khi không suy được ("Lúc 17:00–17:40 con ở đâu?") | Dùng cho yếu tố địa điểm khi lấp khoảng trống (spec 5.11) |
 
@@ -174,7 +176,7 @@ Mỗi lượt tối đa 3 câu có nút. Dừng ngay khi đủ cho tính năng b
 | 1 | DV-A01 (hoặc DV-A02) · DV-A05 · DV-A04 | Gợi ý cho khoảng bố mẹ đang hỏi (nếu biết chế độ trông và nơi con ở) |
 | 2 | DV-B02 cho khoảng đang xét · DV-B03 · DV-A06 | Gợi ý đầy đủ, có nét con thích |
 | 3 (nếu cần lịch) | DV-C01 (ảnh, giờ đón) · DV-C02 | Khung lịch tuần |
-| 3b (ngay khi DV-C02 có lịch ngoài nhà) | DV-B05 đoạn đến · DV-B05 đoạn về · DV-B04 | Di chuyển, khoảng nghỉ; mở khóa các khoảng hở |
+| 3b (ngay khi DV-C02 có lịch ngoài nhà) | DV-B05 đoạn đến · DV-B05 đoạn về · DV-B04 | Di chuyển, khoảng nghỉ; thay số tạm tính |
 | 3c (nếu cần lịch, từ lớp 1) | DV-A13: bơi · danh sách thử nhanh · DV-A12 kỹ năng bố mẹ coi trọng · DV-A15 · DV-A16 | Biết con đã có gì, chọn đợt đầu |
 | 4 (nếu cần lịch) | DV-B02 các khung còn lại · DV-C05 · DV-C06 | Đề xuất lịch (chỉ DV-B02 là bắt buộc) |
 | Sau | DV-A03, DV-B06, DV-B07, DV-B11, DV-B12, DV-A12 | Hỏi dần khi gợi ý cần đến; trước đó dùng mặc định |
@@ -191,14 +193,14 @@ Pal trả về một khối kiểm (không hiện nguyên cho bố mẹ):
 tinh_nang: goi_y_khoang_trong | de_xuat_lich | dong_trang_thai | thay_doi_dot_xuat | chuyen_giai_doan | he
 ket_qua: du | du_voi_gia_dinh | thieu
 thieu: [DV-…]                      # trường bắt buộc còn thiếu
-khoang_bi_khoa: [{tu: "16:00 trường", den: "16:30 trung tâm TA", ly_do: "chưa có DV-B05"}]
+khoang_bi_khoa: []                 # từ QD-85 luôn rỗng
 cau_hoi_tiep: [DV-…]               # tối đa 3, theo thứ tự mục 4
 gia_dinh: [{truong: DV-…, gia_tri: …, ly_do: "chưa hỏi"}]
 ```
 
 Với bố mẹ, Pal nói:
 - **Thiếu:** "Để gợi ý cho khung giờ này, Pal cần biết thêm…" kèm các câu hỏi.
-- **Có khoảng bị khóa:** "Từ 16:00 đến 16:30 Pal chưa xếp gì, vì chưa biết con đi từ trường đến lớp tiếng Anh mất bao lâu." kèm câu hỏi DV-B05.
+- **Đường đi đang tạm tính:** "Chưa rõ đi đến trường và lớp tiếng Anh mất bao lâu nên mình tạm tính 15 phút mỗi chiều. Bố mẹ cho mình biết thời gian thật để lịch sát hơn nhé."
 - **Đủ với giả định:** chạy, cuối câu trả lời ghi một dòng "Pal đang giả định: … (bố mẹ sửa được)".
 
 ---

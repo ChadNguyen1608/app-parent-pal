@@ -52,7 +52,7 @@ test('biết sẵn nhiều thì hỏi ít hơn; biết đủ thì không hỏi c
   assert.ok(kq.yeuCau);
 });
 
-test('có lớp học thêm thì mới hỏi giờ và đi lại; bố mẹ chưa biết đi lại thì để trống khoảng đó, không coi là 0', () => {
+test('có lớp học thêm thì mới hỏi giờ và đi lại; bố mẹ chưa biết đi lại thì tạm tính 15 phút, không coi là 0', () => {
   const hs = trong(7);
   hoiToiKhiDu(hs);
   hs.cacCon[0].lopNgoai = [{ id: 'l', ten: 'Vẽ', loai: 'nang_khieu', ngay: 1, diaDiem: 'trung_tam' }];
@@ -60,8 +60,8 @@ test('có lớp học thêm thì mới hỏi giờ và đi lại; bố mẹ chư
   Object.assign(hs.cacCon[0].lopNgoai[0], { batDau: h(17, 30), ketThuc: h(18, 30), diDen: null, diVe: null });
   const kq = kiemHoSo(hs);
   assert.equal(kq.yeuCau!.cacCon[0].lopNgoai[0].diDen, null);
-  assert.ok(kq.giaDinh.some((x) => x.truong === 'DV-B05'));
-  assert.ok(xepLich(kq.yeuCau!).phuongAn[0].tuan[0].con.c[1].khoi.some((k) => k.loai === 'khoa'));
+  assert.ok(kq.giaDinh.some((x) => x.truong === 'DV-B05' && x.giaTri === 15));
+  assert.ok(xepLich(kq.yeuCau!).phuongAn[0].tuan[0].con.c[1].khoi.some((k) => k.loai === 'di_chuyen' && k.den === h(17, 30) && k.tu === h(17, 15)));
 });
 
 test('dưới 6 tuổi không hỏi bơi; lớp lệch tuổi và giờ ngủ quá ngắn thì hỏi lại', () => {
@@ -94,7 +94,7 @@ test('bố mẹ chưa rõ thì không hỏi lại, vẫn xếp được và ghi 
   assert.ok(!kq.nenHoiThem.some((q) => [...c.chuaRo!, ...hs.giaDinh.chuaRo!].includes(q.truong)));
   assert.ok(['DV-C05', 'DV-B05', 'DV-B06', 'DV-A03'].every((x) => kq.giaDinh.some((g) => g.truong === x)));
   const r = xepLich(kq.yeuCau!);
-  assert.ok(r.phuongAn[0].tuan[0].con.c[0].khoi.some((k) => k.loai === 'khoa'), 'chưa rõ đi lại thì để trống');
+  assert.ok(r.phuongAn[0].tuan[0].con.c[0].khoi.every((k) => k.loai !== 'khoa') && r.trangThai.some((t) => t.ma === 'di_lai_tam_tinh'), 'chưa rõ đi lại thì tạm tính và nhắc');
   assert.ok(r.muaSam.length > 0, 'chưa rõ tiền vẫn đề xuất đồ nên mua');
 });
 

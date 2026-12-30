@@ -7,6 +7,8 @@
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **v0.13, bổ sung lần 4 (28/12, D-123):** đi lại chưa rõ thì tạm tính 15 phút (QD-85).
+- **v0.13, bổ sung lần 3 (28/12, D-122, chờ duyệt):** sửa lỗi tìm ra khi thử 500 ca. Giờ dậy theo lớp buổi sáng và mức giả định muộn nhất 7:00 (QD-84). Các lỗi mã: bữa ăn khi con đi thẳng từ trường tới lớp, bài tập cuối tuần chia tối và ban ngày (QD-62), mầm non không có giờ học ở nhà, tải của việc nhìn màn hình (F2), hoạt động ngày mưa theo Tuổi Phù Hợp (QD-59), sách mượn được thì không tính vượt chi.
 - **v0.13, bổ sung lần 2 (27/12, D-121):** việc con thích mà cũng rèn mục tiêu xếp trước (QD-78; 4.6); lịch bố mẹ khai chỉ đề xuất, không tự đổi, thêm đề xuất bỏ giờ học tối (QD-79; 5.11); ưu tiên chơi với bạn, bớt màn hình khi con cận (QD-80, QD-81; 4.6); chuyên đề có câu hỏi riêng (QD-82; 5.15); bảng ghi thiếu sót của kho (QD-83).
 - **v0.13, bổ sung (27/12, D-120):** kiểm đầu vào còn 5 mục bắt buộc, bố mẹ chưa rõ mục khác vẫn xếp lịch; dùng môn khó và vấn đề hiện tại của con (QD-77; `algo.dau-vao-goi-y-xep-lich.md` mục 0).
 - **v0.13 (27/12, D-111, D-112):** nhà đặt rèn luyện cao thì có thêm hoạt động (QD-66, duyệt 27/12; 5.11); du học mặc định 18 tuổi, có mốc IELTS (QD-67; 5.15). Thay bản v0.10 của PR #159, viết lại theo Family bar mới.
@@ -333,7 +335,7 @@ khoảng trống dùng được
   − phần sàn rơi vào khoảng đó (C2 phục hồi sau giờ học; nghỉ 15–30 phút giữa hai khối học thuần)
 ```
 
-- Hai khối ở hai địa điểm khác nhau mà **chưa có thời gian di chuyển**: khoảng hở **bị khóa**, không xét tiếp; hiện dòng trạng thái và hỏi bố mẹ (DV-R11, DV-R12).
+- Hai khối ở hai địa điểm khác nhau mà **chưa có thời gian di chuyển**: **tạm tính 15 phút mỗi chiều**, trừ khỏi khoảng hở rồi xét tiếp; hiện dòng nhắc bố mẹ (DV-R11, DV-R12, QD-85).
 - Khoảng trống dùng được **âm** hoặc không đủ cho sàn (ví dụ tan học rồi đi thẳng học thêm, không đủ 15 phút phục hồi): dòng trạng thái cam kèm 1–2 phương án (ăn nhẹ trên đường, đổi giờ lớp, đổi người đưa đón). Không tự bỏ lớp, không tự rút sàn (C2).
 
 **Bước 2. Xét 3 yếu tố** để biết nên lấp bằng gì:
@@ -381,7 +383,7 @@ khoảng trống dùng được
 - Ở chế độ tự xếp, các quy tắc trên chỉ hiện thành dòng trạng thái; bố mẹ quyết.
 
 **Ví dụ:** tan học 16:00, học tiếng Anh 16:30 ở trung tâm.
-- Chưa có thời gian di chuyển: khoảng 16:00–16:30 bị khóa; dòng trạng thái hỏi bố mẹ.
+- Chưa có thời gian di chuyển: 16:15–16:30 là đi đường (tạm tính), 16:00–16:15 để con nghỉ; có dòng nhắc bố mẹ.
 - Bố mẹ trả lời 10–20 phút: Pal dùng 20 phút (cận trên). Còn 10 phút, chưa đủ 15 phút phục hồi (C2): dòng trạng thái cam kèm phương án. Không gợi ý gì trong khoảng này.
 
 ### 5.12 Thứ tự ưu tiên khi các khối tranh nhau (QD-35)
@@ -643,6 +645,8 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-81 | (27/12, D-121) Con cận (bố mẹ khai): không tự gợi ý việc nhìn màn hình là chính, ưu tiên ngoài trời |
 | QD-82 | (27/12, D-121) Thông tin mà chuyên đề bố mẹ nhắc tới cần đến (ví dụ tỉnh, khi nhắm trường chất lượng cao) thì phải hỏi lại. Thông tin thiếu mà không quan trọng thì giả định và ghi rõ (DV-R05) |
 | QD-83 | (27/12, D-121) Nội dung kho chưa có thì ghi vào bảng thiếu sót để bổ sung dần trong open beta: `Database-design-document/spec-bang-thieu-sot-kho.md` |
+| QD-84 | (28/12, D-122, **chờ duyệt**) Lớp bố mẹ đã khai luôn được giữ: ngày có lớp buổi sáng con dậy trước giờ rời nhà 45 phút, có báo cho bố mẹ. Chưa khai giờ ngủ thì giờ dậy giả định không muộn hơn 7:00, kể cả con học ca chiều |
+| QD-85 | (28/12, D-123, đã duyệt) Chưa rõ thời gian đi lại thì **tạm tính 15 phút mỗi chiều**, ghi rõ trên khối đi đường và nhắc bố mẹ một dòng cho mỗi con. Thay phần khóa khoảng hở của QD-32 |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 

@@ -3,17 +3,17 @@ import { tenHienThi } from './ten.ts';
 import { cheDoTapThe, dienTapThe } from './choi-tap-the.ts';
 import { giaCua, moSo } from './chi-phi.ts';
 import { lapMoc } from './moc.ts';
-import { chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
+import { diDenLop, diVeLop, PHUT_DI_TAM, chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
 import type { Ngay } from './dat-khoi.ts';
 import type { LoaiTuan } from './khung.ts';
-import { ghiAnhEm, lyDoLoai, thuTuBienThe, tuXepDuoc, VUOT_CHI } from './loc-cung.ts';
+import { ghiAnhEm, lyDoLoai, phuHop, thuTuBienThe, tranhManHinh, tuXepDuoc, VUOT_CHI } from './loc-cung.ts';
 import { giaiDoanO, thoiLuong } from './chon-hoat-dong.ts';
 import { khungTod } from './dat-khoi.ts';
 import { deXuatChoi, deXuatNgu, goiYLopHe } from './de-xuat.ts';
 import { danhSach, goiYBoi, HOP, noiDungHop, thieuBatBuoc, tomTat } from './ky-nang.ts';
 import { mucTieu, type MucTieuTrong } from './muc-tieu.ts';
-import { MAN_HINH, mucCua, sucChua, tinhThung } from './thung.ts';
+import { mucCua, sucChua, tinhThung } from './thung.ts';
 import { dungTuan, khoaMuc, type ConTuan, type KhoaTuan } from './tuan-mau.ts';
 import type { HoSoCon, HoatDongKeHoach, KeHoachCon, KetQua, Khoi, NgayKetQua, NgayTuan, PhuongAn, TrangThai, YeuCau } from './types.ts';
 
@@ -52,11 +52,11 @@ function ngayMua(yc: YeuCau, c: HoSoCon, ds: KhoiTrong[]): KhoiTrong[] {
     if (!k.bienThe || (k.loai !== 'hoat_dong' && k.loai !== 'nep') || k.diaDiem !== 'noi_khac') return k;
     const b = kho().bienThe.get(k.bienThe)!;
     const u = [b.phuong_an_mua, 'HD01-16'].flatMap((ma) => (ma ? thuTuBienThe(c, yc.giaDinh, ma.split(':')[0]) : []))
-      .find((x) => tuXepDuoc(yc.giaDinh, x.bt) && x.bt.location !== 'ngoai_troi' && !daCo.has(x.bt.ma_hd)
+      .find((x) => tuXepDuoc(yc.giaDinh, x.bt) && phuHop(c, x.bt) < 2 && !tranhManHinh(c, x.bt) && x.bt.location !== 'ngoai_troi' && !daCo.has(x.bt.ma_hd)
         && khungTod(x.bt.tod).some(([tu, den]) => k.tu >= tu && k.tu < den) && thoiLuong(c, x.bt).toiThieu <= k.den - k.tu);
     if (!u) return khoi(k.tu, k.den, 'choi_tu_do', 'Chơi tự do trong nhà', { o: 'nha', lyDo: 'Trời mưa nên chuyển thành chơi trong nhà.' });
     daCo.add(u.bt.ma_hd);
-    return { ...k, bienThe: u.bt.ma, ten: tenHienThi(u.bt), diaDiem: 'nha' as const, loaiTai: (u.bt.loai_tai ?? k.loaiTai) as KhoiTrong['loaiTai'], luaChon: [], lyDo: `Trời mưa nên đổi sang hoạt động trong nhà.${u.dieuKien ? ` Điều kiện khi thử: ${u.dieuKien}.` : ''}` };
+    return { ...k, bienThe: u.bt.ma, ten: tenHienThi(u.bt), diaDiem: 'nha' as const, loaiTai: (u.bt.loai_tai ?? k.loaiTai) as KhoiTrong['loaiTai'], honHop: [u.bt.hon_hop_ren_luyen ?? 30, u.bt.hon_hop_giai_tri ?? 60, u.bt.hon_hop_nghi ?? 10] as KhoiTrong['honHop'], luaChon: [], lyDo: `Trời mưa nên đổi sang hoạt động trong nhà.${u.dieuKien ? ` Điều kiện khi thử: ${u.dieuKien}.` : ''}` };
   });
 }
 
@@ -85,7 +85,6 @@ function phuongAn(yc: YeuCau, ten: PhuongAn['ten'], tuanLoai: LoaiTuan[], mau: (
         for (const k of n.ds) {
           if (nhe && k.loai === 'hoat_dong' && (k.uuTien ?? 5) >= 4 && !giu.has(k)) continue;
           const moi: KhoiTrong = { ...k, honHop: [...k.honHop], ...(k.luaChon ? { luaChon: k.luaChon.map((x) => ({ ...x })) } : {}), ...(k.cungCon ? { cungCon: [...k.cungCon] } : {}) };
-          if (MAN_HINH.has(k)) MAN_HINH.add(moi);
           // Hết đợt thì thôi việc hằng ngày của đợt.
           if (k.cuaDot) { const dot = mts.get(c.id)!.dots.find((x) => x?.ma === k.cuaDot)!; if ((dem.get(`${c.id}|${dot.ma}`) ?? 0) >= dot.so_tuan * dot.buoi_moi_tuan) continue; }
           if (k.bienThe?.startsWith(HOP)) moi.noiDung = noiDungHop(c, w);
@@ -218,8 +217,8 @@ function trungDuaDon(yc: YeuCau): TrangThai[] {
       const nguoiLon = l.aiDua ? l.aiDua === 'nguoi_lon' : !(c.lop >= 6 && (l.cachDi === 'dap_xe' || l.cachDi === 'di_bo'));
       if (!nguoiLon) return [];
       return [
-        ...(l.diDen ? [{ c: c.id, tu: l.batDau - l.diDen, den: l.batDau, gom: `di|${l.ten}|${l.batDau}|${l.diDen}`, lop: l.ten }] : []),
-        ...(l.diVe ? [{ c: c.id, tu: l.ketThuc, den: l.ketThuc + l.diVe, gom: `ve|${l.ten}|${l.ketThuc}`, lop: l.ten }] : []),
+        ...(diDenLop(l) ? [{ c: c.id, tu: l.batDau - diDenLop(l), den: l.batDau, gom: `di|${l.ten}|${l.batDau}|${diDenLop(l)}`, lop: l.ten }] : []),
+        ...(diVeLop(l) ? [{ c: c.id, tu: l.ketThuc, den: l.ketThuc + diVeLop(l), gom: `ve|${l.ten}|${l.ketThuc}`, lop: l.ten }] : []),
       ];
     })).sort((a, b) => a.tu - b.tu);
     for (const x of ds) {
@@ -234,12 +233,23 @@ function trungDuaDon(yc: YeuCau): TrangThai[] {
   return ra;
 }
 
+/** Nhắc bố mẹ những chặng đang tạm tính, mỗi con một dòng (QD-85). */
+function nhacDiLai(yc: YeuCau): TrangThai[] {
+  return yc.cacCon.flatMap((c) => {
+    const lop = [...new Set(c.lopNgoai.filter((l) => l.diaDiem !== 'nha' && (l.diDen === null || l.diVe === null)).map((l) => `"${l.ten}"`))];
+    const noi = [...(c.diTruong === null && c.truong.some(Boolean) ? ['trường'] : []), ...(lop.length ? [`lớp ${lop.join(', ')}`] : [])];
+    return noi.length ? [{ muc: 'cam' as const, ma: 'di_lai_tam_tinh', con: c.id, noiDung: `Chưa rõ đi đến ${noi.join(' và ')} mất bao lâu nên mình tạm tính ${PHUT_DI_TAM} phút mỗi chiều. Bố mẹ cho mình biết thời gian thật để lịch sát hơn nhé.`, phuongAn: ['Nhập thời gian đi mỗi chiều', 'Giữ 15 phút'] }] : [];
+  });
+}
+
 function kiemDauVao(yc: YeuCau): { thieu: string[]; hoi: string[]; giaDinh: KetQua['giaDinh'] } {
   const thieu: string[] = [], hoi: string[] = [], giaDinh: KetQua['giaDinh'] = [];
   for (const c of yc.cacCon) {
-    if (c.diTruong === null && c.truong.some(Boolean)) { thieu.push(`${c.id}.diTruong`); hoi.push('Đi từ nhà đến trường mất khoảng bao lâu mỗi chiều?'); }
+    // Chưa rõ đi lại không chặn lịch: tạm tính, ghi giả định và vẫn hỏi (QD-85).
+    const tam = (truong: string) => giaDinh.push({ truong, giaTri: PHUT_DI_TAM, lyDo: `Chưa rõ thời gian đi lại nên tạm tính ${PHUT_DI_TAM} phút mỗi chiều.` });
+    if (c.diTruong === null && c.truong.some(Boolean)) { tam(`${c.id}.diTruong`); hoi.push('Đi từ nhà đến trường mất khoảng bao lâu mỗi chiều?'); }
     for (const l of c.lopNgoai) {
-      if (l.diaDiem !== 'nha' && (l.diDen === null || l.diVe === null)) { thieu.push(`${c.id}.lopNgoai.${l.id}.diChuyen`); hoi.push(`Đi và về lớp "${l.ten}" mất khoảng bao lâu?`); }
+      if (l.diaDiem !== 'nha' && (l.diDen === null || l.diVe === null)) { tam(`${c.id}.lopNgoai.${l.id}.diChuyen`); hoi.push(`Đi và về lớp "${l.ten}" mất khoảng bao lâu?`); }
     }
   }
   const g = yc.giaDinh;
@@ -374,11 +384,10 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
   }
 
   // Con thích mà nhà chưa có đồ thì đề xuất mua, nêu giá (D-107).
-  const nghin = (g: [number, number]) => `${g[0]}.000–${g[1]}.000đ`.replace(/\b(\d+)(\d{3})\.000/g, '$1.$2.000');
+  const nghin = (g: [number, number]) => (g[0] ? `${g[0]}.000–${g[1]}.000đ` : `0–${g[1]}.000đ`).replace(/\b(\d+)(\d{3})\.000/g, '$1.$2.000');
   for (const m of r.so.mua) if (m.soThich) themTt({ muc: 'cam', ma: 'de_xuat_mua', con: m.con, noiDung: `Con thích "${m.ten}". Nên mua ${m.mon.toLowerCase()}, khoảng ${nghin(m.gia)}${m.moiThang ? ' mỗi tháng' : ', mua một lần'}.${m.trongNganSach ? '' : ' Khoản này vượt mức chi đã đặt, nên lịch tạm dùng hoạt động gần giống.'}`,
     phuongAn: m.trongNganSach ? ['Mua trước buổi đầu', 'Nhà đã có thì bấm "Đã có"'] : ['Mua và đổi lịch sang hoạt động con thích', 'Mượn hoặc mua đồ cũ', 'Để sang tháng sau'] });
 
-  const biKhoa = yc.cacCon.flatMap((c) => r.mau(0).get(c.id)!.ngay.flatMap((n) => n.biKhoa.map((b) => ({ con: c.id, ngay: n.d, ...b }))));
   const lyDoNhatKy: string[] = [], duLieuNhap = new Set<string>();
   for (const c of yc.cacCon) {
     for (const s of c.sucKhoe) if (s.nguon !== 'bo_me_noi') lyDoNhatKy.push(`${c.id}: bỏ qua thông tin sức khỏe "${s.loai}" vì không do bố mẹ khai.`);
@@ -400,7 +409,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
   const phuong = r.canBang ? thuNhanh ? [r.canBang] : [r.canBang, phuongAn(yc, 'nhe', tuanLoai, r.mau, mts)] : [];
   const met = yc.cacCon.some((c) => Object.values(c.hoiTham ?? {}).includes('rat_met'));
   return {
-    kiem: { ketQua: thieu.length ? 'thieu' : giaDinh.length ? 'du_voi_gia_dinh' : 'du', thieu, cauHoiTiep: hoi, khoangBiKhoa: biKhoa },
+    kiem: { ketQua: thieu.length ? 'thieu' : giaDinh.length ? 'du_voi_gia_dinh' : 'du', thieu, cauHoiTiep: hoi, khoangBiKhoa: [] },
     giaDinh,
     mucTieu: yc.cacCon.map((c) => mts.get(c.id)!.raNgoai),
     kyNang: yc.cacCon.map((c) => tomTat(c, r.canBang?.tuan.find((t) => t.loai === 'thuong')?.con[c.id])),
@@ -410,7 +419,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     hoiMoiTuan: r.hoi,
     ...(sub ? { chonSan: tuanLoai[0] === 'thi' || met ? 'nhe' as const : 'can_bang' as const } : {}),
     keHoach: r.keHoach,
-    trangThai: gopTrangThai(trangThai),
+    trangThai: gopTrangThai([...trangThai, ...nhacDiLai(yc)]),
     deSau: sub ? deSau : [],
     muaSam: r.so.mua,
     ...(yc.giaDinh.nganSachThang === undefined ? {} : { nganSach: { moiThang: yc.giaDinh.nganSachThang, thang: [...new Set(tuanLoai.map((_, w) => Math.floor(w / 4)))].map((t) => ({ thang: t, chi: r.so.daChi(t) })) } }),

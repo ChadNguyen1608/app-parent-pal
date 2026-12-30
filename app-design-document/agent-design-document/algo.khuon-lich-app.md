@@ -26,7 +26,7 @@ Không có số câu cố định. Trường nào bắt buộc và hỏi theo th
 - Bố mẹ đã nói trước đó thì không hỏi lại. Nhà chưa có lớp học thêm thì không hỏi giờ lớp và đường đi của lớp.
 - `cauHoiTiep` có thể kèm câu tùy chọn (`batBuoc: false`); bố mẹ bỏ qua được.
 - `nenHoiThem` là câu hỏi dần về sau, không chặn việc xếp lịch.
-- Bố mẹ trả lời "chưa biết" thời gian đi lại thì khoảng đó để trống. App không tự coi là 0 phút.
+- Bố mẹ trả lời "chưa biết" thời gian đi lại thì app tạm tính 15 phút mỗi chiều và nhắc bố mẹ sửa lại (QD-85). App không tự coi là 0 phút.
 - Lớp lệch tuổi quá 1 năm, hoặc giờ ngủ dưới ngưỡng tối thiểu theo tuổi: hỏi lại, không tự sửa.
 
 ## 3. Khuôn lịch (`AppPlan`)

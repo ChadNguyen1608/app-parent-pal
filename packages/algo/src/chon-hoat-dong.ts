@@ -165,7 +165,7 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
     });
     // Sở thích phải thay hoặc chưa hợp: ghi lý do thật của chính hoạt động con thích.
     const viSao = uu === 4 && m.bt!.ma_hd !== goc.ma_hd ? lyDoLoai(c, g, goc) ?? 'cần đăng ký lớp hoặc đi đến nơi tổ chức' : null;
-    if (viSao) boQua(goc.ma, goc.tenHd, 4, `Chưa xếp vì ${viSao}; thử thay bằng loại gần giống (${m.bt!.tenHd}).`);
+    if (viSao) boQua(goc.ma, goc.tenHd, 4, `Chưa xếp vì ${viSao}; thử thay bằng loại gần giống (${m.ten}).`);
     can.push({ ...m, thay });
   };
   for (const h of c.dangChay) { const gd = giaiDoanO(h, tuan); nguoiDung(h.bienThe, 'ho_tro', 3, gd.ma, gd.nhip); }

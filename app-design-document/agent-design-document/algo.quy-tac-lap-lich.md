@@ -22,7 +22,7 @@ Cập nhật: 27/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill 
 - Sàn là ràng buộc của công cụ tự động xếp lịch; bố mẹ sửa tay thì chỉ hiện dòng trạng thái, trừ ngưỡng cứng giờ ngủ (A1, mở đầu mục C).
 - C1: thêm ngưỡng cứng giờ ngủ theo cấp học và vùng du di; ô Ngủ nhận số dưới mức khuyến nghị (thay phần "lịch luôn xếp ngủ ≥ sàn" của D-02). C2, C6: vùng du di. C3: hai khối học thuần nghỉ 15–30′; di chuyển không tính là nghỉ.
 - D: Standard bar và Family bar (tỷ lệ, chỉ tài khoản subscribe); ăn uống và vệ sinh nằm ngoài tỷ lệ.
-- E1: thời gian di chuyển bắt buộc; E7: thay đổi đột xuất là đề xuất để bố mẹ duyệt.
+- E1: thời gian di chuyển phải hỏi, chưa rõ thì tạm tính 15 phút; E7: thay đổi đột xuất là đề xuất để bố mẹ duyệt.
 - F2, F3: bỏ nhãn tải một giá trị, thay bằng hỗn hợp và thùng tải (QD-37, phương án A). F8–F11 mới: khoảng trống dùng được, thứ tự ưu tiên, vòng đời hoạt động, nhà nhiều con.
 - G4: khối bài tập buổi tối là lịch cố định. L3: mọi chỉnh sửa của con qua bố mẹ duyệt. O: sửa `ngu`, `cao_lien`, thêm `khoa_di_chuyen`. Q: bỏ tỷ lệ cứng, ô "bù" thay bằng nhóm B theo đợt.
 - S6, S7, B3: thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (D-89, QD-39).
@@ -140,7 +140,7 @@ Standard bar mặc định khác theo tuổi [MĐ] (ăn uống và vệ sinh ch�
 
 | ID | Quy tắc |
 |---|---|
-| E1 | Khung "Hoạt động của con" chứa lớp học thêm, tập luyện, năng khiếu hằng tuần. Mỗi mục gồm: tên, loại (học thêm / tập luyện / năng khiếu / khác), các thứ trong tuần, giờ bắt đầu và kết thúc, đi lại (phút, cả đi và về), địa điểm, ghi chú. Lịch ở ngoài nhà thì **đi lại là bắt buộc**: Pal hỏi ngay khi bố mẹ thêm lịch đó, nhận khoảng (ví dụ 10–20′, công cụ dùng cận trên) và cách đi (đèo, tự đạp xe, đi bộ). Chưa có thì khoảng hở trước và sau lịch đó **bị khóa**, không coi là thời gian trống (QD-32). |
+| E1 | Khung "Hoạt động của con" chứa lớp học thêm, tập luyện, năng khiếu hằng tuần. Mỗi mục gồm: tên, loại (học thêm / tập luyện / năng khiếu / khác), các thứ trong tuần, giờ bắt đầu và kết thúc, đi lại (phút, cả đi và về), địa điểm, ghi chú. Lịch ở ngoài nhà thì **phải tính đi lại**: Pal hỏi ngay khi bố mẹ thêm lịch đó, nhận khoảng (ví dụ 10–20′, công cụ dùng cận trên) và cách đi (đèo, tự đạp xe, đi bộ). Chưa có thì **tạm tính 15 phút mỗi chiều**, ghi rõ là tạm tính và nhắc bố mẹ; không coi là 0 (QD-85, thay QD-32). |
 | E2 | Khi bố mẹ kể một hoạt động định kỳ, Pal tạo mục mới. Thiếu ngày hoặc giờ thì hỏi 1 câu, chưa ghi. Không tự thêm hoạt động bố mẹ chưa nói. Không tạo trùng. |
 | E3 | Đổi ngày giờ thì sửa; nghỉ hẳn thì xóa. Thay đổi chỉ trong tuần này (nghỉ một buổi, học bù) thì không sửa danh sách mà sửa lịch tuần đó. |
 | E4 | Đã có lịch tuần thì cùng lượt cập nhật các ngày bị ảnh hưởng (khối nhóm học thêm, gồm cả đi lại) và kiểm tra cân bằng. |
@@ -170,7 +170,7 @@ Standard bar mặc định khác theo tuổi [MĐ] (ăn uống và vệ sinh ch�
 
 | ID | Quy tắc | Căn cứ |
 |---|---|---|
-| G1 | Tính giờ dậy theo giờ phải có mặt ở trường, rồi lùi ra giờ tắt đèn. Thứ Hai phải đến sớm thì tối Chủ Nhật ngủ sớm tương ứng. | [NC] AASM |
+| G1 | Tính giờ dậy theo giờ phải có mặt ở trường, rồi lùi ra giờ tắt đèn. Thứ Hai phải đến sớm thì tối Chủ Nhật ngủ sớm tương ứng. Ngày nghỉ có lớp buổi sáng cũng vậy: dậy trước giờ rời nhà 45 phút để kịp ăn sáng, tối hôm trước ngủ sớm hơn, và báo cho bố mẹ (QD-84, chờ duyệt). | [NC] AASM |
 | G2 | Vận động buổi sáng 15–25′: khởi động, phần chính nhẹ, giãn cơ. Có phương án trong nhà. Trẻ dưới 12 tuổi đạp xe ngoài đường phải có người lớn đi cùng và đội mũ bảo hiểm. | [MĐ] |
 | G3 | Vừa về nhà: khối 10′ ghi lại việc được giao và hỏi thăm (Ổn / Hơi mệt / Rất mệt), rồi phục hồi 20–30′ (ăn nhẹ trước, rồi chơi tự do do con chọn, không giao việc, không màn hình). Con báo "Rất mệt" thì **app không tự đổi lịch** (D-10). App hỏi con có muốn nhắn bố mẹ đổi lịch không; nếu có thì đi qua bước đề xuất (L3), có điền sẵn gợi ý: phục hồi thêm khoảng 15′, bớt phần học theo định hướng của bố mẹ hôm đó. Câu nói với con không được hứa đổi lịch. | [NC] NT-01; thời lượng [MĐ] |
 | G4 | Buổi tối theo thứ tự: **khối bài tập buổi tối** (lịch cố định hằng ngày, ưu tiên mức 1 ở F9; việc cô giao trước, rồi học theo định hướng bố mẹ, rồi **con tự xem trước bài hôm sau** nếu mai đi học), việc 5′ của đợt nếu có, **soạn cặp ngay sau ôn bài**, tự do (màn hình nếu có, kết thúc ≥60′ trước giờ ngủ), vệ sinh, đọc sách 15′ và nhật ký 2–3 câu trên giấy, tắt đèn. **Cuối tuần cũng có khối học buổi tối** cho phiếu và học bổ sung (QD-62). Phần xem trước bài bỏ ở ngày đã Đầy, bố mẹ tắt được. | [NC] NT-06; còn lại [MĐ] |
@@ -259,7 +259,7 @@ Các kiểm tra này chạy trong app, không phụ thuộc Pal. Mã kiểm tra 
 | `ngu` | Từ tắt đèn đến giờ dậy hôm sau dưới mức khuyến nghị theo tuổi (dòng trạng thái); dưới ngưỡng cứng thì chặn (C1) | Có |
 | `phuc_hoi` | Sau giờ học ở trường, trừ di chuyển, chưa đủ phục hồi trước việc học | Có |
 | `cao_lien` | Hai khối học thuần nghỉ chưa đủ 15′, hoặc khoảng nghỉ chỉ là di chuyển (C3) | Có |
-| `khoa_di_chuyen` | Khoảng hở giữa hai địa điểm khác nhau chưa có thời gian di chuyển (E1) | Có |
+| `di_lai_tam_tinh` | Chưa rõ thời gian đi lại nên đang tạm tính 15 phút mỗi chiều; mỗi con một dòng (E1, QD-85) | Có |
 | `an_xa` | Hai lần ăn cách quá 5 giờ (6 tuổi: 4 giờ) | Có |
 | `truoc_gio_hoc` | Có khối học trước giờ đi học | Chỉ gửi cho Pal |
 | `tong_gio_hoc` | Tổng giờ học ở nhà vượt quỹ bố mẹ chọn quá 30′ | Chỉ gửi cho Pal |

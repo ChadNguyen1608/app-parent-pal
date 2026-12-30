@@ -5,7 +5,7 @@ import { soCua } from './chi-phi.ts';
 import { tranHocNha, viecHoc } from './family-bar.ts';
 import { tenHienThi } from './ten.ts';
 import { choDat, cheDo, ngoaiTroi, trongNha } from './loc-cung.ts';
-import { MAN_HINH, sucChua, tinhThung } from './thung.ts';
+import { sucChua, tinhThung } from './thung.ts';
 import type { Khung, LoaiTuan } from './khung.ts';
 import type { GiaDinh, HoSoCon, Khoi, NgayTuan } from './types.ts';
 
@@ -171,7 +171,7 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
         them(s); them(s + 15); them(s + 30); them(s + 60);
         for (const k of buaAn) them(tron5(k.den + 30));
         them(870); them(960); them(1140); them(1200);
-        for (const [x, y] of n.giu ?? []) { them(y); them(y + 5); them(x - dai); }
+        for (const [x, y] of n.giu ?? []) { them(y); them(y + 5); them(x - dai); them(y - dai); }
         for (const k of canNghi) { them(tron5(k.den + m.dem!)); them(k.tu - m.dem! - dai); }
         them(tron5(Math.min(tb, hi - dai) - 4));
       }
@@ -182,6 +182,8 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
       // Không vận động ngay sau bữa ăn [suy ra].
       if (!dung && buaAn.some((k) => tu >= k.tu && tu < k.den + 30)) continue;
       if ((m.loai !== 'nep' || m.tranhGiu) && n.giu?.some(([x, y]) => tu < y && den > x)) continue;
+      // Việc 5' phải chen vào giờ tự chơi thì đặt ở mép, chừa ít nhất 45' liền.
+      if (m.loai === 'nep' && n.giu?.some(([x, y]) => tu < y && den > x && y - x >= 45 && Math.max(tu - x, y - den) < 45)) continue;
       if (canNghi.some((k) => tu < k.den + m.dem! && den + m.dem! > k.tu)) continue;
       // Chơi tập thể luôn có 15' nghỉ trước và sau, kể cả khi ngày đã chật (QD-68).
       if (tapThe.some((k) => tu < k.den + 15 && den + 15 > k.tu)) continue;
@@ -200,7 +202,6 @@ export function datMuc(g: GiaDinh, c: HoSoCon, n: Ngay, m: Muc, dung?: { tu: num
         ...(bt ? { bienThe: bt.ma } : {}), ...(m.dot ? { dot: m.dot } : {}), ...(m.loai !== 'nep' ? { uuTien: m.uuTien } : {}),
         ...((m.canBoMe || (bt ? bt.can_nguoi_choi_cung === 'nguoi_lon' : c.lop <= 5)) ? { coNguoiLon: true } : {}),
       });
-      if (manHinh) MAN_HINH.add(k);
       const moi = [...n.ds];
       chen(moi, k);
       if (sc) {
@@ -238,7 +239,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
     for (let i = 0, con = tong; i < so; i++) { const x = Math.min(con, Math.ceil(tong / so / 5) * 5); ra.push(x); con -= x; }
     return ra.filter((x) => x > 0);
   };
-  const lyDo = 'Giờ học buổi tối gia đình đã khai.';
+  const lyDo = 'Giờ học ở nhà gia đình đã khai.';
   const viec = [`${n.diHoc ? 'Bài tập, việc cô giao' : 'Phiếu cuối tuần, học bổ sung'} ${dai}′`, ...(c.monKho?.length ? [`Mở đầu bằng một việc dễ khoảng 5′, rồi tới môn khó: ${c.monKho.join(', ')}`] : [])];
   /** Đặt một phiên vào chỗ sớm nhất theo thứ tự mốc; `sau` = phiên trước đã xong lúc nào. */
   const dat = (l: number, sau: number): number | null => {
@@ -248,7 +249,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
         if (kh.o !== 'nha') continue;
         for (let t = tron5(Math.max(kh.tu, mong, san)); t + l <= kh.den; t += 5) {
           const moi = [...n.ds];
-          chen(moi, khoi(t, t + l, 'bai_tap', 'Giờ học buổi tối', { o: 'nha', uuTien: 1, lyDo, ...(dai && !sau ? { noiDung: viec } : {}) }));
+          chen(moi, khoi(t, t + l, 'bai_tap', t < 1020 ? 'Giờ học: bài tập' : 'Giờ học buổi tối', { o: 'nha', uuTien: 1, lyDo, ...(dai && !sau ? { noiDung: viec } : {}) }));
           if (viPhamC3(moi).length > soC3) continue;
           n.ds = moi;
           return t + l;
@@ -272,7 +273,23 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
     return true;
   };
   const sc = sucChua(c), day = () => !!sc && tinhThung(n.ds, n.khoiDiem).dinh >= sc;
-  if (xem && phutChoi(goc) - dai - xem >= (n.diHoc ? 45 : 120) && thu(dai + xem)) {
+  /** Ngày nghỉ, buổi tối không đủ cho cả khối: giữ phần vừa buổi tối, phần còn lại làm ban ngày (QD-62). */
+  const chia = (tong: number): boolean => {
+    if (n.diHoc) return thu(tong);
+    const cu = n.ds, ca = moc, tuToi = toi?.den ?? 1140, cuoiToi = Math.min(1440, ...cu.filter((k) => k.tu >= tuToi).map((k) => k.tu));
+    moc = [tuToi];
+    if (thu(tong)) { moc = ca; return true; }
+    for (let l = Math.floor(Math.min(tong - 15, cuoiToi - tuToi) / 5) * 5; l >= 20; l -= 5) {
+      moc = [tuToi];
+      if (!thu(l)) continue;
+      moc = ca.slice(1);
+      if (thu(tong - l)) { moc = ca; return true; }
+      n.ds = cu;
+    }
+    moc = ca;
+    return thu(tong);
+  };
+  if (xem && phutChoi(goc) - dai - xem >= (n.diHoc ? 45 : 120) && chia(dai + xem)) {
     if (!day()) {
       const k = n.ds.filter((x) => x.loai === 'bai_tap').pop()!;
       n.ds = n.ds.map((x) => (x === k ? { ...k, noiDung: [...(k.noiDung ?? []), `Xem trước bài ngày mai ${xem}′`] } : x));
@@ -280,7 +297,7 @@ export function datBaiTap(c: HoSoCon, n: Ngay): void {
     }
     n.ds = goc;
   }
-  if (!dai || thu(dai)) return;
+  if (!dai || chia(dai)) return;
   // Sau bữa tối không đủ thì bắt đầu từ chiều.
   const mocToi = moc;
   moc = [san];

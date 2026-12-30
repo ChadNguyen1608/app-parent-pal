@@ -1,4 +1,4 @@
-import type { HoSoCon, Khoi, NgayTuan } from './types.ts';
+import type { HoSoCon, Khoi, LopNgoai, NgayTuan } from './types.ts';
 
 export const NGAY: NgayTuan[] = [0, 1, 2, 3, 4, 5, 6];
 export const TEN_NGAY = ['thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu', 'thứ Bảy', 'Chủ nhật'];
@@ -12,6 +12,12 @@ export const capHoc = (c: HoSoCon): Cap => (c.lop <= 0 ? 'MN' : c.lop <= 5 ? 'TH
 export const nguongNgu = (c: HoSoCon): number => ({ MN: 480, TH: 480, THCS: 420, THPT: 360 })[capHoc(c)];
 /** Mức tối thiểu khuyến nghị; dưới 6 tuổi [suy ra] 10 giờ. */
 export const nguKhuyenNghi = (c: HoSoCon): number => (c.tuoi < 6 ? 600 : c.tuoi <= 12 ? 540 : 480);
+
+/** Bố mẹ chưa cho biết thời gian đi lại (null) thì tạm tính 15 phút mỗi chiều và nhắc bố mẹ (QD-85, thay DV-R12). */
+export const PHUT_DI_TAM = 15;
+export const diTruongCua = (c: Pick<HoSoCon, 'diTruong'>): number => c.diTruong ?? PHUT_DI_TAM;
+export const diDenLop = (l: Pick<LopNgoai, 'diDen'>): number => l.diDen ?? PHUT_DI_TAM;
+export const diVeLop = (l: Pick<LopNgoai, 'diVe'>): number => l.diVe ?? PHUT_DI_TAM;
 
 export const phutDai = (k: { tu: number; den: number }) => k.den - k.tu;
 export const tron5 = (p: number) => Math.ceil(p / 5) * 5;
