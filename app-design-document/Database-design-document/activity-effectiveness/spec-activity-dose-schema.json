@@ -1,0 +1,27 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"ParentBestPal Activity Dose Record",
+  "description":"Proposed research schema; not an application contract.",
+  "type":"object",
+  "required":["dose_record_id","activity_id","dose_type","date_or_period","frequency","duration","intensity","data_quality_status"],
+  "properties":{
+    "dose_record_id":{"type":"string"},
+    "activity_id":{"type":"string"},
+    "activity_session_id":{"type":["string","null"]},
+    "dose_type":{"type":"string","enum":["PRESCRIBED_DOSE","DELIVERED_DOSE","RECEIVED_DOSE"]},
+    "date_or_period":{"type":"string"},
+    "frequency":{"type":"object","properties":{"sessions":{"type":["number","null"],"minimum":0},"period_unit":{"type":"string","enum":["DAY","WEEK","MONTH","INTERVENTION"]}},"required":["period_unit"],"additionalProperties":false},
+    "duration":{"type":"object","properties":{"scheduled_minutes":{"type":["number","null"],"minimum":0},"active_minutes":{"type":["number","null"],"minimum":0},"session_minutes":{"type":["number","null"],"minimum":0},"intervention_weeks":{"type":["number","null"],"minimum":0}},"additionalProperties":false},
+    "intensity":{"type":"object","properties":{"method":{"type":["string","null"]},"value":{"type":["number","null"]},"unit":{"type":["string","null"]},"category":{"type":["string","null"]}},"additionalProperties":false},
+    "volume":{"type":"object","properties":{"value":{"type":["number","null"]},"unit":{"type":["string","null"]},"calculation_rule":{"type":["string","null"]}},"additionalProperties":false},
+    "progression":{"type":["string","null"]},
+    "recovery":{"type":["string","null"]},
+    "practice_quality":{"type":"object","properties":{"task_specificity":{"type":["string","null"]},"feedback_provided":{"type":["boolean","null"]},"active_repetitions":{"type":["number","null"],"minimum":0},"fidelity":{"type":["number","null"],"minimum":0,"maximum":1}},"additionalProperties":false},
+    "adherence":{"type":"object","properties":{"planned_exposure":{"type":["number","null"],"minimum":0},"received_exposure":{"type":["number","null"],"minimum":0},"unit":{"type":["string","null"]},"rate":{"type":["number","null"],"minimum":0,"maximum":1},"calculation_note":{"type":["string","null"]}},"additionalProperties":false},
+    "context":{"type":"object","properties":{"setting":{"type":["string","null"]},"provider_type":{"type":["string","null"]},"group_or_individual":{"type":["string","null"]},"accommodations":{"type":["string","null"]},"barriers":{"type":"array","items":{"type":"string"}}},"additionalProperties":false},
+    "data_quality_status":{"type":"string","enum":["VERIFIED","SELF_REPORTED","PARTIAL","MISSING","INVALID"]},
+    "source_of_record":{"type":["string","null"]},
+    "notes":{"type":"array","items":{"type":"string"}}
+  },
+  "additionalProperties":false
+}
