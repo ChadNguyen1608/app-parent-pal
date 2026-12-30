@@ -1,0 +1,27 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"ParentBestPal Activity Effectiveness Evaluation",
+  "description":"Proposed evaluation record; does not establish causality by itself.",
+  "type":"object",
+  "required":["evaluation_id","activity_id","target_id","outcome_indicator_id","design_type","population","follow_up","evidence_status"],
+  "properties":{
+    "evaluation_id":{"type":"string"},
+    "activity_id":{"type":"string"},
+    "target_id":{"type":"string"},
+    "outcome_indicator_id":{"type":"string"},
+    "assessment_protocol_version":{"type":["string","null"]},
+    "design_type":{"type":"string","enum":["INDIVIDUAL_PRE_POST","REPEATED_WITHIN_CHILD","SINGLE_CASE_EXPERIMENTAL","CONTROLLED_BEFORE_AFTER","INTERRUPTED_TIME_SERIES","RANDOMIZED_TRIAL","CLUSTER_RANDOMIZED_TRIAL","OBSERVATIONAL_COHORT"]},
+    "population":{"type":"object","required":["age_band","baseline_description"],"properties":{"age_band":{"type":"string"},"country_or_region":{"type":["string","null"]},"baseline_description":{"type":"string"},"sample_size":{"type":["integer","null"],"minimum":1}},"additionalProperties":false},
+    "intervention":{"type":"object","properties":{"planned_dose_ref":{"type":["string","null"]},"received_dose_summary":{"type":["string","null"]},"fidelity":{"type":["number","null"],"minimum":0,"maximum":1},"comparator":{"type":["string","null"]}},"additionalProperties":false},
+    "follow_up":{"type":"object","required":["timepoint"],"properties":{"timepoint":{"type":"string"},"baseline_measurements":{"type":["integer","null"],"minimum":0},"follow_up_measurements":{"type":["integer","null"],"minimum":0}},"additionalProperties":false},
+    "outcome":{"type":"object","properties":{"baseline_value":{"type":["number","null"]},"follow_up_value":{"type":["number","null"]},"change":{"type":["number","null"]},"effect_estimate":{"type":["number","null"]},"confidence_interval":{"type":["array","null"],"items":{"type":"number"},"minItems":2,"maxItems":2},"measurement_error_threshold":{"type":["number","null"]},"change_exceeds_measurement_error":{"type":["boolean","null"]}},"additionalProperties":false},
+    "confounders_considered":{"type":"array","items":{"type":"string"}},
+    "missing_data_handling":{"type":["string","null"]},
+    "risk_of_bias":{"type":["string","null"]},
+    "limitations":{"type":"array","items":{"type":"string"}},
+    "evidence_status":{"type":"string","enum":["COMPLETION_RECORDED","DOSE_RECORDED","OUTCOME_CHANGE_OBSERVED","TEMPORAL_ASSOCIATION","CONTRIBUTION_PLAUSIBLE","CAUSAL_EFFECT_SUPPORTED"]},
+    "reviewer_notes":{"type":["string","null"]},
+    "source_refs":{"type":"array","items":{"type":"string"}}
+  },
+  "additionalProperties":false
+}
