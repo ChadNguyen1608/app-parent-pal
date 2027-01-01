@@ -3,7 +3,7 @@ import { tenHienThi } from './ten.ts';
 import { capHoc, phienToiDa } from './chung.ts';
 import { kho, type BienThe, type GiaiDoan } from './du-lieu.ts';
 import { bacHoSo, bam, tranhManHinh, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
-import { bacNangLuc, daDatTot } from './diem-test.ts';
+import { bacNangLuc, daDatTot } from './theo-diem.ts';
 import { capTuongDong } from './tuong-dong.ts';
 import type { Muc } from './dat-khoi.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
@@ -82,12 +82,12 @@ export function khoUngVien(c: HoSoCon, g: GiaDinh): { bt: BienThe; dieuKien?: st
 const coChung = (a: Set<string> | undefined, b: Set<string>) => !!a && [...a].some((x) => b.has(x));
 export const renMucTieu = (mt: MucTieuTrong, maHd: string) => coChung(kho().primary.get(maHd), mt.yeuTo);
 
-/** Hoạt động rèn chính một Component con chưa đạt: hợp tuổi, gần sở thích trước, xoay theo chặng. */
+/** Hoạt động rèn chính một Component cần có buổi (QD-88): hợp tuổi, gần sở thích trước, xoay theo chặng. */
 export function buComponent(c: HoSoCon, g: GiaDinh, cmp: string, chang: number): MucTuan[] {
   const ds = hopTuoi(c, moiBienThe(c, g)).filter((u) => kho().compChinh.get(u.bt.ma_hd)?.has(cmp) && !u.bt.la_nep && !canRaNgoai(u.bt))
     .map((u) => ({ ...u, d: [phuHop(c, u.bt), bacNangLuc(c, u.bt), bacThich(c, u.bt), bacHoSo(c, u.bt), (bam(c, u.bt.ma_hd) + chang * 0x5bd1e995) >>> 0] }))
     .sort((a, b) => soSanh(a.d, b.d) || a.bt.ma.localeCompare(b.bt.ma));
-  return ds.map((u) => mucHoatDong(c, u.bt, 'ho_tro', 3, 'Bài test cho thấy con cần rèn thêm phần này.', 1, undefined, u.dieuKien));
+  return ds.map((u) => mucHoatDong(c, u.bt, 'ho_tro', 3, (c.diemThan?.[cmp] ?? 0) < 3 ? 'Bài test cho thấy con cần rèn thêm phần này.' : 'Con đã đạt mức cơ bản, tập đều để vững hơn.', 1, undefined, u.dieuKien));
 }
 
 /** Mọi biến thể Pal tự xếp được (kể cả biến thể không mặc định, để hợp chế độ trông). */

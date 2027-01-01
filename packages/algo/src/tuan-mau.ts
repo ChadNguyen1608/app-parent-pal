@@ -10,7 +10,7 @@ import { barCua, loaiNgay, mucBar, phutBar, renLuyenCao, tyLe } from './family-b
 import { danhSach, HOP } from './ky-nang.ts';
 import { bacHoSo, bam, cheDo, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { taoLuaChon } from './lua-chon.ts';
-import { bacNangLuc, BUOI_BU, canBu, daDatTot, SO_BU } from './diem-test.ts';
+import { bacNangLuc, canBu, daDatTot, SO_BU } from './theo-diem.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import { sucChua, tinhThung } from './thung.ts';
 import type { DeSau, GiaDinh, HoSoCon, NgayTuan, TrangThai, YeuCau } from './types.ts';
@@ -390,22 +390,26 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       const laNen = (m: MucTuan) => m.loaiTai === 'the_chat';
       for (const m of chon.can.filter((x) => x.uuTien === 4 && laNen(x))) thich(m);
 
-      // BẢN THỬ: Component chưa đạt ở bài test thì có đủ buổi rèn chính trong tuần, phần đã có sẵn cũng tính.
-      let daBu = 0;
-      for (const cmp of canBu(c, khoa.chang)) {
-        if (daBu >= SO_BU) break;
-        const dem = () => ngay.reduce((s, n) => s + n.ds.filter((x) => x.bienThe && (x.loai === 'hoat_dong' || x.loai === 'lop_ngoai') && k.compChinh.get(x.bienThe.split(':')[0])?.has(cmp)).length, 0);
-        const ung = buComponent(c, yc.giaDinh, cmp, khoa.chang);
+      // QD-88: phần chưa đạt ở bài test có đủ buổi rèn chính trong tuần (buổi đã có sẵn cũng tính), rồi tới phần ở mức giữa.
+      const bu = canBu(c, khoa.chang), chonBu: typeof bu = [];
+      const coBuoi = (cmp: string) => ngay.reduce((s, n) => s + n.ds.filter((x) => x.bienThe && (x.loai === 'hoat_dong' || x.loai === 'lop_ngoai') && k.compChinh.get(x.bienThe.split(':')[0])?.has(cmp)).length, 0);
+      const themBuoi = (cmp: string, can: number) => {
+        const ung = coBuoi(cmp) < can ? buComponent(c, yc.giaDinh, cmp, khoa.chang) : [];
         for (const m of [...ung, ...ung]) {
-          if (dem() >= BUOI_BU) break;
-          const n = ngay.filter((x) => !x.daCo.has(m.bt!.ma_hd) && x.soCauTruc < boi.gioiHan[x.d] && duocMoThem(ngay, x, boi.chua) && soHd(ngay, m.bt!.ma_hd) < Math.min(BUOI_BU, m.bt!.w_max ?? 7))
+          if (coBuoi(cmp) >= can) break;
+          const n = ngay.filter((x) => !x.daCo.has(m.bt!.ma_hd) && x.soCauTruc < boi.gioiHan[x.d] && duocMoThem(ngay, x, boi.chua) && soHd(ngay, m.bt!.ma_hd) < Math.min(2, m.bt!.w_max ?? 7))
             .filter((x) => { const r = renNgay(yc, c, x); return !r || r.co + m.daiToiThieu <= r.muc + 30; })
-            .sort((a, z) => soViec(a) - soViec(z) || a.d - z.d).find((x) => datMuc(yc.giaDinh, c, x, m));
+            .sort((p, q) => soViec(p) - soViec(q) || p.d - q.d).find((x) => datMuc(yc.giaDinh, c, x, m));
           if (n) daDat.push({ con: c, d: n.d, k: n.ds.find((x) => x.bienThe === m.bt!.ma)! });
         }
+      };
+      for (const b of bu) {
+        if (chonBu.length >= SO_BU) break;
+        themBuoi(b.cmp, b.it);
         // Nhà không có hoạt động nào hợp thì nhường chỗ cho phần kế tiếp.
-        if (dem()) daBu++;
+        if (coBuoi(b.cmp)) chonBu.push(b);
       }
+      for (const b of chonBu) themBuoi(b.cmp, b.nen);
 
       // Nền vận động: ít nhất 3 ngày/tuần, kể cả lớp ngoài có tải thể chất.
       if (!c.sucKhoe.some((x) => x.loai === 'han_che_van_dong' && x.nguon === 'bo_me_noi') && c.tuoi >= 2) {

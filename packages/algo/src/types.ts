@@ -46,6 +46,9 @@ export interface LopNgoai {
 /** 'chua_ro' là một câu trả lời: xếp như chưa biết và nhắc bố mẹ thử lại. */
 export type MucKyNang = 'roi' | 'chut_it' | 'chua' | 'chua_ro';
 
+/** Điểm một Component (QD-88). `diemDo` là điểm lúc đo, `diem` là điểm đang dùng sau khi tính tuổi và hao hụt. */
+export interface DiemComponent { diem: number; diemDo: number; bai: string; ngay: string; uocTinh: boolean; doLai: boolean }
+
 export interface HoSoCon {
   id: string;
   tuoi: number;
@@ -60,7 +63,15 @@ export interface HoSoCon {
   /** Mã hoạt động gốc (HDxx-yy) con không thích. */
   khongThich: string[];
   dangChay: { bienThe: string; giaiDoan?: string; soBuoiDaLam: number }[];
-  /** BẢN THỬ: điểm 1–5 của Component Thân-03, Thân-04 từ bài test (mã CMP-). Chưa đo thì không ghi mã đó; trống cả trường thì lịch như trước. */
+  /** Tháng sinh YYYY-MM; có thì điểm bài test chuyển dần theo tháng, không có thì theo tuổi nguyên. */
+  ngaySinh?: string;
+  /** Kết quả gốc của bài test Thân-03, Thân-04 (mã bài ở knowledge.bai_test.v1.json). Trống thì lịch như khi không có bài test (QD-88). */
+  ketQuaTest?: { bai: string; giaTri: number; ngay: string }[];
+  /** Ngày gần nhất con còn rèn đủ mức duy trì, theo mã CMP-. Không biết thì không ghi: điểm không bị trừ hao hụt. */
+  tapGanNhat?: Record<string, string>;
+  /** Component đang ở trạng thái "đạt tốt, không thêm việc rèn"; xuống dưới 3,7 mới tập lại. */
+  dangDuyTri?: string[];
+  /** Điểm 1,0–5,0 theo mã CMP-, bộ xếp lịch tự tính từ `ketQuaTest`; nơi gọi không cần điền. */
   diemThan?: Record<string, number>;
   mucTieu: {
     /** Mã UT bố mẹ muốn; trống → thuật toán tự lấy theo UT-R03 (QD-49). */

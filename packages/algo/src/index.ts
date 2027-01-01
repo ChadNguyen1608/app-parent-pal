@@ -8,6 +8,7 @@ export { kiemHoSo } from './kiem-dau-vao.ts';
 export type * from './kiem-dau-vao.ts';
 export { choApp } from './cho-app.ts';
 export type * from './cho-app.ts';
+export { baiNenLam, chamDiem } from './cham-diem.ts';
 export { goiYMucTieu } from './muc-tieu.ts';
 export { lichNam } from './lich-nam.ts';
 export type * from './lich-nam.ts';

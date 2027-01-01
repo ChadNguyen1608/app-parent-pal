@@ -21,6 +21,9 @@ export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]
 
 export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string; neu_chua: string; bat_buoc_hoi: boolean; hoi_tu_tuoi: number }
 
+/** Bài test của hoạt động (QD-88). `moc` là kết quả cần đạt để được 2, 3, 4, 5 điểm. */
+export interface BaiTest { ma: string; ten: string; thap_hon_tot: boolean; diem_toi_da: Record<string, number>; moc_theo_tuoi: { tu: number; den: number; moc: number[] }[]; ai_cham: string; do_chac: 'A' | 'B' | 'C' }
+
 export interface Kho {
   kyNang: Record<'TH' | 'THCS' | 'THPT', KyNang[]>;
   bienThe: Map<string, BienThe>;
@@ -32,6 +35,7 @@ export interface Kho {
   supporting: Map<string, Set<string>>;
   /** Component của Target primary theo hoạt động. */
   compChinh: Map<string, Set<string>>;
+  baiTest: Map<string, BaiTest>;
   /** Mã yếu tố → mã trụ cột (7 trụ). */
   truCotCuaYeuTo: Map<string, string>;
   truCot: string[];
@@ -84,7 +88,7 @@ export function kho(): Kho {
   const ut = new Map<string, Ut>();
   for (const u of doc(`${KHO}uu_tien_ky_nang.v1.json`).ut) ut.set(u.ma_UT, u);
   luu = {
-    bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting, compChinh,
+    bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting, compChinh, baiTest: new Map(doc(`${KHO}bai_test.v1.json`).map((b: BaiTest) => [b.ma, b])),
     truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'), kyNang: doc('../data/kiem-ky-nang.v1.json'),
   };
   return luu;

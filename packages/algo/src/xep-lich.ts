@@ -2,6 +2,7 @@
 import { tenHienThi } from './ten.ts';
 import { cheDoTapThe, dienTapThe } from './choi-tap-the.ts';
 import { giaCua, moSo } from './chi-phi.ts';
+import { chamDiem } from './cham-diem.ts';
 import { lapMoc } from './moc.ts';
 import { diDenLop, diVeLop, PHUT_DI_TAM, chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
@@ -287,7 +288,8 @@ function gopTrangThai(ds: TrangThai[]): TrangThai[] {
 }
 
 /** Xếp lịch, rồi thử các phương án xếp lại cho con nào quá ít giờ chơi ngày đi học (QD-75). */
-export function xepLich(yc: YeuCau): KetQua {
+export function xepLich(ycGoc: YeuCau): KetQua {
+  const yc = { ...ycGoc, cacCon: ycGoc.cacCon.map((c) => (c.ketQuaTest ? { ...c, diemThan: Object.fromEntries(Object.entries(chamDiem(c, ycGoc.ngayBatDau)).map(([m, d]) => [m, d.diem])) } : c)) };
   const kq = xepMotLan(yc);
   if (yc.taiKhoan !== 'subscribe' || !kq.phuongAn.length) return kq;
   const deXuatLich = yc.cacCon.flatMap((c) => [deXuatChoi, deXuatNgu].flatMap((f) => f(yc, c, kq, (x) => xepMotLan(x, c.id)) ?? []));
