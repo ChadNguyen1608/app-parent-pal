@@ -162,7 +162,7 @@ function giuGioChoi(n: Ngay): void {
   n.giu = giu;
 }
 
-function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number): void {
+function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number, soThu = SO_THU_HE): void {
   const { yc, c, ngay, daDat } = b;
   const nhomCua = (k: KhoiTrong) => (k.bienThe ? kho().bienThe.get(k.bienThe)!.group : '');
   // Phần không đổi trong cả ngày: tính một lần.
@@ -183,6 +183,7 @@ function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number): void {
       for (const { m, ngoai, hop, bac, bam: thuTu } of ung) {
         if (n.daCo.has(m.bt!.ma_hd) || (duVanDong && m.loaiTai === 'the_chat') || (ren && ren.co + m.daiToiThieu > ren.muc + 30)) continue;
         const so = soHd(ngay, m.bt!.ma_hd);
+        if (m.vaiTro === 'kham_pha' && hetThu(ngay, m, soThu)) continue;
         if (so >= Math.min(m.bt!.w_max ?? 7, Math.max(n.loaiTuan === 'he' ? 3 : 2, m.nhip)) || (m.vaiTro === 'kham_pha' && !soCua(yc.giaDinh).duocThu(m.bt!, chang))) continue;
         thu.push({ m, d: [tu === 780 && !coNgoai && coSan && ngoai ? 0 : 1, so, nhom.filter((x) => x === m.bt!.group).length >= 2 ? 1 : 0, canDai && m.dai < 40 ? 1 : 0,
           m.vaiTro === 'so_thich' ? 0 : m.vaiTro === 'ho_tro' || bacNangLuc(c, m.bt!) < 0 ? 1 : 2, hop, bac, thuTu] });
@@ -241,6 +242,14 @@ function gianChieu(b: Boi, n: Ngay): void {
   }
 }
 
+/** [MĐ] QD-92: trong hè, số việc thử khác nhau mỗi tuần; và số buổi tối đa mỗi tuần của một mục tiêu kèm. */
+const SO_THU_HE = 4, SO_THU_HE_TOI_DA = 6, BUOI_HE = { the_chat: 5, doi_song: 4, tri_tue: 4 } as const;
+/** Hè đã đủ số việc thử thì không mở thêm việc thử mới trong tuần; việc thử đã có vẫn được lặp lại. */
+const hetThu = (ngay: Ngay[], m: MucTuan, toiDa = SO_THU_HE): boolean => {
+  if (ngay[0].loaiTuan !== 'he' || !m.bt || soHd(ngay, m.bt.ma_hd)) return false;
+  return new Set(ngay.flatMap((n) => n.ds.filter((k) => k.loai === 'hoat_dong' && k.vaiTro === 'kham_pha' && k.bienThe).map((k) => k.bienThe!.split(':')[0]))).size >= toiDa;
+};
+
 interface Boi { yc: YeuCau; c: HoSoCon; ngay: Ngay[]; gioiHan: number[]; daDat: DaDat; chua: number }
 
 /** Xếp `nhip` buổi của một mục vào các ngày khác nhau, ưu tiên ngày còn thoáng và giãn đều. */
@@ -286,7 +295,7 @@ function renNgay(yc: YeuCau, c: HoSoCon, n: Ngay): { muc: number; co: number } |
 function themMot(b: Boi, n: Ngay, ds: MucTuan[], daDung: Set<string>, them: Partial<MucTuan> = {}): boolean {
   const ren = renNgay(b.yc, b.c, n);
   for (const m of ds) {
-    if (daDung.has(m.bt!.ma_hd) || m.loai !== 'hoat_dong') continue;
+    if (daDung.has(m.bt!.ma_hd) || m.loai !== 'hoat_dong' || (m.vaiTro === 'kham_pha' && hetThu(b.ngay, m))) continue;
     // Lấp thêm: cùng một hoạt động gốc không quá 2 buổi/tuần và không quá w_max của kho.
     if (b.ngay.filter((x) => x.daCo.has(m.bt!.ma_hd)).length >= Math.min(2, m.bt!.w_max ?? 2)) continue;
     if (n.soCauTruc >= b.gioiHan[n.d] || (ren && ren.co + m.daiToiThieu > ren.muc + 30)) continue;
@@ -486,6 +495,25 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       }
       for (const m of chon.can.filter((x) => x.uuTien === 4 && !laNen(x) && !x.thichVaRen)) thich(m);
 
+      // Hè (QD-92): giờ rèn luyện còn lại dành thêm buổi cho mục tiêu kèm trước, lần lượt từng mục tiêu, rồi mới tới việc thử.
+      if (khoa.loai === 'he') {
+        const bo = new Set<string>();
+        for (let vong = 0; vong < 5; vong++) for (const x of mt.raNgoai.kem) {
+          const so = soHd(ngay, x.maHd);
+          if (bo.has(x.maHd) || so > x.nhip + vong) continue;
+          const dat = so < BUOI_HE[x.nhom] && thuTuBienThe(c, yc.giaDinh, x.maHd).filter((y) => tuXepDuoc(yc.giaDinh, y.bt) && so < (y.bt.w_max ?? 7) + (y.bt.intensity === 'manh' ? 0 : 1)).some((u) => {
+            const m = mucHoatDong(c, u.bt, 'muc_tieu_chinh', 3, `Mục tiêu "${x.ten}". Hè có nhiều giờ nên thêm buổi.`, 1, undefined, u.dieuKien);
+            const ke = ngay.filter((n) => !n.daCo.has(x.maHd) && n.soCauTruc < boi.gioiHan[n.d] && !(m.loaiTai === 'the_chat' && n.ds.filter(laVanDong).length >= 2))
+              .filter((n) => { const q = renNgay(yc, c, n); return !q || q.co + m.daiToiThieu <= q.muc + 30; })
+              .sort((p, q) => soViec(p) - soViec(q) || p.d - q.d);
+            const n = ke.find((y) => datMuc(yc.giaDinh, c, y, m));
+            if (n) daDat.push({ con: c, d: n.d, k: n.ds.find((k) => k.bienThe === u.bt.ma)! });
+            return !!n;
+          });
+          if (!dat) bo.add(x.maHd);
+        }
+      }
+
       // Mức 5: khám phá. Hoạt động anh chị em đã có thì thử trước để làm chung.
       const coChung = (m: MucTuan) => (phuHop(c, m.bt!) === 0 && daDat.some((y) => y.k.bienThe?.split(':')[0] === m.bt!.ma_hd) ? 0 : 1);
       const khamPha = [...chon.khamPha].sort((a, b) => coChung(a) - coChung(b));
@@ -535,6 +563,8 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
         const tatCa = [...thich4, ...duPhong, ...vanDongNen(c, yc.giaDinh, khoa.chang, co).filter((m) => !daDatTot(c, m.bt!)).map((m) => ({ ...m, uuTien: 5 as const, vaiTro: 'kham_pha' as const, lyDo: 'Vận động cuối tuần.' })), ...khac].map(dai);
         const nghi = ngay.filter((n) => !n.diHoc && (n.d >= 5 || c.lop > 0));
         for (const n of nghi) lapCuoiTuan(boi, n, tatCa, khoa.chang);
+        // Lặp lại vẫn còn thiếu nhiều thì mới mở thêm việc thử (QD-92).
+        if (khoa.loai === 'he') for (const n of nghi) { const q = renNgay(yc, c, n); if (q && q.co < q.muc - 45) lapCuoiTuan(boi, n, tatCa, khoa.chang, SO_THU_HE_TOI_DA); }
         for (const n of nghi) { keoDai(boi, n); if (khoa.loai !== 'he') gianChieu(boi, n); }
       }
 

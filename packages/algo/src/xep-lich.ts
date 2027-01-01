@@ -369,6 +369,11 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     });
   }
   if (boMucTieu.length) r = chay();
+  // Hè được thêm buổi (QD-92): báo số buổi mà tuần nào cũng có.
+  for (const c of yc.cacCon) {
+    const mt = mts.get(c.id)!, he = r.canBang?.tuan.filter((t) => t.loai === 'he') ?? [];
+    if (he.length) mt.raNgoai.kem = mt.raNgoai.kem.map((x) => (x.cuoiTuan ? x : { ...x, nhip: Math.max(x.nhip, Math.min(...he.map((t) => t.con[c.id].flatMap((n) => n.khoi).filter((k) => k.bienThe?.split(':')[0] === x.maHd).length))) }));
+  }
 
   // Trạng thái và để sau: gộp từ các tuần mẫu, không lặp.
   const deSau: KetQua['deSau'] = [...boMucTieu];

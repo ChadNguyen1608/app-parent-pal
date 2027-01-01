@@ -47,3 +47,18 @@ test('mục tiêu kèm: năm học thêm một và chỉ cuối tuần, hè 3–
   assert.ok([...hd.values()].every((s) => s.size === 1));
   assert.ok(x.doan.filter((d) => d.den - d.tu >= 3).some((d) => d.kem[id].length === 1));
 });
+
+test('hè: tuần nào cũng ít việc thử, mục tiêu kèm có thêm buổi, vẫn đủ giờ tự chơi (QD-92)', () => {
+  const x = nam(4, '2026-09-14', ['UT-B04']), id = Object.keys(x.loTrinh)[0];
+  const he = x.tuan.filter((t) => t.loai === 'he');
+  assert.ok(he.length >= 10);
+  for (const t of he) {
+    const khoi = t.con[id].flatMap((n) => n.khoi), thu = new Set(khoi.filter((k) => k.loai === 'hoat_dong' && k.vaiTro === 'kham_pha').map((k) => k.bienThe!.split(':')[0]));
+    assert.ok(thu.size <= 6, `tuần ${t.tuan + 1}: ${thu.size} việc thử`);
+    const kem = x.doan[t.doan].kem[id];
+    for (const m of kem) assert.ok(khoi.filter((k) => k.bienThe?.startsWith(m.maHd)).length >= m.nhip, `tuần ${t.tuan + 1}: ${m.ten} dưới ${m.nhip} buổi`);
+    for (const n of t.con[id]) assert.ok(n.khoi.filter((k) => k.loai === 'choi_tu_do').reduce((s, k) => s + k.den - k.tu, 0) >= 120);
+  }
+  const tong = he.map((t) => x.doan[t.doan].kem[id].reduce((s, m) => s + m.nhip, 0));
+  assert.ok(Math.max(...tong) >= 8, `chỉ ${Math.max(...tong)} buổi mục tiêu kèm`);
+});
