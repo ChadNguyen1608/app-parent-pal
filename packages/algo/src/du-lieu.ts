@@ -25,7 +25,7 @@ export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string;
 export interface BaiTest {
   ma: string; ten: string; cach: 'bai_do' | 'danh_sach' | 'thoi_quen' | 'quan_sat' | 'san_pham' | 'mo_ta'; hoat_dong: string[]; diem_toi_da: Record<string, number>; ai_cham: string; do_chac: 'A' | 'B' | 'C';
   /** bai_do: `moc` là kết quả cần đạt để được 2, 3, 4, 5 điểm. */
-  thap_hon_tot?: boolean; moc_theo_tuoi?: { tu: number; den: number; moc: number[] }[];
+  don_vi?: string; thap_hon_tot?: boolean; moc_theo_tuoi?: { tu: number; den: number; moc: number[] }[];
   /** danh_sach, quan_sat: việc theo tuổi; `bat_buoc` là thứ tự các việc an toàn phải đạt. */
   viec?: { tu: number; den: number; viec: string[]; bat_buoc: number[] }[];
   /** san_pham: tiêu chí, và mức 3 nghĩa là gì ở từng tuổi. */

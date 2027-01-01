@@ -104,5 +104,5 @@ export function mucTieu(c: HoSoCon, ngayBatDau: string): MucTieuTrong {
   }
   const yeuTo = new Set(chinh.flatMap((x) => k.ut.get(x.ut)?.yeu_to ?? []));
   const hoTro = [...new Set(c.dangChay.flatMap((h) => [...(k.supporting.get(h.bienThe.split(':')[0]) ?? [])]))].sort();
-  return { raNgoai: { con: c.id, hangNgay, chinh, hoTro, ...(cauPal ? { cauPal } : {}) }, dots, yeuTo, thieuDot };
+  return { raNgoai: { con: c.id, hangNgay, chinh, hoTro, kem: [...(c.mucTieu.kem ?? [])], ...(cauPal ? { cauPal } : {}) }, dots, yeuTo, thieuDot };
 }

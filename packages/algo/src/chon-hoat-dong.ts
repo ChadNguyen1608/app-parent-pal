@@ -10,7 +10,7 @@ import type { MucTieuTrong } from './muc-tieu.ts';
 import type { DeSau, GiaDinh, HoSoCon } from './types.ts';
 
 /** `thay` = phương án thử lần lượt khi mục chính không đặt được (sở thích). */
-export interface MucTuan extends Muc { /** Con thích và cũng rèn mục tiêu đang theo (QD-78). */ thichVaRen?: boolean; nhip: number; nhipMin: number; thay?: MucTuan[] }
+export interface MucTuan extends Muc { /** Con thích và cũng rèn mục tiêu đang theo (QD-78). */ thichVaRen?: boolean; /** Mục tiêu kèm trong năm học (QD-91). */ chiCuoiTuan?: boolean; nhip: number; nhipMin: number; thay?: MucTuan[] }
 
 /** Giai đoạn đang chạy ở tuần `tuan`: hết giai đoạn thì sang giai đoạn kế của kho (chưa qua mốc tìm hiểu thì giữ). */
 export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number): { ma?: string; nhip?: number } {
@@ -30,7 +30,7 @@ export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number): { ma?: 
 }
 
 /** Cấp gần nhất so với sở thích của con (nhỏ là gần). */
-const ganSoThich = (c: HoSoCon, bt: BienThe) => Math.min(7, ...c.thich.filter((t) => kho().bienThe.has(t)).map((t) => capTuongDong(t, bt.ma)));
+export const ganSoThich = (c: HoSoCon, bt: BienThe) => Math.min(7, ...c.thich.filter((t) => kho().bienThe.has(t)).map((t) => capTuongDong(t, bt.ma)));
 
 /** Đợt đang chạy thì việc trùng cách rèn để sau (4.5, 5.12). */
 const TRUNG_DOT: Record<string, string[]> = { 'UT-B03': ['HD05-08', 'HD05-25', 'HD05-13'], 'UT-B04': ['HD05-08', 'HD05-26'], 'UT-B05': ['HD02-32'] };
@@ -179,6 +179,8 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
   };
   for (const h of c.dangChay) { const gd = giaiDoanO(h, tuan); nguoiDung(h.bienThe, 'ho_tro', 3, gd.ma, gd.nhip); }
   for (const t of c.thich) nguoiDung(t, 'so_thich', 4);
+  // Mục tiêu kèm có giờ riêng rồi, không lấy lại làm việc hỗ trợ hay khám phá (QD-91).
+  for (const x of mt.raNgoai.kem) daLay.add(x.maHd);
   // Con thích mà cũng rèn mục tiêu đang theo thì đứng trước việc hỗ trợ khác (QD-78).
   const renCa = (ma: string) => renMucTieu(mt, ma) || coChung(k.supporting.get(ma), mt.yeuTo);
   for (const m of can) if (m.uuTien === 4 && renCa(m.bt!.ma_hd)) { m.thichVaRen = true; m.lyDo += ' Việc này cũng rèn mục tiêu đang theo.'; }

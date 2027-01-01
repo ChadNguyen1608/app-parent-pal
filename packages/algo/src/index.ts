@@ -9,6 +9,7 @@ export type * from './kiem-dau-vao.ts';
 export { choApp } from './cho-app.ts';
 export type * from './cho-app.ts';
 export { baiCuaHoatDong, baiNenLam, chamDiem } from './cham-diem.ts';
+export { chonMucTieuKem } from './muc-tieu-kem.ts';
 export { goiYMucTieu } from './muc-tieu.ts';
 export { lichNam } from './lich-nam.ts';
 export type * from './lich-nam.ts';

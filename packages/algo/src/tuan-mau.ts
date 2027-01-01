@@ -248,7 +248,7 @@ function xepBuoi(b: Boi, m: MucTuan): number {
   const { yc, c, ngay, gioiHan, daDat } = b;
   const dung = new Set<number>();
   let xong = 0;
-  const conCho = (n: Ngay) => !dung.has(n.d) && (m.loai === 'nep' || !m.bt || soHd(ngay, m.bt.ma_hd) < Math.max(m.bt.w_max ?? 7, m.nhip)) && (m.loai === 'nep' || duocMoThem(ngay, n, b.chua))
+  const conCho = (n: Ngay) => !dung.has(n.d) && (!m.chiCuoiTuan || n.d >= 5) && (m.loai === 'nep' || !m.bt || soHd(ngay, m.bt.ma_hd) < Math.max(m.bt.w_max ?? 7, m.nhip)) && (m.loai === 'nep' || duocMoThem(ngay, n, b.chua))
     && (m.loai !== 'hoat_dong' || n.soCauTruc < gioiHan[n.d] || !tinhGioiHan({ loai: 'hoat_dong', vaiTro: m.vaiTro, loaiTai: m.loaiTai, tu: 0, den: m.dai }));
   const ghi = (n: Ngay, k: KhoiTrong) => { dung.add(n.d); xong++; daDat.push({ con: c, d: n.d, k }); };
   if (m.bt && m.bt.lam_chung_anh_chi_em !== 'khong') {
@@ -331,8 +331,15 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
     const them = (m: MucTuan, nhip = m.nhip) => xepBuoi(boi, { ...m, nhip });
     /** 5.13: chỉ hứa nhịp đã kiểm là đủ chỗ; thấp hơn thì hạ, nhưng không dưới nhịp tối thiểu của kho. */
     const ghiCan = (m: MucTuan, xong: number) => ct.can.push({ khoa: m.bt!.ma, ten: m.ten, nhip: Math.max(xong, Math.min(m.nhip, m.nhipMin)), nhipMin: m.nhipMin, uuTien: m.uuTien });
+    /** Việc con đang làm hay đang thích cũng là mục tiêu kèm: chỉ xếp thêm phần buổi còn thiếu (QD-91). */
+    const phanThieu = (m: MucTuan): MucTuan => {
+      const co = mt.raNgoai.kem.some((x) => x.maHd === m.bt?.ma_hd) ? soHd(ngay, m.bt!.ma_hd) : 0;
+      return co ? { ...m, nhip: m.nhip - co, thay: [] } : m;
+    };
     /** Sở thích: thử mục chính rồi các phương án thay; không được mới để sau. */
-    const thich = (m: MucTuan) => {
+    const thich = (goc: MucTuan) => {
+      const m = phanThieu(goc);
+      if (m.nhip <= 0) return;
       for (const x of [m, ...(m.thay ?? [])]) {
         let xong = them(x);
         if (!xong && x.canBoMe) xong = them({ ...x, canBoMe: false });
@@ -384,8 +391,16 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
         if (!nghiDai(khoa.loai) && !ngay.some((n) => n.ds.some((k) => k.bienThe?.startsWith(HOP)))) ct.trangThai.push({ muc: 'cam', ma: 'thieu_hop_gia_dinh', con: c.id, noiDung: 'Tuần này chưa có giờ họp gia đình để tập kỹ năng an toàn, tiền.', phuongAn: ['Bố mẹ gọi video họp cùng con 20 phút', 'Bố mẹ chọn một buổi tối trong tuần'] });
       }
 
+      // Mục tiêu kèm (QD-91): trong năm học chỉ cuối tuần và mỗi buổi dài hơn; hè thì rải cả tuần.
+      for (const x of mt.raNgoai.kem) for (const u of thuTuBienThe(c, yc.giaDinh, x.maHd).filter((y) => tuXepDuoc(yc.giaDinh, y.bt))) {
+        const m = { ...mucHoatDong(c, u.bt, 'muc_tieu_chinh', 3, `Mục tiêu "${x.ten}". ${x.lyDo}`, x.nhip, undefined, u.dieuKien), ...(x.cuoiTuan ? { chiCuoiTuan: true } : {}) };
+        const dai = Math.max(m.dai, thoiLuong(c, u.bt, undefined, true).dai), con = () => x.nhip - soHd(ngay, x.maHd);
+        for (const d of [dai, m.dai]) if (con() > 0) xepBuoi(boi, { ...m, dai: d, nhip: con() });
+        if (!con()) break;
+      }
+
       const chon = chonMuc(c, yc.giaDinh, mt, khoa.chang, khoa.tuanGd, ct.deSau, new Set(hop ? [HOP] : []));
-      for (const m of chon.can.filter((x) => x.uuTien === 3)) hua(m);
+      for (const m of chon.can.filter((x) => x.uuTien === 3)) { const x = phanThieu(m); if (x.nhip > 0) hua(x); }
       // Sở thích là vận động thì xếp trước vận động nền để buổi nền không chiếm chỗ.
       const laNen = (m: MucTuan) => m.loaiTai === 'the_chat';
       for (const m of chon.can.filter((x) => x.uuTien === 4 && laNen(x))) thich(m);

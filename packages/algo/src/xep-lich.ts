@@ -356,6 +356,18 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     mt.yeuTo = new Set(kho().ut.get(mt.raNgoai.chinh[0].ut)?.yeu_to ?? []);
     boMucTieu.push({ con: kh.con, ten: `Mục tiêu "${bo.ten}"`, mucUuTien: 2, lyDo: 'Có tuần không đủ chỗ cho hai mục tiêu chính nên làm mục tiêu thứ nhất trước.' });
   }
+  // Mục tiêu kèm (QD-91): chỉ hứa số buổi mà tuần nào cũng xếp được; không xếp được đều thì để sau.
+  for (const c of yc.cacCon) {
+    const mt = mts.get(c.id)!, tuan = r.canBang?.tuan.filter((t) => t.loai === 'thuong' || t.loai === 'he' || t.loai === 'thi') ?? [];
+    if (!tuan.length) continue;
+    mt.raNgoai.kem = mt.raNgoai.kem.flatMap((x) => {
+      const so = tuan.map((t) => t.con[c.id].flatMap((n) => n.khoi).filter((k) => k.bienThe?.split(':')[0] === x.maHd).length);
+      const nhip = Math.min(x.nhip, Math.round(so.reduce((a, b) => a + b, 0) / so.length));
+      if (nhip) return [{ ...x, nhip }];
+      boMucTieu.push({ con: c.id, ten: `Mục tiêu "${x.ten}"`, mucUuTien: 3, lyDo: x.cuoiTuan ? 'Cuối tuần không còn khung hợp giờ, người trông và phần chơi của con.' : 'Tuần hè không còn khung hợp giờ, người trông và phần chơi của con.' });
+      return [];
+    });
+  }
   if (boMucTieu.length) r = chay();
 
   // Trạng thái và để sau: gộp từ các tuần mẫu, không lặp.

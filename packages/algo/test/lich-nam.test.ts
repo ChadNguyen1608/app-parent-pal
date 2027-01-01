@@ -28,3 +28,22 @@ test('hoạt động thử thay đổi qua các kỳ, không lặp lại y nguy�
   const thu = l.doan.slice(0, 3).map((d) => new Set(l.tuan.slice(d.tu, d.den + 1).flatMap((t) => t.con[id].flatMap((n) => n.khoi.filter((k) => k.vaiTro === 'kham_pha').map((k) => k.bienThe)))));
   assert.ok([...thu[1]].some((x) => !thu[0].has(x)) && [...thu[2]].some((x) => !thu[0].has(x)));
 });
+
+test('mục tiêu kèm: năm học thêm một và chỉ cuối tuần, hè 3–4 mục tiêu, không lặp trong năm (QD-91)', () => {
+  const x = nam(4, '2026-09-14', ['UT-B04']), id = Object.keys(x.loTrinh)[0], hd = new Map<string, Set<string>>();
+  for (const d of x.doan) {
+    const kem = d.kem[id], tuan = x.tuan.filter((t) => t.tuan >= d.tu && t.tuan <= d.den), he = tuan.filter((t) => t.loai === 'he').length * 2 > tuan.length;
+    if (d.den - d.tu < 3) continue;
+    if (he) assert.ok(kem.length + (d.dot[id] ? 1 : 0) >= 3 && kem.length <= 3, `hè tuần ${d.tu + 1}: ${kem.length} mục tiêu kèm`);
+    else assert.ok(kem.length <= 1 && kem.every((m) => m.cuoiTuan && m.nhip === 1));
+    for (const m of kem) {
+      hd.set(m.maHd, (hd.get(m.maHd) ?? new Set()).add(he ? 'he' : d.tu < 17 ? '1' : '2'));
+      assert.ok(m.dich && m.bai);
+      const buoi = tuan.flatMap((t) => t.con[id].flatMap((n) => n.khoi.filter((k) => k.bienThe?.startsWith(m.maHd) && k.vaiTro === 'muc_tieu_chinh').map(() => n.ngay)));
+      assert.ok(buoi.length, `không có buổi cho ${m.ten}`);
+      if (m.cuoiTuan) assert.ok(buoi.every((n) => n >= 5));
+    }
+  }
+  assert.ok([...hd.values()].every((s) => s.size === 1));
+  assert.ok(x.doan.filter((d) => d.den - d.tu >= 3).some((d) => d.kem[id].length === 1));
+});
