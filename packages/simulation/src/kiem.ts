@@ -342,6 +342,8 @@ function kiemKeHoach(yc: YeuCau, kq: KetQua, them: Function) {
     for (const h of kh.hoatDong) {
       if (!h.bienThe || h.laNep) continue; const b = BT.get(h.bienThe); if (!b) continue;
       const nhip = [Math.min(b.w_min ?? 1, ...b.gd.map((g: any) => g.nhip_mac_dinh ?? 99)), Math.max(b.w_max ?? 7, ...b.gd.map((g: any) => g.nhip_mac_dinh ?? 0))];
+      // QD-92: mục tiêu kèm trong hè được hơn kho một buổi, trừ cường độ mạnh.
+      if (b.intensity !== 'manh' && kq.mucTieu.find((m) => m.con === hs.id)?.kem?.some((m) => !m.cuoiTuan && m.maHd === h.bienThe!.split(':')[0])) nhip[1]++;
       if (h.buoiMoiTuan > nhip[1]) them('K17', 'mem', `${h.bienThe} ${h.buoiMoiTuan} buổi/tuần, kho ghi nhiều nhất ${nhip[1]}`, { con: hs.id });
       // đều: mỗi tuần trong khoảng chạy phải đủ nhịp
       for (let w = h.tuTuan; w <= Math.min(h.denTuan, yc.soTuan - 1); w++) { if (kh.tuanNghi.includes(w)) continue; const x = pa.tuan.find((y) => y.tuan === w); if (!x || x.loai !== 'thuong') continue; const co = x.con[hs.id].flatMap((g) => g.khoi).filter((k) => k.bienThe === h.bienThe && k.loai === 'hoat_dong').length; if (co !== h.buoiMoiTuan && !kh.tuanThieu.some((y) => y.tuan === w)) { them('K17', 'cung', `${h.bienThe} tuần ${w} có ${co} buổi, kế hoạch ${h.buoiMoiTuan}, không báo`, { con: hs.id, tuan: w }); break; } }
