@@ -1,8 +1,9 @@
-# Chấm điểm theo dải · v1.0
+# Chấm điểm theo dải · v1.1
 
 - **Ngày:** 01/01/2027 · **Người soạn:** AI (Claude) · **Trạng thái:** chủ sản phẩm duyệt 01/01/2027 (D-125, QD-88). Bỏ D-90.
-- **Đã có mã:** Thân-03, Thân-04 (`packages/algo/src/cham-diem.ts`, `theo-diem.ts`). Các yếu tố khác mới có cách đo, chưa có bộ câu và mốc.
-- **Dữ liệu bài test:** `Database-design-document/ai-data-gen/knowledge.bai_test.v1.json` (39 bài, người soạn AI, trạng thái nháp).
+- **Đã có mã:** chấm điểm cho mọi bài (`packages/algo/src/cham-diem.ts`); bộ xếp lịch mới dùng điểm Thân-03, Thân-04 (`theo-diem.ts`).
+- **v1.1 (01/01/2027, QD-90, D-127):** thêm bài test cho mọi hoạt động còn lại và cách chấm từng loại bài. Bộ câu, mốc: nháp, chờ chủ sản phẩm duyệt.
+- **Dữ liệu bài test:** `Database-design-document/ai-data-gen/knowledge.bai_test.v1.json` (122 bài, phủ 108 hoạt động, người soạn AI, trạng thái nháp).
 - Con số ghi [MĐ] là mặc định nội bộ.
 
 ## 1. Nguyên tắc
@@ -59,7 +60,28 @@ Chỉ trừ khi biết ngày gần nhất con còn tập (`tapGanNhat`). Không 
 - Không bỏ: việc con thích, việc đang theo, việc rèn mục tiêu bố mẹ chọn, lịch bố mẹ khai.
 - Hoạt động rèn cả phần yếu và phần đã giỏi vẫn được chọn.
 
-## 6. Cách đo 41 yếu tố
+## 6. Cách chấm từng loại bài (QD-90)
+
+Mỗi bài có trường `cach`:
+
+| `cach` | Số bài | Con làm gì | Cách tính điểm |
+|---|---|---|---|
+| `bai_do` | 50 | Bài có số đo | Mục 2 |
+| `danh_sach` | 36 | Danh sách việc theo nhóm tuổi | Chưa làm 0, cần nhắc 0,5, tự làm 1. Điểm = 1 + 4 × trung bình. Phải thấy ít nhất 60% số việc [MĐ] |
+| `thoi_quen` | 8 | Đếm số lần trong 4 tuần | Điểm = 1 + 4 × số lần ÷ số lần cần, không quá 5 |
+| `quan_sat` | 10 | Ít nhất 3 lần thấy thật trong 4 tuần | Mỗi lần 1–5, lấy trung bình, bước 0,5 |
+| `san_pham` | 14 | Một sản phẩm hoặc một lần trình bày | Mỗi tiêu chí 1–5, lấy trung bình; phải chấm đủ tiêu chí |
+| `mo_ta` | 4 | Câu hỏi để nhìn lại | Không chấm |
+
+- **Thang quan sát:** 1 chưa làm dù được nhắc · 2 làm khi bố mẹ làm cùng · 3 làm khi được nhắc một lần · 4 tự làm phần lớn các lần · 5 tự làm, cả khi khó hoặc mới.
+- **Thang sản phẩm:** 1 chưa có · 2 có, còn thiếu nhiều · 3 đủ như yêu cầu của tuổi · 4 rõ ràng, ít cần sửa · 5 vượt yêu cầu của tuổi.
+- **Việc bắt buộc (an toàn):** chưa đạt, hoặc chưa kiểm, thì điểm không quá 2,9.
+- **Khóa điểm:** mã Component; yếu tố chưa chia Component thì dùng mã yếu tố (ví dụ `TQ-02`).
+- **Sang nhóm tuổi khác:** danh sách, quan sát và sản phẩm đổi bộ câu, nên giữ điểm cũ và nhắc làm lại.
+- **Hao hụt:** ngôn ngữ, toán, logic (CMP-0022 đến 0031) giảm 0,15 mỗi tháng sau 1 tháng nghỉ, tối đa 1,0. An toàn, tự lo, thói quen, quan sát không hao hụt; quá 183 ngày thì nhắc kiểm lại.
+- **Dùng điểm khi xếp lịch:** hiện chỉ Thân-03, Thân-04. Mở sang nhóm khác phải có quyết định riêng; điểm từ quan sát và sản phẩm chỉ được dùng để thêm hỗ trợ, không dùng để cắt hoạt động.
+
+## 6b. Cách đo 41 yếu tố
 
 | Cách | Điểm đến từ đâu | Yếu tố |
 |---|---|---|
@@ -77,13 +99,13 @@ Chỉ trừ khi biết ngày gần nhất con còn tập (`tapGanNhat`). Không 
 
 | Trường ở hồ sơ con | Nghĩa |
 |---|---|
-| `ketQuaTest[]` | `{ bai, giaTri, ngay }`, kết quả gốc |
+| `ketQuaTest[]` | `{ bai, giaTri?, chiTiet?, ngay }`, kết quả gốc. `giaTri` cho bài đo và thói quen; `chiTiet` cho danh sách, quan sát, sản phẩm |
 | `ngaySinh` | `YYYY-MM`, để chuyển mốc theo tháng |
 | `tapGanNhat` | Ngày gần nhất còn tập đủ mức duy trì, theo mã CMP- |
 | `dangDuyTri` | Component đang ở trạng thái đạt tốt |
 
-`chamDiem(con, ngay)` trả điểm từng Component: `diem` (đang dùng), `diemDo` (lúc đo), `uocTinh`, `doLai`. `baiNenLam(con, ngay)` trả một bài nên làm tiếp. Nơi gọi tự lưu `dangDuyTri` và `tapGanNhat`; bộ xếp lịch không lưu gì.
+`chamDiem(con, ngay)` trả điểm từng Component: `diem` (đang dùng), `diemDo` (lúc đo), `uocTinh`, `doLai`. `baiCuaHoatDong(maHd, con, ngay)` trả các bài của một hoạt động hợp tuổi con. `baiNenLam(con, ngay)` trả một bài vận động nên làm tiếp. Nơi gọi tự lưu `dangDuyTri` và `tapGanNhat`; bộ xếp lịch không lưu gì.
 
 ## 8. Kiểm thử
 
-`packages/algo/test/cham-diem.test.ts`: điểm theo dải, mốc xếp đúng chiều ở mọi bài, điểm tối đa, bài gián tiếp, sang tuổi, hao hụt, hai lần đo thấp, không có bài test thì lịch y như trước, đạt tốt hết vẫn đủ 3 ngày vận động.
+`packages/algo/test/cham-diem.test.ts`: điểm theo dải, mốc xếp đúng chiều ở mọi bài, điểm tối đa, bài gián tiếp, sang tuổi, hao hụt, hai lần đo thấp, không có bài test thì lịch y như trước, đạt tốt hết vẫn đủ 3 ngày vận động; mọi hoạt động có bài, mọi bài chấm được ở mọi tuổi đã khai, việc an toàn bắt buộc, đổi nhóm tuổi, điểm ngoài vận động chưa làm đổi lịch.

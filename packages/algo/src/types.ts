@@ -46,7 +46,10 @@ export interface LopNgoai {
 /** 'chua_ro' là một câu trả lời: xếp như chưa biết và nhắc bố mẹ thử lại. */
 export type MucKyNang = 'roi' | 'chut_it' | 'chua' | 'chua_ro';
 
-/** Điểm một Component (QD-88). `diemDo` là điểm lúc đo, `diem` là điểm đang dùng sau khi tính tuổi và hao hụt. */
+/** Kết quả gốc một lần làm bài. Bài đo, thói quen: `giaTri` là số đo được. Danh sách: `chiTiet` là 0, 0,5 hoặc 1 cho từng việc. Quan sát: 1–5 cho từng lần. Sản phẩm: 1–5 cho từng tiêu chí. Mục chưa thấy ghi null. */
+export interface KetQuaTest { bai: string; giaTri?: number; chiTiet?: (number | null)[]; ngay: string }
+
+/** Điểm một Component hoặc yếu tố (QD-88). `diemDo` là điểm lúc đo, `diem` là điểm đang dùng sau khi tính tuổi và hao hụt. */
 export interface DiemComponent { diem: number; diemDo: number; bai: string; ngay: string; uocTinh: boolean; doLai: boolean }
 
 export interface HoSoCon {
@@ -65,8 +68,8 @@ export interface HoSoCon {
   dangChay: { bienThe: string; giaiDoan?: string; soBuoiDaLam: number }[];
   /** Tháng sinh YYYY-MM; có thì điểm bài test chuyển dần theo tháng, không có thì theo tuổi nguyên. */
   ngaySinh?: string;
-  /** Kết quả gốc của bài test Thân-03, Thân-04 (mã bài ở knowledge.bai_test.v1.json). Trống thì lịch như khi không có bài test (QD-88). */
-  ketQuaTest?: { bai: string; giaTri: number; ngay: string }[];
+  /** Kết quả gốc của bài test (mã bài ở knowledge.bai_test.v1.json). Trống thì lịch như khi không có bài test (QD-88). */
+  ketQuaTest?: KetQuaTest[];
   /** Ngày gần nhất con còn rèn đủ mức duy trì, theo mã CMP-. Không biết thì không ghi: điểm không bị trừ hao hụt. */
   tapGanNhat?: Record<string, string>;
   /** Component đang ở trạng thái "đạt tốt, không thêm việc rèn"; xuống dưới 3,7 mới tập lại. */

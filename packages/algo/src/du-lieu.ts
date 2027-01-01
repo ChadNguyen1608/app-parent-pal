@@ -21,8 +21,18 @@ export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]
 
 export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string; neu_chua: string; bat_buoc_hoi: boolean; hoi_tu_tuoi: number }
 
-/** Bài test của hoạt động (QD-88). `moc` là kết quả cần đạt để được 2, 3, 4, 5 điểm. */
-export interface BaiTest { ma: string; ten: string; thap_hon_tot: boolean; diem_toi_da: Record<string, number>; moc_theo_tuoi: { tu: number; den: number; moc: number[] }[]; ai_cham: string; do_chac: 'A' | 'B' | 'C' }
+/** Bài test của hoạt động (QD-88, QD-90). Khóa của `diem_toi_da` là mã Component, hoặc mã yếu tố khi yếu tố chưa chia Component. */
+export interface BaiTest {
+  ma: string; ten: string; cach: 'bai_do' | 'danh_sach' | 'thoi_quen' | 'quan_sat' | 'san_pham' | 'mo_ta'; hoat_dong: string[]; diem_toi_da: Record<string, number>; ai_cham: string; do_chac: 'A' | 'B' | 'C';
+  /** bai_do: `moc` là kết quả cần đạt để được 2, 3, 4, 5 điểm. */
+  thap_hon_tot?: boolean; moc_theo_tuoi?: { tu: number; den: number; moc: number[] }[];
+  /** danh_sach, quan_sat: việc theo tuổi; `bat_buoc` là thứ tự các việc an toàn phải đạt. */
+  viec?: { tu: number; den: number; viec: string[]; bat_buoc: number[] }[];
+  /** san_pham: tiêu chí, và mức 3 nghĩa là gì ở từng tuổi. */
+  tieu_chi?: string[]; yeu_cau_tuoi?: { tu: number; den: number; muc_3: string }[];
+  /** thoi_quen: số lần cần có trong 4 tuần. */
+  can_trong_4_tuan?: number; tu?: number; den?: number;
+}
 
 export interface Kho {
   kyNang: Record<'TH' | 'THCS' | 'THPT', KyNang[]>;

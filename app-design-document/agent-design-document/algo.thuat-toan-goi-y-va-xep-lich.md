@@ -653,6 +653,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-87 | (30/12, chờ duyệt cùng bố cục báo cáo) **Lịch năm đầu và mục tiêu tới hết lớp 12.** Lịch 52 tuần nối từ các đoạn, mỗi mục tiêu một đoạn; chỉ đoạn đầu là lịch để làm theo, các đoạn sau là dự kiến. Mục tiêu đang chọn chạy ngay, đợt bị thay chuyển sang chỗ khác cùng cấp học. Lớp 11 app đề xuất sẵn đợt, con đổi được. Mã: `packages/algo/src/lich-nam.ts`. Chưa nối vào app |
 | QD-88 | (01/01/2027, D-125, đã duyệt) **Chấm điểm theo dải.** Thay phần "không chấm điểm" của QD-40. Điểm 1,0–5,0 từng Component; phần chưa đạt được thêm buổi, phần đạt tốt thì app không tự thêm việc rèn lại. Quy tắc đầy đủ: `algo.cham-diem-theo-dai.md` |
 | QD-89 | (01/01/2027, D-126, đã duyệt) **Môn cần đồ riêng.** Biến thể cần đồ nhà chưa chắc có (hiện chỉ HD01-23:tui_khi) chỉ xếp khi `doDaCo` có mã biến thể hoặc mã hoạt động; nhà đã có thì biến thể đó đứng trước biến thể mặc định. App vẫn gợi ý mua, bố mẹ quyết |
+| QD-90 | (01/01/2027, D-127, bộ câu và mốc chờ duyệt) **Bài test cho mọi hoạt động.** Sáu loại bài, mỗi loại một cách tính điểm; điểm ngoài Thân-03, Thân-04 chỉ được chấm và lưu, chưa đổi lịch. Quy tắc: `algo.cham-diem-theo-dai.md` mục 6 |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 

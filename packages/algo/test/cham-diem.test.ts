@@ -1,8 +1,8 @@
 /** QD-88: chấm điểm theo dải và dùng điểm khi chọn hoạt động (algo.cham-diem-theo-dai.md). */
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { baiNenLam, chamDiem, xepLich } from '../src/index.ts';
-import { diemBai } from '../src/cham-diem.ts';
+import { baiCuaHoatDong, baiNenLam, chamDiem, xepLich } from '../src/index.ts';
+import { diemBai, diemLan } from '../src/cham-diem.ts';
 import { kho } from '../src/du-lieu.ts';
 import type { HoSoCon } from '../src/types.ts';
 import { con, nha, yeuCau } from './ho-so.ts';
@@ -17,13 +17,13 @@ test('điểm theo dải: nằm giữa hai mốc thì tính theo phần đườn
   for (const [m, d] of [[690, 2], [745, 3], [772, 3.5], [800, 4], [830, 4.5], [855, 5], [1000, 5]]) gan(diemBai(b, m, 10), d);
   assert.equal(diemBai(b, 0, 10), 1);
   // Bài càng nhanh càng tốt: chạy con thoi 10 tuổi.
-  const t = kho().baiTest.get('T02')!, moc = t.moc_theo_tuoi.find((x) => x.tu === 10)!.moc;
+  const t = kho().baiTest.get('T02')!, moc = t.moc_theo_tuoi!.find((x) => x.tu === 10)!.moc;
   moc.forEach((x, i) => gan(diemBai(t, x, 10), i + 2));
   assert.ok(diemBai(t, moc[1] - 0.1, 10)! > 3);
 });
 
 test('mọi bài: mốc xếp đúng chiều, điểm không giảm khi kết quả tốt lên', () => {
-  for (const b of kho().baiTest.values()) for (const m of b.moc_theo_tuoi) {
+  for (const b of kho().baiTest.values()) for (const m of b.moc_theo_tuoi ?? []) {
     const d = m.moc.map((x) => diemBai(b, x, m.tu)!);
     d.forEach((x, i) => assert.ok(x >= i + 2 - 1e-9 && (!i || x >= d[i - 1]), `${b.ma} ${m.tu}: ${d}`));
   }
@@ -106,4 +106,42 @@ test('đang duy trì thì 3,8 chưa tập lại, 3,6 mới tập lại; việc c
   assert.ok(n(3.8, [m]) < n(3.8)); assert.equal(n(3.6, [m]), n(3.6));
   const x = xep(8, deu(5), { thich: ['HD01-01:mac_dinh'] });
   assert.ok(x.kq.phuongAn[0].tuan[0].con[x.id].some((d) => d.khoi.some((k) => k.bienThe === 'HD01-01:mac_dinh')));
+});
+
+const BAI = () => [...kho().baiTest.values()], tim = (ten: string) => BAI().find((b) => b.ten === ten)!, N = '2026-09-01';
+
+test('mọi hoạt động có ít nhất một bài test; mỗi bài đủ trường và dùng được ở mọi tuổi đã khai', () => {
+  const co = new Set(BAI().flatMap((b) => b.hoat_dong));
+  for (const hd of kho().theoHd.keys()) assert.ok(co.has(hd), hd);
+  for (const b of BAI()) {
+    const ds = b.cach === 'bai_do' ? b.moc_theo_tuoi! : b.viec ?? b.yeu_cau_tuoi ?? [{ tu: b.tu!, den: b.den! }];
+    assert.ok(ds.length, b.ma);
+    for (const k of ds) {
+      assert.ok(baiCuaHoatDong(b.hoat_dong[0], { tuoi: k.tu }, N).includes(b), `${b.ma} ${k.tu}`);
+      const n = b.cach === 'danh_sach' ? (k as any).viec.length : b.cach === 'san_pham' ? b.tieu_chi!.length : 3;
+      const lam = (x: number) => diemLan(b, b.cach === 'bai_do' ? { bai: b.ma, ngay: N, giaTri: (k as any).moc[x === 1 ? 3 : 0] } : b.cach === 'thoi_quen' ? { bai: b.ma, ngay: N, giaTri: x * b.can_trong_4_tuan! } : { bai: b.ma, ngay: N, chiTiet: Array(n).fill(b.cach === 'danh_sach' ? x : 1 + 4 * x) }, k.tu);
+      if (b.cach === 'mo_ta') { assert.equal(lam(1), null); assert.deepEqual(b.diem_toi_da, {}); continue; }
+      assert.equal(lam(1), 5, `${b.ma} ${k.tu}`); assert.ok(lam(0)! <= 2, `${b.ma} ${k.tu}`);
+      assert.ok(Object.values(b.diem_toi_da).some((x) => x >= 3), b.ma);
+    }
+  }
+});
+
+test('danh sách an toàn: thiếu một việc bắt buộc thì không quá 2,9; quan sát chưa đủ thì không chấm', () => {
+  const b = tim('Tự bảo vệ cơ thể'), lam = (chiTiet: (number | null)[]) => diemLan(b, { bai: b.ma, ngay: N, chiTiet }, 8);
+  assert.equal(lam([1, 1, 1, 1, 1]), 5); assert.equal(lam([0.5, 1, 1, 1, 1]), 2.9); assert.equal(lam([null, 1, 1, 1, 1]), 2.9);
+  assert.equal(lam([1, 1, null, null, null]), null); assert.equal(lam([0, 0, 0, 0, 0]), 1);
+  const q = tim('Hợp tác khi chơi');
+  assert.equal(diemLan(q, { bai: q.ma, ngay: N, chiTiet: [3, 4] }, 7), null); assert.equal(diemLan(q, { bai: q.ma, ngay: N, chiTiet: [3, 4, 4] }, 7), 3.5);
+});
+
+test('đổi nhóm tuổi thì nhắc làm lại, điểm giữ nguyên; thói quen và an toàn không hao hụt', () => {
+  const b = tim('Đi xe đạp an toàn'), c = be({ tuoi: 11, ngaySinh: '2015-10', ketQuaTest: [{ bai: b.ma, chiTiet: [1, 1, 1, 1, 0], ngay: N }], tapGanNhat: { 'CMP-0016': '2026-01-01' } });
+  const a = chamDiem(c, '2026-09-20')['CMP-0016'], z = chamDiem(c, '2028-01-05')['CMP-0016'];
+  assert.equal(a.diem, 4.2); assert.equal(a.doLai, false); assert.equal(z.diem, 4.2); assert.equal(z.doLai, true);
+});
+
+test('điểm ngoài vận động chưa làm đổi lịch', () => {
+  const k = tim('Cờ vua theo bậc'), ket = [{ bai: k.ma, chiTiet: [0, 0, 0, 0], ngay: '2026-09-01' }];
+  for (const l of [3, 6]) assert.deepEqual(xep(l, undefined, { ketQuaTest: ket }).kq.phuongAn, xep(l).kq.phuongAn);
 });

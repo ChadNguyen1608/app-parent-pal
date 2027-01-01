@@ -9,7 +9,7 @@ Bộ xếp lịch cho kế hoạch nhiều tuần, viết theo `app-design-docum
 - `src/cho-app.ts`: `choApp(yeuCau, ketQua)`: đổi kết quả thành khuôn cho app Flutter, xem `algo.khuon-lich-app.md`. `src/ten-ngan.ts`: tên ngắn cho ô lưới.
 - `src/family-bar.ts`: Family Bar (QD-70, QD-71): tỷ lệ mặc định ba loại ngày, mỗi khối thuộc phần nào, phút nên có của từng phần.
 - `src/ky-nang.ts`: kỹ năng con đã có, câu hỏi còn thiếu, chỗ rèn kỹ năng bắt buộc (QD-63, QD-64). Dữ liệu: `data/kiem-ky-nang.v1.json` (nháp, người soạn AI).
-- `src/cham-diem.ts`: `chamDiem`, `baiNenLam`: chấm điểm theo dải từ bài test Thân-03, Thân-04; `src/theo-diem.ts`: dùng điểm khi chọn hoạt động (QD-88, `algo.cham-diem-theo-dai.md`).
+- `src/cham-diem.ts`: `chamDiem`, `baiNenLam`: chấm điểm theo dải từ bài test của mọi hoạt động (`baiCuaHoatDong`); `src/theo-diem.ts`: dùng điểm khi chọn hoạt động (QD-88, `algo.cham-diem-theo-dai.md`).
 - `src/lo-trinh.ts`: lộ trình nhiều năm (QD-65). Mốc du học: `data/lo-trinh-du-hoc.v1.json` (nháp, người soạn AI).
 - `data/dot-giao-trinh.v1.json`: các đợt của giáo trình kỹ năng mềm, sinh bằng `data/sinh-dot-giao-trinh.py`. Không sửa tay.
 - Hoạt động, biến thể, Target, tham số đọc thẳng từ kho JSON trong `app-design-document/Database-design-document/`.
