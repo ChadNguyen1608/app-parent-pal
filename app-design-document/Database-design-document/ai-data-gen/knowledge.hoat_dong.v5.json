@@ -10735,7 +10735,7 @@
   "cong_cu_kem": [],
   "chu_de": [],
   "trang_thai": "moi_nhap",
-  "name": "Boxing tập thể lực (không đối kháng)",
+  "name": "Boxing tập một mình (không đối kháng)",
   "age_min": 6,
   "to_chuc": "Cá nhân",
   "tinh_chat": "Luyện kỹ năng lặp lại",
@@ -10811,7 +10811,8 @@
    "nhom_trai_nghiem",
    "phut_tam_sau",
    "van_dong_nhe"
-  ]
+  ],
+  "ten_cu": "Boxing tập thể lực (không đối kháng)"
  },
  {
   "code": "HD01-24",

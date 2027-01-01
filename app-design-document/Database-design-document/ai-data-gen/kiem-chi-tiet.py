@@ -26,6 +26,11 @@ for c in ds(doc("chi_tiet_hoat_dong.v1")):
     can(c["luu_y"]["an_toan"] and c["luu_y"]["dung_khi"], "thiếu lưu ý an toàn")
     can(len(c["nguon"]) >= 2 and all(x["link"].startswith("http") for x in c["nguon"]), "thiếu nguồn")
     can(not CAM.search(json.dumps({a: b for a, b in c.items() if a not in ("nguon", "can_xem_lai")}, ensure_ascii=False)), "có từ cần tránh")
+# Ghi chú bắt buộc theo chủ sản phẩm (D-131).
+CO = {c["ma_hd"]: c for c in ds(doc("chi_tiet_hoat_dong.v1"))}
+for m, chu in {"HD01-23": "một mình", "HD01-13": "người hướng dẫn", "HD04-04": "hướng dẫn", "HD01-06": "huấn luyện viên"}.items():
+    if chu not in CO[m].get("ghi_chu", ""): loi.append(f"{m}: thiếu ghi chú {chu}")
+if any(k["kieu"] == "cung_ban" and k["hop"] for k in CO["HD01-23"]["kieu_choi"]): loi.append("HD01-23: không được có cách chơi với bạn")
 for x in loi: print("LỖI", x)
 print(f"{len(ds(doc('chi_tiet_hoat_dong.v1')))} hoạt động, {len(loi)} lỗi")
 sys.exit(bool(loi))
