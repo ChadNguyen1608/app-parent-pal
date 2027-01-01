@@ -1,0 +1,45 @@
+"""Kiểm knowledge.giao_an.v1.json (QD-93). python3 kiem-giao-an.py. Có gói `chess` thì kiểm thêm từng nước cờ."""
+import json, pathlib, re, sys
+K = pathlib.Path(__file__).parent
+doc = lambda f: json.load(open(K / f"knowledge.{f}.json", encoding="utf-8"))
+BT = {b["ma"] for b in doc("bien_the_hoat_dong.v1")}
+GD = {g["ma"]: g for g in doc("giai_doan_bien_the.v1")}
+loi = []
+for g in doc("giao_an.v1"):
+    m = g["ma"]
+    def can(dk, chu, m=m):
+        if not dk: loi.append(f"{m}: {chu}")
+    can(g["bien_the"] in BT, "biến thể không có trong kho")
+    so = [b["so"] for b in g["buoi"]]
+    can(so == list(range(1, len(so) + 1)), "số buổi không liên tục")
+    can([x for c in g["chang"] for x in range(c["buoi"][0], c["buoi"][1] + 1)] == so, "các chặng không phủ đúng các buổi")
+    can([c["giai_doan"] for c in g["chang"]] == [x for x in GD if x.startswith(g["bien_the"] + "#")], "chặng không khớp giai đoạn trong kho")
+    for t in g["thoi_gian"]:
+        nhom = f"{t['tu']}–{t['den']}"
+        can(sum(p["phut"][nhom] for p in g["khung_buoi"]) == t["phut"], f"tổng phút tuổi {nhom} không bằng {t['phut']}")
+        can(all(GD[c["giai_doan"]]["nhip_mac_dinh"] == t["buoi_hoc_tuan"] + t["buoi_choi_tuan"] for c in g["chang"]), "nhịp không khớp kho")
+    can(sum(k["vai_tro"] == "chinh" for k in g["khoa_hoc"]) == 1 and len(g["khoa_hoc"]) >= 2, "cần 1 khóa chính và ít nhất 1 khóa đối chiếu")
+    can(all(k["link"].startswith("http") for k in g["khoa_hoc"] + g["nguon_khac"]), "thiếu link nguồn")
+    for c in g["chang"]:
+        can(any(b.get("kiem_tra") for b in g["buoi"] if b["chang"] == c["so"]), f"chặng {c['so']} thiếu bài kiểm tra")
+    for b in g["buoi"]:
+        can(all(b.get(k) for k in ("ten", "muc_tieu", "khoi_dong", "bai_moi", "luyen", "xem_lai", "cau_do", "hay_nham", "xong_khi")), f"buổi {b['so']} thiếu mục")
+        for t in b["the_co"]:
+            h = t["fen"].split("/")
+            can(len(h) == 8 and all(sum(int(x) if x.isdigit() else 1 for x in r) == 8 for r in h), f"buổi {b['so']}: thế cờ sai {t['fen']}")
+            can(t["hoi"] and t["dap"] and all(re.fullmatch("[a-h][1-8]", o) for o in t["o"]), f"buổi {b['so']}: thế cờ thiếu câu hỏi, đáp án")
+            try: import chess
+            except ImportError: continue
+            x = chess.Board(None); x.set_board_fen(t["fen"])
+            if t.get("nuoc"):
+                n = chess.Move.from_uci(t["nuoc"]); can(x.is_valid() and n in x.legal_moves, f"buổi {b['so']}: nước {t['nuoc']} không hợp lệ")
+                if "chiếu hết trong một nước" in t["hoi"]:
+                    het = []
+                    for y in x.legal_moves:
+                        x.push(y); het += [y] if x.is_checkmate() else []; x.pop()
+                    can(het == [n], f"buổi {b['so']}: {t['fen']} có {len(het)} cách chiếu hết")
+            if t["hoi"].startswith("Tới lượt Đen"):
+                x.turn = False; can(x.is_checkmate() if t["dap"].startswith("Chiếu hết") else x.is_stalemate(), f"buổi {b['so']}: sai kết quả {t['fen']}")
+for x in loi: print("LỖI", x)
+print(f"{len(doc('giao_an.v1'))} giáo án, {len(loi)} lỗi")
+sys.exit(bool(loi))

@@ -1,5 +1,5 @@
 /** Mốc xem lại của kế hoạch (D-107): cứ 2 tuần học một lần, chỉ nhìn dấu hiệu, không chấm điểm. */
-import { kho } from './du-lieu.ts';
+import { giaoAnTuoi, kho } from './du-lieu.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import type { HoSoCon, HoatDongKeHoach, Moc, PhuongAn } from './types.ts';
 
@@ -29,7 +29,7 @@ export function lapMoc(c: HoSoCon, pa: PhuongAn, mt: MucTieuTrong, hoatDong: Hoa
       const chay = hoc.filter((w) => w <= tuan && hoatDong.some((x) => x.bienThe === h.bienThe && !x.laNep && x.tuTuan <= w && x.denTuan >= w)).length;
       let can = 0;
       for (const g of kho().giaiDoan.get(h.bienThe) ?? []) {
-        can += g.thoi_luong_du_kien ?? 4;
+        can += giaoAnTuoi(h.bienThe, c.tuoi)?.tuan_moi_chang ?? g.thoi_luong_du_kien ?? 4;
         const khoa = g.ma;
         if (chay < Math.min(can, hoc.length) || (chay < can && !cuoi) || daBao.has(khoa) || !g.cach_nhan_biet_xong) { if (chay < can) break; continue; }
         daBao.add(khoa);

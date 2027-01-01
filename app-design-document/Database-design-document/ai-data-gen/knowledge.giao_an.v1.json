@@ -1,0 +1,2310 @@
+[
+ {
+  "ma": "GA-HD02-03-vua-1",
+  "bien_the": "HD02-03:vua",
+  "ten": "Cờ vua, cấp 1 (sơ cấp)",
+  "tong_quan": {
+   "la_gi": "Hai người đi quân luân phiên trên bàn 64 ô. Ai dồn được Vua đối phương vào thế không thoát được thì thắng.",
+   "lich_su": "Cờ vua bắt nguồn từ trò chaturanga ở Ấn Độ, khoảng thế kỷ 6. Cuối thế kỷ 15 ở châu Âu, Hậu và Tượng mới đi xa như ngày nay.",
+   "vi_sao": "Con tập nghĩ trước khi đi, ngồi yên với một việc và chấp nhận thua. Đừng kỳ vọng cờ giúp điểm Toán tăng: một thử nghiệm với hơn 4.000 trẻ ở Anh không thấy điều đó.",
+   "dung_cu": [
+    {
+     "kieu": "Offline (nên dùng trước)",
+     "can": "Một bộ cờ thật có ghi tên ô ở mép bàn.",
+     "choi_voi": "Bố mẹ, anh chị em, bạn."
+    },
+    {
+     "kieu": "Online (từ 8 tuổi, 15–30 phút)",
+     "can": "Điện thoại hoặc máy tính bảng.",
+     "choi_voi": "Máy trong app, ví dụ ChessKid (không có chat) hoặc Lichess (miễn phí, bật chế độ trẻ em để tắt nhắn tin)."
+    }
+   ]
+  },
+  "khung_buoi": [
+   {
+    "phan": "Khởi động",
+    "phut": {
+     "8–18": 8,
+     "6–7": 5
+    }
+   },
+   {
+    "phan": "Bài mới",
+    "phut": {
+     "8–18": 14,
+     "6–7": 9
+    }
+   },
+   {
+    "phan": "Luyện tập",
+    "phut": {
+     "8–18": 13,
+     "6–7": 10
+    }
+   },
+   {
+    "phan": "Xem lại",
+    "phut": {
+     "8–18": 7,
+     "6–7": 4
+    }
+   },
+   {
+    "phan": "Câu đố về nhà",
+    "phut": {
+     "8–18": 3,
+     "6–7": 2
+    }
+   }
+  ],
+  "thoi_gian": [
+   {
+    "tu": 6,
+    "den": 7,
+    "phut": 30,
+    "phut_it_nhat": 30,
+    "tuan_moi_chang": 6,
+    "buoi_hoc_tuan": 2,
+    "buoi_choi_tuan": 1,
+    "ghi_chu": "Một buổi học được khoảng hai phần ba bài; bài dài thì tách làm hai buổi."
+   },
+   {
+    "tu": 8,
+    "den": 18,
+    "phut": 45,
+    "phut_it_nhat": 30,
+    "tuan_moi_chang": 4,
+    "buoi_hoc_tuan": 2,
+    "buoi_choi_tuan": 1,
+    "ghi_chu": "Hôm nào chỉ có 30 phút thì chơi một ván thay cho bài mới."
+   }
+  ],
+  "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau luôn, không cần đợi đủ tuần. Chưa qua thì ở lại thêm 1–2 tuần.",
+  "chang": [
+   {
+    "so": 1,
+    "ten": "Đi quân và ăn quân",
+    "giai_doan": "HD02-03:vua#1",
+    "muc_tieu": "Con đi đúng 6 loại quân, biết ăn và biết cứu quân đang bị đánh.",
+    "buoi": [
+     1,
+     8
+    ],
+    "buoi_choi": "Trò nhỏ: Đua Tốt, hoặc dùng một quân ăn hết 5 Tốt đứng yên."
+   },
+   {
+    "so": 2,
+    "ten": "Bảo vệ và chiếu hết",
+    "giai_doan": "HD02-03:vua#2",
+    "muc_tieu": "Con giữ được quân, nhận ra và tìm được chiếu hết trong một nước.",
+    "buoi": [
+     9,
+     16
+    ],
+    "buoi_choi": "Ván ít quân: Vua, Xe và 4 Tốt mỗi bên."
+   },
+   {
+    "so": 3,
+    "ten": "Chơi trọn ván",
+    "giai_doan": "HD02-03:vua#3",
+    "muc_tieu": "Con chơi hết một ván đúng luật, mở ván có thứ tự và biết ba đòn đầu tiên.",
+    "buoi": [
+     17,
+     24
+    ],
+    "buoi_choi": "Một ván trọn vẹn, xong thì xem lại 2 nước."
+   },
+   {
+    "so": 4,
+    "ten": "Hoàn thành sơ cấp",
+    "giai_doan": "HD02-03:vua#4",
+    "muc_tieu": "Con dùng được năm đòn cơ bản và tự thắng khi hơn nhiều quân.",
+    "buoi": [
+     25,
+     32
+    ],
+    "buoi_choi": "Một ván trọn vẹn, xong thì xem lại 2 nước."
+   }
+  ],
+  "buoi": [
+   {
+    "so": 1,
+    "chang": 1,
+    "ten": "Hậu, Xe, Tượng",
+    "muc_tieu": "Con đi và ăn đúng bằng ba quân đi xa.",
+    "khoi_dong": "Cùng đặt bàn cờ: góc phải của mỗi người là ô sáng. Con lấy Hậu, Xe, Tượng ra và gọi tên.",
+    "bai_moi": [
+     "Xe đi thẳng, ngang hoặc dọc, bao nhiêu ô cũng được.",
+     "Tượng đi chéo và cả ván chỉ ở một màu ô.",
+     "Hậu đi như Xe và Tượng cộng lại.",
+     "Gặp quân mình thì phải dừng trước. Gặp quân đối phương thì ăn được và đứng vào ô đó."
+    ],
+    "luyen": {
+     "ten": "Ăn hết 5 quân",
+     "lam": [
+      "Đặt 5 Tốt đứng yên như hình.",
+      "Con dùng Xe, rồi Tượng, rồi Hậu ăn hết 5 Tốt, mỗi nước phải ăn một quân.",
+      "Lần sau thử lại để dùng ít nước hơn."
+     ]
+    },
+    "xem_lai": "Quân nào ăn hết dễ nhất? Vì sao?",
+    "cau_do": "Đặt một Xe ở góc và 3 Tốt bất kỳ. Con ăn hết bằng ít nước nhất có thể.",
+    "hay_nham": "Cho Xe hoặc Hậu nhảy qua quân khác. Sửa: dùng ngón tay vạch đường đi trước khi đi.",
+    "xong_khi": "Con đi đúng cả ba quân mà không cần nhắc.",
+    "the_co": [
+     {
+      "hoi": "Xe ăn hết 5 Tốt đứng yên, ít nhất mấy nước?",
+      "fen": "8/3p2p1/8/8/p2p4/8/6p1/R7",
+      "dap": "5 nước: a4, d4, d7, g7, g2.",
+      "o": [
+       "a4",
+       "d4",
+       "d7",
+       "g7",
+       "g2"
+      ]
+     },
+     {
+      "hoi": "Tượng ăn hết 5 Tốt đứng yên, ít nhất mấy nước?",
+      "fen": "8/2p1p3/8/p5p1/1p6/8/8/2B5",
+      "dap": "5 nước: g5, e7, b4, a5, c7.",
+      "o": [
+       "g5",
+       "e7",
+       "b4",
+       "a5",
+       "c7"
+      ]
+     },
+     {
+      "hoi": "Hậu ăn hết 5 Tốt đứng yên, ít nhất mấy nước?",
+      "fen": "8/8/8/8/2p5/p1p2p2/p7/3Q4",
+      "dap": "5 nước: f3, c3, a3, a2, c4.",
+      "o": [
+       "f3",
+       "c3",
+       "a3",
+       "a2",
+       "c4"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 2,
+    "chang": 1,
+    "ten": "Mã, Tốt, Vua",
+    "muc_tieu": "Con đi và ăn đúng bằng ba quân còn lại.",
+    "khoi_dong": "Đố nhanh: đặt Xe, Tượng, Hậu giữa bàn, con chỉ mọi ô quân đó tới được.",
+    "bai_moi": [
+     "Mã đi chữ L: hai ô thẳng, một ô rẽ. Mã nhảy qua được quân khác.",
+     "Tốt đi thẳng một ô; nước đầu được đi hai ô. Tốt ăn chéo một ô về phía trước.",
+     "Vua đi một ô mọi hướng, không vào ô đang bị tấn công."
+    ],
+    "luyen": {
+     "ten": "Đua Tốt",
+     "lam": [
+      "Mỗi bên 8 Tốt, Trắng đi trước.",
+      "Ai đưa được một Tốt sang hàng cuối bên kia trước thì thắng.",
+      "Chơi 2–3 ván, đổi bên sau mỗi ván."
+     ]
+    },
+    "xem_lai": "Lúc nào Tốt của con bị kẹt, không đi được nữa?",
+    "cau_do": "Mã ở góc bàn cờ đi được mấy ô? Mã ở giữa bàn đi được mấy ô? (2 và 8)",
+    "hay_nham": "Cho Tốt ăn thẳng. Sửa: nhắc “đi thẳng, ăn chéo” mỗi lần chạm Tốt.",
+    "xong_khi": "Con chơi hết một ván Đua Tốt mà không đi sai.",
+    "the_co": [
+     {
+      "hoi": "Mã ăn hết 5 Tốt đứng yên, ít nhất mấy nước?",
+      "fen": "8/8/5p2/3pp3/6p1/2p5/8/1N6",
+      "dap": "5 nước: c3, d5, f6, g4, e5.",
+      "o": [
+       "c3",
+       "d5",
+       "f6",
+       "g4",
+       "e5"
+      ]
+     },
+     {
+      "hoi": "Đua Tốt: bày quân như hình, Trắng đi trước.",
+      "fen": "8/pppppppp/8/8/8/8/PPPPPPPP/8",
+      "dap": "Ai tới hàng cuối bên kia trước thì thắng.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 3,
+    "chang": 1,
+    "ten": "Bày bàn, tên ô, giá trị quân",
+    "muc_tieu": "Con tự bày bàn đúng và biết quân nào quý hơn.",
+    "khoi_dong": "Con lần lượt đi thử cả 6 loại quân, bố mẹ gọi tên quân.",
+    "bai_moi": [
+     "Hàng sau từ ngoài vào: Xe, Mã, Tượng. Hậu đứng ô cùng màu với mình, Vua đứng cạnh. Hàng trước toàn Tốt.",
+     "Mỗi ô có tên: chữ của cột (a–h) rồi số của hàng (1–8), ví dụ e4.",
+     "Giá trị: Tốt 1, Mã 3, Tượng 3, Xe 5, Hậu 9. Vua không tính điểm vì mất Vua là thua."
+    ],
+    "luyen": {
+     "ten": "Đổi có lợi không?",
+     "lam": [
+      "Con tự bày bàn, bố mẹ bấm giờ cho vui.",
+      "Bố mẹ đọc tên 10 ô, con chỉ ô đó trên bàn.",
+      "Hỏi: đổi Xe lấy Mã có lợi không? Đổi Mã lấy Tượng thì sao? Đổi Hậu lấy Xe và Mã thì sao?"
+     ]
+    },
+    "xem_lai": "Quân nào con hay đặt nhầm chỗ?",
+    "cau_do": "Hai Xe và một Hậu, bên nào nhiều điểm hơn? (Hai Xe 10, Hậu 9)",
+    "hay_nham": "Đặt nhầm Vua và Hậu. Sửa: Hậu trắng ở ô sáng, Hậu đen ở ô tối.",
+    "xong_khi": "Con tự bày xong bàn cờ, không cần nhìn hình.",
+    "the_co": [
+     {
+      "hoi": "Thế bày đầu ván. Hậu trắng đứng ô màu gì?",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+      "dap": "Ô sáng (d1). Hậu đen đứng ô tối (d8).",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 4,
+    "chang": 1,
+    "ten": "Ăn quân: Vua, Tốt, Tượng, Mã",
+    "muc_tieu": "Con nhìn ra quân nào ăn được, quân nào không.",
+    "khoi_dong": "Bố mẹ đọc tên ô, con đặt đúng quân vào ô đó.",
+    "bai_moi": [
+     "Muốn ăn, quân của mình phải đi tới đúng ô của quân kia.",
+     "Trước khi ăn, hỏi hai câu: “Đi tới được không? Ăn xong có bị ăn lại không?”",
+     "Tốt là quân duy nhất đi một kiểu, ăn một kiểu."
+    ],
+    "luyen": {
+     "ten": "Ăn được quân nào?",
+     "lam": [
+      "Giải 4 thế ở hình. Mỗi thế chỉ có một quân ăn được.",
+      "Con nói vì sao hai quân còn lại không ăn được."
+     ]
+    },
+    "xem_lai": "Thế nào con phải nghĩ lâu nhất?",
+    "cau_do": "Tự bày một thế: một Mã và 3 quân đen, chỉ ăn được một. Đố lại bố mẹ.",
+    "hay_nham": "Thấy quân gần là ăn, không xem đúng đường. Sửa: con chỉ đường đi trước khi nhấc quân.",
+    "xong_khi": "Con giải đúng ít nhất 3 trong 4 thế.",
+    "the_co": [
+     {
+      "hoi": "Vua trắng ở f7 ăn được quân nào?",
+      "fen": "3n4/r4K2/4p3/8/8/8/8/8",
+      "dap": "Tốt ở e6. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "e6"
+      ]
+     },
+     {
+      "hoi": "Tốt trắng ở g5 ăn được quân nào?",
+      "fen": "8/8/5np1/6P1/6b1/8/8/8",
+      "dap": "Mã ở f6. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "f6"
+      ]
+     },
+     {
+      "hoi": "Tượng trắng ở f2 ăn được quân nào?",
+      "fen": "8/8/8/8/7q/5r2/5Bp1/8",
+      "dap": "Hậu ở h4. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "h4"
+      ]
+     },
+     {
+      "hoi": "Mã trắng ở a4 ăn được quân nào?",
+      "fen": "8/8/1p6/p7/Nq6/8/8/8",
+      "dap": "Tốt ở b6. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "b6"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 5,
+    "chang": 1,
+    "ten": "Ăn quân: Hậu và Xe",
+    "muc_tieu": "Con dùng quân đi xa để ăn, thấy được quân bị chặn đường.",
+    "khoi_dong": "Làm lại một thế của buổi trước mà con thấy khó.",
+    "bai_moi": [
+     "Quân đi xa chỉ ăn được quân đầu tiên trên đường đi.",
+     "Quân đứng chắn phía trước thì phía sau an toàn.",
+     "Có hai quân cùng ăn được thì chọn quân nhiều điểm hơn, nếu không bị ăn lại."
+    ],
+    "luyen": {
+     "ten": "Ăn được quân nào?",
+     "lam": [
+      "Giải 4 thế ở hình.",
+      "Chơi Đua Tốt, mỗi bên thêm một Xe, 1 ván."
+     ]
+    },
+    "xem_lai": "Có quân nào ở ngay trên đường mà vẫn không ăn được không?",
+    "cau_do": "Đặt Hậu ở d4. Con đặt 3 quân đen sao cho Hậu ăn được cả ba.",
+    "hay_nham": "Quên nhìn đường chéo của Hậu. Sửa: đọc to “ngang, dọc, chéo” rồi mới chọn.",
+    "xong_khi": "Con giải đúng ít nhất 3 trong 4 thế.",
+    "the_co": [
+     {
+      "hoi": "Xe trắng ở c4 ăn được quân nào?",
+      "fen": "8/8/8/q2p4/r1R5/8/8/8",
+      "dap": "Xe ở a4. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "a4"
+      ]
+     },
+     {
+      "hoi": "Hậu trắng ở a5 ăn được quân nào?",
+      "fen": "8/8/8/Qp2p1q1/8/8/8/8",
+      "dap": "Tốt ở b5. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "b5"
+      ]
+     },
+     {
+      "hoi": "Xe trắng ở g4 ăn được quân nào?",
+      "fen": "8/8/5p2/8/6R1/4p3/8/6b1",
+      "dap": "Tượng ở g1. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "g1"
+      ]
+     },
+     {
+      "hoi": "Hậu trắng ở g3 ăn được quân nào?",
+      "fen": "8/8/8/4n2p/5p2/6Q1/8/8",
+      "dap": "Tốt ở f4. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "f4"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 6,
+    "chang": 1,
+    "ten": "Kiểm tra 1: đi và ăn",
+    "muc_tieu": "Biết con đã chắc cách đi và cách ăn của cả 6 quân chưa.",
+    "khoi_dong": "Con tự bày bàn đầy đủ.",
+    "bai_moi": [
+     "Ôn nhanh: mỗi quân con nói một câu về cách đi.",
+     "Nhắc lại hai câu hỏi trước khi ăn."
+    ],
+    "luyen": {
+     "ten": "10 câu kiểm tra",
+     "lam": [
+      "Làm 5 thế “đi được tới ô nào” và 5 thế “ăn được quân nào”.",
+      "Đúng từ 8 câu: sang buổi 7. Dưới 8 câu: học lại quân con sai, rồi làm lại 5 thế khác tự bày."
+     ]
+    },
+    "xem_lai": "Quân nào con thấy chắc nhất, quân nào còn lẫn?",
+    "cau_do": "Chơi Đua Tốt với một người khác trong nhà và dạy họ luật.",
+    "hay_nham": "Làm vội câu dễ. Sửa: con chỉ tay vào ô đích trước khi trả lời.",
+    "xong_khi": "Con đúng từ 8 trên 10 câu.",
+    "the_co": [
+     {
+      "hoi": "Xe ở f3 đi được tới những ô nào?",
+      "fen": "8/8/8/5P2/8/5R2/8/8",
+      "dap": "10 ô: a3, b3, c3, d3, e3, f1, f2, f4, g3, h3. Tốt nhà đứng chặn một phía.",
+      "o": [
+       "a3",
+       "b3",
+       "c3",
+       "d3",
+       "e3",
+       "f1",
+       "f2",
+       "f4",
+       "g3",
+       "h3"
+      ]
+     },
+     {
+      "hoi": "Tượng ở g6 đi được tới những ô nào?",
+      "fen": "8/5P2/6B1/8/8/8/8/8",
+      "dap": "7 ô: b1, c2, d3, e4, f5, h5, h7. Tốt nhà đứng chặn một phía.",
+      "o": [
+       "b1",
+       "c2",
+       "d3",
+       "e4",
+       "f5",
+       "h5",
+       "h7"
+      ]
+     },
+     {
+      "hoi": "Hậu ở f3 đi được tới những ô nào?",
+      "fen": "8/8/8/8/8/2P2Q2/8/8",
+      "dap": "22 ô: a8, b7, c6, d1, d3, d5, e2, e3, e4, f1, f2, f4, f5, f6, f7, f8, g2, g3, g4, h1, h3, h5. Tốt nhà đứng chặn một phía.",
+      "o": [
+       "a8",
+       "b7",
+       "c6",
+       "d1",
+       "d3",
+       "d5",
+       "e2",
+       "e3",
+       "e4",
+       "f1",
+       "f2",
+       "f4",
+       "f5",
+       "f6",
+       "f7",
+       "f8",
+       "g2",
+       "g3",
+       "g4",
+       "h1",
+       "h3",
+       "h5"
+      ]
+     },
+     {
+      "hoi": "Mã ở b5 đi được tới những ô nào?",
+      "fen": "8/8/8/1N6/8/8/8/8",
+      "dap": "6 ô: a3, a7, c3, c7, d4, d6.",
+      "o": [
+       "a3",
+       "a7",
+       "c3",
+       "c7",
+       "d4",
+       "d6"
+      ]
+     },
+     {
+      "hoi": "Tốt ở a2 đi được tới những ô nào?",
+      "fen": "8/8/8/8/8/8/P7/8",
+      "dap": "2 ô: a3, a4.",
+      "o": [
+       "a3",
+       "a4"
+      ]
+     },
+     {
+      "hoi": "Tượng trắng ở c5 ăn được quân nào?",
+      "fen": "8/1p6/8/2B5/n2p4/8/8/8",
+      "dap": "Tốt ở d4. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "d4"
+      ]
+     },
+     {
+      "hoi": "Mã trắng ở e2 ăn được quân nào?",
+      "fen": "8/4b3/8/8/8/6p1/n3N3/8",
+      "dap": "Tốt ở g3. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "g3"
+      ]
+     },
+     {
+      "hoi": "Tốt trắng ở b4 ăn được quân nào?",
+      "fen": "8/8/8/p7/1P6/3p4/8/1r6",
+      "dap": "Tốt ở a5. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "a5"
+      ]
+     },
+     {
+      "hoi": "Tượng trắng ở d6 ăn được quân nào?",
+      "fen": "8/2p5/3B1qn1/8/8/8/8/8",
+      "dap": "Tốt ở c7. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "c7"
+      ]
+     },
+     {
+      "hoi": "Mã trắng ở e2 ăn được quân nào?",
+      "fen": "8/8/8/8/5n2/8/pb2N3/8",
+      "dap": "Mã ở f4. Hai quân kia không đúng đường, quá xa hoặc bị chặn.",
+      "o": [
+       "f4"
+      ]
+     }
+    ],
+    "kiem_tra": true
+   },
+   {
+    "so": 7,
+    "chang": 1,
+    "ten": "Cứu Hậu và Xe",
+    "muc_tieu": "Con nhận ra quân lớn đang bị tấn công và đưa nó tới chỗ an toàn.",
+    "khoi_dong": "Bố mẹ đặt một quân đen, con chỉ các ô quân đó đang tấn công.",
+    "bai_moi": [
+     "Sau mỗi nước của đối phương, hỏi: “Quân nào của mình đang bị đánh?”",
+     "Nhìn ô định tới trước: ô đó có đang bị đối phương tấn công không?",
+     "Vừa chạy vừa tấn công lại thì càng tốt."
+    ],
+    "luyen": {
+     "ten": "Quân nào đang nguy?",
+     "lam": [
+      "Giải 4 thế ở hình: chỉ quân bị đánh, rồi chỉ ô không nên chạy tới.",
+      "Chơi tiếp từ một thế, bố mẹ cầm quân đen, trong 5 nước."
+     ]
+    },
+    "xem_lai": "Con có nhìn ô đích trước khi chạy không?",
+    "cau_do": "Xe trắng ở e4, Mã đen ở d6. Xe chạy tới ô nào thì vẫn bị Mã ăn? (c4 và e8)",
+    "hay_nham": "Chạy từ ô bị đánh sang một ô khác cũng bị đánh. Sửa: đặt ngón tay vào ô đích, đếm quân đối phương nhìn vào đó.",
+    "xong_khi": "Con giải đúng ít nhất 3 trong 4 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "8/1b2K3/8/3R4/8/4p2k/8/8",
+      "dap": "Xe ở d5 đang bị Tượng ở b7 đánh. Đừng chạy tới d2; các ô khác đều an toàn.",
+      "o": [
+       "d5"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "8/8/5Q2/7n/8/8/K7/4k3",
+      "dap": "Hậu ở f6 đang bị Mã ở h5 đánh. Đừng chạy tới f1, f2, f4, g7; các ô khác đều an toàn.",
+      "o": [
+       "f6"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "3b4/4RK2/7k/8/8/8/8/8",
+      "dap": "Xe ở e7 đang bị Tượng ở d8 đánh. Đừng chạy tới c7; các ô khác đều an toàn.",
+      "o": [
+       "e7"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "8/6p1/3K4/6k1/n7/2Q5/8/8",
+      "dap": "Hậu ở c3 đang bị Mã ở a4 đánh. Đừng chạy tới b2, c5, f6, g7; các ô khác đều an toàn.",
+      "o": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 8,
+    "chang": 1,
+    "ten": "Cứu Mã và Tượng",
+    "muc_tieu": "Con cứu được quân nhỏ và bắt đầu tự hỏi trước mỗi nước.",
+    "khoi_dong": "Con kể lại câu hỏi phải nhớ sau mỗi nước của đối phương.",
+    "bai_moi": [
+     "Mã ở mép bàn có ít đường chạy, nên đưa Mã vào gần giữa.",
+     "Tượng chỉ chạy được theo đường chéo; bị chặn thì rất dễ mất.",
+     "Mất Mã hoặc Tượng bằng mất 3 Tốt, nên vẫn đáng cứu."
+    ],
+    "luyen": {
+     "ten": "Quân nào đang nguy?",
+     "lam": [
+      "Giải 4 thế ở hình.",
+      "Chơi ván nhỏ: mỗi bên Vua, 2 Mã và 4 Tốt."
+     ]
+    },
+    "xem_lai": "Cả tháng này con thích quân nào nhất?",
+    "cau_do": "Mã trắng ở a1 có mấy đường chạy? (2: b3 và c2)",
+    "hay_nham": "Chỉ lo đánh, quên quân mình đang bị đánh. Sửa: nhắc câu hỏi trước khi con chạm quân.",
+    "xong_khi": "Con giải đúng ít nhất 3 trong 4 thế và tự hỏi “quân nào đang bị đánh?”.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "8/6N1/8/6r1/p7/8/8/4K2k",
+      "dap": "Mã ở g7 đang bị Xe ở g5 đánh. Đừng chạy tới f5, h5; các ô khác đều an toàn.",
+      "o": [
+       "g7"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "8/B2p4/8/4K3/r7/8/8/4k3",
+      "dap": "Tượng ở a7 đang bị Xe ở a4 đánh. Đừng chạy tới d4, f2; các ô khác đều an toàn.",
+      "o": [
+       "a7"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "8/8/8/7N/7r/8/5K1k/8",
+      "dap": "Mã ở h5 đang bị Xe ở h4 đánh. Đừng chạy tới f4; các ô khác đều an toàn.",
+      "o": [
+       "h5"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Quân nào đang nguy? Nó chạy tới ô nào thì vẫn bị ăn?",
+      "fen": "4K3/8/8/8/3r1B2/8/8/7k",
+      "dap": "Tượng ở f4 đang bị Xe ở d4 đánh. Đừng chạy tới d2, d6, h2; các ô khác đều an toàn.",
+      "o": [
+       "f4"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 9,
+    "chang": 2,
+    "ten": "Bảo vệ quân",
+    "muc_tieu": "Con biết giữ quân bằng một quân khác, không phải lúc nào cũng chạy.",
+    "khoi_dong": "Giải lại một thế “quân nào đang nguy”.",
+    "bai_moi": [
+     "Quân có bạn đứng giữ: đối phương ăn thì mình ăn lại.",
+     "Bảo vệ hợp khi hai quân ngang điểm, ví dụ Mã với Tượng.",
+     "Bị quân rẻ hơn đánh thì bảo vệ không đủ. Xe bị Tốt đánh vẫn phải chạy."
+    ],
+    "luyen": {
+     "ten": "Ván ít quân",
+     "lam": [
+      "Mỗi bên Vua, 1 Xe và 4 Tốt như hình.",
+      "Ai phong cấp được trước, hoặc ăn hết Tốt của bên kia, thì thắng.",
+      "Dừng ở mỗi lần có quân bị đánh, con nói mình chọn chạy hay bảo vệ."
+     ]
+    },
+    "xem_lai": "Lần nào con đã giữ được quân nhờ một quân khác?",
+    "cau_do": "Tượng trắng ở c4 đang bị Mã đen đánh. Đặt thêm một Tốt trắng để giữ Tượng. (b3 hoặc d3)",
+    "hay_nham": "Dùng Hậu để giữ một Tốt. Sửa: ưu tiên dùng quân rẻ để giữ.",
+    "xong_khi": "Con chỉ ra được quân nào đang có bạn giữ.",
+    "the_co": [
+     {
+      "hoi": "Mã trắng ở e5 đang bị đánh và nhà mình muốn giữ nó ở đó. Nước nào bảo vệ được nó?",
+      "fen": "8/8/4p3/3pN3/8/8/1bk5/5KR1",
+      "dap": "Xe g1 sang g5. Đối phương ăn thì bị ăn lại.",
+      "o": [
+       "g1",
+       "g5"
+      ]
+     },
+     {
+      "hoi": "Tượng trắng ở g2 đang bị đánh và nhà mình muốn giữ nó ở đó. Nước nào bảo vệ được nó?",
+      "fen": "8/3k4/4p3/4K3/7n/3p3N/6B1/8",
+      "dap": "Mã h3 sang f4. Đối phương ăn thì bị ăn lại.",
+      "o": [
+       "h3",
+       "f4"
+      ]
+     },
+     {
+      "hoi": "Ván ít quân: Vua, Xe và 4 Tốt mỗi bên. Trắng đi trước.",
+      "fen": "4k2r/4pppp/8/8/8/8/4PPPP/4K2R",
+      "dap": "Phong cấp trước, hoặc ăn hết Tốt của bên kia, thì thắng.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 10,
+    "chang": 2,
+    "ten": "Luyện bảo vệ",
+    "muc_tieu": "Con giữ được quân trong ván thật, không chỉ trong bài tập.",
+    "khoi_dong": "Bày ván ít quân, con chỉ mọi quân đang không có ai giữ.",
+    "bai_moi": [
+     "Quân không ai giữ gọi là quân treo. Trước khi đi, tìm quân treo của cả hai bên.",
+     "Hai Tốt đứng chéo nhau thì giữ nhau.",
+     "Mã và Tượng đứng sau Tốt thường an toàn hơn."
+    ],
+    "luyen": {
+     "ten": "Ván ít quân, thêm Mã",
+     "lam": [
+      "Mỗi bên Vua, Xe, Mã và 4 Tốt.",
+      "Sau mỗi 5 nước, dừng lại đếm quân treo của hai bên."
+     ]
+    },
+    "xem_lai": "Ván này con mất quân nào vì không ai giữ?",
+    "cau_do": "Nhìn ván vừa chơi: nước nào làm quân của con hết bị treo?",
+    "hay_nham": "Đi quân đang giữ chỗ khác làm quân kia bị treo. Sửa: trước khi nhấc quân, hỏi “nó đang giữ ai?”.",
+    "xong_khi": "Con đếm đúng quân treo của cả hai bên.",
+    "the_co": [
+     {
+      "hoi": "Ván ít quân, thêm Mã. Trắng đi trước.",
+      "fen": "4k1nr/4pppp/8/8/8/8/4PPPP/4K1NR",
+      "dap": "Sau mỗi 5 nước, đếm quân treo của hai bên.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 11,
+    "chang": 2,
+    "ten": "Chạy hay bảo vệ?",
+    "muc_tieu": "Con chọn được cách cứu quân hợp lý và nói được lý do.",
+    "khoi_dong": "Con kể hai cách cứu một quân đang bị đánh.",
+    "bai_moi": [
+     "Hỏi lần lượt: ăn lại được không? Không thì có chạy được không? Không nữa thì có ai giữ được không?",
+     "Quân của mình đắt hơn quân tấn công: nên chạy.",
+     "Hai quân ngang điểm: giữ cũng được."
+    ],
+    "luyen": {
+     "ten": "Chọn cách nào?",
+     "lam": [
+      "Giải 4 thế ở hình. Con nói cách chọn và lý do trước khi đi.",
+      "Chơi tiếp một thế với bố mẹ trong 5 nước."
+     ]
+    },
+    "xem_lai": "Thế nào có nhiều hơn một cách đúng?",
+    "cau_do": "Hậu trắng bị Mã đen đánh. Giữ Hậu bằng Tốt có ổn không? Vì sao? (Không, mất 9 chỉ được 3)",
+    "hay_nham": "Luôn luôn chạy. Sửa: hỏi câu đầu tiên trước, “ăn lại được không?”.",
+    "xong_khi": "Con đúng ít nhất 3 trong 4 thế và nói được lý do.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Một quân đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "8/8/1b6/2k5/8/2p5/1R2K3/8",
+      "dap": "Chạy. Xe ở b2 đang bị Tốt ở c3 đánh. Ô an toàn: a2, b1, b3, c2.",
+      "o": [
+       "b2",
+       "a2",
+       "b1",
+       "b3",
+       "c2"
+      ]
+     },
+     {
+      "hoi": "Xe trắng ở d1 đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "1B6/8/8/8/8/4pK2/k7/3R3r",
+      "dap": "Ăn lại: Xe d1 ăn h1. Quân tấn công không có ai giữ.",
+      "o": [
+       "d1",
+       "h1"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Một quân đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "2b5/3N1k2/1R6/5K2/1P6/2p1p3/8/8",
+      "dap": "Bảo vệ: Xe b6 sang d6. Mã ở d7 không có ô an toàn để chạy, nhưng có quân giữ thì đối phương ăn sẽ bị ăn lại.",
+      "o": [
+       "b6",
+       "d6"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Một quân đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "5K2/8/r4kp1/N7/8/8/8/8",
+      "dap": "Chạy. Mã ở a5 đang bị Xe ở a6 đánh. Ô an toàn: b3, b7, c4.",
+      "o": [
+       "a5",
+       "b3",
+       "b7",
+       "c4"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 12,
+    "chang": 2,
+    "ten": "Cứu hay ăn lại?",
+    "muc_tieu": "Con thấy cơ hội ăn quân đang tấn công mình.",
+    "khoi_dong": "Giải lại một thế của buổi 11.",
+    "bai_moi": [
+     "Quân tấn công mình cũng có thể đang bị treo.",
+     "Ăn lại bằng quân rẻ nhất có thể.",
+     "Nếu cả hai bên đều bị đánh, tính xem ai được nhiều điểm hơn."
+    ],
+    "luyen": {
+     "ten": "Chọn cách nào?",
+     "lam": [
+      "Giải 4 thế ở hình.",
+      "Chơi ván ít quân: Vua, Hậu và 4 Tốt mỗi bên."
+     ]
+    },
+    "xem_lai": "Con đã bỏ lỡ lần ăn lại nào không?",
+    "cau_do": "Bày một thế mà cách đúng là ăn lại, đố bố mẹ.",
+    "hay_nham": "Ăn lại ngay mà không xem có bị ăn tiếp không. Sửa: đếm số quân hai bên cùng nhìn vào ô đó.",
+    "xong_khi": "Con đúng ít nhất 3 trong 4 thế.",
+    "the_co": [
+     {
+      "hoi": "Hậu trắng ở d4 đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "6N1/K7/8/8/3Q3r/2p5/6k1/8",
+      "dap": "Ăn lại: Hậu d4 ăn h4. Quân tấn công không có ai giữ.",
+      "o": [
+       "d4",
+       "h4"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Một quân đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "6B1/5N2/1K3nP1/8/3p1p2/4k3/8/8",
+      "dap": "Bảo vệ: Mã f7 sang h6. Tượng ở g8 không có ô an toàn để chạy, nhưng có quân giữ thì đối phương ăn sẽ bị ăn lại.",
+      "o": [
+       "f7",
+       "h6"
+      ]
+     },
+     {
+      "hoi": "Trắng đi. Một quân đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "8/6K1/5p2/8/8/k7/r7/B7",
+      "dap": "Chạy. Tượng ở a1 đang bị Xe ở a2 đánh. Ô an toàn: c3, d4.",
+      "o": [
+       "a1",
+       "c3",
+       "d4"
+      ]
+     },
+     {
+      "hoi": "Mã trắng ở g8 đang bị đánh. Nên chạy, bảo vệ hay ăn lại?",
+      "fen": "6N1/6K1/4b3/8/1k5p/8/8/4R3",
+      "dap": "Ăn lại: Xe e1 ăn e6. Quân tấn công không có ai giữ.",
+      "o": [
+       "e1",
+       "e6"
+      ]
+     }
+    ]
+   },
+   {
+    "so": 13,
+    "chang": 2,
+    "ten": "Chiếu, thoát chiếu, chiếu hết bằng Xe",
+    "muc_tieu": "Con biết thế nào là chiếu hết và tự tìm được bằng Xe.",
+    "khoi_dong": "Bố mẹ đặt Vua giữa bàn, con chỉ các ô Vua không được vào khi có một Xe đen.",
+    "bai_moi": [
+     "Vua bị tấn công gọi là chiếu. Có ba cách thoát: ăn quân chiếu, chặn đường, hoặc chạy.",
+     "Không còn cách nào thì là chiếu hết, ván kết thúc.",
+     "Xe chiếu hết hay nhất ở mép bàn, khi Vua không còn lối ra."
+    ],
+    "luyen": {
+     "ten": "Chiếu hết trong một nước bằng Xe",
+     "lam": [
+      "Giải 6 thế ở hình.",
+      "Với mỗi thế, con kiểm đủ ba cách thoát trước khi nói “chiếu hết”."
+     ]
+    },
+    "xem_lai": "Ở thế cuối, Vua đen định chạy đi đâu và vì sao không được?",
+    "cau_do": "Bày một thế chiếu hết bằng hai Xe ở hàng cuối.",
+    "hay_nham": "Thấy chiếu là nói chiếu hết. Sửa: đọc đủ “ăn, chặn, chạy”.",
+    "xong_khi": "Con giải đúng ít nhất 4 trong 6 thế.",
+    "the_co": [
+     {
+      "hoi": "Vua trắng đang bị chiếu. Có mấy cách thoát?",
+      "fen": "R3r3/6k1/8/8/8/8/8/4KB2",
+      "dap": "Ăn: Xe ăn e8. Chặn: Tượng lên e2. Chạy: Vua sang d1, d2 hoặc f2.",
+      "o": []
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Xe.",
+      "fen": "4K3/8/8/7k/8/8/6R1/3R4",
+      "dap": "Xe d1 sang h1.",
+      "o": [
+       "d1",
+       "h1"
+      ],
+      "nuoc": "d1h1"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Xe.",
+      "fen": "8/8/7k/8/4K3/4p3/1R6/6R1",
+      "dap": "Xe b2 sang h2.",
+      "o": [
+       "b2",
+       "h2"
+      ],
+      "nuoc": "b2h2"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Xe.",
+      "fen": "k7/8/K5p1/8/3R4/p5p1/8/8",
+      "dap": "Xe d4 sang d8.",
+      "o": [
+       "d4",
+       "d8"
+      ],
+      "nuoc": "d4d8"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Xe.",
+      "fen": "3n4/8/8/R7/8/3K4/5R2/2k5",
+      "dap": "Xe a5 sang a1.",
+      "o": [
+       "a5",
+       "a1"
+      ],
+      "nuoc": "a5a1"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Xe.",
+      "fen": "7k/1R6/K7/p1R5/4p3/8/8/8",
+      "dap": "Xe c5 sang c8.",
+      "o": [
+       "c5",
+       "c8"
+      ],
+      "nuoc": "c5c8"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Xe.",
+      "fen": "4k3/8/4Kp2/4p3/8/2Rb4/8/8",
+      "dap": "Xe c3 sang c8.",
+      "o": [
+       "c3",
+       "c8"
+      ],
+      "nuoc": "c3c8"
+     }
+    ]
+   },
+   {
+    "so": 14,
+    "chang": 2,
+    "ten": "Chiếu hết bằng Hậu",
+    "muc_tieu": "Con chiếu hết được bằng Hậu có quân khác giữ.",
+    "khoi_dong": "Giải lại một thế chiếu hết bằng Xe.",
+    "bai_moi": [
+     "Hậu đứng sát Vua là mạnh nhất, nhưng phải có quân khác giữ Hậu.",
+     "Không có ai giữ thì Vua ăn mất Hậu.",
+     "Nhìn kỹ kẻo Vua hết đường đi mà không bị chiếu: lúc đó là hòa."
+    ],
+    "luyen": {
+     "ten": "Chiếu hết bằng Hậu",
+     "lam": [
+      "Giải 3 thế ở hình.",
+      "Bày Vua và Hậu trắng với Vua đen ở góc, con tìm 2 cách chiếu hết khác nhau."
+     ]
+    },
+    "xem_lai": "Hậu của con được quân nào giữ?",
+    "cau_do": "Hậu chiếu hết một mình, không ai giữ, được không? (Được, khi Hậu đứng xa và Vua đen hết chỗ chạy)",
+    "hay_nham": "Đưa Hậu sát Vua khi chưa có ai giữ. Sửa: chỉ tay vào quân đang giữ Hậu trước khi đi.",
+    "xong_khi": "Con giải đúng cả 3 thế, được thử lại một lần.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Hậu.",
+      "fen": "8/8/7k/5K2/8/8/1Q6/8",
+      "dap": "Hậu b2 sang h8.",
+      "o": [
+       "b2",
+       "h8"
+      ],
+      "nuoc": "b2h8"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Hậu.",
+      "fen": "8/8/3Q3p/8/6R1/1k6/8/K7",
+      "dap": "Hậu d6 sang d3.",
+      "o": [
+       "d6",
+       "d3"
+      ],
+      "nuoc": "d6d3"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Hậu.",
+      "fen": "8/8/8/6p1/7Q/3p4/k7/2K5",
+      "dap": "Hậu h4 sang a4.",
+      "o": [
+       "h4",
+       "a4"
+      ],
+      "nuoc": "h4a4"
+     }
+    ]
+   },
+   {
+    "so": 15,
+    "chang": 2,
+    "ten": "Chiếu hết bằng Mã và Tượng",
+    "muc_tieu": "Con phối hợp được quân nhỏ để chiếu hết.",
+    "khoi_dong": "Con nhắc ba cách thoát chiếu.",
+    "bai_moi": [
+     "Mã chiếu thì không chặn được, chỉ còn cách ăn Mã hoặc chạy.",
+     "Tượng chiếu hết khi các ô khác màu đã bị quân khác khóa.",
+     "Tìm ô Vua có thể chạy, rồi hỏi quân nào của mình đang khóa ô đó."
+    ],
+    "luyen": {
+     "ten": "Chiếu hết bằng Mã và Tượng",
+     "lam": [
+      "Giải 5 thế ở hình.",
+      "Con nói quân nào khóa đường chạy của Vua."
+     ]
+    },
+    "xem_lai": "Thế nào khó thấy nhất?",
+    "cau_do": "Vì sao một mình Mã và Vua không chiếu hết được? (Không đủ quân khóa các ô chạy)",
+    "hay_nham": "Chỉ nhìn quân đang chiếu, quên quân khóa đường. Sửa: đánh dấu từng ô Vua có thể chạy.",
+    "xong_khi": "Con giải đúng ít nhất 3 trong 5 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Tượng.",
+      "fen": "8/8/1B1p4/4p3/8/6KB/8/7k",
+      "dap": "Tượng h3 sang g2.",
+      "o": [
+       "h3",
+       "g2"
+      ],
+      "nuoc": "h3g2"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Tượng.",
+      "fen": "k1K5/2R5/4p3/6p1/8/8/2B5/8",
+      "dap": "Tượng c2 sang e4.",
+      "o": [
+       "c2",
+       "e4"
+      ],
+      "nuoc": "c2e4"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Mã.",
+      "fen": "3K1k2/6R1/8/2Np4/7p/8/8/8",
+      "dap": "Mã c5 sang e6.",
+      "o": [
+       "c5",
+       "e6"
+      ],
+      "nuoc": "c5e6"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Mã.",
+      "fen": "3k4/NK2R3/8/8/8/3p3p/8/8",
+      "dap": "Mã a7 sang c6.",
+      "o": [
+       "a7",
+       "c6"
+      ],
+      "nuoc": "a7c6"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước bằng Mã.",
+      "fen": "8/2p5/2K5/2N5/8/8/2Q5/k7",
+      "dap": "Mã c5 sang b3.",
+      "o": [
+       "c5",
+       "b3"
+      ],
+      "nuoc": "c5b3"
+     }
+    ]
+   },
+   {
+    "so": 16,
+    "chang": 2,
+    "ten": "Kiểm tra 2: chiếu hết hay hòa?",
+    "muc_tieu": "Con phân biệt chắc chiếu hết với hòa do hết nước đi.",
+    "khoi_dong": "Giải một thế chiếu hết bất kỳ đã học.",
+    "bai_moi": [
+     "Hết nước đi: tới lượt mình, Vua không bị chiếu, nhưng không còn nước hợp lệ nào. Ván hòa.",
+     "Đang thắng nhiều quân mà để đối phương hết nước đi thì mất ván thắng.",
+     "Hỏi đúng hai câu: “Vua có bị chiếu không? Còn nước nào đi được không?”"
+    ],
+    "luyen": {
+     "ten": "8 thế kiểm tra",
+     "lam": [
+      "Giải 8 thế ở hình, tới lượt Đen.",
+      "Đúng từ 6 thế: sang chặng 3. Dưới 6 thế: ôn lại buổi 13 và 14."
+     ]
+    },
+    "xem_lai": "Câu hỏi nào giúp con trả lời nhanh nhất?",
+    "cau_do": "Bày một thế hòa do hết nước đi chỉ với Vua, Hậu và Vua.",
+    "hay_nham": "Thấy Vua hết chỗ chạy là nói chiếu hết. Sửa: luôn hỏi “có đang bị chiếu không?” trước.",
+    "xong_khi": "Con đúng từ 6 trên 8 thế.",
+    "the_co": [
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "R6k/8/6K1/8/8/8/8/8",
+      "dap": "Chiếu hết. Vua đen đang bị chiếu và không còn cách thoát.",
+      "o": [
+       "h8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "k7/1R6/1K6/8/8/8/8/8",
+      "dap": "Hòa do hết nước đi. Vua đen không bị chiếu, nhưng Đen không còn nước nào để đi.",
+      "o": [
+       "a8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "3R2k1/5ppp/8/8/8/8/5PPP/6K1",
+      "dap": "Chiếu hết. Vua đen đang bị chiếu và không còn cách thoát.",
+      "o": [
+       "g8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "4k3/4P3/4K3/8/8/8/8/8",
+      "dap": "Hòa do hết nước đi. Vua đen không bị chiếu, nhưng Đen không còn nước nào để đi.",
+      "o": [
+       "e8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "7k/5K2/6Q1/8/8/8/8/8",
+      "dap": "Hòa do hết nước đi. Vua đen không bị chiếu, nhưng Đen không còn nước nào để đi.",
+      "o": [
+       "h8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "7k/6Q1/5K2/8/8/8/8/8",
+      "dap": "Chiếu hết. Vua đen đang bị chiếu và không còn cách thoát.",
+      "o": [
+       "h8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "k7/2Q5/8/8/8/8/8/6K1",
+      "dap": "Hòa do hết nước đi. Vua đen không bị chiếu, nhưng Đen không còn nước nào để đi.",
+      "o": [
+       "a8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "1R2k3/R7/8/8/8/8/8/6K1",
+      "dap": "Chiếu hết. Vua đen đang bị chiếu và không còn cách thoát.",
+      "o": [
+       "e8"
+      ]
+     }
+    ],
+    "kiem_tra": true
+   },
+   {
+    "so": 17,
+    "chang": 3,
+    "ten": "Nhập thành và phong cấp",
+    "muc_tieu": "Con biết hết luật cần cho một ván đầy đủ.",
+    "khoi_dong": "Con tự bày bàn và kể một cách kết thúc ván.",
+    "bai_moi": [
+     "Nhập thành: Vua đi hai ô về phía Xe, Xe nhảy sang cạnh bên kia của Vua.",
+     "Chỉ được khi Vua và Xe đó chưa đi, ở giữa trống, Vua không đang bị chiếu và không đi qua ô bị tấn công.",
+     "Tốt tới hàng cuối được đổi thành Hậu, Xe, Tượng hoặc Mã. Thường chọn Hậu."
+    ],
+    "luyen": {
+     "ten": "Mười nước đầu",
+     "lam": [
+      "Chơi một ván đầy đủ nhưng dừng sau 10 nước của mỗi bên.",
+      "Đếm: đã nhập thành chưa? Mã và Tượng ra chưa?"
+     ]
+    },
+    "xem_lai": "Nhập thành giúp được gì cho Vua?",
+    "cau_do": "Vua đang bị chiếu thì có nhập thành được không? (Không)",
+    "hay_nham": "Nhập thành khi Vua đã đi rồi. Sửa: trước khi nhập thành, nhớ lại hai quân đã đi lần nào chưa.",
+    "xong_khi": "Con nhập thành đúng cả hai phía.",
+    "the_co": [
+     {
+      "hoi": "Nhập thành thì Vua và Xe đứng ở đâu?",
+      "fen": "8/8/8/8/8/8/PPPPPPPP/R3K2R",
+      "dap": "Bên phải: Vua g1, Xe f1. Bên trái: Vua c1, Xe d1.",
+      "o": []
+     },
+     {
+      "hoi": "Trắng đi. Tốt ở d7 nên làm gì?",
+      "fen": "8/3P4/8/8/8/8/k6K/8",
+      "dap": "Lên d8 và đổi thành Hậu.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 18,
+    "chang": 3,
+    "ten": "Ba việc đầu ván",
+    "muc_tieu": "Con mở ván có thứ tự, không đi lung tung.",
+    "khoi_dong": "Con nhập thành nhanh cả hai phía trên bàn trống.",
+    "bai_moi": [
+     "Đưa Tốt giữa ra để chiếm trung tâm.",
+     "Đưa Mã và Tượng ra, mỗi quân đi một lần trước đã.",
+     "Nhập thành sớm. Chưa vội đưa Hậu ra vì dễ bị đuổi."
+    ],
+    "luyen": {
+     "ten": "Mười nước đầu, lần hai",
+     "lam": [
+      "Chơi 10 nước đầu, dừng lại so với ba việc.",
+      "Chơi tiếp cho hết ván."
+     ]
+    },
+    "xem_lai": "Con làm được mấy trong ba việc?",
+    "cau_do": "Nhìn hình: Trắng đã làm được mấy trong ba việc?",
+    "hay_nham": "Đi một quân nhiều lần ở đầu ván. Sửa: mỗi nước đưa ra một quân mới.",
+    "xong_khi": "Con làm đủ ba việc trong một ván.",
+    "the_co": [
+     {
+      "hoi": "Trắng đã làm được mấy trong ba việc đầu ván?",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1",
+      "dap": "Cả ba: Tốt e4 ở giữa, Mã và Tượng đã ra, Vua đã nhập thành.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 19,
+    "chang": 3,
+    "ten": "Xem lại ván của con",
+    "muc_tieu": "Con tự tìm được nước hay và nước muốn đổi.",
+    "khoi_dong": "Con kể lại ván chơi gần nhất bằng ba câu.",
+    "bai_moi": [
+     "Chơi một ván, bố mẹ ghi lại hoặc quay phim bàn cờ.",
+     "Xem lại 2 chỗ thôi: một nước hay, một nước muốn đi lại.",
+     "Hỏi con trước, rồi bố mẹ mới nói ý của mình."
+    ],
+    "luyen": {
+     "ten": "Một nước hay, một nước muốn đổi",
+     "lam": [
+      "Bày lại thế trước nước con muốn đổi.",
+      "Con thử nước khác và chơi tiếp 3–5 nước để xem khác gì."
+     ]
+    },
+    "xem_lai": "Lần sau con sẽ để ý điều gì?",
+    "cau_do": "Tìm một quân bị treo trong ván vừa xem.",
+    "hay_nham": "Bố mẹ sửa quá nhiều lỗi một lúc. Sửa: chỉ chọn hai nước.",
+    "xong_khi": "Con tự nói được một nước muốn đổi và lý do.",
+    "the_co": []
+   },
+   {
+    "so": 20,
+    "chang": 3,
+    "ten": "Ghim quân",
+    "muc_tieu": "Con biết dùng quân đi xa để giữ chân quân đối phương.",
+    "khoi_dong": "Giải một thế chiếu hết trong một nước.",
+    "bai_moi": [
+     "Quân bị ghim đứng giữa quân tấn công và Vua của nó. Nó đi thì Vua bị chiếu.",
+     "Xe, Tượng, Hậu ghim được; Mã, Tốt, Vua thì không.",
+     "Ghim xong, đưa thêm quân vào đánh quân bị ghim."
+    ],
+    "luyen": {
+     "ten": "Tìm nước ghim",
+     "lam": [
+      "Giải 6 thế ở hình.",
+      "Con chỉ đường thẳng nối ba quân: quân ghim, quân bị ghim, Vua."
+     ]
+    },
+    "xem_lai": "Quân nào bị ghim chặt nhất, không đi được nước nào?",
+    "cau_do": "Quân của mình bị ghim thì làm gì? (Chặn giữa, đuổi quân ghim, hoặc đưa Vua ra khỏi đường)",
+    "hay_nham": "Ghim bằng quân đứng ở ô bị ăn. Sửa: kiểm ô đích có an toàn không.",
+    "xong_khi": "Con giải đúng ít nhất 4 trong 6 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "7K/3p1k2/8/3n4/5P2/8/8/3B4",
+      "dap": "Tượng d1 sang b3. Mã đen ở d5 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "d1",
+       "b3"
+      ],
+      "nuoc": "d1b3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/8/8/Pp6/1B2K3/6k1/5r2/8",
+      "dap": "Tượng b4 sang e1. Xe đen ở f2 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "b4",
+       "e1"
+      ],
+      "nuoc": "b4e1"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/8/5R2/2p5/8/p5K1/8/1k1n4",
+      "dap": "Xe f6 sang f1. Mã đen ở d1 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "f6",
+       "f1"
+      ],
+      "nuoc": "f6f1"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/8/1K6/1R2P3/b5p1/8/k7/8",
+      "dap": "Xe b5 sang a5. Tượng đen ở a4 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "b5",
+       "a5"
+      ],
+      "nuoc": "b5a5"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/7p/8/7P/3B4/8/3nK3/2k5",
+      "dap": "Tượng d4 sang e3. Mã đen ở d2 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "d4",
+       "e3"
+      ],
+      "nuoc": "d4e3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "3B4/8/p2r4/4k3/8/8/5P2/1K6",
+      "dap": "Tượng d8 sang c7. Xe đen ở d6 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "d8",
+       "c7"
+      ],
+      "nuoc": "d8c7"
+     }
+    ]
+   },
+   {
+    "so": 21,
+    "chang": 3,
+    "ten": "Xiên quân",
+    "muc_tieu": "Con chiếu Vua để ăn quân đứng phía sau.",
+    "khoi_dong": "Con tìm một quân đang bị ghim trong thế của buổi trước.",
+    "bai_moi": [
+     "Xiên ngược với ghim: quân quý đứng trước, quân khác đứng sau.",
+     "Vua bị chiếu phải tránh, mình ăn quân phía sau.",
+     "Tìm Vua và một quân lớn đứng cùng hàng, cùng cột hoặc cùng đường chéo."
+    ],
+    "luyen": {
+     "ten": "Tìm nước xiên",
+     "lam": [
+      "Giải 6 thế ở hình.",
+      "Đi tiếp thêm một nước để ăn quân phía sau."
+     ]
+    },
+    "xem_lai": "Ghim và xiên khác nhau ở điểm nào?",
+    "cau_do": "Bày một thế xiên bằng Tượng, đố bố mẹ.",
+    "hay_nham": "Chiếu nhưng quân phía sau có người giữ. Sửa: xem ai giữ quân phía sau.",
+    "xong_khi": "Con giải đúng ít nhất 4 trong 6 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "8/8/4r1pK/8/8/4k3/8/2R5",
+      "dap": "Xe c1 sang e1, chiếu Vua. Vua phải tránh, lộ Xe ở e6 phía sau.",
+      "o": [
+       "c1",
+       "e1"
+      ],
+      "nuoc": "c1e1"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "8/1K6/8/B1k5/p7/8/8/6q1",
+      "dap": "Tượng a5 sang b6, chiếu Vua. Vua phải tránh, lộ Hậu ở g1 phía sau.",
+      "o": [
+       "a5",
+       "b6"
+      ],
+      "nuoc": "a5b6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "2k1q3/8/8/6P1/8/8/5K2/R7",
+      "dap": "Xe a1 sang a8, chiếu Vua. Vua phải tránh, lộ Hậu ở e8 phía sau.",
+      "o": [
+       "a1",
+       "a8"
+      ],
+      "nuoc": "a1a8"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "K7/2R5/k7/q7/8/P7/8/8",
+      "dap": "Xe c7 sang a7, chiếu Vua. Vua phải tránh, lộ Hậu ở a5 phía sau.",
+      "o": [
+       "c7",
+       "a7"
+      ],
+      "nuoc": "c7a7"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "r7/8/8/8/k1p3K1/8/7P/4R3",
+      "dap": "Xe e1 sang a1, chiếu Vua. Vua phải tránh, lộ Xe ở a8 phía sau.",
+      "o": [
+       "e1",
+       "a1"
+      ],
+      "nuoc": "e1a1"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "q1k5/7K/8/8/8/5PR1/8/8",
+      "dap": "Xe g3 sang g8, chiếu Vua. Vua phải tránh, lộ Hậu ở a8 phía sau.",
+      "o": [
+       "g3",
+       "g8"
+      ],
+      "nuoc": "g3g8"
+     }
+    ]
+   },
+   {
+    "so": 22,
+    "chang": 3,
+    "ten": "Xem lại ván, tìm ghim và xiên",
+    "muc_tieu": "Con thấy được đòn đã học trong chính ván của mình.",
+    "khoi_dong": "Con kể lại ván gần nhất, nói ba việc đầu ván đã làm được mấy.",
+    "bai_moi": [
+     "Chơi một ván, mỗi lần tới lượt con nhìn các đường thẳng và đường chéo.",
+     "Xem lại ván: có lúc nào ghim hoặc xiên được mà bỏ lỡ không?"
+    ],
+    "luyen": {
+     "ten": "Chơi lại từ giữa ván",
+     "lam": [
+      "Bày lại một thế có thể ghim hoặc xiên.",
+      "Con đi nước đó, bố mẹ đáp, chơi tiếp 5 nước."
+     ]
+    },
+    "xem_lai": "Con thấy đòn đó lúc đang chơi hay lúc xem lại?",
+    "cau_do": "Tìm trong ván một đường chéo có hai quân của đối phương.",
+    "hay_nham": "Chỉ nhìn một góc bàn. Sửa: trước mỗi nước, nhìn đủ bốn góc.",
+    "xong_khi": "Con chỉ được một chỗ có thể ghim hoặc xiên, hoặc nói vì sao không có.",
+    "the_co": []
+   },
+   {
+    "so": 23,
+    "chang": 3,
+    "ten": "Kiểm tra 3: ghim và xiên",
+    "muc_tieu": "Biết con đã tìm được hai đòn này chưa.",
+    "khoi_dong": "Con giải thích ghim và xiên bằng ba quân cờ.",
+    "bai_moi": [
+     "Nhắc cách tìm: Vua ở đâu, quân nào đứng cùng đường với Vua?",
+     "Kiểm ô đích trước khi trả lời."
+    ],
+    "luyen": {
+     "ten": "8 thế kiểm tra",
+     "lam": [
+      "4 thế ghim, 4 thế xiên.",
+      "Đúng từ 6 thế: sang buổi 24. Dưới 6 thế: làm lại buổi 20 hoặc 21, tùy phần sai."
+     ]
+    },
+    "xem_lai": "Con thích dùng đòn nào hơn?",
+    "cau_do": "Chơi một ván với người khác trong nhà và thử ghim một quân.",
+    "hay_nham": "Đoán nước chiếu bất kỳ. Sửa: nói tên quân phía sau trước khi đi.",
+    "xong_khi": "Con đúng từ 6 trên 8 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/8/1K3p2/6p1/8/8/3n2k1/R7",
+      "dap": "Xe a1 sang a2. Mã đen ở d2 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "a1",
+       "a2"
+      ],
+      "nuoc": "a1a2"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/k2b2K1/3p4/8/6p1/8/4R3/8",
+      "dap": "Xe e2 sang e7. Tượng đen ở d7 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "e2",
+       "e7"
+      ],
+      "nuoc": "e2e7"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "5k2/4n3/6P1/1K6/4p3/2B5/8/8",
+      "dap": "Tượng c3 sang b4. Mã đen ở e7 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "c3",
+       "b4"
+      ],
+      "nuoc": "c3b4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước ghim quân.",
+      "fen": "8/8/7K/kp6/1r3p2/8/8/2B5",
+      "dap": "Tượng c1 sang d2. Xe đen ở b4 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "c1",
+       "d2"
+      ],
+      "nuoc": "c1d2"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "8/8/1R5p/8/8/3k3r/8/K7",
+      "dap": "Xe b6 sang b3, chiếu Vua. Vua phải tránh, lộ Xe ở h3 phía sau.",
+      "o": [
+       "b6",
+       "b3"
+      ],
+      "nuoc": "b6b3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "3B4/p7/8/8/3k3K/8/8/q7",
+      "dap": "Tượng d8 sang f6, chiếu Vua. Vua phải tránh, lộ Hậu ở a1 phía sau.",
+      "o": [
+       "d8",
+       "f6"
+      ],
+      "nuoc": "d8f6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "8/4q3/4k3/6P1/5R2/1K6/8/8",
+      "dap": "Xe f4 sang e4, chiếu Vua. Vua phải tránh, lộ Hậu ở e7 phía sau.",
+      "o": [
+       "f4",
+       "e4"
+      ],
+      "nuoc": "f4e4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước xiên quân.",
+      "fen": "8/6pr/8/1B6/4k3/2K5/8/8",
+      "dap": "Tượng b5 sang d3, chiếu Vua. Vua phải tránh, lộ Xe ở h7 phía sau.",
+      "o": [
+       "b5",
+       "d3"
+      ],
+      "nuoc": "b5d3"
+     }
+    ],
+    "kiem_tra": true
+   },
+   {
+    "so": 24,
+    "chang": 3,
+    "ten": "Đòn đôi",
+    "muc_tieu": "Con dùng một quân đánh hai quân cùng lúc.",
+    "khoi_dong": "Con chỉ 8 ô Mã tới được từ giữa bàn.",
+    "bai_moi": [
+     "Một quân tấn công hai quân, đối phương chỉ cứu được một.",
+     "Mã đánh đôi giỏi nhất vì khó thấy và không bị chặn.",
+     "Vừa chiếu Vua vừa đánh quân khác là mạnh nhất."
+    ],
+    "luyen": {
+     "ten": "Mã đánh hai quân",
+     "lam": [
+      "Giải 6 thế ở hình.",
+      "Đi tiếp thêm một nước để ăn quân."
+     ]
+    },
+    "xem_lai": "Vì sao đối phương không cứu được cả hai?",
+    "cau_do": "Tốt có đánh đôi được không? (Có, khi hai quân đứng chéo phía trước Tốt)",
+    "hay_nham": "Mã nhảy vào ô bị ăn. Sửa: xem ai đang nhìn ô đích.",
+    "xong_khi": "Con giải đúng ít nhất 4 trong 6 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "8/6K1/8/6k1/8/5pN1/3r4/8",
+      "dap": "Mã g3 sang e4, đánh cùng lúc Xe d2 và Vua g5.",
+      "o": [
+       "g3",
+       "e4"
+      ],
+      "nuoc": "g3e4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "8/8/K4p2/2q4P/5N2/8/1k6/8",
+      "dap": "Mã f4 sang d3, đánh cùng lúc Vua b2 và Hậu c5.",
+      "o": [
+       "f4",
+       "d3"
+      ],
+      "nuoc": "f4d3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "4k3/7N/1K6/8/4r1p1/8/8/8",
+      "dap": "Mã h7 sang f6, đánh cùng lúc Xe e4 và Vua e8.",
+      "o": [
+       "h7",
+       "f6"
+      ],
+      "nuoc": "h7f6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "8/8/6P1/3p4/3N4/8/1K1k3q/8",
+      "dap": "Mã d4 sang f3, đánh cùng lúc Vua d2 và Hậu h2.",
+      "o": [
+       "d4",
+       "f3"
+      ],
+      "nuoc": "d4f3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "8/6p1/3K4/8/6P1/2q1k3/5N2/8",
+      "dap": "Mã f2 sang d1, đánh cùng lúc Hậu c3 và Vua e3.",
+      "o": [
+       "f2",
+       "d1"
+      ],
+      "nuoc": "f2d1"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "8/K2k3N/6r1/8/6p1/8/8/8",
+      "dap": "Mã h7 sang f8, đánh cùng lúc Xe g6 và Vua d7.",
+      "o": [
+       "h7",
+       "f8"
+      ],
+      "nuoc": "h7f8"
+     }
+    ]
+   },
+   {
+    "so": 25,
+    "chang": 4,
+    "ten": "Đòn mở",
+    "muc_tieu": "Con đi một quân để mở đường cho quân phía sau.",
+    "khoi_dong": "Giải một thế đòn đôi.",
+    "bai_moi": [
+     "Hai quân mình đứng cùng đường, quân trước tránh ra thì quân sau tấn công.",
+     "Mạnh nhất khi quân sau chiếu Vua, hoặc khi cả hai quân cùng tấn công.",
+     "Tìm: quân nào của mình đang bị chính quân mình che?"
+    ],
+    "luyen": {
+     "ten": "Tìm nước mở đường",
+     "lam": [
+      "Giải 6 thế ở hình.",
+      "Con nói quân nào mở, quân nào tấn công."
+     ]
+    },
+    "xem_lai": "Quân đi trước làm được thêm việc gì?",
+    "cau_do": "Bày một Xe đứng sau một Mã, cùng cột với Hậu đen. Mã nên nhảy đi đâu?",
+    "hay_nham": "Quân phía trước đi vào ô bị ăn. Sửa: xem cả hai quân của mình sau nước đi.",
+    "xong_khi": "Con giải đúng ít nhất 4 trong 6 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "8/8/2qkPR2/8/1K6/8/4N3/8",
+      "dap": "Tốt e6 sang e7: mở đường cho Xe f6 chiếu Vua d6.",
+      "o": [
+       "e6",
+       "e7"
+      ],
+      "nuoc": "e6e7"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "4K3/8/2k2q2/8/3P4/8/1B6/7N",
+      "dap": "Tốt d4 sang d5: chính nó chiếu Vua c6, mở đường cho Tượng b2 đánh Hậu f6.",
+      "o": [
+       "d4",
+       "d5"
+      ],
+      "nuoc": "d4d5"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "4N2K/8/8/3q1kPR/8/8/8/8",
+      "dap": "Tốt g5 sang g6: mở đường cho Xe h5 chiếu Vua f5.",
+      "o": [
+       "g5",
+       "g6"
+      ],
+      "nuoc": "g5g6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "5k2/8/R3P2q/8/8/N7/1K6/8",
+      "dap": "Tốt e6 sang e7: chính nó chiếu Vua f8, mở đường cho Xe a6 đánh Hậu h6.",
+      "o": [
+       "e6",
+       "e7"
+      ],
+      "nuoc": "e6e7"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "6N1/8/8/8/8/k1q2PR1/7K/8",
+      "dap": "Tốt f3 sang f4: mở đường cho Xe g3 đánh Hậu c3.",
+      "o": [
+       "f3",
+       "f4"
+      ],
+      "nuoc": "f3f4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "8/8/8/8/2R1Pk1q/N7/8/5K2",
+      "dap": "Tốt e4 sang e5: mở đường cho Xe c4 chiếu Vua f4.",
+      "o": [
+       "e4",
+       "e5"
+      ],
+      "nuoc": "e4e5"
+     }
+    ]
+   },
+   {
+    "so": 26,
+    "chang": 4,
+    "ten": "Xem lại ván của con",
+    "muc_tieu": "Con nhận ra đòn đã học và nước bỏ lỡ.",
+    "khoi_dong": "Con kể bốn đòn đã học: ghim, xiên, đòn đôi, đòn mở.",
+    "bai_moi": [
+     "Chơi một ván, mỗi bên có khoảng 15 phút suy nghĩ.",
+     "Xem lại hai chỗ: một chỗ con tính đúng, một chỗ bỏ lỡ."
+    ],
+    "luyen": {
+     "ten": "Chơi lại từ chỗ bỏ lỡ",
+     "lam": [
+      "Bày lại thế đó, con tìm nước tốt hơn.",
+      "Chơi tiếp 5 nước."
+     ]
+    },
+    "xem_lai": "Con mất nhiều thời gian nhất ở nước nào?",
+    "cau_do": "Ghi lại một thế con thích trong ván, đố bố mẹ.",
+    "hay_nham": "Chỉ nhớ lúc thua. Sửa: bắt đầu bằng một nước con đi hay.",
+    "xong_khi": "Con chỉ được một đòn đã dùng hoặc bỏ lỡ.",
+    "the_co": []
+   },
+   {
+    "so": 27,
+    "chang": 4,
+    "ten": "Kiểm tra 4: đòn đôi và đòn mở",
+    "muc_tieu": "Biết con đã tìm được hai đòn này chưa.",
+    "khoi_dong": "Con giải thích đòn mở bằng hai quân của mình và Vua đen.",
+    "bai_moi": [
+     "Nhắc cách tìm đòn đôi: ô nào của Mã nhìn được hai quân?",
+     "Nhắc cách tìm đòn mở: quân nào của mình đang bị che?"
+    ],
+    "luyen": {
+     "ten": "8 thế kiểm tra",
+     "lam": [
+      "4 thế đòn đôi, 4 thế đòn mở.",
+      "Đúng từ 6 thế: sang buổi 28. Dưới 6 thế: làm lại buổi 24 hoặc 25."
+     ]
+    },
+    "xem_lai": "Đòn nào con thấy khó nhìn ra hơn?",
+    "cau_do": "Chơi một ván và thử đánh đôi bằng Mã.",
+    "hay_nham": "Thấy nước chiếu là đi ngay. Sửa: hỏi “sau đó mình được gì?”.",
+    "xong_khi": "Con đúng từ 6 trên 8 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "8/K7/8/7p/1q3k2/8/1N6/8",
+      "dap": "Mã b2 sang d3, đánh cùng lúc Hậu b4 và Vua f4.",
+      "o": [
+       "b2",
+       "d3"
+      ],
+      "nuoc": "b2d3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "7K/8/1p3P2/6r1/8/8/3k3N/8",
+      "dap": "Mã h2 sang f3, đánh cùng lúc Vua d2 và Xe g5.",
+      "o": [
+       "h2",
+       "f3"
+      ],
+      "nuoc": "h2f3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "4q3/3p3K/k3NP2/8/8/8/8/8",
+      "dap": "Mã e6 sang c7, đánh cùng lúc Vua a6 và Hậu e8.",
+      "o": [
+       "e6",
+       "c7"
+      ],
+      "nuoc": "e6c7"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh đôi bằng Mã.",
+      "fen": "7K/5k2/5P2/3p4/6N1/3r4/8/8",
+      "dap": "Mã g4 sang e5, đánh cùng lúc Xe d3 và Vua f7.",
+      "o": [
+       "g4",
+       "e5"
+      ],
+      "nuoc": "g4e5"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "1qk5/6K1/3P1N2/8/5B2/8/8/8",
+      "dap": "Tốt d6 sang d7: chính nó chiếu Vua c8, mở đường cho Tượng f4 đánh Hậu b8.",
+      "o": [
+       "d6",
+       "d7"
+      ],
+      "nuoc": "d6d7"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "8/8/8/R2Pk2q/8/7N/K7/8",
+      "dap": "Tốt d5 sang d6: mở đường cho Xe a5 chiếu Vua e5.",
+      "o": [
+       "d5",
+       "d6"
+      ],
+      "nuoc": "d5d6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "8/6K1/8/2RPk2q/8/8/6N1/8",
+      "dap": "Tốt d5 sang d6: mở đường cho Xe c5 chiếu Vua e5.",
+      "o": [
+       "d5",
+       "d6"
+      ],
+      "nuoc": "d5d6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước mở đường đánh.",
+      "fen": "8/8/5q2/1K1B4/4P3/2N2k2/8/8",
+      "dap": "Tốt e4 sang e5: chính nó đánh Hậu f6, mở đường cho Tượng d5 chiếu Vua f3.",
+      "o": [
+       "e4",
+       "e5"
+      ],
+      "nuoc": "e4e5"
+     }
+    ],
+    "kiem_tra": true
+   },
+   {
+    "so": 28,
+    "chang": 4,
+    "ten": "Đánh quân bảo vệ",
+    "muc_tieu": "Con phá quân đang giữ, rồi ăn quân hết người giữ.",
+    "khoi_dong": "Tìm quân treo trong một ván cũ.",
+    "bai_moi": [
+     "Quân kia không ăn được vì có một quân đang giữ nó.",
+     "Ăn hoặc đuổi quân giữ, quân kia sẽ bị treo.",
+     "Chỉ làm khi đổi quân không lỗ."
+    ],
+    "luyen": {
+     "ten": "Tìm quân đang giữ",
+     "lam": [
+      "Giải các thế ở hình.",
+      "Con nói ba bước: quân muốn ăn, ai giữ nó, cách bỏ quân giữ."
+     ]
+    },
+    "xem_lai": "Con tìm quân giữ bằng cách nào?",
+    "cau_do": "Trong ván gần nhất, quân nào của con đang một mình giữ hai quân khác?",
+    "hay_nham": "Ăn quân giữ mà lỗ điểm. Sửa: tính điểm trước khi đổi.",
+    "xong_khi": "Con giải đúng ít nhất 3 trong 4 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước đánh quân bảo vệ.",
+      "fen": "8/8/8/8/3B2b1/3kn3/1K6/6R1",
+      "dap": "Tượng d4 ăn e3. Quân bảo vệ mất, quân kia không còn ai giữ.",
+      "o": [
+       "d4",
+       "e3"
+      ],
+      "nuoc": "d4e3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh quân bảo vệ.",
+      "fen": "8/8/N2K4/4n3/8/8/4rk2/4R3",
+      "dap": "Xe e1 ăn e2. Quân bảo vệ mất, quân kia không còn ai giữ.",
+      "o": [
+       "e1",
+       "e2"
+      ],
+      "nuoc": "e1e2"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh quân bảo vệ.",
+      "fen": "8/8/R7/1k2p3/2n3K1/b7/B7/8",
+      "dap": "Tượng a2 ăn c4. Quân bảo vệ mất, quân kia không còn ai giữ.",
+      "o": [
+       "a2",
+       "c4"
+      ],
+      "nuoc": "a2c4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước đánh quân bảo vệ.",
+      "fen": "5b2/5p2/3n1R2/3K4/8/B7/6k1/8",
+      "dap": "Tượng a3 ăn d6. Quân bảo vệ mất, quân kia không còn ai giữ.",
+      "o": [
+       "a3",
+       "d6"
+      ],
+      "nuoc": "a3d6"
+     }
+    ]
+   },
+   {
+    "so": 29,
+    "chang": 4,
+    "ten": "Trộn năm đòn",
+    "muc_tieu": "Con tự nhận ra dùng đòn nào, không cần gợi ý.",
+    "khoi_dong": "Con kể tên năm đòn.",
+    "bai_moi": [
+     "Trước mỗi nước, nhìn theo thứ tự: nước chiếu, nước ăn, nước dọa.",
+     "Thử đòn trong đầu, xem đối phương đáp gì rồi mới đi."
+    ],
+    "luyen": {
+     "ten": "10 thế lẫn lộn",
+     "lam": [
+      "Giải 10 thế ở hình, mỗi đòn 2 thế, không theo thứ tự.",
+      "Con nói tên đòn rồi đi."
+     ]
+    },
+    "xem_lai": "Đòn nào con nhận ra nhanh nhất?",
+    "cau_do": "Chọn thế khó nhất, bày lại để đố người khác.",
+    "hay_nham": "Làm vội vì đã quen dạng. Sửa: nói tên đòn trước khi chạm quân.",
+    "xong_khi": "Con giải đúng ít nhất 7 trong 10 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/1p5p/5K2/5R2/8/k2n4/8/8",
+      "dap": "Ghim quân: Xe f5 sang f3. Mã đen ở d3 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "f5",
+       "f3"
+      ],
+      "dang": "Ghim quân",
+      "nuoc": "f5f3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/8/8/2k5/3p4/8/1r3N2/3K4",
+      "dap": "Đòn đôi: Mã f2 sang d3, đánh cùng lúc Xe b2 và Vua c5.",
+      "o": [
+       "f2",
+       "d3"
+      ],
+      "dang": "Đòn đôi",
+      "nuoc": "f2d3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/4r3/8/P7/4k3/7p/2K5/3R4",
+      "dap": "Xiên quân: Xe d1 sang e1, chiếu Vua. Vua phải tránh, lộ Xe ở e7 phía sau.",
+      "o": [
+       "d1",
+       "e1"
+      ],
+      "dang": "Xiên quân",
+      "nuoc": "d1e1"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/8/8/6R1/8/5k2/N1n3r1/2K5",
+      "dap": "Đánh quân bảo vệ: Xe g5 ăn g2. Quân bảo vệ mất, quân kia không còn ai giữ.",
+      "o": [
+       "g5",
+       "g2"
+      ],
+      "dang": "Đánh quân bảo vệ",
+      "nuoc": "g5g2"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "6q1/8/4k3/8/2P1K3/4N3/B7/8",
+      "dap": "Đòn mở: Tốt c4 sang c5: mở đường cho Tượng a2 chiếu Vua e6.",
+      "o": [
+       "c4",
+       "c5"
+      ],
+      "dang": "Đòn mở",
+      "nuoc": "c4c5"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/8/P1R5/8/5p2/8/5b1k/K7",
+      "dap": "Ghim quân: Xe c6 sang c2. Tượng đen ở f2 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "c6",
+       "c2"
+      ],
+      "dang": "Ghim quân",
+      "nuoc": "c6c2"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/8/2K5/8/6N1/8/2k4P/5r2",
+      "dap": "Đòn đôi: Mã g4 sang e3, đánh cùng lúc Xe f1 và Vua c2.",
+      "o": [
+       "g4",
+       "e3"
+      ],
+      "dang": "Đòn đôi",
+      "nuoc": "g4e3"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/8/8/1p6/8/2k3B1/5K2/q7",
+      "dap": "Xiên quân: Tượng g3 sang e5, chiếu Vua. Vua phải tránh, lộ Hậu ở a1 phía sau.",
+      "o": [
+       "g3",
+       "e5"
+      ],
+      "dang": "Xiên quân",
+      "nuoc": "g3e5"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/8/8/8/1R2rkN1/8/4n3/5K2",
+      "dap": "Đánh quân bảo vệ: Xe b4 ăn e4. Quân bảo vệ mất, quân kia không còn ai giữ.",
+      "o": [
+       "b4",
+       "e4"
+      ],
+      "dang": "Đánh quân bảo vệ",
+      "nuoc": "b4e4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "2B5/6q1/8/5P2/6k1/8/3KN3/8",
+      "dap": "Đòn mở: Tốt f5 sang f6: chính nó đánh Hậu g7, mở đường cho Tượng c8 chiếu Vua g4.",
+      "o": [
+       "f5",
+       "f6"
+      ],
+      "dang": "Đòn mở",
+      "nuoc": "f5f6"
+     }
+    ]
+   },
+   {
+    "so": 30,
+    "chang": 4,
+    "ten": "Chặn Tốt sắp phong cấp",
+    "muc_tieu": "Con biết khi nào Vua đuổi kịp Tốt.",
+    "khoi_dong": "Chơi Đua Tốt 1 ván, mỗi bên 3 Tốt.",
+    "bai_moi": [
+     "Đếm số nước Tốt cần để tới hàng cuối, rồi đếm số nước Vua cần để tới đó.",
+     "Vua đi trước mà cần nhiều hơn Tốt một nước thì vẫn kịp.",
+     "Vua không kịp thì dùng quân khác chặn phía trước Tốt."
+    ],
+    "luyen": {
+     "ten": "Vua đuổi Tốt",
+     "lam": [
+      "Giải 4 thế ở hình bằng cách đếm, rồi đi thử để kiểm.",
+      "Chơi Vua và 3 Tốt đấu Vua và 3 Tốt."
+     ]
+    },
+    "xem_lai": "Con đếm đúng mấy thế?",
+    "cau_do": "Vua nên đi trước Tốt của mình hay đi sau? (Đi trước để dọn đường)",
+    "hay_nham": "Đi Vua theo Tốt thay vì tới ô phong cấp. Sửa: nhìn thẳng ô cuối cột.",
+    "xong_khi": "Con đếm đúng ít nhất 3 trong 4 thế.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi trước. Vua trắng có bắt kịp Tốt đen trước khi nó phong cấp không?",
+      "fen": "8/8/8/8/3K4/1p6/8/8",
+      "dap": "Kịp. Tốt cần 2 nước để tới b1, Vua cần 3 nước để bắt được nó ở đó và được đi trước.",
+      "o": [
+       "b1"
+      ]
+     },
+     {
+      "hoi": "Trắng đi trước. Vua trắng có bắt kịp Tốt đen trước khi nó phong cấp không?",
+      "fen": "8/8/8/7p/8/1K6/8/8",
+      "dap": "Không kịp. Tốt cần 4 nước để tới h1, Vua cần 6 nước để bắt được nó ở đó, nên chậm một nước.",
+      "o": [
+       "h1"
+      ]
+     },
+     {
+      "hoi": "Trắng đi trước. Vua trắng có bắt kịp Tốt đen trước khi nó phong cấp không?",
+      "fen": "8/3K4/4p3/8/8/8/8/8",
+      "dap": "Kịp. Tốt cần 5 nước để tới e1, Vua cần 6 nước để bắt được nó ở đó và được đi trước.",
+      "o": [
+       "e1"
+      ]
+     },
+     {
+      "hoi": "Trắng đi trước. Vua trắng có bắt kịp Tốt đen trước khi nó phong cấp không?",
+      "fen": "8/8/8/6K1/8/5p2/8/8",
+      "dap": "Không kịp. Tốt cần 2 nước để tới f1, Vua cần 4 nước để bắt được nó ở đó, nên chậm một nước.",
+      "o": [
+       "f1"
+      ]
+     },
+     {
+      "hoi": "Vua và 3 Tốt mỗi bên. Trắng đi trước.",
+      "fen": "4k3/5ppp/8/8/8/8/PPP5/4K3",
+      "dap": "Ai phong cấp được trước thường thắng.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 31,
+    "chang": 4,
+    "ten": "Chiếu hết từ đầu tới cuối",
+    "muc_tieu": "Con tự thắng được khi hơn nhiều quân.",
+    "khoi_dong": "Giải một thế chiếu hết bằng Xe và một thế bằng Hậu.",
+    "bai_moi": [
+     "Hai Xe: một Xe khóa hàng, Xe kia chiếu. Cứ thế đẩy Vua ra mép bàn.",
+     "Vua đen tới gần Xe thì đưa Xe sang cột xa rồi làm tiếp.",
+     "Vua và Hậu: Hậu thu hẹp vùng của Vua đen, Vua mình tới gần rồi chiếu hết. Coi chừng hết nước đi."
+    ],
+    "luyen": {
+     "ten": "Tự làm trọn vẹn",
+     "lam": [
+      "Bố mẹ cầm Vua đen, con thắng bằng hai Xe.",
+      "Đổi sang Vua và Hậu. Hòa do hết nước đi thì làm lại."
+     ]
+    },
+    "xem_lai": "Chỗ nào con suýt để hòa?",
+    "cau_do": "Thắng lại bằng hai Xe, lần này trong ít nước hơn.",
+    "hay_nham": "Cứ chiếu liên tục mà Vua không lùi. Sửa: khóa đường trước, chiếu sau.",
+    "xong_khi": "Con chiếu hết được bằng hai Xe, và bằng Vua cùng Hậu.",
+    "the_co": [
+     {
+      "hoi": "Hai Xe đuổi Vua. Trắng đi nước nào để khóa thêm một hàng?",
+      "fen": "8/8/8/4k3/1R6/R7/8/6K1",
+      "dap": "Xe a3 lên a5, chiếu. Vua phải lùi lên hàng 6, rồi Xe b4 lên b6.",
+      "o": []
+     },
+     {
+      "hoi": "Vua và Hậu đấu Vua. Trắng đi trước, tự làm tới chiếu hết.",
+      "fen": "8/8/8/4k3/8/8/8/3QK3",
+      "dap": "Thu hẹp vùng của Vua đen bằng Hậu, rồi đưa Vua trắng lại gần.",
+      "o": []
+     }
+    ]
+   },
+   {
+    "so": 32,
+    "chang": 4,
+    "ten": "Kiểm tra cuối cấp",
+    "muc_tieu": "Biết con đã sẵn sàng sang cấp 2 chưa.",
+    "khoi_dong": "Con tự bày bàn và kể ba việc đầu ván.",
+    "bai_moi": [
+     "Phần 1: 10 thế lẫn lộn.",
+     "Phần 2: một ván trọn vẹn, con tự nói khi chiếu, chiếu hết hoặc hòa."
+    ],
+    "luyen": {
+     "ten": "10 thế và một ván",
+     "lam": [
+      "Đúng từ 7 thế và chơi hết ván đúng luật: xong cấp 1.",
+      "Chưa đủ: ôn phần sai 1–2 tuần rồi làm lại, không cần học lại từ đầu."
+     ]
+    },
+    "xem_lai": "Từ buổi đầu tới giờ, con thấy mình khác nhất ở điểm nào?",
+    "cau_do": "Chọn một người trong nhà để dạy họ cách đi quân.",
+    "hay_nham": "Lo vì là bài kiểm tra. Sửa: nói trước là sai thì ôn lại, không sao cả.",
+    "xong_khi": "Con đúng từ 7 trên 10 thế và chơi hết ván đúng luật.",
+    "the_co": [
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/5p2/8/1B1n4/8/5k2/1P5K/8",
+      "dap": "Ghim quân: Tượng b5 sang c6. Mã đen ở d5 bị ghim: nó đi thì Vua bị chiếu.",
+      "o": [
+       "b5",
+       "c6"
+      ],
+      "dang": "Ghim quân",
+      "nuoc": "b5c6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "8/1p6/3q4/4k1B1/8/4K3/8/8",
+      "dap": "Xiên quân: Tượng g5 sang f4, chiếu Vua. Vua phải tránh, lộ Hậu ở d6 phía sau.",
+      "o": [
+       "g5",
+       "f4"
+      ],
+      "dang": "Xiên quân",
+      "nuoc": "g5f4"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "4N3/1k3q2/8/8/8/Kp6/8/8",
+      "dap": "Đòn đôi: Mã e8 sang d6, đánh cùng lúc Vua b7 và Hậu f7.",
+      "o": [
+       "e8",
+       "d6"
+      ],
+      "dang": "Đòn đôi",
+      "nuoc": "e8d6"
+     },
+     {
+      "hoi": "Trắng đi. Tìm nước tốt nhất, rồi nói tên đòn.",
+      "fen": "1B6/K7/8/4P3/5k2/8/5N1q/8",
+      "dap": "Đòn mở: Tốt e5 sang e6: mở đường cho Tượng b8 chiếu Vua f4.",
+      "o": [
+       "e5",
+       "e6"
+      ],
+      "dang": "Đòn mở",
+      "nuoc": "e5e6"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước.",
+      "fen": "1R6/1p6/5K2/1R6/5p2/k7/8/8",
+      "dap": "Xe b8 sang a8.",
+      "o": [
+       "b8",
+       "a8"
+      ],
+      "nuoc": "b8a8"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước.",
+      "fen": "2k5/4Q3/1B6/8/1K5p/7p/8/8",
+      "dap": "Hậu e7 sang c7.",
+      "o": [
+       "e7",
+       "c7"
+      ],
+      "nuoc": "e7c7"
+     },
+     {
+      "hoi": "Trắng đi, chiếu hết trong một nước.",
+      "fen": "5K1k/7p/1R5N/8/8/8/8/8",
+      "dap": "Mã h6 sang f7.",
+      "o": [
+       "h6",
+       "f7"
+      ],
+      "nuoc": "h6f7"
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "7k/8/6QK/8/8/8/8/8",
+      "dap": "Hòa do hết nước đi. Vua đen không bị chiếu, nhưng Đen không còn nước nào để đi.",
+      "o": [
+       "h8"
+      ]
+     },
+     {
+      "hoi": "Tới lượt Đen. Chiếu hết hay hòa?",
+      "fen": "k7/1Q6/2K5/8/8/8/8/8",
+      "dap": "Chiếu hết. Hậu được Vua trắng giữ nên Vua đen không ăn được.",
+      "o": [
+       "a8"
+      ]
+     },
+     {
+      "hoi": "Trắng đi trước. Vua trắng có bắt kịp Tốt đen trước khi nó phong cấp không?",
+      "fen": "8/8/8/2p5/8/8/5K2/8",
+      "dap": "Kịp. Tốt cần 4 nước để tới c1, Vua chỉ cần 3 nước để tới đó.",
+      "o": [
+       "c1"
+      ]
+     }
+    ],
+    "kiem_tra": true
+   }
+  ],
+  "khoa_hoc": [
+   {
+    "ten": "Kingdom of Chess, cấp Pawn",
+    "vai_tro": "chinh",
+    "link": "https://kingdomofchess.com/courses/chess-for-beginners",
+    "lay_gi": "Thứ tự chủ đề 32 buổi, 45 phút một buổi, cách chia phút, bốn bài kiểm tra."
+   },
+   {
+    "ten": "Teach64, chặng Pawn",
+    "vai_tro": "doi_chieu",
+    "link": "https://teach64.com/curriculum/pawn",
+    "lay_gi": "Đối chiếu thứ tự; số buổi khác nhau theo tuổi; phong cấp và hết nước đi học ở cấp đầu."
+   },
+   {
+    "ten": "CircleChess, cấp 1",
+    "vai_tro": "doi_chieu",
+    "link": "https://circlechess.com/online-chess-academy/usa",
+    "lay_gi": "24 buổi, 2 buổi mỗi tuần, để chơi trọn ván đúng luật."
+   }
+  ],
+  "nguon_khac": [
+   {
+    "ten": "Lịch sử cờ vua, World History Encyclopedia",
+    "link": "https://www.worldhistory.org/article/2793/the-history-of-chess/"
+   },
+   {
+    "ten": "Jerrim và cộng sự, thử nghiệm dạy cờ ở Anh",
+    "link": "https://muse.jhu.edu/article/706374"
+   }
+  ],
+  "ai_soan": "Lời hướng dẫn, trò chơi, thế cờ, mức đạt của bài kiểm tra và thời gian cho trẻ 6–7 tuổi do AI soạn.",
+  "nguoi_soan": "AI",
+  "khung_trang_thai": "da_duyet",
+  "trang_thai": "nhap"
+ }
+]
