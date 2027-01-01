@@ -60,6 +60,8 @@ export interface HoSoCon {
   /** Mã hoạt động gốc (HDxx-yy) con không thích. */
   khongThich: string[];
   dangChay: { bienThe: string; giaiDoan?: string; soBuoiDaLam: number }[];
+  /** BẢN THỬ: điểm 1–5 của Component Thân-03, Thân-04 từ bài test (mã CMP-). Chưa đo thì không ghi mã đó; trống cả trường thì lịch như trước. */
+  diemThan?: Record<string, number>;
   mucTieu: {
     /** Mã UT bố mẹ muốn; trống → thuật toán tự lấy theo UT-R03 (QD-49). */
     boMe?: string[];

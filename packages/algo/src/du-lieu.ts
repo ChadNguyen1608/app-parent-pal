@@ -30,6 +30,8 @@ export interface Kho {
   /** Yếu tố của Target primary / supporting theo hoạt động. */
   primary: Map<string, Set<string>>;
   supporting: Map<string, Set<string>>;
+  /** Component của Target primary theo hoạt động. */
+  compChinh: Map<string, Set<string>>;
   /** Mã yếu tố → mã trụ cột (7 trụ). */
   truCotCuaYeuTo: Map<string, string>;
   truCot: string[];
@@ -67,6 +69,7 @@ export function kho(): Kho {
   for (const g of doc(`${KHO}giai_doan_bien_the.v1.json`)) giaiDoan.set(g.ma_bien_the, [...(giaiDoan.get(g.ma_bien_the) ?? []), g]);
   for (const ds of giaiDoan.values()) ds.sort((x, y) => x.thu_tu - y.thu_tu);
   const yeuToCuaTarget = new Map<string, string>(doc(`${KHO}target.v1.json`).map((t: any) => [t.ma, t.yeu_to]));
+  const compCuaTarget = new Map<string, string | null>(doc(`${KHO}target.v1.json`).map((t: any) => [t.ma, t.component ?? null])), compChinh = new Map<string, Set<string>>();
   const primary = new Map<string, Set<string>>(), supporting = new Map<string, Set<string>>();
   for (const l of doc(`${KHO}hoat_dong_target.v1.json`)) {
     const dich = l.vai_tro === 'primary' ? primary : l.vai_tro === 'supporting' ? supporting : null;
@@ -74,12 +77,14 @@ export function kho(): Kho {
     if (!dich || !yt) continue;
     if (!dich.has(l.ma_hd)) dich.set(l.ma_hd, new Set());
     dich.get(l.ma_hd)!.add(yt);
+    const cm = l.vai_tro === 'primary' ? compCuaTarget.get(l.ma_target) : null;
+    if (cm) compChinh.set(l.ma_hd, (compChinh.get(l.ma_hd) ?? new Set()).add(cm));
   }
   const truCotCuaYeuTo = new Map<string, string>(doc(`${KHO}yeu_to.v5.json`).map((y: any) => [y.code, y.core]));
   const ut = new Map<string, Ut>();
   for (const u of doc(`${KHO}uu_tien_ky_nang.v1.json`).ut) ut.set(u.ma_UT, u);
   luu = {
-    bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting,
+    bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting, compChinh,
     truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'), kyNang: doc('../data/kiem-ky-nang.v1.json'),
   };
   return luu;

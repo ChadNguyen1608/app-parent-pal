@@ -3,6 +3,7 @@ import { tenHienThi } from './ten.ts';
 import { capHoc, phienToiDa } from './chung.ts';
 import { kho, type BienThe, type GiaiDoan } from './du-lieu.ts';
 import { bacHoSo, bam, tranhManHinh, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
+import { bacNangLuc, daDatTot } from './diem-test.ts';
 import { capTuongDong } from './tuong-dong.ts';
 import type { Muc } from './dat-khoi.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
@@ -81,6 +82,14 @@ export function khoUngVien(c: HoSoCon, g: GiaDinh): { bt: BienThe; dieuKien?: st
 const coChung = (a: Set<string> | undefined, b: Set<string>) => !!a && [...a].some((x) => b.has(x));
 export const renMucTieu = (mt: MucTieuTrong, maHd: string) => coChung(kho().primary.get(maHd), mt.yeuTo);
 
+/** Hoạt động rèn chính một Component con chưa đạt: hợp tuổi, gần sở thích trước, xoay theo chặng. */
+export function buComponent(c: HoSoCon, g: GiaDinh, cmp: string, chang: number): MucTuan[] {
+  const ds = hopTuoi(c, moiBienThe(c, g)).filter((u) => kho().compChinh.get(u.bt.ma_hd)?.has(cmp) && !u.bt.la_nep && !canRaNgoai(u.bt))
+    .map((u) => ({ ...u, d: [phuHop(c, u.bt), bacNangLuc(c, u.bt), bacThich(c, u.bt), bacHoSo(c, u.bt), (bam(c, u.bt.ma_hd) + chang * 0x5bd1e995) >>> 0] }))
+    .sort((a, b) => soSanh(a.d, b.d) || a.bt.ma.localeCompare(b.bt.ma));
+  return ds.map((u) => mucHoatDong(c, u.bt, 'ho_tro', 3, 'Bài test cho thấy con cần rèn thêm phần này.', 1, undefined, u.dieuKien));
+}
+
 /** Mọi biến thể Pal tự xếp được (kể cả biến thể không mặc định, để hợp chế độ trông). */
 const moiBienThe = (c: HoSoCon, g: GiaDinh) =>
   [...kho().theoHd.keys()].sort().flatMap((ma) => thuTuBienThe(c, g, ma).filter((u) => tuXepDuoc(g, u.bt) && !tranhManHinh(c, u.bt)));
@@ -101,7 +110,7 @@ export function vanDongNen(c: HoSoCon, g: GiaDinh, chang: number, nha: Set<strin
   const goc = [...new Set(ds.map((u) => u.bt.ma_hd))];
   const xoay = goc.length ? (chang * 3) % goc.length : 0;
   // Xoay trước rồi mới xếp theo hồ sơ, để chặng sau vẫn đổi môn trong cùng bậc.
-  const bacGoc = new Map(goc.map((ma) => [ma, Math.min(...ds.filter((u) => u.bt.ma_hd === ma).map((u) => bacHoSo(c, u.bt)))]));
+  const bacGoc = new Map(goc.map((ma) => [ma, Math.min(...ds.filter((u) => u.bt.ma_hd === ma).map((u) => bacNangLuc(c, u.bt) * 10 + bacHoSo(c, u.bt)))]));
   const thuTu = [...goc.slice(xoay), ...goc.slice(0, xoay)].sort((a, b) => bacGoc.get(a)! - bacGoc.get(b)!);
   // Mỗi gốc một biến thể đứng trước; biến thể khác để dành khi biến thể đầu không đặt được.
   const theoGoc = thuTu.map((ma) => ds.filter((u) => u.bt.ma_hd === ma).sort((a, b) => bacHoSo(c, a.bt) - bacHoSo(c, b.bt) || bam(c, a.bt.ma) - bam(c, b.bt.ma)));
@@ -182,7 +191,7 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
   });
 
   // Khám phá: không lấy hoạt động rèn chính mục tiêu (đó là hỗ trợ mục tiêu).
-  const tatCa = khoUngVien(c, g).filter((u) => !u.bt.la_nep && !trung.has(u.bt.ma_hd) && !daLay.has(u.bt.ma_hd) && !canRaNgoai(u.bt) && !renMucTieu(mt, u.bt.ma_hd));
+  const tatCa = khoUngVien(c, g).filter((u) => !u.bt.la_nep && !trung.has(u.bt.ma_hd) && !daLay.has(u.bt.ma_hd) && !canRaNgoai(u.bt) && !renMucTieu(mt, u.bt.ma_hd) && !daDatTot(c, u.bt));
   const diem = (u: { bt: BienThe }) => [phuHop(c, u.bt), bacThich(c, u.bt), bacHoSo(c, u.bt), bam(c, u.bt.ma_hd)];
   const xep = hopTuoi(c, tatCa).sort((a, b) => soSanh(diem(a), diem(b)) || a.bt.ma.localeCompare(b.bt.ma));
 

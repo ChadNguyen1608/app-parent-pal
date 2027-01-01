@@ -1,7 +1,7 @@
 /** Dựng một "tuần mẫu" cho cả nhà (chưa lấp khoảng trống); các tuần cùng loại, cùng chặng dùng chung. */
 import { giuKhungTapThe } from './choi-tap-the.ts';
 import { CHO_TAP_THE, chen, khoangHo, khoi, laViec, nguKhuyenNghi, phutChoi, tron5, viecCuoiTuan, viPhamC3, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
-import { chonMuc, mucHoatDong, thoiLuong, khoUngVien, trungVoiDot, vanDongNen, type MucTuan } from './chon-hoat-dong.ts';
+import { buComponent, chonMuc, mucHoatDong, thoiLuong, khoUngVien, trungVoiDot, vanDongNen, type MucTuan } from './chon-hoat-dong.ts';
 import { datBaiTap, datHocNgay, datMuc, khungTod, tinhGioiHan, type Ngay } from './dat-khoi.ts';
 import { kho, type Dot } from './du-lieu.ts';
 import { soCua } from './chi-phi.ts';
@@ -10,6 +10,7 @@ import { barCua, loaiNgay, mucBar, phutBar, renLuyenCao, tyLe } from './family-b
 import { danhSach, HOP } from './ky-nang.ts';
 import { bacHoSo, bam, cheDo, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { taoLuaChon } from './lua-chon.ts';
+import { bacNangLuc, BUOI_BU, canBu, daDatTot, SO_BU } from './diem-test.ts';
 import type { MucTieuTrong } from './muc-tieu.ts';
 import { sucChua, tinhThung } from './thung.ts';
 import type { DeSau, GiaDinh, HoSoCon, NgayTuan, TrangThai, YeuCau } from './types.ts';
@@ -184,7 +185,7 @@ function lapCuoiTuan(b: Boi, n: Ngay, ds: MucTuan[], chang: number): void {
         const so = soHd(ngay, m.bt!.ma_hd);
         if (so >= Math.min(m.bt!.w_max ?? 7, Math.max(n.loaiTuan === 'he' ? 3 : 2, m.nhip)) || (m.vaiTro === 'kham_pha' && !soCua(yc.giaDinh).duocThu(m.bt!, chang))) continue;
         thu.push({ m, d: [tu === 780 && !coNgoai && coSan && ngoai ? 0 : 1, so, nhom.filter((x) => x === m.bt!.group).length >= 2 ? 1 : 0, canDai && m.dai < 40 ? 1 : 0,
-          m.vaiTro === 'so_thich' ? 0 : m.vaiTro === 'ho_tro' ? 1 : 2, hop, bac, thuTu] });
+          m.vaiTro === 'so_thich' ? 0 : m.vaiTro === 'ho_tro' || bacNangLuc(c, m.bt!) < 0 ? 1 : 2, hop, bac, thuTu] });
       }
       thu.sort((x, y) => x.d.reduce((r, v, i) => r || v - y.d[i], 0));
       let co = false;
@@ -389,6 +390,23 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
       const laNen = (m: MucTuan) => m.loaiTai === 'the_chat';
       for (const m of chon.can.filter((x) => x.uuTien === 4 && laNen(x))) thich(m);
 
+      // BẢN THỬ: Component chưa đạt ở bài test thì có đủ buổi rèn chính trong tuần, phần đã có sẵn cũng tính.
+      let daBu = 0;
+      for (const cmp of canBu(c, khoa.chang)) {
+        if (daBu >= SO_BU) break;
+        const dem = () => ngay.reduce((s, n) => s + n.ds.filter((x) => x.bienThe && (x.loai === 'hoat_dong' || x.loai === 'lop_ngoai') && k.compChinh.get(x.bienThe.split(':')[0])?.has(cmp)).length, 0);
+        const ung = buComponent(c, yc.giaDinh, cmp, khoa.chang);
+        for (const m of [...ung, ...ung]) {
+          if (dem() >= BUOI_BU) break;
+          const n = ngay.filter((x) => !x.daCo.has(m.bt!.ma_hd) && x.soCauTruc < boi.gioiHan[x.d] && duocMoThem(ngay, x, boi.chua) && soHd(ngay, m.bt!.ma_hd) < Math.min(BUOI_BU, m.bt!.w_max ?? 7))
+            .filter((x) => { const r = renNgay(yc, c, x); return !r || r.co + m.daiToiThieu <= r.muc + 30; })
+            .sort((a, z) => soViec(a) - soViec(z) || a.d - z.d).find((x) => datMuc(yc.giaDinh, c, x, m));
+          if (n) daDat.push({ con: c, d: n.d, k: n.ds.find((x) => x.bienThe === m.bt!.ma)! });
+        }
+        // Nhà không có hoạt động nào hợp thì nhường chỗ cho phần kế tiếp.
+        if (dem()) daBu++;
+      }
+
       // Nền vận động: ít nhất 3 ngày/tuần, kể cả lớp ngoài có tải thể chất.
       if (!c.sucKhoe.some((x) => x.loai === 'han_che_van_dong' && x.nguon === 'bo_me_noi') && c.tuoi >= 2) {
         const nha = new Set(chon.can.map((m) => m.bt!.ma_hd));
@@ -493,9 +511,9 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
         const thich4 = chon.can.filter((m) => m.uuTien === 4).map((m) => [m, ...(m.thay ?? [])].find((x) => ngay.some((n) => n.daCo.has(x.bt!.ma_hd))) ?? m);
         const dai = (m: MucTuan): MucTuan => ({ ...m, dai: Math.max(m.dai, thoiLuong(c, m.bt!, undefined, true).dai) });
         const co = new Set([...thich4, ...duPhong].map((m) => m.bt!.ma_hd));
-        const khac = khoUngVien(c, yc.giaDinh).filter((u) => !co.has(u.bt.ma_hd) && !u.bt.la_nep && phuHop(c, u.bt) < 2 && !trungVoiDot(mt).has(u.bt.ma_hd))
+        const khac = khoUngVien(c, yc.giaDinh).filter((u) => !co.has(u.bt.ma_hd) && !u.bt.la_nep && phuHop(c, u.bt) < 2 && !trungVoiDot(mt).has(u.bt.ma_hd) && !daDatTot(c, u.bt))
           .map((u) => mucHoatDong(c, u.bt, 'kham_pha', 5, 'Hoạt động cuối tuần cho cả nhà hoặc cho con thử.', 1, undefined, u.dieuKien));
-        const tatCa = [...thich4, ...duPhong, ...vanDongNen(c, yc.giaDinh, khoa.chang, co).map((m) => ({ ...m, uuTien: 5 as const, vaiTro: 'kham_pha' as const, lyDo: 'Vận động cuối tuần.' })), ...khac].map(dai);
+        const tatCa = [...thich4, ...duPhong, ...vanDongNen(c, yc.giaDinh, khoa.chang, co).filter((m) => !daDatTot(c, m.bt!)).map((m) => ({ ...m, uuTien: 5 as const, vaiTro: 'kham_pha' as const, lyDo: 'Vận động cuối tuần.' })), ...khac].map(dai);
         const nghi = ngay.filter((n) => !n.diHoc && (n.d >= 5 || c.lop > 0));
         for (const n of nghi) lapCuoiTuan(boi, n, tatCa, khoa.chang);
         for (const n of nghi) { keoDai(boi, n); if (khoa.loai !== 'he') gianChieu(boi, n); }
@@ -503,7 +521,7 @@ export function dungTuan(yc: YeuCau, mucTieu: Map<string, MucTieuTrong>, khoa: K
 
       // Hè: mỗi ngày ở nhà có một việc buổi sáng và một việc buổi chiều.
       if (khoa.loai === 'he') {
-        const tuan_ = [...duPhong, ...vanDongNen(c, yc.giaDinh, khoa.chang, new Set())];
+        const tuan_ = [...duPhong, ...vanDongNen(c, yc.giaDinh, khoa.chang, new Set()).filter((m) => !daDatTot(c, m.bt!))];
         for (const n of ngay) {
           for (const [ten, khung] of [['sáng', [480, 660]], ['chiều', [840, 1080]]] as const) {
             if (n.ds.some((k) => (k.loai === 'hoat_dong' || k.loai === 'lop_ngoai') && k.tu >= khung[0] && k.tu <= khung[1])) continue;
