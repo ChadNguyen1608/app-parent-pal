@@ -5294,5 +5294,133 @@
   "ly_do": "Con ngồi lắp theo hướng dẫn tới khi xong một phần, quên thì tìm lại đúng bước đang làm.",
   "trang_thai": "cho_duyet",
   "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-21",
+  "ma_target": "DT-01-001",
+  "vai_tro": "primary",
+  "ly_do": "Các trạm nối nhau làm tim đập nhanh, thở gấp rồi hồi lại, lặp nhiều lượt trong buổi.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-21",
+  "ma_target": "DT-01-006",
+  "vai_tro": "supporting",
+  "ly_do": "Ngồi xuống đứng lên và chống đẩy tựa tường lặp nhiều lần.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-21",
+  "ma_target": "DT-01-003",
+  "vai_tro": "supporting",
+  "ly_do": "Mỗi lượt có quãng nghỉ để con tập thở đều trở lại.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-21",
+  "ma_target": "DT-01-025",
+  "vai_tro": "supporting",
+  "ly_do": "Đổi trạm, đổi tư thế mà vẫn đứng vững.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-22",
+  "ma_target": "DT-01-002",
+  "vai_tro": "primary",
+  "ly_do": "Con bước liên tục hết từng bài nhạc, tổng 10–15 phút.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-22",
+  "ma_target": "DT-01-031",
+  "vai_tro": "supporting",
+  "ly_do": "Bước đúng nhịp bài hát.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-22",
+  "ma_target": "DT-01-025",
+  "vai_tro": "supporting",
+  "ly_do": "Chuyển trọng tâm từ chân này sang chân kia trên bậc.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-23",
+  "ma_target": "DT-01-001",
+  "vai_tro": "primary",
+  "ly_do": "Các hiệp đấm và bước chân liên tục, xen nghỉ ngắn, làm tim đập nhanh.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-23",
+  "ma_target": "DT-01-013",
+  "vai_tro": "primary",
+  "ly_do": "Con đấm hoặc né theo lời hô, hoặc theo lúc túi bật lại.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-23",
+  "ma_target": "DT-01-010",
+  "vai_tro": "supporting",
+  "ly_do": "Nối đấm, né, bước chân thành chuỗi.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-23",
+  "ma_target": "DT-01-025",
+  "vai_tro": "supporting",
+  "ly_do": "Bước tới lui, xoay người mà vẫn vững.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-23",
+  "ma_target": "DT-01-006",
+  "vai_tro": "supporting",
+  "ly_do": "Vai và tay lặp lại nhiều lần trong mỗi hiệp.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-24",
+  "ma_target": "DT-01-012",
+  "vai_tro": "primary",
+  "ly_do": "Con đổi hướng nhanh giữa các ô.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-24",
+  "ma_target": "DT-01-013",
+  "vai_tro": "primary",
+  "ly_do": "Nghe hoặc thấy tín hiệu rồi chạm đúng ô màu.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-24",
+  "ma_target": "DT-01-009",
+  "vai_tro": "supporting",
+  "ly_do": "Hai chân bước xen nhau đúng ô.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
+ },
+ {
+  "ma_hd": "HD01-24",
+  "ma_target": "DT-01-025",
+  "vai_tro": "supporting",
+  "ly_do": "Dừng và đổi hướng mà không mất đà.",
+  "trang_thai": "da_duyet",
+  "ai_suy_ra": []
  }
 ]

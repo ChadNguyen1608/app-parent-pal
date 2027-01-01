@@ -652,6 +652,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-86 | (30/12, D-124, đã duyệt) **Mục tiêu theo từng trẻ.** Thứ tự chọn: bố mẹ chọn → điều bố mẹ lo → kỹ năng con còn yếu (DH-01 hoặc mốc xem lại chưa thấy dấu hiệu) → lịch của cấp học. Khi bố mẹ chưa nêu, app đưa 2–3 mục tiêu kèm lý do: kỹ năng còn yếu, lịch cấp học, hoàn cảnh (vừa vào hoặc sắp sang cấp mới, tự ở nhà, từ 4 buổi học thêm mỗi tuần), điều con thích, kỹ năng còn lại. Hỏi điều con thích và điều bố mẹ lo trước câu này. Bố mẹ nói "Pal cứ chọn" thì lấy mục đầu |
 | QD-87 | (30/12, chờ duyệt cùng bố cục báo cáo) **Lịch năm đầu và mục tiêu tới hết lớp 12.** Lịch 52 tuần nối từ các đoạn, mỗi mục tiêu một đoạn; chỉ đoạn đầu là lịch để làm theo, các đoạn sau là dự kiến. Mục tiêu đang chọn chạy ngay, đợt bị thay chuyển sang chỗ khác cùng cấp học. Lớp 11 app đề xuất sẵn đợt, con đổi được. Mã: `packages/algo/src/lich-nam.ts`. Chưa nối vào app |
 | QD-88 | (01/01/2027, D-125, đã duyệt) **Chấm điểm theo dải.** Thay phần "không chấm điểm" của QD-40. Điểm 1,0–5,0 từng Component; phần chưa đạt được thêm buổi, phần đạt tốt thì app không tự thêm việc rèn lại. Quy tắc đầy đủ: `algo.cham-diem-theo-dai.md` |
+| QD-89 | (01/01/2027, D-126, đã duyệt) **Môn cần đồ riêng.** Biến thể cần đồ nhà chưa chắc có (hiện chỉ HD01-23:tui_khi) chỉ xếp khi `doDaCo` có mã biến thể hoặc mã hoạt động; nhà đã có thì biến thể đó đứng trước biến thể mặc định. App vẫn gợi ý mua, bố mẹ quyết |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
@@ -778,7 +779,7 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | HO-01 | Nét đặc điểm của hoạt động | P1 | ✅ `net`, `net_chinh`. Nét chính chỉ nét nội dung (QD-42) |
 | HO-02 | Cấp tương đồng CTD-1..7 | P1 | ✅ `knowledge.cap_tuong_dong.v1.json`; script tham chiếu `cap-tuong-dong.py` |
 | HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
-| HO-04 | Biến thể | P1 | ✅ 176 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, 13 thêm theo D-107, còn lại là biến thể mặc định tối thiểu) |
+| HO-04 | Biến thể | P1 | ✅ 182 biến thể (6 môn trong nhà thêm 01/01/2027 theo D-126, 51 cho thí điểm, 28 thêm 25/12 theo D-106, 13 thêm theo D-107, còn lại là biến thể mặc định tối thiểu) |
 | HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
 | HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` đã xóa khỏi kho 24/12/2026 (D-97) |
 | HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |

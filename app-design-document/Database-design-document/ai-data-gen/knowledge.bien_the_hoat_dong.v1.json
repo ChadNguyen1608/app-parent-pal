@@ -9787,5 +9787,84 @@
   "w_min": 1,
   "w_max": 2,
   "moc_tim_hieu": 2
+ },
+ {
+  "ma": "HD01-21:mac_dinh",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "moc_tim_hieu"
+  ],
+  "ma_hd": "HD01-21",
+  "ten": "Tập theo trạm trong nhà",
+  "mac_dinh": true,
+  "mo_ta": "4–6 trạm: chạy tại chỗ, bước chân mở tay, ngồi xuống đứng lên, bước bục, chống đẩy tựa tường. Mỗi trạm 20 giây, nghỉ 40 giây, đi 2 vòng.",
+  "moc_tim_hieu": 3
+ },
+ {
+  "ma": "HD01-22:mac_dinh",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "moc_tim_hieu"
+  ],
+  "ma_hd": "HD01-22",
+  "ten": "Bước bục theo nhạc",
+  "mac_dinh": true,
+  "mo_ta": "Bước lên xuống một bậc theo nhịp bài hát, đổi chân dẫn sau mỗi đoạn. 3–4 bài, nghỉ 1 phút giữa hai bài.",
+  "moc_tim_hieu": 3
+ },
+ {
+  "ma": "HD01-23:dam_gio",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "moc_tim_hieu"
+  ],
+  "ma_hd": "HD01-23",
+  "ten": "Đấm gió và bước chân",
+  "mac_dinh": true,
+  "mo_ta": "6–8 hiệp, mỗi hiệp 1 phút, nghỉ 1 phút: đấm thẳng, né, bước tới lui theo lời hô; thở ra mỗi lần đấm.",
+  "moc_tim_hieu": 3
+ },
+ {
+  "ma": "HD01-23:tui_khi",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "moc_tim_hieu"
+  ],
+  "ma_hd": "HD01-23",
+  "ten": "Đấm túi khí tự đứng",
+  "mac_dinh": false,
+  "mo_ta": "Túi đặt sàn phẳng, đế đổ đủ nước. 6–8 hiệp, mỗi hiệp 1 phút, nghỉ 1 phút: đấm, lùi, đợi túi bật lại rồi đấm tiếp hoặc né.",
+  "supervision": "nguoi_lon_gan",
+  "tuoi_tu": 8,
+  "dieu_kien_an_toan": "Đeo găng hoặc quấn tay. Kiểm tra hơi và đế trước khi tập. Mỗi lúc một người.",
+  "moc_tim_hieu": 3,
+  "space": 4
+ },
+ {
+  "ma": "HD01-24:mac_dinh",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "moc_tim_hieu"
+  ],
+  "ma_hd": "HD01-24",
+  "ten": "Bước nhanh và phản xạ",
+  "mac_dinh": true,
+  "mo_ta": "Ba trò, mỗi trò 3 phút, nghỉ 1 phút: bước nhanh qua ô; chạm đúng màu khi nghe gọi (con tự tập thì bốc thẻ hoặc thu sẵn tiếng); bắt bóng nảy.",
+  "moc_tim_hieu": 3
+ },
+ {
+  "ma": "HD01-01:khong_day",
+  "trang_thai": "nhap",
+  "ai_suy_ra": [
+   "moc_tim_hieu"
+  ],
+  "ma_hd": "HD01-01",
+  "ten": "Nhảy dây không dây",
+  "mac_dinh": false,
+  "mo_ta": "Cầm hai tay cầm không dây (hoặc hai cuộn giấy), bật thấp và xoay cổ tay. Mỗi hiệp 1 phút, nghỉ 1 phút, 6–8 hiệp.",
+  "location": "o_nha",
+  "tuoi_tu": 6,
+  "moc_tim_hieu": 3,
+  "space": 2
  }
 ]

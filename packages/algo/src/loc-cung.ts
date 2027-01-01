@@ -57,6 +57,10 @@ export const VUOT_CHI = 'vượt mức chi của nhà';
 /** F4 mở rộng: việc cần tập trung không dài hơn một phiên học ở nhà của lớp (30/40/45 phút). */
 const qua = (c: HoSoCon, b: BienThe) => b.loai_tai === 'dau_oc' && (b.hon_hop_ren_luyen ?? 0) >= 50 && b.s_min > phienToiDa(c);
 
+/** Biến thể chỉ xếp khi bố mẹ báo nhà đã có đồ (QD-89): app không tự coi như nhà đã mua. Ghi mã biến thể hoặc mã hoạt động trong `doDaCo` đều được. */
+const CAN_DO = new Set(['HD01-23:tui_khi']);
+const coDo = (g: GiaDinh, b: BienThe) => !!g.doDaCo && (g.doDaCo.includes(b.ma) || g.doDaCo.includes(b.ma_hd));
+
 /** null = bị loại bởi lớp cứng; chuỗi = lý do. */
 export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
   const thu = b.thu_co_dieu_kien_tu;
@@ -65,6 +69,7 @@ export function lyDoLoai(c: HoSoCon, g: GiaDinh, b: BienThe): string | null {
   if (dd.truocLop1 && c.lop >= 1) return 'đã vào lớp 1';
   if (dd.lop1 && c.lop > 1) return 'dành cho lớp 1';
   if (dd.canEmNho && !anhEm.get(c)?.emNho) return 'cần có em nhỏ trong nhà';
+  if (CAN_DO.has(b.ma) && !coDo(g, b)) return 'nhà chưa có đồ';
   if (b.tuoi_den !== null && c.tuoi > b.tuoi_den) return 'ngoài độ tuổi của biến thể';
   if (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu && !(thu !== null && c.tuoi >= thu && b.dieu_kien_thu)) return 'chưa đến tuổi';
   const sk = c.sucKhoe.filter((s) => s.nguon === 'bo_me_noi');
@@ -95,7 +100,7 @@ export function thuTuBienThe(c: HoSoCon, g: GiaDinh, maHd: string): readonly Ung
 }
 function tinhThuTu(c: HoSoCon, g: GiaDinh, maHd: string): UngVien[] {
   const hop = (kho().theoHd.get(maHd) ?? []).filter((b) => lyDoLoai(c, g, b) === null);
-  const hang = (b: BienThe) => (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu ? 2 : phuHop(c, b) === 2 ? 1.5 : b.mac_dinh ? 0 : 1);
+  const hang = (b: BienThe) => (b.tuoi_tu !== null && c.tuoi < b.tuoi_tu ? 2 : phuHop(c, b) === 2 ? 1.5 : CAN_DO.has(b.ma) ? -1 : b.mac_dinh ? 0 : 1);
   return hop.sort((a, b) => hang(a) - hang(b) || a.ma.localeCompare(b.ma))
     .map((bt) => ({ bt, dieuKien: hang(bt) === 2 ? bt.dieu_kien_thu ?? undefined : undefined }));
 }
