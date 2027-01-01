@@ -39,6 +39,8 @@ export interface LopNgoai {
   cachDi?: 'deo' | 'dap_xe' | 'di_bo';
   /** Lớp hè: chỉ có trong các tuần hè (QD-76). */
   chiHe?: boolean;
+  /** DV-B13: chỗ học gần những nơi nào: 'nha', 'truong', hoặc mã lớp khác. [] = không gần nơi nào. Trống = chưa biết. Không lưu địa chỉ. */
+  ganVoi?: string[];
   /** Người đưa: 'nguoi_lon' chiếm một người lớn của nhà trong lúc đi; 'tu_di' thì không. */
   aiDua?: 'nguoi_lon' | 'tu_di';
 }

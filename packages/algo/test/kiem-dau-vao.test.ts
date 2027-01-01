@@ -169,3 +169,16 @@ test('QD-86: kỹ năng con còn yếu đứng trước lịch cấp học, sau 
   yc.cacCon[0].mucTieu.boMe = ['UT-B06'];
   assert.equal(xepLich(yc).mucTieu[0].chinh[0].ut, 'UT-B06');
 });
+
+test('DV-R15, DV-B13: chỗ học gần nơi nào chỉ nằm ở mục điền dần, điền xong thì mất dòng', () => {
+  const lop = (id: string, ten: string, ngay: 1 | 3 | 5) => ({ id, ten, loai: 'hoc_them' as const, ngay, batDau: h(17, 30), ketThuc: h(18, 30), diaDiem: 'trung_tam' as const });
+  const hs = trong(9), c = hs.cacCon[0];
+  c.lopNgoai = [lop('a', 'Tiếng Anh', 1), lop('a2', 'Tiếng Anh', 3), lop('b', 'Bơi', 5)];
+  for (let i = 0; i < 12 && kiemHoSo(hs).ketQua === 'thieu'; i++) for (const q of kiemHoSo(hs).cauHoiTiep) { assert.notEqual(q.truong, 'DV-B13'); traLoi(hs, q); }
+  const ds = () => kiemHoSo(hs).nenHoiThem, gan = () => ds().filter((q) => q.truong === 'DV-B13');
+  assert.notEqual(kiemHoSo(hs).ketQua, 'thieu');
+  assert.deepEqual(gan().map((q) => q.cau), ['Lớp "Tiếng Anh" gần nơi nào?', 'Lớp "Bơi" gần nơi nào?']);
+  assert.ok(gan()[1].nut.includes('Gần lớp "Tiếng Anh"') && ds().every((q) => q.loiIch));
+  c.lopNgoai[2].ganVoi = ['truong'];
+  assert.equal(gan().length, 1);
+});

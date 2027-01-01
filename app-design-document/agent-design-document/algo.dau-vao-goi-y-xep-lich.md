@@ -6,6 +6,7 @@
 - **30/12 (QD-86, D-124):** DV-A05, DV-A16, DV-A12 hỏi một lần trước khi xếp lịch; DV-A16 thêm "mê điện thoại, game" và "học quá tải, chán học"; DV-A12 kèm 2–3 mục tiêu có lý do.
 - **28/12 (QD-85, D-123):** chưa rõ thời gian đi lại (DV-B05) thì tạm tính 15 phút mỗi chiều và nhắc bố mẹ, không khóa khoảng hở nữa.
 - **28/12 (QD-84, D-122, chờ duyệt):** DV-C05 giờ dậy giả định không muộn hơn 7:00.
+- **02/01/2027 (D-132):** thêm DV-R15 mục "Thông tin nên bổ sung" để bố mẹ điền dần; thêm DV-B13 chỗ học gần nơi nào.
 - **27/12, lần 2 (QD-79..82, D-121):** DV-R14 câu hỏi của chuyên đề, thêm DV-A17; DV-A04 thêm cận thị; DV-A06 dùng cho hoạt động nhóm; DV-C06 là lịch cố định.
 - **27/12 (QD-77, D-120):** thêm mục 0 gom thông tin theo 4 chủ đề; chỉ còn 5 mục bắt buộc để đề xuất lịch; bố mẹ chưa rõ mục khác thì không hỏi lại, vẫn xếp lịch (DV-R13); thêm DV-A15 khả năng học tập, DV-A16 vấn đề hiện tại.
 - **26/12 (lần 2):** DV-C02 thêm cờ lớp chỉ học hè (QD-76).
@@ -68,6 +69,7 @@ Mã: `packages/algo/src/kiem-dau-vao.ts`.
 | DV-R12 | **Khoảng hở chưa rõ thì không phải thời gian trống.** Giữa hai khối ở hai địa điểm khác nhau mà chưa có thời gian di chuyển, Pal **tạm tính 15 phút mỗi chiều**, trừ phần đó khỏi khoảng hở, ghi rõ là tạm tính và nhắc bố mẹ cho biết thời gian thật. Ví dụ: tan học 16:00, học tiếng Anh 16:30 ở trung tâm; Pal tính 16:15–16:30 là đi đường, 16:00–16:15 để con nghỉ (QD-85, thay cách khóa cả khoảng hở trước đây). |
 | DV-R13 | **Hỏi rồi mà bố mẹ chưa rõ** thì ghi là "chưa rõ", không hỏi lại trong lần này, dùng mặc định và vẫn xếp lịch, vẫn đưa đề xuất (QD-77). Năm mục bắt buộc ở mục 0 không dùng được cách này. |
 | DV-R14 | **Chuyên đề có câu hỏi riêng** (QD-82). Chỉ khi bố mẹ tự nhắc tới (DV-R07). Danh sách: `packages/algo/data/hoi-chuyen-de.v1.json`. **Vào lớp 6 trường chất lượng cao (CDE-02): phải hỏi tỉnh, thành một lần**, vì mỗi nơi tuyển một cách; rồi hỏi trường đã nhắm. Du học (CDE-01): tuổi đi, nước, hình thức. Bố mẹ chưa rõ thì đi tiếp theo DV-R13. |
+| DV-R15 | **Mục "Thông tin nên bổ sung"** (D-132). Trường không bắt buộc mà chưa có thì backend ghi vào danh sách `nenHoiThem`, kèm câu hỏi, nút chọn và một dòng "điền thì lịch tốt hơn ở điểm nào". App hiện danh sách này để bố mẹ điền lúc nào cũng được. Không bắt điền, không chặn xếp lịch, không hỏi dồn trong hội thoại. Điền xong thì xếp lại, và dòng đó biến mất. |
 
 ---
 
@@ -135,6 +137,7 @@ Ký hiệu cột "Cần cho": **G** = gợi ý cho khoảng trống · **L** = �
 | DV-B10 | Preset đang dùng | Bình thường / Thi cử / Nghỉ lễ / Hè | L | Suy từ lịch năm học; ghi giả định | "Tuần sau con có kiểm tra không?" (chỉ hỏi gần mùa kiểm tra) | Bố mẹ | — |
 | DV-B11 | Khung bố mẹ chơi cùng được | khung giờ | L | Buổi tối sau bữa ăn; ghi giả định | "Bố mẹ thường rảnh chơi với con lúc nào?" | Bố mẹ | Mỗi con 10–15 phút/ngày |
 | DV-B12 | Cuối tuần bố mẹ chơi cùng con được không | `duoc` / `hoi_moi_tuan`; kèm câu trả lời từng tuần (tuần, ngày) | L | Suy từ DV-B02 cuối tuần; ghi giả định | "Cuối tuần bố mẹ chơi cùng con 1–2 lần, mỗi lần 40–60 phút được không?" [Được] [Tuần được tuần không] [Đi làm xa]. Hai câu trả lời sau: hỏi lại mỗi thứ Năm | Bố mẹ | QD-68. Không phán xét khi bố mẹ không tham gia được |
+| DV-B13 | Chỗ học gần nơi nào | theo từng lớp: gần nhà / gần trường / gần lớp nào / không gần nơi nào | L | Trống; không đoán | Không hỏi trong hội thoại, chỉ nằm ở mục "Thông tin nên bổ sung" (DV-R15): "Lớp bơi gần nơi nào?" | Bố mẹ | Không hỏi, không lưu địa chỉ (HĐ-R06). Dùng để gợi ý gom các việc gần nhau vào một chuyến; lịch bố mẹ đã khai chỉ gợi ý đổi (QD-79). Phần gợi ý gom chưa làm |
 
 ### 3.3 Lịch cố định (C)
 

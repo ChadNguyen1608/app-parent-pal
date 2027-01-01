@@ -188,6 +188,7 @@ Câu hỏi gộp từ danh sách module nấc 1, IA 6.1, Business Logic 11.2–1
 | D-129 | Hè bớt việc thử, thêm buổi cho mục tiêu (02/01/2027; QD-92) | Tuần hè trước đó có khoảng 23 hoạt động khác nhau. Giới hạn việc thử và dành giờ rèn luyện còn lại cho mục tiêu kèm | Chủ sản phẩm đồng ý 02/01/2027 |
 | D-130 | Hướng dẫn chi tiết cho từng hoạt động (02/01/2027) | Chủ sản phẩm yêu cầu: bấm vào hoạt động trong lịch thì thấy mô tả, cách triển khai, các cách chơi, lưu ý, cách đặt mục tiêu và nhìn tiến độ. Làm trước 34 hoạt động có phần rèn chính thuộc THAN-03, THAN-04, cùng bơi và thở chậm. Dữ liệu: `Database-design-document/ai-data-gen/knowledge.chi_tiet_hoat_dong.v1.json`; kiểm: `kiem-chi-tiet.py` | Chủ sản phẩm thấy nội dung chưa đủ tốt (02/01/2027). Làm lại theo cấu trúc mới: tab Tổng quan và mỗi buổi một tab; đang thử với cờ vua |
 | D-131 | Ghi chú an toàn ở hướng dẫn hoạt động (02/01/2027) | Boxing (HD01-23): ghi rõ con tập một mình, không đối kháng; đổi tên hoạt động. Patin, đi chân lên tường, mộc, bơi: ghi rõ nên tìm người hướng dẫn và đủ đồ bảo hộ | Chủ sản phẩm quyết 02/01/2027 |
+| D-132 | Thông tin nên bổ sung, bố mẹ điền dần (02/01/2027) | Không ép hỏi ngay chỗ học gần nơi nào. Backend ghi các thông tin còn thiếu vào một mục; app hiện để bố mẹ điền dần, giúp xếp lịch chính xác hơn (DV-R15, DV-B13) | Chủ sản phẩm quyết 02/01/2027 |
 | D-46 | Kênh cài app, cách đăng nhập, dùng lại mã `mobile/` (testkit Q6, MQ-10) | Quyết ở bước **kiến trúc hệ thống** |
 
 Đã chốt 16/11: D-51..D-55. Danh sách loại ngày đã thay bằng cách tìm quy luật (D-57).

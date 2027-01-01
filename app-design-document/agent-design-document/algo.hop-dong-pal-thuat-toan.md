@@ -178,3 +178,4 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | v2.6 | 01/01/2027 | Hồ sơ con nhận thêm `ketQuaTest`, `ngaySinh`, `tapGanNhat`, `dangDuyTri` (đều không bắt buộc); thêm hàm `chamDiem`, `baiNenLam` (QD-88). Không gửi thì lịch như cũ |
 | v2.7 | 01/01/2027 | `ketQuaTest` có thêm `chiTiet` cho bài dạng danh sách, quan sát, sản phẩm; thêm hàm `baiCuaHoatDong` (QD-90) |
 | v2.8 | 01/01/2027 | `mucTieu.kem` ở hồ sơ con và kết quả: mục tiêu kèm chạy song song (QD-91); thêm hàm `chonMucTieuKem`; `DoanNam.kem`. Không gửi thì lịch như cũ |
+| v2.9 | 02/01/2027 | `nenHoiThem` thêm `loiIch` (DV-R15); lớp ngoài nhà thêm trường tùy chọn `ganVoi` (DV-B13). Không đổi trường bắt buộc |
