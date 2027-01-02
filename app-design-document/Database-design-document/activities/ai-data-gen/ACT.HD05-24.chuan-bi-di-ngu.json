@@ -127,7 +127,7 @@
      "Nếu con phản đối, nói: \"Con chọn chỗ dán tờ nhé.\""
     ]
    },
-   "xem_lai": "Hỏi con: \"Hôm nào con dậy thấy khỏe nhất?\"",
+   "xem_lai": "\"Hôm nào con dậy thấy khỏe nhất?\"",
    "viec_ve_nha": "Ghi giờ ngủ, giờ dậy đủ 7 ngày, mỗi sáng 1 phút.",
    "hay_nham": "Lấy giờ người lớn đi ngủ làm giờ của con. Sửa: tính từ giờ con phải dậy.",
    "xong_khi": "Tờ ghi có giờ dậy, giờ tắt đèn và dán ở chỗ cả nhà thấy.",
@@ -182,7 +182,7 @@
      "Câu mẫu: \"Xong hình này rồi, hình tiếp theo là gì con?\""
     ]
    },
-   "xem_lai": "Hỏi con: \"Việc nào con muốn tự làm?\"",
+   "xem_lai": "\"Việc nào con muốn tự làm?\"",
    "viec_ve_nha": "Tối nay làm theo bảng một lần, chưa cần nhanh.",
    "hay_nham": "Bảng quá nhiều việc. Sửa: giữ bốn hình, việc khác làm trước giờ chuỗi.",
    "xong_khi": "Con chỉ đúng thứ tự bốn hình.",
@@ -234,7 +234,7 @@
      "Chạm vào hai hình đã xong trên bảng."
     ]
    },
-   "xem_lai": "Hỏi con: \"Đoạn nào lâu nhất? Làm sao nhanh hơn một chút?\"",
+   "xem_lai": "\"Đoạn nào lâu nhất? Làm sao nhanh hơn một chút?\"",
    "viec_ve_nha": "Trước giờ chuỗi, con đặt sẵn đồ ngủ lên giường.",
    "hay_nham": "Tắm thành giờ nghịch nước dài. Sửa: hẹn \"hai lượt chơi rồi đứng lên\".",
    "xong_khi": "Con sang đánh răng sau không quá một lần nhắc.",
@@ -284,7 +284,7 @@
      "Câu mẫu: \"Tuần này mình đúng giờ ... tối. Mai thử thêm một tối nhé.\""
     ]
    },
-   "xem_lai": "Hỏi con: \"Bảng của mình cần đổi gì không?\"",
+   "xem_lai": "\"Bảng của mình cần đổi gì không?\"",
    "viec_ve_nha": "Sửa đúng một chỗ trên bảng hoặc giờ bắt đầu.",
    "hay_nham": "Bắt đầu muộn rồi hối con. Sửa: đặt chuông cho người lớn trước giờ chuỗi 10 phút.",
    "xong_khi": "Trong 7 tối có ít nhất 4 tối đúng giờ. Chưa được thì tuần sau làm tiếp chặng 1.",
@@ -328,7 +328,7 @@
      "Con chọn một việc êm: xếp hình, tô màu."
     ]
    },
-   "xem_lai": "Hỏi con: \"Tắt máy rồi, việc gì làm con thấy dễ chịu?\"",
+   "xem_lai": "\"Tắt máy rồi, việc gì làm con thấy dễ chịu?\"",
    "viec_ve_nha": "Con tự làm một hộp 3 món chơi êm cho buổi tối.",
    "hay_nham": "Giật máy khỏi tay con. Sửa: báo trước, chờ hết đoạn rồi cất.",
    "xong_khi": "Không còn màn hình trong giờ trước khi tắt đèn.",
@@ -384,7 +384,7 @@
      "Tắt đèn và ra khỏi phòng nếu con đã quen ngủ riêng."
     ]
    },
-   "xem_lai": "Hỏi con: \"Con thích câu chúc nào?\"",
+   "xem_lai": "\"Con thích câu chúc nào?\"",
    "viec_ve_nha": "Con tự đặt sách lên gối trước giờ chuỗi.",
    "hay_nham": "Thêm \"một cuốn nữa\" mãi. Sửa: giơ số ngón tay bằng số cuốn đã hẹn.",
    "xong_khi": "Ba tối liền đèn tắt sau đúng số cuốn đã hẹn.",
@@ -432,7 +432,7 @@
      "Lần gọi sau chỉ nói: \"Đến giờ ngủ rồi con,\" và dẫn về."
     ]
    },
-   "xem_lai": "Hỏi con: \"Con để thẻ ở đâu cho dễ thấy?\"",
+   "xem_lai": "\"Con để thẻ ở đâu cho dễ thấy?\"",
    "viec_ve_nha": "Tối nay dùng thẻ thật; sáng mai khen đúng việc con làm được.",
    "hay_nham": "Lúc cho, lúc mắng. Sửa: tối nào cũng đáp giống nhau. Con sợ hay đau thì không áp dụng thẻ.",
    "xong_khi": "Con nói được thẻ dùng khi nào và đổi thẻ đúng một lần trong buổi diễn thử.",
@@ -478,7 +478,7 @@
      "Câu mẫu: \"Bố mẹ thấy con tự cất máy. Con làm được thật.\""
     ]
    },
-   "xem_lai": "Hỏi con: \"Việc nào giờ con làm dễ hơn trước?\"",
+   "xem_lai": "\"Việc nào giờ con làm dễ hơn trước?\"",
    "viec_ve_nha": "Bỏ một lời nhắc: để con tự làm việc con đã quen.",
    "hay_nham": "Một tối lỡ nhịp thì bỏ luôn. Sửa: tối sau làm lại như thường, không nhắc chuyện cũ.",
    "xong_khi": "Trong 7 tối có ít nhất 5 tối không màn hình trong 60 phút cuối. Chưa được thì ở lại chặng 2.",
@@ -522,7 +522,7 @@
      "Lần sau nhìn lại sau 10 phút."
     ]
    },
-   "xem_lai": "Hỏi con: \"Khi sợ, con làm gì trước, rồi gọi ai?\"",
+   "xem_lai": "\"Khi sợ, con làm gì trước, rồi gọi ai?\"",
    "viec_ve_nha": "Ban ngày tập thở cùng con 2 phút.",
    "hay_nham": "Ngủ cùng con mỗi khi con sợ. Sửa: ngồi gần tới khi con yên, không làm nhiều tối liền.",
    "xong_khi": "Con làm được 5 hơi thở chậm và nói được \"sợ thì con gọi, bố mẹ đến\".",
@@ -574,7 +574,7 @@
      "Viết câu mẫu dán cạnh giường người lớn."
     ]
    },
-   "xem_lai": "Hỏi con: \"Đêm tỉnh dậy, con làm gì được mà không cần gọi?\"",
+   "xem_lai": "\"Đêm tỉnh dậy, con làm gì được mà không cần gọi?\"",
    "viec_ve_nha": "Ghi vào tờ: đêm qua dậy mấy lần, khoảng mấy giờ.",
    "hay_nham": "Nửa đêm mở máy hoặc cho ăn để con yên. Sửa: giữ đêm thật \"chán\": tối, ít nói.",
    "xong_khi": "Người lớn trong nhà nói được cùng một câu và cùng một cách làm.",
@@ -626,7 +626,7 @@
      "Hẹn trước giờ dậy sáng chủ nhật."
     ]
    },
-   "xem_lai": "Hỏi con: \"Ngủ ở nhà ông bà, con cần mang gì?\"",
+   "xem_lai": "\"Ngủ ở nhà ông bà, con cần mang gì?\"",
    "viec_ve_nha": "Cuối tuần này ghi giờ dậy hai sáng và so với ngày thường.",
    "hay_nham": "Để con ngủ bù đến trưa. Sửa: đánh thức trong vòng một tiếng so với ngày thường.",
    "xong_khi": "Hai sáng cuối tuần con dậy lệch không quá một tiếng.",
@@ -678,7 +678,7 @@
      "Hẹn ngày quay lại: \"Hết ốm, mình về bảng cũ.\""
     ]
    },
-   "xem_lai": "Hỏi con: \"Ốm thì con muốn nghe truyện gì?\"",
+   "xem_lai": "\"Ốm thì con muốn nghe truyện gì?\"",
    "viec_ve_nha": "Để một cuốn sách nhẹ nhàng riêng cho ngày ốm.",
    "hay_nham": "Khỏi ốm vẫn giữ mọi nới lỏng. Sửa: bớt dần trong vài ngày, nói trước cho con.",
    "xong_khi": "Nhà viết được ba việc giữ và ngày sẽ quay lại nếp.",
@@ -728,7 +728,7 @@
      "Câu mẫu: \"Nhà mình giữ điều gì? Sửa một điều gì?\""
     ]
    },
-   "xem_lai": "Hỏi con: \"Điều gì giúp con dễ ngủ nhất?\"",
+   "xem_lai": "\"Điều gì giúp con dễ ngủ nhất?\"",
    "viec_ve_nha": "Vẽ lại bảng theo điều đã chọn. Nghỉ ghi tờ nếu mọi việc đã ổn.",
    "hay_nham": "Thưởng bằng thức khuya. Sửa: thưởng cho con chọn sách hoặc câu chúc, vẫn đúng giờ.",
    "xong_khi": "Đạt 24 trên 28 tối, hoặc viết rõ điều còn vướng và cách thử tiếp.",

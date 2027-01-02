@@ -119,7 +119,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Con vịn thang xuống chỗ nông, đứng vững rồi lên. Làm 3 lần, có đỡ nếu cần.
 3. Thầy xem con vốc nước lên mặt, ghi lại chỗ con còn ngại.
 
-**Xem lại:** Hỏi con: "Muốn xuống nước thì con làm gì trước?"
+**Xem lại:** "Muốn xuống nước thì con làm gì trước?"
 
 **Việc về nhà:** Trên cạn, chơi "xin xuống nước": con hỏi, bố mẹ gật mới bước qua vạch. Hỏi thầy: con đang ngại nhất việc gì?
 
@@ -154,7 +154,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đi ngang rồi đi lùi 5 m, thầy đi bên cạnh.
 4. Thử một hướng không vịn.
 
-**Xem lại:** Hỏi con: "Đi hướng nào khó nhất? Lúc đó tay con làm gì?"
+**Xem lại:** "Đi hướng nào khó nhất? Lúc đó tay con làm gì?"
 
 **Việc về nhà:** Trên sàn khô, con đi ngang và lùi 10 bước, mắt nhìn phía trước. Hỏi thầy: con có nhón chân không?
 
@@ -189,7 +189,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Con đặt môi sát mặt nước thổi, sau đó thử úp cả mũi.
 4. Ai làm được thì xuống ngập mặt 1 đến 2 giây, vừa xuống vừa thổi.
 
-**Xem lại:** Hỏi con: "Lúc thổi, con nghe thấy gì?"
+**Xem lại:** "Lúc thổi, con nghe thấy gì?"
 
 **Việc về nhà:** Con thổi một mẩu giấy bay trên bàn, 5 lần. Không tập trong chậu nước một mình.
 
@@ -224,7 +224,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Thầy đỡ nhẹ dần, tay vẫn ngay dưới người con.
 4. Nhảy nhẹ xuống nước ngang ngực, thầy đón, nếu thầy cho.
 
-**Xem lại:** Hỏi con: "Nằm ngửa con nhìn thấy gì? Đứng lên con làm gì trước?"
+**Xem lại:** "Nằm ngửa con nhìn thấy gì? Đứng lên con làm gì trước?"
 
 **Việc về nhà:** Nằm ngửa trên thảm, co gối rồi ngồi dậy 5 lần, vừa làm vừa nói "co, ngẩng, đứng".
 
@@ -260,7 +260,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Thầy thả vật chìm ở chỗ nước ngang hông, con cúi nhặt.
 4. Mặc áo phao, xuống nước theo tư thế nghiêng người thầy dạy.
 
-**Xem lại:** Hỏi con: "Tay để đâu thì lướt xa nhất?"
+**Xem lại:** "Tay để đâu thì lướt xa nhất?"
 
 **Việc về nhà:** Nằm sấp trên sàn, duỗi thẳng như mũi tên 5 giây, 3 lần.
 
@@ -295,7 +295,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Vịn thành đạp chân ngửa, rồi sấp.
 4. Lăn ngửa, thở 3 nhịp, đứng dậy.
 
-**Xem lại:** Hỏi con: "Đang úp mặt mà hết hơi, con làm gì?"
+**Xem lại:** "Đang úp mặt mà hết hơi, con làm gì?"
 
 **Việc về nhà:** Con tự cài khóa áo phao (hoặc ba lô có khóa ngực). Hỏi thầy: áo cỡ nào vừa con?
 
@@ -330,7 +330,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Bám thành hai tay, đi dọc thành đến thang.
 4. Lướt sấp và ngửa thêm 2 lần.
 
-**Xem lại:** Hỏi con: "Ba việc khi lỡ rơi xuống nước là gì?"
+**Xem lại:** "Ba việc khi lỡ rơi xuống nước là gì?"
 
 **Việc về nhà:** Cả nhà đọc ba chữ "nổi, thở, về" và tả lại bằng tay trên cạn.
 
@@ -367,7 +367,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Mặc áo phao vào nước theo cách thầy chọn, đi về thành.
 4. Thầy hỏi: "Bạn bị đuối, con làm gì?"
 
-**Xem lại:** Hỏi con: "Việc nào con thấy mình làm được hơn buổi đầu?"
+**Xem lại:** "Việc nào con thấy mình làm được hơn buổi đầu?"
 
 **Việc về nhà:** Xin thầy nhận xét: việc nào con đã chắc, việc nào tập thêm. Ghi lại vào sổ, chỉ so với chính con.
 
@@ -411,7 +411,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Vịn thành, làm 5 nhịp hít, thở. Nghỉ rồi làm lại.
 3. Nổi sấp không đỡ, đếm đến 5, co gối đứng lên.
 
-**Xem lại:** Hỏi con: "Con thở ra lúc nào, hít vào lúc nào?"
+**Xem lại:** "Con thở ra lúc nào, hít vào lúc nào?"
 
 **Việc về nhà:** Ngồi ghế tập hít nhanh, thở ra đếm đến 4, 10 lần. Không nín thở.
 
@@ -445,7 +445,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Nằm vịn thành, đạp chân ếch 10 lần.
 3. Nổi sấp rồi đạp thêm 3 nhịp chân.
 
-**Xem lại:** Hỏi con: "Quanh nhà mình chỗ nào có thể đuối nước?"
+**Xem lại:** "Quanh nhà mình chỗ nào có thể đuối nước?"
 
 **Việc về nhà:** Cùng con đi quanh nhà, chỉ ao, giếng, xô, bể chứa. Người lớn đậy nắp, rào lại.
 
@@ -479,7 +479,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Đạp liền 10 đến 15 m, thầy đi cạnh.
 3. Nổi ngửa 10 giây, thầy đứng sát.
 
-**Xem lại:** Hỏi con: "Bóng rơi xuống ao thì con làm gì?"
+**Xem lại:** "Bóng rơi xuống ao thì con làm gì?"
 
 **Việc về nhà:** Con vẽ sơ đồ đường đi học, đánh dấu chỗ có nước. Hỏi thầy: con đạp chân đã đều chưa?
 
@@ -513,7 +513,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Nổi ngửa, tay xoa nước 10 giây.
 3. Nằm ngửa xoa nước, đạp nhẹ đi 5 m.
 
-**Xem lại:** Hỏi con: "Lên đò, việc đầu tiên của con là gì?"
+**Xem lại:** "Lên đò, việc đầu tiên của con là gì?"
 
 **Việc về nhà:** Trên cạn tập xoa tay hình số 8, 1 phút. Nhà đi đò thì tự tay con cài áo phao.
 
@@ -548,7 +548,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Kẹp phao giữa đùi, quạt tay đi 5 m.
 4. Ôn nổi ngửa xoa nước 15 giây.
 
-**Xem lại:** Hỏi con: "Biển ghi 1,5 m thì nước đến đâu trên người con?"
+**Xem lại:** "Biển ghi 1,5 m thì nước đến đâu trên người con?"
 
 **Việc về nhà:** Đứng trước gương tập tay ếch 10 lần, đọc "ra, mở, ôm, duỗi".
 
@@ -583,7 +583,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Buông tay đứng nước 10 giây, thầy sát bên.
 4. Tay ếch thêm 2 đoạn 5 m.
 
-**Xem lại:** Hỏi con: "Bạn rủ ra suối tắm, con nói gì?"
+**Xem lại:** "Bạn rủ ra suối tắm, con nói gì?"
 
 **Việc về nhà:** Đóng vai: bố mẹ rủ "ra sông chơi đi", con tập nói "Không, mình phải có người lớn".
 
@@ -618,7 +618,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đứng nước 15 giây.
 4. Lặn nhặt 1 vật ở chỗ nước ngang ngực, không đua.
 
-**Xem lại:** Hỏi con: "Ra bãi biển, con xem gì trước khi xuống?"
+**Xem lại:** "Ra bãi biển, con xem gì trước khi xuống?"
 
 **Việc về nhà:** Xem cùng con một ảnh biển báo bãi tắm. Tập nhịp tay thở trên cạn 10 lần.
 
@@ -652,7 +652,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Làm liền 3 nhịp.
 3. Bơi 5 m về phía thành, thầy đi cạnh.
 
-**Xem lại:** Hỏi con: "Đến bể mới, con tìm những gì trước khi xuống?"
+**Xem lại:** "Đến bể mới, con tìm những gì trước khi xuống?"
 
 **Việc về nhà:** Lần tới đến bể, con chỉ cho bố mẹ cứu hộ, phao, biển độ sâu.
 
@@ -688,7 +688,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Bơi 10 m một kiểu, không chạm đáy, thầy đi cạnh.
 4. Con nói 2 luật ở sông hồ và 1 luật ở biển.
 
-**Xem lại:** Hỏi con: "Đoạn nào con còn cần thầy?"
+**Xem lại:** "Đoạn nào con còn cần thầy?"
 
 **Việc về nhà:** Hỏi thầy con đã sẵn sàng sang phần cứu từ trên bờ chưa. Ghi sổ, so với buổi 8.
 
@@ -732,7 +732,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 2. Con tập hô, chỉ hướng, giả gọi 115 và nói địa chỉ bể.
 3. Bơi phối hợp tay, chân, thở 3 đoạn 10 m.
 
-**Xem lại:** Hỏi con: "Vì sao mình không nhảy xuống, dù biết bơi?"
+**Xem lại:** "Vì sao mình không nhảy xuống, dù biết bơi?"
 
 **Việc về nhà:** Dán số 115, 111 ở nhà. Con tập nói "Ở đâu, chuyện gì, ai cần giúp".
 
@@ -767,7 +767,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Bơi ngửa sống sót 5 m, thầy đi cạnh.
 4. Bơi ếch 2 đoạn 10 m.
 
-**Xem lại:** Hỏi con: "Nhà mình có gì nổi được mà ném?"
+**Xem lại:** "Nhà mình có gì nổi được mà ném?"
 
 **Việc về nhà:** Cùng con buộc dây vào một can rỗng, tập ném trong sân 10 lần.
 
@@ -803,7 +803,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Bơi ếch 10 đến 15 m.
 4. Bơi ngửa sống sót 10 m.
 
-**Xem lại:** Hỏi con: "Khi nào con phải buông gậy ra?"
+**Xem lại:** "Khi nào con phải buông gậy ra?"
 
 **Việc về nhà:** Trong nhà, cùng tìm 3 đồ đủ dài để đưa ra. Chỉ tập kéo trên sàn khô.
 
@@ -838,7 +838,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Bơi ếch 20 m.
 4. Bơi ngửa sống sót 10 đến 15 m.
 
-**Xem lại:** Hỏi con: "Trước khi ném dây con làm gì?"
+**Xem lại:** "Trước khi ném dây con làm gì?"
 
 **Việc về nhà:** Tập cuộn dây phơi đồ hoặc dây nhảy, ném ra sân 5 lần.
 
@@ -873,7 +873,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Bơi ngửa sống sót 5 m về thành.
 4. Tự lên bờ, thay đồ khô ngay.
 
-**Xem lại:** Hỏi con: "Mặc quần áo bơi có gì khác?"
+**Xem lại:** "Mặc quần áo bơi có gì khác?"
 
 **Việc về nhà:** Hỏi thầy nên mang bộ đồ nào đi học bơi. Ở nhà chỉ tập tháo cặp trên cạn.
 
@@ -908,7 +908,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Xuống nước mặc quần áo, về thành bằng kiểu đỡ mệt nhất.
 4. Lên bờ, lau khô, ủ ấm.
 
-**Xem lại:** Hỏi con: "Chân co cứng giữa bể thì con làm gì đầu tiên?"
+**Xem lại:** "Chân co cứng giữa bể thì con làm gì đầu tiên?"
 
 **Việc về nhà:** Cả nhà đóng vai: người nói "con mỏi chân", người kia đáp "ngửa ra, bố mẹ tới".
 
@@ -943,7 +943,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đứng nước hoặc nổi ngửa 60 giây.
 4. Bơi ngửa sống sót 10 m.
 
-**Xem lại:** Hỏi con: "Câu nào con còn phân vân?"
+**Xem lại:** "Câu nào con còn phân vân?"
 
 **Việc về nhà:** Bố mẹ hỏi nơi dạy sơ cứu trẻ em và đăng ký học cho chính mình.
 
@@ -979,7 +979,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Ném một vật nổi vào đích và nói thứ tự cứu người.
 4. Thầy nhận xét việc đã chắc và việc còn tập.
 
-**Xem lại:** Hỏi con: "Từ buổi đầu đến giờ, con vui nhất vì làm được việc gì?"
+**Xem lại:** "Từ buổi đầu đến giờ, con vui nhất vì làm được việc gì?"
 
 **Việc về nhà:** Xin giấy chứng nhận nếu lớp có. Hẹn ôn lại trước mỗi mùa hè.
 

@@ -116,7 +116,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Nói với con: "Nhà mình sẽ dậy lúc ..., nên ... giờ tắt đèn."
 4. Nếu con phản đối, nói: "Con chọn chỗ dán tờ nhé."
 
-**Xem lại:** Hỏi con: "Hôm nào con dậy thấy khỏe nhất?"
+**Xem lại:** "Hôm nào con dậy thấy khỏe nhất?"
 
 **Việc về nhà:** Ghi giờ ngủ, giờ dậy đủ 7 ngày, mỗi sáng 1 phút.
 
@@ -150,7 +150,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đi thử một vòng ban ngày, xong việc nào chạm vào hình đó.
 4. Câu mẫu: "Xong hình này rồi, hình tiếp theo là gì con?"
 
-**Xem lại:** Hỏi con: "Việc nào con muốn tự làm?"
+**Xem lại:** "Việc nào con muốn tự làm?"
 
 **Việc về nhà:** Tối nay làm theo bảng một lần, chưa cần nhanh.
 
@@ -185,7 +185,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đánh răng; câu mẫu: "Con chải trước, bố mẹ chải nốt."
 4. Chạm vào hai hình đã xong trên bảng.
 
-**Xem lại:** Hỏi con: "Đoạn nào lâu nhất? Làm sao nhanh hơn một chút?"
+**Xem lại:** "Đoạn nào lâu nhất? Làm sao nhanh hơn một chút?"
 
 **Việc về nhà:** Trước giờ chuỗi, con đặt sẵn đồ ngủ lên giường.
 
@@ -220,7 +220,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đếm số lần phải nhắc.
 4. Câu mẫu: "Tuần này mình đúng giờ ... tối. Mai thử thêm một tối nhé."
 
-**Xem lại:** Hỏi con: "Bảng của mình cần đổi gì không?"
+**Xem lại:** "Bảng của mình cần đổi gì không?"
 
 **Việc về nhà:** Sửa đúng một chỗ trên bảng hoặc giờ bắt đầu.
 
@@ -265,7 +265,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Chuông kêu, mỗi người tự đặt máy vào chỗ.
 4. Con chọn một việc êm: xếp hình, tô màu.
 
-**Xem lại:** Hỏi con: "Tắt máy rồi, việc gì làm con thấy dễ chịu?"
+**Xem lại:** "Tắt máy rồi, việc gì làm con thấy dễ chịu?"
 
 **Việc về nhà:** Con tự làm một hộp 3 món chơi êm cho buổi tối.
 
@@ -300,7 +300,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Nói đúng câu chúc của nhà.
 4. Tắt đèn và ra khỏi phòng nếu con đã quen ngủ riêng.
 
-**Xem lại:** Hỏi con: "Con thích câu chúc nào?"
+**Xem lại:** "Con thích câu chúc nào?"
 
 **Việc về nhà:** Con tự đặt sách lên gối trước giờ chuỗi.
 
@@ -335,7 +335,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Diễn thử ban ngày: gọi, đưa thẻ, làm việc đó, nằm lại.
 4. Lần gọi sau chỉ nói: "Đến giờ ngủ rồi con," và dẫn về.
 
-**Xem lại:** Hỏi con: "Con để thẻ ở đâu cho dễ thấy?"
+**Xem lại:** "Con để thẻ ở đâu cho dễ thấy?"
 
 **Việc về nhà:** Tối nay dùng thẻ thật; sáng mai khen đúng việc con làm được.
 
@@ -370,7 +370,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Sáng mai hỏi con dậy thấy thế nào.
 4. Câu mẫu: "Bố mẹ thấy con tự cất máy. Con làm được thật."
 
-**Xem lại:** Hỏi con: "Việc nào giờ con làm dễ hơn trước?"
+**Xem lại:** "Việc nào giờ con làm dễ hơn trước?"
 
 **Việc về nhà:** Bỏ một lời nhắc: để con tự làm việc con đã quen.
 
@@ -415,7 +415,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Hẹn: "5 phút nữa bố mẹ vào xem con." Rồi vào đúng hẹn.
 4. Lần sau nhìn lại sau 10 phút.
 
-**Xem lại:** Hỏi con: "Khi sợ, con làm gì trước, rồi gọi ai?"
+**Xem lại:** "Khi sợ, con làm gì trước, rồi gọi ai?"
 
 **Việc về nhà:** Ban ngày tập thở cùng con 2 phút.
 
@@ -450,7 +450,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Đổi vai để con dẫn thú bông về giường.
 4. Viết câu mẫu dán cạnh giường người lớn.
 
-**Xem lại:** Hỏi con: "Đêm tỉnh dậy, con làm gì được mà không cần gọi?"
+**Xem lại:** "Đêm tỉnh dậy, con làm gì được mà không cần gọi?"
 
 **Việc về nhà:** Ghi vào tờ: đêm qua dậy mấy lần, khoảng mấy giờ.
 
@@ -485,7 +485,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Làm thử chuỗi ngắn ở một phòng khác.
 4. Hẹn trước giờ dậy sáng chủ nhật.
 
-**Xem lại:** Hỏi con: "Ngủ ở nhà ông bà, con cần mang gì?"
+**Xem lại:** "Ngủ ở nhà ông bà, con cần mang gì?"
 
 **Việc về nhà:** Cuối tuần này ghi giờ dậy hai sáng và so với ngày thường.
 
@@ -520,7 +520,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Vẽ hình "ngày ốm" đính cạnh bảng.
 4. Hẹn ngày quay lại: "Hết ốm, mình về bảng cũ."
 
-**Xem lại:** Hỏi con: "Ốm thì con muốn nghe truyện gì?"
+**Xem lại:** "Ốm thì con muốn nghe truyện gì?"
 
 **Việc về nhà:** Để một cuốn sách nhẹ nhàng riêng cho ngày ốm.
 
@@ -555,7 +555,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 3. Cùng đếm số tối đúng giờ.
 4. Câu mẫu: "Nhà mình giữ điều gì? Sửa một điều gì?"
 
-**Xem lại:** Hỏi con: "Điều gì giúp con dễ ngủ nhất?"
+**Xem lại:** "Điều gì giúp con dễ ngủ nhất?"
 
 **Việc về nhà:** Vẽ lại bảng theo điều đã chọn. Nghỉ ghi tờ nếu mọi việc đã ổn.
 
