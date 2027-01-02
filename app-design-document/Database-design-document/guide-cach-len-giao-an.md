@@ -42,7 +42,7 @@ assessment/
 
 Nhiều môn chung một mã (cờ vua, cờ tướng, cờ vây cùng là `HD02-03`) thì mỗi môn một file, khác nhau ở phần tên.
 
-Script mới đọc được bài test loại danh sách việc và quan sát. Tách loại khác thì bổ sung phần đọc trước.
+Bài test mới: chép một file cùng loại trong `assessment/` (xem cột Loại ở mục lục), đổi mã và tên.
 
 ## Cấu trúc file `.json`
 
