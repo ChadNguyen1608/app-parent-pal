@@ -78,7 +78,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 | Tuổi | Phút một buổi | Phút ít nhất | Tuần mỗi chặng | Buổi học mỗi tuần | Buổi chơi mỗi tuần | Ghi chú |
 |---|---|---|---|---|---|---|
-| 4–5 | 30 | 20 | 5 | 1 | 1 | Bố mẹ làm cùng. Mảnh to, mỗi buổi một việc, chán thì dừng. |
+| 4–5 | 30 | 20 | 3 | 2 | 1 | Bố mẹ làm cùng. Mảnh to, mỗi buổi một việc, chán thì dừng. |
 | 6–8 | 45 | 30 | 3 | 2 | 1 | Bố mẹ làm mẫu bước khó rồi để con tự làm. |
 | 9–13 | 55 | 35 | 3 | 2 | 1 | Con ghi số đo. Bài dài thì chia hai ngày. |
 

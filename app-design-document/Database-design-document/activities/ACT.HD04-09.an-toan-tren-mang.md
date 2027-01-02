@@ -73,15 +73,15 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 ## Thời gian
 
-**Qua sớm:** Con qua buổi kiểm tra thì sang chặng sau. Có ứng dụng hay máy mới thì làm ngay buổi liên quan, không đợi đủ tháng.
+**Qua sớm:** Con qua buổi kiểm tra thì sang chặng sau. Có ứng dụng hay máy mới thì làm ngay buổi liên quan, không đợi tới hè.
 
 ### Theo tuổi
 
 | Tuổi | Phút một buổi | Phút ít nhất | Tuần mỗi chặng | Buổi học mỗi tuần | Buổi chơi mỗi tuần | Ghi chú |
 |---|---|---|---|---|---|---|
-| 8–10 | 20 | 15 | 20 | 1 | 0 | Mỗi tháng chỉ một buổi. Dùng thẻ giấy, không mở mạng xã hội. |
-| 11–13 | 25 | 20 | 20 | 1 | 0 | Mỗi tháng một buổi. Thêm cài đặt, nút chặn và báo cáo trên máy bố mẹ. |
-| 14–18 | 30 | 20 | 20 | 1 | 0 | Mỗi tháng một buổi. Con tự làm trên máy mình, quyết định đưa bố mẹ xem đến đâu. |
+| 8–10 | 20 | 15 | 3 | 2 | 0 | Học hè, 2 buổi mỗi tuần. Dùng thẻ giấy, không mở mạng xã hội. |
+| 11–13 | 25 | 20 | 3 | 2 | 0 | Học hè, 2 buổi mỗi tuần. Thêm cài đặt, nút chặn và báo cáo trên máy bố mẹ. |
+| 14–18 | 30 | 20 | 3 | 2 | 0 | Học hè, 2 buổi mỗi tuần. Con tự làm trên máy mình, quyết định đưa bố mẹ xem đến đâu. |
 
 ### Một buổi gồm
 
@@ -802,7 +802,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 ## Nguồn
 
-**Phần AI soạn:** Nhân vật, thẻ tin, địa chỉ mẫu, lời nói mẫu, trò diễn, phần cho 14–18 ở hầu hết buổi, các buổi kiểm tra, nhịp mỗi tháng.
+**Phần AI soạn:** Nhân vật, thẻ tin, địa chỉ mẫu, lời nói mẫu, trò diễn, phần cho 14–18 ở hầu hết buổi, các buổi kiểm tra, nhịp học hè.
 
 **Kiểm nguồn:** Khung theo Be Internet Awesome bản PDF 2021 (lớp 2–6), đã đọc hoạt động của năm chủ đề; bỏ trò Interland và hai bài tìm kiếm; bài không ghi số phút. Về tiền: NCMEC khuyên tìm giúp trước khi quyết định trả, eSafety và ThinkUKnow nói không trả; bản này theo bên chặt hơn. Bài Common Sense chỉ đọc được mục tiêu, các bước sau đăng nhập. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.
 
@@ -811,7 +811,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 **Chưa đủ tốt:**
 
 - 14–18 tuổi: khóa chính chỉ tới lớp 6; phần tuổi này chủ yếu AI chỉnh. Cần khóa chia buổi đúng tuổi.
-- 19 buổi, mỗi tháng một buổi là khoảng 19 tháng. Cần chủ sản phẩm quyết nhịp dày hơn.
+- Kho đang ghi tối đa 1 buổi mỗi tháng. Khi duyệt phải sửa số này cho khớp nhịp học hè.
 - Chưa có nguồn luật Việt Nam cho buổi 17; tình huống lấy từ Úc. Cần người am hiểu luật xem.
 - CEOP và NetSmartz chỉ đọc được phần mô tả; tài liệu đầy đủ cần đăng ký.
 - Buổi 16 nên có chuyên gia bảo vệ trẻ em xem trước khi phát hành; kiểm lại số VN-COP.

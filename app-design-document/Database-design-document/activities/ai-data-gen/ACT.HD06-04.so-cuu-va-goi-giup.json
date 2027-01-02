@@ -54,30 +54,30 @@
    "den": 10,
    "phut": 30,
    "phut_it_nhat": 20,
-   "tuan_moi_chang": 8,
-   "buoi_hoc_tuan": 1,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 3,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Chỉ nhận ra, gọi giúp và việc đơn giản. Đóng vai nhiều, nói ít."
+   "ghi_chu": "Học hè. Chỉ nhận ra, gọi giúp và việc đơn giản. Đóng vai nhiều, nói ít."
   },
   {
    "tu": 11,
    "den": 14,
    "phut": 40,
    "phut_it_nhat": 25,
-   "tuan_moi_chang": 8,
-   "buoi_hoc_tuan": 1,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 3,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Thêm thứ tự xử lý đầy đủ. Từ 12 tuổi nên học lớp ép tim."
+   "ghi_chu": "Học hè. Thêm thứ tự xử lý đầy đủ. Từ 12 tuổi nên học lớp ép tim."
   },
   {
    "tu": 15,
    "den": 18,
    "phut": 45,
    "phut_it_nhat": 30,
-   "tuan_moi_chang": 8,
-   "buoi_hoc_tuan": 1,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 3,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Đăng ký lớp có chứng nhận, học ép tim và xử lý hóc trên hình nộm."
+   "ghi_chu": "Học hè. Đăng ký lớp có chứng nhận, học ép tim và xử lý hóc trên hình nộm."
   }
  ],
  "qua_som": "Con làm đúng buổi kiểm tra thì sang chặng sau. Xong cấp này, ôn lại mỗi 3 đến 6 tháng.",

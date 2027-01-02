@@ -21,6 +21,13 @@ export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]
 
 export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string; neu_chua: string; bat_buoc_hoi: boolean; hoi_tu_tuoi: number }
 
+/** QD-94, [MĐ]: môn dài là giáo án có nhiều buổi hơn số tuần một học kỳ xếp được, khi mỗi tuần một buổi cuối tuần. */
+const BUOI_MOT_KY = 16, TUAN_HE = 12;
+/** Môn dài: số buổi cả cấp và nhịp học hè (2–3 buổi mỗi tuần cho gọn trong hè). Không dài thì undefined. */
+export const monDai = (bienThe: string): { soBuoi: number; nhipHe: number } | undefined => {
+  const n = kho().giaoAn.get(bienThe)?.buoi.length ?? 0;
+  return n > BUOI_MOT_KY ? { soBuoi: n, nhipHe: Math.min(3, Math.max(2, Math.ceil(n / TUAN_HE))) } : undefined;
+};
 /** Thời gian theo giáo án ở tuổi của con; không có giáo án thì undefined. */
 export const giaoAnTuoi = (bienThe: string, tuoi: number) => kho().giaoAn.get(bienThe)?.thoi_gian.find((x) => tuoi >= x.tu && tuoi <= x.den);
 
@@ -38,7 +45,7 @@ export interface BaiTest {
 }
 
 /** Giáo án theo buổi của một biến thể (QD-93): phút và số tuần mỗi chặng theo tuổi, lấy từ khóa học thật. */
-export interface GiaoAn { ma: string; bien_the: string; ten: string; thoi_gian: { tu: number; den: number; phut: number; phut_it_nhat: number; tuan_moi_chang: number; buoi_hoc_tuan: number; buoi_choi_tuan: number }[] }
+export interface GiaoAn { ma: string; bien_the: string; ten: string; thoi_gian: { tu: number; den: number; phut: number; phut_it_nhat: number; tuan_moi_chang: number; buoi_hoc_tuan: number; buoi_choi_tuan: number }[]; /** Mỗi phần tử một buổi học. */ buoi: unknown[] }
 
 export interface Kho {
   giaoAn: Map<string, GiaoAn>;
