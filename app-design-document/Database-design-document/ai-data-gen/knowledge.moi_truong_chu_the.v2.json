@@ -1009,8 +1009,8 @@
    "gia_tri": "Rất chật (dưới 3 m² trống); nhà còn lại: không khóa",
    "khoa": "Hoạt động cần nhiều chỗ trong nhà (space ≥ 3 m²).",
    "uu_tien": "Hoạt động ở nhà cần ít chỗ (space ≤ 2).",
-   "so_khoa": 12,
-   "so_uu": 67,
+   "so_khoa": 13,
+   "so_uu": 70,
    "vi_du_khoa": [
     "HD01-01",
     "HD01-02",
@@ -1030,7 +1030,7 @@
    "khoa": "Hoạt động chỉ làm được ngoài trời (không có cách làm trong nhà, cơ sở chuyên). Không khóa việc gắn vào sinh hoạt (đi bộ sau bữa tối quanh nhà).",
    "uu_tien": "Hoạt động trong nhà và nơi công cộng gần nhà.",
    "so_khoa": 5,
-   "so_uu": 94,
+   "so_uu": 98,
    "vi_du_khoa": [
     "HD01-08",
     "HD01-12",
@@ -1063,7 +1063,7 @@
    "khoa": "Dời sang cuối tuần (không bỏ): hoạt động cần người lớn chơi cùng hoặc kèm sát, buổi trên 15 phút. Không dời việc gắn vào sinh hoạt sẵn có (bữa cơm, đi bộ sau bữa tối).",
    "uu_tien": "Hoạt động người lớn làm cùng 10–15 phút (giờ chơi con dẫn, trò chuyện cuối ngày) và hoạt động con tự chơi.",
    "so_khoa": 15,
-   "so_uu": 91,
+   "so_uu": 95,
    "vi_du_khoa": [
     "HD01-12",
     "HD02-05",
@@ -1096,7 +1096,7 @@
    "khoa": "Khóa: chi phí mức 3. Mức 2: hạ ưu tiên, Pal gợi ý cách làm rẻ (sân công cộng, mượn đồ, lớp miễn phí dịp hè).",
    "uu_tien": "Hoạt động mức chi phí 0.",
    "so_khoa": 2,
-   "so_uu": 41,
+   "so_uu": 45,
    "vi_du_khoa": [
     "HD01-14",
     "HD01-20"

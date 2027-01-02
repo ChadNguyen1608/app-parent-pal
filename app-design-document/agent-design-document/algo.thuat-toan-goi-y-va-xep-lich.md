@@ -7,6 +7,10 @@
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **v0.13, bổ sung lần 8 (02/01/2027, D-129):** hè bớt việc thử, thêm buổi cho mục tiêu kèm (QD-92; 5.13).
+- **v0.13, bổ sung lần 7 (01/01/2027, D-128, chờ duyệt):** số mục tiêu theo thời điểm trong năm: năm học 2, hè 3–4 (QD-91; 5.13).
+- **v0.13, bổ sung lần 6 (01/01/2027, D-125):** chấm điểm theo dải từ bài test Thân-03, Thân-04 và dùng điểm khi chọn hoạt động (QD-88; `algo.cham-diem-theo-dai.md`).
+- **v0.13, bổ sung lần 5 (30/12, D-124):** chọn mục tiêu theo từng trẻ (QD-86); lịch năm đầu và mục tiêu tới hết lớp 12, chờ duyệt (QD-87).
 - **v0.13, bổ sung lần 4 (28/12, D-123):** đi lại chưa rõ thì tạm tính 15 phút (QD-85).
 - **v0.13, bổ sung lần 3 (28/12, D-122, chờ duyệt):** sửa lỗi tìm ra khi thử 500 ca. Giờ dậy theo lớp buổi sáng và mức giả định muộn nhất 7:00 (QD-84). Các lỗi mã: bữa ăn khi con đi thẳng từ trường tới lớp, bài tập cuối tuần chia tối và ban ngày (QD-62), mầm non không có giờ học ở nhà, tải của việc nhìn màn hình (F2), hoạt động ngày mưa theo Tuổi Phù Hợp (QD-59), sách mượn được thì không tính vượt chi.
 - **v0.13, bổ sung lần 2 (27/12, D-121):** việc con thích mà cũng rèn mục tiêu xếp trước (QD-78; 4.6); lịch bố mẹ khai chỉ đề xuất, không tự đổi, thêm đề xuất bỏ giờ học tối (QD-79; 5.11); ưu tiên chơi với bạn, bớt màn hình khi con cận (QD-80, QD-81; 4.6); chuyên đề có câu hỏi riêng (QD-82; 5.15); bảng ghi thiếu sót của kho (QD-83).
@@ -157,7 +161,7 @@ Bốn mức `hop` / `hop_neu_dieu_chinh` / `can_nhac` / `chua_hop_luc_nay` cho m
 - **Nhóm B** là 10 kỹ năng "ưu tiên rèn luyện" trong bảng ưu tiên kỹ năng (UT-B01 đến UT-B10). Mỗi học kỳ có ít nhất một **đợt nhóm B** (UT-R03), ví dụ TH-B2 Giao tiếp, 8 tuần.
 - **Buổi của đợt nhóm B được xếp như một buổi học**, ở mức ưu tiên 2 (5.12): đây là hoạt động rèn luyện, có độ căng và cần khung đủ dài để triển khai. Thời lượng và nhịp lấy từ giáo trình của đợt.
 - Ngoài buổi chính, menu ở các khoảng trống khác có thể có thêm một hoạt động làm cửa vào cho kỹ năng của đợt, ở cấp độ xám "vừa" so với sở thích của con (không bắt buộc).
-- **Chọn kỹ năng trọng tâm** theo UT-R01: hệ thống (bảng UT) → chuyên đề (UTN) → gia đình (mục tiêu bố mẹ, tình huống đã xác nhận nguyên nhân); lớp sau ghi đè lớp trước. "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 chưa được bố mẹ xác nhận (D-90); không dùng thang cấp, không chấm điểm.
+- **Chọn kỹ năng trọng tâm** theo UT-R01: hệ thống (bảng UT) → chuyên đề (UTN) → gia đình (mục tiêu bố mẹ, tình huống đã xác nhận nguyên nhân); lớp sau ghi đè lớp trước. "Chưa đạt" = mốc của cấp học hiện tại trong bảng mục tiêu luồng 3 chưa được bố mẹ xác nhận (D-90); không dùng thang cấp. Thân-03, Thân-04 có thêm điểm bài test (QD-88).
 - Học kỳ chưa có đợt: Pal tự đưa một đợt vào đề xuất theo UT-R03, ở mọi lớp (QD-49); bố mẹ đổi hoặc bỏ được (DV-A12). Đợt kết thúc thì không còn xếp buổi nhóm B cho kỹ năng đó; kỹ năng không bị loại.
 
 ### 4.6 Menu cho khoảng trống (QD-22)
@@ -178,7 +182,8 @@ Trẻ nào cũng có mục tiêu, kể cả khi bố mẹ không nêu.
 | Loại | Lấy từ đâu | Xếp thế nào |
 |---|---|---|
 | **Hằng ngày** | Nhóm A: tự phục vụ, việc nhà, an toàn, vận động, ngủ; mốc của cấp học ở `knowledge.muc_tieu_luong_3.v3.json` | Trong nếp mỗi ngày; không tính là mục tiêu chính |
-| **Chính** | Theo UT-R01: mong muốn của bố mẹ trước; không có thì chuyên đề, rồi kỹ năng nhóm B theo UT-R03 (chưa đạt, đúng đợt của lịch giáo trình) | Buổi của đợt và hoạt động rèn chính; mặc định một mục tiêu (5.13) |
+| **Chính** | Theo UT-R01: mong muốn của bố mẹ trước; không có thì chuyên đề, rồi kỹ năng nhóm B theo UT-R03 (chưa đạt, đúng đợt của lịch giáo trình) | Buổi của đợt và hoạt động rèn chính; một mục tiêu cùng lúc (5.13) |
+| **Kèm** (QD-91) | Hoạt động có bài test bố mẹ chấm được ở nhà, thuộc Thể chất, Đời sống hoặc Trí tuệ, sáng tạo | Chạy song song mục tiêu chính; số lượng theo thời điểm trong năm (5.13) |
 | **Hỗ trợ** | Mục tiêu `supporting` của các hoạt động đã chọn | Không xếp buổi riêng |
 
 - **Bố mẹ không nêu:** Pal nói rõ mục tiêu đang dùng và cho đổi, ví dụ "Bố mẹ chưa chọn mục tiêu, nên mình lấy mốc của tuổi tiểu học. Bố mẹ muốn đổi không?".
@@ -428,7 +433,23 @@ Hoạt động không vừa khung bị dời sang ngày khác hoặc để sau, 
 5. Có tuần không đủ: Pal nêu tuần nào thiếu mấy buổi, rồi đề xuất theo thứ tự: giảm nhịp (không dưới `w_min`) → kéo dài số tuần → bớt hoạt động từ mức 5 lên (5.12). Không tự dồn buổi.
 6. Khi đang chạy, một tuần lỡ thì bù tối đa 1 buổi ở tuần sau [MĐ]; lỡ nhiều hơn thì kéo dài chặng.
 
-**Số mục tiêu chính:** mặc định một. Thêm mục tiêu thứ hai khi **mọi tuần** của kế hoạch vẫn đủ chỗ theo các bước trên, không quá 2 ngày Đầy, giữ đủ chơi tự do, và còn ít nhất 2 giờ trống mỗi tuần [MĐ]. Tối đa hai.
+**Số mục tiêu chạy cùng lúc** (QD-91, chờ duyệt; thay quy định "mặc định một, tối đa hai"):
+
+| Thời điểm | Mục tiêu chính (đợt kỹ năng mềm) | Mục tiêu kèm | Tổng |
+|---|---|---|---|
+| Năm học | 1 | 1, chỉ thứ Bảy hoặc Chủ nhật, 1 buổi mỗi tuần, kéo dài cả học kỳ | 2 |
+| Hè, từ lớp 3 | 1 | 3: Thể chất 3 buổi, Đời sống 2 buổi, Trí tuệ 2 buổi mỗi tuần [MĐ] | 4 |
+| Hè, lớp 2 trở xuống | 1 | 2 | 3 |
+| Học kỳ 2 lớp 9, lớp 12 | theo lộ trình | 0 | 0–1 |
+
+- **Mục tiêu kèm** là một hoạt động có đích rõ, lấy từ bài test của chính hoạt động đó ở tuổi con (`algo.cham-diem-theo-dai.md`). Chỉ dùng bài bố mẹ chấm được ở nhà.
+- **Thứ tự chọn:** phần con đang yếu theo bài test → việc con thích → việc gần sở thích → xoay theo kỳ. Hoạt động phải hợp tuổi, hợp nhà, một buổi từ 20 phút [MĐ], và kho cho phép đủ số buổi mỗi tuần.
+- **Hè** chọn mỗi nhóm một mục tiêu, Thể chất trước. Nhóm không có hoạt động hợp thì lấy thêm ở nhóm khác, trừ Thể chất. Mục tiêu kèm bắt đầu ngay tuần hè đầu tiên, không chờ đợt hè của giáo trình.
+- **Hè ít việc thử, thêm buổi cho mục tiêu** (QD-92, chủ sản phẩm đồng ý 02/01/2027): giờ rèn luyện còn lại dành cho mục tiêu kèm trước, lần lượt từng mục tiêu, tới 5 buổi (Thể chất) hoặc 4 buổi (nhóm khác) mỗi tuần; được hơn mức tối đa của kho 1 buổi, trừ hoạt động cường độ mạnh [MĐ]. Sau đó mỗi tuần chỉ 4 việc thử khác nhau, lặp lại được; còn thiếu trên 45 phút so với phần Rèn luyện của ngày thì mở tới 6 [MĐ]. Phần còn lại để con chơi.
+- **Không lặp** hoạt động hay bài test đã làm mục tiêu trong năm. Học kỳ sau đổi sang nhóm khác nếu có hoạt động hợp.
+- **Không thêm giờ:** mục tiêu kèm thay chỗ việc thử, vẫn theo phần Rèn luyện của Family Bar. Không xếp được buổi thì thử hoạt động khác tối đa hai lần; vẫn không được thì bớt mục tiêu và báo lý do.
+- Bố mẹ tự chọn hai mục tiêu thì mục tiêu thứ hai tính là một trong số này, và chỉ giữ khi **mọi tuần** đủ chỗ.
+- Mã: `packages/algo/src/muc-tieu-kem.ts`, dùng trong lịch năm (`lich-nam.ts`). Gọi `xepLich` mà không gửi `mucTieu.kem` thì lịch như cũ.
 
 **Thời gian bố mẹ muốn ngắn hơn đợt** (ví dụ 1 tháng, đợt 8 tuần): Pal đưa hai gói, bớt nội dung cho vừa thời gian, hoặc kéo dài cho đủ đợt.
 
@@ -475,7 +496,7 @@ Mỗi hoạt động (hoặc biến thể) có **lộ trình nhiều giai đoạ
 | Thời lượng mỗi buổi | tối thiểu – thường – tối đa, theo cấp học [MĐ]; ví dụ lớp 1–3: 20 – 30 – 45 phút |
 | Chuẩn bị, dọn dẹp | ví dụ 5 phút bày và 5 phút cất bàn cờ (dọn dẹp không gồm tắm; tắm ở `phut_tam_sau`) |
 | Số buổi của giai đoạn | nhịp × số tuần, không lưu riêng |
-| Cách nhận biết xong | Mục tiêu quan sát (L3-04): bố mẹ hoặc con xác nhận, không chấm điểm. Thể chất và hoạt động chiều sâu dài hạn: mốc kỹ năng của môn (ví dụ bơi: nổi được → 25 m → đủ kiểu; võ: cấp đai), lộ trình có thể kéo dài nhiều năm (D-90) |
+| Cách nhận biết xong | Mục tiêu quan sát (L3-04): bố mẹ hoặc con xác nhận; điểm bài test theo QD-88. Thể chất và hoạt động chiều sâu dài hạn: mốc kỹ năng của môn (ví dụ bơi: nổi được → 25 m → đủ kiểu; võ: cấp đai), lộ trình có thể kéo dài nhiều năm (D-90) |
 | Giai đoạn tiếp theo | Giai đoạn 2: chơi trọn ván, tự giải thế cờ đơn giản |
 
 **Pal chỉ gợi ý đổi** khi có một trong ba điều kiện:
@@ -647,6 +668,13 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-83 | (27/12, D-121) Nội dung kho chưa có thì ghi vào bảng thiếu sót để bổ sung dần trong open beta: `Database-design-document/spec-bang-thieu-sot-kho.md` |
 | QD-84 | (28/12, D-122, **chờ duyệt**) Lớp bố mẹ đã khai luôn được giữ: ngày có lớp buổi sáng con dậy trước giờ rời nhà 45 phút, có báo cho bố mẹ. Chưa khai giờ ngủ thì giờ dậy giả định không muộn hơn 7:00, kể cả con học ca chiều |
 | QD-85 | (28/12, D-123, đã duyệt) Chưa rõ thời gian đi lại thì **tạm tính 15 phút mỗi chiều**, ghi rõ trên khối đi đường và nhắc bố mẹ một dòng cho mỗi con. Thay phần khóa khoảng hở của QD-32 |
+| QD-86 | (30/12, D-124, đã duyệt) **Mục tiêu theo từng trẻ.** Thứ tự chọn: bố mẹ chọn → điều bố mẹ lo → kỹ năng con còn yếu (DH-01 hoặc mốc xem lại chưa thấy dấu hiệu) → lịch của cấp học. Khi bố mẹ chưa nêu, app đưa 2–3 mục tiêu kèm lý do: kỹ năng còn yếu, lịch cấp học, hoàn cảnh (vừa vào hoặc sắp sang cấp mới, tự ở nhà, từ 4 buổi học thêm mỗi tuần), điều con thích, kỹ năng còn lại. Hỏi điều con thích và điều bố mẹ lo trước câu này. Bố mẹ nói "Pal cứ chọn" thì lấy mục đầu |
+| QD-87 | (30/12, chờ duyệt cùng bố cục báo cáo) **Lịch năm đầu và mục tiêu tới hết lớp 12.** Lịch 52 tuần nối từ các đoạn, mỗi mục tiêu một đoạn; chỉ đoạn đầu là lịch để làm theo, các đoạn sau là dự kiến. Mục tiêu đang chọn chạy ngay, đợt bị thay chuyển sang chỗ khác cùng cấp học. Lớp 11 app đề xuất sẵn đợt, con đổi được. Mã: `packages/algo/src/lich-nam.ts`. Chưa nối vào app |
+| QD-88 | (01/01/2027, D-125, đã duyệt) **Chấm điểm theo dải.** Thay phần "không chấm điểm" của QD-40. Điểm 1,0–5,0 từng Component; phần chưa đạt được thêm buổi, phần đạt tốt thì app không tự thêm việc rèn lại. Quy tắc đầy đủ: `algo.cham-diem-theo-dai.md` |
+| QD-89 | (01/01/2027, D-126, đã duyệt) **Môn cần đồ riêng.** Biến thể cần đồ nhà chưa chắc có (hiện chỉ HD01-23:tui_khi) chỉ xếp khi `doDaCo` có mã biến thể hoặc mã hoạt động; nhà đã có thì biến thể đó đứng trước biến thể mặc định. App vẫn gợi ý mua, bố mẹ quyết |
+| QD-90 | (01/01/2027, D-127, chủ sản phẩm duyệt) **Bài test cho mọi hoạt động.** Sáu loại bài, mỗi loại một cách tính điểm; điểm ngoài Thân-03, Thân-04 chỉ được chấm và lưu, chưa đổi lịch. Quy tắc: `algo.cham-diem-theo-dai.md` mục 6 |
+| QD-91 | (01/01/2027, D-128, chờ duyệt) **Số mục tiêu theo thời điểm trong năm.** Năm học: 1 mục tiêu chính và 1 mục tiêu kèm chỉ ở cuối tuần, kéo dài cả học kỳ. Hè: 4 mục tiêu, lớp 2 trở xuống 3. Mục tiêu kèm đo bằng bài test của hoạt động và không thêm giờ rèn luyện (5.13). Thay quy định "mặc định một, tối đa hai" của QD-52 |
+| QD-92 | (02/01/2027, D-129, chủ sản phẩm duyệt) **Hè: bớt việc thử, thêm buổi cho mục tiêu.** Mỗi tuần 4 việc thử khác nhau, tối đa 6 khi còn thiếu nhiều; mục tiêu kèm tới 4–5 buổi mỗi tuần (5.13) |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
@@ -773,7 +801,7 @@ Dữ liệu nằm ở `app-design-document/Database-design-document/ai-data-gen/
 | HO-01 | Nét đặc điểm của hoạt động | P1 | ✅ `net`, `net_chinh`. Nét chính chỉ nét nội dung (QD-42) |
 | HO-02 | Cấp tương đồng CTD-1..7 | P1 | ✅ `knowledge.cap_tuong_dong.v1.json`; script tham chiếu `cap-tuong-dong.py` |
 | HO-03 | Nét con thích (DV-A06) | P1 | ✅ 63 nút cho 20 hoạt động thí điểm, có `nguoi_cung_choi`. Hoạt động còn lại dùng `net_chinh` làm mặc định |
-| HO-04 | Biến thể | P1 | ✅ 176 biến thể (51 cho thí điểm, 28 thêm 25/12 theo D-106, 13 thêm theo D-107, còn lại là biến thể mặc định tối thiểu) |
+| HO-04 | Biến thể | P1 | ✅ 182 biến thể (6 môn trong nhà thêm 01/01/2027 theo D-126, 51 cho thí điểm, 28 thêm 25/12 theo D-106, 13 thêm theo D-107, còn lại là biến thể mặc định tối thiểu) |
 | HO-05 | Vùng tuổi theo biến thể | P1 | ✅ `tuoi_tu`, `tuoi_den`, `thu_co_dieu_kien_tu` + `dieu_kien_thu`; hoạt động có `tuoi_nho_nhat_bien_the` |
 | HO-06 | Hỗn hợp (QD-37) | P1 | ✅ Đủ ở mọi hoạt động, biến thể ghi đè được. `tai` đã xóa khỏi kho 24/12/2026 (D-97) |
 | HO-07 | Thùng tải ngày và dải tuần | P1 | Theo mục 5.7, 5.8 [MĐ]; không cần dữ liệu kho |

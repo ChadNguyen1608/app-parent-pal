@@ -16,6 +16,7 @@ Thư mục có hai phần:
 | `algo.tai-va-phuc-hoi-trong-ngay.md` | Căn cứ về thứ tự hoạt động, tải và phục hồi (NT-01 đến NT-09) |
 | `algo.hop-dong-pal-thuat-toan.md` | Hợp đồng Pal → thuật toán theo 7 loại tư vấn: trường bắt buộc, tùy chọn, không nhận, đầu ra; trường định hướng DH-01..06 (QD-46) |
 | `algo.khuon-lich-app.md` | Khuôn dữ liệu thuật toán giao cho app Flutter (`AppPlan`, `AppRoadmap`), bước hỏi tới khi đủ, dữ liệu mẫu (D-119) |
+| `algo.cham-diem-theo-dai.md` | Chấm điểm theo dải từ bài test, hao hụt khi ngừng rèn luyện, sang tuổi mới, bộ xếp lịch dùng điểm (QD-88, D-125) |
 | `algo.luong-va-uu-tien.md` | Luồng tư vấn và ưu tiên kỹ năng trong thuật toán: ai làm gì giữa Pal và thuật toán, quy tắc lập kế hoạch luồng 2 (L2-), luồng 3 nối sang lịch, quy tắc ưu tiên (LT-12, UT-R) |
 | `pal/spec-luong-tu-van.md` | Pal trò chuyện theo 3 luồng: phân luồng, quy tắc chung LT-, hồ sơ định hướng và bảng mục tiêu luồng 3, chuyên đề |
 

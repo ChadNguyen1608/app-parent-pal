@@ -21,6 +21,19 @@ export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]
 
 export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string; neu_chua: string; bat_buoc_hoi: boolean; hoi_tu_tuoi: number }
 
+/** Bài test của hoạt động (QD-88, QD-90). Khóa của `diem_toi_da` là mã Component, hoặc mã yếu tố khi yếu tố chưa chia Component. */
+export interface BaiTest {
+  ma: string; ten: string; cach: 'bai_do' | 'danh_sach' | 'thoi_quen' | 'quan_sat' | 'san_pham' | 'mo_ta'; hoat_dong: string[]; diem_toi_da: Record<string, number>; ai_cham: string; do_chac: 'A' | 'B' | 'C';
+  /** bai_do: `moc` là kết quả cần đạt để được 2, 3, 4, 5 điểm. */
+  don_vi?: string; thap_hon_tot?: boolean; moc_theo_tuoi?: { tu: number; den: number; moc: number[] }[];
+  /** danh_sach, quan_sat: việc theo tuổi; `bat_buoc` là thứ tự các việc an toàn phải đạt. */
+  viec?: { tu: number; den: number; viec: string[]; bat_buoc: number[] }[];
+  /** san_pham: tiêu chí, và mức 3 nghĩa là gì ở từng tuổi. */
+  tieu_chi?: string[]; yeu_cau_tuoi?: { tu: number; den: number; muc_3: string }[];
+  /** thoi_quen: số lần cần có trong 4 tuần. */
+  can_trong_4_tuan?: number; tu?: number; den?: number;
+}
+
 export interface Kho {
   kyNang: Record<'TH' | 'THCS' | 'THPT', KyNang[]>;
   bienThe: Map<string, BienThe>;
@@ -30,6 +43,9 @@ export interface Kho {
   /** Yếu tố của Target primary / supporting theo hoạt động. */
   primary: Map<string, Set<string>>;
   supporting: Map<string, Set<string>>;
+  /** Component của Target primary theo hoạt động. */
+  compChinh: Map<string, Set<string>>;
+  baiTest: Map<string, BaiTest>;
   /** Mã yếu tố → mã trụ cột (7 trụ). */
   truCotCuaYeuTo: Map<string, string>;
   truCot: string[];
@@ -67,6 +83,7 @@ export function kho(): Kho {
   for (const g of doc(`${KHO}giai_doan_bien_the.v1.json`)) giaiDoan.set(g.ma_bien_the, [...(giaiDoan.get(g.ma_bien_the) ?? []), g]);
   for (const ds of giaiDoan.values()) ds.sort((x, y) => x.thu_tu - y.thu_tu);
   const yeuToCuaTarget = new Map<string, string>(doc(`${KHO}target.v1.json`).map((t: any) => [t.ma, t.yeu_to]));
+  const compCuaTarget = new Map<string, string | null>(doc(`${KHO}target.v1.json`).map((t: any) => [t.ma, t.component ?? null])), compChinh = new Map<string, Set<string>>();
   const primary = new Map<string, Set<string>>(), supporting = new Map<string, Set<string>>();
   for (const l of doc(`${KHO}hoat_dong_target.v1.json`)) {
     const dich = l.vai_tro === 'primary' ? primary : l.vai_tro === 'supporting' ? supporting : null;
@@ -74,12 +91,14 @@ export function kho(): Kho {
     if (!dich || !yt) continue;
     if (!dich.has(l.ma_hd)) dich.set(l.ma_hd, new Set());
     dich.get(l.ma_hd)!.add(yt);
+    const cm = l.vai_tro === 'primary' ? compCuaTarget.get(l.ma_target) : null;
+    if (cm) compChinh.set(l.ma_hd, (compChinh.get(l.ma_hd) ?? new Set()).add(cm));
   }
   const truCotCuaYeuTo = new Map<string, string>(doc(`${KHO}yeu_to.v5.json`).map((y: any) => [y.code, y.core]));
   const ut = new Map<string, Ut>();
   for (const u of doc(`${KHO}uu_tien_ky_nang.v1.json`).ut) ut.set(u.ma_UT, u);
   luu = {
-    bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting,
+    bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting, compChinh, baiTest: new Map(doc(`${KHO}bai_test.v1.json`).map((b: BaiTest) => [b.ma, b])),
     truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'), kyNang: doc('../data/kiem-ky-nang.v1.json'),
   };
   return luu;

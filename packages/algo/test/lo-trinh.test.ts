@@ -19,7 +19,7 @@ test('các đợt không chồng nhau, đúng lớp; mỗi cấp mọi kỹ năn
 });
 test('năm cuối cấp để trống tháng 3–5, bố mẹ tự thêm được đợt; hồ sơ không rơi vào mùa ôn thi', () => {
   const l = duHoc();
-  for (const lop of [5, 9]) assert.equal(l.nam.find((n) => n.lop === lop)!.deTrong.length, 1);
+  for (const lop of [5, 9]) assert.equal(l.nam.find((n) => n.lop === lop)!.deTrong.filter((x) => /Ôn thi|Kiểm tra/.test(x.lyDo)).length, 1);
   const them = duHoc({ them: [{ ma: 'TH-A4', tu: '2031-04-07' }] }).nam.find((n) => n.lop === 5)!;
   assert.ok(them.deTrong.length === 0 && them.dot.some((d) => d.ma === 'TH-A4' && d.tu === '2031-03-31'));
   for (const m of l.nam.flatMap((n) => n.moc).filter((x) => x.loai === 'ho_so')) assert.ok(m.den < '2035-04-01' || m.tu > '2035-06-30', m.noiDung);

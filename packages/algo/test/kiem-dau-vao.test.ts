@@ -13,6 +13,9 @@ function traLoi(hs: HoSoNhap, q: CauHoi): void {
   if (!q.batBuoc) return;
   if (q.truong === 'DV-A01') c.tuoi = 7;
   else if (q.truong === 'DV-A04') c.sucKhoe = [];
+  else if (q.truong === 'DV-A05') c.thich = [];
+  else if (q.truong === 'DV-A16') c.vanDe = null;
+  else if (q.truong === 'DV-A12') (c.chuaRo ??= []).push('DV-A12');
   else if (q.truong === 'DV-A13') c.kyNang = { ...c.kyNang, boi: 'chua_ro' };
   else if (q.truong === 'DV-C01') c.truong = TRUONG;
   else if (q.truong === 'DV-C02') c.lopNgoai ??= [];
@@ -37,7 +40,7 @@ test('hồ sơ trống: hỏi tới khi đủ thì dừng, không hỏi lại, r
   assert.ok(luot <= 5, `${luot} lượt`);
   assert.equal(kq.ketQua, 'du_voi_gia_dinh');
   assert.ok(kq.giaDinh.every((x) => x.lyDo) && kq.nenHoiThem.length > 0);
-  assert.equal(cau.length, 7, 'tuổi, sức khỏe, giờ học, học thêm, ngày thường và cuối tuần con ở với ai, bơi');
+  assert.equal(cau.length, 10, 'tuổi, con thích gì, sức khỏe, giờ học, học thêm, ngày thường và cuối tuần con ở với ai, bơi, điều đang lo, mục tiêu');
   assert.ok(xepLich(kq.yeuCau!).phuongAn.length === 2);
 });
 
@@ -46,7 +49,7 @@ test('biết sẵn nhiều thì hỏi ít hơn; biết đủ thì không hỏi c
   const mot = trong(7); mot.cacCon[0].sucKhoe = []; mot.cacCon[0].truong = TRUONG; mot.cacCon[0].diTruong = 15; mot.giaDinh.tinh = 'Hà Nội'; mot.cacCon[0].lopNgoai = [];
   const it = hoiToiKhiDu(mot).cau.length;
   assert.ok(it < dai && it > 0, `${it} so với ${dai}`);
-  mot.cacCon[0].kyNang = { boi: 'roi' }; mot.cacCon[0].gioNgu = GIO; mot.giaDinh.trong = { ngayHoc: BO_ME, cuoiTuan: BO_ME };
+  mot.cacCon[0].kyNang = { boi: 'roi' }; mot.cacCon[0].thich = []; mot.cacCon[0].vanDe = null; mot.cacCon[0].mucTieu = { boMe: ['UT-B04'], dotDaHoc: [], utDaDat: [] }; mot.cacCon[0].gioNgu = GIO; mot.giaDinh.trong = { ngayHoc: BO_ME, cuoiTuan: BO_ME };
   const kq = kiemHoSo(mot);
   assert.deepEqual([kq.thieu, kq.cauHoiTiep], [[], []]);
   assert.ok(kq.yeuCau);
@@ -87,8 +90,8 @@ test('nhà hai con: mỗi con hỏi riêng, câu chung của nhà chỉ hỏi m�
 test('bố mẹ chưa rõ thì không hỏi lại, vẫn xếp được và ghi giả định', () => {
   const hs = trong(8); hoiToiKhiDu(hs);
   const c = hs.cacCon[0], truoc = kiemHoSo(hs).nenHoiThem.map((q) => q.truong);
-  assert.ok(['DV-C05', 'DV-B05', 'DV-B06', 'DV-A15', 'DV-A16'].every((x) => truoc.includes(x)));
-  c.chuaRo = ['DV-C05', 'DV-B05', 'DV-A05', 'DV-A15', 'DV-A16']; hs.giaDinh.chuaRo = ['DV-B06', 'DV-A03'];
+  assert.ok(['DV-C05', 'DV-B05', 'DV-B06', 'DV-A15'].every((x) => truoc.includes(x)));
+  delete c.thich; delete c.vanDe; c.chuaRo = ['DV-C05', 'DV-B05', 'DV-A05', 'DV-A12', 'DV-A15', 'DV-A16']; hs.giaDinh.chuaRo = ['DV-B06', 'DV-A03'];
   const kq = kiemHoSo(hs);
   assert.equal(kq.ketQua, 'du_voi_gia_dinh');
   assert.ok(!kq.nenHoiThem.some((q) => [...c.chuaRo!, ...hs.giaDinh.chuaRo!].includes(q.truong)));
@@ -131,4 +134,38 @@ test('bố mẹ mới nêu lớp thì suy ra tuổi, không hỏi lại', () => 
   assert.ok(!cau.some((x) => /mấy tuổi/.test(x)));
   assert.equal(kq.yeuCau!.cacCon[0].tuoi, 8);
   assert.ok(kq.giaDinh.some((g) => g.truong === 'DV-A01'));
+});
+
+test('QD-86: hỏi con thích gì và bố mẹ lo gì trước, rồi đưa 2–3 mục tiêu có lý do để bố mẹ chọn; bố mẹ chọn thì theo', () => {
+  const hs = trong(9); hs.cacCon[0].lop = 4;
+  for (let i = 0; i < 12; i++) {
+    const kq = kiemHoSo(hs), q = kq.cauHoiTiep.find((x) => x.truong === 'DV-A12');
+    if (!q) { assert.equal(kq.ketQua, 'thieu', 'phải hỏi mục tiêu trước khi đủ'); kq.cauHoiTiep.forEach((x) => (x.truong === 'DV-A05' ? (hs.cacCon[0].thich = ['HD03-03:tu_do']) : traLoi(hs, x))); continue; }
+    assert.ok(q.chon!.length >= 2 && q.chon!.length <= 3 && q.chon!.every((x) => x.lyDo) && q.nut.length === q.chon!.length + 1);
+    assert.ok(q.chon!.some((x) => x.vi === 'so_thich'), 'có mục tiêu gắn với điều con thích');
+    hs.cacCon[0].mucTieu = { boMe: [q.chon![1].ut], dotDaHoc: [], utDaDat: [] };
+    kq.cauHoiTiep.filter((x) => x !== q).forEach((x) => traLoi(hs, x));
+    const xong = hoiToiKhiDu(hs).kq;
+    assert.equal(xepLich(xong.yeuCau!).mucTieu[0].chinh[0].ut, q.chon![1].ut);
+    return;
+  }
+  assert.fail('không hỏi mục tiêu');
+});
+
+test('QD-86: mê điện thoại, game và học quá tải, chán học dẫn tới mục tiêu riêng, không hỏi mục tiêu nữa', () => {
+  const hs = trong(9); hoiToiKhiDu(hs); hs.cacCon[0].chuaRo = [];
+  const c = hs.cacCon[0], ut = () => { const k = kiemHoSo(hs); assert.ok(!k.cauHoiTiep.some((q) => q.truong === 'DV-A12')); return k.yeuCau!.cacCon[0].mucTieu.boMe; };
+  c.vanDe = { loai: 'me_man_hinh' }; assert.deepEqual(ut(), ['UT-B04']);
+  c.vanDe = { loai: 'hoc_qua_tai' }; assert.deepEqual(ut(), ['UT-B05']);
+  c.vanDe = { loai: 'hoc_qua_tai', khiNao: 'khong_thich' }; assert.deepEqual(ut(), ['UT-B01']);
+  assert.match(xepLich(kiemHoSo(hs).yeuCau!).mucTieu[0].chinh[0].lyDo, /lo con học quá tải, chán học/);
+  c.vanDe = { loai: 'hoc_qua_tai', khiNao: 'met' }; assert.ok(kiemHoSo(hs).cauHoiTiep.some((q) => q.truong === 'DV-A12'), 'mệt thì sửa giờ nghỉ, mục tiêu hỏi riêng');
+});
+
+test('QD-86: kỹ năng con còn yếu đứng trước lịch cấp học, sau điều bố mẹ chọn', () => {
+  const hs = trong(9); const { kq } = hoiToiKhiDu(hs), yc = structuredClone(kq.yeuCau!);
+  yc.cacCon[0].mucTieu.utConYeu = ['UT-B07'];
+  assert.equal(xepLich(yc).mucTieu[0].chinh[0].ut, 'UT-B07');
+  yc.cacCon[0].mucTieu.boMe = ['UT-B06'];
+  assert.equal(xepLich(yc).mucTieu[0].chinh[0].ut, 'UT-B06');
 });

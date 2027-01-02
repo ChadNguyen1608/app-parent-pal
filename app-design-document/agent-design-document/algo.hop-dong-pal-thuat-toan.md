@@ -174,3 +174,7 @@ Ký hiệu: **bắt buộc** = thiếu thì không chạy (HĐ-R03); **tùy ch�
 | v2.2 | 27/12/2026 | HĐ-4: còn 5 mục bắt buộc và câu bơi phải hỏi một lần; DV-A03, DV-B04, DV-B05, DV-C05 thành tùy chọn; DV-C02 thành bắt buộc; thêm DV-A15, DV-A16, danh sách `chua_ro` (QD-77). Khuôn yêu cầu gửi bộ xếp lịch không đổi. Mới áp trong `packages/algo` |
 | v2.3 | 27/12/2026 | HĐ-4: có chuyên đề CDE-02 thì DV-A03 phải hỏi một lần; thêm DV-A17, giá trị `can_thi` ở DV-A04, trường `boHocToi`; kết quả thêm loại đề xuất `ngu_muon` (QD-79..82). Mới áp trong `packages/algo` |
 | v2.4 | 28/12/2026 | HĐ-4: DV-B05 chưa rõ thì tính 15 phút mỗi chiều; trạng thái `di_lai_tam_tinh` thay `khoa_di_chuyen`; `khoangBiKhoa` luôn rỗng, khối `khoa` không còn sinh ra (QD-85). Khuôn yêu cầu không đổi. Mới áp trong `packages/algo` |
+| v2.5 | 30/12/2026 | HĐ-4: DV-A05, DV-A16, DV-A12 hỏi một lần trước khi xếp; câu DV-A12 kèm `chon` (2–3 mục tiêu có lý do); DV-A16 nhận `null` khi bố mẹ không lo gì, thêm `me_man_hinh`, `hoc_qua_tai`; `mucTieu` nhận thêm `utConYeu`, `lyDoBoMe` (QD-86). Mới áp trong `packages/algo` |
+| v2.6 | 01/01/2027 | Hồ sơ con nhận thêm `ketQuaTest`, `ngaySinh`, `tapGanNhat`, `dangDuyTri` (đều không bắt buộc); thêm hàm `chamDiem`, `baiNenLam` (QD-88). Không gửi thì lịch như cũ |
+| v2.7 | 01/01/2027 | `ketQuaTest` có thêm `chiTiet` cho bài dạng danh sách, quan sát, sản phẩm; thêm hàm `baiCuaHoatDong` (QD-90) |
+| v2.8 | 01/01/2027 | `mucTieu.kem` ở hồ sơ con và kết quả: mục tiêu kèm chạy song song (QD-91); thêm hàm `chonMucTieuKem`; `DoanNam.kem`. Không gửi thì lịch như cũ |

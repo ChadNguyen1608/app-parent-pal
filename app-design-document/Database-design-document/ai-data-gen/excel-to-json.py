@@ -1164,7 +1164,7 @@ BT_MAP = {'Hoạt động gốc': 'ma_hd', 'Tên biến thể': 'ten', 'Mặc đ
           'Loại tải': 'loai_tai', 'Có cảm xúc mạnh': 'cam_xuc', 'Cường độ': 'intensity', 'Vận động nhẹ': 'van_dong_nhe',
           'Buổi/tuần ít nhất': 'w_min', 'Buổi/tuần nhiều nhất': 'w_max', 'Phút tắm sau': 'phut_tam_sau', 'Nét': 'net',
           'Nét chính': 'net_chinh', 'Là nếp hằng ngày': 'la_nep', 'Phương án ngày mưa': 'phuong_an_mua', 'Khung giờ': 'tod',
-          'Loại ngày': 'loai_ngay', 'Mốc tìm hiểu (buổi)': 'moc_tim_hieu'}
+          'Loại ngày': 'loai_ngay', 'Mốc tìm hiểu (buổi)': 'moc_tim_hieu', 'Chỗ cần (m²)': 'space'}
 sync('knowledge.bien_the_hoat_dong.v1.json', BT, 'ma', rows, L, {
     'Hoạt động gốc': ref_in('ma_hd', lambda: HD_LIVE, 'hoạt động'), 'Tên biến thể': T('ten'), 'Mặc định': BOOL('mac_dinh'),
     'Mô tả': T('mo_ta'), 'Người tham gia': opt_set('participants', PARTI), 'Cần người chơi cùng': opt_set('can_nguoi_choi_cung', CANCUNG),
@@ -1181,7 +1181,8 @@ sync('knowledge.bien_the_hoat_dong.v1.json', BT, 'ma', rows, L, {
     'Buổi/tuần ít nhất': INT('w_min'), 'Buổi/tuần nhiều nhất': INT('w_max'), 'Phút tắm sau': INT('phut_tam_sau'),
     'Nét': opt_codes('net', NET_MOI), 'Nét chính': opt_codes('net_chinh', NET_MOI | NET_SUY, 2),
     'Là nếp hằng ngày': opt_bool('la_nep'), 'Phương án ngày mưa': ref_in('phuong_an_mua', lambda: HD_LIVE, 'hoạt động'),
-    'Khung giờ': opt_tod, 'Loại ngày': opt_enum('loai_ngay', LOAI_NGAY), 'Mốc tìm hiểu (buổi)': INT('moc_tim_hieu')},
+    'Khung giờ': opt_tod, 'Loại ngày': opt_enum('loai_ngay', LOAI_NGAY), 'Mốc tìm hiểu (buổi)': INT('moc_tim_hieu'),
+    'Chỗ cần (m²)': INT('space')},
     new_record=lambda k: {'ma': k, 'trang_thai': 'nhap', 'ai_suy_ra': []})
 red_cells('knowledge.bien_the_hoat_dong.v1.json', FB, 'Biến thể', 'Mã', {k: v for k, v in BT_MAP.items() if v != 'ma_hd'})
 AGE = {a['code']: a for a in A}

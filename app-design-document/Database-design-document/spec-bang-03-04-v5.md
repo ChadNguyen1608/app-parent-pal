@@ -139,7 +139,7 @@ So với v4, top 5 chỉ đổi ở 2/19 câu thử:
 
 ## 8. Mapping hoạt động – Target (24/12/2026, D-97, D-98)
 
-AI soạn. Đủ 104 hoạt động, 661 liên kết: 216 Primary, 381 Supporting, 64 Suggested.
+AI soạn. Đủ 108 hoạt động, 678 liên kết: 222 Primary, 392 Supporting, 64 Suggested (từ 01/01/2027, D-126).
 **Đã duyệt cả 661 liên kết** (chủ sản phẩm, 24/12/2026): 570 liên kết của 90 hoạt động, rồi 91 liên kết của 14 hoạt động nghệ thuật, thiên nhiên (mục 8.5). Ngày 27/12/2026 thêm một liên kết chờ duyệt (HD04-01 – DT-02-067, Supporting), tổng 662.
 
 ### 8.1 Cấu trúc

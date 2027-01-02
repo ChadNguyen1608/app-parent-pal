@@ -2,6 +2,7 @@
 import { tenHienThi } from './ten.ts';
 import { cheDoTapThe, dienTapThe } from './choi-tap-the.ts';
 import { giaCua, moSo } from './chi-phi.ts';
+import { chamDiem, laThan } from './cham-diem.ts';
 import { lapMoc } from './moc.ts';
 import { diDenLop, diVeLop, PHUT_DI_TAM, chen, khoangHo, khoi, NGAY, TEN_NGAY, type KhoiTrong } from './chung.ts';
 import { kho } from './du-lieu.ts';
@@ -287,7 +288,8 @@ function gopTrangThai(ds: TrangThai[]): TrangThai[] {
 }
 
 /** Xếp lịch, rồi thử các phương án xếp lại cho con nào quá ít giờ chơi ngày đi học (QD-75). */
-export function xepLich(yc: YeuCau): KetQua {
+export function xepLich(ycGoc: YeuCau): KetQua {
+  const yc = { ...ycGoc, cacCon: ycGoc.cacCon.map((c) => (c.ketQuaTest ? { ...c, diemThan: Object.fromEntries(Object.entries(chamDiem(c, ycGoc.ngayBatDau)).flatMap(([m, d]) => (laThan(m) ? [[m, d.diem]] : []))) } : c)) };
   const kq = xepMotLan(yc);
   if (yc.taiKhoan !== 'subscribe' || !kq.phuongAn.length) return kq;
   const deXuatLich = yc.cacCon.flatMap((c) => [deXuatChoi, deXuatNgu].flatMap((f) => f(yc, c, kq, (x) => xepMotLan(x, c.id)) ?? []));
@@ -328,7 +330,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
       const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x).ma ?? '')).join();
       let tuanGd = Math.floor(w / 4) * 4;
       while (gd(tuanGd) !== gd(w)) tuanGd++;
-      return { loai: l === 'thi' ? 'thuong' : l, chang: Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true, ...(tuanLoai.length === 1 ? { chiCon: thuNhanh } : {}) } : {}) };
+      return { loai: l === 'thi' ? 'thuong' : l, chang: (yc.tuyChon?.changDau ?? 0) + Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true, ...(tuanLoai.length === 1 ? { chiCon: thuNhanh } : {}) } : {}) };
     };
     const mau = (w: number) => {
       const key = JSON.stringify(khoaCua(w));
@@ -354,7 +356,24 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     mt.yeuTo = new Set(kho().ut.get(mt.raNgoai.chinh[0].ut)?.yeu_to ?? []);
     boMucTieu.push({ con: kh.con, ten: `Mục tiêu "${bo.ten}"`, mucUuTien: 2, lyDo: 'Có tuần không đủ chỗ cho hai mục tiêu chính nên làm mục tiêu thứ nhất trước.' });
   }
+  // Mục tiêu kèm (QD-91): chỉ hứa số buổi mà tuần nào cũng xếp được; không xếp được đều thì để sau.
+  for (const c of yc.cacCon) {
+    const mt = mts.get(c.id)!, tuan = r.canBang?.tuan.filter((t) => t.loai === 'thuong' || t.loai === 'he' || t.loai === 'thi') ?? [];
+    if (!tuan.length) continue;
+    mt.raNgoai.kem = mt.raNgoai.kem.flatMap((x) => {
+      const so = tuan.map((t) => t.con[c.id].flatMap((n) => n.khoi).filter((k) => k.bienThe?.split(':')[0] === x.maHd).length);
+      const nhip = Math.min(x.nhip, Math.round(so.reduce((a, b) => a + b, 0) / so.length));
+      if (nhip) return [{ ...x, nhip }];
+      boMucTieu.push({ con: c.id, ten: `Mục tiêu "${x.ten}"`, mucUuTien: 3, lyDo: x.cuoiTuan ? 'Cuối tuần không còn khung hợp giờ, người trông và phần chơi của con.' : 'Tuần hè không còn khung hợp giờ, người trông và phần chơi của con.' });
+      return [];
+    });
+  }
   if (boMucTieu.length) r = chay();
+  // Hè được thêm buổi (QD-92): báo số buổi mà tuần nào cũng có.
+  for (const c of yc.cacCon) {
+    const mt = mts.get(c.id)!, he = r.canBang?.tuan.filter((t) => t.loai === 'he') ?? [];
+    if (he.length) mt.raNgoai.kem = mt.raNgoai.kem.map((x) => (x.cuoiTuan ? x : { ...x, nhip: Math.max(x.nhip, Math.min(...he.map((t) => t.con[c.id].flatMap((n) => n.khoi).filter((k) => k.bienThe?.split(':')[0] === x.maHd).length))) }));
+  }
 
   // Trạng thái và để sau: gộp từ các tuần mẫu, không lặp.
   const deSau: KetQua['deSau'] = [...boMucTieu];
@@ -422,7 +441,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     trangThai: gopTrangThai([...trangThai, ...nhacDiLai(yc)]),
     deSau: sub ? deSau : [],
     muaSam: r.so.mua,
-    ...(yc.giaDinh.nganSachThang === undefined ? {} : { nganSach: { moiThang: yc.giaDinh.nganSachThang, thang: [...new Set(tuanLoai.map((_, w) => Math.floor(w / 4)))].map((t) => ({ thang: t, chi: r.so.daChi(t) })) } }),
+    ...(yc.giaDinh.nganSachThang === undefined ? {} : { nganSach: { moiThang: yc.giaDinh.nganSachThang, thang: [...new Set(tuanLoai.map((_, w) => (yc.tuyChon?.changDau ?? 0) + Math.floor(w / 4)))].map((t) => ({ thang: t, chi: r.so.daChi(t) })) } }),
     nhatKy: { lyDo: [...new Set(lyDoNhatKy)], duLieuNhap: [...duLieuNhap].sort(), phienBan },
   };
 }

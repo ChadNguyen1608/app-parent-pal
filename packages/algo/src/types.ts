@@ -46,6 +46,12 @@ export interface LopNgoai {
 /** 'chua_ro' là một câu trả lời: xếp như chưa biết và nhắc bố mẹ thử lại. */
 export type MucKyNang = 'roi' | 'chut_it' | 'chua' | 'chua_ro';
 
+/** Kết quả gốc một lần làm bài. Bài đo, thói quen: `giaTri` là số đo được. Danh sách: `chiTiet` là 0, 0,5 hoặc 1 cho từng việc. Quan sát: 1–5 cho từng lần. Sản phẩm: 1–5 cho từng tiêu chí. Mục chưa thấy ghi null. */
+export interface KetQuaTest { bai: string; giaTri?: number; chiTiet?: (number | null)[]; ngay: string }
+
+/** Điểm một Component hoặc yếu tố (QD-88). `diemDo` là điểm lúc đo, `diem` là điểm đang dùng sau khi tính tuổi và hao hụt. */
+export interface DiemComponent { diem: number; diemDo: number; bai: string; ngay: string; uocTinh: boolean; doLai: boolean }
+
 export interface HoSoCon {
   id: string;
   tuoi: number;
@@ -60,15 +66,31 @@ export interface HoSoCon {
   /** Mã hoạt động gốc (HDxx-yy) con không thích. */
   khongThich: string[];
   dangChay: { bienThe: string; giaiDoan?: string; soBuoiDaLam: number }[];
+  /** Tháng sinh YYYY-MM; có thì điểm bài test chuyển dần theo tháng, không có thì theo tuổi nguyên. */
+  ngaySinh?: string;
+  /** Kết quả gốc của bài test (mã bài ở knowledge.bai_test.v1.json). Trống thì lịch như khi không có bài test (QD-88). */
+  ketQuaTest?: KetQuaTest[];
+  /** Ngày gần nhất con còn rèn đủ mức duy trì, theo mã CMP-. Không biết thì không ghi: điểm không bị trừ hao hụt. */
+  tapGanNhat?: Record<string, string>;
+  /** Component đang ở trạng thái "đạt tốt, không thêm việc rèn"; xuống dưới 3,7 mới tập lại. */
+  dangDuyTri?: string[];
+  /** Điểm 1,0–5,0 theo mã CMP-, bộ xếp lịch tự tính từ `ketQuaTest`; nơi gọi không cần điền. */
+  diemThan?: Record<string, number>;
   mucTieu: {
     /** Mã UT bố mẹ muốn; trống → thuật toán tự lấy theo UT-R03 (QD-49). */
     boMe?: string[];
+    /** Lý do đi kèm `boMe` khi suy từ điều bố mẹ lo (DV-A16, QD-86). */
+    lyDoBoMe?: string;
+    /** Kỹ năng con còn yếu (DH-01, hoặc mốc xem lại chưa thấy dấu hiệu); đứng sau `boMe`, trước lịch cấp học (QD-86). */
+    utConYeu?: string[];
     /** Đợt bố mẹ chọn; 'bo' = bố mẹ bỏ đợt học kỳ này; trống → Pal tự đề xuất. */
     dot?: string;
     dotDaHoc: string[];
     utDaDat: string[];
     /** Bố mẹ muốn làm trong bao nhiêu tuần; ngắn hơn đợt thì ra hai gói (QD-52). */
     soTuanMongMuon?: number;
+    /** Mục tiêu kèm chạy song song (QD-91), từ `chonMucTieuKem`. Trống thì chỉ có mục tiêu chính. */
+    kem?: MucTieuKem[];
   };
   /** 7 phần tử; null = không đi học ngày đó. `ra` là giờ con thực sự ra khỏi trường. */
   truong: ({ vao: Phut; ra: Phut } | null)[];
@@ -151,6 +173,8 @@ export interface YeuCau {
     viecNheTruCot?: boolean;
     /** Ngày mưa (tuần đầu) để thử phương án thay thế. */
     ngayMua?: NgayTuan[];
+    /** Số chặng 4 tuần đã chạy trước kế hoạch này, để hoạt động xoay tiếp thay vì lặp lại từ đầu (QD-87). */
+    changDau?: number;
   };
 }
 
@@ -209,15 +233,22 @@ export interface TrangThai { muc: 'cam' | 'do'; ma: string; con?: string; tuan?:
 
 export interface DeSau { con: string; bienThe?: string; ten: string; mucUuTien: number; lyDo: string }
 
+/** Mục tiêu kèm (QD-91): rèn qua một hoạt động, đo bằng bài test `bai`. `cuoiTuan` = chỉ xếp thứ Bảy, Chủ nhật. */
+export interface MucTieuKem { nhom: 'the_chat' | 'doi_song' | 'tri_tue'; maHd: string; ten: string; bai: string; dich: string; nhip: number; cuoiTuan: boolean; lyDo: string }
+
 export interface MucTieuCon {
   con: string;
   hangNgay: { ut: string; ten: string }[];
-  /** 1, tối đa 2 (QD-52). Trống chỉ khi bố mẹ bỏ đợt hoặc tuổi mầm non chưa có mốc. */
+  /** 1, tối đa 2 khi bố mẹ tự chọn hai; mục tiêu kèm nằm ở `kem` (QD-91). Trống chỉ khi bố mẹ bỏ đợt hoặc tuổi mầm non chưa có mốc. */
   chinh: { ut: string; ten: string; nguon: 'bo_me' | 'tu_lay'; dot?: string; lyDo: string }[];
   hoTro: string[];
+  /** Mục tiêu kèm đang chạy (QD-91), nhịp đã kiểm là đủ chỗ. */
+  kem: MucTieuKem[];
   /** Câu Pal nói khi tự lấy mục tiêu. */
   cauPal?: string;
 }
+/** Một mục tiêu app đề xuất để bố mẹ chọn (QD-86). */
+export interface GoiYMucTieu { ut: string; ten: string; vi: 'con_yeu' | 'lich' | 'hoan_canh' | 'so_thich' | 'uu_tien'; lyDo: string }
 
 /** Kỹ năng bắt buộc (nhóm A) của một con: đã có, cần thử lại, và chỗ rèn trên lịch. */
 export interface KyNangCon {
