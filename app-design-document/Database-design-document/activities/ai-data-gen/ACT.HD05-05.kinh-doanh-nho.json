@@ -1,0 +1,503 @@
+{
+ "ma": "GA-HD05-05-mac-dinh-1",
+ "bien_the": "HD05-05:mac_dinh",
+ "ten": "Dự án kinh doanh nhỏ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chọn một món để bán, lập kế hoạch, tính vốn, bán thật một đợt nhỏ rồi tính lãi lỗ. Có thể bán để gây quỹ cho một việc con chọn.",
+  "lich_su": "Lemonade Day, một chương trình ở Mỹ, dạy trẻ tự mở và điều hành quầy nước chanh để học làm kinh doanh.",
+  "vi_sao": "Con đi trọn một việc từ ý tưởng tới tổng kết. Con tập tính tiền, nói chuyện với khách và đứng dậy khi bán ế.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sổ, bút, nguyên liệu vừa đủ, bảng giá, hộp tiền lẻ, đồ che đậy và khăn sạch.",
+    "choi_voi": "Con làm chính, bố mẹ đi cùng; có thể thêm một bạn làm cặp."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "10–12": 5,
+    "13–18": 7
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "10–12": 10,
+    "13–18": 15
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "10–12": 20,
+    "13–18": 30
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "10–12": 5,
+    "13–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 10,
+   "den": 12,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Một món đơn giản, bán một đợt ngắn, bố mẹ đứng cạnh."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự viết kế hoạch, làm thêm phần \"Từ 13 tuổi\" và \"Từ 16 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm xong việc của chặng sớm thì sang chặng sau. Chưa xong thì thêm 1–2 tuần, không ép bán đúng ngày.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Ý tưởng và mục tiêu",
+   "giai_doan": "HD05-05:mac_dinh#1",
+   "muc_tieu": "Con chọn được một sản phẩm, có mục tiêu và có ý kiến của người mua thử.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đi một vòng khu nhà hoặc chợ, quan sát người ta bán gì và ai mua.",
+   "xong_khi": "Con có 5 ý tưởng, chọn 1 kèm 2 lý do và đã hỏi ít nhất 3 người."
+  },
+  {
+   "so": 2,
+   "ten": "Lập kế hoạch",
+   "giai_doan": "HD05-05:mac_dinh#2",
+   "muc_tieu": "Con có nơi bán được phép, giá vốn, giá bán và kế hoạch một trang.",
+   "buoi": [
+    5,
+    9
+   ],
+   "buoi_choi": "Đóng vai người bán và khách ở nhà, tập thối tiền.",
+   "xong_khi": "Kế hoạch một trang đủ nơi, ngày, món, vốn, giá, và nơi bán đã đồng ý."
+  },
+  {
+   "so": 3,
+   "ten": "Bán thật và tổng kết",
+   "giai_doan": "HD05-05:mac_dinh#3",
+   "muc_tieu": "Con làm hàng sạch, tự chào khách, ghi thu chi và tính lãi lỗ.",
+   "buoi": [
+    10,
+    14
+   ],
+   "buoi_choi": "Làm thử mẻ nhỏ hoặc chơi thối tiền với tiền giả.",
+   "xong_khi": "Con bán một đợt thật, sổ thu chi khớp hộp tiền và nêu 2 điều sẽ đổi."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Người bán hàng làm gì",
+   "muc_tieu": "Con nghĩ ra 5 ý tưởng bán hàng hoặc dịch vụ nhỏ.",
+   "khoi_dong": "Con kể một người bán hàng con hay gặp.",
+   "bai_moi": [
+    "Bán được là khi có người cần và chịu trả tiền.",
+    "Ý tưởng có thể là đồ uống, đồ thủ công, cây trồng hoặc việc giúp nhỏ.",
+    "Bố mẹ có quyền gạt ý tưởng không an toàn và nói rõ lý do."
+   ],
+   "luyen": {
+    "ten": "Năm ý tưởng",
+    "lam": [
+     "Con ghi 5 ý tưởng, chưa chê cái nào.",
+     "Mỗi ý ghi ai sẽ mua và con cần gì để làm.",
+     "Từ 16 tuổi: giữ 3 ý, tìm một căn cứ cho mỗi ý."
+    ]
+   },
+   "xem_lai": "Ý nào con thích làm nhất?",
+   "viec_ve_nha": "Hỏi một người thân hay mua gì ngoài đường.",
+   "hay_nham": "Chọn món chỉ vì mình thích. Sửa: hỏi thêm ai sẽ trả tiền cho nó.",
+   "xong_khi": "Có đủ 5 ý, mỗi ý có người mua dự kiến.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bán để làm gì",
+   "muc_tieu": "Con viết mục tiêu dùng tiền lãi trước khi bắt đầu.",
+   "khoi_dong": "Con kể một món muốn có hoặc một việc muốn giúp.",
+   "bai_moi": [
+    "Tiền lãi chia được thành phần tiêu, để dành, chia sẻ.",
+    "Con cũng đặt một mục tiêu học, ví dụ tự chào khách.",
+    "Gây quỹ thì nói rõ tiền đi đâu, ai nhận."
+   ],
+   "luyen": {
+    "ten": "Tờ mục tiêu",
+    "lam": [
+     "Con viết 3 mục tiêu tiền và 1 mục tiêu học.",
+     "Gây quỹ thì cùng bố mẹ chọn nơi nhận đáng tin.",
+     "Từ 13 tuổi: ghi số tiền mong lãi và lý do thấy làm được."
+    ]
+   },
+   "xem_lai": "Nếu lãi ít hơn mong đợi, con ưu tiên phần nào?",
+   "viec_ve_nha": "Dán tờ mục tiêu ở chỗ dễ thấy.",
+   "hay_nham": "Đặt số lãi quá lớn. Sửa: đợi tính vốn xong rồi chỉnh lại.",
+   "xong_khi": "Tờ mục tiêu có đủ tiền dùng vào đâu và điều con muốn học.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hỏi người mua thử",
+   "muc_tieu": "Con hỏi ý kiến người quen và chọn một sản phẩm.",
+   "khoi_dong": "Con tập câu mở đầu với bố mẹ.",
+   "bai_moi": [
+    "Hỏi câu mở: cô thường mua gì, giá bao nhiêu là vừa.",
+    "Nghe người ta chê cũng là thông tin tốt.",
+    "Chỉ hỏi người bố mẹ biết."
+   ],
+   "luyen": {
+    "ten": "Phỏng vấn nhỏ",
+    "lam": [
+     "Con viết 3 câu hỏi.",
+     "Con hỏi ít nhất 3 người, từ 13 tuổi hỏi 5 người.",
+     "Con chọn 1 sản phẩm và nói 2 lý do."
+    ]
+   },
+   "xem_lai": "Câu trả lời nào làm con đổi ý?",
+   "viec_ve_nha": "Ghi lại điều mọi người nói.",
+   "hay_nham": "Hỏi \"ngon không\" để được khen. Sửa: hỏi điều muốn đổi và giá chịu mua.",
+   "xong_khi": "Có ghi chép câu trả lời và một sản phẩm đã chọn.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con trình bày ý tưởng đã chọn cho cả nhà trong 2 phút.",
+   "khoi_dong": "Con xem lại tờ mục tiêu và ghi chép.",
+   "bai_moi": [
+    "Nói 4 điều: bán gì, ai mua, vì sao họ mua, lãi dùng làm gì.",
+    "Có thể làm cặp, mỗi bạn nói một phần."
+   ],
+   "luyen": {
+    "ten": "Trình bày",
+    "lam": [
+     "Con nói trong 2 phút.",
+     "Người nhà hỏi 2 câu, con trả lời.",
+     "Con sửa một điểm sau khi nghe."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào khó trả lời?",
+   "viec_ve_nha": "Liệt kê chỗ có thể bán để buổi sau bàn.",
+   "hay_nham": "Bố mẹ nói thay khi con bí. Sửa: cho con xem ghi chép và thử lại.",
+   "xong_khi": "Con nói đủ 4 điều mà không cần nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Bán ở đâu, lúc nào",
+   "muc_tieu": "Con chọn nơi bán và biết cách xin phép.",
+   "khoi_dong": "Con kể 3 chỗ hay đông người con biết.",
+   "bai_moi": [
+    "Chỗ tốt: có người qua lại, an toàn, có bóng mát, bố mẹ ở cạnh được.",
+    "Lựa chọn dễ: trước nhà, hội chợ trường, nhà văn hóa, trong họ hàng.",
+    "Phải được chủ chỗ hoặc người quản lý đồng ý."
+   ],
+   "luyen": {
+    "ten": "Xin phép",
+    "lam": [
+     "Con chấm 2–3 chỗ theo 4 tiêu chí trên.",
+     "Con tập câu xin phép với bố mẹ.",
+     "Con cùng bố mẹ đi hỏi và ghi câu trả lời."
+    ]
+   },
+   "xem_lai": "Nếu bị từ chối thì con còn chỗ nào?",
+   "viec_ve_nha": "Chọn ngày, giờ bán cùng bố mẹ.",
+   "hay_nham": "Cứ bày hàng rồi tính sau. Sửa: chỉ bày khi đã có câu đồng ý.",
+   "xong_khi": "Có một nơi và một giờ đã được đồng ý.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Giá vốn một sản phẩm",
+   "muc_tieu": "Con tính được làm một món tốn bao nhiêu.",
+   "khoi_dong": "Con đoán một cốc nước chanh tốn bao nhiêu để làm.",
+   "bai_moi": [
+    "Vốn gồm nguyên liệu, cốc, ống hút, túi, đá và tiền thuê chỗ nếu có.",
+    "Giá vốn một món bằng tổng vốn chia số món làm được.",
+    "Ví dụ: tổng 60.000 đồng làm 20 cốc thì mỗi cốc 3.000 đồng."
+   ],
+   "luyen": {
+    "ten": "Bảng vốn",
+    "lam": [
+     "Con liệt kê mọi thứ cần mua và giá thật.",
+     "Con cộng tổng và chia cho số món.",
+     "Từ 13 tuổi: tính cả phần có thể hỏng hoặc đổ."
+    ]
+   },
+   "xem_lai": "Khoản nào con suýt quên?",
+   "viec_ve_nha": "Xem trong nhà có sẵn thứ gì, và hỏi bố mẹ có tính tiền không.",
+   "hay_nham": "Không tính đồ bố mẹ cho. Sửa: vẫn ghi giá để biết lãi thật.",
+   "xong_khi": "Bảng vốn cộng và chia đúng.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Giá bán và vốn vay",
+   "muc_tieu": "Con đặt giá có lãi và biết bán mấy món thì hòa vốn.",
+   "khoi_dong": "Con hỏi giá một món tương tự ngoài hàng.",
+   "bai_moi": [
+    "Giá bán cao hơn giá vốn thì mới có lãi, cao quá thì ít người mua.",
+    "Bố mẹ cho vay vốn nhỏ, con hứa trả lại từ tiền bán.",
+    "Hòa vốn là khi tiền bán vừa bằng tổng vốn."
+   ],
+   "luyen": {
+    "ten": "Tính trước",
+    "lam": [
+     "Vốn 60.000, giá 6.000 đồng một cốc thì bán 10 cốc hòa vốn.",
+     "Con tính với số thật của mình, ghi giấy vay vốn.",
+     "Từ 16 tuổi: thêm thuê bàn 20.000 đồng, tổng 80.000, phải bán 14 cốc."
+    ]
+   },
+   "xem_lai": "Nếu chỉ bán được một nửa thì lãi hay lỗ?",
+   "viec_ve_nha": "Hỏi thử 2 người xem giá đó vừa không.",
+   "hay_nham": "Đặt giá bằng giá vốn. Sửa: tính lại tiền còn sau khi trả vốn.",
+   "xong_khi": "Con nói được giá bán, số món hòa vốn và số tiền phải trả.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Tên, biển giá và quầy",
+   "muc_tieu": "Con làm biển hiệu, bảng giá và xếp thử quầy.",
+   "khoi_dong": "Con kể một biển hàng dễ nhớ.",
+   "bai_moi": [
+    "Biển cần tên món, giá, chữ to đọc được từ xa.",
+    "Quảng cáo nói thật, không hứa điều món hàng không có.",
+    "Quầy gọn: hàng, tiền, đồ lau để riêng."
+   ],
+   "luyen": {
+    "ten": "Dựng quầy thử",
+    "lam": [
+     "Con vẽ biển và bảng giá.",
+     "Con xếp quầy trên bàn ở nhà.",
+     "Từ 13 tuổi: làm tờ giới thiệu, gửi người quen qua bố mẹ."
+    ]
+   },
+   "xem_lai": "Đứng xa 3 bước, con đọc được giá không?",
+   "viec_ve_nha": "Sửa biển theo góp ý một người.",
+   "hay_nham": "Trang trí che mất giá. Sửa: viết giá to trước, trang trí sau.",
+   "xong_khi": "Biển và bảng giá xong, quầy xếp được trong 5 phút.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con có kế hoạch một trang và giải thích được giá.",
+   "khoi_dong": "Con gom bảng vốn, giấy phép miệng, biển giá.",
+   "bai_moi": [
+    "Một trang gồm: món, người mua, nơi, ngày, đồ cần, vốn, giá, mục tiêu.",
+    "Thêm một dòng dự phòng: mưa, ế, thiếu đồ thì làm gì."
+   ],
+   "luyen": {
+    "ten": "Viết và bảo vệ",
+    "lam": [
+     "Con viết kế hoạch một trang.",
+     "Bố mẹ đóng vai người cho vay, hỏi vì sao đặt giá đó.",
+     "Con chốt số lượng làm đợt đầu."
+    ]
+   },
+   "xem_lai": "Phần nào trong kế hoạch con ít chắc nhất?",
+   "viec_ve_nha": "Chia việc cho từng người giúp.",
+   "hay_nham": "Làm quá nhiều hàng cho đợt đầu. Sửa: làm vừa số hỏi được người muốn mua.",
+   "xong_khi": "Kế hoạch đủ 8 ô và có dòng dự phòng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Làm thử cho sạch",
+   "muc_tieu": "Con làm một mẻ thử đúng quy tắc sạch sẽ.",
+   "khoi_dong": "Con rửa tay và kể vì sao phải rửa.",
+   "bai_moi": [
+    "Lau bàn, rửa dụng cụ, buộc gọn tóc trước khi làm.",
+    "Đồ ăn luôn đậy, dùng kẹp hoặc găng, tay cầm tiền không chạm đồ ăn.",
+    "Hàng không phải đồ ăn thì kiểm cạnh sắc, mùi keo, độ chắc."
+   ],
+   "luyen": {
+    "ten": "Mẻ thử",
+    "lam": [
+     "Con làm vài món, người lớn lo bếp và dao.",
+     "Người nhà dùng thử, góp ý một điều.",
+     "Con đo thời gian làm một món để tính cho cả đợt."
+    ]
+   },
+   "xem_lai": "Bước nào dễ làm bẩn đồ nhất?",
+   "viec_ve_nha": "Soạn sẵn đồ lau, túi rác, hộp đậy.",
+   "hay_nham": "Nếm bằng thìa rồi khuấy tiếp. Sửa: mỗi lần nếm dùng thìa sạch.",
+   "xong_khi": "Con làm xong mẻ thử mà không cần nhắc rửa tay.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chào khách và trả giá",
+   "muc_tieu": "Con tự chào hàng, trả lời khách và thối tiền đúng.",
+   "khoi_dong": "Con chào 3 lần với 3 giọng, chọn giọng rõ nhất.",
+   "bai_moi": [
+    "Nhìn khách, chào, nói tên món và giá.",
+    "Khách trả giá thì được đổi kèm hoặc giảm trong mức đã định, không dưới giá vốn.",
+    "Khách không mua vẫn cảm ơn."
+   ],
+   "luyen": {
+    "ten": "Khách khó",
+    "lam": [
+     "Khách mua 2 cốc 12.000 đồng, đưa 20.000, con thối 8.000.",
+     "Khách xin bớt, con trả lời theo mức đã định.",
+     "Khách chê hoặc đi qua, con nói câu cảm ơn."
+    ]
+   },
+   "xem_lai": "Câu nào con thấy ngại nói nhất?",
+   "viec_ve_nha": "Đổi tiền lẻ cùng bố mẹ và đếm số đầu đợt.",
+   "hay_nham": "Giảm giá ngay khi khách vừa hỏi. Sửa: nhắc lại điểm tốt của món trước.",
+   "xong_khi": "Con thối đúng và trả lời được 3 kiểu khách.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Ngày bán thật",
+   "muc_tieu": "Con chạy quầy một đợt và ghi lại từng món bán.",
+   "khoi_dong": "Rà danh sách đồ, tiền lẻ, nơi bán đã đồng ý.",
+   "bai_moi": [
+    "Đếm tiền đầu đợt trước khi mở quầy.",
+    "Mỗi món bán gạch một vạch vào sổ.",
+    "Con chào hàng, bố mẹ ở cạnh và không mời hộ."
+   ],
+   "luyen": {
+    "ten": "Mở quầy",
+    "lam": [
+     "Con bày hàng và biển.",
+     "Con bán, thu, thối, ghi vạch.",
+     "Con dọn sạch chỗ, cảm ơn người cho mượn chỗ."
+    ]
+   },
+   "xem_lai": "Lúc nào đông khách, lúc nào vắng?",
+   "viec_ve_nha": "Cất tiền và sổ, để mai tính.",
+   "hay_nham": "Quên ghi lúc đông. Sửa: làm cặp, một người bán một người ghi, hoặc ghi ngay sau mỗi khách.",
+   "xong_khi": "Quầy được dọn sạch và sổ có số món đã bán.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Lãi hay lỗ",
+   "muc_tieu": "Con tính tiền lãi, trả vốn và chia phần còn lại.",
+   "khoi_dong": "Con đoán lãi trước khi đếm.",
+   "bai_moi": [
+    "Tiền bán bằng tiền trong hộp trừ tiền lẻ đầu đợt.",
+    "Lãi bằng tiền bán trừ tổng vốn.",
+    "Trả vốn vay trước, rồi mới chia theo tờ mục tiêu."
+   ],
+   "luyen": {
+    "ten": "Sổ tổng kết",
+    "lam": [
+     "Ví dụ bán 15 cốc giá 6.000 đồng được 90.000, trừ vốn 60.000, lãi 30.000.",
+     "Con tính số thật và so với số món đã gạch.",
+     "Con trả vốn, chia tiền; gây quỹ thì cùng bố mẹ trao và báo người mua."
+    ]
+   },
+   "xem_lai": "Khoản nào khác với dự tính?",
+   "viec_ve_nha": "Viết lời cảm ơn cho người đã giúp.",
+   "hay_nham": "Coi cả tiền trong hộp là lãi. Sửa: trừ tiền lẻ đầu đợt và vốn.",
+   "xong_khi": "Sổ khớp hộp tiền, vốn đã trả hoặc có hẹn trả.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con kể lại cả dự án và đề ra cách làm khác.",
+   "khoi_dong": "Con xem lại tờ mục tiêu từ đầu.",
+   "bai_moi": [
+    "So mục tiêu với kết quả, cả tiền lẫn điều đã học.",
+    "Bán ế không phải là hỏng, tìm xem do món, giá, chỗ hay giờ."
+   ],
+   "luyen": {
+    "ten": "Họp tổng kết 15 phút",
+    "lam": [
+     "Con trình bày sổ thu chi cho cả nhà.",
+     "Con nói 1 điều được, 2 điều sẽ đổi.",
+     "Con chọn dừng, làm lại hoặc đổi món."
+    ]
+   },
+   "xem_lai": "Việc nào trước đây con không dám làm mà giờ làm được?",
+   "viec_ve_nha": "Cất kế hoạch và sổ cho đợt sau.",
+   "hay_nham": "Bố mẹ chỉ hỏi lãi bao nhiêu. Sửa: hỏi cả con đã học gì và xử lý khó khăn ra sao.",
+   "xong_khi": "Con nêu đúng lãi hoặc lỗ và 2 điều sẽ đổi.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Lemonade Day, sách giáo viên 2017",
+   "vai_tro": "chinh",
+   "link": "https://amarillo.lemonadeday.org/sites/default/files/city/fond-du-lac-area/city-resources/teachers-guide-printed-workbookyouthfinal-2017.pdf",
+   "lay_gi": "Thứ tự: làm chủ, mục tiêu, kế hoạch, bán, tổng kết; xin phép chỗ bán, giữ vệ sinh."
+  },
+  {
+   "ten": "JA BizTown, phần giới thiệu cho giáo viên, Junior Achievement",
+   "vai_tro": "doi_chieu",
+   "link": "https://nashville.ja.org/dA/25afb80b1b/file/JA%20BizTown%20Teacher%20Guide-%20Intro%20Section.pdf",
+   "lay_gi": "Có nhóm bài tài chính cá nhân và quản lý kinh doanh cho lớp 4–6, buổi khoảng 55 phút."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lemonade Day",
+   "link": "https://lemonadeday.org/home"
+  }
+ ],
+ "ai_soan": "Mười bốn buổi, ví dụ tiền đồng, phần xin phép và vệ sinh đồ ăn theo cảnh Việt Nam, việc cho tuổi 13–18, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Hỏi chủ chỗ, ban quản lý hoặc nhà trường xem có được bán không; chưa được phép thì không bán.",
+   "Rửa tay bằng xà phòng trước khi làm đồ ăn. Người đang ốm, đau bụng, có vết thương hở ở tay thì không làm.",
+   "Dùng nước đã đun hoặc nước sạch đóng bình, đá sạch. Đậy kín, làm trong ngày.",
+   "Tránh món dễ hỏng như kem tươi, đồ sống, thịt chưa nấu kỹ. Ghi rõ món có đậu phộng, sữa, trứng.",
+   "Bếp, dao, nước sôi do người lớn làm hoặc đứng cạnh.",
+   "Không đưa địa chỉ, số điện thoại của con cho khách. Không đăng ảnh, không bán trên mạng bằng tên con.",
+   "Không đi một mình vào nhà khách, không đứng sát lòng đường."
+  ],
+  "dung_khi": [
+   "Trời quá nắng, mưa to, chỗ bán đông xe hoặc có người quấy rầy: dọn về.",
+   "Đồ có mùi, màu lạ hoặc để ngoài nắng lâu: bỏ, không bán.",
+   "Có người ăn xong khó thở, sưng môi, nôn nhiều: gọi 115.",
+   "Con khóc, quá căng vì ế: nghỉ, nói chuyện sau."
+  ],
+  "ghi_chu": "Bố mẹ biết mọi kế hoạch và đi cùng buổi bán. Xin phép nơi bán trước. Đồ ăn phải sạch, không chắc thì bán đồ không ăn được."
+ },
+ "kiem_nguon": "Khóa chính Lemonade Day có 5 chương, xếp thành 4 buổi 60 phút hoặc 7 buổi 20–30 phút, nội dung hướng tới mẫu giáo tới lớp 5. Lệch với tuổi 10–18, nên đã nâng việc cho tuổi lớn. Chưa tìm được khóa chia buổi đúng tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

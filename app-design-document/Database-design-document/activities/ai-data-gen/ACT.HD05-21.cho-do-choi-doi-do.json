@@ -1,0 +1,398 @@
+{
+ "ma": "GA-HD05-21-mac-dinh-1",
+ "bien_the": "HD05-21:mac_dinh",
+ "ten": "Chợ đồ chơi và đổi đồ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chọn vài món không còn chơi để đổi với anh chị em, bạn hoặc bố mẹ. Con tập hỏi, đề nghị, nghe từ chối, và sau đó thử \"mua bán\" bằng tiền giấy.",
+  "lich_su": "Đổi hàng là đổi thẳng món này lấy món khác, không qua tiền. Nhiều bài học về tiền bắt đầu từ việc này.",
+  "vi_sao": "Muốn đổi được, con phải hỏi người kia cần gì. Con cũng tập chấp nhận câu \"không\" và giữ lời.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đồ chơi, sách, đồ dùng cũ còn tốt; khăn hoặc bàn bày hàng; giấy làm thẻ và tiền giấy. Không cần mua gì.",
+    "choi_voi": "Anh chị em, anh em họ, bạn thân hoặc bố mẹ. Có người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 3,
+    "8–10": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 6,
+    "8–10": 8
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–7": 12,
+    "8–10": 16
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "5–7": 4,
+    "8–10": 6
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 25,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Mỗi lần 3 món. Tiền giấy chỉ có tờ 1. Bố mẹ viết thẻ giúp."
+  },
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 35,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "4–5 món. Tiền giấy 1, 2, 5. Con tự ghi sổ đổi."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của chặng sớm thì sang chặng sau. Chưa được thì đổi thử thêm với bố mẹ 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đổi món lấy món",
+   "giai_doan": "HD05-21:mac_dinh#1",
+   "muc_tieu": "Con hỏi trước khi lấy, đề nghị đổi bằng lời và chấp nhận câu \"không\".",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Ai muốn đổi thêm trong tuần thì báo bố mẹ.",
+   "xong_khi": "Qua 2 lần đổi, con đều hỏi trước khi cầm đồ của người khác."
+  },
+  {
+   "so": 2,
+   "ten": "Khi đổi khó, thử tiền giấy",
+   "giai_doan": "HD05-21:mac_dinh#2",
+   "muc_tieu": "Con đề nghị cách cả hai cùng được và hiểu tiền giúp mua bán dễ hơn.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Con có thể bày quầy cho cả nhà khi thích.",
+   "xong_khi": "Con tự đưa ra 1 đề nghị thêm hoặc bớt và giữ lời sau khi đổi."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Đổi là gì, món nào của con",
+   "muc_tieu": "Con phân biệt được đồ của con, đồ chung và đồ của người khác.",
+   "khoi_dong": "Đổi chỗ ngồi: hỏi \"đổi không?\", người kia gật hoặc lắc.",
+   "bai_moi": [
+    "Đổi là đưa một món, nhận một món, cả hai cùng đồng ý.",
+    "Đồ chung thì không ai được đem đổi một mình.",
+    "Đổi xong thì món cũ thuộc về bạn kia."
+   ],
+   "luyen": {
+    "ten": "Ba đống đồ",
+    "lam": [
+     "Bày một ít đồ ra sàn.",
+     "Con xếp thành ba đống: của con, của chung, của người khác.",
+     "Trong đống của con, chọn món chịu đổi và món muốn giữ."
+    ]
+   },
+   "xem_lai": "\"Món nào con nhất định không đổi?\"",
+   "viec_ve_nha": "Tìm một món của con lâu không chơi.",
+   "hay_nham": "Bố mẹ tự chọn món đem đổi. Sửa: để con chọn, bố mẹ chỉ chặn món không được đổi.",
+   "xong_khi": "Con chỉ đúng đồ của mình và có ít nhất một món chịu đổi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Kiểm đồ và giới thiệu món",
+   "muc_tieu": "Con lau, kiểm và giới thiệu một món bằng 2 câu.",
+   "khoi_dong": "Đoán đồ vật qua lời tả.",
+   "bai_moi": [
+    "Đồ đem đổi phải sạch, dùng được, không có cạnh sắc.",
+    "Nói thật: món thiếu gì, hỏng gì.",
+    "Giới thiệu gồm tên món và một điều hay của nó."
+   ],
+   "luyen": {
+    "ten": "Quầy của con",
+    "lam": [
+     "Cùng lau và kiểm từng món.",
+     "Bày lên khăn, loại món hỏng.",
+     "Con giới thiệu từng món cho bố mẹ nghe."
+    ]
+   },
+   "xem_lai": "\"Nếu món thiếu một bánh xe, con nói sao?\"",
+   "viec_ve_nha": "Cất các món đã kiểm vào một hộp riêng.",
+   "hay_nham": "Giấu chỗ hỏng để dễ đổi. Sửa: hỏi con nếu nhận món như vậy thì thấy sao.",
+   "xong_khi": "Mỗi món trong hộp đã kiểm và con giới thiệu được.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hỏi bạn muốn gì, nghe câu không",
+   "muc_tieu": "Con hỏi \"bạn muốn đổi gì\" và đáp lại được câu từ chối.",
+   "khoi_dong": "Bố mẹ giấu một món trong tay, con hỏi để đoán.",
+   "bai_moi": [
+    "Hỏi trước, chờ nghe, rồi mới đề nghị.",
+    "Ai cũng được nói \"không, cảm ơn\" mà không cần giải thích.",
+    "Bị từ chối thì đáp \"được thôi\" và hỏi món khác."
+   ],
+   "luyen": {
+    "ten": "Đóng vai ở chợ",
+    "lam": [
+     "Bố mẹ làm người đổi, lúc đồng ý lúc từ chối.",
+     "Con hỏi, đề nghị một món, nghe trả lời.",
+     "Đổi vai, con được từ chối bố mẹ."
+    ]
+   },
+   "xem_lai": "\"Nghe chữ không, con thấy thế nào?\"",
+   "viec_ve_nha": "Hỏi trước khi mượn một món của người nhà.",
+   "hay_nham": "Nài mãi cho đến khi bạn chịu. Sửa: hỏi một lần, bạn nói không thì thôi.",
+   "xong_khi": "Con bị từ chối mà không giật đồ hay dỗi bỏ cả trò.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Bắt tay, giữ lời và đổi ý",
+   "muc_tieu": "Con biết lúc nào còn đổi ý được và trả lại đồ thế nào.",
+   "khoi_dong": "Nghĩ ra một kiểu bắt tay riêng của chợ.",
+   "bai_moi": [
+    "Trước khi bắt tay, ai cũng được đổi ý.",
+    "Sau khi bắt tay vẫn còn \"giờ suy nghĩ lại\" đến tối, hai bên trả đủ đồ.",
+    "Hết giờ đó thì giữ lời."
+   ],
+   "luyen": {
+    "ten": "Đổi có bố mẹ chứng",
+    "lam": [
+     "Con đổi một món thật với anh chị em hoặc bố mẹ.",
+     "Nói rõ món đưa và món nhận, bố mẹ gật đầu, rồi bắt tay.",
+     "Vẽ hoặc ghi vụ đổi vào tờ giấy."
+    ]
+   },
+   "xem_lai": "\"Con còn thích vụ đổi này không?\"",
+   "viec_ve_nha": "Đến tối hỏi lại mình: giữ hay xin đổi lại.",
+   "hay_nham": "Gọi người đổi ý là \"nuốt lời\". Sửa: nhắc luật giờ suy nghĩ lại áp dụng cho cả hai.",
+   "xong_khi": "Con nói đúng hạn còn được đổi ý.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: chợ nhỏ",
+   "muc_tieu": "Bố mẹ quan sát con hỏi trước, nói mình muốn gì và chấp nhận từ chối.",
+   "khoi_dong": "Con nhắc lại luật chợ bằng lời của mình.",
+   "bai_moi": [
+    "Chợ có giờ mở và giờ đóng.",
+    "Không đổi cũng được, đi xem rồi về vẫn là một lượt tốt."
+   ],
+   "luyen": {
+    "ten": "Một phiên chợ",
+    "lam": [
+     "Mỗi người bày quầy, từ 2 người trở lên.",
+     "Đi xem, hỏi, đề nghị trong 8–10 phút.",
+     "Bố mẹ ghi việc con làm được, không chấm điểm.",
+     "Đóng chợ, kiểm lại đồ của từng người."
+    ]
+   },
+   "xem_lai": "\"Lần nào đổi mà cả hai cùng vui?\"",
+   "viec_ve_nha": "Kể cho một người lớn nghe một vụ đổi.",
+   "hay_nham": "Bố mẹ chen vào mặc cả hộ. Sửa: chỉ lên tiếng khi phạm luật an toàn.",
+   "xong_khi": "Con hỏi trước khi cầm, nói được món muốn và chịu được một câu không.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Khi người kia không cần món của mình",
+   "muc_tieu": "Con nhận ra đổi chỉ thành khi mỗi bên muốn món của bên kia.",
+   "khoi_dong": "Mỗi người rút một thẻ vẽ đồ vật và tìm người muốn đổi.",
+   "bai_moi": [
+    "Con muốn xe của chị, chưa chắc chị muốn bóng của con.",
+    "Có thể đổi vòng: đổi với người thứ hai lấy món người thứ nhất cần."
+   ],
+   "luyen": {
+    "ten": "Đổi vòng bằng thẻ",
+    "lam": [
+     "Làm thẻ: mỗi người có một món và một món đang cần.",
+     "Đi hỏi để lấy được món mình cần.",
+     "Đếm số lần đổi đã phải làm.",
+     "Từ 8 tuổi: chơi 4 thẻ, phải đổi qua ít nhất 2 người."
+    ]
+   },
+   "xem_lai": "\"Vì sao con chưa lấy được ngay?\"",
+   "viec_ve_nha": "Hỏi người lớn hồi nhỏ từng đổi gì với bạn.",
+   "hay_nham": "Nghĩ mình thích thì người kia cũng thích. Sửa: hỏi trước xem họ cần gì.",
+   "xong_khi": "Con nói được vì sao một vụ đổi không thành.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Thêm một chút, bớt một chút",
+   "muc_tieu": "Con chỉnh đề nghị để hai bên cùng vui.",
+   "khoi_dong": "Đoán xem người đối diện thích món nào nhất trên bàn.",
+   "bai_moi": [
+    "Chưa chịu thì hỏi: \"Thêm gì thì bạn đổi?\"",
+    "Có thể thêm món nhỏ, đổi món khác hoặc cho mượn vài ngày.",
+    "Thấy không đáng thì được dừng."
+   ],
+   "luyen": {
+    "ten": "Mặc cả vui",
+    "lam": [
+     "Bố mẹ giữ một món con thích và nói chưa đủ.",
+     "Con đưa ra đề nghị mới, ít nhất một lần.",
+     "Đổi vai, con là người chưa chịu."
+    ]
+   },
+   "xem_lai": "\"Con đã bớt điều gì, được điều gì?\"",
+   "viec_ve_nha": "Khi cùng muốn một món, thử nói một cách chia.",
+   "hay_nham": "Đưa hết đồ để được một món rồi tiếc. Sửa: trước khi hỏi, con đặt số món nhiều nhất chịu đưa.",
+   "xong_khi": "Con đưa ra được một đề nghị thứ hai.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Tiền giấy và thẻ giá",
+   "muc_tieu": "Con làm tiền giấy, ghi giá và mua bằng tiền đó.",
+   "khoi_dong": "Đếm đồ vật đến 10 hoặc 20.",
+   "bai_moi": [
+    "Tiền là thứ ai cũng nhận khi mua bán, nên khỏi tìm người muốn món của mình.",
+    "Tiền giấy này chỉ dùng trong trò chơi.",
+    "Giá do người bán đặt, người mua được lắc đầu."
+   ],
+   "luyen": {
+    "ten": "Mở hàng",
+    "lam": [
+     "Cắt giấy làm 10 tờ tiền cho mỗi người.",
+     "Con vẽ hoặc viết thẻ giá cho 3 món.",
+     "Mua bán, đếm tiền trước khi đưa.",
+     "Từ 8 tuổi: trả lại tiền thừa khi giá lẻ."
+    ]
+   },
+   "xem_lai": "\"Mua bằng tiền dễ hơn đổi ở chỗ nào?\"",
+   "viec_ve_nha": "Đi chợ cùng bố mẹ, nhìn một lần trả tiền.",
+   "hay_nham": "Đem tiền giấy ra dùng ngoài trò chơi hoặc lẫn tiền thật. Sửa: tiền giấy vẽ khác hẳn, cất trong hộp.",
+   "xong_khi": "Con mua được một món và đếm đúng số tiền.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đổi hay mua, đáng hay không",
+   "muc_tieu": "Con hiểu một món đáng giá khác nhau với từng người.",
+   "khoi_dong": "Mỗi người xếp 3 món theo thứ tự mình thích, rồi so.",
+   "bai_moi": [
+    "Món con chán có thể là món bạn đang mong.",
+    "Giá cao chưa chắc là món mình cần.",
+    "Nghĩ trước: mình dùng nó làm gì."
+   ],
+   "luyen": {
+    "ten": "Hai vòng chợ",
+    "lam": [
+     "Vòng một chỉ được đổi, bấm 5 phút.",
+     "Vòng hai được dùng tiền giấy, bấm 5 phút.",
+     "Đếm số vụ thành của mỗi vòng."
+    ]
+   },
+   "xem_lai": "\"Con thích vòng nào hơn, vì sao?\"",
+   "viec_ve_nha": "Chọn một món đang muốn và nói mình sẽ dùng làm gì.",
+   "hay_nham": "Bảo món rẻ là món dở. Sửa: hỏi con món nào con chơi nhiều nhất.",
+   "xong_khi": "Con nói được một điểm khác giữa đổi và mua.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp: chợ đồ chơi",
+   "muc_tieu": "Con hỏi bạn muốn gì, đề nghị cách cùng được và giữ lời.",
+   "khoi_dong": "Cả nhóm cùng đọc lại luật an toàn và giờ suy nghĩ lại.",
+   "bai_moi": [
+    "Con chọn cách cho quầy mình: đổi, bán bằng tiền giấy hoặc cả hai.",
+    "Có thể mời bạn hoặc anh em họ khi bố mẹ hai bên đồng ý."
+   ],
+   "luyen": {
+    "ten": "Phiên chợ lớn",
+    "lam": [
+     "Con bày quầy, đặt biển tên quầy.",
+     "Đổi hoặc mua bán trong 10 phút.",
+     "Ghi vụ đổi, hai bên và bố mẹ cùng xem.",
+     "Tối hỏi lại ai muốn đổi lại, món không dùng thì cất hoặc xin phép đem cho."
+    ]
+   },
+   "xem_lai": "\"So với phiên đầu, con làm khác điều gì?\"",
+   "viec_ve_nha": "Chơi món mới đổi và cảm ơn người đổi.",
+   "hay_nham": "Đếm ai được nhiều đồ hơn. Sửa: hỏi hai bên có cùng vui không.",
+   "xong_khi": "Con hỏi được bạn muốn gì, có một đề nghị và giữ đúng điều đã chốt.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Bartering, bài học tài chính lớp 4–5, CPA British Columbia",
+   "vai_tro": "chinh",
+   "link": "https://www.bccpa.ca/CPABC/media/PDFs/finlit/FL-School-Gr4-5-LessonPlan-Bartering.pdf",
+   "lay_gi": "Thứ tự: đổi hàng là gì, tính trước, đi đổi, bàn chỗ khó, vai trò của tiền."
+  },
+  {
+   "ten": "Building Block Barter, Federal Reserve Bank of Atlanta",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.federalreserveeducation.org/resources/lessons/lesson--building-block-barter.pdf",
+   "lay_gi": "Vòng đổi rồi vòng mua bằng thẻ tiền, so hai vòng."
+  },
+  {
+   "ten": "Money Talks, Ủy ban Cạnh tranh và Bảo vệ người tiêu dùng Ireland",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.ccpc.ie/manage-your-money/financial-education-resources/money-matters/money-matters-short-course/money-talks/barter-in-action",
+   "lay_gi": "Trao đổi cho công bằng, hỏi ai hài lòng; bài sau so đổi hàng với tiền."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Tips when passing on toys, British Toy and Hobby Association",
+   "link": "https://btha.co.uk/wp-content/uploads/2025/01/Tips-when-passing-on-toys-print.pdf"
+  }
+ ],
+ "ai_soan": "Trò chơi, luật giờ suy nghĩ lại, chia 10 buổi, số phút theo tuổi, cách làm tiền giấy, các buổi kiểm tra và luật an toàn khi đổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chỉ đổi đồ của con và đã được bố mẹ đồng ý. Đồ được tặng, đồ đắt, đồ kỷ niệm thì hỏi trước.",
+   "Không ép, không dụ, không dọa để lấy món của người khác.",
+   "Không đổi lấy tiền thật, đồ ăn, điện thoại hay đồ có tài khoản.",
+   "Chỉ đổi với người bố mẹ quen biết. Không đổi với người lạ hay hẹn đổi qua mạng.",
+   "Kiểm đồ trước khi đổi: cạnh sắc, mảnh gãy, chỗ bung chỉ, pin chảy. Bỏ nam châm rời.",
+   "Trẻ dưới 3 tuổi ở gần thì cất mảnh nhỏ và pin cúc áo."
+  ],
+  "dung_khi": [
+   "Giành, giật, đẩy nhau: tạm đóng chợ, trả đồ về chủ.",
+   "Con khóc vì tiếc món đã đổi: nghe con, cùng hỏi người kia xin đổi lại.",
+   "Con nuốt pin, nam châm hoặc mảnh nhỏ: đi cấp cứu ngay. Khó thở thì gọi 115."
+  ],
+  "ghi_chu": "Mọi vụ đổi đều có bố mẹ biết. Con được nói không và được đổi ý theo luật đã đặt trước."
+ },
+ "kiem_nguon": "Khóa chính chỉ là 1 buổi 60 phút cho lớp 4–5; giáo án tách thành 10 buổi ngắn và nối phần tiền từ khóa đối chiếu. Chưa tìm được khóa nhiều tuần cho trẻ 5–10 tuổi. Phần 5–8 tuổi là áp tuổi liền kề. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

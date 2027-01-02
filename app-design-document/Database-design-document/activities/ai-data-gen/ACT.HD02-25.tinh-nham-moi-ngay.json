@@ -1,0 +1,589 @@
+{
+ "ma": "GA-HD02-25-mac-dinh-1",
+ "bien_the": "HD02-25:mac_dinh",
+ "ten": "Luyện tính nhẩm ngắn mỗi ngày, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi ngày con luyện nhẩm vài phút với thẻ số, hạt hoặc bàn tính. Tuần học hai mẹo mới, các ngày khác chơi lại.",
+  "lich_su": "Chương trình môn Toán 2018 của Việt Nam yêu cầu tính nhẩm ngay từ lớp 1, rồi khó dần qua từng lớp.",
+  "vi_sao": "Nhớ được các cặp số nhỏ thì con đỡ phải đếm ngón khi làm bài dài hơn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Thẻ số tự cắt từ bìa, khung 10 ô vẽ trên giấy, nắp chai, sổ ghi, đồng hồ. Có bàn tính thì dùng thêm.",
+    "choi_voi": "Con tự luyện được; buổi học mẹo mới có bố mẹ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–7": 1,
+    "8–11": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–7": 2,
+    "8–11": 2
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–7": 4,
+    "8–11": 5
+   }
+  },
+  {
+   "phan": "Xem lại, ghi sổ",
+   "phut": {
+    "6–7": 1,
+    "8–11": 1
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 7,
+   "phut": 8,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Dùng đồ vật thật. Làm dòng \"6 tuổi\" trước, vững mới sang \"7 tuổi\"."
+  },
+  {
+   "tu": 8,
+   "den": 11,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Làm thêm dòng \"Từ 8 tuổi\" hoặc \"Từ 10 tuổi\" đúng lớp con đã học."
+  }
+ ],
+ "qua_som": "Trẻ lớn có thể làm thử buổi kiểm tra từng chặng trước. Qua được thì sang chặng sau, không cần học lại.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Các số trong 10",
+   "giai_doan": "HD02-25:mac_dinh#1",
+   "muc_tieu": "Con nhìn nhóm nhỏ biết ngay số lượng, tách được số trong 10.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Lật thẻ chấm đọc nhanh; đố \"hơn 1, kém 1\"; gẩy bàn tính theo số bố mẹ đọc.",
+   "xong_khi": "Con tách đúng một số trong 10 theo 3 cách và nói đúng số hơn, kém 1 hoặc 2."
+  },
+  {
+   "so": 2,
+   "ten": "Bạn của 10 và gấp đôi",
+   "giai_doan": "HD02-25:mac_dinh#2",
+   "muc_tieu": "Con thuộc dần cặp làm thành 10, số gấp đôi và gần gấp đôi.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Trò ghép cặp thẻ thành 10; ném xúc xắc rồi gấp đôi.",
+   "xong_khi": "Con đọc đúng các cặp của 10 và các phép gấp đôi đến 10 + 10."
+  },
+  {
+   "so": 3,
+   "ten": "Vượt qua 10",
+   "giai_doan": "HD02-25:mac_dinh#3",
+   "muc_tieu": "Con cộng, trừ qua 10 bằng cách đi qua số tròn.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Đi trên dãy số dán ở sàn; đổ hai xúc xắc rồi cộng, trừ.",
+   "xong_khi": "Con làm đúng cộng, trừ trong 20, trẻ lớn làm được với số hai chữ số."
+  },
+  {
+   "so": 4,
+   "ten": "Số tròn chục và bảng nhân đầu",
+   "giai_doan": "HD02-25:mac_dinh#4",
+   "muc_tieu": "Con nhẩm với số tròn chục và hiểu phép nhân là các nhóm bằng nhau.",
+   "buoi": [
+    13,
+    16
+   ],
+   "buoi_choi": "Đếm cách 2, 5, 10; lật thẻ nhân; chơi bán hàng bằng số tròn.",
+   "xong_khi": "Con nhẩm đúng theo mức lớp mình và giải thích được một mẹo."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Nhìn là biết mấy",
+   "muc_tieu": "Con nói được số nắp đến 5 mà không đếm từng cái.",
+   "khoi_dong": "Đếm xuôi đến 20 rồi đếm ngược từ 10.",
+   "bai_moi": [
+    "Nhìn cả nhóm rồi nói số, sau đó đếm kiểm.",
+    "Xếp giống mặt xúc xắc thì dễ nhận.",
+    "Từ 8 tuổi: nhìn các hàng bằng nhau, ví dụ 3 hàng 4 là 12."
+   ],
+   "luyen": {
+    "ten": "Chớp mắt",
+    "lam": [
+     "Bố mẹ xếp 2 đến 5 nắp, che bằng bát.",
+     "Mở ra khoảng 2 giây rồi che, con nói số.",
+     "Mở lại, đếm kiểm.",
+     "Từ 8 tuổi: xếp thành hàng, con nói phép nhân."
+    ]
+   },
+   "xem_lai": "Con nhìn thấy mấy cái và mấy cái?",
+   "viec_ve_nha": "Đoán nhanh số đũa bố mẹ cầm trong tay.",
+   "hay_nham": "Đếm từng cái trong đầu nên không kịp. Sửa: bớt còn 3 nắp, rồi tăng dần.",
+   "xong_khi": "Con đúng 5 lượt liền với nhóm đến 5.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Năm và thêm mấy",
+   "muc_tieu": "Con thấy 6, 7, 8, 9 là 5 cộng thêm.",
+   "khoi_dong": "Chơi chớp mắt với nhóm đến 5.",
+   "bai_moi": [
+    "Vẽ khung 2 hàng, mỗi hàng 5 ô.",
+    "Đầy một hàng là 5, thêm 2 là 7.",
+    "Từ 8 tuổi: 7 x 6 bằng 5 x 6 cộng 2 x 6."
+   ],
+   "luyen": {
+    "ten": "Lấp khung mười",
+    "lam": [
+     "Bố mẹ đặt nắp vào khung, con nói \"5 và mấy\".",
+     "Đổi vai: bố mẹ nói số, con xếp.",
+     "Trên bàn tính có nhóm 5 thì gẩy cùng số.",
+     "Từ 8 tuổi: tính 6 x 6 = 30 + 6 = 36 và 7 x 6 = 30 + 12 = 42."
+    ]
+   },
+   "xem_lai": "Số 8 là 5 và mấy?",
+   "viec_ve_nha": "Giơ hai bàn tay tạo số, đố người nhà.",
+   "hay_nham": "Đếm lại từ 1 dù hàng trên đã đầy. Sửa: chỉ hàng đầy, đọc \"năm\", rồi đếm tiếp.",
+   "xong_khi": "Con nói đúng các số 6 đến 9 theo cách \"5 và mấy\".",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hơn kém và tách số",
+   "muc_tieu": "Con nói nhanh số hơn, kém 1 hoặc 2 và tách được 7, 9.",
+   "khoi_dong": "Xếp số 6 đến 9 trên khung.",
+   "bai_moi": [
+    "Hơn 1 là số liền sau, kém 1 là số liền trước.",
+    "Số chẵn chia được thành đôi, số lẻ thừa 1.",
+    "7 tách thành 6 và 1, 5 và 2, 4 và 3."
+   ],
+   "luyen": {
+    "ten": "Bàn tay giấu",
+    "lam": [
+     "Cho con xem 7 nắp, giấu một phần.",
+     "Con nhìn phần còn lại, nói số bị giấu.",
+     "Làm lại với 9.",
+     "Từ 8 tuổi: tách 100, ví dụ 100 = 65 + 35."
+    ]
+   },
+   "xem_lai": "7 còn cách tách nào chưa nói?",
+   "viec_ve_nha": "Đọc một số nhà, nói số hơn 2 và kém 2.",
+   "hay_nham": "Nói nhầm kém 1 thành hơn 1. Sửa: đi trên dãy số viết sẵn, tiến là hơn, lùi là kém.",
+   "xong_khi": "Con đoán đúng số giấu 5 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con làm được các phép nhỏ mà không đếm ngón.",
+   "khoi_dong": "Con chọn một trò trong chặng.",
+   "bai_moi": [
+    "Mỗi câu được nghĩ, không bấm giờ.",
+    "Sổ nhẩm ghi câu đã chắc và câu còn nghĩ lâu."
+   ],
+   "luyen": {
+    "ten": "Mười câu hỏi miệng",
+    "lam": [
+     "3 câu nhìn nhóm nắp.",
+     "3 câu hơn, kém 1 hoặc 2.",
+     "4 câu cộng, trừ trong 10, ví dụ 3 + 4 = 7 và 9 - 5 = 4.",
+     "Từ 8 tuổi: thay bằng 10 câu nhân chia trong bảng con đã học."
+    ]
+   },
+   "xem_lai": "Câu nào con biết ngay?",
+   "viec_ve_nha": "Dán một câu còn khó lên tủ lạnh.",
+   "hay_nham": "Đoán vội cho xong. Sửa: cho con kiểm bằng nắp rồi trả lời lại.",
+   "xong_khi": "Con đúng ít nhất 8 trên 10 câu, hoặc tự sửa được câu sai.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Bạn của 10",
+   "muc_tieu": "Con thấy một số và nói ngay số còn thiếu để đủ 10.",
+   "khoi_dong": "Tách số 9 thành hai phần.",
+   "bai_moi": [
+    "Các cặp: 1 và 9, 2 và 8, 3 và 7, 4 và 6, 5 và 5.",
+    "Ô trống trong khung 10 chính là số còn thiếu.",
+    "Từ 8 tuổi: cặp đủ 100, ví dụ 40 và 60, 25 và 75."
+   ],
+   "luyen": {
+    "ten": "Lật đôi",
+    "lam": [
+     "Úp các thẻ từ 0 đến 10, mỗi số 2 thẻ.",
+     "Lật 2 thẻ, đủ 10 thì giữ.",
+     "Nói thành câu, ví dụ 7 + 3 = 10.",
+     "Từ 8 tuổi: bố mẹ đọc số, con đáp số đủ 100."
+    ]
+   },
+   "xem_lai": "Bạn của 6 là số nào?",
+   "viec_ve_nha": "Hỏi đáp 5 cặp trên đường đi.",
+   "hay_nham": "Nói bạn của 7 là 4. Sửa: đặt 7 nắp vào khung và đếm ô trống.",
+   "xong_khi": "Con đáp đúng 8 trên 10 số.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Gấp đôi, một nửa",
+   "muc_tieu": "Con nói được gấp đôi các số đến 10 và một nửa số chẵn.",
+   "khoi_dong": "Đố nhanh 5 bạn của 10.",
+   "bai_moi": [
+    "Gấp đôi là lấy hai phần bằng nhau.",
+    "Một nửa là chia làm hai phần bằng nhau.",
+    "Từ 8 tuổi: gấp đôi 35 bằng 60 + 10 = 70."
+   ],
+   "luyen": {
+    "ten": "Gương soi",
+    "lam": [
+     "Đặt vài nắp, đặt gương hoặc xếp hàng y hệt bên cạnh.",
+     "Con nói phép, ví dụ 6 + 6 = 12.",
+     "Chia lại thành hai đĩa để thấy một nửa.",
+     "Từ 8 tuổi: gấp đôi 24, 35, 48 được 48, 70, 96."
+    ]
+   },
+   "xem_lai": "Một nửa của 14 là mấy?",
+   "viec_ve_nha": "Gấp đôi số bát cần khi nhà thêm khách.",
+   "hay_nham": "Gấp đôi thành cộng thêm 2. Sửa: xếp hai hàng bằng nhau rồi đếm.",
+   "xong_khi": "Con đúng 8 trên 10 phép gấp đôi hoặc chia đôi.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Gần gấp đôi",
+   "muc_tieu": "Con dùng số gấp đôi để tính hai số liền nhau.",
+   "khoi_dong": "Đọc gấp đôi từ 1 đến 10.",
+   "bai_moi": [
+    "6 + 7 là 6 + 6 rồi thêm 1, được 13.",
+    "7 + 8 là 8 + 8 rồi bớt 1, được 15.",
+    "Từ 8 tuổi: 25 + 26 = 50 + 1 = 51."
+   ],
+   "luyen": {
+    "ten": "Đôi cộng một",
+    "lam": [
+     "Bố mẹ xếp hai hàng lệch nhau 1 nắp.",
+     "Con chỉ phần bằng nhau trước, rồi tính phần thừa.",
+     "Làm 5 câu, ví dụ 3 + 4, 5 + 6, 8 + 9.",
+     "Con nói cách nghĩ của một câu."
+    ]
+   },
+   "xem_lai": "Con dựa vào số gấp đôi nào?",
+   "viec_ve_nha": "Đố người nhà một câu gần gấp đôi và giải thích.",
+   "hay_nham": "Thêm 1 khi đáng ra phải bớt 1. Sửa: nhìn hai hàng nắp xem mình gấp đôi số nhỏ hay số to.",
+   "xong_khi": "Con làm đúng 4 trên 5 câu và nói được cách nghĩ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con chọn đúng mẹo bạn của 10, gấp đôi hay gần gấp đôi.",
+   "khoi_dong": "Một ván lật đôi ngắn.",
+   "bai_moi": [
+    "Nhìn hai số trước rồi mới chọn mẹo.",
+    "Nhẩm xong thì tự hỏi kết quả có hợp không."
+   ],
+   "luyen": {
+    "ten": "Chia ba rổ",
+    "lam": [
+     "Viết 9 phép tính lên 9 thẻ.",
+     "Con chia thẻ vào rổ: đủ 10, gấp đôi, gần gấp đôi.",
+     "Con tính từng thẻ.",
+     "Từ 8 tuổi: thêm thẻ đủ 100 và gấp đôi số có hai chữ số."
+    ]
+   },
+   "xem_lai": "Mẹo nào con hay dùng nhất?",
+   "viec_ve_nha": "Tự làm 2 thẻ cho buổi chơi sau.",
+   "hay_nham": "Bỏ qua bước chọn mẹo, đếm ngón. Sửa: che tay, hỏi \"có số gấp đôi nào gần đây\".",
+   "xong_khi": "Con xếp đúng và tính đúng ít nhất 7 trên 9 thẻ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Mười và thêm mấy",
+   "muc_tieu": "Con hiểu 11 đến 19 là 10 cộng thêm.",
+   "khoi_dong": "Đố 5 bạn của 10.",
+   "bai_moi": [
+    "13 là một chục và 3.",
+    "10 + 5 = 15, còn 15 - 5 = 10.",
+    "Từ 8 tuổi: 340 là 300 và 40; làm tương tự với hàng trăm."
+   ],
+   "luyen": {
+    "ten": "Một chục và lẻ",
+    "lam": [
+     "Dùng hai khung 10 ô.",
+     "Bố mẹ đọc số từ 11 đến 19, con xếp đầy một khung trước.",
+     "Con nói \"mười và mấy\".",
+     "Từ 8 tuổi: đọc số ba chữ số, con tách trăm, chục, đơn vị."
+    ]
+   },
+   "xem_lai": "Số 17 có mấy chục, mấy đơn vị?",
+   "viec_ve_nha": "Tìm một số từ 11 đến 19 quanh nhà và tách.",
+   "hay_nham": "Viết mười ba thành 31. Sửa: chỉ khung đầy là chữ số chục, đặt bên trái.",
+   "xong_khi": "Con xếp và đọc đúng 5 số.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Cộng qua 10",
+   "muc_tieu": "Con cộng qua 10 bằng cách làm đầy 10 trước.",
+   "khoi_dong": "Tách số 5 thành hai phần theo nhiều cách.",
+   "bai_moi": [
+    "8 + 5: lấy 2 cho đủ 10, còn 3, được 13.",
+    "Nhảy hai bước trên dãy số: tới 10 rồi đi tiếp.",
+    "Từ 8 tuổi: 38 + 5 = 40 + 3 = 43."
+   ],
+   "luyen": {
+    "ten": "Làm đầy khung",
+    "lam": [
+     "Xếp 9 nắp vào khung, để 4 nắp ngoài.",
+     "Con chuyển nắp cho đầy khung rồi nói kết quả.",
+     "Làm thêm 7 + 6, 8 + 7.",
+     "Từ 8 tuổi: 47 + 6 = 53 và 260 + 70 = 330."
+    ]
+   },
+   "xem_lai": "Con đã lấy mấy để đủ 10?",
+   "viec_ve_nha": "Nhẩm tổng tiền hai món nhỏ khi đi chợ.",
+   "hay_nham": "Lấy cho đủ 10 rồi quên phần còn lại. Sửa: nói to hai bước trước khi đáp.",
+   "xong_khi": "Con đúng 4 trên 5 phép và nói được hai bước.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Trừ qua 10",
+   "muc_tieu": "Con trừ qua 10 bằng cách lùi về 10 trước.",
+   "khoi_dong": "Ba phép cộng qua 10.",
+   "bai_moi": [
+    "13 - 5: bớt 3 còn 10, bớt thêm 2 còn 8.",
+    "Kiểm bằng phép cộng: 8 + 5 = 13.",
+    "Từ 8 tuổi: 42 - 7 = 40 - 5 = 35."
+   ],
+   "luyen": {
+    "ten": "Lùi hai bước",
+    "lam": [
+     "Viết dãy số 0 đến 20 trên giấy.",
+     "Con đặt ngón ở số đầu, nhảy về 10, rồi nhảy tiếp.",
+     "Làm 12 - 4, 15 - 7, 16 - 9.",
+     "Từ 8 tuổi: 63 - 8 = 55 và 300 - 60 = 240."
+    ]
+   },
+   "xem_lai": "Phép cộng nào giúp con kiểm lại?",
+   "viec_ve_nha": "Đếm tiền thối của một món nhỏ.",
+   "hay_nham": "Lấy số lớn trừ số bé ở hàng đơn vị, ví dụ 42 - 7 thành 45. Sửa: đi trên dãy số để thấy kết quả phải nhỏ hơn 40.",
+   "xong_khi": "Con đúng 4 trên 5 phép trừ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3: một phút của mình",
+   "muc_tieu": "Con làm một lượt 1 phút và ghi số câu đúng của riêng mình.",
+   "khoi_dong": "Nhẩm thử 5 câu không bấm giờ.",
+   "bai_moi": [
+    "Bấm giờ chỉ để so với chính con.",
+    "Câu chưa biết thì bỏ qua, làm câu sau."
+   ],
+   "luyen": {
+    "ten": "Tờ nhẩm một phút",
+    "lam": [
+     "Bố mẹ viết sẵn nhiều phép hợp lớp con, trẻ 6 tuổi trong 10.",
+     "Con làm trong 1 phút. Con không thích bấm giờ thì làm 10 câu thong thả.",
+     "Đếm câu đúng, ghi ngày vào sổ.",
+     "Cùng xem 2 câu sai, làm lại bằng mẹo."
+    ]
+   },
+   "xem_lai": "Câu nào con muốn nhớ hơn?",
+   "viec_ve_nha": "Làm thẻ cho 2 câu còn chậm.",
+   "hay_nham": "Vội viết nên sai. Sửa: nhắc đúng trước, nhanh đến sau.",
+   "xong_khi": "Con hoàn thành lượt làm và tự ghi được số câu đúng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 4,
+   "ten": "Chục và trăm",
+   "muc_tieu": "Con cộng, trừ số tròn chục như cộng số nhỏ.",
+   "khoi_dong": "Ôn 5 câu qua 10.",
+   "bai_moi": [
+    "3 chục + 4 chục = 7 chục, tức 30 + 40 = 70.",
+    "Trừ cũng vậy: 90 - 20 = 70.",
+    "Từ 8 tuổi: 500 + 300 = 800 và 700 - 400 = 300."
+   ],
+   "luyen": {
+    "ten": "Bó que",
+    "lam": [
+     "Bó 10 que thành một chục, hoặc vẽ thanh chục.",
+     "Bố mẹ đọc phép tròn chục, con bày rồi đáp.",
+     "Làm 20 + 50, 80 - 30, 60 + 40.",
+     "Từ 8 tuổi: đổi đơn vị sang trăm, làm 5 câu."
+    ]
+   },
+   "xem_lai": "30 + 40 giống phép nhỏ nào?",
+   "viec_ve_nha": "Cộng hai giá tròn nghìn khi đi chợ.",
+   "hay_nham": "Đáp 30 + 40 = 7. Sửa: đọc rõ \"ba chục cộng bốn chục\".",
+   "xong_khi": "Con đúng 4 trên 5 câu tròn chục.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 4,
+   "ten": "Nhóm 2, nhóm 5, nhóm 10",
+   "muc_tieu": "Con đếm theo nhóm và nói được phép nhân tương ứng.",
+   "khoi_dong": "Đếm cách 10 đến 100.",
+   "bai_moi": [
+    "3 đĩa, mỗi đĩa 2 quả là 3 nhóm 2.",
+    "Nhân 2 chính là gấp đôi.",
+    "Từ 8 tuổi: phép chia hỏi ngược lại, 35 : 5 = 7."
+   ],
+   "luyen": {
+    "ten": "Bày đĩa",
+    "lam": [
+     "6 tuổi: đếm cách 2 và 10 bằng đôi đũa, bàn tay.",
+     "7 tuổi: bày đĩa, nói 4 x 5 = 20.",
+     "Từ 8 tuổi: lật thẻ, nhân với 2, 5, 10 rồi nói một phép chia.",
+     "Đổi vai, con đố bố mẹ."
+    ]
+   },
+   "xem_lai": "4 đĩa mỗi đĩa 5 là tất cả mấy?",
+   "viec_ve_nha": "Đếm bánh xe đạp trong ngõ theo nhóm 2.",
+   "hay_nham": "Nhầm 3 x 5 với 3 + 5. Sửa: bày đủ 3 đĩa mỗi đĩa 5 và đếm.",
+   "xong_khi": "Con làm đúng 5 lượt theo mức của mình.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Mẹo nhân từ phép đã biết",
+   "muc_tieu": "Con dùng phép đã thuộc để tìm phép chưa thuộc.",
+   "khoi_dong": "Nhân 2, 5, 10 năm câu.",
+   "bai_moi": [
+    "Nhân 9: nhân 10 rồi bớt một lần, 9 x 6 = 60 - 6 = 54.",
+    "Nhân 4: gấp đôi hai lần, 4 x 7 = 28.",
+    "Từ 10 tuổi: 3,5 x 10 = 35 và 240 : 100 = 2,4."
+   ],
+   "luyen": {
+    "ten": "Bắc cầu",
+    "lam": [
+     "6–7 tuổi: gấp đôi hai lần với số nhỏ, 3 rồi 6 rồi 12.",
+     "8–9 tuổi: làm 9 x 4, 9 x 7, 4 x 8 và nói đường đi.",
+     "Từ 10 tuổi: nhân, chia số thập phân với 10, 100.",
+     "Kiểm một câu bằng hàng nắp hoặc phép ngược."
+    ]
+   },
+   "xem_lai": "Con bắc cầu từ phép nào?",
+   "viec_ve_nha": "Dạy người nhà một mẹo.",
+   "hay_nham": "Nhân 9 xong quên bớt. Sửa: nói đủ hai bước \"mười lần, bớt một lần\".",
+   "xong_khi": "Con giải thích đúng cách tìm ít nhất 2 phép.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con làm lại lượt nhẩm và kể mẹo mình dùng.",
+   "khoi_dong": "Con tự chọn trò khởi động.",
+   "bai_moi": [
+    "So số câu đúng với chính mình hôm kiểm tra chặng 3.",
+    "Chậm mà có cách làm đúng vẫn là tiến bộ."
+   ],
+   "luyen": {
+    "ten": "Nhẩm và giải thích",
+    "lam": [
+     "Làm lượt 1 phút hoặc 10 câu thong thả như lần trước.",
+     "Hỏi miệng theo lớp: lớp 1 trong 10, lớp 2 trong 20, từ lớp 3 thêm nhân chia.",
+     "Con chọn 2 câu và nói cách nghĩ.",
+     "Cùng xem sổ, chọn mẹo cần ôn."
+    ]
+   },
+   "xem_lai": "Điều gì giờ dễ hơn trước?",
+   "viec_ve_nha": "Chọn 5 thẻ khó để ôn tiếp trong tuần.",
+   "hay_nham": "So lần này với anh chị. Sửa: chỉ mở sổ của con, so hai ngày của chính con.",
+   "xong_khi": "Con kể được 2 mẹo và nhìn thấy câu mình đã chắc hơn.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Mastering Number Year 1, NCETM (Anh)",
+   "vai_tro": "chinh",
+   "link": "https://axis.ncetm.org.uk/media/zclpoezm/mastering-number-year-1-overview.pdf",
+   "lay_gi": "Thứ tự: nhìn nhóm, cấu tạo số trong 10, chẵn lẻ, hơn kém, số đến 20."
+  },
+  {
+   "ten": "Mastering Number Year 2, NCETM (Anh)",
+   "vai_tro": "doi_chieu",
+   "link": "https://axis.ncetm.org.uk/media/l1ygv0oz/mastering-number-year-2-overview.pdf",
+   "lay_gi": "Phần nối tiếp: cặp số, gấp đôi, gần gấp đôi, cộng trừ qua 10."
+  },
+  {
+   "ten": "Mental Computation Grade 4, Sở Giáo dục Nova Scotia, bản nháp 2006",
+   "vai_tro": "doi_chieu",
+   "link": "https://people.stfx.ca/lborden/Mental%20Math/05_Day%201E/Mental%20math%20grade%204.pdf",
+   "lay_gi": "Nhịp luyện khoảng 5 phút mỗi ngày, học mẹo mới rồi trộn với mẹo cũ."
+  },
+  {
+   "ten": "Chương trình giáo dục phổ thông môn Toán 2018",
+   "vai_tro": "doi_chieu",
+   "link": "https://cdn.lawnet.vn/uploads/giao-duc/THH/CT-mon-toan.doc",
+   "lay_gi": "Mức nhẩm từng lớp từ 1 đến 5."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Giới thiệu Mastering Number, NCETM",
+   "link": "https://ncetm.org.uk/features/mastering-number-building-strong-foundations-in-early-maths/"
+  }
+ ],
+ "ai_soan": "Toàn bộ trò, ví dụ phép tính, mức theo tuổi, bài kiểm tra và nhịp buổi chơi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Dừng đúng giờ, kể cả khi con đang làm dở.",
+   "Sai thì cùng làm lại bằng hạt, không mắng, không thở dài.",
+   "Không cho anh chị em đua nhau hay chế nhạo.",
+   "Nắp chai, hạt bàn tính rời để xa em bé."
+  ],
+  "dung_khi": [
+   "Con khóc, cáu hoặc nói ghét toán: nghỉ, hôm sau chơi mức dễ hơn.",
+   "Con dụi mắt, ngáp, ngồi không yên: cất đồ.",
+   "Nhiều tuần vẫn rất khó với phép nhỏ, hoặc con sợ đi học: trao đổi với giáo viên."
+  ],
+  "ghi_chu": "Đây là trò ngồi chơi, rủi ro chính là con căng thẳng và sợ sai. Chỉ so con với chính con, không ép nhanh."
+ },
+ "kiem_nguon": "Khóa chính chia nội dung theo học kỳ cho Year 1 và 2 (khoảng 5–7 tuổi), không ghi số buổi, số phút. Phần nhân chia và số lớn cho 8–11 tuổi ghép từ tài liệu Nova Scotia và chương trình Việt Nam. Thời lượng mỗi buổi lấy gần mức 5 phút của Nova Scotia. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

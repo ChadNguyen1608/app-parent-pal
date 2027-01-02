@@ -1,0 +1,445 @@
+{
+ "ma": "GA-HD02-32-mac-dinh-1",
+ "bien_the": "HD02-32:mac_dinh",
+ "ten": "Ngày đổi kế hoạch (kế hoạch B), cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi tuần con tập đối phó với một thay đổi nhỏ được báo trước. Con nói cảm xúc, nghĩ phương án B, chọn một và xem lại.",
+  "lich_su": "Đây là cách tập trong nhà. Thứ tự bài dựa trên chương trình Unstuck and On Target, dạy trẻ tiểu học suy nghĩ linh hoạt và lập kế hoạch.",
+  "vi_sao": "Con được tập nghĩ cách khác lúc đang bình tĩnh, để khi kế hoạch đổi thật đã có sẵn cách dùng.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, thẻ \"Nếu… thì…\" tự làm, 3 giỏ hoặc hộp nhỏ.",
+    "choi_voi": "Con và bố hoặc mẹ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 2,
+    "8–10": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 2,
+    "8–10": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–7": 4,
+    "8–10": 7
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "5–7": 2,
+    "8–10": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 10,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Dùng hình vẽ, chọn 1 trong 2 phương án."
+  },
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Con tự ghi, tự nghĩ 2 phương án trở lên."
+  }
+ ],
+ "qua_som": "Con đã tự nghĩ phương án thoải mái thì đi nhanh qua Chặng 1. Con còn bực nhiều thì ở lại Chặng 1 lâu hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Cảm xúc và chuyện bị kẹt",
+   "giai_doan": "HD02-32:mac_dinh#1",
+   "muc_tieu": "Con gọi tên được cảm xúc, chọn một cách dịu lại và nhận ra lúc mình bị kẹt.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đoán mặt: một người diễn vẻ thất vọng, vui hay bực, người kia đoán. Con được chỉ xem thay vì diễn.",
+   "xong_khi": "Con nói hoặc chỉ được cảm xúc và dùng 1 cách dịu lại ít nhất 2 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Kế hoạch A, kế hoạch B",
+   "giai_doan": "HD02-32:mac_dinh#2",
+   "muc_tieu": "Con nghĩ ra phương án B và tự chọn khi kế hoạch đổi.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Rút thẻ \"Nếu… thì…\": mỗi người nói một cách, kể cả cách vui vui.",
+   "xong_khi": "Con tham gia nghĩ và chọn phương án B trong ít nhất 2 thay đổi nhỏ."
+  },
+  {
+   "so": 3,
+   "ten": "Khi không được chọn và khi bất ngờ",
+   "giai_doan": "HD02-32:mac_dinh#3",
+   "muc_tieu": "Con xoay xở khi có việc không được chọn hoặc chưa biết trước.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Hộp bí mật: đoán đồ trong hộp. Con được xem ngay nếu không thích đoán.",
+   "xong_khi": "Khi kế hoạch đổi thật, con nói điều tiếc và đi tiếp với phương án B ít nhất 2 lần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Tên của cảm giác",
+   "muc_tieu": "Con gọi tên được 3 cảm xúc khi chuyện không như ý.",
+   "khoi_dong": "Vẽ 4 khuôn mặt: vui, buồn, bực, lo.",
+   "bai_moi": [
+    "Kế hoạch đổi thì buồn hay bực đều được.",
+    "Cảm xúc có mức: một chút, vừa, rất nhiều."
+   ],
+   "luyen": {
+    "ten": "Nhiệt kế cảm xúc",
+    "lam": [
+     "Vẽ nhiệt kế có 3 mức.",
+     "Bố mẹ kể một lần kế hoạch của mình bị đổi và mức lúc đó.",
+     "Đọc 3 tình huống nhỏ, con chỉ mức nếu muốn."
+    ]
+   },
+   "xem_lai": "Chuyện gì hay làm nhiệt kế lên cao?",
+   "viec_ve_nha": "Dán nhiệt kế ở chỗ con dễ thấy.",
+   "hay_nham": "Bố mẹ bảo \"có gì đâu mà bực\". Sửa: nói \"con đang bực, mẹ hiểu\" hoặc \"bố hiểu\".",
+   "xong_khi": "Con chỉ được mức cho ít nhất 2 tình huống.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Hộp dịu lại",
+   "muc_tieu": "Con chọn được 2 cách làm mình dễ chịu hơn.",
+   "khoi_dong": "Cùng thổi chậm như thổi nguội canh, 3 lần.",
+   "bai_moi": [
+    "Tập cách dịu lại lúc đang vui thì lúc bực mới nhớ ra.",
+    "Mỗi người hợp một cách: thở, uống nước, ôm gối, ra góc yên."
+   ],
+   "luyen": {
+    "ten": "Thẻ cách của con",
+    "lam": [
+     "Con thử 4 cách, mỗi cách nửa phút.",
+     "Chọn 2 cách thích và vẽ lên thẻ.",
+     "Đóng vai: hết mực tô màu đỏ, con dùng một thẻ."
+    ]
+   },
+   "xem_lai": "Cách nào hợp với con nhất?",
+   "viec_ve_nha": "Bỏ thẻ vào một chiếc hộp nhỏ.",
+   "hay_nham": "Đưa thẻ như hình phạt. Sửa: bố mẹ cũng dùng cách của mình cho con thấy.",
+   "xong_khi": "Có 2 thẻ do con chọn và con làm mẫu được 1 cách.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Linh hoạt và bị kẹt",
+   "muc_tieu": "Con phân biệt được đang kẹt một cách và đang thử cách khác.",
+   "khoi_dong": "Thử uốn cọng ống hút và một chiếc đũa, cái nào đổi hướng được?",
+   "bai_moi": [
+    "Bị kẹt là chỉ muốn đúng một cách, dù cách đó không còn làm được.",
+    "Linh hoạt là giữ điều mình muốn và tìm đường khác."
+   ],
+   "luyen": {
+    "ten": "Kẹt hay gỡ",
+    "lam": [
+     "Bố mẹ kể 5 chuyện ngắn, ví dụ mất bút xanh.",
+     "Con đoán nhân vật đang kẹt hay đang gỡ.",
+     "Cùng nghĩ một câu gỡ, như \"thử cách khác xem\"."
+    ]
+   },
+   "xem_lai": "Lúc bị kẹt, người con thấy thế nào?",
+   "viec_ve_nha": "Con chọn một câu gỡ chung cho cả nhà.",
+   "hay_nham": "Gắn cho con tiếng \"cứng đầu\". Sửa: gọi là \"đang bị kẹt\", ai cũng có lúc thế.",
+   "xong_khi": "Con phân loại đúng phần lớn 5 chuyện và nói được câu gỡ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra: nhìn lại lúc bị kẹt",
+   "muc_tieu": "Con nhắc lại cảm xúc, cách dịu và câu gỡ qua một chuyện đóng vai.",
+   "khoi_dong": "Con lấy hộp thẻ và nhiệt kế ra.",
+   "bai_moi": [
+    "Đây là nhìn lại, không chấm đúng sai.",
+    "Bố mẹ quan sát con cần nhắc nhiều hay ít."
+   ],
+   "luyen": {
+    "ten": "Quán đổi món",
+    "lam": [
+     "Đóng vai quán ăn trong nhà, món con gọi đã hết.",
+     "Con chỉ nhiệt kế, dùng một cách dịu nếu cần.",
+     "Con chọn món khác hoặc đổi vai."
+    ]
+   },
+   "xem_lai": "Con đã dùng gì để gỡ?",
+   "viec_ve_nha": "Kể một lần trong tuần con hoặc bố mẹ bị kẹt.",
+   "hay_nham": "Diễn quá giống chuyện làm con khóc hôm trước. Sửa: dùng chuyện nhẹ, khác chuyện thật.",
+   "xong_khi": "Con dùng được 1 cách dịu hoặc 1 câu gỡ, có thể cần nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Từ A sang B",
+   "muc_tieu": "Con lập kế hoạch A và B cho một việc vui.",
+   "khoi_dong": "Kể nhanh việc muốn làm chiều nay.",
+   "bai_moi": [
+    "Kế hoạch gồm: muốn gì, làm gì, xem có ổn không.",
+    "Nghĩ B trước khi cần thì lúc đổi đỡ rối."
+   ],
+   "luyen": {
+    "ten": "Hai con đường",
+    "lam": [
+     "Con chọn việc muốn làm, ví dụ vẽ ngoài sân.",
+     "Vẽ đường A.",
+     "Nếu trời mưa thì sao? Nghĩ 2 đường B, chọn 1.",
+     "Từ 8 tuổi: ghi thêm một đường C."
+    ]
+   },
+   "xem_lai": "Điều con muốn có còn giữ được ở B không?",
+   "viec_ve_nha": "Làm thử kế hoạch A hoặc B đã vẽ.",
+   "hay_nham": "Bố mẹ nghĩ B hộ. Sửa: hỏi \"còn cách nào\" rồi đợi, gợi ý tối đa 2 cách.",
+   "xong_khi": "Có ít nhất 1 đường B do con góp và con chọn.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Mỗi người nhường một phần",
+   "muc_tieu": "Con cùng tìm cách để hai người đều được một phần.",
+   "khoi_dong": "Chơi oẳn tù tì xem ai chọn bài hát trước.",
+   "bai_moi": [
+    "Thỏa hiệp là mỗi bên được một phần điều mình muốn.",
+    "Việc an toàn thì không đem ra thỏa hiệp."
+   ],
+   "luyen": {
+    "ten": "Một buổi, hai ý",
+    "lam": [
+     "Con và bố mẹ mỗi người muốn một trò khác nhau.",
+     "Nêu 2 cách chia: lần lượt, gộp lại hoặc trò thứ ba.",
+     "Chọn một cách và làm luôn 5 phút."
+    ]
+   },
+   "xem_lai": "Con được gì, nhường gì?",
+   "viec_ve_nha": "Thử chia một việc với anh chị em hoặc bố mẹ.",
+   "hay_nham": "Bắt con luôn là người nhường. Sửa: để con thấy bố mẹ cũng nhường thật.",
+   "xong_khi": "Hai người chọn được một cách và làm theo.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chuyện to, chuyện nhỏ",
+   "muc_tieu": "Con xếp được chuyện đổi kế hoạch theo to, vừa, nhỏ với con.",
+   "khoi_dong": "Cầm vài đồ nặng nhẹ khác nhau, xếp theo cỡ.",
+   "bai_moi": [
+    "Chuyện nhỏ sửa được ngay, chuyện to cần người giúp.",
+    "Một chuyện có thể to với người này, nhỏ với người khác."
+   ],
+   "luyen": {
+    "ten": "Ba chiếc giỏ",
+    "lam": [
+     "Đặt 3 giỏ: nhỏ, vừa, to.",
+     "Viết hoặc vẽ 6 chuyện, con bỏ vào giỏ.",
+     "Chọn 1 chuyện giỏ vừa và nghĩ phương án B."
+    ]
+   },
+   "xem_lai": "Chuyện nào con đổi giỏ sau khi nghĩ lại?",
+   "viec_ve_nha": "Khi có việc đổi, hỏi con nó ở giỏ nào.",
+   "hay_nham": "Sửa giỏ của con vì cho là quá lời. Sửa: hỏi vì sao, chấp nhận cách con thấy.",
+   "xong_khi": "Con xếp đủ 6 chuyện và nói được lý do cho 1 chuyện.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra: một thay đổi báo trước",
+   "muc_tieu": "Con xử lý một thay đổi thật, nhỏ, đã được báo.",
+   "khoi_dong": "Hỏi con đang ở mức nào trên nhiệt kế.",
+   "bai_moi": [
+    "Báo trước khi con đang bình tĩnh: đổi gì, khi nào, cái gì vẫn giữ.",
+    "Con tự chọn phương án, bố mẹ không chọn hộ."
+   ],
+   "luyen": {
+    "ten": "Đổi thật một chút",
+    "lam": [
+     "Báo một thay đổi vui vừa phải, ví dụ chơi ở phòng khác.",
+     "Con nói cảm xúc rồi nghĩ 2 phương án. Trẻ 5–7 được chọn 1 trong 2.",
+     "Làm phương án đã chọn.",
+     "Hỏi con phương án đó ổn không."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn làm gì giống hoặc khác?",
+   "viec_ve_nha": "Vẽ lại chuyện hôm nay.",
+   "hay_nham": "Chọn thay đổi lấy mất điều con rất mong. Sửa: bắt đầu từ việc con ít bận tâm.",
+   "xong_khi": "Con chọn được một phương án và tham gia làm, dù vẫn còn tiếc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Được chọn, không được chọn",
+   "muc_tieu": "Con phân biệt việc mình được chọn và việc phải theo.",
+   "khoi_dong": "Chơi xếp thẻ: đội mũ bảo hiểm, màu áo, giờ đi học, món tráng miệng.",
+   "bai_moi": [
+    "Có việc không đổi được, như an toàn.",
+    "Trong việc phải theo vẫn có chỗ nhỏ để chọn."
+   ],
+   "luyen": {
+    "ten": "Tìm chỗ được chọn",
+    "lam": [
+     "Xếp thẻ vào 2 cột: được chọn, không được chọn.",
+     "Lấy 2 thẻ không được chọn, tìm một điều vẫn chọn được.",
+     "Con tự thêm một thẻ của mình."
+    ]
+   },
+   "xem_lai": "Việc nào con muốn được chọn hơn?",
+   "viec_ve_nha": "Cho con chọn thật một việc nhỏ trong cột được chọn.",
+   "hay_nham": "Hỏi \"con muốn không\" khi thật ra không được chọn. Sửa: nói rõ là việc phải làm, rồi cho chọn cách làm.",
+   "xong_khi": "Con tìm được một điều để chọn trong 2 việc phải theo.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đón điều chưa biết",
+   "muc_tieu": "Con chuẩn bị trước cho một điều bất ngờ dễ chịu hoặc nhỏ.",
+   "khoi_dong": "Kể một bất ngờ vui con còn nhớ.",
+   "bai_moi": [
+    "Báo trước: tuần này sẽ có một đổi nhỏ, con chưa biết là gì.",
+    "Không phải lúc nào cũng biết trước, nhưng con đã có hộp cách của mình."
+   ],
+   "luyen": {
+    "ten": "Phong bì dán kín",
+    "lam": [
+     "Bố mẹ cho con biết 3 thay đổi nhẹ có thể nằm trong phong bì.",
+     "Con chọn trước cách dịu lại và câu gỡ.",
+     "Đến giờ con tự mở, làm theo hoặc nghĩ phương án khác."
+    ]
+   },
+   "xem_lai": "Lúc chờ mở, con thấy gì?",
+   "viec_ve_nha": "Cùng nghĩ câu \"nếu… thì…\" cho một chuyện ở trường.",
+   "hay_nham": "Bỏ vào phong bì điều con ghét để \"tập cho quen\". Sửa: chỉ dùng thay đổi nhẹ đã báo trong 3 khả năng.",
+   "xong_khi": "Con mở phong bì và làm tiếp, hoặc nói cần nghỉ rồi quay lại.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Tổ chức buổi vui có kế hoạch B",
+   "muc_tieu": "Con lập kế hoạch một buổi vui nhỏ và tính trước chỗ trục trặc.",
+   "khoi_dong": "Nói nhanh: linh hoạt đã giúp ai được gì hôm nay.",
+   "bai_moi": [
+    "Đổi cách làm đôi khi dẫn tới điều hay không định trước.",
+    "Kế hoạch tốt ghi: mục tiêu, đồ cần, 2 chỗ có thể trục trặc."
+   ],
+   "luyen": {
+    "ten": "Buổi vui của nhà mình",
+    "lam": [
+     "Con chọn: dã ngoại trong nhà, xem ảnh hay làm bánh không lửa.",
+     "Ghi hoặc vẽ kế hoạch.",
+     "Nghĩ 2 câu \"nếu… thì…\".",
+     "Con phân việc cho mọi người."
+    ]
+   },
+   "xem_lai": "Chỗ nào con lo nhất, đã có cách chưa?",
+   "viec_ve_nha": "Gom đồ cần cho buổi vui.",
+   "hay_nham": "Kế hoạch quá lớn, phụ thuộc người bận. Sửa: làm trong 30 phút với đồ có sẵn.",
+   "xong_khi": "Có kế hoạch với ít nhất 2 câu \"nếu… thì…\" của con.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra: buổi vui và nhìn lại cả đợt",
+   "muc_tieu": "Con làm buổi vui, xoay xở khi có trục trặc và kể lại.",
+   "khoi_dong": "Con đọc lại kế hoạch và nhiệt kế.",
+   "bai_moi": [
+    "So với chính con ở Buổi 1, không so với ai.",
+    "Nói điều mình tiếc rồi đi tiếp là đã làm được nhiều."
+   ],
+   "luyen": {
+    "ten": "Ngày hội nhỏ",
+    "lam": [
+     "Làm buổi vui theo kế hoạch.",
+     "Nếu có trục trặc thật, con đề xuất cách. Không cố gài thêm.",
+     "Sau đó mỗi người kể một điều ổn, một điều tiếc.",
+     "Bố mẹ kể một thay đổi đã thấy ở con."
+    ]
+   },
+   "xem_lai": "Con muốn nhớ câu \"nếu… thì…\" nào?",
+   "viec_ve_nha": "Dán câu đó cạnh nhiệt kế.",
+   "hay_nham": "Cố phá hỏng để thử con. Sửa: để buổi vui diễn ra bình thường, không gây bất ngờ khó chịu.",
+   "xong_khi": "Con tham gia hết buổi hoặc quay lại sau khi nghỉ, và kể được một điều.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Unstuck and On Target, Paul H. Brookes Publishing",
+   "vai_tro": "chinh",
+   "link": "https://brookespublishing.com/wp-content/uploads/2021/02/Cannon-2e_ExcerptFinal.pdf",
+   "lay_gi": "Thứ tự: cảm xúc, dịu lại, bị kẹt, kế hoạch A sang B, thỏa hiệp, chuyện to nhỏ, được chọn, điều bất ngờ, tổ chức sự kiện."
+  },
+  {
+   "ten": "Unstuck and On Target, bài 2 mẫu, Brookes",
+   "vai_tro": "doi_chieu",
+   "link": "https://brookespublishing.com/wp-content/uploads/2024/10/Unstuck-ES-Lesson-2.pdf",
+   "lay_gi": "Cấu trúc một buổi: ôn, hai hoạt động, kết và bài ở nhà; khoảng 30 phút."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Trang giới thiệu Unstuck and On Target, Brookes",
+   "link": "https://products.brookespublishing.com/Unstuck-and-On-Target-Second-Edition-P1071.aspx"
+  }
+ ],
+ "ai_soan": "Toàn bộ trò đóng vai, nhiệt kế, giỏ, phong bì, buổi vui, câu hỏi, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không đổi những việc làm con bất an: người đón, chỗ ngủ, thuốc, đồ vật con cần để yên lòng.",
+   "Không lấy việc con mong từ lâu để thử con.",
+   "Đã hứa phương án B thì làm đúng.",
+   "Cho con quyền xin nghỉ và quay lại sau.",
+   "Không quay video lúc con khóc, không kể chuyện con bực trước người khác."
+  ],
+  "dung_khi": [
+   "Con khóc dữ, hoảng, đập phá hoặc tự làm đau: dừng, giữ an toàn, ở bên con.",
+   "Con lo âu kéo dài, né tránh nhiều việc, mất ngủ hoặc bỏ ăn: đưa con gặp bác sĩ hoặc chuyên gia tâm lý.",
+   "Con nói muốn làm đau mình: ở bên con và đưa đi gặp người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Không dọa và không gây bất ngờ khó chịu. Báo thay đổi khi con đang khỏe, no và bình tĩnh."
+ },
+ "kiem_nguon": "Khóa chính có 21 bài cho 8–11 tuổi, họp nhóm mỗi tuần, không ghi số phút cả khóa; đã lấy thứ tự bài 3–14, 19–20 và rút thành 12 buổi ở nhà. Trẻ 5–7 tuổi do AI làm nhẹ đi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

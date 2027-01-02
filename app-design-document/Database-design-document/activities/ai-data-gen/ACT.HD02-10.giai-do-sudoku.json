@@ -1,0 +1,493 @@
+{
+ "ma": "GA-HD02-10-sudoku-1",
+ "bien_the": "HD02-10:sudoku",
+ "ten": "Sudoku, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Câu đố điền số sao cho mỗi hàng, cột và ô viền đậm không có số lặp. Con đi từ lưới 4x4 lên 6x6 rồi 9x9.",
+  "lich_su": "Dạng hiện đại in lần đầu ở Mỹ năm 1979 với tên Number Place, nhiều khả năng do Howard Garns soạn. Tên sudoku đến từ Nhật Bản.",
+  "vi_sao": "Con tập suy luận loại trừ: chỉ điền khi biết chắc, rồi tự soát lại.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy kẻ ô, bút chì, tẩy. Chép lưới trong từng buổi ra giấy.",
+    "choi_voi": "Một mình, bố mẹ hỏi lý do khi con muốn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–8": 2,
+    "9–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–8": 3,
+    "9–18": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–8": 8,
+    "9–18": 11
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "6–8": 2,
+    "9–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ chép sẵn lưới. Chưa xong thì để buổi sau."
+  },
+  {
+   "tu": 9,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự chép lưới. Lưới 9x9 có thể làm qua hai lần ngồi."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Con dưới 9 tuổi cứ chơi 4x4, 6x6 bao lâu cũng được, thích mới lên 9x9.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Lưới nhỏ 4x4 và 6x6",
+   "giai_doan": "HD02-10:sudoku#1",
+   "muc_tieu": "Con tự giải lưới 4x4 và 6x6 và nói được lý do.",
+   "buoi": [
+    1,
+    7
+   ],
+   "buoi_choi": "Con giải lại một lưới cũ hoặc tự đặt sudoku hình vẽ 4x4 đố bố mẹ.",
+   "xong_khi": "Con tự giải xong 5 lưới, trong đó có lưới 6x6."
+  },
+  {
+   "so": 2,
+   "ten": "Lưới 9x9 dễ",
+   "giai_doan": "HD02-10:sudoku#2",
+   "muc_tieu": "Con tự giải lưới 9x9 mức dễ.",
+   "buoi": [
+    8,
+    14
+   ],
+   "buoi_choi": "Con làm nốt lưới dở hoặc giải một lưới dễ trong báo, sách.",
+   "xong_khi": "Con tự giải xong 3 lưới 9x9."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Luật một số một lần, lưới 4x4",
+   "muc_tieu": "Con nói được luật và giải được một lưới 4x4.",
+   "khoi_dong": "Xếp 4 đồ khác nhau thành một hàng, không món nào lặp lại.",
+   "bai_moi": [
+    "Lưới 4x4 có 4 hàng, 4 cột và 4 ô vuông nhỏ viền đậm, mỗi ô vuông gồm 2 x 2 ô.",
+    "Mỗi hàng, mỗi cột, mỗi ô vuông có đủ 1, 2, 3, 4, không lặp.",
+    "Dấu _ là ô trống cần điền. Không cần tính toán."
+   ],
+   "luyen": {
+    "ten": "Lưới đầu tiên",
+    "lam": [
+     "Chép ra giấy, kẻ đậm quanh bốn ô vuông. Lưới A: 1 _ _ 3, 2 3 4 _, 4 1 3 2, _ 2 _ _.",
+     "Con chỉ tay theo hàng, cột, ô vuông trước khi viết mỗi số.",
+     "Đáp án (bố mẹ che lại): A là 1 4 2 3, 2 3 4 1, 4 1 3 2, 3 2 1 4."
+    ]
+   },
+   "xem_lai": "Vì sao ô đó phải là số ấy?",
+   "viec_ve_nha": "Chỉ cho người nhà ba hướng cần nhìn: hàng, cột, ô vuông.",
+   "hay_nham": "Quên nhìn ô vuông nhỏ. Sửa: tô hai màu xen kẽ cho bốn ô vuông.",
+   "xong_khi": "Con điền đủ lưới A, không số nào lặp.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Tìm hàng gần đầy",
+   "muc_tieu": "Con bắt đầu từ hàng, cột hay ô vuông còn thiếu ít số nhất.",
+   "khoi_dong": "Đọc 1, 2, 3, 4 rồi bỏ đi một số, đố con số nào thiếu.",
+   "bai_moi": [
+    "Chỗ còn thiếu một số là chỗ dễ nhất.",
+    "Điền xong một ô thì nhìn lại, thường có chỗ mới chỉ còn một ô trống."
+   ],
+   "luyen": {
+    "ten": "Điền chỗ dễ trước",
+    "lam": [
+     "Trước khi viết, con khoanh hàng hoặc cột thiếu ít nhất. Lưới B: _ 4 3 2, 3 2 _ 4, _ _ 4 _, _ 1 2 _.",
+     "Làm tiếp lưới sau theo cách đó. Lưới C: 1 3 2 4, _ _ _ 3, 4 _ _ 1, 3 _ _ _.",
+     "Đáp án (bố mẹ che lại): B là 1 4 3 2, 3 2 1 4, 2 3 4 1, 4 1 2 3; C là 1 3 2 4, 2 4 1 3, 4 2 3 1, 3 1 4 2."
+    ]
+   },
+   "xem_lai": "Con bắt đầu ở đâu, vì sao?",
+   "viec_ve_nha": "Tìm một thứ trong nhà đang thiếu một món cho đủ bộ.",
+   "hay_nham": "Điền từ ô góc trên rồi mắc kẹt. Sửa: tìm chỗ thiếu ít số nhất.",
+   "xong_khi": "Con giải xong 2 lưới, nói được đã bắt đầu từ đâu.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Loại trừ và tự soát",
+   "muc_tieu": "Con giải lưới 4x4 ít số hơn và tự tìm ra lỗi của mình.",
+   "khoi_dong": "Bố mẹ viết một hàng 4 số có một số lặp, con bắt lỗi.",
+   "bai_moi": [
+    "Một số đã có trong cột thì ô khác của cột đó không được mang số ấy.",
+    "Xét từng số 1 đến 4: số này còn đặt được ở những ô nào.",
+    "Giải xong thì soát đủ hàng, cột, ô vuông."
+   ],
+   "luyen": {
+    "ten": "Soát như thám tử",
+    "lam": [
+     "Con giải và nói to số bị loại. Lưới D: 2 3 4 1, _ _ _ _, _ 2 _ _, 4 _ _ 2.",
+     "Lưới thứ hai, tự soát trước khi xem đáp án. Lưới E: _ 1 _ _, 4 3 _ _, _ _ 1 2, _ _ 3 _.",
+     "Đáp án (bố mẹ che lại): D là 2 3 4 1, 1 4 2 3, 3 2 1 4, 4 1 3 2; E là 2 1 4 3, 4 3 2 1, 3 4 1 2, 1 2 3 4."
+    ]
+   },
+   "xem_lai": "Con soát theo thứ tự nào?",
+   "viec_ve_nha": "Vẽ lại lưới A và giải lại một mình.",
+   "hay_nham": "Đoán số rồi viết đậm. Sửa: chỉ viết khi nói được lý do.",
+   "xong_khi": "Con giải 2 lưới và tự soát đủ 12 hàng, cột, ô vuông.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Lên lưới 6x6",
+   "muc_tieu": "Con hiểu ô vuông nhỏ mới là 2 hàng x 3 cột và giải được một lưới 6x6.",
+   "khoi_dong": "Đếm nhanh từ 1 đến 6, bố mẹ bỏ một số để con tìm.",
+   "bai_moi": [
+    "Lưới 6x6 dùng số 1 đến 6.",
+    "Ô viền đậm rộng 3 ô, cao 2 ô. Có 6 ô như vậy.",
+    "Cách làm vẫn như 4x4: chỗ gần đầy làm trước."
+   ],
+   "luyen": {
+    "ten": "Làm quen sáu số",
+    "lam": [
+     "Kẻ đậm sau hàng 2, hàng 4 và sau cột 3. Lưới G: _ _ _ _ 6 4, 3 4 6 1 _ 2, _ 3 5 2 _ 6, 4 6 2 5 1 3, _ 5 3 _ 2 _, 2 1 _ _ 3 5.",
+     "Con viết dãy 1 đến 6 bên cạnh để khỏi sót.",
+     "Đáp án (bố mẹ che lại): G là 5 2 1 3 6 4, 3 4 6 1 5 2, 1 3 5 2 4 6, 4 6 2 5 1 3, 6 5 3 4 2 1, 2 1 4 6 3 5."
+    ]
+   },
+   "xem_lai": "Lưới 6x6 khác 4x4 ở đâu?",
+   "viec_ve_nha": "Tự kẻ một lưới 6x6 trống có đường đậm đúng chỗ.",
+   "hay_nham": "Coi ô viền đậm là 3 hàng x 2 cột. Sửa: kẻ đậm trước khi chép số.",
+   "xong_khi": "Con kẻ đúng ô viền đậm và giải xong lưới G.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Ô chỉ còn một số",
+   "muc_tieu": "Con tìm được ô mà năm số kia đã bị loại.",
+   "khoi_dong": "Chỉ một ô bất kỳ, con đọc các số ô đó đã nhìn thấy quanh mình.",
+   "bai_moi": [
+    "Chọn một ô trống, gạch các số đã có ở hàng, cột, ô viền đậm của nó.",
+    "Chỉ còn một số thì điền.",
+    "Còn hai số trở lên thì để đó, sang ô khác."
+   ],
+   "luyen": {
+    "ten": "Gạch dần sáu số",
+    "lam": [
+     "Với mỗi ô khó, viết 1 đến 6 ra lề rồi gạch. Lưới H: _ 6 _ _ 3 4, _ 4 _ 5 _ _, 4 _ _ 1 _ _, 2 5 1 _ _ 3, 5 1 3 _ 2 6, _ 2 4 _ _ _.",
+     "Con nói to: ô này chỉ còn số mấy, vì sao.",
+     "Đáp án (bố mẹ che lại): H là 1 6 5 2 3 4, 3 4 2 5 6 1, 4 3 6 1 5 2, 2 5 1 6 4 3, 5 1 3 4 2 6, 6 2 4 3 1 5."
+    ]
+   },
+   "xem_lai": "Ô nào con phải gạch nhiều nhất?",
+   "viec_ve_nha": "Làm 4x4 một lần cho nhanh tay: giải lại lưới E.",
+   "hay_nham": "Gạch hàng và cột mà quên ô viền đậm. Sửa: đọc to đủ ba chỗ.",
+   "xong_khi": "Con giải xong lưới H và giải thích được ít nhất 3 ô.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Số chỉ còn một chỗ",
+   "muc_tieu": "Con đổi câu hỏi: số này đặt được ở đâu trong hàng, cột hay ô đậm.",
+   "khoi_dong": "Bố mẹ chọn một số, con chỉ các hàng đã có số đó.",
+   "bai_moi": [
+    "Chọn một hàng, một cột hoặc một ô đậm còn thiếu số 5 chẳng hạn.",
+    "Xét từng ô trống, ô nào bị cột hay hàng khác chặn thì loại.",
+    "Chỉ còn một ô nhận được số đó thì điền, dù ô ấy trông còn nhiều khả năng."
+   ],
+   "luyen": {
+    "ten": "Đi tìm chỗ cho số",
+    "lam": [
+     "Khi bí, con chọn một số và soi lần lượt 6 ô đậm. Lưới I: _ _ 4 _ 6 5, _ 6 _ _ 4 3, 3 _ _ _ 5 _, 6 _ 5 _ _ _, 4 _ 3 _ _ 6, _ _ 6 _ 2 4.",
+     "Đánh một chấm nhỏ vào ô vừa tìm bằng cách này rồi viết số.",
+     "Đáp án (bố mẹ che lại): I là 2 3 4 1 6 5, 5 6 1 2 4 3, 3 4 2 6 5 1, 6 1 5 4 3 2, 4 2 3 5 1 6, 1 5 6 3 2 4."
+    ]
+   },
+   "xem_lai": "Lúc nào con đổi sang tìm chỗ cho số?",
+   "viec_ve_nha": "Đố bố mẹ: chỉ một số trong lưới I và hỏi vì sao nó ở đó.",
+   "hay_nham": "Thấy ô còn hai số là đoán. Sửa: chuyển sang xét một số khác.",
+   "xong_khi": "Con giải xong lưới I, chỉ được 1 ô tìm theo cách mới.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự giải lưới nhỏ, không gợi ý, và tự soát.",
+   "khoi_dong": "Con tự nói luật và hai cách tìm số.",
+   "bai_moi": [
+    "Gặp lưới mới: nhìn chỗ gần đầy, tìm ô một số, rồi tìm chỗ cho số.",
+    "Bí quá thì nghỉ một phút rồi nhìn lại, không xóa hết."
+   ],
+   "luyen": {
+    "ten": "Ba lưới tự làm",
+    "lam": [
+     "Con làm lần lượt, không xem đáp án. Lưới F: _ 4 1 _, 1 3 4 _, _ _ 2 _, _ _ _ _.",
+     "Lưới J: _ 5 _ 4 _ _, 4 1 3 _ _ _, _ _ 4 _ 2 _, 1 _ 6 _ 5 _, 3 6 1 _ 4 2, 2 _ _ _ 3 1.",
+     "Lưới K: _ _ _ _ 6 2, 6 _ _ 3 _ _, _ _ _ 5 _ _, _ 3 _ 6 2 _, _ 1 6 _ 3 _, 3 4 _ 1 _ 6.",
+     "Đáp án (bố mẹ che lại): F là 2 4 1 3, 1 3 4 2, 3 1 2 4, 4 2 3 1; J là 6 5 2 4 1 3, 4 1 3 2 6 5, 5 3 4 1 2 6, 1 2 6 3 5 4, 3 6 1 5 4 2, 2 4 5 6 3 1; K là 1 5 3 4 6 2, 6 2 4 3 1 5, 2 6 1 5 4 3, 4 3 5 6 2 1, 5 1 6 2 3 4, 3 4 2 1 5 6."
+    ]
+   },
+   "xem_lai": "So với buổi 1, giờ con làm gì khác?",
+   "viec_ve_nha": "Khoe một lưới đã giải cho người trong nhà.",
+   "hay_nham": "Vội nên viết trùng số. Sửa: soát ô vừa điền theo ba hướng.",
+   "xong_khi": "Con tự giải đúng ít nhất 2 trong 3 lưới. Cộng các buổi trước, con đã xong 5 lưới.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Bản đồ lưới 9x9",
+   "muc_tieu": "Con đọc đúng hàng, cột, ô 3x3 và giải được lưới nhiều số.",
+   "khoi_dong": "Bố mẹ đọc hàng mấy cột mấy, con chỉ đúng ô.",
+   "bai_moi": [
+    "Lưới 9x9 dùng số 1 đến 9, có 9 ô vuông 3x3.",
+    "Luật không đổi: mỗi hàng, cột, ô 3x3 có mỗi số đúng một lần.",
+    "Chia lưới thành ba dải ngang để đỡ rối."
+   ],
+   "luyen": {
+    "ten": "Lưới lớn đầu tiên",
+    "lam": [
+     "Chép cẩn thận, soát lại đề từng hàng. Lưới L: 8 3 6 _ 5 4 _ 1 _, _ _ 1 3 _ 8 _ 2 5, 2 5 4 7 1 _ 3 _ _, 1 _ 8 5 _ 3 _ 4 6, 3 6 5 9 _ 7 _ 8 _, _ _ _ 1 _ 6 _ _ 3, 6 _ 3 4 _ _ _ 5 _, _ 2 7 8 _ 1 6 9 4, 4 8 _ 6 7 _ _ 3 2.",
+     "Bắt đầu từ hàng, cột, ô 3x3 có nhiều số nhất. Chưa xong thì đánh dấu để làm tiếp.",
+     "Đáp án (bố mẹ che lại): L là 8 3 6 2 5 4 7 1 9, 7 9 1 3 6 8 4 2 5, 2 5 4 7 1 9 3 6 8, 1 7 8 5 2 3 9 4 6, 3 6 5 9 4 7 2 8 1, 9 4 2 1 8 6 5 7 3, 6 1 3 4 9 2 8 5 7, 5 2 7 8 3 1 6 9 4, 4 8 9 6 7 5 1 3 2."
+    ]
+   },
+   "xem_lai": "Chỗ nào trong lưới lớn làm con rối nhất?",
+   "viec_ve_nha": "Nếu chưa xong, điền thêm vài ô trong 5–10 phút.",
+   "hay_nham": "Chép đề lệch cột. Sửa: kẻ đậm hai đường chia mỗi chiều rồi mới chép.",
+   "xong_khi": "Con chép đúng đề và điền đúng ít nhất 20 ô.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Quét từng số qua ba ô",
+   "muc_tieu": "Con dùng hai hàng đã có một số để tìm chỗ cho số đó ở ô thứ ba.",
+   "khoi_dong": "Chọn số 1, con đếm xem lưới L có bao nhiêu số 1.",
+   "bai_moi": [
+    "Xét ba ô 3x3 nằm cạnh nhau.",
+    "Hai ô đã có số 7 thì hai hàng ấy hết chỗ cho số 7.",
+    "Ô thứ ba chỉ còn hàng còn lại. Làm tương tự theo cột."
+   ],
+   "luyen": {
+    "ten": "Quét số",
+    "lam": [
+     "Con quét lần lượt số 1 đến 9 rồi quét lại vòng nữa. Lưới M: 3 _ _ 1 4 2 _ _ _, _ 6 _ _ 3 _ 2 8 4, _ 4 2 _ 8 _ _ _ 1, _ 3 7 _ 1 _ _ _ 6, 2 1 _ 9 7 6 _ 5 3, _ _ _ 4 2 3 _ _ 7, _ _ 6 _ 5 1 _ _ _, 8 7 5 _ 9 4 1 6 _, 1 _ _ 7 _ 8 5 4 _.",
+     "Mỗi lần tìm được, dùng ngón tay vạch hai đường chặn cho bố mẹ xem.",
+     "Đáp án (bố mẹ che lại): M là 3 8 9 1 4 2 6 7 5, 7 6 1 5 3 9 2 8 4, 5 4 2 6 8 7 3 9 1, 9 3 7 8 1 5 4 2 6, 2 1 4 9 7 6 8 5 3, 6 5 8 4 2 3 9 1 7, 4 9 6 2 5 1 7 3 8, 8 7 5 3 9 4 1 6 2, 1 2 3 7 6 8 5 4 9."
+    ]
+   },
+   "xem_lai": "Số nào tìm được nhiều chỗ nhất?",
+   "viec_ve_nha": "Làm tiếp các ô còn trống của lưới M.",
+   "hay_nham": "Chỉ quét một vòng rồi bỏ. Sửa: điền thêm được số nào thì quét lại.",
+   "xong_khi": "Con tìm được ít nhất 5 ô bằng cách quét.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Ô một số trên lưới lớn",
+   "muc_tieu": "Con tìm ô mà tám số kia đã bị loại.",
+   "khoi_dong": "Đếm từ 1 đến 9, bố mẹ bỏ hai số, con tìm.",
+   "bai_moi": [
+    "Chọn ô nằm ở chỗ đông số.",
+    "Gạch các số thấy ở hàng, cột, ô 3x3.",
+    "Còn đúng một số thì điền, rồi xét các ô bên cạnh."
+   ],
+   "luyen": {
+    "ten": "Gạch dãy chín số",
+    "lam": [
+     "Viết 1 đến 9 ra lề, gạch dần cho từng ô đáng ngờ. Lưới N: _ _ 1 _ 3 _ 9 _ _, 3 _ _ _ 9 _ _ 4 8, 4 8 _ _ 1 _ _ _ 3, _ 4 _ _ 7 1 2 3 _, _ 1 7 _ _ 3 _ 6 4, 2 6 _ _ _ _ 5 _ _, _ _ _ _ 8 4 7 9 1, _ _ 8 9 _ _ _ _ 5, 7 9 4 _ 5 2 3 8 _.",
+     "Dùng thêm cách quét khi gạch mãi không ra.",
+     "Đáp án (bố mẹ che lại): N là 6 7 1 4 3 8 9 5 2, 3 5 2 7 9 6 1 4 8, 4 8 9 2 1 5 6 7 3, 8 4 5 6 7 1 2 3 9, 9 1 7 5 2 3 8 6 4, 2 6 3 8 4 9 5 1 7, 5 2 6 3 8 4 7 9 1, 1 3 8 9 6 7 4 2 5, 7 9 4 1 5 2 3 8 6."
+    ]
+   },
+   "xem_lai": "Con chọn ô để xét bằng cách nào?",
+   "viec_ve_nha": "Chọn một ô đã giải, giải thích lại cho bố mẹ.",
+   "hay_nham": "Xét ô ở chỗ quá trống. Sửa: chọn ô có hàng, cột nhiều số.",
+   "xong_khi": "Con điền được lưới N, sai không quá 2 ô và tự sửa được.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Ghi số nhỏ làm nháp",
+   "muc_tieu": "Con ghi các số còn có thể vào góc ô và nhớ gạch khi đã dùng.",
+   "khoi_dong": "Mỗi người nói hai số còn thiếu của một hàng trên lưới cũ.",
+   "bai_moi": [
+    "Số nháp viết nhỏ, viết chì, ở góc ô.",
+    "Chỉ ghi khi ô còn 2 hoặc 3 khả năng.",
+    "Điền chắc một số thì gạch số nháp đó trong hàng, cột, ô 3x3."
+   ],
+   "luyen": {
+    "ten": "Nháp gọn",
+    "lam": [
+     "Quét trước, ghi nháp sau. Lưới O: 7 _ 6 _ _ 5 9 _ 1, _ _ 4 _ _ _ _ 3 7, 1 3 _ 8 _ _ 5 2 6, _ 7 _ _ _ 9 4 _ _, 4 9 2 _ 8 6 7 1 _, 5 _ _ 7 _ 2 _ 9 _, _ _ 1 4 6 8 3 _ _, 3 6 _ 9 _ _ _ _ _, _ _ _ _ _ _ 1 _ _.",
+     "Sau mỗi số điền chắc, con dọn nháp liên quan.",
+     "Đáp án (bố mẹ che lại): O là 7 8 6 3 2 5 9 4 1, 2 5 4 6 9 1 8 3 7, 1 3 9 8 7 4 5 2 6, 6 7 8 1 3 9 4 5 2, 4 9 2 5 8 6 7 1 3, 5 1 3 7 4 2 6 9 8, 9 2 1 4 6 8 3 7 5, 3 6 5 9 1 7 2 8 4, 8 4 7 2 5 3 1 6 9."
+    ]
+   },
+   "xem_lai": "Số nháp giúp con thấy điều gì?",
+   "viec_ve_nha": "Kiểm nháp của một ô 3x3 xem còn sót gì.",
+   "hay_nham": "Ghi nháp rồi quên gạch. Sửa: điền số xong thì gạch ngay.",
+   "xong_khi": "Con giải lưới O, nháp không còn số đã dùng trong cùng hàng.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Số một chỗ trên hàng và cột",
+   "muc_tieu": "Con xét một hàng hoặc cột để tìm chỗ duy nhất của một số.",
+   "khoi_dong": "Nhắc lại cách làm ở buổi 6 bằng lời của con.",
+   "bai_moi": [
+    "Chọn hàng hoặc cột còn thiếu ít số.",
+    "Với từng số thiếu, loại ô bị chặn bởi cột, hàng hoặc ô 3x3.",
+    "Trong nháp, số chỉ xuất hiện một lần ở hàng thì điền."
+   ],
+   "luyen": {
+    "ten": "Soi hàng soi cột",
+    "lam": [
+     "Lưới này cần cách soi hàng, cột hoặc ô mới qua được. Lưới P: _ _ 4 _ 2 _ 1 _ _, _ 3 6 7 4 _ 2 _ _, _ _ _ 3 _ _ _ 4 6, _ _ _ 5 3 4 _ _ _, 2 4 8 _ _ _ _ _ _, 3 _ 5 _ 7 2 6 1 _, _ _ 3 _ 5 _ _ _ 9, _ _ 9 4 _ 8 _ 3 2, 8 _ _ _ _ 3 _ _ _.",
+     "Khoanh những ô con tìm được bằng cách soi.",
+     "Đáp án (bố mẹ che lại): P là 7 8 4 6 2 5 1 9 3, 9 3 6 7 4 1 2 8 5, 5 2 1 3 8 9 7 4 6, 1 6 7 5 3 4 9 2 8, 2 4 8 1 9 6 3 5 7, 3 9 5 8 7 2 6 1 4, 4 1 3 2 5 7 8 6 9, 6 7 9 4 1 8 5 3 2, 8 5 2 9 6 3 4 7 1."
+    ]
+   },
+   "xem_lai": "Ô nào trông nhiều khả năng mà lại điền được?",
+   "viec_ve_nha": "Giải tiếp phần còn lại, nghỉ khi thấy mỏi.",
+   "hay_nham": "Chỉ soi ô 3x3, bỏ quên hàng và cột. Sửa: soi lần lượt cả ba loại.",
+   "xong_khi": "Con khoanh được ít nhất 2 ô tìm theo cách soi.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Cặp số đi đôi",
+   "muc_tieu": "Con nhận ra hai ô cùng chỉ nhận đúng hai số và loại hai số đó ở ô khác.",
+   "khoi_dong": "Tìm một hàng trong lưới cũ còn đúng hai ô trống.",
+   "bai_moi": [
+    "Hai ô cùng hàng chỉ nhận được 2 hoặc 6 thì hai số ấy thuộc về hai ô đó.",
+    "Các ô khác trong hàng được gạch 2 và 6.",
+    "Cột và ô 3x3 cũng dùng được cách này."
+   ],
+   "luyen": {
+    "ten": "Bắt cặp ở hàng 8",
+    "lam": [
+     "Lưới này đã giải dở. Lưới Q: _ _ 1 9 5 3 2 8 4, 3 _ _ 7 2 4 1 9 6, 4 9 2 6 1 8 _ _ _, 8 _ _ 2 6 5 3 1 9, 1 _ _ 3 9 7 8 4 2, _ _ _ 4 8 1 6 5 7, 5 _ _ 1 3 _ 4 6 8, _ _ _ 5 7 _ 9 _ 1, _ 1 _ 8 4 _ _ _ _.",
+     "Ở hàng 8, con tìm hai ô chỉ nhận 2 hoặc 6. Đó là ô ở cột 1 và cột 6.",
+     "Gạch 2 và 6, xem ô hàng 8 cột 8 còn số mấy. Đó là số 3. Rồi giải tiếp.",
+     "Đáp án (bố mẹ che lại): Q là 7 6 1 9 5 3 2 8 4, 3 8 5 7 2 4 1 9 6, 4 9 2 6 1 8 5 7 3, 8 7 4 2 6 5 3 1 9, 1 5 6 3 9 7 8 4 2, 2 3 9 4 8 1 6 5 7, 5 2 7 1 3 9 4 6 8, 6 4 8 5 7 2 9 3 1, 9 1 3 8 4 6 7 2 5."
+    ]
+   },
+   "xem_lai": "Cặp số giúp mở được ô nào?",
+   "viec_ve_nha": "Giải nốt lưới Q nếu còn ô trống.",
+   "hay_nham": "Thấy hai số giống nhau ở hai ô khác hàng mà coi là cặp. Sửa: hai ô phải cùng hàng, cột hoặc ô 3x3.",
+   "xong_khi": "Con giải thích được vì sao ô hàng 8 cột 8 là số 3.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự giải một lưới 9x9 dễ, không gợi ý.",
+   "khoi_dong": "Con tự kể các cách đã học và chọn cách dùng trước.",
+   "bai_moi": [
+    "Thứ tự nên thử: quét số, ô một số, số một chỗ, rồi ghi nháp.",
+    "Soát cả lưới trước khi nói đã xong."
+   ],
+   "luyen": {
+    "ten": "Lưới tự giải",
+    "lam": [
+     "Con giải, được nghỉ giữa chừng. Lưới R: 1 2 _ 9 5 _ _ 3 _, _ 4 _ 1 _ _ 7 _ 6, _ 3 _ _ 8 _ _ 1 _, 5 _ 4 3 _ 7 _ 2 _, 3 _ _ 6 _ _ 4 _ 5, _ 9 6 _ 4 8 3 _ _, 7 _ 1 _ 6 9 _ _ 3, 9 6 _ _ _ 5 _ 8 7, 4 _ _ _ 7 _ 2 6 9.",
+     "Con tự soát 9 hàng, 9 cột, 9 ô 3x3.",
+     "Đáp án (bố mẹ che lại): R là 1 2 7 9 5 6 8 3 4, 8 4 9 1 2 3 7 5 6, 6 3 5 7 8 4 9 1 2, 5 1 4 3 9 7 6 2 8, 3 7 8 6 1 2 4 9 5, 2 9 6 5 4 8 3 7 1, 7 8 1 2 6 9 5 4 3, 9 6 2 4 3 5 1 8 7, 4 5 3 8 7 1 2 6 9."
+    ]
+   },
+   "xem_lai": "Cách nào con dùng tự nhiên nhất? Cách nào còn lúng túng?",
+   "viec_ve_nha": "Nếu con muốn, giải thêm lưới S. Lưới S: 4 2 3 5 _ _ 7 _ 8, 5 _ _ _ 9 _ 2 _ _, 6 8 _ _ _ _ _ _ _, _ _ 1 2 3 _ 9 _ 5, _ 4 _ 6 5 _ 1 _ _, 3 _ 5 _ 8 4 _ _ _, _ _ _ _ _ 1 _ 7 6, _ 7 _ 9 6 5 8 _ _, _ _ _ 8 7 _ _ 1 _. Đáp án (bố mẹ che lại): S là 4 2 3 5 1 6 7 9 8, 5 1 7 3 9 8 2 6 4, 6 8 9 7 4 2 3 5 1, 8 6 1 2 3 7 9 4 5, 7 4 2 6 5 9 1 8 3, 3 9 5 1 8 4 6 2 7, 9 3 8 4 2 1 5 7 6, 1 7 4 9 6 5 8 3 2, 2 5 6 8 7 3 4 1 9.",
+   "hay_nham": "Sai một ô rồi xóa cả lưới. Sửa: tìm hai số trùng, xóa từ đó.",
+   "xong_khi": "Con giải đúng lưới R. Cộng lưới tập đã xong, con có ít nhất 3 lưới 9x9.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Sudoku Academy, MySudokuWorld",
+   "vai_tro": "chinh",
+   "link": "https://www.mysudokuworld.com/academy/learn",
+   "lay_gi": "Thứ tự: luật, quét, ô một số, số một chỗ, cặp số; bài 5–20 phút."
+  },
+  {
+   "ten": "Sudoku in the classroom, Sudoku-Land",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.sudoku-land.com/en/sudoku-in-the-classroom.html",
+   "lay_gi": "Cỡ lưới theo tuổi, buổi mẫu 20 phút, để con giải thích lý do."
+  },
+  {
+   "ten": "Sudoku for Kids 4x4 and 6x6, LessonKind",
+   "vai_tro": "doi_chieu",
+   "link": "https://lessonkind.pages.dev/resources/sudoku-for-kids-4x4-and-6x6.pdf",
+   "lay_gi": "Đi từ 4x4 sang 6x6."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Sudoku, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Sudoku"
+  }
+ ],
+ "ai_soan": "Toàn bộ lưới số và đáp án (kiểm bằng máy: mỗi lưới đúng một lời giải), lời hướng dẫn, trò khởi động, buổi kiểm tra, số phút, số buổi, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Ngồi bàn đủ sáng, lưới kẻ to, mắt cách giấy khoảng một cẳng tay.",
+   "Khen cách nghĩ và việc thử lại, không bấm giờ để thúc.",
+   "Con hỏi thì gợi chỗ nên nhìn, đừng điền hộ.",
+   "Bút chì gọt nhọn để xa em nhỏ."
+  ],
+  "dung_khi": [
+   "Con dụi mắt, kêu mỏi đầu hoặc ngọ nguậy liên tục.",
+   "Con bực, vò giấy: cất lại, hôm sau làm tiếp từ chỗ dở."
+  ],
+  "ghi_chu": "Rủi ro thật là mỏi mắt, ngồi lâu và bực vì bí. Nghỉ trước khi con cáu, không ép giải cho xong."
+ },
+ "kiem_nguon": "Khóa chính có 20 bài kèm số phút, cho mọi lứa, do một trang cá nhân về sudoku phát hành; chỉ lấy các bài đầu. Thứ tự cỡ lưới theo tuổi lấy từ khóa đối chiếu. Chưa tìm được khóa của trường hay liên đoàn cho trẻ. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

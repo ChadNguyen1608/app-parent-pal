@@ -1,0 +1,564 @@
+{
+ "ma": "GA-HD02-06-mac-dinh-1",
+ "bien_the": "HD02-06:mac_dinh",
+ "ten": "Thám tử tin tức và quảng cáo, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con cùng bố mẹ soi tin, bao bì, quảng cáo: ai nói, muốn gì, bằng chứng đâu, nơi khác nói sao.",
+  "lich_su": "Năm 1865, Gia Định Báo ra đời ở Sài Gòn. Đây là tờ báo tiếng Việt bằng chữ quốc ngữ đầu tiên.",
+  "vi_sao": "Con tập dừng lại kiểm tra trước khi tin, trước khi đòi mua hay chuyển tiếp.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Tờ rơi, bao bì, báo, sách, bút màu, thẻ giấy.",
+    "choi_voi": "Bố mẹ và con."
+   },
+   {
+    "kieu": "Online (trang tin, công cụ tìm kiếm)",
+    "can": "Máy của bố mẹ để tra thêm nguồn.",
+    "choi_voi": "Bố mẹ ngồi cạnh."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "9–11": 3,
+    "12–18": 4
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "9–11": 5,
+    "12–18": 8
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "9–11": 9,
+    "12–18": 13
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "9–11": 3,
+    "12–18": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 9,
+   "den": 11,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ đọc cùng và gợi ý. Dùng đồ giấy là chính."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự tra thêm nguồn, làm thêm phần \"Từ 12 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì thử lại với hai mẩu tin khác.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tin hay quảng cáo",
+   "giai_doan": "HD02-06:mac_dinh#1",
+   "muc_tieu": "Con phân biệt tin, ý kiến, quảng cáo và nhận ra mánh lôi kéo.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Đố nhau tìm quảng cáo trên đường, trong siêu thị.",
+   "xong_khi": "Con xếp đúng ít nhất 4 trong 5 mẩu mới và nêu dấu hiệu."
+  },
+  {
+   "so": 2,
+   "ten": "Ai nói và bằng chứng đâu",
+   "giai_doan": "HD02-06:mac_dinh#2",
+   "muc_tieu": "Con hỏi được ai viết, họ được gì, bằng chứng nào.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Trò \"dựa vào đâu\": một người nói quá, người kia đòi bằng chứng.",
+   "xong_khi": "Con lập được hồ sơ một mẩu đủ bốn ô."
+  },
+  {
+   "so": 3,
+   "ten": "Xem nơi khác nói gì",
+   "giai_doan": "HD02-06:mac_dinh#3",
+   "muc_tieu": "Con tự tra nguồn khác rồi mới kết luận.",
+   "buoi": [
+    11,
+    16
+   ],
+   "buoi_choi": "Trò tin thật hay đùa từ các chuyện trong sách khoa học thiếu nhi.",
+   "xong_khi": "Con làm đủ bốn việc thám tử với ít nhất 4 trong 5 mẩu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Tin, ý kiến hay quảng cáo",
+   "muc_tieu": "Con xếp được mẩu thông tin vào ba loại: tin, ý kiến, quảng cáo.",
+   "khoi_dong": "Bố mẹ nói 3 câu về bữa tối, con đoán câu nào là sở thích.",
+   "bai_moi": [
+    "Tin kể việc đã xảy ra, kiểm được.",
+    "Ý kiến là điều một người nghĩ hoặc thích.",
+    "Quảng cáo muốn mình mua, bấm hoặc làm gì đó."
+   ],
+   "luyen": {
+    "ten": "Xếp ba giỏ",
+    "lam": [
+     "Viết 9 câu lên thẻ.",
+     "Con xếp vào ba giỏ.",
+     "Nói dấu hiệu giúp nhận ra ở 3 thẻ."
+    ]
+   },
+   "xem_lai": "Thẻ nào khó xếp nhất?",
+   "viec_ve_nha": "Tìm một quảng cáo ở nhà hoặc ngoài đường.",
+   "hay_nham": "Nghĩ cứ in trên giấy là tin. Sửa: hỏi \"mẩu này muốn mình làm gì\".",
+   "xong_khi": "Xếp đúng ít nhất 7 trong 9 thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Soi bao bì",
+   "muc_tieu": "Con chỉ được chữ, hình, màu dùng để lôi kéo trên bao bì.",
+   "khoi_dong": "Nhìn một hộp sữa hoặc gói bánh 5 giây rồi úp lại, kể điều nhớ.",
+   "bai_moi": [
+    "Chữ to thường là điều người bán muốn mình thấy.",
+    "Chữ nhỏ có thể nói thêm điều kiện.",
+    "Hình trên bao có thể khác đồ bên trong."
+   ],
+   "luyen": {
+    "ten": "Khoanh chỗ câu khách",
+    "lam": [
+     "Khoanh chữ to, hình vẽ, quà tặng.",
+     "Đọc chữ nhỏ cùng bố mẹ.",
+     "So hình ngoài với đồ thật.",
+     "Từ 12 tuổi: viết lại mặt bao chỉ bằng điều kiểm được."
+    ]
+   },
+   "xem_lai": "Điều gì làm con muốn mua?",
+   "viec_ve_nha": "Soi thêm một bao bì khác.",
+   "hay_nham": "Kết luận món đó là đồ xấu. Sửa: chỉ nói quảng cáo làm gì, không chê món ăn.",
+   "xong_khi": "Chỉ được 3 cách lôi kéo.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Quảng cáo không giống quảng cáo",
+   "muc_tieu": "Con nhận ra lời giới thiệu được trả tiền trong video hay bài viết.",
+   "khoi_dong": "Con kể một người trên video từng khen một món đồ.",
+   "bai_moi": [
+    "Người khen có thể được tiền hoặc được tặng đồ.",
+    "Dấu hiệu: chữ tài trợ, hợp tác, mã giảm giá, đường link mua.",
+    "Không thấy chữ tài trợ chưa chắc là không có."
+   ],
+   "luyen": {
+    "ten": "Hai lời khen",
+    "lam": [
+     "Bố mẹ viết hai đoạn khen cùng một cái bút, một đoạn có mã giảm giá.",
+     "Con gạch dấu hiệu bán hàng.",
+     "Xem cùng một video ngắn bố mẹ chọn, tìm chữ tài trợ."
+    ]
+   },
+   "xem_lai": "Người khen được gì?",
+   "viec_ve_nha": "Để ý một lần quảng cáo chen vào trò chơi hoặc video.",
+   "hay_nham": "Tin vì người đó vui tính. Sửa: tách câu \"mình thích người này\" với \"món này tốt\".",
+   "xong_khi": "Nêu được 2 dấu hiệu của lời khen có trả tiền.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Mánh làm mình vội",
+   "muc_tieu": "Con gọi tên được ba mánh: sắp hết, ai cũng dùng, cho không.",
+   "khoi_dong": "Bố mẹ rao đùa một món đồ, con đoán bố mẹ đang dùng mánh gì.",
+   "bai_moi": [
+    "Giục \"chỉ hôm nay\" để mình không kịp nghĩ.",
+    "\"Ai cũng có\" làm mình sợ bị bỏ lại.",
+    "Quà miễn phí có thể đổi bằng tiền hoặc thông tin."
+   ],
+   "luyen": {
+    "ten": "Đóng vai người bán",
+    "lam": [
+     "Con viết lời rao dùng một mánh.",
+     "Bố mẹ đoán mánh.",
+     "Đổi vai.",
+     "Từ 12 tuổi: nói cách tự chậm lại trước khi mua."
+    ]
+   },
+   "xem_lai": "Mánh nào dễ làm con xiêu nhất?",
+   "viec_ve_nha": "Khi muốn một món, chờ một ngày rồi nói lại.",
+   "hay_nham": "Nghĩ mình không bao giờ bị dụ. Sửa: kể một lần người lớn cũng từng mắc.",
+   "xong_khi": "Gọi đúng 3 mánh trong 3 lời rao.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con phân loại mẩu mới và giải thích bằng dấu hiệu.",
+   "khoi_dong": "Con kể lại ba giỏ và ba mánh.",
+   "bai_moi": [
+    "Một mẩu có thể vừa đưa tin vừa quảng cáo.",
+    "Không chắc thì ghi \"chưa rõ\" và nói cần xem thêm gì."
+   ],
+   "luyen": {
+    "ten": "Năm mẩu chưa gặp",
+    "lam": [
+     "Bố mẹ đưa 5 mẩu giấy hoặc ảnh chụp sẵn.",
+     "Con phân loại và chỉ dấu hiệu.",
+     "Con làm một quảng cáo và một lời nhận xét trung thực về cùng món đồ."
+    ]
+   },
+   "xem_lai": "Hai bản khác nhau chỗ nào?",
+   "viec_ve_nha": "Dán quảng cáo của con lên tủ, đố cả nhà tìm mánh.",
+   "hay_nham": "Đoán cho nhanh. Sửa: mỗi mẩu phải chỉ được một dấu hiệu.",
+   "xong_khi": "Đúng ít nhất 4 trong 5 mẩu, có nêu dấu hiệu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Ai đứng sau tin này",
+   "muc_tieu": "Con tìm được người viết, nơi đăng, ngày đăng.",
+   "khoi_dong": "Bố mẹ đọc một câu, con hỏi lại \"ai nói\".",
+   "bai_moi": [
+    "Trước khi tin, hỏi ai viết và họ biết từ đâu.",
+    "Xem mục giới thiệu, tên tác giả, ngày.",
+    "Không tìm ra ai viết cũng là một điều đáng ghi."
+   ],
+   "luyen": {
+    "ten": "Phiếu lý lịch",
+    "lam": [
+     "Chọn một bài báo hoặc trang sách.",
+     "Điền ai viết, ai đăng, ngày nào.",
+     "Làm lại với một tin nhắn chuyển tiếp không tên."
+    ]
+   },
+   "xem_lai": "Mẩu nào có nhiều thông tin về người viết hơn?",
+   "viec_ve_nha": "Tìm tên người viết trong một cuốn sách ở nhà.",
+   "hay_nham": "Thấy nhiều lượt thích là tin. Sửa: lượt thích không cho biết ai viết.",
+   "xong_khi": "Điền đủ phiếu cho hai mẩu, biết ghi \"không tìm thấy\".",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Họ được gì khi mình tin",
+   "muc_tieu": "Con nói được một lợi ích của người đưa thông tin.",
+   "khoi_dong": "Con đoán vì sao cửa hàng phát tờ rơi miễn phí.",
+   "bai_moi": [
+    "Người nói có thể muốn bán, muốn lượt xem, muốn giúp.",
+    "Có lợi ích không đồng nghĩa nói sai, chỉ cần kiểm kỹ hơn."
+   ],
+   "luyen": {
+    "ten": "Ba người cùng nói về một món",
+    "lam": [
+     "Bố mẹ viết lời của người bán, người đã mua, người thử nghiệm độc lập.",
+     "Con ghi mỗi người được gì.",
+     "Chọn người mình muốn hỏi thêm và nói lý do. Từ 12 tuổi: tìm mục quảng cáo hoặc nhà tài trợ trên một trang thật."
+    ]
+   },
+   "xem_lai": "Ai được lợi nhiều nhất?",
+   "viec_ve_nha": "Hỏi bố mẹ một lần bố mẹ nghe người bán mà phải hỏi thêm.",
+   "hay_nham": "Có lợi ích là kết luận nói dối. Sửa: nói \"cần kiểm thêm\".",
+   "xong_khi": "Nêu đúng lợi ích của cả ba người.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Bằng chứng đâu",
+   "muc_tieu": "Con tách được điều được khẳng định và bằng chứng đi kèm.",
+   "khoi_dong": "Bố mẹ nói \"con mèo nhà bên biết đếm\", con hỏi muốn thấy gì mới tin.",
+   "bai_moi": [
+    "Khẳng định là điều người ta nói là đúng.",
+    "Bằng chứng là thứ cho mình kiểm: số đo, ảnh gốc, nguồn.",
+    "Chữ \"khoa học chứng minh\" chưa phải bằng chứng."
+   ],
+   "luyen": {
+    "ten": "Gạch hai màu",
+    "lam": [
+     "Lấy một quảng cáo hoặc bài ngắn.",
+     "Gạch xanh điều khẳng định, gạch đỏ bằng chứng.",
+     "Đánh dấu khẳng định không có gì đỡ."
+    ]
+   },
+   "xem_lai": "Khẳng định nào trơ trọi?",
+   "viec_ve_nha": "Nghe một câu quảng cáo và hỏi \"dựa vào đâu\".",
+   "hay_nham": "Coi lời một người kể là đủ. Sửa: hỏi có đo hay có nhiều trường hợp không.",
+   "xong_khi": "Chỉ đúng khẳng định và bằng chứng trong một mẩu.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bằng chứng mạnh hay yếu",
+   "muc_tieu": "Con xếp được ba loại bằng chứng từ yếu đến mạnh.",
+   "khoi_dong": "Con đoán: một bạn thử và cả trường thử, cái nào đáng tin hơn.",
+   "bai_moi": [
+    "Nghe kể lại thì yếu.",
+    "Tự đo, thử nhiều lần thì mạnh hơn.",
+    "Ảnh, video có thể bị cắt hoặc chỉnh, cần xem bản gốc."
+   ],
+   "luyen": {
+    "ten": "Thử máy bay giấy",
+    "lam": [
+     "Gấp hai kiểu máy bay.",
+     "Phóng mỗi kiểu 1 lần rồi đoán.",
+     "Phóng thêm 5 lần, ghi khoảng cách, so lại.",
+     "Từ 12 tuổi: nói điều gì còn làm phép thử chưa công bằng."
+    ]
+   },
+   "xem_lai": "Một lần thử có đủ không?",
+   "viec_ve_nha": "Tìm một ảnh trong báo và đọc chú thích.",
+   "hay_nham": "Có ảnh là có thật. Sửa: hỏi ảnh chụp ở đâu, khi nào.",
+   "xong_khi": "Xếp đúng kể lại, một lần thử, nhiều lần thử.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Nhìn lại chặng 2",
+   "muc_tieu": "Con tự hỏi đủ ai viết, được gì, bằng chứng đâu với một mẩu mới.",
+   "khoi_dong": "Con đọc ba câu hỏi thám tử đã học.",
+   "bai_moi": [
+    "Ghi cả điều chưa biết vào kết luận.",
+    "Đi theo thứ tự: ai viết, họ được gì, dựa vào đâu."
+   ],
+   "luyen": {
+    "ten": "Hồ sơ một vụ",
+    "lam": [
+     "Bố mẹ chọn một bài quảng bá đồ dùng học tập.",
+     "Con điền ai, được gì, khẳng định, bằng chứng.",
+     "Con trình bày 2 phút, bố mẹ hỏi một câu."
+    ]
+   },
+   "xem_lai": "Còn thiếu gì để chắc hơn?",
+   "viec_ve_nha": "Cất hồ sơ để so ở chặng sau.",
+   "hay_nham": "Chỉ nói đúng hoặc sai. Sửa: nói thêm vì sao và chắc tới đâu.",
+   "xong_khi": "Hồ sơ đủ bốn ô, có một điều chưa biết.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Nơi khác nói gì",
+   "muc_tieu": "Con tìm được nguồn thứ hai cho một điều nghe được.",
+   "khoi_dong": "Con đoán một chuyện về con vật đúng hay sai, ghi lại để kiểm.",
+   "bai_moi": [
+    "Một nơi nói chưa đủ.",
+    "Nguồn thứ hai nên độc lập, không chép lại nguồn đầu.",
+    "Sách, cơ quan chính thức, báo lớn là chỗ nên tìm."
+   ],
+   "luyen": {
+    "ten": "Kiểm chuyện con vật",
+    "lam": [
+     "Chọn một câu, ví dụ loài voi sợ chuột.",
+     "Tìm trong sách hoặc cùng bố mẹ tra hai nơi.",
+     "Ghi hai nơi nói gì, giống hay khác."
+    ]
+   },
+   "xem_lai": "Đoán ban đầu của con có đổi không?",
+   "viec_ve_nha": "Kiểm một điều người nhà vẫn kể.",
+   "hay_nham": "Hai trang giống hệt câu chữ tính là hai nguồn. Sửa: xem trang nào chép của trang nào.",
+   "xong_khi": "Có hai nguồn độc lập cho một câu.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Đọc ngang",
+   "muc_tieu": "Con rời trang đang xem để tra xem trang đó là ai.",
+   "khoi_dong": "Bố mẹ đưa tên một trang, con đoán trang làm gì chỉ từ tên.",
+   "bai_moi": [
+    "Người kiểm tin giỏi mở tab khác để hỏi về trang.",
+    "Trang tự giới thiệu mình đẹp chưa nói lên nhiều.",
+    "Đọc lướt vài kết quả trước khi bấm."
+   ],
+   "luyen": {
+    "ten": "Điều tra một trang",
+    "lam": [
+     "Bố mẹ chọn trang an toàn.",
+     "Con đọc mục giới thiệu và ghi ấn tượng.",
+     "Mở tab mới, gõ tên trang kèm chữ \"là ai\".",
+     "So hai ấn tượng."
+    ]
+   },
+   "xem_lai": "Đọc nơi khác có đổi ý con không?",
+   "viec_ve_nha": "Nói cho người nhà đọc ngang là gì.",
+   "hay_nham": "Ở mãi trên trang, chấm theo giao diện. Sửa: đi ra ngoài sau một phút.",
+   "xong_khi": "Nêu được điều biết thêm về trang từ nguồn khác.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Đọc dọc và đọc ngang",
+   "muc_tieu": "Con so hai cách kiểm trên cùng một trang và chọn cách hiệu quả hơn.",
+   "khoi_dong": "Nhắc lại các bước đọc ngang.",
+   "bai_moi": [
+    "Đọc dọc là kéo xem hết một trang.",
+    "Đọc ngang là hỏi nơi khác về trang đó.",
+    "Chọn kết quả tìm kiếm theo người đăng, không chỉ theo thứ tự."
+   ],
+   "luyen": {
+    "ten": "Cuộc đua hai cách",
+    "lam": [
+     "Bố mẹ đọc dọc trang trong 3 phút, con đọc ngang.",
+     "So ai biết nhiều hơn về người làm trang.",
+     "Đổi vai với trang thứ hai. Từ 12 tuổi: chọn 2 kết quả đáng mở và giải thích."
+    ]
+   },
+   "xem_lai": "Khi nào vẫn cần đọc kỹ trong trang?",
+   "viec_ve_nha": "Dạy một người nhà thử một lần.",
+   "hay_nham": "Bấm ngay kết quả đầu tiên, kể cả ô quảng cáo. Sửa: tìm chữ \"tài trợ\" trước khi bấm.",
+   "xong_khi": "Nói được một ưu điểm của đọc ngang bằng ví dụ vừa làm.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Ảnh cũ, chuyện mới",
+   "muc_tieu": "Con kiểm được ảnh có đúng với chuyện đi kèm không.",
+   "khoi_dong": "Con đặt ba chú thích khác nhau cho một ảnh gia đình.",
+   "bai_moi": [
+    "Ảnh thật có thể bị gắn chuyện sai.",
+    "Hỏi chụp ở đâu, khi nào, ai chụp.",
+    "Tìm bằng hình ảnh có thể cho thấy nơi đăng sớm hơn."
+   ],
+   "luyen": {
+    "ten": "Ghép chú thích",
+    "lam": [
+     "Bố mẹ lấy một ảnh phong cảnh công khai, kèm chú thích sai.",
+     "Con tìm manh mối trong ảnh.",
+     "Cùng tra bằng hình, không dùng ảnh người nhà.",
+     "Viết lại chú thích đúng mức biết được."
+    ]
+   },
+   "xem_lai": "Chi tiết nào làm con nghi?",
+   "viec_ve_nha": "Xem lại một ảnh cũ, hỏi người nhà chụp khi nào.",
+   "hay_nham": "Thấy ảnh rõ nét là tin chuyện. Sửa: tách ảnh với chữ.",
+   "xong_khi": "Nêu được ảnh cho biết gì và không cho biết gì.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Một chuyện, nhiều góc nhìn",
+   "muc_tieu": "Con kể lại một chuyện từ ba người liên quan và tìm phần bị bỏ sót.",
+   "khoi_dong": "Bố mẹ và con tả cùng một căn phòng từ hai chỗ ngồi.",
+   "bai_moi": [
+    "Mỗi người thấy một phần.",
+    "Tiêu đề giật gân có thể bỏ mất phần quan trọng."
+   ],
+   "luyen": {
+    "ten": "Chuyện sân chơi",
+    "lam": [
+     "Bố mẹ viết tiêu đề giả định: công viên cấm thả diều.",
+     "Con đóng trẻ con, người đi bộ, người quản lý.",
+     "Liệt kê điều cần hỏi thêm.",
+     "Viết lại tiêu đề bình tĩnh hơn."
+    ]
+   },
+   "xem_lai": "Tiêu đề mới bớt điều gì?",
+   "viec_ve_nha": "Đọc một tiêu đề và đoán phần còn thiếu, rồi đọc cả bài.",
+   "hay_nham": "Đọc tiêu đề đã kết luận. Sửa: đọc hết bài mới nói.",
+   "xong_khi": "Nêu được 3 góc nhìn và một điều còn thiếu.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Vụ án lớn",
+   "muc_tieu": "Con kiểm năm mẩu và kết luận tin được tới đâu.",
+   "khoi_dong": "Con nhắc lại bốn việc: phân loại, hỏi ai, tìm bằng chứng, xem nơi khác.",
+   "bai_moi": [
+    "Kết luận có thể là tin được, không tin, hoặc chưa đủ.",
+    "Tin càng làm mình bất ngờ hay tức thì càng nên kiểm."
+   ],
+   "luyen": {
+    "ten": "Năm mẩu",
+    "lam": [
+     "Bố mẹ chuẩn bị 2 tin thật, 1 quảng cáo, 1 tin sai vô hại, 1 ý kiến.",
+     "Con xử từng mẩu, có thể làm qua hai lần ngồi.",
+     "Nói cách kiểm, không chỉ đáp án. Từ 12 tuổi: nói ai được lợi và mình chắc tới mức nào."
+    ]
+   },
+   "xem_lai": "So với chặng 1, con hỏi thêm câu gì?",
+   "viec_ve_nha": "Chọn một mẩu, kể cả nhà nghe cách phá án.",
+   "hay_nham": "Bố mẹ chấm theo đúng sai. Sửa: ghi lại các bước con đã làm.",
+   "xong_khi": "Con làm đủ bốn việc với ít nhất 4 mẩu.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Civic Online Reasoning, mô-đun cấp hai, Digital Inquiry Group",
+   "vai_tro": "chinh",
+   "link": "https://cor.inquirygroup.org/blog/module-for-middle-school/",
+   "lay_gi": "Thứ tự chặng 2 và 3: ai đứng sau, bằng chứng, nguồn khác, đọc ngang, đọc dọc và ngang."
+  },
+  {
+   "ten": "Ads That Don't Look Like Ads, MediaSmarts",
+   "vai_tro": "doi_chieu",
+   "link": "https://mediasmarts.ca/teacher-resources/ads-dont-look-ads",
+   "lay_gi": "Quảng cáo ẩn, hợp tác trả tiền, làm quảng cáo và nhận xét trung thực."
+  },
+  {
+   "ten": "Checkology, News Literacy Project",
+   "vai_tro": "doi_chieu",
+   "link": "https://newslit.org/checkology/",
+   "lay_gi": "Phân loại tin, ý kiến, quảng cáo; mức độ bằng chứng; tìm bằng ảnh."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Báo chí Việt Nam giai đoạn 1865–1925, Báo Nhân Dân",
+   "link": "https://nhandan.vn/special/tongquanbaochivietnam_giaidoan1865_1925/index.html"
+  }
+ ],
+ "ai_soan": "Bài tập, thẻ, tình huống, trò máy bay giấy, ảnh và chú thích, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chọn ví dụ đời thường: đồ ăn vặt, đồ chơi, con vật, thời tiết. Tránh chuyện chính trị, tôn giáo và cảnh đáng sợ.",
+   "Không nhập tên, số điện thoại, địa chỉ vào trang trúng thưởng hay khảo sát.",
+   "Không chuyển tiếp tin chưa kiểm, kể cả để hỏi bạn.",
+   "Không mỉa mai người trong nhà đã tin nhầm. Soi cái tin, không soi con người."
+  ],
+  "dung_khi": [
+   "Màn hình hiện nội dung người lớn, cảnh đáng sợ, cửa sổ đòi tải hoặc đòi tiền: đóng ngay.",
+   "Con lo lắng, mất ngủ vì một tin: dừng, trấn an, nói rõ điều đã biết chắc.",
+   "Buổi học thành cãi nhau hoặc con chán: nghỉ, đổi sang một quảng cáo vui."
+  ],
+  "ghi_chu": "Bố mẹ chọn và xem trước mọi mẩu tin. Không bấm đường link lạ để \"điều tra\"."
+ },
+ "kiem_nguon": "Khóa chính cho cấp hai chỉ thấy tên bài theo thứ tự (ai đứng sau, bằng chứng, nguồn khác, đọc ngang), không ghi phút. Chặng 1 về quảng cáo lấy từ khóa đối chiếu. Phần cho 9–10 và 15–18 tuổi là điều chỉnh của AI. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

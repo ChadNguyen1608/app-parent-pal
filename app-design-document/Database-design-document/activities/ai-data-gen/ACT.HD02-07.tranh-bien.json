@@ -1,0 +1,459 @@
+{
+ "ma": "GA-HD02-07-mac-dinh-1",
+ "bien_the": "HD02-07:mac_dinh",
+ "ten": "Tranh biện trong nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Hai bên bàn về một câu đề, một bên ủng hộ, một bên phản đối. Mỗi người nói theo lượt, đưa lý do, ví dụ rồi đáp lại ý bên kia.",
+  "lich_su": "Tranh biện ngày nay có nhiều thể thức thi cho học sinh. Một ví dụ là giải The Mace của English-Speaking Union (Anh) cho tuổi 11–18, mỗi đội ba người nói.",
+  "vi_sao": "Con tập nói ý mình có lý do, nghe hết ý người khác và thử nhìn từ phía ngược lại.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Thẻ đề bài tự viết, đồng hồ bấm giờ, giấy nháp, bút.",
+    "choi_voi": "Ít nhất con và một người nữa. Thêm một người làm trọng tài thì tốt."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "11–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "11–14": 10,
+    "15–18": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "11–14": 23,
+    "15–18": 33
+   }
+  },
+  {
+   "phan": "Xem lại, bắt tay",
+   "phut": {
+    "11–14": 7,
+    "15–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bài nói 2–3 phút. Bố mẹ làm đối thủ và nói mẫu."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bài nói 5 phút, ba luận điểm có dẫn chứng, có câu hỏi xen."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra thì sang chặng sau. Chưa được thì đấu lại với đề mới, chỉ tập đúng phần còn khó.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đề bài, vai và bài mở",
+   "giai_doan": "HD02-07:mac_dinh#1",
+   "muc_tieu": "Con hiểu cách một trận diễn ra và nói được bài mở cho cả hai bên.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Bữa cơm một đề vui, mỗi người một ý và một lý do trong 30 giây.",
+   "xong_khi": "Con nói 2 phút cho một bên, có 2 lý do, mỗi lý do một ví dụ."
+  },
+  {
+   "so": 2,
+   "ten": "Dẫn chứng và phản bác",
+   "giai_doan": "HD02-07:mac_dinh#2",
+   "muc_tieu": "Con kiểm được dẫn chứng và đáp đúng ý bên kia.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Một người nêu ý, người kia nhắc lại rồi mới nói \"nhưng\".",
+   "xong_khi": "Con đáp lại ít nhất 1 ý của bên kia, đúng ý họ đã nói."
+  },
+  {
+   "so": 3,
+   "ten": "Chuẩn bị, chấm và đấu trọn trận",
+   "giai_doan": "HD02-07:mac_dinh#3",
+   "muc_tieu": "Con tự chuẩn bị, giữ vai, dùng đúng giờ và tự nhận xét.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Rút đề, nghĩ 2 phút, nói 1 phút phía do đồng xu chọn.",
+   "xong_khi": "Con đấu trọn trận ở cả hai phía, đúng vai và đúng giờ."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Một trận tranh biện là gì",
+   "muc_tieu": "Con phân biệt được tranh biện với cãi nhau và đọc được câu đề.",
+   "khoi_dong": "Mỗi người nói một điều mình thích và một lý do.",
+   "bai_moi": [
+    "Câu đề là một ý có thể đồng ý hoặc không, ví dụ \"Nên có bài tập cuối tuần\".",
+    "Bên ủng hộ bảo vệ câu đề, bên phản đối bác nó.",
+    "Có lượt nói, có giờ, người khác không chen ngang tùy ý."
+   ],
+   "luyen": {
+    "ten": "Cãi hay tranh biện",
+    "lam": [
+     "Bố mẹ diễn hai đoạn: một đoạn chê người, một đoạn nêu lý do.",
+     "Con chỉ ra chỗ khác nhau.",
+     "Cùng viết 3 luật của nhà mình và 5 câu đề gần đời sống."
+    ]
+   },
+   "xem_lai": "Luật nào con thấy cần nhất?",
+   "viec_ve_nha": "Viết thêm một câu đề con muốn bàn.",
+   "hay_nham": "Chọn đề chỉ có một đáp án đúng. Sửa: hỏi \"người hiểu biết có thể nghĩ khác không?\".",
+   "xong_khi": "Con có 3 luật và chọn được một đề hai phía đều nói được.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Vai người nói và người nghe",
+   "muc_tieu": "Con biết thứ tự lượt nói và ghi được ý bên kia.",
+   "khoi_dong": "Một người nói 3 ý ngắn, người kia nhắc lại đủ.",
+   "bai_moi": [
+    "Người thứ nhất mỗi bên mở ý, người sau đáp và bổ sung.",
+    "Trọng tài giữ giờ và nghe cả hai, không chọn theo ý riêng.",
+    "Ghi chú chỉ cần vài từ cho mỗi ý."
+   ],
+   "luyen": {
+    "ten": "Trận thử một phút",
+    "lam": [
+     "Rút đề, tung đồng xu chọn bên.",
+     "Mỗi bên nói 1 phút, bên kia ghi từ khóa.",
+     "Đổi vai trọng tài một lượt."
+    ]
+   },
+   "xem_lai": "Con ghi được mấy ý của bên kia?",
+   "viec_ve_nha": "Nghe người nhà kể một chuyện và ghi 3 từ khóa.",
+   "hay_nham": "Mải nghĩ câu mình nên không nghe. Sửa: ghi ý bên kia trước, nghĩ sau.",
+   "xong_khi": "Con nói đúng lượt và ghi được ít nhất 2 ý của bên kia.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bài mở: ý, lý do, ví dụ",
+   "muc_tieu": "Con soạn một bài mở có 2 lý do kèm ví dụ.",
+   "khoi_dong": "Chọn một món đồ, nói 3 lý do nên giữ nó.",
+   "bai_moi": [
+    "Nói ý chính, rồi lý do, rồi ví dụ, rồi nhắc lại ý chính.",
+    "Lý do trả lời câu \"vì sao\".",
+    "Ví dụ là một việc cụ thể, ở nhà hoặc ở trường."
+   ],
+   "luyen": {
+    "ten": "Bốn ô",
+    "lam": [
+     "Kẻ 4 ô: ý, lý do, ví dụ, kết.",
+     "Điền cho 2 lý do.",
+     "Nói 2 phút từ ô, từ 15 tuổi nói 3 phút."
+    ]
+   },
+   "xem_lai": "Lý do nào dễ bị bên kia hỏi vặn nhất?",
+   "viec_ve_nha": "Tìm thêm một ví dụ cho lý do yếu.",
+   "hay_nham": "Đọc danh sách ý mà không giải thích. Sửa: sau mỗi ý nói \"vì\".",
+   "xong_khi": "Bài nói có 2 lý do, mỗi lý do một ví dụ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra bài mở hai phía",
+   "muc_tieu": "Con trình bày bài mở cho cả bên ủng hộ lẫn phản đối.",
+   "khoi_dong": "Đọc to một đoạn, chỉnh giọng và tốc độ.",
+   "bai_moi": [
+    "Cùng một đề, mỗi phía đều có điều hợp lý.",
+    "Nói bên không thích cũng phải nói cho tử tế.",
+    "Giữ giờ: nói xong ý chính trước khi hết."
+   ],
+   "luyen": {
+    "ten": "Đổi bên",
+    "lam": [
+     "Con soạn 10 phút cho hai phía.",
+     "Nói phía ủng hộ 2 phút.",
+     "Nghỉ 2 phút, nói phía phản đối 2 phút."
+    ]
+   },
+   "xem_lai": "Phía nào con thấy khó hơn, vì sao?",
+   "viec_ve_nha": "Hỏi một người lớn họ đứng phía nào và vì sao.",
+   "hay_nham": "Phía không thích thì nói qua loa. Sửa: tưởng tượng mình giúp một người bạn tin ý đó.",
+   "xong_khi": "Cả hai bài đều có 2 lý do kèm ví dụ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Dẫn chứng và tóm ý",
+   "muc_tieu": "Con thêm một dẫn chứng có nguồn và tóm bài trong 2 câu.",
+   "khoi_dong": "Bố mẹ nói 3 câu, con đoán câu nào là ý kiến, câu nào kiểm được.",
+   "bai_moi": [
+    "Dẫn chứng là điều kiểm được: số liệu, sách, việc đã xảy ra.",
+    "Xem ai viết, viết khi nào, có nguồn thứ hai không.",
+    "Câu tóm nhắc lại ý chính và lý do mạnh nhất."
+   ],
+   "luyen": {
+    "ten": "Tìm và kiểm",
+    "lam": [
+     "Tìm một dữ kiện cho đề đã chọn, cùng bố mẹ nếu tra mạng.",
+     "Tìm nguồn thứ hai.",
+     "Nói một lý do kèm dữ kiện và câu tóm."
+    ]
+   },
+   "xem_lai": "Nếu hai nguồn khác nhau, con nói thế nào?",
+   "viec_ve_nha": "Kiểm lại một điều con nghe được trong tuần.",
+   "hay_nham": "Bịa số cho thuyết phục. Sửa: không có nguồn thì dùng ví dụ thật và nói đó là ví dụ.",
+   "xong_khi": "Dẫn chứng có tên nguồn và bài có câu tóm.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Phản bác đúng chỗ",
+   "muc_tieu": "Con chỉ ra chỗ yếu trong một ý rồi đáp lại.",
+   "khoi_dong": "Bố mẹ nói một lý do buồn cười, con tìm chỗ chưa ổn.",
+   "bai_moi": [
+    "Bốn bước: nhắc ý bên kia, nói chỗ chưa ổn, đưa lý do, kết lại.",
+    "Chỗ yếu hay gặp: ví dụ quá ít, lý do không dính câu đề.",
+    "Nếu bên kia đúng một phần, công nhận rồi chỉ ra phần còn lại."
+   ],
+   "luyen": {
+    "ten": "Ném và bắt",
+    "lam": [
+     "Bố mẹ nêu một ý trong 30 giây.",
+     "Con đáp theo bốn bước.",
+     "Làm 4 ý, từ 15 tuổi chỉ được nghĩ 15 giây."
+    ]
+   },
+   "xem_lai": "Ý nào của bố mẹ khó bác nhất?",
+   "viec_ve_nha": "Nghe một ý trong ngày và nghĩ một câu hỏi lịch sự.",
+   "hay_nham": "Bác điều bên kia không nói. Sửa: nhắc lại ý họ và hỏi \"đúng ý chưa\".",
+   "xong_khi": "Con đáp đúng 3 trong 4 ý theo bốn bước.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Câu hỏi xen vào",
+   "muc_tieu": "Con xin hỏi, nhận hoặc từ chối một câu hỏi xen đúng cách.",
+   "khoi_dong": "Mỗi người đặt nhanh 3 câu hỏi về một đồ vật.",
+   "bai_moi": [
+    "Đứng hoặc giơ tay xin hỏi, người đang nói được nhận hoặc từ chối.",
+    "Câu hỏi ngắn, khoảng 10 giây.",
+    "Phút đầu và phút cuối của bài dài không hỏi xen; bài 2–3 phút thì chừa 30 giây mỗi đầu."
+   ],
+   "luyen": {
+    "ten": "Xin hỏi",
+    "lam": [
+     "Bố mẹ nói, con xin hỏi 2 lần.",
+     "Con nói, nhận 1 câu và từ chối 1 câu lịch sự.",
+     "Nhận câu hỏi xong thì quay lại ý đang nói."
+    ]
+   },
+   "xem_lai": "Nhận câu hỏi vào lúc nào thì dễ trả lời nhất?",
+   "viec_ve_nha": "Viết 2 câu hỏi cho đề lần sau.",
+   "hay_nham": "Biến câu hỏi thành bài nói. Sửa: đếm thầm đến 10 rồi dừng.",
+   "xong_khi": "Con hỏi và trả lời xen đúng luật, mỗi loại ít nhất 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra phản bác",
+   "muc_tieu": "Con đấu một trận ngắn có lượt mở và lượt đáp.",
+   "khoi_dong": "Thở chậm 3 lần, đọc lại luật nhà.",
+   "bai_moi": [
+    "Lượt mở nêu lý do, lượt đáp bác trước rồi thêm ý.",
+    "Bực thì xin 1 phút nghỉ trước khi đáp.",
+    "Trọng tài chỉ xét điều đã nói trong trận."
+   ],
+   "luyen": {
+    "ten": "Trận hai lượt",
+    "lam": [
+     "Rút đề và bên, chuẩn bị 10 phút.",
+     "Mỗi bên một lượt mở, từ 2 đến 5 phút theo tuổi.",
+     "Mỗi bên một lượt đáp, rồi bắt tay."
+    ]
+   },
+   "xem_lai": "Con đã đáp ý nào của bên kia?",
+   "viec_ve_nha": "Viết lại một câu đáp cho gọn hơn.",
+   "hay_nham": "Người lớn dùng hết sức để thắng con. Sửa: đấu vừa tầm và chừa chỗ cho con đáp.",
+   "xong_khi": "Con đáp đúng ít nhất 1 ý của bên kia.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Lập kế hoạch và thẻ ghi chú",
+   "muc_tieu": "Con chuẩn bị một trận trong 15 phút bằng thẻ ghi chú.",
+   "khoi_dong": "Ghi trong 2 phút mọi ý cho một đề, cả hai phía.",
+   "bai_moi": [
+    "Chọn ý mạnh nhất nói trước, bỏ ý trùng.",
+    "Đoán trước 2 điều bên kia sẽ nói và cách đáp.",
+    "Thẻ chỉ ghi từ khóa và dẫn chứng."
+   ],
+   "luyen": {
+    "ten": "Mười lăm phút",
+    "lam": [
+     "Rút đề mới.",
+     "Lập 3 luận điểm và 2 câu đáp dự phòng.",
+     "Nói thử từ thẻ một lần."
+    ]
+   },
+   "xem_lai": "Con dành nhiều giờ nhất cho việc gì?",
+   "viec_ve_nha": "Sắp lại thẻ theo thứ tự nói.",
+   "hay_nham": "Viết nguyên bài rồi đọc. Sửa: gập giấy, chỉ cầm thẻ từ khóa.",
+   "xong_khi": "Con có thẻ cho 3 luận điểm và 2 câu đáp dự phòng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Bài tổng kết",
+   "muc_tieu": "Con tóm trận đấu thành 2 điểm tranh cãi chính.",
+   "khoi_dong": "Kể lại một chuyện trong đúng 3 câu.",
+   "bai_moi": [
+    "Bài tổng kết không thêm ý mới.",
+    "Nêu hai bên khác nhau nhất ở đâu.",
+    "Nói vì sao lý do bên mình còn đứng được, và nhận chỗ chưa trả lời được."
+   ],
+   "luyen": {
+    "ten": "Gỡ nút",
+    "lam": [
+     "Bố mẹ đọc lại các ý của một trận cũ.",
+     "Con gom thành 2 nhóm tranh cãi.",
+     "Nói bài tổng kết 1 phút, từ 15 tuổi 3 phút."
+    ]
+   },
+   "xem_lai": "Điểm nào hai bên vẫn chưa ai giải được?",
+   "viec_ve_nha": "Tóm một cuộc bàn trong nhà thành 2 điểm.",
+   "hay_nham": "Kể lại toàn bộ trận. Sửa: chỉ chọn 2 điểm quan trọng.",
+   "xong_khi": "Bài tổng kết có 2 điểm và không thêm ý mới.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Con làm trọng tài",
+   "muc_tieu": "Con nhận xét một trận theo 4 điều mà không theo ý riêng.",
+   "khoi_dong": "Nghĩ một đề con có ý rất mạnh và nói thử lý do của phía kia.",
+   "bai_moi": [
+    "Bốn điều: sắp xếp ý, cách nói, lý do và dẫn chứng, nghe và đáp.",
+    "Nhận xét có một chỗ tốt và một việc nên thử.",
+    "Ai nói hay hơn về bốn điều đó thì thắng, dù con không đồng ý với phía ấy."
+   ],
+   "luyen": {
+    "ten": "Nghe người lớn đấu",
+    "lam": [
+     "Hai người lớn đấu ngắn, hoặc bố mẹ nói cả hai phía.",
+     "Con ghi theo 4 điều.",
+     "Con công bố bên thuyết phục hơn và lý do."
+    ]
+   },
+   "xem_lai": "Có lúc nào ý riêng kéo con về một phía không?",
+   "viec_ve_nha": "Xem lại ghi chú và chọn một điều muốn tự tập.",
+   "hay_nham": "Chọn bên mình thích. Sửa: chỉ vào dòng ghi chú làm chứng cho từng nhận xét.",
+   "xong_khi": "Con đưa được nhận xét đủ 4 điều.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra trận trọn vẹn",
+   "muc_tieu": "Con đấu một đề ở cả hai phía, đủ mở, đáp và tổng kết.",
+   "khoi_dong": "Con tự chọn cách làm nóng giọng.",
+   "bai_moi": [
+    "11–14 tuổi: nói 3 phút, đáp ít nhất 1 ý.",
+    "15–18 tuổi: nói 5 phút, 3 luận điểm có dẫn chứng.",
+    "Đổi bên sau trận đầu, trọng tài không xét theo ý riêng."
+   ],
+   "luyen": {
+    "ten": "Hai trận đổi vai",
+    "lam": [
+     "Chuẩn bị 10 phút.",
+     "Trận một: mở, đáp, tổng kết.",
+     "Đổi phía, đấu ngắn lại, rồi cùng xem 4 điều."
+    ]
+   },
+   "xem_lai": "Điều nào con làm được hôm nay mà buổi 4 chưa?",
+   "viec_ve_nha": "Chọn đề cho lần đấu vui tuần sau.",
+   "hay_nham": "Chỉ hỏi ai thắng. Sửa: nói về từng điều đã làm được trước.",
+   "xong_khi": "Cả hai phía con đều giữ đúng vai, đúng giờ và có đáp lại.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Participating in effective debates, Year 8, Oak National Academy",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/programmes/english-secondary-ks3/units/participating-in-effective-debates/lessons",
+   "lay_gi": "Thứ tự: cấu trúc và vai, bài mở hai phía, phản bác, chuẩn bị, đấu và tự đánh giá."
+  },
+  {
+   "ten": "Introduction to debate, Year 5, Oak National Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.thenational.academy/teachers/programmes/english-primary-ks2/units/introduction-to-debate/lessons",
+   "lay_gi": "Dẫn chứng và tóm ý, câu hỏi xen, ghi chú, chấm trận."
+  },
+  {
+   "ten": "The Mace Handbook 2025, English-Speaking Union",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.esu.org/wp-content/uploads/2025/10/Mace-Handbook-2025.pdf",
+   "lay_gi": "Độ dài bài nói, luật hỏi xen, bốn nhóm tiêu chí, tuổi 11–18."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "The Mace Handbook 2025, English-Speaking Union",
+   "link": "https://www.esu.org/wp-content/uploads/2025/10/Mace-Handbook-2025.pdf"
+  }
+ ],
+ "ai_soan": "Bài tập từng buổi, các đề, luật trong nhà, tách bài thành nhiều buổi, buổi kiểm tra, số phút và số tuần. Bốn điều nhận xét viết lại từ tiêu chí của ESU.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bắt tay hoặc chào nhau trước và sau trận.",
+   "Không mỉa, không cắt lời ngoài luật, không lấy lỗi cũ của con làm ví dụ.",
+   "Nói rõ: bên mình đứng trong trận có thể khác điều mình nghĩ thật.",
+   "Con ngại thì cho viết trước hoặc tập theo cặp, rồi mới nói trước nhiều người.",
+   "Trận tranh biện không quyết định việc thật trong nhà."
+  ],
+  "dung_khi": [
+   "Có người to tiếng, khóc, giận thật: dừng đồng hồ, nghỉ, nói chuyện lại sau.",
+   "Đề bài chạm vào nỗi buồn của con: đổi đề ngay.",
+   "Con lo, mất ngủ vì sợ thua hoặc sợ nói: tạm nghỉ; nếu kéo dài, đưa con gặp người có chuyên môn."
+  ],
+  "ghi_chu": "Phản bác ý kiến, không công kích người. Đề bài gần đời sống con, tránh chính trị, tôn giáo và chuyện riêng của ai đó trong nhà."
+ },
+ "kiem_nguon": "Khóa chính có 4 bài cho Year 8, không ghi số phút; mỗi bài thành 2 buổi, thêm 4 buổi từ khóa tiểu học của Oak. Chưa thấy khóa chia buổi riêng cho 15–18; thể thức lấy đối chiếu từ sổ tay ESU. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

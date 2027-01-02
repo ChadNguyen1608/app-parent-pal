@@ -1,0 +1,585 @@
+{
+ "ma": "GA-HD02-16-mac-dinh-1",
+ "bien_the": "HD02-16:mac_dinh",
+ "ten": "Thuyết trình ngắn và podcast gia đình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chọn một chuyện, chuẩn bị vài ý rồi nói cho cả nhà nghe. Cuối đợt con làm một bản thu ngắn để nghe trong nhà, gọi là podcast.",
+  "lich_su": "Từ \"podcast\" xuất hiện trên báo The Guardian (Anh) năm 2004, do nhà báo Ben Hammersley dùng. Nó chỉ chương trình âm thanh tải về nghe lúc nào cũng được.",
+  "vi_sao": "Con tập sắp ý, nói cho người khác hiểu và nghe góp ý. Tập nhiều lần trong nhà giúp con quen dần với việc có người nghe.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, vài thẻ ghi ý, đồng hồ bấm giờ, đồ vật con muốn giới thiệu.",
+    "choi_voi": "Một người nói, một hai người trong nhà nghe."
+   },
+   {
+    "kieu": "Online (chỉ khi thu âm)",
+    "can": "Máy ghi âm trên điện thoại của bố mẹ. Không cần tài khoản, không cần mạng.",
+    "choi_voi": "Con thu, bố mẹ giữ bản thu."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–11": 5,
+    "12–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–11": 5,
+    "12–14": 8,
+    "15–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–11": 10,
+    "12–14": 17,
+    "15–18": 20
+   }
+  },
+  {
+   "phan": "Nghe góp ý, xem lại",
+   "phut": {
+    "8–11": 5,
+    "12–14": 5,
+    "15–18": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 11,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bài nói 2–3 phút. Bố mẹ giúp ghi thẻ ý."
+  },
+  {
+   "tu": 12,
+   "den": 14,
+   "phut": 35,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bài nói 4–5 phút, có dẫn chứng."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bài nói 5–7 phút, tự tìm nguồn và tự sắp ý."
+  }
+ ],
+ "qua_som": "Con làm tốt buổi kiểm tra thì sang chặng sau. Chưa được thì nói lại cùng bài với người nghe khác.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Bớt run và dùng cơ thể",
+   "giai_doan": "HD02-16:mac_dinh#1",
+   "muc_tieu": "Con đứng nói 1–2 phút trước người nhà, nhìn lên người nghe ít nhất 3 lần.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Trong bữa cơm, mỗi người kể một chuyện trong 1 phút.",
+   "xong_khi": "Con nói 2 phút một chuyện của mình, nhìn người nghe ít nhất 3 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Hiểu người nghe và dựng bài",
+   "giai_doan": "HD02-16:mac_dinh#2",
+   "muc_tieu": "Con soạn bài có mở đầu, 3 ý và kết, hợp với người nghe.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Trò \"bạn chọn gì\": mỗi người chọn một trong hai thứ và nói lý do.",
+   "xong_khi": "Con trình bày bài có mở, 3 ý, kết, trong khoảng thời gian của tuổi mình."
+  },
+  {
+   "so": 3,
+   "ten": "Tập kỹ và kiểm thông tin",
+   "giai_doan": "HD02-16:mac_dinh#3",
+   "muc_tieu": "Con chỉnh được độ to, tốc độ, độ dài bài và kiểm một thông tin trước khi nói.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Đọc câu khó đọc, đổi nhanh chậm, to nhỏ theo tay người chỉ huy.",
+   "xong_khi": "Con nói bài 2–7 phút theo tuổi, đạt ít nhất 4 trong 5 tiêu chí ở buổi 12."
+  },
+  {
+   "so": 4,
+   "ten": "Làm podcast gia đình",
+   "giai_doan": "HD02-16:mac_dinh#4",
+   "muc_tieu": "Con làm một bản thu ngắn có mở đầu, nội dung và lời kết.",
+   "buoi": [
+    13,
+    16
+   ],
+   "buoi_choi": "Nhắm mắt nghe âm thanh trong nhà 1 phút, đoán từng tiếng.",
+   "xong_khi": "Có một bản thu 2–6 phút mà người nhà nghe một lần là hiểu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Làm quen với hồi hộp",
+   "muc_tieu": "Con nói được một nỗi ngại và biết cách thở chậm.",
+   "khoi_dong": "Mỗi người viết một điều ngại khi nói, vò giấy, ném vào rổ.",
+   "bai_moi": [
+    "Run trước khi nói là chuyện rất thường, người lớn cũng vậy.",
+    "Thở ra chậm dài hơn hít vào, làm 3 lần.",
+    "Tưởng tượng mình đã nói xong và đứng dậy nhẹ người."
+   ],
+   "luyen": {
+    "ten": "Đọc khi không ai nhìn",
+    "lam": [
+     "Người nghe quay lưng lại.",
+     "Con đọc to một đoạn con thích khoảng 1 phút.",
+     "Thở 3 lần, đọc lại khi một người quay mặt về phía con."
+    ]
+   },
+   "xem_lai": "Lần nào con thấy dễ hơn?",
+   "viec_ve_nha": "Thở chậm 3 lần trước một việc làm con hồi hộp.",
+   "hay_nham": "Bảo con \"có gì đâu mà sợ\". Sửa: nói \"ngại là thường, mình thử một đoạn ngắn\".",
+   "xong_khi": "Con đọc hết đoạn khi có một người nhìn.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Kể lại một chuyện",
+   "muc_tieu": "Con kể một chuyện 1–2 phút mà không đọc giấy.",
+   "khoi_dong": "Thở 3 lần, rồi nói tên một món con thích và một lý do.",
+   "bai_moi": [
+    "Chuyện có ba khúc: lúc đầu, điều xảy ra, kết thúc.",
+    "Nhớ bằng hình ảnh, không cần thuộc từng câu.",
+    "Vấp thì dừng một nhịp rồi nói tiếp, không cần xin lỗi."
+   ],
+   "luyen": {
+    "ten": "Kể cho một người",
+    "lam": [
+     "Con chọn một chuyện đã xảy ra với mình.",
+     "Vẽ 3 hình nhỏ cho 3 khúc.",
+     "Kể cho một người nghe, nhìn hình khi quên."
+    ]
+   },
+   "xem_lai": "Khúc nào con kể trôi nhất?",
+   "viec_ve_nha": "Kể lại chuyện đó cho một người khác trong nhà.",
+   "hay_nham": "Người nghe sửa từng chữ giữa chừng. Sửa: nghe hết rồi mới hỏi một câu.",
+   "xong_khi": "Con kể đủ 3 khúc không đọc giấy.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Dáng đứng, ánh mắt, tay",
+   "muc_tieu": "Con đứng vững và nhìn người nghe khi nói.",
+   "khoi_dong": "Diễn một người đang vui, đang mệt, đang vội mà không nói lời nào.",
+   "bai_moi": [
+    "Hai chân đặt vững, vai thả lỏng.",
+    "Nói xong một ý thì nhìn một người.",
+    "Tay làm động tác khi cần, còn lại để yên thoải mái."
+   ],
+   "luyen": {
+    "ten": "Xem hai kiểu",
+    "lam": [
+     "Bố mẹ diễn một kiểu nói khó nghe: cúi mặt, lắc lư.",
+     "Con chỉ ra 2 điều nên đổi.",
+     "Con nói 1 phút, đứng theo cách mình vừa chọn."
+    ]
+   },
+   "xem_lai": "Nhìn vào đâu thì con đỡ ngại?",
+   "viec_ve_nha": "Đứng trước gương nói 5 câu giới thiệu một đồ vật.",
+   "hay_nham": "Bắt con nhìn thẳng suốt bài. Sửa: cho nhìn trán hoặc nhìn lướt từng người.",
+   "xong_khi": "Con nói 1 phút, đứng yên chân và nhìn lên ít nhất 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra bài nói đầu",
+   "muc_tieu": "Con nói 2 phút về một chuyện của mình trước cả nhà.",
+   "khoi_dong": "Con tự chọn cách làm nóng: thở chậm hoặc đọc một câu khó.",
+   "bai_moi": [
+    "Nói to vừa để người ngồi xa nhất nghe rõ.",
+    "Mở đầu bằng một câu cho biết mình sẽ nói gì.",
+    "Kết bằng một câu cho biết đã hết."
+   ],
+   "luyen": {
+    "ten": "Lên sân khấu phòng khách",
+    "lam": [
+     "Con chuẩn bị 3 thẻ hình hoặc chữ trong 5 phút.",
+     "Nói 2 phút, từ 12 tuổi nói 3 phút.",
+     "Mỗi người khen một điểm cụ thể và hỏi một câu."
+    ]
+   },
+   "xem_lai": "Con muốn giữ điều gì cho lần sau?",
+   "viec_ve_nha": "Ghi lên thẻ một điều con đã làm được.",
+   "hay_nham": "Góp quá nhiều ý một lúc. Sửa: mỗi lần chỉ một điều để thử thêm.",
+   "xong_khi": "Con nói hết bài, nhìn người nghe ít nhất 3 lần và trả lời 1 câu hỏi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nói cho ai nghe",
+   "muc_tieu": "Con đổi cách nói một đề tài cho 2 người nghe khác nhau.",
+   "khoi_dong": "Nhìn một hộp đồ trong nhà, đoán ai hay dùng nó.",
+   "bai_moi": [
+    "Hỏi trước: ai nghe, họ biết gì rồi, họ thích gì.",
+    "Em nhỏ cần từ dễ và ví dụ gần, người lớn có thể cần lý do.",
+    "Chỗ nói và thời gian nói cũng quyết định độ dài."
+   ],
+   "luyen": {
+    "ten": "Một đề tài, hai người nghe",
+    "lam": [
+     "Con chọn một đề tài, ví dụ cách chăm cây.",
+     "Nói 1 phút như cho em nhỏ.",
+     "Nói lại 1 phút như cho ông bà."
+    ]
+   },
+   "xem_lai": "Con đã đổi từ nào giữa hai lần?",
+   "viec_ve_nha": "Hỏi một người lớn họ muốn nghe về chuyện gì.",
+   "hay_nham": "Chọn đề tài quá rộng như \"động vật\". Sửa: thu còn một con, một việc.",
+   "xong_khi": "Hai lần nói khác nhau ở ít nhất 2 chỗ.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nêu ý và lý do",
+   "muc_tieu": "Con chọn một ý kiến và nêu 2 lý do rõ ràng.",
+   "khoi_dong": "Bố mẹ hỏi \"biển hay núi\", con bước sang một bên và nói vì sao.",
+   "bai_moi": [
+    "Nói ý của mình trước, lý do sau.",
+    "Mỗi lý do đi kèm một ví dụ nhỏ.",
+    "Người khác chọn khác không có nghĩa là sai."
+   ],
+   "luyen": {
+    "ten": "Chọn bên trong nhà",
+    "lam": [
+     "Bố mẹ nêu 3 câu hỏi vui về sở thích.",
+     "Con trả lời mỗi câu bằng một ý, hai lý do.",
+     "Từ 12 tuổi: đổi sang bên kia và thử nêu một lý do."
+    ]
+   },
+   "xem_lai": "Lý do nào làm người nghe hiểu nhất?",
+   "viec_ve_nha": "Nói một ý và một lý do khi chọn món hoặc trò chơi.",
+   "hay_nham": "Lặp lại ý thay cho lý do. Sửa: hỏi \"vì sao con nghĩ vậy?\".",
+   "xong_khi": "Con trả lời được 3 câu, mỗi câu có 2 lý do.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Khung ba phần",
+   "muc_tieu": "Con viết dàn bài mở, 3 ý, kết trên 5 thẻ.",
+   "khoi_dong": "Xếp 5 mảnh giấy ghi câu thành đúng mở, thân, kết.",
+   "bai_moi": [
+    "Mở đầu: gây chú ý và cho biết đề tài.",
+    "Thân bài chiếm phần lớn thời gian, gồm 3 ý theo thứ tự.",
+    "Kết: nhắc lại điều chính trong một câu."
+   ],
+   "luyen": {
+    "ten": "Năm thẻ",
+    "lam": [
+     "Con ghi mỗi thẻ vài từ khóa, không ghi cả câu.",
+     "Đổi thứ tự 3 ý xem cách nào dễ theo.",
+     "Nói thử từ thẻ một lần."
+    ]
+   },
+   "xem_lai": "Vì sao con xếp ý này trước?",
+   "viec_ve_nha": "Nói thử câu mở đầu theo 2 cách.",
+   "hay_nham": "Chép cả bài lên giấy rồi đọc. Sửa: mỗi thẻ tối đa 5 từ.",
+   "xong_khi": "Có 5 thẻ đúng thứ tự và con nói được từ thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra nói ứng khẩu",
+   "muc_tieu": "Con chuẩn bị nhanh rồi nói một bài đủ ba phần.",
+   "khoi_dong": "Mỗi người rút một đồ vật và nói 3 câu về nó.",
+   "bai_moi": [
+    "Đề được đưa ngay lúc đó, có 5 phút chuẩn bị.",
+    "Chỉ cần mở đầu, 3 ý, kết.",
+    "Hết giờ thì nói câu kết, không kéo thêm."
+   ],
+   "luyen": {
+    "ten": "Rút đề và nói",
+    "lam": [
+     "Con rút 1 trong 3 đề quen thuộc.",
+     "Ghi thẻ trong 5 phút.",
+     "Nói theo thời gian tuổi mình, người nghe đánh dấu mở, 3 ý, kết."
+    ]
+   },
+   "xem_lai": "Con nghĩ ra ý thứ mấy khó nhất?",
+   "viec_ve_nha": "Viết thêm 3 đề con muốn nói vào hộp đề.",
+   "hay_nham": "Cắt lời khi con đang ngừng để nghĩ. Sửa: đợi 10 giây rồi mới gợi ý.",
+   "xong_khi": "Người nghe chỉ ra được mở đầu, 3 ý và kết.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "To, rõ, nhanh vừa",
+   "muc_tieu": "Con đổi được độ to và tốc độ khi người nghe ra hiệu.",
+   "khoi_dong": "Đọc một câu khó đọc 3 lần, mỗi lần nhanh hơn một chút.",
+   "bai_moi": [
+    "Mở miệng rõ, đọc đủ âm cuối.",
+    "Ý quan trọng thì nói chậm lại và ngừng một nhịp.",
+    "Những từ đệm như \"ờ\", \"kiểu như\" có thể thay bằng im lặng."
+   ],
+   "luyen": {
+    "ten": "Người chỉ huy",
+    "lam": [
+     "Bố mẹ giơ tay cao là nói to, hạ tay là nói nhỏ.",
+     "Con đọc một đoạn và đổi theo tay.",
+     "Đứng cách 4 bước, hỏi người nghe chỗ nào chưa rõ."
+    ]
+   },
+   "xem_lai": "Con hay nói nhanh ở chỗ nào?",
+   "viec_ve_nha": "Đọc to 2 phút một trang sách cho người nhà.",
+   "hay_nham": "Nói to thành hét. Sửa: đứng thẳng, thở sâu, hướng tiếng về người xa nhất.",
+   "xong_khi": "Người ngồi cách 4 bước nghe rõ cả đoạn.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Tìm và kiểm thông tin",
+   "muc_tieu": "Con tìm 2 nguồn cho một điều muốn nói và ghi lại tên nguồn.",
+   "khoi_dong": "Bố mẹ đọc 3 câu, con đoán câu nào cần kiểm lại.",
+   "bai_moi": [
+    "Nguồn đáng tin thường ghi rõ ai viết và viết khi nào.",
+    "Hai nguồn nói khác nhau thì nói là chưa chắc.",
+    "Khi dùng thông tin, nói tên sách hoặc trang đã đọc."
+   ],
+   "luyen": {
+    "ten": "Hai nguồn",
+    "lam": [
+     "Con chọn đề tài cho bài cuối.",
+     "Tìm trong sách, báo hoặc cùng bố mẹ tra mạng 2 nguồn.",
+     "Ghi một dữ kiện và tên nguồn lên thẻ."
+    ]
+   },
+   "xem_lai": "Vì sao con tin nguồn này?",
+   "viec_ve_nha": "Hỏi một người trong nhà thêm một ví dụ thật cho đề tài.",
+   "hay_nham": "Lấy câu đầu tiên thấy trên mạng. Sửa: tìm nguồn thứ hai trước khi ghi lên thẻ.",
+   "xong_khi": "Thẻ có một dữ kiện và 2 tên nguồn.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Tập có bấm giờ và tự nghe lại",
+   "muc_tieu": "Con chỉnh bài vừa khung thời gian sau khi nghe bản thu.",
+   "khoi_dong": "Đoán 1 phút dài bao lâu: nhắm mắt, giơ tay khi nghĩ là đủ.",
+   "bai_moi": [
+    "Bài dài hơn khung thì bỏ ví dụ yếu, không nói nhanh lên.",
+    "Nghe lại để tìm một chỗ chưa rõ, không phải để chê giọng.",
+    "Tập trước gương, trước người thật hoặc ghi âm đều được."
+   ],
+   "luyen": {
+    "ten": "Thu, nghe, sửa",
+    "lam": [
+     "Con nói cả bài, bố mẹ bấm giờ và ghi âm.",
+     "Con nghe lại, chọn một chỗ sửa.",
+     "Nói lại đoạn đó."
+    ]
+   },
+   "xem_lai": "Nghe lại có gì khác điều con tưởng?",
+   "viec_ve_nha": "Tập bài thêm một lần trước người nhà.",
+   "hay_nham": "Thu đi thu lại cho đến khi không vấp. Sửa: chỉ thu 2 lần rồi dừng.",
+   "xong_khi": "Bài lần hai nằm trong khung thời gian.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra bài thuyết trình",
+   "muc_tieu": "Con trình bày trọn bài đã chuẩn bị và trả lời câu hỏi.",
+   "khoi_dong": "Con tự làm nóng giọng theo cách đã chọn.",
+   "bai_moi": [
+    "Năm điều người nghe để ý: mở đầu, thứ tự ý, giọng, ánh mắt, trả lời.",
+    "Chưa biết câu trả lời thì nói \"con sẽ tìm thêm\".",
+    "Độ dài: 2–3 phút với 8–11 tuổi, 4–5 phút với 12–14, 5–7 phút với 15–18."
+   ],
+   "luyen": {
+    "ten": "Buổi nói chính",
+    "lam": [
+     "Con mời người nghe và tự giới thiệu đề tài.",
+     "Nói trọn bài.",
+     "Nhận một hai câu hỏi, rồi người nghe đánh dấu 5 điều."
+    ]
+   },
+   "xem_lai": "Điều nào hôm nay con làm được mà buổi 4 chưa?",
+   "viec_ve_nha": "Cất thẻ và ghi chú vào một phong bì có ghi ngày.",
+   "hay_nham": "Đọc kết quả như điểm thi. Sửa: kể ra điều đã thấy, chọn chung một điều tập tiếp.",
+   "xong_khi": "Người nghe đánh dấu được ít nhất 4 trong 5 điều.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 4,
+   "ten": "Nghe thử và chọn đề",
+   "muc_tieu": "Con chọn đề tài và một câu hỏi chính cho bản thu.",
+   "khoi_dong": "Cùng nghe 3 phút một chương trình âm thanh hợp tuổi do bố mẹ chọn trước.",
+   "bai_moi": [
+    "Bản thu thường có câu chào, nội dung, lời tạm biệt.",
+    "Người nghe không thấy mặt, nên phải tả bằng lời.",
+    "Một câu hỏi chính giúp bài không lan man."
+   ],
+   "luyen": {
+    "ten": "Chọn đề",
+    "lam": [
+     "Ghi 5 đề tài gần mình trong 3 phút.",
+     "Chọn một đề.",
+     "Viết thành câu hỏi, ví dụ \"Bà học nấu món này thế nào?\"."
+    ]
+   },
+   "xem_lai": "Con muốn người nghe biết thêm điều gì?",
+   "viec_ve_nha": "Hỏi người sẽ được nhắc đến xem họ có đồng ý không.",
+   "hay_nham": "Muốn làm bản dài nhiều đề. Sửa: một bản một câu hỏi.",
+   "xong_khi": "Có một câu hỏi chính ghi trên giấy.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 4,
+   "ten": "Dàn ý và âm thanh",
+   "muc_tieu": "Con lập dàn ý 3 đoạn và chọn 2 âm thanh thật.",
+   "khoi_dong": "Dùng giọng và đồ trong nhà tạo tiếng mưa, tiếng gõ cửa.",
+   "bai_moi": [
+    "Chia bản thu thành mở, giữa, kết, ghi độ dài từng đoạn.",
+    "Âm thanh thật như tiếng thái rau giúp người nghe hình dung.",
+    "Không chèn nhạc của người khác nếu định gửi ra ngoài nhà."
+   ],
+   "luyen": {
+    "ten": "Tờ kịch bản",
+    "lam": [
+     "Kẻ 3 ô cho 3 đoạn, ghi từ khóa.",
+     "Đánh dấu chỗ chèn âm thanh.",
+     "Ghi 3 câu hỏi nếu có mời người thân nói cùng."
+    ]
+   },
+   "xem_lai": "Âm thanh nào kể được điều mà lời khó tả?",
+   "viec_ve_nha": "Tìm chỗ yên nhất trong nhà để thu.",
+   "hay_nham": "Viết nguyên văn rồi đọc đều đều. Sửa: chỉ ghi từ khóa và nói như đang kể.",
+   "xong_khi": "Tờ kịch bản có 3 đoạn và 2 âm thanh.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Thu thử và phỏng vấn",
+   "muc_tieu": "Con thu được tiếng rõ và hỏi một người thân 3 câu.",
+   "khoi_dong": "Thu 10 giây ở 2 góc nhà, nghe xem góc nào ít ồn.",
+   "bai_moi": [
+    "Để máy cách miệng khoảng một gang tay.",
+    "Hỏi câu mở: \"kể cho con nghe\", \"lúc đó thế nào\".",
+    "Hỏi xong thì im và đợi người kia nói hết."
+   ],
+   "luyen": {
+    "ten": "Phỏng vấn ngắn",
+    "lam": [
+     "Xin phép người thân được thu.",
+     "Hỏi 3 câu đã chuẩn bị và thêm 1 câu theo điều vừa nghe.",
+     "Nghe lại, chọn đoạn muốn dùng."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào làm người thân kể nhiều nhất?",
+   "viec_ve_nha": "Cảm ơn người được hỏi và cho họ nghe đoạn đã chọn.",
+   "hay_nham": "Chen \"dạ, vâng\" liên tục vào bản thu. Sửa: gật đầu thay vì nói.",
+   "xong_khi": "Có đoạn thu nghe rõ, người được hỏi đồng ý dùng.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Kiểm tra bản podcast",
+   "muc_tieu": "Con thu trọn bản podcast và mở cho cả nhà nghe.",
+   "khoi_dong": "Đọc thầm kịch bản, thở chậm 3 lần.",
+   "bai_moi": [
+    "Thu từng đoạn, đoạn hỏng thì chỉ thu lại đoạn đó.",
+    "Mở đầu nói đề tài, kết nói cảm ơn.",
+    "Con quyết bản thu được ai nghe."
+   ],
+   "luyen": {
+    "ten": "Thu và nghe chung",
+    "lam": [
+     "Thu lời mở, đoạn giữa, lời kết.",
+     "Ghép hoặc mở lần lượt 3 đoạn cho cả nhà.",
+     "Mỗi người nói một điều nhớ được và hỏi một câu."
+    ]
+   },
+   "xem_lai": "Nếu làm bản số 2, con đổi điều gì?",
+   "viec_ve_nha": "Đặt tên và ngày cho bản thu, cất vào máy bố mẹ.",
+   "hay_nham": "Bố mẹ sửa kịch bản thành giọng người lớn. Sửa: giữ lời của con, chỉ giúp phần bấm máy.",
+   "xong_khi": "Người nghe nói lại được ý chính sau một lần nghe.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Public Speaking Project, Texas 4-H Youth Development",
+   "vai_tro": "chinh",
+   "link": "https://agrilife.org/wharton4h/files/2025/01/explore_book_series_public_speaking.pdf",
+   "lay_gi": "Thứ tự 6 bài: bớt sợ, phong cách, người nghe, viết bài, luyện tập, tìm thông tin."
+  },
+  {
+   "ten": "Teaching Podcasting: A Curriculum Guide, NPR",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.npr.org/2018/10/30/662116901/teaching-podcasting-a-curriculum-guide-for-educators",
+   "lay_gi": "Thứ tự làm podcast: nghe thử, chọn đề, lập dàn, âm thanh, thu thử, phỏng vấn, sản xuất."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "The history of the word podcast, Podnews",
+   "link": "https://podnews.net/article/history-of-word-podcast"
+  }
+ ],
+ "ai_soan": "Bài tập cụ thể, tách mỗi bài thành 2 buổi, phần lớn nội dung buổi tìm nguồn, quy tắc góp ý, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Khen một điểm cụ thể, góp một ý thôi. Không chê giọng, không nhại lại, không cười chỗ con vấp.",
+   "Con được đổi đề tài, ngồi nói hoặc quay lưng lại lúc đầu nếu ngại.",
+   "Trong bản thu không nói họ tên đầy đủ, trường, địa chỉ, số điện thoại.",
+   "Muốn thu ai thì hỏi người đó trước.",
+   "Đeo tai nghe thì để tiếng vừa, nghỉ sau mỗi lần nghe lại."
+  ],
+  "dung_khi": [
+   "Con khóc, run, đau bụng vì sợ nói: dừng, cho con nói riêng với một người hoặc nghỉ hôm đó.",
+   "Nỗi sợ nói kéo dài, con né đi học hoặc mất ngủ: đưa con gặp người có chuyên môn.",
+   "Cả nhà bắt đầu tranh cãi về nội dung: tạm dừng, nhắc lại luật góp ý."
+  ],
+  "ghi_chu": "Bản thu và video chỉ để nghe trong nhà. Không đăng mạng, không gửi vào nhóm nào khi con chưa đồng ý."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài, mỗi bài 60–90 phút cho nhóm đông, không ghi tuổi từng bài. Mỗi bài tách thành 2 buổi ngắn tại nhà; chặng 4 về podcast lấy thứ tự từ khóa đối chiếu NPR. Chỉ đọc được đến giữa bài 6. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

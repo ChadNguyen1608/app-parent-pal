@@ -1,0 +1,474 @@
+{
+ "ma": "GA-HD06-06-mac-dinh-1",
+ "bien_the": "HD06-06:mac_dinh",
+ "ten": "Chăm sóc vật nuôi và bảo vệ động vật, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con nhận phần việc chăm một con vật: thay nước, cho ăn, dọn chỗ ở, quan sát. Con cũng học đối xử an toàn và tử tế với động vật.",
+  "lich_su": "Người nuôi chó, mèo và gia súc từ rất lâu. Ngày nay nhiều tổ chức như RSPCA ở Anh dạy trẻ cách chăm và bảo vệ động vật.",
+  "vi_sao": "Con tập giữ một việc đều đặn và để ý nhu cầu của một sinh vật không nói được.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Bát nước, cốc đong, găng tay, xà phòng, giấy làm bảng việc. Nhà chưa nuôi thì làm ở nhà người thân.",
+    "choi_voi": "Con làm, người lớn giám sát."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–8": 3,
+    "9–11": 3,
+    "12–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–8": 4,
+    "9–11": 5,
+    "12–18": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–8": 5,
+    "9–11": 8,
+    "12–18": 8
+   }
+  },
+  {
+   "phan": "Xem lại, rửa tay",
+   "phut": {
+    "7–8": 3,
+    "9–11": 4,
+    "12–18": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 8,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Việc chính là nước và rửa tay, người lớn luôn bên cạnh."
+  },
+  {
+   "tu": 9,
+   "den": 11,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Thêm cho ăn đúng phần và dọn chỗ ở."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Lo lịch cả tuần, lịch tiêm và chi phí."
+  }
+ ],
+ "qua_som": "Con đã chăm thạo thì vào thẳng buổi kiểm tra chặng 1, đạt thì sang Chặng 2. Quy tắc an toàn vẫn ôn lại.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "An toàn và nhu cầu của con vật",
+   "giai_doan": "HD06-06:mac_dinh#1",
+   "muc_tieu": "Con lại gần đúng cách, biết 4 nhu cầu chính và tự thay nước.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Mỗi ngày: xem bát nước, thay nước nếu bẩn, rửa tay. Người lớn kiểm lại.",
+   "xong_khi": "Con thay nước ít nhất 5 trong 7 ngày và nói được phải làm gì khi bị cắn, cào."
+  },
+  {
+   "so": 2,
+   "ten": "Cho ăn, dọn chỗ ở, đọc dấu hiệu",
+   "giai_doan": "HD06-06:mac_dinh#2",
+   "muc_tieu": "Con cho ăn đúng phần, dọn chỗ ở cùng người lớn và nhận ra lúc con vật sợ, mệt.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Mỗi ngày: làm phần việc đã chia (nước, thức ăn), nhìn con vật 2 phút, rửa tay.",
+   "xong_khi": "Con làm phần việc ít nhất 10 trong 14 ngày và kể được 2 dấu hiệu sợ hoặc mệt."
+  },
+  {
+   "so": 3,
+   "ten": "Trách nhiệm lâu dài và bảo vệ động vật",
+   "giai_doan": "HD06-06:mac_dinh#3",
+   "muc_tieu": "Con hiểu nuôi vật cần gì lâu dài và biết giúp động vật mà không liều.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Mỗi ngày giữ phần việc. Trong tuần, cùng xem một đoạn tư liệu hoặc sách về loài vật.",
+   "xong_khi": "Con nói được 3 điều phải lo trước khi nuôi và 2 cách giúp động vật an toàn."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Lại gần an toàn",
+   "muc_tieu": "Con biết khi nào không được chạm vào con vật.",
+   "khoi_dong": "Xem ảnh chó, mèo và đoán nó đang thoải mái hay sợ.",
+   "bai_moi": [
+    "Không chạm khi nó đang ăn, ngủ, chăm con hoặc bị đau.",
+    "Thú của người khác: hỏi chủ và bố mẹ trước.",
+    "Bị cắn, cào: rửa xà phòng dưới vòi nước, báo người lớn để đi y tế ngay."
+   ],
+   "luyen": {
+    "ten": "Dừng hay đến",
+    "lam": [
+     "Dùng thú bông diễn: đang ăn, đang ngủ, đang gầm gừ.",
+     "Con giơ tay dừng hoặc xin phép đến gần.",
+     "Tập đứng yên, hai tay sát người khi chó lạ lại gần, không chạy.",
+     "Tập chỗ rửa vết thương ở vòi nước."
+    ]
+   },
+   "xem_lai": "Khi nào con không được chạm?",
+   "viec_ve_nha": "Dạy lại người nhà 2 lúc không nên chạm.",
+   "hay_nham": "Tập với chó thật đang ăn. Sửa: chỉ tập bằng thú bông và tranh.",
+   "xong_khi": "Con nói đúng 3 lúc không chạm và bước sơ cứu.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Con vật cần gì",
+   "muc_tieu": "Con kể được 4 nhu cầu: ăn uống, chỗ ở, sạch và khỏe, được vận động, gần gũi.",
+   "khoi_dong": "Đoán: bỏ đi một thứ thì con vật ra sao?",
+   "bai_moi": [
+    "Con vật không nói được nên ta phải nhìn để biết.",
+    "Mỗi loài cần khác nhau: cá, mèo, chim, thỏ không giống nhau."
+   ],
+   "luyen": {
+    "ten": "Tờ nhu cầu",
+    "lam": [
+     "Chọn một con vật nhà mình hoặc nhà người thân.",
+     "Vẽ hoặc ghi mỗi nhu cầu một ô.",
+     "Từ 12 tuổi: tra thêm từ nguồn của bác sĩ thú y và ghi nguồn."
+    ]
+   },
+   "xem_lai": "Nhu cầu nào con chưa nghĩ tới?",
+   "viec_ve_nha": "Quan sát con vật 5 phút, thêm một điều vào tờ.",
+   "hay_nham": "Cho rằng nó thích gì giống người. Sửa: hỏi loài này thật sự cần gì, ăn gì không được.",
+   "xong_khi": "Tờ nhu cầu đủ ít nhất 4 ô.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nước sạch và bàn tay sạch",
+   "muc_tieu": "Con thay nước đúng bước và rửa tay sau đó.",
+   "khoi_dong": "Nhìn hai bát, một sạch một bẩn, nói khác nhau chỗ nào.",
+   "bai_moi": [
+    "Đổ nước cũ, cọ bát, rót nước mới, đặt đúng chỗ.",
+    "Rửa tay bằng xà phòng sau khi chạm vật nuôi, đồ của nó."
+   ],
+   "luyen": {
+    "ten": "Bảng hình bốn bước",
+    "lam": [
+     "Vẽ 4 bước thành bảng hình dán gần chỗ nuôi.",
+     "Bố mẹ làm mẫu.",
+     "Con làm, nhìn bảng tự kiểm.",
+     "Rửa tay đủ lòng, mu, kẽ, đầu ngón."
+    ]
+   },
+   "xem_lai": "Bước nào hay bị quên?",
+   "viec_ve_nha": "Thay nước cùng một giờ mỗi ngày.",
+   "hay_nham": "Quên rửa tay vì \"chỉ chạm bát\". Sửa: đặt xà phòng sẵn, rửa rồi mới tính là xong.",
+   "xong_khi": "Con làm đủ 4 bước và rửa tay không cần nhắc lần này.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra: tuần chăm đầu tiên",
+   "muc_tieu": "Con làm việc nước và nói lại quy tắc an toàn.",
+   "khoi_dong": "Xem bảng hình, đếm số ngày đã làm.",
+   "bai_moi": [
+    "Quên thì ghi thật, không giấu.",
+    "Người lớn luôn bảo đảm con vật không bị khát, đói."
+   ],
+   "luyen": {
+    "ten": "Nhìn lại một tuần",
+    "lam": [
+     "Con làm việc thay nước, bố mẹ chỉ xem.",
+     "Hỏi 3 tình huống bằng thú bông.",
+     "Cùng xem ngày nào quên và đặt một cách nhắc."
+    ]
+   },
+   "xem_lai": "Cái gì giúp con nhớ?",
+   "viec_ve_nha": "Đặt một dấu nhắc con chọn.",
+   "hay_nham": "Phạt vì quên bằng cách bỏ đói con vật. Sửa: người lớn cho ăn uống trước, bàn cách nhắc sau.",
+   "xong_khi": "Con làm đủ bước, trả lời đúng quy tắc không chạm và sơ cứu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Cho ăn đúng phần",
+   "muc_tieu": "Con đong đúng phần ăn người lớn đã định.",
+   "khoi_dong": "Đoán một muỗng đong được bao nhiêu hạt.",
+   "bai_moi": [
+    "Phần ăn theo loài, tuổi, lời bác sĩ thú y hoặc bao bì.",
+    "Không cho ăn đồ của người khi chưa biết có hại không."
+   ],
+   "luyen": {
+    "ten": "Cốc đong của con",
+    "lam": [
+     "Đánh dấu vạch trên cốc đong.",
+     "Con đong, người lớn kiểm.",
+     "Đặt bát xuống rồi lùi ra, không đứng sát.",
+     "Từ 12 tuổi: lập lịch ăn cả tuần."
+    ]
+   },
+   "xem_lai": "Vì sao không cho thêm khi nó xin?",
+   "viec_ve_nha": "Đong phần ăn theo lịch cùng người lớn.",
+   "hay_nham": "Cho thêm vì thương. Sửa: cả nhà ghi một bảng, ai cho rồi thì đánh dấu.",
+   "xong_khi": "Con đong đúng vạch 3 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Dọn chỗ ở",
+   "muc_tieu": "Con dọn phần việc an toàn trong chỗ ở của con vật.",
+   "khoi_dong": "So chỗ ngủ của con với chỗ ở của vật nuôi: cần gì giống nhau?",
+   "bai_moi": [
+    "Chỗ ở cần khô, thoáng, đủ rộng, tránh nắng gắt và mưa.",
+    "Đeo găng, không dùng tay trần dọn phân; người lớn lo hóa chất."
+   ],
+   "luyen": {
+    "ten": "Dọn cùng người lớn",
+    "lam": [
+     "Người lớn đưa con vật sang chỗ an toàn.",
+     "Con thay lót, lau khay, đeo găng.",
+     "Bỏ rác đúng chỗ, cất đồ, rửa tay."
+    ]
+   },
+   "xem_lai": "Chỗ nào bẩn nhanh nhất?",
+   "viec_ve_nha": "Kiểm chỗ ở mỗi ngày, báo khi ướt bẩn.",
+   "hay_nham": "Dọn khi con vật còn bên trong và hoảng. Sửa: chuyển nó đi trước.",
+   "xong_khi": "Con dọn đủ bước và rửa tay sau cùng.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đọc dấu hiệu sợ, mệt, ốm",
+   "muc_tieu": "Con nhận ra ít nhất 3 dấu hiệu cần để yên hoặc báo người lớn.",
+   "khoi_dong": "Diễn không lời: vui, sợ, mệt, người kia đoán.",
+   "bai_moi": [
+    "Sợ: lùi, trốn, cụp tai, xù lông, gầm, rít.",
+    "Ốm: bỏ ăn, nằm lì, nôn, đi ngoài lạ, vết thương.",
+    "Vuốt nhẹ khi nó tự lại gần; nó đi thì thôi."
+   ],
+   "luyen": {
+    "ten": "Sổ quan sát",
+    "lam": [
+     "Nhìn con vật từ xa 5 phút.",
+     "Ghi hoặc vẽ tư thế, tai, đuôi, tiếng.",
+     "Con đoán nó cần gì, người lớn cùng kiểm.",
+     "Có dấu hiệu ốm thì người lớn liên hệ thú y; con không tự cho thuốc."
+    ]
+   },
+   "xem_lai": "Nó đang nói gì bằng cơ thể?",
+   "viec_ve_nha": "Ghi thêm 2 lần quan sát trong tuần.",
+   "hay_nham": "Ôm chặt để tỏ thương. Sửa: ngồi cạnh, để nó chọn lại gần.",
+   "xong_khi": "Con chỉ ra 3 dấu hiệu và nói nên làm gì.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra: phần việc hai tuần",
+   "muc_tieu": "Con làm trọn phần việc và kể một điều nhận ra ở con vật.",
+   "khoi_dong": "Mở bảng việc hai tuần.",
+   "bai_moi": [
+    "Nhìn lại việc làm được, việc quên và lý do.",
+    "Làm việc theo tuổi: trẻ nhỏ nước và rửa tay, trẻ lớn thêm thức ăn, chỗ ở."
+   ],
+   "luyen": {
+    "ten": "Một vòng chăm sóc",
+    "lam": [
+     "Con làm phần việc từ đầu đến cuối, người lớn đứng cạnh.",
+     "Con kể 2 dấu hiệu đã thấy.",
+     "Cùng chỉnh bảng phân việc."
+    ]
+   },
+   "xem_lai": "Con vật đổi gì khi được chăm đều?",
+   "viec_ve_nha": "Kể cho người nhà phần việc của con.",
+   "hay_nham": "Giao thêm quá nhiều việc. Sửa: giữ 1–3 việc vừa sức, làm chắc rồi mới thêm.",
+   "xong_khi": "Con làm hết phần việc, chỉ cần nhắc tối đa một lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Lịch tiêm và thú y",
+   "muc_tieu": "Con biết vì sao chó mèo phải tiêm phòng dại đúng lịch.",
+   "khoi_dong": "Hỏi: con đã từng tiêm phòng bệnh gì?",
+   "bai_moi": [
+    "Dại lây qua vết cắn, cào, nước bọt; đã phát bệnh thì rất nguy hiểm.",
+    "Tiêm cho chó mèo giúp bảo vệ cả người.",
+    "Lịch tiêm theo bác sĩ thú y."
+   ],
+   "luyen": {
+    "ten": "Sổ sức khỏe",
+    "lam": [
+     "Cùng xem sổ tiêm của con vật; chưa có thì người lớn hỏi thú y.",
+     "Ghi ngày tiêm lần tới lên lịch.",
+     "Đóng vai bị cào: rửa dưới vòi nước, báo người lớn, đi y tế."
+    ]
+   },
+   "xem_lai": "Ai trong nhà nhớ lịch tiêm?",
+   "viec_ve_nha": "Đặt lời nhắc tiêm trên lịch cùng bố mẹ.",
+   "hay_nham": "Nghĩ mèo con, chó nhà thì không cần đi khám khi cào. Sửa: vết nào cũng rửa và đi y tế ngay.",
+   "xong_khi": "Con nói được vì sao tiêm và chỉ được ngày tiêm hoặc ghi việc cần hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Trước khi nuôi: chọn và tính chi phí",
+   "muc_tieu": "Con so một con vật với điều kiện của gia đình.",
+   "khoi_dong": "Kể con vật con thích và một điều khó khi nuôi nó.",
+   "bai_moi": [
+    "Nuôi là nhiều năm: thời gian, chỗ, tiền, người chăm khi đi vắng.",
+    "Không sẵn sàng hoặc có người dị ứng lông thì chưa nuôi."
+   ],
+   "luyen": {
+    "ten": "Phiếu chọn bạn",
+    "lam": [
+     "Chọn 2 loài, ghi chỗ ở, giờ chăm, đồ cần.",
+     "Từ 9 tuổi: cùng bố mẹ tính tiền ăn một tháng.",
+     "Từ 12 tuổi: thêm tiền tiêm, khám và phương án khi cả nhà đi xa.",
+     "Kết luận: nuôi, chưa nuôi hay giúp theo cách khác."
+    ]
+   },
+   "xem_lai": "Điều gì làm con đổi ý?",
+   "viec_ve_nha": "Hỏi một người đang nuôi điều khó nhất.",
+   "hay_nham": "Coi phiếu là lời hứa mua thú. Sửa: nói rõ chỉ là tìm hiểu, bố mẹ quyết.",
+   "xong_khi": "Con nêu được 3 điều phải lo và một kết luận có lý do.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Giúp động vật mà vẫn an toàn",
+   "muc_tieu": "Con biết nên làm gì khi thấy con vật bị thương, đi lạc hoặc hoang dã.",
+   "khoi_dong": "Xem tranh vài con vật, phân nhóm vật nuôi và hoang dã.",
+   "bai_moi": [
+    "Thấy con vật lạ, bị thương, đã chết: không chạm, gọi người lớn.",
+    "Động vật hoang dã nên ở nơi sống của nó, không bắt về, không mua.",
+    "Không trêu, ném, đánh con vật."
+   ],
+   "luyen": {
+    "ten": "Con sẽ làm gì",
+    "lam": [
+     "Người lớn đọc 4 tình huống: chó lạc, chim rơi tổ, rắn, bạn ném đá mèo.",
+     "Con chọn: đứng xa, gọi người lớn, báo nơi có trách nhiệm.",
+     "Từ 12 tuổi: tìm nơi cứu hộ uy tín cùng bố mẹ."
+    ]
+   },
+   "xem_lai": "Giúp mà không chạm thì làm được gì?",
+   "viec_ve_nha": "Làm một tấm nhắc nhỏ về đối xử tử tế với động vật.",
+   "hay_nham": "Tự bế con vật bị thương vì thương nó. Sửa: nó đau có thể cắn, để người lớn lo.",
+   "xong_khi": "Con chọn cách an toàn ở cả 4 tình huống.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra: người chăm và người bảo vệ",
+   "muc_tieu": "Con lo phần chăm sóc của tuổi mình và chia sẻ điều đã học.",
+   "khoi_dong": "Con xem lại tờ nhu cầu, sổ quan sát, bảng việc.",
+   "bai_moi": [
+    "So việc con làm bây giờ với tuần đầu.",
+    "Trách nhiệm vẫn tiếp tục sau đợt học."
+   ],
+   "luyen": {
+    "ten": "Trình bày với cả nhà",
+    "lam": [
+     "Con làm phần việc, từ 12 tuổi trình bày lịch ăn, uống, tắm cả tuần.",
+     "Con nói quy tắc bị cắn, cào.",
+     "Con kể một cách giúp động vật.",
+     "Cả nhà chốt phân việc cho tháng tới."
+    ]
+   },
+   "xem_lai": "Việc nào con muốn giữ làm của mình?",
+   "viec_ve_nha": "Dán bảng phân việc mới.",
+   "hay_nham": "Dừng chăm khi học xong. Sửa: giữ giờ cũ, mỗi tháng cùng xem lại một lần.",
+   "xong_khi": "Con làm đúng phần việc và nói được quy tắc cắn, cào cùng 1 cách giúp.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Mini 4-H Pets, Purdue Extension",
+   "vai_tro": "chinh",
+   "link": "https://www.extension.purdue.edu/county/elkhart/_docs/pets-mini-manual.pdf",
+   "lay_gi": "Chủ đề: chọn vật nuôi, nhu cầu ăn uống, chỗ ở, an toàn, các loài khác nhau."
+  },
+  {
+   "ten": "How do we look after pets, RSPCA Education",
+   "vai_tro": "doi_chieu",
+   "link": "https://science.rspca.org.uk/web/ed/education/teachers/primary/lessonplans/pets/lookingafterpets",
+   "lay_gi": "Nhu cầu vật nuôi, trách nhiệm người nuôi, đóng vai."
+  },
+  {
+   "ten": "Furry Friends, University of Minnesota Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://extension.umn.edu/yd-curriculum/furry-friends",
+   "lay_gi": "Bài cho lớp 3–6 về vai trò động vật và chăm thú."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Rabies, Tổ chức Y tế Thế giới tại Việt Nam",
+   "link": "https://www.who.int/vietnam/news/fact-sheets/detail/rabies"
+  }
+ ],
+ "ai_soan": "Toàn bộ bài tập đóng vai, bảng việc, sổ quan sát, phiếu chọn, tình huống, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Vết nhỏ cũng đi y tế; bác sĩ quyết định tiêm phòng dại. Không đắp lá, không tự chữa.",
+   "Chó mèo trong nhà tiêm phòng dại đúng lịch; ra đường có xích, rọ mõm theo quy định.",
+   "Trẻ nhỏ chỉ chạm con vật khi người lớn ở ngay bên.",
+   "Không chạm thú lạ, thú ốm, thú chết.",
+   "Rửa tay bằng xà phòng sau khi chăm hoặc dọn.",
+   "Con dị ứng lông thì không làm hoạt động với con vật có lông.",
+   "Con quên thì người lớn làm thay, con vật không phải chịu."
+  ],
+  "dung_khi": [
+   "Con vật gầm, rít, cắn, cào hoặc hoảng: lùi ra, gọi người lớn.",
+   "Con hắt hơi, ngứa mắt, nổi mẩn: ngừng và hỏi bác sĩ; khó thở, sưng môi thì gọi 115.",
+   "Vết cắn ở đầu, mặt, cổ hoặc chảy nhiều máu: vừa rửa vừa đưa đi cấp cứu, gọi 115.",
+   "Con buồn lâu khi con vật ốm, mất: ở bên con; kéo dài thì đưa gặp người có chuyên môn."
+  ],
+  "ghi_chu": "Bị chó mèo cắn, cào hoặc liếm vào chỗ da trầy: rửa bằng xà phòng dưới vòi nước ít nhất 15 phút, rồi đến cơ sở y tế ngay."
+ },
+ "kiem_nguon": "Chưa tìm được khóa chia buổi phủ 7–18 tuổi. Khóa chính là sổ 4 hoạt động cho lớp mầm non lớn đến lớp 2, không ghi phút; chỉ lấy thứ tự chọn vật nuôi, nhu cầu, chỗ ở rồi xếp lại thành 12 buổi, đưa an toàn lên đầu và phần chọn nuôi về cuối. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

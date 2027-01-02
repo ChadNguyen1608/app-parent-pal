@@ -1,0 +1,464 @@
+{
+ "ma": "GA-HD03-03-tu-do-1",
+ "bien_the": "HD03-03:tu_do",
+ "ten": "Vẽ tự do và màu nước, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con vẽ điều mình muốn bằng bút sáp, chì và màu nước, thử nhiều cách quệt màu. Cuối đợt con làm một bộ 3 tranh cùng chủ đề. Ký họa cảm xúc là vẽ nhanh một điều trong ngày, không cần giống thật.",
+  "lich_su": "Con người vẽ từ rất lâu. Ở đảo Sulawesi (Indonesia) có một bức vẽ trong hang ít nhất 51.200 năm tuổi, vẽ hình người và một con lợn rừng.",
+  "vi_sao": "Con được tự chọn màu, chất liệu, chủ đề và có một cách nói ra ngoài lời nói. Vẽ ở nhà không phải trị liệu tâm lý và không dùng để đoán tâm trạng con.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy vẽ dày, bút sáp, bút chì, màu nước loại cho trẻ em, 2 cọ to nhỏ, 2 cốc nước, khăn cũ, báo cũ lót bàn, áo cũ.",
+    "choi_voi": "Một mình. Bố mẹ có thể vẽ tờ của mình bên cạnh."
+   },
+   {
+    "kieu": "Online (chỉ để xem tranh)",
+    "can": "Bố mẹ mở ảnh tranh của họa sĩ trên trang bảo tàng. Không có tranh trên mạng thì dùng sách, lịch treo tường.",
+    "choi_voi": "Xem cùng bố mẹ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–5": 3,
+    "6–11": 5,
+    "12–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–5": 3,
+    "6–11": 8,
+    "12–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–5": 10,
+    "6–11": 20,
+    "12–18": 23
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "3–5": 4,
+    "6–11": 7,
+    "12–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ bày sẵn màu. Làm phần chính, bỏ phần \"Từ 12 tuổi\". Con chán thì dừng."
+  },
+  {
+   "tu": 6,
+   "den": 11,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự bày và tự dọn dần."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự chọn đề tài, làm thêm phần \"Từ 12 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của buổi kiểm tra sớm thì sang chặng sau. Chưa được thì cứ vẽ tự do thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Vẽ thoải mái",
+   "giai_doan": "HD03-03:tu_do#1",
+   "muc_tieu": "Con thử nhiều cách dùng màu nước và tự bắt tay vào vẽ.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Con vẽ bất cứ gì bằng bất cứ màu nào. Bố mẹ không giao đề.",
+   "xong_khi": "Con tự lấy đồ vẽ ít nhất 2 lần trong tuần mà không cần nhắc, và thử được 3 cách quệt màu."
+  },
+  {
+   "so": 2,
+   "ten": "Một chủ đề, ba bức tranh",
+   "giai_doan": "HD03-03:tu_do#2",
+   "muc_tieu": "Con theo một chủ đề qua vài buổi và kể về tranh của mình.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Vẽ tự do, hoặc trò biến vết màu loang thành con vật.",
+   "xong_khi": "Con hoàn thành 3 bức cùng chủ đề và kể về ít nhất 1 bức."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Nghịch màu, chưa cần vẽ hình",
+   "muc_tieu": "Con tạo được ít nhất 4 kiểu vệt màu khác nhau.",
+   "khoi_dong": "Cùng lót bàn, mặc áo cũ, gọi tên từng món đồ.",
+   "bai_moi": [
+    "Nhúng cọ, gạt bớt nước ở miệng cốc rồi mới chấm màu.",
+    "Cọ có thể chấm, quét, xoay, kéo dài.",
+    "Hôm nay không có hình đúng hay sai."
+   ],
+   "luyen": {
+    "ten": "Tờ giấy đầy vệt",
+    "lam": [
+     "Con làm chấm, vạch thẳng, đường cong, vòng tròn.",
+     "Con thử ấn mạnh rồi lướt nhẹ đầu cọ.",
+     "Con khoanh vệt mình thích nhất."
+    ]
+   },
+   "xem_lai": "Vệt nào làm con bất ngờ?",
+   "viec_ve_nha": "Lấy ngón tay hoặc bút sáp vẽ 3 kiểu đường lên giấy cũ.",
+   "hay_nham": "Bố mẹ hỏi \"con vẽ con gì đấy\" khi con đang thử màu. Sửa: tả điều thấy, ví dụ \"mẹ thấy nhiều đường cong\".",
+   "xong_khi": "Tờ giấy có ít nhất 4 kiểu vệt.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Ướt, khô và pha màu",
+   "muc_tieu": "Con thử vẽ trên giấy khô, giấy ướt và pha được một màu mới.",
+   "khoi_dong": "Tìm trong phòng 3 thứ màu đậm và 3 thứ màu nhạt.",
+   "bai_moi": [
+    "Nhiều nước thì màu nhạt, ít nước thì màu đậm.",
+    "Vẽ lên giấy ướt, màu loang ra. Giấy khô thì nét rõ hơn.",
+    "Trộn hai màu sẽ ra màu thứ ba."
+   ],
+   "luyen": {
+    "ten": "Bốn ô thử màu",
+    "lam": [
+     "Gấp giấy làm 4 ô.",
+     "Ô 1 vẽ khô, ô 2 quét nước trước rồi chấm màu.",
+     "Ô 3 và ô 4: pha hai cặp màu con tự chọn. Từ 12 tuổi: kéo một màu từ đậm đến nhạt qua 5 bậc."
+    ]
+   },
+   "xem_lai": "Con muốn dùng ô nào cho tranh sau?",
+   "viec_ve_nha": "Chỉ cho bố mẹ một màu con thích ngoài cửa sổ.",
+   "hay_nham": "Không rửa cọ nên các màu đục hết. Sửa: rửa cốc một, tráng cốc hai, chấm khăn rồi mới lấy màu mới.",
+   "xong_khi": "Có một màu mới do con pha và con thấy được chỗ loang.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Xem tranh của người khác",
+   "muc_tieu": "Con nói hoặc chỉ ra 2 điều mình thấy trong một bức tranh.",
+   "khoi_dong": "Xem lại tờ thử màu của hai buổi trước.",
+   "bai_moi": [
+    "Họa sĩ cũng thử màu, để màu loang, vẽ không giống thật. Ví dụ tranh của họa sĩ Paul Klee.",
+    "Xem tranh: nhìn lâu một chút, rồi nói thấy gì.",
+    "Thích hay không thích đều được."
+   ],
+   "luyen": {
+    "ten": "Mượn một cách vẽ",
+    "lam": [
+     "Bố mẹ đưa 2 bức tranh, con chọn một.",
+     "Hỏi \"Con thấy gì? Màu nào nhiều nhất?\".",
+     "Con vẽ tranh của mình, mượn một cách dùng màu trong bức đó. Không chép lại."
+    ]
+   },
+   "xem_lai": "Con mượn điều gì, đổi điều gì?",
+   "viec_ve_nha": "Tìm một hình vẽ trong sách ở nhà mà con thích.",
+   "hay_nham": "Bắt con vẽ lại y như tranh mẫu. Sửa: cất tranh mẫu đi trước khi con vẽ.",
+   "xong_khi": "Con nói hoặc chỉ được 2 điều trong tranh và vẽ tờ của mình.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Ký họa nhanh một cảm xúc",
+   "muc_tieu": "Con vẽ nhanh 3 hình nhỏ về những điều trong ngày.",
+   "khoi_dong": "Bố mẹ và con vẽ một đường \"đang vui\" và một đường \"đang mệt\" theo ý mình.",
+   "bai_moi": [
+    "Ký họa là vẽ nhanh, vài nét, không tẩy.",
+    "Màu và nét cho cảm xúc là do con chọn. Không có màu nào bắt buộc là buồn hay vui.",
+    "Con có thể vẽ đồ vật, thời tiết, hình nguệch ngoạc thay cho mặt người."
+   ],
+   "luyen": {
+    "ten": "Ba ô trong ngày",
+    "lam": [
+     "Chia giấy làm 3 ô.",
+     "Mỗi ô 2 phút, vẽ một lúc trong ngày.",
+     "Con muốn kể ô nào thì kể. Từ 12 tuổi: có thể giữ sổ riêng, không ai xem nếu con không mời."
+    ]
+   },
+   "xem_lai": "Ô nào con muốn vẽ to hơn?",
+   "viec_ve_nha": "Trước khi ngủ vẽ một hình nhỏ về hôm nay, nếu con muốn.",
+   "hay_nham": "Bố mẹ suy ra con buồn vì con dùng màu đen. Sửa: hỏi \"con muốn kể gì về tranh này không\" rồi chờ.",
+   "xong_khi": "Có 3 hình, dù đơn giản, và không ai bị ép giải thích.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Tờ giấy lớn, vẽ từ tưởng tượng",
+   "muc_tieu": "Con vẽ một nơi tự nghĩ ra trên giấy lớn.",
+   "khoi_dong": "Nhắm mắt nghĩ về một nơi muốn đến, mở mắt kể một chi tiết.",
+   "bai_moi": [
+    "Giấy lớn cho phép vung cả cánh tay, không chỉ cổ tay.",
+    "Quét mảng to trước, thêm chi tiết nhỏ sau.",
+    "Vệt loang ngoài ý muốn có thể biến thành con vật, đám mây."
+   ],
+   "luyen": {
+    "ten": "Nơi của con",
+    "lam": [
+     "Ghép hai tờ giấy hoặc dùng mặt sau lịch cũ.",
+     "Quét nền bằng cọ to.",
+     "Thêm 2–3 thứ sống ở nơi đó. Từ 12 tuổi: phác chì nhẹ trước, chia phần gần và phần xa."
+    ]
+   },
+   "xem_lai": "Vệt nào con đã biến thành thứ khác?",
+   "viec_ve_nha": "Đặt tên cho nơi con vẽ.",
+   "hay_nham": "Tô kỹ một góc nhỏ rồi hết giờ. Sửa: đặt giờ nhắc \"phủ nền trong 5 phút đầu\".",
+   "xong_khi": "Tranh phủ phần lớn tờ giấy và con đặt được tên.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con tự bày đồ, vẽ một bức theo ý mình và tự dọn.",
+   "khoi_dong": "Bày lại các tranh đã vẽ, con chọn một tờ thích nhất.",
+   "bai_moi": [
+    "Trước khi vẽ, con tự chọn chất liệu: sáp, chì, màu nước hay trộn.",
+    "Bút sáp vẽ trước, quét màu nước lên, nét sáp vẫn hiện ra."
+   ],
+   "luyen": {
+    "ten": "Tự làm từ đầu đến cuối",
+    "lam": [
+     "Con tự bày bàn. Trẻ 3–5 tuổi chỉ cần bày cọ và giấy.",
+     "Con vẽ một bức, dùng cách quệt màu con chọn.",
+     "Con tự rửa cọ, phơi tranh, ghi ngày."
+    ]
+   },
+   "xem_lai": "So với tờ đầu tiên, con làm được gì mới?",
+   "viec_ve_nha": "Chọn một chỗ trong nhà để treo tranh.",
+   "hay_nham": "Bố mẹ sửa nét giúp cho đẹp. Sửa: để nguyên, khen việc con đã làm như \"con pha lại đến khi vừa ý\".",
+   "xong_khi": "Con làm đủ bày, vẽ, dọn. Bố mẹ đếm được 3 cách quệt màu trong các tranh đã giữ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chọn chủ đề, bức thứ nhất",
+   "muc_tieu": "Con chọn một chủ đề và vẽ bức đầu tiên.",
+   "khoi_dong": "Mỗi người nói 3 thứ mình thích: con vật, nơi chốn, người, việc.",
+   "bai_moi": [
+    "Chủ đề là một thứ vẽ được nhiều lần, ví dụ cây trước nhà, cơn mưa, con mèo.",
+    "Bức đầu là bức thử, chưa cần xong hết."
+   ],
+   "luyen": {
+    "ten": "Bức một",
+    "lam": [
+     "Con chọn chủ đề, bố mẹ không gợi ý đề \"cho đẹp\".",
+     "Con vẽ bức một theo cách nhìn toàn cảnh.",
+     "Dán một mảnh giấy ghi chủ đề sau tranh."
+    ]
+   },
+   "xem_lai": "Con muốn vẽ thêm điều gì về chủ đề này?",
+   "viec_ve_nha": "Quan sát thật một thứ liên quan chủ đề trong 2 phút.",
+   "hay_nham": "Đổi chủ đề giữa chừng vì bức đầu chưa ưng. Sửa: giữ chủ đề, đổi góc nhìn hoặc màu ở bức sau.",
+   "xong_khi": "Có bức một và tên chủ đề.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Bức thứ hai, nhìn thật gần",
+   "muc_tieu": "Con vẽ cùng chủ đề với một góc nhìn khác.",
+   "khoi_dong": "Cầm một đồ vật, đưa ra xa rồi lại gần, tả điểm khác nhau.",
+   "bai_moi": [
+    "Nhìn gần thì một phần nhỏ chiếm cả tờ giấy.",
+    "Đổi màu cũng làm bức tranh khác đi."
+   ],
+   "luyen": {
+    "ten": "Phóng to",
+    "lam": [
+     "Xem lại bức một, con khoanh một chi tiết.",
+     "Vẽ chi tiết đó thật to.",
+     "Dùng ít nhất một màu tự pha. Từ 12 tuổi: tạo 3 độ đậm nhạt."
+    ]
+   },
+   "xem_lai": "Vẽ to thì con thấy thêm gì?",
+   "viec_ve_nha": "Đặt bức một và bức hai cạnh nhau, ngắm một phút.",
+   "hay_nham": "Vẽ chi tiết vẫn bé giữa tờ giấy. Sửa: cho hình chạm ít nhất hai mép giấy.",
+   "xong_khi": "Bức hai khác bức một ở góc nhìn hoặc màu.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Thêm nét lên tranh đã khô",
+   "muc_tieu": "Con trộn màu nước với chì, sáp hoặc bút để thêm chi tiết.",
+   "khoi_dong": "Vẽ thử nét sáp và nét bút lên một tờ màu đã khô.",
+   "bai_moi": [
+    "Chờ màu khô hẳn rồi mới vẽ nét lên, kẻo rách giấy và lem.",
+    "Nét thêm có thể là viền, hoa văn, chữ nhỏ.",
+    "Không cần viền hết mọi thứ."
+   ],
+   "luyen": {
+    "ten": "Lớp thứ hai",
+    "lam": [
+     "Con chọn bức một hoặc bức hai.",
+     "Thêm nét khô vào 2–3 chỗ muốn làm nổi.",
+     "Đưa tranh ra xa 3 bước, ngắm rồi quyết có thêm nữa không."
+    ]
+   },
+   "xem_lai": "Chỗ nào con để nguyên? Vì sao?",
+   "viec_ve_nha": "Nhặt một chiếc lá hoặc mảnh giấy để dán thử lần sau.",
+   "hay_nham": "Vẽ khi giấy còn ướt. Sửa: sờ nhẹ mu bàn tay ở góc, còn mát ẩm thì chờ.",
+   "xong_khi": "Tranh có thêm nét khô mà giấy không rách.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Bức thứ ba theo cách của con",
+   "muc_tieu": "Con vẽ bức ba, tự chọn cách làm đã thử.",
+   "khoi_dong": "Bật một bản nhạc không lời, quệt màu theo nhịp trong 3 phút.",
+   "bai_moi": [
+    "Con chọn lại: giấy ướt hay khô, màu nào, có dán thêm không.",
+    "Bức ba có thể kể một chuyện: chuyện gì xảy ra với chủ đề của con."
+   ],
+   "luyen": {
+    "ten": "Bức ba",
+    "lam": [
+     "Con nói nhanh dự định, trẻ nhỏ chỉ tay vào cách muốn làm.",
+     "Con vẽ, nghe nhạc nếu thích.",
+     "Từ 12 tuổi: phác 2 bố cục nhỏ trước, chọn một rồi vẽ to."
+    ]
+   },
+   "xem_lai": "Con làm đúng dự định hay đã đổi ý?",
+   "viec_ve_nha": "Nghĩ tên cho bộ 3 tranh.",
+   "hay_nham": "Giục con cho xong trong một buổi. Sửa: để dở, buổi chơi vẽ tiếp.",
+   "xong_khi": "Có đủ 3 bức cùng chủ đề.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Phòng tranh ở nhà",
+   "muc_tieu": "Con bày tranh theo ý mình và nghe người nhà nói điều họ thấy.",
+   "khoi_dong": "Con chọn chỗ treo và thứ tự 3 bức.",
+   "bai_moi": [
+    "Người xem tả điều mình thấy, không khen chê đẹp xấu.",
+    "Con được quyền không trả lời và được cất tranh không muốn bày."
+   ],
+   "luyen": {
+    "ten": "Đi xem tranh",
+    "lam": [
+     "Treo hoặc xếp tranh, ghi tên bộ tranh.",
+     "Mỗi người xem nói một điều cụ thể, ví dụ \"có ba màu xanh khác nhau\".",
+     "Người xem hỏi một câu, con trả lời nếu muốn."
+    ]
+   },
+   "xem_lai": "Con thích lúc nào nhất trong buổi xem tranh?",
+   "viec_ve_nha": "Chụp ảnh tranh để giữ trong máy bố mẹ, không đăng mạng.",
+   "hay_nham": "Người lớn đùa về hình vẽ ngộ nghĩnh. Sửa: nhắc trước luật \"chỉ tả và hỏi\".",
+   "xong_khi": "Tranh được bày theo cách con chọn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Nhìn lại cuối cấp",
+   "muc_tieu": "Con kể về bộ tranh và chọn một tác phẩm thích nhất.",
+   "khoi_dong": "Đặt tờ vẽ buổi 1 cạnh bộ 3 tranh.",
+   "bai_moi": [
+    "Kể theo 3 ý: vẽ gì, làm bằng cách nào, thích chỗ nào.",
+    "Bố mẹ khen cách con làm trước, không chấm cảm xúc trong tranh."
+   ],
+   "luyen": {
+    "ten": "Lời kể của người vẽ",
+    "lam": [
+     "Con chọn bức thích nhất.",
+     "Con kể. Trẻ 3–5 tuổi chỉ cần nói mình vẽ gì.",
+     "Bố mẹ ghi lời con ra giấy, dán sau tranh. Trẻ lớn tự viết."
+    ]
+   },
+   "xem_lai": "Đợt sau con muốn thử chất liệu hay chủ đề gì?",
+   "viec_ve_nha": "Cất bộ tranh vào một bìa có ghi ngày.",
+   "hay_nham": "Biến buổi kể thành hỏi vặn. Sửa: hỏi tối đa 3 câu, con im thì thôi.",
+   "xong_khi": "Đủ bộ 3 tranh và con kể hoặc chỉ được điều mình thích.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Pathway: Exploring Watercolour, AccessArt",
+   "vai_tro": "chinh",
+   "link": "https://www.accessart.org.uk/exploring-watercolour-pathway/",
+   "lay_gi": "Thứ tự: nghịch màu, xem tranh, phát triển kỹ thuật, vẽ tiếp, bày và bàn về tranh; khoảng 1 giờ mỗi tuần."
+  },
+  {
+   "ten": "Reflections on water: introducing painting, Oak National Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.thenational.academy/teachers/programmes/art-primary-ks1/units/reflections-on-water-introducing-painting/lessons",
+   "lay_gi": "Xem tranh, thử vệt màu, trộn chất liệu."
+  },
+  {
+   "ten": "World in watercolour, Kapow Primary",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.kapowprimary.com/subjects/art-design/key-stage-2/year-6/painting-and-mixed-media-world-in-watercolour/",
+   "lay_gi": "Đi từ thử kỹ thuật đến tác phẩm cuối cho trẻ lớn hơn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Choosing Safe Arts and Craft Supplies, American Academy of Pediatrics",
+   "link": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Choosing-Safe-Arts-and-Craft-Supplies.aspx"
+  },
+  {
+   "ten": "Cave painting in Indonesia is the oldest known picture story, Griffith University",
+   "link": "https://news.griffith.edu.au/2024/07/04/cave-painting-in-indonesia-is-the-oldest-known-picture-story/"
+  }
+ ],
+ "ai_soan": "Phần tách 6 tuần thành 12 buổi, ký họa cảm xúc, bộ 3 tranh, cách chia theo tuổi, số phút cho 3–5 và 12–18 tuổi, các buổi kiểm tra.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chọn màu, sáp cho trẻ em, có nhãn không độc. Bỏ loại có cảnh báo để xa trẻ.",
+   "Không mút cọ, không cho màu vào miệng. Trẻ 3–5 tuổi cần người lớn ngồi cạnh.",
+   "Cốc rửa cọ không giống cốc uống nước, không để cạnh đồ ăn.",
+   "Nước đổ ra sàn thì lau ngay để khỏi trượt.",
+   "Vẽ xong rửa tay bằng xà phòng.",
+   "Muốn cho người khác xem hay đăng tranh thì hỏi con trước."
+  ],
+  "dung_khi": [
+   "Con nuốt màu hoặc màu vào mắt: rửa bằng nước sạch, giữ lại vỏ hộp và đưa đi khám.",
+   "Con cáu, mỏi tay, vò tranh: nghỉ, cất đồ, hôm khác vẽ tiếp.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: dừng, ở bên con và đưa con gặp bác sĩ hoặc người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Bố mẹ không chấm đẹp xấu và không đoán tâm lý con từ màu hay hình. Muốn hiểu tranh thì hỏi con, con không muốn nói cũng được."
+ },
+ "kiem_nguon": "Khóa chính có 6 tuần, mỗi tuần khoảng 1 giờ, cho 5–8 tuổi; mỗi tuần tách thành 2 buổi ngắn hơn. Chưa tìm được khóa chia buổi phủ 3–18 tuổi, nên phần cho trẻ mầm non và thiếu niên là AI soạn. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

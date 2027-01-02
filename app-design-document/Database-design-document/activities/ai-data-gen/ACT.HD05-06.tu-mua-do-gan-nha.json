@@ -1,0 +1,381 @@
+{
+ "ma": "GA-HD05-06-mac-dinh-1",
+ "bien_the": "HD05-06:mac_dinh",
+ "ten": "Tự mua đồ ở cửa hàng gần nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tập mua một, hai món ở cửa hàng quen. Đầu tiên đi cùng bố mẹ, rồi bố mẹ đứng xa, cuối cùng mới tính chuyện tự đi.",
+  "lich_su": "Các trang hướng dẫn nuôi dạy con, như Raising Children của Úc, khuyên trao tự lập theo từng nấc, tăng khoảng cách dần.",
+  "vi_sao": "Con tập nói với người bán, đếm tiền và tự xoay xở một việc nhỏ có thật. Mỗi nấc làm được giúp con tự tin hơn ở nấc sau.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Tiền lẻ, túi vải, mảnh giấy ghi món cần mua, thẻ ghi số điện thoại bố mẹ.",
+    "choi_voi": "Bố mẹ đi cùng, đứng xa hoặc chờ, tùy nấc."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 3,
+    "10–12": 4
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 4,
+    "10–12": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 10,
+    "10–12": 12
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "7–9": 3,
+    "10–12": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Hai tuần học một buổi. Phải qua đường thì luôn có người lớn đi theo."
+  },
+  {
+   "tu": 10,
+   "den": 12,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Hai tuần học một buổi. Tự đi khi đã qua kiểm tra và bố mẹ đồng ý."
+  }
+ ],
+ "qua_som": "Con làm chắc một nấc qua vài lần thì mới sang nấc sau. Chưa chắc thì ở lại, không có hạn phải xong.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đi cùng bố mẹ",
+   "giai_doan": "HD05-06:mac_dinh#1",
+   "muc_tieu": "Con nhớ đường, qua đường đúng cách và tự nói, tự trả tiền khi bố mẹ đứng cạnh.",
+   "buoi": [
+    1,
+    3
+   ],
+   "buoi_choi": "Chơi cửa hàng ở nhà: đổi vai người bán, người mua, trả và thối tiền giả.",
+   "xong_khi": "Con dẫn đường đúng cả đi lẫn về và mua 1 món mà bố mẹ không nói hộ."
+  },
+  {
+   "so": 2,
+   "ten": "Bố mẹ đứng xa",
+   "giai_doan": "HD05-06:mac_dinh#2",
+   "muc_tieu": "Con tự mua 2–3 món khi bố mẹ đứng cách 5–10 m và biết từ chối lời rủ.",
+   "buoi": [
+    4,
+    6
+   ],
+   "buoi_choi": "Rút thẻ tình huống (hết hàng, thiếu tiền, người lạ rủ), con diễn cách xử lý.",
+   "xong_khi": "Con mua đúng 2 lần liền khi bố mẹ đứng xa và trả lời đúng 3 tình huống."
+  },
+  {
+   "so": 3,
+   "ten": "Tiến tới tự đi",
+   "giai_doan": "HD05-06:mac_dinh#3",
+   "muc_tieu": "Con đi một đoạn dài hơn xa bố mẹ, về đúng giờ đã hẹn.",
+   "buoi": [
+    7,
+    9
+   ],
+   "buoi_choi": "Nhìn đồng hồ, đoán một việc trong nhà mất bao lâu rồi làm thử.",
+   "xong_khi": "Con đi, mua, về đúng đường và đúng giờ 2 lần, theo mức bố mẹ cho phép."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chuẩn bị ở nhà",
+   "muc_tieu": "Con nói được số điện thoại bố mẹ, câu mua hàng và cách đếm tiền thừa.",
+   "khoi_dong": "Con vẽ đường từ nhà tới cửa hàng.",
+   "bai_moi": [
+    "Câu mua hàng: chào, nói món cần, hỏi giá, trả tiền, cảm ơn.",
+    "Tiền thừa bằng tiền đưa trừ giá món.",
+    "Lạc hoặc lo thì vào cửa hàng quen, nhờ gọi bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Cửa hàng ở phòng khách",
+    "lam": [
+     "Bố mẹ bán một gói giá 7.000 đồng, con đưa 10.000, đếm 3.000 tiền thừa.",
+     "Con đọc số điện thoại bố mẹ 2 lần.",
+     "Từ 10 tuổi: mua 2 món 12.000 và 15.000, đưa 50.000, nhận 23.000 đồng."
+    ]
+   },
+   "xem_lai": "Quên mang đủ tiền thì con nói gì?",
+   "viec_ve_nha": "Ôn địa chỉ nhà và số điện thoại.",
+   "hay_nham": "Chỉ học thuộc mà không nói thành tiếng. Sửa: đóng vai, nói to cả câu.",
+   "xong_khi": "Con đọc đúng số điện thoại và tính đúng tiền thừa.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đi thử con đường",
+   "muc_tieu": "Con chỉ ra chỗ phải dừng, chỗ qua đường và nơi có thể nhờ giúp.",
+   "khoi_dong": "Con nhắc 3 việc khi qua đường.",
+   "bai_moi": [
+    "Chỗ nguy hiểm thường gặp: đầu ngõ, cửa nhà xe chạy ra, chỗ xe đỗ che khuất.",
+    "Đi trên vỉa hè; không có vỉa hè, lề đường thì đi sát mép đường bên phải theo chiều đi của mình. Chỗ không có đèn, không có vạch thì giơ tay ra hiệu khi qua đường.",
+    "Nhờ giúp: người bán quen, bảo vệ, cô chú công an."
+   ],
+   "luyen": {
+    "ten": "Con làm hướng dẫn viên",
+    "lam": [
+     "Đi cùng tới cửa hàng, con kể trước chỗ nào phải dừng.",
+     "Ở mỗi chỗ qua đường, con nói khi nào đi được, bố mẹ xác nhận.",
+     "Trên đường về, con chỉ 2 nơi có thể vào nhờ."
+    ]
+   },
+   "xem_lai": "Chỗ nào con cần cẩn thận nhất?",
+   "viec_ve_nha": "Đánh dấu các chỗ đó lên hình vẽ đường.",
+   "hay_nham": "Nhìn một bên rồi bước ngay. Sửa: dừng hẳn ở mép, nhìn cả hai bên và nhìn lại.",
+   "xong_khi": "Con dừng đúng ở mọi chỗ qua đường mà không cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con dẫn đường và mua một món, bố mẹ chỉ đi cạnh.",
+   "khoi_dong": "Con nói lại đường đi và món cần mua.",
+   "bai_moi": [
+    "Cất tiền vào túi kín, tới quầy mới lấy ra.",
+    "Nhận tiền thừa thì đếm xong mới đi."
+   ],
+   "luyen": {
+    "ten": "Lượt mua trọn vẹn",
+    "lam": [
+     "Con đi trước nửa bước, tự quyết lúc qua đường, bố mẹ sẵn sàng giữ lại.",
+     "Con tự chào, mua, trả tiền.",
+     "Con đếm tiền thừa cho bố mẹ xem."
+    ]
+   },
+   "xem_lai": "Con thấy mình làm chắc nhất việc gì?",
+   "viec_ve_nha": "Kể cho người trong nhà nghe chuyến đi.",
+   "hay_nham": "Bố mẹ dẫn trước theo thói quen. Sửa: để con đi trước, bố mẹ đi ngang.",
+   "xong_khi": "Đi về không phải kéo con lại lần nào, mua đúng món, tiền thừa khớp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 4,
+   "chang": 2,
+   "ten": "Một mình trong cửa hàng",
+   "muc_tieu": "Con tự mua 2 món khi bố mẹ đứng ngoài cửa.",
+   "khoi_dong": "Con đọc mảnh giấy ghi món rồi đoán tổng tiền.",
+   "bai_moi": [
+    "Không thấy món thì hỏi người bán.",
+    "Nói to, rõ; người bán đang bận thì chờ tới lượt.",
+    "Từ 10 tuổi: xem hạn dùng trước khi trả tiền."
+   ],
+   "luyen": {
+    "ten": "Bố mẹ ở cửa",
+    "lam": [
+     "Bố mẹ đứng cách 5–10 m, nhìn thấy con.",
+     "Con hỏi, lấy 2 món, trả tiền.",
+     "Con ra ngoài, đưa món và tiền thừa để cùng kiểm."
+    ]
+   },
+   "xem_lai": "Lúc nào con muốn gọi bố mẹ, rồi con làm gì?",
+   "viec_ve_nha": "Đếm tiền thừa của một lần mua trong nhà.",
+   "hay_nham": "Bố mẹ bước vào khi con vừa ngập ngừng. Sửa: chờ con nhìn ra tìm mới tới.",
+   "xong_khi": "Đủ 2 món, con tự nói chuyện với người bán.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nói không và tìm người giúp",
+   "muc_tieu": "Con nói dứt khoát, rời đi và kể lại khi có lời rủ không ổn.",
+   "khoi_dong": "Con kể 3 người lớn con tin.",
+   "bai_moi": [
+    "Người lớn cần giúp thì tìm người lớn khác, không nhờ trẻ đi theo.",
+    "Bất kể người lạ hay quen, chưa hỏi bố mẹ thì không đi, không nhận quà.",
+    "Bí mật làm con lo thì cứ kể, con không bị mắng."
+   ],
+   "luyen": {
+    "ten": "Ba tình huống",
+    "lam": [
+     "Bố mẹ hỏi: \"Có người bảo chở con về thì sao?\" Con nói không, bước ra xa.",
+     "Hỏi tiếp: \"Có người cho kẹo và rủ đi xem chó con?\" Con đi tới người bán.",
+     "Từ 10 tuổi: \"Đi đường thấy có người bám theo?\" Con vào cửa hàng, nhờ gọi bố mẹ."
+    ]
+   },
+   "xem_lai": "Ở đoạn đường này, con sẽ chạy tới đâu để nhờ?",
+   "viec_ve_nha": "Cùng bố mẹ chọn một câu mật khẩu gia đình khi cần người đón.",
+   "hay_nham": "Dọa con rằng ai lạ cũng xấu. Sửa: dạy việc cần làm, giọng bình tĩnh.",
+   "xong_khi": "Con làm đúng cả hai việc nói không và tới chỗ an toàn.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con mua theo danh sách và xử lý một việc ngoài dự tính.",
+   "khoi_dong": "Con trả lời nhanh một thẻ tình huống.",
+   "bai_moi": [
+    "Hết món cần mua thì về hỏi, hoặc mua món thay đã dặn trước.",
+    "Thiếu tiền thì xin bỏ bớt món, không mua chịu."
+   ],
+   "luyen": {
+    "ten": "Danh sách có bất ngờ",
+    "lam": [
+     "Giao 2–3 món, dặn một món thay nếu hết.",
+     "Bố mẹ đứng xa, con tự mua.",
+     "Con kể lại đã quyết gì và đếm tiền thừa."
+    ]
+   },
+   "xem_lai": "Nếu tiền thừa sai, con nói với người bán thế nào?",
+   "viec_ve_nha": "Ghi lại lần mua: món, tiền đưa, tiền thừa.",
+   "hay_nham": "Ngại đếm tiền trước mặt người bán. Sửa: tập câu \"Cho con đếm lại ạ\".",
+   "xong_khi": "Đúng món hoặc đúng món thay, tiền thừa khớp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 3,
+   "ten": "Con đi trước, bố mẹ theo xa",
+   "muc_tieu": "Con tự quyết trên đường khi bố mẹ đi sau khoảng 10–20 m.",
+   "khoi_dong": "Con nói giờ đi, giờ phải về và đường sẽ đi.",
+   "bai_moi": [
+    "Đã hẹn đường nào thì đi đường đó, không rẽ chơi.",
+    "Bố mẹ chỉ lên tiếng khi có nguy hiểm.",
+    "Đoạn qua đường đông thì 7–9 tuổi đứng chờ bố mẹ tới."
+   ],
+   "luyen": {
+    "ten": "Giữ khoảng cách",
+    "lam": [
+     "Con đi trước tới cửa hàng và mua.",
+     "Con đi về, bố mẹ quan sát từ xa.",
+     "Về nhà, bố mẹ kể 2 điều con làm tốt, 1 điều cần sửa."
+    ]
+   },
+   "xem_lai": "Con đã nhìn xe ở những chỗ nào?",
+   "viec_ve_nha": "Tự ôn đường bằng cách kể miệng.",
+   "hay_nham": "Con ngoái tìm bố mẹ thay vì nhìn xe. Sửa: dặn trước là bố mẹ ở sau, con cứ nhìn đường.",
+   "xong_khi": "Con đi hết đường mà bố mẹ không phải gọi.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 3,
+   "ten": "Bố mẹ chờ ở một điểm",
+   "muc_tieu": "Con đi một đoạn khuất bố mẹ ngắn rồi quay lại đúng hẹn.",
+   "khoi_dong": "Con xem đồng hồ, nói mấy giờ sẽ về.",
+   "bai_moi": [
+    "Hẹn rõ: đi đâu, mua gì, mấy phút thì về.",
+    "Việc khác thường xảy ra thì quay về điểm hẹn ngay.",
+    "Muốn đổi kế hoạch thì về hỏi trước."
+   ],
+   "luyen": {
+    "ten": "Đoạn cuối một mình",
+    "lam": [
+     "Bố mẹ chờ ở đầu ngõ hoặc nơi không cần con qua đường.",
+     "Con đi mua một món và quay lại.",
+     "Cùng so giờ về với giờ hẹn."
+    ]
+   },
+   "xem_lai": "Con làm gì nếu cửa hàng đóng cửa?",
+   "viec_ve_nha": "Đặt trước một việc nhỏ trong nhà có hẹn giờ và báo khi xong.",
+   "hay_nham": "Con sang cửa hàng khác mà không báo. Sửa: nhắc quy tắc đổi kế hoạch thì về hỏi.",
+   "xong_khi": "Con về trong thời gian hẹn, đúng món.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con làm trọn một chuyến mua theo mức độc lập bố mẹ đã chọn.",
+   "khoi_dong": "Bố mẹ và con cùng rà: đường, giờ, số điện thoại, việc khi lạc.",
+   "bai_moi": [
+    "Mức tự đi: chỉ khi con giữ đúng mọi quy tắc và bố mẹ yên tâm.",
+    "Chưa đủ thì giữ mức theo sau hoặc chờ, vẫn là đạt yêu cầu an toàn."
+   ],
+   "luyen": {
+    "ten": "Chuyến đi của con",
+    "lam": [
+     "Bố mẹ báo trước cho người bán quen nếu được.",
+     "Con đi, mua, trả tiền, về theo mức đã chọn.",
+     "Con báo \"con về rồi\", đưa đồ và tiền thừa."
+    ]
+   },
+   "xem_lai": "Con muốn giữ mức này hay cần tập thêm chỗ nào?",
+   "viec_ve_nha": "Cùng viết 3 quy tắc đi mua đồ và dán cạnh cửa.",
+   "hay_nham": "Cho con đi xa hơn ngay sau một lần tốt. Sửa: giữ nguyên đường và cửa hàng thêm vài lần.",
+   "xong_khi": "Đúng đường, đúng giờ, đúng món, tiền thừa khớp.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Going out independently: children, Raising Children Network",
+   "vai_tro": "chinh",
+   "link": "https://raisingchildren.net.au/school-age/safety/car-pedestrian-safety/going-out-independently-children",
+   "lay_gi": "Tăng dần sự tự lập, an toàn đường, người lạ, dấu hiệu sẵn sàng, dưới 10 tuổi chưa tự xử lý đường xe."
+  },
+  {
+   "ten": "Going Shopping, U.S. Currency Education Program",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.uscurrency.gov/sites/default/files/special/files/Going-Shopping-Play-Money-Lesson-Plan.pdf",
+   "lay_gi": "Chơi cửa hàng, đổi vai, cộng tiền và trả tiền thừa, 3 mức khó."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Điều 30 Luật Trật tự, an toàn giao thông đường bộ 2024 (người đi bộ)",
+   "link": "https://hethongphapluat.com/luat-trat-tu-an-toan-giao-thong-duong-bo-2024/dieu-30"
+  },
+  {
+   "ten": "Out alone, NSPCC Learning",
+   "link": "https://learning.nspcc.org.uk/research-resources/leaflets/out-alone"
+  }
+ ],
+ "ai_soan": "Chín buổi, câu mua hàng, tình huống, ví dụ tiền đồng, phần đường phố Việt Nam, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chỉ tới cửa hàng quen, đi đúng một đường đã tập, vào ban ngày.",
+   "Qua đường: dừng ở mép, nhìn trái, phải, trái, nghe tiếng xe, đi thẳng, không chạy.",
+   "Không lên xe, không vào nhà, không đi theo ai, kể cả người nói là bố mẹ nhờ đón.",
+   "Người lạ hoặc người quen rủ đi, cho quà: nói \"Không\", đi tới chỗ đông, nhờ người bán, kể bố mẹ.",
+   "Con thuộc tên bố mẹ, địa chỉ nhà, số điện thoại.",
+   "Không dùng điện thoại hay đeo tai nghe khi đang đi đường."
+  ],
+  "dung_khi": [
+   "Con sợ, không muốn đi: quay lại nấc trước, không ép, không chê.",
+   "Đường đổi khác (đào đường, xe lớn, trời tối, mưa to, ngập): không đi một mình.",
+   "Con không giữ được quy tắc qua đường hoặc đi lệch đường đã hẹn: trở lại đi cùng.",
+   "Con bị tai nạn: gọi 115. Con bị dọa, bị theo, bị đụng chạm: gọi 113 hoặc 111, nói con không có lỗi."
+  ],
+  "ghi_chu": "Bố mẹ quyết khi nào con được đi một mình, không theo tuổi hay số buổi. Trẻ dưới 10 tuổi thường chưa đủ khả năng tự qua đường."
+ },
+ "kiem_nguon": "Chưa có khóa chia buổi cho việc này. Khóa chính là hướng dẫn từng nấc của Raising Children (trẻ khoảng 5–11 tuổi), không ghi số buổi hay số phút. Phần tiền và đổi vai người bán lấy ý từ bài Going Shopping, không ghi tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

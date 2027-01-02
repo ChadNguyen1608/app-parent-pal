@@ -1,0 +1,457 @@
+{
+ "ma": "GA-HD05-12-tuan-1",
+ "bien_the": "HD05-12:tuan",
+ "ten": "Họp gia đình hằng tuần, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi tuần cả nhà ngồi lại một lần ngắn. Mọi người khen nhau, bàn một việc còn vướng, chọn cách làm và hẹn xem lại. Cuối buổi có một việc vui.",
+  "lich_su": "Họp gia đình là một phần của Kỷ luật tích cực (Positive Discipline), cách nuôi dạy con được Jane Nelsen và Lynn Lott phổ biến.",
+  "vi_sao": "Con có chỗ nói ý mình và nghe người khác. Việc hay cãi được bàn lúc cả nhà bình tĩnh, thay vì lúc đang nóng.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một tờ giấy dán tủ lạnh để ghi việc cần bàn, một cuốn sổ ghi quyết định, một vật cầm khi nói (thìa gỗ, thú bông).",
+    "choi_voi": "Cả nhà, ít nhất một người lớn và một con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–9": 3,
+    "10–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–9": 3,
+    "10–18": 4
+   }
+  },
+  {
+   "phan": "Bàn việc",
+   "phut": {
+    "6–9": 5,
+    "10–18": 9
+   }
+  },
+  {
+   "phan": "Việc vui và xem lại",
+   "phut": {
+    "6–9": 4,
+    "10–18": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Vẽ hình thay chữ. Bố mẹ ghi hộ. Bàn một việc nhỏ."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Con ghi sổ, giữ giờ, dần dẫn họp. Nhà có nhiều tuổi thì theo mức của con nhỏ nhất."
+  }
+ ],
+ "qua_som": "Cả nhà làm được dấu hiệu của chặng sớm thì sang chặng sau. Chưa được thì họp thêm 1–2 tuần với một việc nhỏ dễ hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen nếp họp",
+   "giai_doan": "HD05-12:tuan#1",
+   "muc_tieu": "Con chờ tới lượt mới nói, nói được một lời cảm ơn và biết ghi việc cần bàn.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Trong tuần, ai thấy việc vướng thì ghi lên tờ giấy.",
+   "xong_khi": "Cả nhà họp đủ 4 tuần liền, con nói ít nhất 2 lần mỗi buổi."
+  },
+  {
+   "so": 2,
+   "ten": "Cùng tìm cách",
+   "giai_doan": "HD05-12:tuan#2",
+   "muc_tieu": "Con nêu vấn đề không đổ lỗi và góp ít nhất một cách giải quyết.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Trong tuần, cả nhà làm thử điều đã chốt.",
+   "xong_khi": "Có 2 quyết định được ghi sổ và được xem lại."
+  },
+  {
+   "so": 3,
+   "ten": "Con cùng dẫn họp",
+   "giai_doan": "HD05-12:tuan#3",
+   "muc_tieu": "Con dẫn một buổi họp theo đúng thứ tự.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Việc vui đã chọn thì làm trong tuần.",
+   "xong_khi": "Con dẫn một buổi đủ 4 phần, bố mẹ nhắc không quá 2 lần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Luật nói và tờ việc cần bàn",
+   "muc_tieu": "Con cùng đặt 2–3 luật họp và biết chỗ ghi việc cần bàn.",
+   "khoi_dong": "Bố mẹ nói: \"Mỗi người kể một món mình thích ăn tuần này.\"",
+   "bai_moi": [
+    "Bố mẹ giải thích: ai cầm vật nói thì người đó nói, người khác nghe.",
+    "Hỏi con muốn thêm luật nào. Chốt 2–3 luật, viết lên giấy.",
+    "Dán tờ \"Việc cần bàn\" lên tủ lạnh. Hôm nay chưa giải quyết việc nào."
+   ],
+   "luyen": {
+    "ten": "Chuyền vật nói",
+    "lam": [
+     "Chuyền vật một vòng, mỗi người nói một điều muốn nhà mình làm cùng nhau.",
+     "Vòng hai, ai chưa muốn nói thì nói \"cho qua\".",
+     "Mỗi người vẽ hoặc viết một việc lên tờ giấy."
+    ]
+   },
+   "xem_lai": "Bố mẹ hỏi: \"Luật nào con thấy khó giữ nhất?\"",
+   "viec_ve_nha": "Thấy việc nào vướng thì ghi hoặc vẽ thêm lên tờ giấy.",
+   "hay_nham": "Bố mẹ giảng quá lâu ngay buổi đầu. Sửa: mỗi lượt nói tối đa khoảng nửa phút, bố mẹ cũng vậy.",
+   "xong_khi": "Có tờ luật, có ít nhất một việc được ghi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nói lời cảm ơn",
+   "muc_tieu": "Con cảm ơn một người vì một việc cụ thể.",
+   "khoi_dong": "Đọc lại luật họp, con chọn người cầm vật đầu tiên.",
+   "bai_moi": [
+    "Lời cảm ơn gồm tên người và việc họ đã làm.",
+    "Bố mẹ làm mẫu: \"Mẹ cảm ơn con đã cất dép hôm thứ Ba.\"",
+    "Người được cảm ơn chỉ cần đáp \"cảm ơn\"."
+   ],
+   "luyen": {
+    "ten": "Một vòng cảm ơn",
+    "lam": [
+     "Bố mẹ cảm ơn từng người một việc.",
+     "Con chọn một người và nói một lời cảm ơn.",
+     "Đọc tờ việc cần bàn, chỉ đọc, chưa giải quyết."
+    ]
+   },
+   "xem_lai": "\"Nghe lời cảm ơn, con thấy thế nào?\"",
+   "viec_ve_nha": "Để ý một việc tốt của người nhà để tuần sau kể.",
+   "hay_nham": "Khen kèm chê, như \"ngoan đấy, giá mà ngày nào cũng thế\". Sửa: nói xong việc tốt thì dừng.",
+   "xong_khi": "Mỗi người nhận ít nhất một lời cảm ơn.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Khen sự cố gắng và điều mình quý",
+   "muc_tieu": "Con khen được một sự cố gắng hoặc một điểm con quý ở người khác.",
+   "khoi_dong": "Mỗi người kể một điều vui trong tuần.",
+   "bai_moi": [
+    "Khen cố gắng: \"Con thấy bố tập nấu món mới dù hơi khó.\"",
+    "Khen điều mình quý: \"Con thích cách chị kể chuyện.\"",
+    "Không khen hình dáng, không so người này với người khác."
+   ],
+   "luyen": {
+    "ten": "Khen đủ vòng",
+    "lam": [
+     "Mỗi người khen từng thành viên, dùng một trong ba kiểu đã học.",
+     "Con chọn một việc trên tờ giấy muốn bàn trước.",
+     "Người ghi việc đó kể chuyện gì đã xảy ra, trong một lượt."
+    ]
+   },
+   "xem_lai": "\"Kiểu khen nào con thấy dễ nói nhất?\"",
+   "viec_ve_nha": "Nói thêm một lời khen cho một người trong nhà.",
+   "hay_nham": "Ép con khen người con đang giận. Sửa: cho con \"cho qua\", lát sau muốn thì nói.",
+   "xong_khi": "Con nói được một lời khen thuộc kiểu mới.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: nhìn lại lượt nói",
+   "muc_tieu": "Bố mẹ quan sát con nói ý mình, nghe hết và cảm ơn ai đó.",
+   "khoi_dong": "Xem lại tờ luật, giữ hay sửa một luật.",
+   "bai_moi": [
+    "Thêm vai người giữ giờ: báo khi còn 5 phút.",
+    "Buổi họp luôn kết thúc đúng giờ, việc còn lại để lần sau."
+   ],
+   "luyen": {
+    "ten": "Buổi họp đủ phần đầu",
+    "lam": [
+     "Con đóng vai người giữ giờ.",
+     "Làm vòng cảm ơn và đọc tờ việc cần bàn.",
+     "Bố mẹ ghi riêng: con nói mấy lần, có chờ người khác nói xong không."
+    ]
+   },
+   "xem_lai": "\"Sau bốn tuần, con muốn giữ phần nào nhất?\"",
+   "viec_ve_nha": "Con vẽ một hình trang trí tờ việc cần bàn.",
+   "hay_nham": "Đọc kết quả quan sát như chấm điểm. Sửa: chỉ kể một việc con làm được, so với buổi đầu.",
+   "xong_khi": "Con nói khi tới lượt, nghe hết một người và nói một lời cảm ơn.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nói vấn đề mà không đổ lỗi",
+   "muc_tieu": "Con kể một việc vướng bằng câu bắt đầu từ \"con\".",
+   "khoi_dong": "Vòng cảm ơn ngắn.",
+   "bai_moi": [
+    "Mẫu câu: \"Con thấy ... khi ... Con muốn ...\"",
+    "Nói việc xảy ra, không gọi ai là \"lười\" hay \"hư\".",
+    "Người nghe nhắc lại ý chính trước khi trả lời."
+   ],
+   "luyen": {
+    "ten": "Đổi câu",
+    "lam": [
+     "Bố mẹ nói thử một câu trách, cả nhà cùng đổi thành mẫu câu mới.",
+     "Con chọn một việc trên tờ giấy và nói theo mẫu.",
+     "Bố mẹ nhắc lại ý con, hỏi: \"Mẹ hiểu vậy đúng chưa?\""
+    ]
+   },
+   "xem_lai": "\"Nghe câu nào con dễ chịu hơn?\"",
+   "viec_ve_nha": "Dùng mẫu câu một lần khi có chuyện nhỏ.",
+   "hay_nham": "Câu \"con thấy anh xấu tính\" vẫn là trách. Sửa: sau chữ \"thấy\" là cảm giác, như buồn, bực, lo.",
+   "xong_khi": "Con nói được một vấn đề mà không gọi tên xấu ai.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nghĩ nhiều cách",
+   "muc_tieu": "Cả nhà ghi được ít nhất 4 ý cho một vấn đề, con góp ít nhất một.",
+   "khoi_dong": "Chơi nghĩ nhanh: một cái hộp rỗng dùng được vào việc gì.",
+   "bai_moi": [
+    "Khi nghĩ ý thì chỉ ghi, chưa chê, chưa bàn.",
+    "Ý vui cũng được ghi.",
+    "Con được nói trước, người lớn nói sau."
+   ],
+   "luyen": {
+    "ten": "Hai phút nghĩ ý",
+    "lam": [
+     "Chọn một việc nhỏ, như ai dọn bàn ăn.",
+     "Bấm 2 phút, ghi mọi ý, cố đủ 4 ý.",
+     "Chưa chốt: dán danh sách lên để nghĩ thêm trong tuần."
+    ]
+   },
+   "xem_lai": "\"Có ý nào làm con bất ngờ không?\"",
+   "viec_ve_nha": "Nghĩ thêm một ý và ghi vào danh sách.",
+   "hay_nham": "Người lớn gạt ý của con ngay. Sửa: ghi nguyên ý, để buổi sau mới xét.",
+   "xong_khi": "Danh sách có ít nhất 4 ý, có ý của con.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Lọc ý và chọn ba cách hạ nhiệt",
+   "muc_tieu": "Con xét được một ý bằng bốn câu hỏi và chọn cách làm dịu của mình.",
+   "khoi_dong": "Mỗi người kể một lần mình bực trong tuần, ai muốn cho qua cũng được.",
+   "bai_moi": [
+    "Bốn câu hỏi: ý này có đúng việc đang bàn, có công bằng, có tôn trọng mọi người, có giúp ích không.",
+    "Ý nào có câu trả lời \"không\" thì gạch.",
+    "Cả nhà chọn sẵn ba cách làm dịu, như uống nước, thở chậm, ra chỗ yên một lúc."
+   ],
+   "luyen": {
+    "ten": "Gạch và giữ",
+    "lam": [
+     "Đọc lại danh sách của buổi trước, xét từng ý.",
+     "Giữ một hoặc hai ý cả nhà làm được.",
+     "Ghi ba cách làm dịu lên tờ luật, mỗi người chọn một cách hay dùng."
+    ]
+   },
+   "xem_lai": "\"Ý được giữ có công bằng với con không?\"",
+   "viec_ve_nha": "Thử cách làm dịu của mình một lần lúc đang vui.",
+   "hay_nham": "Biến cách làm dịu thành hình phạt \"ra góc kia đứng\". Sửa: người đang bực tự chọn đi và tự quay lại.",
+   "xong_khi": "Còn một hoặc hai ý và tờ luật có ba cách làm dịu.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: chốt và xem lại",
+   "muc_tieu": "Cả nhà chốt một quyết định, ghi sổ và hẹn ngày xem lại.",
+   "khoi_dong": "Con đọc quyết định cũ nếu đã có.",
+   "bai_moi": [
+    "Quyết định ghi rõ: ai làm gì, khi nào.",
+    "Cả nhà đồng ý thử một tuần. Chưa đồng ý thì để lần sau.",
+    "Xem lại quyết định: giữ, sửa hay đổi cách khác, không trách ai."
+   ],
+   "luyen": {
+    "ten": "Chốt một việc",
+    "lam": [
+     "Con nêu vấn đề theo mẫu câu.",
+     "Cả nhà nghĩ ý, lọc ý và chọn một.",
+     "Con ghi hoặc vẽ quyết định vào sổ, khoanh ngày xem lại."
+    ]
+   },
+   "xem_lai": "\"Phần việc của con trong quyết định này là gì?\"",
+   "viec_ve_nha": "Làm phần việc của mình theo điều đã chốt.",
+   "hay_nham": "Bỏ phiếu để số đông ép một người. Sửa: tìm cách người đó chấp nhận thử được, hoặc hoãn.",
+   "xong_khi": "Sổ có quyết định và ngày xem lại. Con đã góp một cách.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Lịch tuần và việc vui",
+   "muc_tieu": "Con chọn một việc vui và đặt nó vào lịch tuần.",
+   "khoi_dong": "Xem lại quyết định trong sổ: giữ, sửa hay đổi.",
+   "bai_moi": [
+    "Lịch tuần ghi ngày bận, ngày đón, ngày cả nhà rảnh.",
+    "Mỗi tuần một người chọn việc vui, đổi lượt.",
+    "Việc vui không cần tốn tiền: đi dạo, chơi cờ, nấu món đơn giản."
+   ],
+   "luyen": {
+    "ten": "Vẽ lịch",
+    "lam": [
+     "Vẽ 7 ô cho 7 ngày.",
+     "Mỗi người ghi một việc của mình trong tuần.",
+     "Con chọn việc vui và đặt vào một ô cả nhà rảnh."
+    ]
+   },
+   "xem_lai": "\"Ngày nào tuần này con mong nhất?\"",
+   "viec_ve_nha": "Nhắc cả nhà khi sắp tới giờ việc vui.",
+   "hay_nham": "Hủy việc vui để phạt con. Sửa: việc vui là của cả nhà, không gắn với lỗi của ai.",
+   "xong_khi": "Lịch có một việc vui với ngày và người lo.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Vai người ghi sổ",
+   "muc_tieu": "Con ghi ý của người khác đúng như họ nói.",
+   "khoi_dong": "Một người nói một câu, con nhắc lại ý chính.",
+   "bai_moi": [
+    "Người ghi sổ viết cả ý mình không thích.",
+    "Chưa chắc thì hỏi lại: \"Ý bố là thế này đúng không?\"",
+    "Từ 14 tuổi: cuối phần bàn, tóm tắt ý của từng bên."
+   ],
+   "luyen": {
+    "ten": "Con làm thư ký",
+    "lam": [
+     "Con đọc tờ việc cần bàn và cùng cả nhà chọn một việc.",
+     "Con ghi hoặc vẽ từng ý.",
+     "Con đọc lại quyết định cho cả nhà nghe."
+    ]
+   },
+   "xem_lai": "\"Ý nào khó ghi nhất, vì sao?\"",
+   "viec_ve_nha": "Dán quyết định mới ở chỗ dễ thấy.",
+   "hay_nham": "Con chỉ ghi ý của mình. Sửa: ghi tên người bên cạnh mỗi ý, đủ mọi người.",
+   "xong_khi": "Sổ có ý của từng người đã nói.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Con dẫn, bố mẹ phụ",
+   "muc_tieu": "Con mở họp, chuyền lượt và kết thúc, có bố mẹ ngồi bên nhắc.",
+   "khoi_dong": "Con và bố mẹ viết thẻ 4 phần: cảm ơn, xem lại, bàn một việc, việc vui.",
+   "bai_moi": [
+    "Người dẫn giữ thứ tự, không quyết thay cả nhà.",
+    "Có người chen ngang thì người dẫn chỉ vào vật nói.",
+    "Nóng quá thì người dẫn được mời nghỉ một lúc."
+   ],
+   "luyen": {
+    "ten": "Dẫn theo thẻ",
+    "lam": [
+     "Con mở họp và mời vòng cảm ơn.",
+     "Con điều khiển phần bàn việc, bố mẹ chỉ nhắc khi con hỏi.",
+     "Con mời người tới lượt chọn việc vui rồi kết thúc."
+    ]
+   },
+   "xem_lai": "\"Làm người dẫn, đoạn nào khó nhất?\"",
+   "viec_ve_nha": "Chọn một phần muốn làm tốt hơn lần sau.",
+   "hay_nham": "Bố mẹ giành lại vai khi con lúng túng. Sửa: đợi khoảng 10 giây rồi mới gợi ý một câu.",
+   "xong_khi": "Buổi họp đi hết 4 phần với con là người dẫn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: con dẫn trọn buổi",
+   "muc_tieu": "Con tự dẫn một buổi theo đúng thứ tự.",
+   "khoi_dong": "Con tự chọn người ghi sổ và người giữ giờ.",
+   "bai_moi": [
+    "Con hỏi cả nhà muốn giữ, thêm hay bỏ điều gì trong cách họp.",
+    "Từ 10 tuổi: tìm cách cả hai bên chấp nhận được khi ý khác nhau."
+   ],
+   "luyen": {
+    "ten": "Buổi của con",
+    "lam": [
+     "Con dẫn đủ 4 phần, dùng thẻ nếu muốn.",
+     "Cả nhà lật sổ xem các quyết định đã qua.",
+     "Mỗi người nói một điều đã khác so với buổi đầu."
+    ]
+   },
+   "xem_lai": "\"Con muốn nhà mình họp tiếp theo cách nào?\"",
+   "viec_ve_nha": "Ghi ngày họp tuần sau lên lịch.",
+   "hay_nham": "Coi đây là bài thi, làm con căng. Sửa: gọi là \"buổi con làm chủ\", thiếu bước nào cùng bổ sung nhẹ nhàng.",
+   "xong_khi": "Con dẫn hết buổi, bố mẹ nhắc không quá 2 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Family Meetings, Positive Discipline",
+   "vai_tro": "chinh",
+   "link": "https://www.positivediscipline.com/articles/family-meetings/",
+   "lay_gi": "Thứ tự theo tuần: việc cần bàn, lời khen, nghĩ cách, rồi việc vui và lịch. Buổi đầu khoảng 15 phút."
+  },
+  {
+   "ten": "9 Steps for Effective Family Meetings, Positive Discipline",
+   "vai_tro": "doi_chieu",
+   "link": "https://positivediscipline.com/sites/default/files/9-steps-for-effective-family-meetings.pdf",
+   "lay_gi": "Vật cầm khi nói, cách lọc ý, xem lại ở buổi sau, 10–30 phút."
+  },
+  {
+   "ten": "The Tale of Family Meetings, University of Delaware Cooperative Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/the-tale-of-family-meetings/",
+   "lay_gi": "Đổi vai theo tuổi, giữ giờ, nghỉ khi căng."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Family Meetings 10 Steps, Positive Discipline",
+   "link": "https://nasap.memberclicks.net/assets/docs/2016_Handouts/family%20meetings%2010%20steps.pdf"
+  }
+ ],
+ "ai_soan": "Ví dụ câu nói, các trò khởi động, chia 12 buổi, số phút theo tuổi, ba cách làm dịu, các buổi kiểm tra và phần An toàn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không bắt con xin lỗi trước mặt cả nhà.",
+   "Không đem chuyện riêng của con ra bàn khi con chưa đồng ý.",
+   "Chuyện căng giữa người lớn thì người lớn bàn riêng, không bàn trước mặt con.",
+   "Chuyện an toàn của con thì bố mẹ quyết và xử lý ngay, không đem ra biểu quyết.",
+   "Không dùng đòn roi hay dọa nạt làm cách giải quyết."
+  ],
+  "dung_khi": [
+   "Có người khóc, quát hoặc bỏ đi: nghỉ, để việc đó sang lần sau.",
+   "Con kể bị ai làm đau hay dọa nạt: ngừng họp, nghe riêng con. Lo con bị hại thì gọi 111.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: ở bên con, đưa con gặp bác sĩ hoặc người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Buổi họp không phải chỗ xử lỗi hay mắng con. Ai cũng được quyền chưa muốn nói."
+ },
+ "kiem_nguon": "Khóa chính chỉ chia 3 tuần (tờ việc cần bàn, lời khen, nghĩ cách) và thêm việc vui, ghi 15–30 phút, không chia tuổi. Giáo án kéo thành 12 tuần và thêm chặng con dẫn họp. Chưa tìm được khóa nhiều bài có mã theo từng tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

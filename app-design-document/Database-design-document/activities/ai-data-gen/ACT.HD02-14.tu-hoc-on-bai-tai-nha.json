@@ -1,0 +1,495 @@
+{
+ "ma": "GA-HD02-14-mac-dinh-1",
+ "bien_the": "HD02-14:mac_dinh",
+ "ten": "Tự học và ôn bài tại nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con học cách tự ngồi vào học, ghi lại ý chính, tự hỏi để nhớ và ôn lại sau vài ngày. Bài dùng để tập là bài ở trường của con.",
+  "lich_su": "Chuyện người ta quên dần và ôn rải ra thì nhớ lâu hơn đã được các nhà tâm lý nghiên cứu từ hơn một trăm năm trước.",
+  "vi_sao": "Tự nhớ lại và ôn cách quãng là hai trong số cách học được nhóm nghiên cứu Learning Scientists khuyên dùng.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sách vở đang học, vở nháp, giấy cắt làm thẻ, 3 cái hộp hoặc phong bì, đồng hồ hẹn giờ.",
+    "choi_voi": "Con tự học, bố mẹ hỏi cuối buổi."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 3,
+    "10–13": 3,
+    "14–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 5,
+    "10–13": 7,
+    "14–18": 7
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 9,
+    "10–13": 12,
+    "14–18": 16
+   }
+  },
+  {
+   "phan": "Xem lại, cất đồ",
+   "phut": {
+    "7–9": 3,
+    "10–13": 3,
+    "14–18": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Bố mẹ làm mẫu, con nói miệng nhiều hơn viết."
+  },
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 25,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con tự ra câu hỏi, đoán điểm rồi chấm."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con tự lập lịch ôn nhiều ngày và sửa khi trễ."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra sớm thì sang chặng sau. Chưa được thì thêm 1–2 tuần, mỗi lần chỉ tập một môn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Sẵn sàng học và ghi ý chính",
+   "giai_doan": "HD02-14:mac_dinh#1",
+   "muc_tieu": "Con có góc học, giờ học cố định và ghi được ý chính của một bài.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Con học phiên ngắn đúng giờ đã hẹn, cuối phiên nói một ý vừa học.",
+   "xong_khi": "Con tự ngồi vào bàn đúng giờ ít nhất 4 lần trong một tuần và có một trang ghi ý chính."
+  },
+  {
+   "so": 2,
+   "ten": "Nhớ lại thay vì đọc lại",
+   "giai_doan": "HD02-14:mac_dinh#2",
+   "muc_tieu": "Con tự hỏi, tự trả lời khi đã gấp sách và biết mình còn nhầm đâu.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Rút 5 thẻ, trả lời miệng, thẻ sai cho vào hộp ôn sớm.",
+   "xong_khi": "Con có ít nhất 10 thẻ tự làm và trả lời khi không nhìn sách."
+  },
+  {
+   "so": 3,
+   "ten": "Ôn cách quãng và tự điều chỉnh",
+   "giai_doan": "HD02-14:mac_dinh#3",
+   "muc_tieu": "Con chia bài ôn ra nhiều ngày, xử lý lỗi sai và sửa lịch khi trễ.",
+   "buoi": [
+    9,
+    13
+   ],
+   "buoi_choi": "Mở hộp thẻ đến hạn hôm nay, trả lời rồi chuyển thẻ sang hộp phù hợp.",
+   "xong_khi": "Một phần bài được ôn đủ 3 lần vào 3 ngày khác nhau theo lịch con lập."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Góc học và giờ học",
+   "muc_tieu": "Con chọn được chỗ học và giờ học đều đặn.",
+   "khoi_dong": "Con kể chỗ nào trong nhà làm con dễ mất tập trung.",
+   "bai_moi": [
+    "Chỗ học tốt: đủ sáng, ít ồn, đồ dùng trong tầm tay.",
+    "Cùng một giờ mỗi ngày thì đỡ phải mặc cả.",
+    "Việc về nhà ghi vào một chỗ duy nhất."
+   ],
+   "luyen": {
+    "ten": "Dựng góc học",
+    "lam": [
+     "Con vẽ góc học mong muốn.",
+     "Dọn góc thật, để sẵn bút, vở, đồng hồ.",
+     "Chọn giờ học và ghi lên giấy dán."
+    ]
+   },
+   "xem_lai": "Vật gì nên cất đi lúc học?",
+   "viec_ve_nha": "Ngồi vào góc đúng giờ đã chọn.",
+   "hay_nham": "Bố mẹ chọn giờ lúc con đang đói hoặc buồn ngủ. Sửa: hỏi con giờ nào tỉnh nhất.",
+   "xong_khi": "Góc học đã dọn và giờ học đã ghi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Việc nào trước, mất bao lâu",
+   "muc_tieu": "Con xếp việc học hôm nay theo thứ tự và đoán thời gian.",
+   "khoi_dong": "Đoán một phút rồi bấm giờ kiểm tra.",
+   "bai_moi": [
+    "Đặt một mục tiêu rõ cho phiên học, ví dụ \"xong 5 bài toán\".",
+    "Việc khó làm lúc còn tỉnh.",
+    "Nghỉ ngắn giữa các việc, xong giờ nghỉ thì quay lại."
+   ],
+   "luyen": {
+    "ten": "Phiên có kế hoạch",
+    "lam": [
+     "Con ghi các việc học của hôm nay.",
+     "Đánh số thứ tự, ghi số phút đoán.",
+     "Làm việc đầu tiên, bấm giờ.",
+     "So số đoán với số thật."
+    ]
+   },
+   "xem_lai": "Việc nào lâu hơn con nghĩ?",
+   "viec_ve_nha": "Soạn sách vở cho ngày mai.",
+   "hay_nham": "Nghỉ thành xem điện thoại lâu. Sửa: nghỉ bằng đi lại, uống nước, có hẹn giờ.",
+   "xong_khi": "Có danh sách việc với số phút đoán và số phút thật.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Ghi ý chính",
+   "muc_tieu": "Con ghi một bài ngắn thành sơ đồ hoặc ba vùng.",
+   "khoi_dong": "Bố mẹ đọc một đoạn tin ngắn, con nói đoạn đó kể gì.",
+   "bai_moi": [
+    "Ghi bằng lời của con, không chép cả câu trong sách.",
+    "Sơ đồ: ý chính ở giữa, ý phụ tỏa ra.",
+    "Ba vùng: cột câu hỏi, cột ghi chép, dòng tóm tắt ở dưới."
+   ],
+   "luyen": {
+    "ten": "Một bài, một trang",
+    "lam": [
+     "Con chọn một bài ở trường.",
+     "Trẻ nhỏ vẽ sơ đồ, trẻ lớn chia ba vùng.",
+     "Gấp sách, nhìn trang ghi và nói lại bài."
+    ]
+   },
+   "xem_lai": "Con thấy cách ghi nào dễ dùng hơn?",
+   "viec_ve_nha": "Ghi một trang cho một bài khác.",
+   "hay_nham": "Chép nguyên đoạn. Sửa: đọc xong một đoạn, che lại rồi mới viết.",
+   "xong_khi": "Trang ghi có ý chính và ít nhất 3 ý phụ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự chạy một phiên học từ chuẩn bị đến ghi ý.",
+   "khoi_dong": "Con xem lại giấy giờ học và góc học.",
+   "bai_moi": [
+    "Trước khi học: đủ đồ, biết việc, biết thứ tự.",
+    "Sau khi học: đánh dấu chỗ chưa hiểu để hỏi."
+   ],
+   "luyen": {
+    "ten": "Phiên tự lái",
+    "lam": [
+     "Con tự chuẩn bị, không đợi nhắc.",
+     "Xếp việc và làm một việc.",
+     "Ghi ý chính và khoanh chỗ chưa hiểu."
+    ]
+   },
+   "xem_lai": "Bước nào con còn cần nhắc?",
+   "viec_ve_nha": "Hỏi thầy cô hoặc người nhà chỗ đã khoanh.",
+   "hay_nham": "Giấu chỗ chưa hiểu. Sửa: bố mẹ cảm ơn khi con chỉ ra.",
+   "xong_khi": "Con làm đủ 3 bước với tối đa một lần nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Gấp sách và nói lại",
+   "muc_tieu": "Con viết hoặc nói lại bài mà không nhìn, rồi đối chiếu.",
+   "khoi_dong": "Con kể lại việc đã làm sáng nay.",
+   "bai_moi": [
+    "Đọc lại thấy quen, nhưng quen chưa chắc là nhớ.",
+    "Tự lôi ra khỏi đầu mới biết mình nhớ gì.",
+    "Quên là dấu hiệu chỗ cần ôn, không phải lỗi."
+   ],
+   "luyen": {
+    "ten": "Trang trắng",
+    "lam": [
+     "Con đọc một đoạn bài trong vài phút.",
+     "Gấp sách, viết hoặc nói mọi điều nhớ được.",
+     "Mở sách, thêm phần thiếu bằng bút màu khác."
+    ]
+   },
+   "xem_lai": "Phần màu khác nói con cần ôn gì?",
+   "viec_ve_nha": "Làm trang trắng cho một đoạn nữa.",
+   "hay_nham": "Lén mở sách giữa chừng. Sửa: để sách sang bàn khác.",
+   "xong_khi": "Có trang nhớ lại đã bổ sung bằng màu khác.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Thẻ hỏi đáp",
+   "muc_tieu": "Con tự ra câu hỏi và làm thẻ.",
+   "khoi_dong": "Con đố bố mẹ một câu về bài đã học.",
+   "bai_moi": [
+    "Mặt trước một câu hỏi, mặt sau câu trả lời ngắn.",
+    "Hỏi cả \"vì sao\" và \"khác nhau chỗ nào\", không chỉ \"là gì\"."
+   ],
+   "luyen": {
+    "ten": "Bộ thẻ đầu tiên",
+    "lam": [
+     "Con viết 5 thẻ, từ 10 tuổi viết 10 thẻ.",
+     "Xáo thẻ và trả lời.",
+     "Thẻ sai cho vào hộp ôn ngày mai."
+    ]
+   },
+   "xem_lai": "Câu nào con viết khó trả lời nhất?",
+   "viec_ve_nha": "Rút lại các thẻ trong hộp ngày mai.",
+   "hay_nham": "Lật thẻ ngay khi chưa nghĩ. Sửa: nói đáp án thành tiếng rồi mới lật.",
+   "xong_khi": "Có bộ thẻ tự viết và đã trả lời một lượt.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đoán đề và mẹo nhớ",
+   "muc_tieu": "Con đoán được phần có thể bị hỏi và làm một mẹo nhớ.",
+   "khoi_dong": "Rút 3 thẻ cũ.",
+   "bai_moi": [
+    "Gợi ý về đề nằm ở lời thầy cô, mục tiêu bài và bài tập.",
+    "Mẹo nhớ: chữ cái đầu, hình vẽ, ví dụ gần nhà.",
+    "Giảng lại cho người khác cho thấy chỗ hổng."
+   ],
+   "luyen": {
+    "ten": "Làm thầy",
+    "lam": [
+     "Con đoán 3 câu có thể bị hỏi và nói vì sao.",
+     "Tạo một mẹo nhớ cho phần khó.",
+     "Giảng phần đó cho bố mẹ trong vài phút."
+    ]
+   },
+   "xem_lai": "Lúc giảng, con bị tắc chỗ nào?",
+   "viec_ve_nha": "Làm thẻ cho chỗ bị tắc.",
+   "hay_nham": "Mẹo nhớ dài hơn cả bài. Sửa: chỉ dùng cho phần khó nhớ.",
+   "xong_khi": "Con giảng được một phần và nói ra chỗ còn hổng.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con tự ra đề 5 câu, đoán điểm rồi chấm.",
+   "khoi_dong": "Con xáo bộ thẻ, trả lời 3 thẻ.",
+   "bai_moi": [
+    "Đoán điểm trước rồi so giúp con biết mình hiểu tới đâu.",
+    "Điểm ở đây chỉ để con tự xem, không để khen chê."
+   ],
+   "luyen": {
+    "ten": "Đề của con",
+    "lam": [
+     "Con tự viết 5 câu, trẻ lớn viết 10 câu.",
+     "Trả lời khi đã cất sách.",
+     "Đoán số câu đúng, rồi mở sách chấm.",
+     "Đánh dấu câu sai."
+    ]
+   },
+   "xem_lai": "Số đoán lệch số thật bao nhiêu?",
+   "viec_ve_nha": "Làm thẻ cho câu sai.",
+   "hay_nham": "Chỉ ra câu dễ. Sửa: yêu cầu có 2 câu từ chỗ từng nhầm.",
+   "xong_khi": "Con nói được số câu đúng, số đã đoán và phần cần ôn.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Lịch ôn 1 ngày, 3 ngày, 1 tuần",
+   "muc_tieu": "Con lập lịch ôn cách quãng cho một phần bài.",
+   "khoi_dong": "Con nhớ lại bài học cách đây một tuần.",
+   "bai_moi": [
+    "Ôn nhiều lần cách nhau thường nhớ lâu hơn học dồn một tối.",
+    "Mỗi lần ôn là tự trả lời, không đọc lại.",
+    "Nhớ chắc thì giãn ra, quên thì ôn sớm hơn."
+   ],
+   "luyen": {
+    "ten": "Ba hộp",
+    "lam": [
+     "Ghi lên ba hộp: ngày mai, sau 3 ngày, sau 1 tuần.",
+     "Trả lời từng thẻ rồi bỏ vào hộp hợp.",
+     "Ghi ba ngày ôn lên lịch."
+    ]
+   },
+   "xem_lai": "Ngày ôn nào dễ bị trùng việc khác?",
+   "viec_ve_nha": "Ôn hộp ngày mai đúng hẹn.",
+   "hay_nham": "Dồn mọi thẻ vào một ngày. Sửa: mỗi lần thêm ít thẻ mới.",
+   "xong_khi": "Ba ngày ôn đã có trên lịch và hộp đã chia thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Khi thấy căng",
+   "muc_tieu": "Con nhận ra dấu hiệu căng và chọn một cách dịu lại.",
+   "khoi_dong": "Con kể cơ thể thấy gì trước một bài kiểm tra.",
+   "bai_moi": [
+    "Căng thẳng có thể làm tim nhanh, bụng khó chịu, khó tập trung.",
+    "Thở chậm, đi lại, nói với người tin cậy thường giúp dịu hơn.",
+    "Căng quá lâu thì cần người lớn giúp."
+   ],
+   "luyen": {
+    "ten": "Nghỉ đúng cách",
+    "lam": [
+     "Con chọn 2 cách dịu lại.",
+     "Tập thở chậm 5 nhịp.",
+     "Làm một câu ôn ngay sau đó."
+    ]
+   },
+   "xem_lai": "Khi nào con sẽ nói với bố mẹ?",
+   "viec_ve_nha": "Dùng một cách khi thấy căng.",
+   "hay_nham": "Bố mẹ bảo \"có gì mà lo\". Sửa: nghe con kể hết rồi mới góp ý.",
+   "xong_khi": "Con nói được một dấu hiệu và hai cách của mình.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Kế hoạch ôn ngắn hạn khi có việc chen vào",
+   "muc_tieu": "Con xếp lại lịch ôn khi trễ mà không bỏ.",
+   "khoi_dong": "Con xem hộp nào đang quá hạn.",
+   "bai_moi": [
+    "Liệt kê, chọn việc trước, đoán giờ, đặt việc có giờ cố định trước.",
+    "Trễ thì làm thẻ khó trước, không ôn bù cả đống."
+   ],
+   "luyen": {
+    "ten": "Lịch bị xáo",
+    "lam": [
+     "Bố mẹ đưa một tình huống: mai có hai bài kiểm tra.",
+     "Con xếp lại việc cho chiều nay và tuần này.",
+     "Con nói đã dời gì và vì sao."
+    ]
+   },
+   "xem_lai": "Giờ ngủ và giờ chơi còn đủ không?",
+   "viec_ve_nha": "Sửa lịch ôn thật nếu có trễ.",
+   "hay_nham": "Thức khuya để bù. Sửa: chia phần còn lại sang ngày khác.",
+   "xong_khi": "Lịch mới có việc chính và không lấn giờ ngủ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Xem lỗi sai và chọn cách học từng môn",
+   "muc_tieu": "Con làm lại dạng từng sai và chọn cách ôn hợp từng môn.",
+   "khoi_dong": "Con chọn một bài đã bị sai gần đây.",
+   "bai_moi": [
+    "Lỗi có thể do quên, hiểu sai hoặc vội.",
+    "Môn nhớ nhiều hợp thẻ; toán hợp làm bài khi che lời giải."
+   ],
+   "luyen": {
+    "ten": "Sửa lỗi",
+    "lam": [
+     "Con nói vì sao sai.",
+     "Che đáp án, làm lại.",
+     "Làm thêm một bài cùng dạng.",
+     "Lập bảng nhỏ: mỗi môn một cách ôn."
+    ]
+   },
+   "xem_lai": "Vì sao con chọn cách đó cho môn đó?",
+   "viec_ve_nha": "Hai ngày sau làm lại bài đã sai.",
+   "hay_nham": "Chỉ chép đáp án đúng. Sửa: che lại rồi tự làm.",
+   "xong_khi": "Bài sai đã tự làm lại và mỗi môn chính có một cách ôn.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con trình bày cách học của mình và làm đề trên bài cũ.",
+   "khoi_dong": "Con bày lịch ôn, hộp thẻ, trang ghi.",
+   "bai_moi": [
+    "So cách học bây giờ với cách lúc đầu.",
+    "Giữ 2–3 thói quen thấy giúp nhất."
+   ],
+   "luyen": {
+    "ten": "Thử thách của con",
+    "lam": [
+     "Con làm đề ngắn từ bài học từ tuần trước trở về.",
+     "Đoán điểm rồi chấm.",
+     "Con giải thích lịch ôn của mình.",
+     "Con viết 3 thói quen sẽ giữ."
+    ]
+   },
+   "xem_lai": "Khi gặp môn khó, con sẽ bắt đầu từ đâu?",
+   "viec_ve_nha": "Dán 3 thói quen ở góc học.",
+   "hay_nham": "Chỉ nhìn số điểm. Sửa: hỏi con đã ôn thế nào và muốn đổi gì.",
+   "xong_khi": "Con chỉ ra lịch đã làm, phần còn yếu và cách ôn tiếp.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Study Skills lớp 7, Roads to Success",
+   "vai_tro": "chinh",
+   "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf",
+   "lay_gi": "Thứ tự 6 bài; giờ và chỗ học, cách ghi chép, mẹo nhớ, căng thẳng, kế hoạch ngắn."
+  },
+  {
+   "ten": "Six strategies for effective learning, Learning Scientists",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.learningscientists.org/downloadable-materials",
+   "lay_gi": "Ôn cách quãng và tự nhớ lại."
+  },
+  {
+   "ten": "Spaced Practice Lesson, UBEATS",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.unmc.edu/ubeatsgo/wp-content/uploads/2026/08/W1M4-Spaced-Practice-Lesson.pdf",
+   "lay_gi": "Vì sao học dồn kém, tự kiểm tra, viết kế hoạch ôn vài ngày."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Metacognition and Self-Regulated Learning, Education Endowment Foundation",
+   "link": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
+  }
+ ],
+ "ai_soan": "Bài tập từng buổi, trang trắng, ba hộp thẻ, mốc 1, 3, 7 ngày (theo hướng dẫn của kho), buổi kiểm tra, mức theo tuổi, số buổi và số phút.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Nghỉ mắt và đứng dậy giữa các phiên; ngồi đủ sáng.",
+   "Điện thoại để ngoài tầm tay trong lúc học.",
+   "Không dạy vượt tuổi, không biến buổi ôn thành thi thử liên tục.",
+   "Không so điểm của con với bạn hay anh chị em."
+  ],
+  "dung_khi": [
+   "Con đau đầu, mỏi mắt, cáu hoặc khóc: nghỉ, rút ngắn phiên sau.",
+   "Con lo lắng nhiều, mất ngủ, bỏ ăn vì việc học: dừng và đưa con gặp người có chuyên môn.",
+   "Con nói muốn làm đau mình: ở bên con và đưa đi gặp bác sĩ ngay."
+  ],
+  "ghi_chu": "Thời gian ở đây nằm trong giờ học ở nhà, không cộng thêm lên trên bài tập. Không học bù bằng giờ ngủ."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài 45 phút cho lớp 7, theo thứ tự chỗ và giờ học, ghi chép, cách học, căng thẳng, kế hoạch ngắn, ôn tổng. Đã tách thành 13 buổi; nhớ lại và ôn cách quãng lấy từ nguồn đối chiếu. Khóa không phủ đủ 7–18. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

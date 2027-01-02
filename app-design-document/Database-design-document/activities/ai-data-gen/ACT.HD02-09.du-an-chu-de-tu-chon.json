@@ -1,0 +1,466 @@
+{
+ "ma": "GA-HD02-09-mac-dinh-1",
+ "bien_the": "HD02-09:mac_dinh",
+ "ten": "Dự án chủ đề tự chọn, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tự chọn điều mình tò mò, đặt câu hỏi, tìm hiểu từ sách, người biết và mạng. Cuối đợt con làm tấm áp phích hoặc sơ đồ và kể cho cả nhà nghe.",
+  "lich_su": "Cách học này thường gọi là \"giờ thiên tài\", bắt nguồn từ việc công ty Google cho nhân viên dành một phần giờ làm cho ý tưởng riêng.",
+  "vi_sao": "Con được học điều mình chọn và tập đi từ câu hỏi đến sản phẩm, có kiểm lại nguồn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một cuốn sổ, giấy A3 hoặc A4, bút màu, sách ở nhà hoặc thư viện, người quen biết về chủ đề.",
+    "choi_voi": "Con làm, bố mẹ là người nghe và trợ giúp."
+   },
+   {
+    "kieu": "Online (dùng cùng bố mẹ)",
+    "can": "Máy tính hoặc điện thoại của bố mẹ để tra bài viết, xem ảnh.",
+    "choi_voi": "Bố mẹ ngồi gần, nhất là với trẻ dưới 13 tuổi."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 5,
+    "11–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 7,
+    "11–14": 10,
+    "15–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 18,
+    "11–14": 22,
+    "15–18": 35
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "8–10": 5,
+    "11–14": 8,
+    "15–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 35,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Bố mẹ ngồi cùng, đọc giúp chỗ khó."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Làm thêm phần \"Từ 11 tuổi\"."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Con tự giữ lịch, làm thêm phần \"Từ 15 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của buổi kiểm tra sớm thì sang chặng sau. Chưa được thì cho thêm 1–2 tuần, không ép kịp hạn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chọn và gọt câu hỏi",
+   "giai_doan": "HD02-09:mac_dinh#1",
+   "muc_tieu": "Con chọn được chủ đề và 3 câu hỏi muốn biết.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Không bắt buộc. Trong tuần, gặp điều lạ thì ghi vào \"hũ câu hỏi\".",
+   "xong_khi": "Sổ có 1 câu hỏi chính và ít nhất 3 câu hỏi nhỏ do con viết hoặc nói."
+  },
+  {
+   "so": 2,
+   "ten": "Tìm, ghi và xét nguồn",
+   "giai_doan": "HD02-09:mac_dinh#2",
+   "muc_tieu": "Con tìm bằng từ khóa, ghi bằng lời mình và kiểm lại thông tin.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Không bắt buộc. Đố nhau tìm một điều trong sách ở nhà.",
+   "xong_khi": "Con có sơ đồ gom ý từ ít nhất 2 nguồn và giảng lại được."
+  },
+  {
+   "so": 3,
+   "ten": "Làm sản phẩm và triển lãm ở nhà",
+   "giai_doan": "HD02-09:mac_dinh#3",
+   "muc_tieu": "Con chọn cách trình bày, làm xong và kể cho người nghe.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Không bắt buộc. Xem một người giải thích việc họ giỏi, ví dụ bà dạy làm bánh.",
+   "xong_khi": "Con trình bày sản phẩm, trả lời câu hỏi chính và nêu 1 điều chưa biết."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Kho điều tò mò",
+   "muc_tieu": "Con nêu ít nhất 10 điều mình muốn biết hoặc muốn làm.",
+   "khoi_dong": "Bố mẹ kể một điều hồi nhỏ từng thắc mắc.",
+   "bai_moi": [
+    "Chủ đề nào con thích đều được, miễn an toàn.",
+    "Câu hỏi hay mở đầu bằng: vì sao, làm thế nào, chuyện gì xảy ra nếu."
+   ],
+   "luyen": {
+    "ten": "Danh sách dài",
+    "lam": [
+     "Đặt giờ 8 phút, ghi mọi ý, không chê ý nào.",
+     "Đi quanh nhà, nhìn đồ vật để thêm ý.",
+     "Con khoanh 3 ý thích nhất."
+    ]
+   },
+   "xem_lai": "Ý nào làm con muốn tìm ngay?",
+   "viec_ve_nha": "Thêm 2 câu vào hũ câu hỏi.",
+   "hay_nham": "Bố mẹ lái sang đề \"có ích cho việc học\". Sửa: ghi y nguyên ý của con.",
+   "xong_khi": "Có ít nhất 10 ý và 3 ý được khoanh.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Một câu hỏi chính",
+   "muc_tieu": "Con chọn một chủ đề và thu hẹp thành một câu hỏi chính.",
+   "khoi_dong": "Trò 20 câu hỏi có hoặc không để đoán con vật.",
+   "bai_moi": [
+    "\"Khủng long\" là chủ đề. \"Vì sao có loài khủng long ăn cỏ to thế?\" là câu hỏi.",
+    "Câu hỏi vừa sức: vài tuần tìm được câu trả lời, không chỉ một chữ."
+   ],
+   "luyen": {
+    "ten": "Thu nhỏ",
+    "lam": [
+     "Với 3 ý đã khoanh, thử đặt mỗi ý một câu hỏi.",
+     "Con chọn một câu, đặt giờ 20 phút để khỏi phân vân mãi.",
+     "Từ 15 tuổi: ghi thêm vì sao câu này đáng hỏi và phạm vi sẽ tìm."
+    ]
+   },
+   "xem_lai": "Con đoán câu trả lời là gì?",
+   "viec_ve_nha": "Viết điều đoán vào sổ, để so sau.",
+   "hay_nham": "Câu hỏi tra một lần là xong. Sửa: thêm \"vì sao\" hoặc \"so với\".",
+   "xong_khi": "Câu hỏi chính nằm ở trang đầu sổ.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Ba nguồn đầu tiên",
+   "muc_tieu": "Con xem 3 nguồn và ghi mỗi nguồn một điều.",
+   "khoi_dong": "Con nói lại câu hỏi chính mà không nhìn sổ.",
+   "bai_moi": [
+    "Nguồn có thể là sách, trang của bảo tàng, trường, cơ quan, hoặc người làm nghề.",
+    "Ghi tên nguồn ngay cạnh điều lấy được."
+   ],
+   "luyen": {
+    "ten": "Ba ô nguồn",
+    "lam": [
+     "Bố mẹ giúp tìm 3 nguồn, ít nhất một không phải trên mạng.",
+     "Con chia trang sổ làm 3 ô.",
+     "Mỗi ô ghi tên nguồn và một điều mới bằng lời con."
+    ]
+   },
+   "xem_lai": "Nguồn nào dễ hiểu nhất?",
+   "viec_ve_nha": "Kể cho người nhà một điều vừa biết.",
+   "hay_nham": "Chép nguyên đoạn. Sửa: gấp sách hoặc che màn hình rồi mới viết.",
+   "xong_khi": "Đủ 3 ô có tên nguồn.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con chia sẻ điều đã tìm và đặt thêm câu hỏi nhỏ.",
+   "khoi_dong": "Đọc lại điều đoán hôm trước.",
+   "bai_moi": [
+    "Người nghe hỏi để giúp, không bắt bẻ.",
+    "Dự án lớn thì chia thành vài phần, mỗi phần một câu hỏi nhỏ."
+   ],
+   "luyen": {
+    "ten": "Kể và hỏi lại",
+    "lam": [
+     "Con kể 3 điều đã biết.",
+     "Bố mẹ hỏi 2 câu mình cũng muốn biết.",
+     "Con viết ít nhất 3 câu hỏi nhỏ.",
+     "Từ 11 tuổi: chia chủ đề thành 3–4 phần và hẹn tuần làm từng phần."
+    ]
+   },
+   "xem_lai": "Câu nào con chưa trả lời được?",
+   "viec_ve_nha": "Đánh số câu hỏi theo thứ tự muốn tìm.",
+   "hay_nham": "Đổi chủ đề vì thấy khó. Sửa: giữ chủ đề, đổi câu hỏi cho nhỏ hơn.",
+   "xong_khi": "Có câu hỏi chính và 3 câu hỏi nhỏ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Từ khóa",
+   "muc_tieu": "Con tìm bằng 1–3 từ khóa và chọn được bài đúng câu hỏi.",
+   "khoi_dong": "Từ một câu dài, mỗi người gạch lấy 2 từ quan trọng.",
+   "bai_moi": [
+    "Gõ vài từ chính, không gõ cả câu dài.",
+    "Kết quả quá nhiều thì thêm một từ, quá ít thì bớt một từ.",
+    "Dòng đầu tiên chưa chắc đúng nhất; quảng cáo thì bỏ qua."
+   ],
+   "luyen": {
+    "ten": "Thử ba cách gõ",
+    "lam": [
+     "Con viết 3 bộ từ khóa cho một câu hỏi nhỏ.",
+     "Bố mẹ ngồi cạnh, con gõ từng bộ.",
+     "Chọn một bài, ghi tên bài và trang."
+    ]
+   },
+   "xem_lai": "Bộ từ khóa nào ra đúng thứ cần?",
+   "viec_ve_nha": "Nghĩ từ khóa cho câu hỏi nhỏ thứ hai.",
+   "hay_nham": "Mở quá nhiều trang rồi lạc đề. Sửa: dán câu hỏi cạnh máy, lạc thì đọc lại.",
+   "xong_khi": "Con tìm được một bài trả lời một câu hỏi nhỏ.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đọc và ghi bằng lời mình",
+   "muc_tieu": "Con đọc một bài và ghi 3 ý ngắn không chép lại.",
+   "khoi_dong": "Bố mẹ đọc 3 câu, con nói lại ý chính.",
+   "bai_moi": [
+    "Đọc xong một đoạn, che lại, nói ra, rồi mới viết.",
+    "Ghi từ khóa, mũi tên, hình vẽ cũng được."
+   ],
+   "luyen": {
+    "ten": "Ghi hai cột",
+    "lam": [
+     "Kẻ trang làm hai cột: câu hỏi nhỏ và điều tìm được.",
+     "Con đọc một bài, điền 3 ý.",
+     "Từ lạ thì hỏi hoặc tra, ghi nghĩa bằng lời con."
+    ]
+   },
+   "xem_lai": "Điều nào khác với con đoán?",
+   "viec_ve_nha": "Đọc thêm một bài ngắn, ghi 1 ý.",
+   "hay_nham": "Ghi ý hay nhưng không liên quan. Sửa: ý nào không vào được cột câu hỏi thì để riêng.",
+   "xong_khi": "Có 3 ý bằng lời con, kèm tên nguồn.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Tin được không",
+   "muc_tieu": "Con hỏi 3 câu để xét một nguồn và so hai nguồn.",
+   "khoi_dong": "Trò \"đúng hay bịa\" với vài câu về con vật.",
+   "bai_moi": [
+    "Ai viết, viết khi nào, viết để làm gì (dạy, bán hàng, đùa).",
+    "Một điều quan trọng cần thấy ở 2 nguồn riêng.",
+    "Hỏi người biết: chuẩn bị câu hỏi trước, chào và cảm ơn."
+   ],
+   "luyen": {
+    "ten": "Kiểm một điều",
+    "lam": [
+     "Con chọn một ý thú vị nhất đã ghi.",
+     "Tìm nguồn thứ hai hoặc hỏi một người biết.",
+     "Đánh dấu: khớp, khác, chưa rõ.",
+     "Từ 15 tuổi: ghi vì sao hai nguồn nói khác nhau."
+    ]
+   },
+   "xem_lai": "Nguồn nào con tin hơn? Vì sao?",
+   "viec_ve_nha": "Hỏi một người lớn họ kiểm tin bằng cách nào.",
+   "hay_nham": "Thấy trên video nhiều lượt xem là tin. Sửa: tìm xem ai nói và có nguồn khác không.",
+   "xong_khi": "Một ý đã được kiểm và đánh dấu.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con gom ghi chép thành sơ đồ và giảng lại 2 phút.",
+   "khoi_dong": "Xem lại các trang sổ, khoanh ý hay nhất.",
+   "bai_moi": [
+    "Sơ đồ: câu hỏi chính ở giữa, mỗi nhánh một câu hỏi nhỏ.",
+    "Giảng như cho em bé nghe; chỗ nào tắc là chỗ chưa hiểu."
+   ],
+   "luyen": {
+    "ten": "Sơ đồ và giảng thử",
+    "lam": [
+     "Con vẽ sơ đồ trên một tờ giấy.",
+     "Giảng cho người nhà trong 2 phút.",
+     "Đánh dấu chỗ tắc, mở nguồn xem lại."
+    ]
+   },
+   "xem_lai": "Nhánh nào còn trống?",
+   "viec_ve_nha": "Bổ sung một ý cho nhánh trống.",
+   "hay_nham": "Viết kín chữ lên sơ đồ. Sửa: mỗi nhánh chỉ vài từ.",
+   "xong_khi": "Sơ đồ có ít nhất 3 nhánh và ý lấy từ 2 nguồn trở lên.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Kể cho ai, bằng cách nào",
+   "muc_tieu": "Con chọn người nghe, hình thức và phác bố cục.",
+   "khoi_dong": "Nhớ lại một bài giới thiệu con thấy dễ hiểu.",
+   "bai_moi": [
+    "Hình thức: áp phích, sách gấp, mô hình, trình chiếu, video quay ở nhà.",
+    "Người nghe nhỏ tuổi thì nhiều hình, ít chữ."
+   ],
+   "luyen": {
+    "ten": "Bản phác",
+    "lam": [
+     "Con chọn người nghe và hình thức.",
+     "Phác 3 phần: câu hỏi, điều tìm được, câu trả lời.",
+     "Liệt kê việc cần làm và đồ cần có."
+    ]
+   },
+   "xem_lai": "Người nghe cần hiểu điều gì nhất?",
+   "viec_ve_nha": "Gom đồ dùng sẵn có trong nhà.",
+   "hay_nham": "Chọn hình thức quá công phu. Sửa: chọn thứ làm xong được trong 2 buổi.",
+   "xong_khi": "Có bản phác và danh sách việc.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Làm sản phẩm",
+   "muc_tieu": "Con làm phần lớn sản phẩm theo bản phác.",
+   "khoi_dong": "Đọc danh sách việc, chọn việc làm trước.",
+   "bai_moi": [
+    "Tiêu đề là câu hỏi, chữ đủ to để đứng xa đọc được.",
+    "Cuối sản phẩm ghi tên các nguồn."
+   ],
+   "luyen": {
+    "ten": "Xưởng làm",
+    "lam": [
+     "Viết tiêu đề và 3 phần.",
+     "Thêm hình tự vẽ hoặc đồ thật.",
+     "Ghi nguồn ở góc.",
+     "Từ 11 tuổi: thêm một bảng so sánh hoặc sơ đồ."
+    ]
+   },
+   "xem_lai": "Còn việc nào chưa xong?",
+   "viec_ve_nha": "Làm nốt một việc nhỏ.",
+   "hay_nham": "Bố mẹ làm hộ cho đẹp. Sửa: chỉ giữ thước, cắt giúp khi con nhờ.",
+   "xong_khi": "Sản phẩm có tiêu đề, 3 phần và nguồn.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Tập nói và sửa",
+   "muc_tieu": "Con tập trình bày 2 lần và sửa một chỗ.",
+   "khoi_dong": "Nói một câu thật to, rồi thật chậm.",
+   "bai_moi": [
+    "Bài nói có 3 phần: mình hỏi gì, tìm thế nào, biết được gì.",
+    "Nhìn người nghe, chỉ tay vào hình khi nói."
+   ],
+   "luyen": {
+    "ten": "Tổng duyệt",
+    "lam": [
+     "Con nói thử một lần có bấm giờ.",
+     "Bố mẹ nói một điều rõ và một chỗ chưa hiểu.",
+     "Con sửa sản phẩm hoặc lời nói, rồi nói lại."
+    ]
+   },
+   "xem_lai": "Lần hai khác lần một chỗ nào?",
+   "viec_ve_nha": "Mời người nhà đến buổi triển lãm.",
+   "hay_nham": "Đọc từng chữ trên áp phích. Sửa: chỉ vào hình và kể bằng lời của mình.",
+   "xong_khi": "Con nói hết 3 phần không cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Triển lãm và nhìn lại",
+   "muc_tieu": "Con trình bày cho cả nhà, trả lời câu hỏi và tự nhìn lại.",
+   "khoi_dong": "Con bày góc triển lãm theo ý mình.",
+   "bai_moi": [
+    "Trả lời \"mình chưa biết\" cũng là câu trả lời tốt.",
+    "Nhìn lại cả đường đi: câu hỏi, nguồn, điều đã đổi."
+   ],
+   "luyen": {
+    "ten": "Ngày của con",
+    "lam": [
+     "Con trình bày.",
+     "Mỗi người nghe hỏi một câu.",
+     "So câu trả lời với điều đoán ở buổi 2.",
+     "Con nói điều muốn làm khác ở dự án sau."
+    ]
+   },
+   "xem_lai": "Bước nào con thích làm lại nhất?",
+   "viec_ve_nha": "Cất sản phẩm và ghi một câu hỏi cho lần sau.",
+   "hay_nham": "Người nghe sửa lỗi liên tục. Sửa: nghe hết, khen cách con tìm, rồi mới hỏi.",
+   "xong_khi": "Con trả lời được câu hỏi chính và nêu 1 điều còn chưa rõ.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "IWonder Genius Hour Teacher's Guide, INFOhio",
+   "vai_tro": "chinh",
+   "link": "https://www.infohio.org/images/ZOO_DOCS/resourcedocs/iwonder/IWonderGeniusHourTeachersGuide2023.pdf",
+   "lay_gi": "Thứ tự: chọn chủ đề, thu hẹp câu hỏi, ba nguồn, chia sẻ cặp, tìm bài, chọn người nghe, làm, chia sẻ, nhìn lại."
+  },
+  {
+   "ten": "Genius Hour, ASU STEM Teachers",
+   "vai_tro": "doi_chieu",
+   "link": "https://stemteachers.asu.edu/stem-lesson-plans/genius-hourpassion-project-stem-igniting-curiosity-and-innovation",
+   "lay_gi": "Mỗi tuần một buổi, học sinh tự chọn đề tài."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Supporting Gifted Students: Genius Hour, Knox County Schools",
+   "link": "https://www.knoxschools.org/cms/lib/TN01917079/Centricity/domain/12078/ss/week1/KCSathome_GTGeniusHour.pdf"
+  }
+ ],
+ "ai_soan": "Chia thành 12 buổi, bài tập, sơ đồ, tập nói, quy tắc an toàn, số phút, số tuần và cách chia theo tuổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không nhập tên thật, trường, địa chỉ, ảnh mặt con lên trang nào.",
+   "Dùng công cụ AI thì theo tuổi tối thiểu của dịch vụ; kiểm lại câu trả lời bằng sách hoặc trang của cơ quan, trường học.",
+   "Hỏi người ngoài thì bố mẹ đi cùng hoặc biết trước, xin phép khi ghi âm, chụp ảnh.",
+   "Thí nghiệm có lửa, điện, dao, hóa chất chỉ làm khi người lớn đồng ý và làm cùng.",
+   "Ngồi tra máy từng đoạn ngắn, đứng dậy cho mắt nghỉ."
+  ],
+  "dung_khi": [
+   "Con gặp hình ảnh, nội dung làm con sợ: tắt máy, nói chuyện với con.",
+   "Có người lạ trên mạng nhắn tin hay rủ rê: ngừng, báo bố mẹ; lo con bị hại thì gọi 111.",
+   "Con cáu, mỏi mắt, khóc vì làm mãi không xong: nghỉ, thu nhỏ câu hỏi."
+  ],
+  "ghi_chu": "Bố mẹ không chọn đề tài thay con, chỉ giữ cho đề tài an toàn và vừa sức. Con tra mạng bằng máy và tài khoản của bố mẹ."
+ },
+ "kiem_nguon": "Khóa chính gợi ý 8 ngày, khoảng 3 giờ, không ghi tuổi; ở đây giãn thành 12 buổi và thêm xét nguồn, tập nói. Chưa tìm được khóa chia buổi ghi rõ phủ 8–18 tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,486 @@
+{
+ "ma": "GA-HD05-14-mac-dinh-1",
+ "bien_the": "HD05-14:mac_dinh",
+ "ten": "Nề nếp chuẩn bị vào lớp 1, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Cả nhà chơi \"lớp học\" để con quen giờ giấc, quy tắc, cất đồ, ngồi làm một việc và tự lo bữa ăn. Không dạy chữ, dạy số trước chương trình.",
+  "lich_su": "Năm 2010, Bộ Giáo dục và Đào tạo ban hành Bộ chuẩn phát triển trẻ em năm tuổi. Một mục đích của bộ chuẩn là chuẩn bị cho trẻ vào lớp 1.",
+  "vi_sao": "Con được tập trước những việc sẽ phải tự làm ở trường, như chờ lượt, làm đến cùng, tự đi vệ sinh. Bộ chuẩn năm tuổi cũng nêu các việc này.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Ba lô, hộp cơm, bình nước của con, giấy, bút màu, đồng hồ cát hoặc đồng hồ hẹn giờ.",
+    "choi_voi": "Bố mẹ, thêm anh chị hoặc thú bông làm bạn cùng lớp."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–6": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–6": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–6": 8
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "5–6": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 6,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Nên bắt đầu vài tháng trước ngày vào lớp 1."
+  }
+ ],
+ "qua_som": "Con làm được việc nào đều rồi thì bỏ phần tập, sang việc sau. Chưa làm được thì chơi lại thêm một hai tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Một ngày đi học và quy tắc",
+   "giai_doan": "HD05-14:mac_dinh#1",
+   "muc_tieu": "Con biết thứ tự một buổi học, tự đi vệ sinh, rửa tay và giữ được quy tắc lớp ở nhà.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Con làm \"cô giáo\" dạy thú bông đúng các quy tắc đã học.",
+   "xong_khi": "Trong một buổi chơi, con giơ tay trước khi nói ít nhất 3 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Đồ của con và bình tĩnh lại",
+   "giai_doan": "HD05-14:mac_dinh#2",
+   "muc_tieu": "Con tự cất lấy đồ, làm một việc trực nhật và biết cách dịu lại khi bực.",
+   "buoi": [
+    5,
+    9
+   ],
+   "buoi_choi": "Chơi đến lớp và ra về, hoặc chơi góc vẽ rồi tự dọn.",
+   "xong_khi": "Trong 5 lần, con tự cất ba lô và dọn đồ đúng chỗ ít nhất 4 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Nghe hiệu lệnh, ngồi làm việc, tự ăn",
+   "giai_doan": "HD05-14:mac_dinh#3",
+   "muc_tieu": "Con làm theo hiệu lệnh, ngồi làm một việc 10–15 phút, tự ăn và nói khi cần giúp.",
+   "buoi": [
+    10,
+    14
+   ],
+   "buoi_choi": "Chơi dừng và đi, làm theo lời, hoặc ăn trưa bằng hộp cơm.",
+   "xong_khi": "Con ngồi làm một việc ít nhất 10 phút trong 2 buổi liền."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Bảng lịch của lớp ở nhà",
+   "muc_tieu": "Con chỉ được việc nào làm trước, việc nào làm sau trên bảng hình.",
+   "khoi_dong": "Con kể một ngày ở trường mầm non.",
+   "bai_moi": [
+    "Ở trường có giờ vào lớp, giờ học, giờ ra chơi, giờ về.",
+    "Mỗi giờ vẽ một hình, dán theo thứ tự."
+   ],
+   "luyen": {
+    "ten": "Lớp học đầu tiên",
+    "lam": [
+     "Con vẽ 4 hình cho 4 giờ.",
+     "Dán lên tường theo thứ tự.",
+     "Chơi thử một vòng, mỗi giờ vài phút."
+    ]
+   },
+   "xem_lai": "Sau giờ học là giờ gì?",
+   "viec_ve_nha": "Chỉ bảng lịch cho một người trong nhà.",
+   "hay_nham": "Làm lịch dày đặc như thời khóa biểu thật. Sửa: giữ 4 hình, đổi dần sau.",
+   "xong_khi": "Con xếp đúng thứ tự 4 hình.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Xin đi vệ sinh và rửa tay",
+   "muc_tieu": "Con biết xin phép, tự đi vệ sinh và rửa tay rồi quay lại lớp.",
+   "khoi_dong": "Con đoán: đang học mà muốn đi vệ sinh thì làm gì.",
+   "bai_moi": [
+    "Nói một câu ngắn: \"Thưa cô, con xin đi vệ sinh.\"",
+    "Đi, lau, xả nước, rửa tay với xà phòng ít nhất 20 giây.",
+    "Muốn đi thì nói ngay, không cần nhịn."
+   ],
+   "luyen": {
+    "ten": "Xin phép rồi đi",
+    "lam": [
+     "Bố mẹ đóng vai cô giáo.",
+     "Con giơ tay, nói câu xin phép.",
+     "Con đi, rửa tay đủ bước rồi về chỗ."
+    ]
+   },
+   "xem_lai": "Nếu cô chưa thấy con giơ tay thì sao?",
+   "viec_ve_nha": "Tự đi vệ sinh và rửa tay, không cần nhắc.",
+   "hay_nham": "Bố mẹ đoán trước và đưa con đi. Sửa: chờ con tự nói.",
+   "xong_khi": "Con làm đủ từ xin phép đến rửa tay.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Quy tắc lớp và giơ tay",
+   "muc_tieu": "Con nói được 4 quy tắc và lý do của một quy tắc.",
+   "khoi_dong": "Chơi cùng nói một lúc, xem có ai nghe được ai không.",
+   "bai_moi": [
+    "Quy tắc nói điều nên làm: giơ tay khi muốn nói, đợi lượt, đi nhẹ, cất đồ.",
+    "Mỗi quy tắc có lý do, ví dụ đợi lượt thì ai cũng được nói.",
+    "Giữ tối đa 4 quy tắc."
+   ],
+   "luyen": {
+    "ten": "Đến lượt ai",
+    "lam": [
+     "Con cùng bố mẹ vẽ 4 quy tắc.",
+     "Bố mẹ hỏi câu dễ, ai giơ tay thì được trả lời.",
+     "Bố mẹ cố tình quên quy tắc để con nhắc."
+    ]
+   },
+   "xem_lai": "Vì sao phải đợi lượt?",
+   "viec_ve_nha": "Dùng cách giơ tay một lần trong bữa tối.",
+   "hay_nham": "Toàn câu \"không được\". Sửa: đổi thành câu nói việc nên làm.",
+   "xong_khi": "Con nhắc lại được 4 quy tắc, có hình nhìn theo.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con đi hết một buổi học ngắn theo bảng lịch và biết chờ đến lượt.",
+   "khoi_dong": "Con chỉ bảng lịch, báo giờ đầu tiên.",
+   "bai_moi": [
+    "Hôm nay con tự nhìn lịch để biết việc tiếp theo.",
+    "Có \"bạn cùng lớp\" là anh chị hoặc thú bông để thay phiên."
+   ],
+   "luyen": {
+    "ten": "Một buổi học ngắn",
+    "lam": [
+     "Chơi đủ 4 giờ trên lịch.",
+     "Chơi một trò thay phiên, mỗi người 3 lượt.",
+     "Bố mẹ đếm số lần con giơ tay và chờ lượt."
+    ]
+   },
+   "xem_lai": "Giờ nào con thích nhất?",
+   "viec_ve_nha": "Dạy lại một quy tắc cho thú bông.",
+   "hay_nham": "Nhắc con liên tục để buổi chơi trôi chảy. Sửa: chỉ vào hình quy tắc rồi chờ.",
+   "xong_khi": "Con chờ đủ lượt ít nhất 2 trong 3 lần và giơ tay 3 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đến lớp và ra về",
+   "muc_tieu": "Con cất giày, mũ, ba lô khi đến và mang đủ khi về.",
+   "khoi_dong": "Con đi tìm chỗ hợp lý cho ba lô.",
+   "bai_moi": [
+    "Đến nơi: chào, cất giày, treo ba lô, vào chỗ.",
+    "Ra về: kiểm đủ đồ, chào rồi mới đi."
+   ],
+   "luyen": {
+    "ten": "Vào và ra",
+    "lam": [
+     "Con đi từ cửa vào như đến trường.",
+     "Làm đủ chuỗi đến lớp.",
+     "Làm chuỗi ra về, đếm đủ 3 món."
+    ]
+   },
+   "xem_lai": "Về đến nhà con kiểm những gì?",
+   "viec_ve_nha": "Khi đi đâu về, tự cất đồ của mình.",
+   "hay_nham": "Bố mẹ xách ba lô giúp. Sửa: để con tự đeo, bỏ bớt đồ nếu nặng.",
+   "xong_khi": "Con làm đủ hai chuỗi, không bỏ quên món nào.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Hộp bút và đồ dùng",
+   "muc_tieu": "Con mở, đóng, cất bút đúng hộp sau khi dùng.",
+   "khoi_dong": "Trò tìm nắp cho từng bút.",
+   "bai_moi": [
+    "Đậy nắp đến khi nghe \"tách\".",
+    "Dùng xong món nào, trả về hộp món đó."
+   ],
+   "luyen": {
+    "ten": "Góc vẽ",
+    "lam": [
+     "Con lấy đồ từ ba lô ra bàn.",
+     "Vẽ tự do vài phút.",
+     "Đậy nắp, cất hộp, cho vào ba lô."
+    ]
+   },
+   "xem_lai": "Bút không đậy nắp thì sao?",
+   "viec_ve_nha": "Soạn hộp bút của mình.",
+   "hay_nham": "Biến giờ vẽ thành giờ tập viết chữ. Sửa: để con vẽ gì cũng được.",
+   "xong_khi": "Bàn trống, đủ bút trong hộp.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Bạn trực nhật",
+   "muc_tieu": "Con nhận một việc chung và làm đến khi xong.",
+   "khoi_dong": "Bật một bài hát dọn dẹp con thích.",
+   "bai_moi": [
+    "Lớp học có việc trực nhật: lau bảng, xếp ghế, phát giấy.",
+    "Nhận việc nào thì làm trọn việc đó."
+   ],
+   "luyen": {
+    "ten": "Thẻ trực nhật",
+    "lam": [
+     "Con chọn 1 trong 3 thẻ việc.",
+     "Làm việc đó trong buổi chơi.",
+     "Con báo \"con xong\" và chỉ kết quả."
+    ]
+   },
+   "xem_lai": "Việc của con giúp ai?",
+   "viec_ve_nha": "Làm việc trực nhật ở bàn ăn tối nay.",
+   "hay_nham": "Làm nốt hộ con khi con dừng giữa chừng. Sửa: hỏi \"còn gì nữa\" rồi chờ.",
+   "xong_khi": "Việc làm trọn, con tự báo.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Góc bình tĩnh",
+   "muc_tieu": "Con biết một cách thở và chỗ ngồi dịu lại khi bực.",
+   "khoi_dong": "Soi gương làm mặt vui, buồn, giận.",
+   "bai_moi": [
+    "Bực bội là bình thường, ai cũng có lúc.",
+    "Hít vào như ngửi hoa, thở ra như thổi nến.",
+    "Góc bình tĩnh là chỗ nghỉ, không phải chỗ phạt."
+   ],
+   "luyen": {
+    "ten": "Thở cùng nhau",
+    "lam": [
+     "Con chọn một chỗ và một cái gối.",
+     "Bố mẹ và con thở 3 lần.",
+     "Đóng vai bị mất lượt rồi tập dùng góc đó."
+    ]
+   },
+   "xem_lai": "Khi giận con muốn bố mẹ làm gì?",
+   "viec_ve_nha": "Thở 3 lần trước khi đi ngủ.",
+   "hay_nham": "Đuổi con vào góc khi con khóc. Sửa: rủ con vào và ngồi cạnh.",
+   "xong_khi": "Con làm được 3 nhịp thở khi bố mẹ rủ.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con tự đến lớp, làm việc, dọn và dịu lại khi được giải thích.",
+   "khoi_dong": "Con chọn thẻ trực nhật cho hôm nay.",
+   "bai_moi": [
+    "Lớp có lúc phải đổi kế hoạch, ví dụ hết giờ vẽ sớm.",
+    "Báo trước một phút rồi mới chuyển việc."
+   ],
+   "luyen": {
+    "ten": "Buổi học có bất ngờ",
+    "lam": [
+     "Con đến lớp, cất đồ.",
+     "Đang vẽ, bố mẹ báo trước rồi đổi sang dọn.",
+     "Con dọn, làm trực nhật, ra về."
+    ]
+   },
+   "xem_lai": "Lúc phải dừng vẽ, con thấy sao?",
+   "viec_ve_nha": "Cùng bố mẹ báo trước một lần chuyển việc ở nhà.",
+   "hay_nham": "Đổi việc đột ngột để thử con. Sửa: luôn báo trước và nói lý do.",
+   "xong_khi": "Con cất đủ đồ và chuyển việc sau không quá 2 lần nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Dừng lại và bắt đầu",
+   "muc_tieu": "Con dừng tay và nhìn người nói khi nghe hiệu lệnh.",
+   "khoi_dong": "Chơi dừng và đi: vỗ tay thì đi, ngừng vỗ thì đứng.",
+   "bai_moi": [
+    "Lớp có hiệu lệnh chung, ví dụ vỗ tay 3 tiếng.",
+    "Nghe hiệu lệnh: đặt đồ xuống, nhìn, nghe."
+   ],
+   "luyen": {
+    "ten": "Làm theo lời",
+    "lam": [
+     "Chọn một hiệu lệnh của nhà mình.",
+     "Chơi \"làm theo cô\": 1 việc, rồi 2 việc, rồi 3 việc.",
+     "Đổi vai cho con ra hiệu lệnh."
+    ]
+   },
+   "xem_lai": "Nghe hiệu lệnh thì tay làm gì?",
+   "viec_ve_nha": "Dùng hiệu lệnh đó trước bữa ăn.",
+   "hay_nham": "Nói lại lời nhiều lần, to dần. Sửa: ra hiệu một lần, đợi con nhìn.",
+   "xong_khi": "Con làm đúng 2 việc liền nhau ít nhất 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Ngồi làm cho xong",
+   "muc_tieu": "Con ngồi làm một việc 10 phút, sau tăng lên 15 phút.",
+   "khoi_dong": "Vươn vai, nhảy 5 cái.",
+   "bai_moi": [
+    "Chọn việc vừa sức: xếp hình, tô màu, xâu hạt to.",
+    "Nhìn đồng hồ cát để biết còn bao lâu."
+   ],
+   "luyen": {
+    "ten": "Làm đến cùng",
+    "lam": [
+     "Con chọn một việc và ngồi vào bàn.",
+     "Bắt đầu tính giờ, bố mẹ làm việc riêng ở cạnh.",
+     "Lần đầu 10 phút, lần sau thêm 2–3 phút."
+    ]
+   },
+   "xem_lai": "Lúc muốn đứng dậy con đã làm gì?",
+   "viec_ve_nha": "Làm nốt một việc đang dở.",
+   "hay_nham": "Khen hoặc hỏi liên tục làm con đứt mạch. Sửa: để yên đến khi hết giờ.",
+   "xong_khi": "Con ngồi đến khi hết giờ hoặc xong việc.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Bữa ăn ở trường",
+   "muc_tieu": "Con tự mở hộp cơm, bình nước, ăn và dọn.",
+   "khoi_dong": "Đoán xem trong hộp hôm nay có gì.",
+   "bai_moi": [
+    "Rửa tay, mở nắp, ngồi ăn, đậy nắp.",
+    "Mở không được thì giơ tay nhờ.",
+    "Còn thừa thì đậy lại mang về, không ép ăn hết."
+   ],
+   "luyen": {
+    "ten": "Giờ cơm lớp mình",
+    "lam": [
+     "Con rửa tay, lấy hộp từ ba lô.",
+     "Tự mở, ăn một bữa nhỏ.",
+     "Lau chỗ ngồi, cất hộp."
+    ]
+   },
+   "xem_lai": "Nắp nào khó mở nhất?",
+   "viec_ve_nha": "Tập mở đóng hộp và bình 3 lần.",
+   "hay_nham": "Dùng hộp mới chưa thử, con không mở được. Sửa: tập đúng hộp sẽ mang đi.",
+   "xong_khi": "Con mở, ăn, đóng, cất không cần làm hộ.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Con cần giúp",
+   "muc_tieu": "Con nói rõ mình cần gì với người lớn.",
+   "khoi_dong": "Bố mẹ làm bộ mở không được lọ, hỏi con nên nói sao.",
+   "bai_moi": [
+    "Câu mẫu: \"Thưa cô, con cần giúp mở hộp.\"",
+    "Mệt, đau, bị bạn làm đau thì phải nói ngay.",
+    "Con được học thuộc tên bố mẹ và số điện thoại một người."
+   ],
+   "luyen": {
+    "ten": "Đóng vai tình huống",
+    "lam": [
+     "Quên bút: con giơ tay và nói.",
+     "Đau bụng: con đến bên cô và nói.",
+     "Đổi vai, con làm cô giúp bố mẹ."
+    ]
+   },
+   "xem_lai": "Ở trường con có thể nhờ ai?",
+   "viec_ve_nha": "Dùng một câu nhờ giúp đầy đủ.",
+   "hay_nham": "Hiểu ý con từ ánh mắt rồi làm ngay. Sửa: đợi con nói hết câu.",
+   "xong_khi": "Con nói được câu nhờ giúp trong 2 tình huống.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con đi trọn một buổi học thử từ lúc đến đến lúc về.",
+   "khoi_dong": "Con tự bày bảng lịch.",
+   "bai_moi": [
+    "Nhìn lại một tuần: chờ lượt, làm đến cùng, chủ động, dịu lại, đổi cách cư xử theo nơi, ngồi làm việc.",
+    "Chọn một việc còn khó để chơi tiếp."
+   ],
+   "luyen": {
+    "ten": "Ngày học thử",
+    "lam": [
+     "Đến lớp, cất đồ, chào.",
+     "Giờ ngồi làm việc, giờ ra chơi, giờ ăn.",
+     "Dọn, kiểm đồ, ra về."
+    ]
+   },
+   "xem_lai": "Con thấy việc nào ở lớp 1 con đã biết làm?",
+   "viec_ve_nha": "Kể cho người thân nghe buổi học thử.",
+   "hay_nham": "Nhận xét con đủ hay chưa đủ để vào lớp 1. Sửa: chỉ kể việc con làm được và việc đang tập.",
+   "xong_khi": "Con làm được ít nhất 4 trong 6 việc nhìn lại, việc còn lại đã chọn để tập tiếp.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Off to a Good Start, Georgia State University",
+   "vai_tro": "chinh",
+   "link": "https://www.decal.ga.gov/documents/attachments/OfftoaGoodStart.pdf",
+   "lay_gi": "Thứ tự: vệ sinh, lịch ngày, quy tắc, đến và về, trực nhật, dọn, góc bình tĩnh, hiệu lệnh."
+  },
+  {
+   "ten": "Ready for School, Surrey County Council",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.surreycc.gov.uk/__data/assets/pdf_file/0018/271242/Surrey-Family-Learning-Ready-for-School.pdf",
+   "lay_gi": "Tự mở hộp cơm, đi vệ sinh, chờ lượt, tập trung khoảng 10 phút."
+  },
+  {
+   "ten": "Skills to practice before starting reception, Westmorland and Furness",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.westmorlandandfurness.gov.uk/family-help/skills-practice-starting-reception/building-relationships-and-communicating",
+   "lay_gi": "Chờ lượt, làm theo chỉ dẫn, nói khi cần giúp."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Thông tư 23/2010 về Bộ chuẩn phát triển trẻ em năm tuổi",
+   "link": "https://hoatieu.vn/phap-luat/thong-tu-so-23-2010-tt-bgddt-56108"
+  }
+ ],
+ "ai_soan": "Trò chơi, câu mẫu, quy tắc giơ tay, số lần, mốc đạt, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Người lớn ở gần trong suốt buổi.",
+   "Hỏi và ghi lại món con bị dị ứng trước khi chuẩn bị hộp cơm.",
+   "Con ngồi khi ăn, không vừa chạy vừa ăn. Thức ăn cắt miếng nhỏ.",
+   "Kéo đầu tròn, đồ nóng do người lớn cầm.",
+   "Không lấy cô giáo hay trường học ra dọa con."
+  ],
+  "dung_khi": [
+   "Con sặc, ho không ra tiếng, tím tái hoặc khó thở: gọi 115 và sơ cứu ngay.",
+   "Con khóc, đau bụng, mất ngủ vì sợ đi học: dừng trò, trò chuyện, kéo dài thì đưa đi khám.",
+   "Con cáu, nằm ra sàn, không muốn chơi: nghỉ, hôm khác chơi ngắn hơn."
+  ],
+  "ghi_chu": "Đây là trò chơi, không phải lớp học sớm. Không mắng, không phạt khi con chưa làm được, và không dạy chữ, số trước chương trình."
+ },
+ "kiem_nguon": "Khóa chính là sổ tay lớp mẫu giáo lớn của Mỹ, có kế hoạch theo tuần. Chỉ đọc được tuần 1 và 2, không có phút từng kỹ năng, không dành riêng cho lớp 1. Phần ăn uống, vệ sinh đối chiếu tài liệu chuẩn bị đi học của Anh. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

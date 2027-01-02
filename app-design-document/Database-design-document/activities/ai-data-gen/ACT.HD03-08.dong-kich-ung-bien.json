@@ -1,0 +1,457 @@
+{
+ "ma": "GA-HD03-08-mac-dinh-1",
+ "bien_the": "HD03-08:mac_dinh",
+ "ten": "Đóng kịch và ứng biến, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con vào vai một nhân vật và cùng người khác bịa ra câu chuyện ngay tại chỗ, không học thuộc lời. Luật chính: nhận ý của bạn diễn rồi thêm ý của mình. Cuối đợt con diễn một cảnh hai người.",
+  "lich_su": "Diễn không học thuộc lời đã có từ lâu. Ở miền bắc nước Ý, từ thế kỷ 15 đã có lối kịch mà diễn viên theo cốt truyện định sẵn rồi tự nghĩ lời thoại.",
+  "vi_sao": "Con tập nghe người khác, nói rõ, dùng nét mặt và dáng người, và thử nhìn chuyện theo cách của nhân vật.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Khoảng trống cỡ một tấm chiếu lớn trở lên, vài món đạo cụ như khăn, mũ, mặt nạ giấy, mẩu giấy ghi tình huống.",
+    "choi_voi": "Ít nhất 2 người: bố mẹ, anh chị em, bạn. Nhóm 2–4 người là vừa."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "9–11": 8,
+    "12–15": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "9–11": 8,
+    "12–15": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "9–11": 22,
+    "12–15": 32
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "9–11": 7,
+    "12–15": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 9,
+   "den": 11,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Nghỉ giữa giờ nếu con đuối. Bố mẹ diễn cùng."
+  },
+  {
+   "tu": 12,
+   "den": 15,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Làm thêm phần \"Từ 12 tuổi\". Nên rủ thêm bạn."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của buổi kiểm tra sớm thì sang chặng sau. Chưa được thì chơi lại các trò thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Nhận ý và đưa ý",
+   "giai_doan": "HD03-08:mac_dinh#1",
+   "muc_tieu": "Con nhận ý của bạn diễn và nói rõ ai, ở đâu, đang làm gì.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Không bắt buộc. Lúc rảnh, cả nhà chơi lại trò con thích trong 10 phút.",
+   "xong_khi": "Con diễn được cảnh 1 phút, có nói nơi chốn và nhân vật, không gạt ý bạn diễn quá 1 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Chủ động và đỡ bạn diễn",
+   "giai_doan": "HD03-08:mac_dinh#2",
+   "muc_tieu": "Con tự đẩy câu chuyện đi tiếp và giúp bạn diễn dễ diễn.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Không bắt buộc. Chơi đoán nhân vật qua dáng đi, nét mặt.",
+   "xong_khi": "Trong cảnh 2 phút, con tự đưa ra ít nhất 2 quyết định và giúp bạn diễn 1 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Diễn tự nhiên và cảnh hai người",
+   "giai_doan": "HD03-08:mac_dinh#3",
+   "muc_tieu": "Con diễn không cố gây cười và làm được cảnh hai người có đầu có cuối.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Không bắt buộc. Cả nhà đóng lại một chuyện cổ tích quen theo cách mới.",
+   "xong_khi": "Con diễn cảnh hai người khoảng 3 phút, có mở đầu, rắc rối và kết."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Đồng ý, cùng làm",
+   "muc_tieu": "Con hưởng ứng ý của người khác 5 lần liền bằng lời và động tác.",
+   "khoi_dong": "Đứng thành vòng, mỗi người làm một động tác, cả nhóm làm theo.",
+   "bai_moi": [
+    "Ý bạn đưa ra là một \"món quà\": nhận nó, đừng nói \"không\".",
+    "Nhận ý diễn được cả bằng người: bạn bảo trời mưa thì mình che đầu.",
+    "Đồng ý trong vai diễn. Ngoài đời con vẫn được từ chối điều làm con khó chịu."
+   ],
+   "luyen": {
+    "ten": "Mình cùng làm nhé",
+    "lam": [
+     "Một người rủ: \"Mình cùng đi câu cá nhé\".",
+     "Cả nhóm đáp \"Ừ, đi\" rồi diễn việc đó vài giây.",
+     "Người khác rủ việc tiếp theo, đủ 10 lượt."
+    ]
+   },
+   "xem_lai": "Ý nào đưa cả nhóm đi xa nhất?",
+   "viec_ve_nha": "Trong bữa cơm, thử nối một câu chuyện 5 lượt bằng \"Ừ, và…\".",
+   "hay_nham": "Đáp \"không, mình làm cái khác\". Sửa: nói \"ừ\" trước, rồi thêm ý của mình.",
+   "xong_khi": "Con đáp và làm theo 5 lời rủ liền.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chuyên gia bất đắc dĩ",
+   "muc_tieu": "Con trả lời 3 câu hỏi trong vai người biết tuốt mà không đứng lặng.",
+   "khoi_dong": "Ném cho nhau quả bóng tưởng tượng, đổi nặng nhẹ sau mỗi lượt.",
+   "bai_moi": [
+    "Nói đại một ý cũng được, không cần đúng sự thật trong trò này.",
+    "Câu trước đã nói gì thì câu sau giữ theo.",
+    "Ngồi xuống diễn để đỡ ngại."
+   ],
+   "luyen": {
+    "ten": "Hỏi chuyên gia",
+    "lam": [
+     "Con bốc một đề dễ: chuyên gia về dép, về mưa, về cơm nguội.",
+     "Người nhà hỏi 3 câu, con trả lời ngay.",
+     "Đổi vai, con làm người hỏi."
+    ]
+   },
+   "xem_lai": "Lúc bí, điều gì giúp con nói tiếp?",
+   "viec_ve_nha": "Giải thích bịa trong 30 giây vì sao con mèo kêu meo.",
+   "hay_nham": "Cố nghĩ câu thật hay rồi im lâu. Sửa: nói ý đầu tiên đến trong đầu.",
+   "xong_khi": "Con trả lời đủ 3 câu, mỗi câu chờ không quá 5 giây.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bạn là ai với tôi",
+   "muc_tieu": "Con đặt cho bạn diễn một thân phận ngay câu đầu.",
+   "khoi_dong": "Đi quanh phòng theo 3 kiểu: cụ già, người vội, người mang đồ nặng.",
+   "bai_moi": [
+    "Gán cho bạn một điều: \"Bác sĩ ơi\", \"Em út của chị\". Bạn nhận vai đó.",
+    "Gán cả đồ vật và nơi chốn: \"Cái nồi này to quá\".",
+    "Gán điều trung tính hoặc vui, không gán điều làm bạn xấu hổ."
+   ],
+   "luyen": {
+    "ten": "Tặng vai",
+    "lam": [
+     "Người A bước vào, nói một câu gán vai cho B.",
+     "B nhận và đáp đúng vai.",
+     "Diễn thêm 3 lượt rồi đổi người mở."
+    ]
+   },
+   "xem_lai": "Câu mở nào làm con hiểu vai ngay?",
+   "viec_ve_nha": "Nghĩ 3 câu mở cảnh, viết ra giấy.",
+   "hay_nham": "Mở cảnh bằng \"Chào, bạn làm gì đấy\" nên không ai biết gì thêm. Sửa: nói luôn một điều cụ thể.",
+   "xong_khi": "Con mở được 3 cảnh mà người xem đoán ra vai.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con diễn một cảnh 1 phút có ai, ở đâu, đang làm gì.",
+   "khoi_dong": "Con chọn một trò cũ để cả nhóm chơi.",
+   "bai_moi": [
+    "Một cảnh rõ khi người xem trả lời được: ai, ở đâu, làm gì.",
+    "Bốc ba mẩu giấy: một người, một nơi, một việc."
+   ],
+   "luyen": {
+    "ten": "Cảnh ba mẩu giấy",
+    "lam": [
+     "Con bốc đề, được nghĩ 30 giây.",
+     "Diễn 1 phút với bạn diễn, không chuẩn bị lời.",
+     "Người xem nói lại ai, ở đâu, làm gì. Quay video nếu con đồng ý, cất để so sau."
+    ]
+   },
+   "xem_lai": "Người xem đoán đúng nhờ điều gì?",
+   "viec_ve_nha": "Kể cho người chưa xem cảnh đó nói về chuyện gì.",
+   "hay_nham": "Bố mẹ nhắc lời giữa cảnh. Sửa: để cảnh chạy, góp ý sau khi xong.",
+   "xong_khi": "Người xem nói đúng ít nhất 2 trong 3 điều.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Quyết luôn",
+   "muc_tieu": "Con đưa ra một quyết định làm cảnh đổi hướng.",
+   "khoi_dong": "Lần lượt nối chuyện, mỗi câu phải có một việc xảy ra.",
+   "bai_moi": [
+    "\"Hay là mình đi nhỉ\" làm cảnh đứng yên. \"Em đi đây\" làm cảnh chạy.",
+    "Quyết định có thể nhỏ: mở hộp, gọi điện, đổi đường.",
+    "Đã quyết thì làm ngay bằng động tác."
+   ],
+   "luyen": {
+    "ten": "Ngã rẽ",
+    "lam": [
+     "Hai người diễn cảnh đang chờ xe.",
+     "Người ngoài vỗ tay, một diễn viên phải quyết một việc.",
+     "Diễn tiếp hệ quả, vỗ thêm 2 lần."
+    ]
+   },
+   "xem_lai": "Quyết định nào làm chuyện thú vị hơn?",
+   "viec_ve_nha": "Đổi một câu \"hay là\" thành câu quyết định, viết 3 ví dụ.",
+   "hay_nham": "Cứ bàn mãi việc sẽ làm. Sửa: làm trước, nói trong lúc làm.",
+   "xong_khi": "Con đổi hướng cảnh 2 lần mà vẫn giữ vai.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Cảnh ít lời",
+   "muc_tieu": "Con cho người xem hiểu việc mình làm bằng cử chỉ trong cảnh gần như im lặng.",
+   "khoi_dong": "Truyền nhau một đồ vật tưởng tượng, người sau đoán rồi biến nó thành thứ khác.",
+   "bai_moi": [
+    "Im lặng vẫn là đang diễn: mắt nhìn, tay làm, nhịp thở.",
+    "Đồ tưởng tượng giữ nguyên chỗ và cỡ, không đi xuyên qua bàn.",
+    "Cả cảnh chỉ được nói tối đa 5 câu."
+   ],
+   "luyen": {
+    "ten": "Việc nhà không lời",
+    "lam": [
+     "Hai người chọn một việc chung: gói bánh, dọn tủ, trồng cây.",
+     "Diễn 2 phút, mỗi người tự chọn thêm một hành động.",
+     "Từ 12 tuổi: cho nhân vật một điều muốn giấu, thể hiện qua cử chỉ."
+    ]
+   },
+   "xem_lai": "Người xem thấy được đồ vật nào dù không có thật?",
+   "viec_ve_nha": "Tập rót một cốc nước tưởng tượng thật chậm trước gương.",
+   "hay_nham": "Làm động tác quá nhanh nên khó hiểu. Sửa: làm chậm một nửa, dừng ở mỗi bước.",
+   "xong_khi": "Người xem đoán đúng việc đang làm.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Làm bạn diễn tỏa sáng",
+   "muc_tieu": "Con chọn chỗ đứng và đặt câu hỏi để bạn diễn có việc làm.",
+   "khoi_dong": "Một người tạo dáng, người kia đứng bổ sung thành một bức ảnh sống.",
+   "bai_moi": [
+    "Đứng quay mặt về phía người xem, không che bạn diễn.",
+    "Đứng cao, thấp, gần, xa cho thấy ai thân ai lạ.",
+    "Hỏi câu có gợi ý: \"Chị giấu gì sau lưng thế?\" giúp bạn hơn \"Gì đấy?\"."
+   ],
+   "luyen": {
+    "ten": "Đứng đâu, hỏi gì",
+    "lam": [
+     "Diễn cảnh mua hàng, cứ đổi câu thì đổi chỗ đứng có lý do.",
+     "Diễn lại, chỉ được nói câu hỏi.",
+     "Bạn diễn nói câu nào giúp họ nhất."
+    ]
+   },
+   "xem_lai": "Con đã làm gì để bạn diễn dễ hơn?",
+   "viec_ve_nha": "Nghĩ 3 câu hỏi có gợi ý cho một cảnh ở bến xe.",
+   "hay_nham": "Giành nói để mình nổi. Sửa: sau mỗi câu, chờ bạn đáp xong mới nói.",
+   "xong_khi": "Con không quay lưng che bạn và hỏi được 2 câu có gợi ý.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Nhìn lại chặng 2",
+   "muc_tieu": "Con giữ vai 2 phút khi bạn diễn đổi ý giữa chừng.",
+   "khoi_dong": "Cả nhóm nối chuyện \"Ừ, và…\" một vòng nhanh.",
+   "bai_moi": [
+    "Khi bạn đổi ý, dừng một nhịp, nhận rồi làm tiếp theo vai.",
+    "Bí thì nhìn bạn diễn và làm một việc với đồ vật."
+   ],
+   "luyen": {
+    "ten": "Đổi giữa chừng",
+    "lam": [
+     "Con bốc một tình huống vui, diễn cùng một người.",
+     "Người thứ ba đưa 2 tờ giấy đổi tình huống.",
+     "Xem lại video nếu có, đếm số quyết định và số lần giúp bạn."
+    ]
+   },
+   "xem_lai": "So với cảnh ở buổi 4, con thấy mình khác gì?",
+   "viec_ve_nha": "Chọn một nhân vật muốn diễn ở chặng sau.",
+   "hay_nham": "Cười vỡ vai rồi bỏ cảnh. Sửa: hít một hơi, nói tiếp câu của nhân vật.",
+   "xong_khi": "Đủ 2 quyết định của con và cảnh kéo dài 2 phút.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Không cần cố làm trò",
+   "muc_tieu": "Con diễn một cảnh đời thường nghiêm túc trong 2 phút.",
+   "khoi_dong": "Ngồi thở chậm 5 hơi, rồi làm 3 nét mặt nhẹ và 3 nét mặt rõ.",
+   "bai_moi": [
+    "Cảnh hay vì nhân vật thật và muốn một điều gì đó.",
+    "Tiếng cười tự đến thì tốt, không đến cũng không sao.",
+    "Cảm xúc chỉ cần vừa phải và do con chọn. Không ai bắt con khóc."
+   ],
+   "luyen": {
+    "ten": "Chuyện thường ngày",
+    "lam": [
+     "Bốc cảnh: tìm chìa khóa, chờ kết quả bốc thăm, chia việc trực nhật.",
+     "Mỗi người nói thầm nhân vật mình muốn gì.",
+     "Diễn 2 phút, không thêm trò để chọc cười."
+    ]
+   },
+   "xem_lai": "Nhân vật của con muốn gì, có được không?",
+   "viec_ve_nha": "Quan sát cách một người trong nhà làm một việc, không bắt chước để trêu.",
+   "hay_nham": "Hét, ngã lăn để được cười. Sửa: hỏi \"nhân vật này thật sự sẽ làm gì\".",
+   "xong_khi": "Người xem nói được nhân vật muốn gì.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Hai giọng, hai dáng",
+   "muc_tieu": "Con đổi giọng và dáng để làm hai nhân vật khác nhau.",
+   "khoi_dong": "Nói câu \"Đến giờ rồi\" theo giọng vội, giọng buồn ngủ, giọng hồi hộp.",
+   "bai_moi": [
+    "Mỗi nhân vật có một dáng đứng, một tốc độ nói, một thói quen nhỏ.",
+    "Nói to vừa đủ người ngồi xa nhất nghe, không gào."
+   ],
+   "luyen": {
+    "ten": "Đổi người",
+    "lam": [
+     "Con chọn 2 nhân vật, ghi mỗi vai 2 đặc điểm.",
+     "Diễn đoạn hai người nói chuyện, bước sang trái phải khi đổi vai.",
+     "Từ 12 tuổi: cho hai nhân vật muốn hai điều ngược nhau."
+    ]
+   },
+   "xem_lai": "Người xem phân biệt hai vai nhờ gì?",
+   "viec_ve_nha": "Tập đổi dáng giữa hai vai 5 lần.",
+   "hay_nham": "Chỉ đổi giọng còn người đứng y nguyên. Sửa: đổi dáng trước rồi mới nói.",
+   "xong_khi": "Người xem nhận ra vai nào đang nói.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Dựng khung cảnh hai người",
+   "muc_tieu": "Con cùng bạn diễn chọn nhân vật, nơi chốn và rắc rối cho cảnh cuối.",
+   "khoi_dong": "Nối chuyện 3 bước: ngày thường, rồi bỗng, cuối cùng.",
+   "bai_moi": [
+    "Cảnh có ba đoạn: mở (ai, ở đâu), rắc rối, cách kết.",
+    "Chỉ hẹn khung, không học thuộc lời.",
+    "Cao trào là lúc rắc rối căng nhất."
+   ],
+   "luyen": {
+    "ten": "Tập ba đoạn",
+    "lam": [
+     "Hai người chọn đề và ghi 3 dòng khung.",
+     "Diễn thử 2 lần, lời mỗi lần được khác.",
+     "Nhóm chọn một chỗ cần rõ hơn và diễn lại đoạn đó."
+    ]
+   },
+   "xem_lai": "Đoạn nào cần thêm một quyết định?",
+   "viec_ve_nha": "Chuẩn bị một món đạo cụ cho nhân vật.",
+   "hay_nham": "Rắc rối giải quyết trong một câu. Sửa: thử hai cách chưa được rồi mới xong.",
+   "xong_khi": "Hai lần diễn thử đều đủ ba đoạn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Nhìn lại cuối cấp",
+   "muc_tieu": "Con diễn cảnh hai người khoảng 3 phút cho người nhà xem.",
+   "khoi_dong": "Chơi trò con thích nhất, thở chậm trước khi diễn.",
+   "bai_moi": [
+    "Hồi hộp trước khi diễn là chuyện thường.",
+    "Quên khung thì nghe bạn diễn và đi tiếp."
+   ],
+   "luyen": {
+    "ten": "Buổi diễn ở nhà",
+    "lam": [
+     "Mời người xem con muốn mời.",
+     "Diễn cảnh, quay video nếu con đồng ý.",
+     "Cùng xem, mỗi người nói một việc con làm được về vai, giọng, cử chỉ, nghe bạn, câu chuyện."
+    ]
+   },
+   "xem_lai": "So với video hay cảnh đầu, con muốn giữ điều gì?",
+   "viec_ve_nha": "Viết hoặc kể một điều muốn thử lần sau.",
+   "hay_nham": "Người xem so con với diễn viên hay anh chị em. Sửa: chỉ so với cảnh trước của chính con.",
+   "xong_khi": "Cảnh có mở, rắc rối, kết và con nói được một điều mình làm được.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Improvisation unit, Theatrefolk",
+   "vai_tro": "chinh",
+   "link": "https://www.theatrefolk.com/dta_units/improvisation",
+   "lay_gi": "Thứ tự 6 bài: nhận ý, đưa thông tin, chủ động, đỡ bạn diễn, không gượng cười, cảnh hai người."
+  },
+  {
+   "ten": "Youth Improv 101, Drayton Entertainment Youth Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.draytonentertainmentyouthacademy.com/wp-content/uploads/2025/12/Youth-Improv-101-Learning-Plan-PDF.pdf",
+   "lay_gi": "12 buổi, mỗi buổi 75 phút; nghe, nhận ý, dựng nơi chốn, nhân vật, kể chuyện, buổi chia sẻ."
+  },
+  {
+   "ten": "Unit: Scaffolded Improvisation, StageAgent",
+   "vai_tro": "doi_chieu",
+   "link": "https://stageagent.com/theatre-lessons/13zo03pSNf8bqh8k1wACri/unit-scaffolded-improvisation",
+   "lay_gi": "Bắt đầu bằng trò ít áp lực, rồi mới làm việc đôi và dựng nhân vật."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Commedia dell'arte, The Metropolitan Museum of Art",
+   "link": "https://www.metmuseum.org/toah/hd/comm/hd_comm.htm"
+  }
+ ],
+ "ai_soan": "Tách 6 bài thành 12 buổi, đề bài, khởi động, các buổi nhìn lại, quy tắc an toàn, số phút và cách chia theo tuổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Dọn đồ sắc, dễ vỡ, dây điện, thảm trơn trước khi diễn.",
+   "Không nhào lộn, không leo bàn ghế. Đánh nhau, ngã chỉ làm giả thật chậm, không chạm người.",
+   "Muốn chạm vào bạn diễn thì hỏi trước.",
+   "Không diễn để chế giễu người thật, giọng vùng miền, người khuyết tật.",
+   "Lần đầu chỉ diễn cho người quen xem.",
+   "Quay video thì hỏi mọi người trước, không đăng mạng."
+  ],
+  "dung_khi": [
+   "Có người nói \"dừng\": cả nhóm đứng yên ngay.",
+   "Con khóc, run, đỏ mặt co người lại hoặc cảnh diễn thành cãi nhau thật: nghỉ, nói chuyện riêng.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: dừng, ở bên con và đưa con gặp bác sĩ hoặc người có chuyên môn ngay.",
+   "Va đập vào đầu, bất tỉnh, khó thở hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Không ép con diễn nỗi buồn, nỗi sợ thật hay chuyện đau đã xảy ra với con. Ai cũng được nói \"cho qua\" mà không cần giải thích."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài, ghi chuẩn cho lớp 6 đến trung học, không ghi số phút; mỗi bài tách thành 2 buổi. Số phút tham khảo khóa đối chiếu 12 tuần, mỗi buổi 75 phút. Phần cho 9–11 tuổi là AI giản lược. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

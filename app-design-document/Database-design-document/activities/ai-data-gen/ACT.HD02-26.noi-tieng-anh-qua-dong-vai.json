@@ -1,0 +1,517 @@
+{
+ "ma": "GA-HD02-26-mac-dinh-1",
+ "bien_the": "HD02-26:mac_dinh",
+ "ten": "Nói tiếng Anh qua đóng vai, kể chuyện, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Bố mẹ và con đóng vai, kể chuyện ngắn bằng tiếng Anh: chào hỏi, giới thiệu, mua đồ, gọi món. Mỗi buổi chỉ vài câu mẫu, người lớn nói trước, con nói theo rồi tự nói.",
+  "lich_su": "Theo chương trình giáo dục phổ thông 2018, học sinh Việt Nam học tiếng Anh bắt buộc từ lớp 3. Giáo án này đi theo thứ tự bài của một bộ sách lớp 3.",
+  "vi_sao": "Đóng vai cho con dùng câu tiếng Anh vào việc cụ thể, thay vì chỉ học từ rời. Bố mẹ nói chưa giỏi vẫn chơi được vì câu ngắn và có sẵn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đồ vật trong nhà, thú bông, bút màu, giấy, vỏ hộp sạch, tiền giấy tự vẽ.",
+    "choi_voi": "Bố hoặc mẹ cùng con."
+   },
+   {
+    "kieu": "Online (bố mẹ tra phát âm)",
+    "can": "Từ điển có nút nghe, mở bằng máy của bố mẹ trước buổi chơi.",
+    "choi_voi": "Bố mẹ nghe trước rồi nói cho con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 2,
+    "7–11": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 3,
+    "7–11": 4
+   }
+  },
+  {
+   "phan": "Đóng vai, kể chuyện",
+   "phut": {
+    "4–6": 3,
+    "7–11": 6
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "4–6": 2,
+    "7–11": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 10,
+   "phut_it_nhat": 7,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chỉ cần 4 câu, cho làm động tác và dùng thú bông."
+  },
+  {
+   "tu": 7,
+   "den": 11,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đủ 6 câu, con đổi vai và nói thêm phần \"Từ 8 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được việc của buổi kiểm tra sớm thì sang chặng sau. Chưa được thì chơi lại vai cũ với đồ vật khác thêm một tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chào hỏi, bạn bè, cơ thể, sở thích",
+   "giai_doan": "HD02-26:mac_dinh#1",
+   "muc_tieu": "Con chào, nói tên, giới thiệu một người bạn và nói một sở thích.",
+   "buoi": [
+    1,
+    7
+   ],
+   "buoi_choi": "Con chọn một vai đã chơi, đổi đồ vật hoặc nhân vật. Bố mẹ đóng theo ý con.",
+   "xong_khi": "Con tự nói được ít nhất 3 câu khi gặp một thú bông mới."
+  },
+  {
+   "so": 2,
+   "ten": "Trường học, đồ dùng, màu sắc, giờ ra chơi",
+   "giai_doan": "HD02-26:mac_dinh#2",
+   "muc_tieu": "Con làm theo lời, mua đồ và gọi món bằng câu ngắn, đổi cách nói theo vai.",
+   "buoi": [
+    8,
+    14
+   ],
+   "buoi_choi": "Mở cửa hàng hoặc quán của con, con tự đặt tên và bày đồ.",
+   "xong_khi": "Con đóng trọn một lần mua hàng với ít nhất 4 câu của mình."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Hello: gặp nhau ở cửa",
+   "muc_tieu": "Con chào và tạm biệt khi đóng vai khách đến nhà.",
+   "khoi_dong": "Vẫy tay, đập tay, cười với nhau.",
+   "bai_moi": [
+    "\"Hello!\" (Xin chào!) \"Hi!\" (Chào!)",
+    "\"How are you?\" (Bạn khỏe không?) \"I'm fine, thank you.\" (Mình khỏe, cảm ơn.)",
+    "\"Goodbye!\" (Tạm biệt!)"
+   ],
+   "luyen": {
+    "ten": "Khách gõ cửa",
+    "lam": [
+     "Bố mẹ gõ bàn làm khách, nói câu chào.",
+     "Con đáp, mời khách vào, rồi chào tạm biệt.",
+     "Đổi vai: con làm khách."
+    ]
+   },
+   "xem_lai": "Con thích làm khách hay chủ nhà?",
+   "viec_ve_nha": "Chào một người trong nhà bằng Hello vào buổi tối.",
+   "hay_nham": "Nói dồn cả năm câu một lúc. Sửa: nói một câu, chờ con đáp rồi mới nói tiếp.",
+   "xong_khi": "Con đáp đúng ý ít nhất 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Our names: tiệc làm quen của thú bông",
+   "muc_tieu": "Con hỏi và nói được tên.",
+   "khoi_dong": "Đặt tên tiếng Anh vui cho 3 thú bông.",
+   "bai_moi": [
+    "\"What's your name?\" (Bạn tên gì?)",
+    "\"My name is Bin.\" (Mình tên là Bin.)",
+    "\"How do you spell it?\" (Đánh vần thế nào?)",
+    "\"Nice to meet you.\" (Rất vui được gặp bạn.)"
+   ],
+   "luyen": {
+    "ten": "Thú bông làm quen",
+    "lam": [
+     "Bố mẹ cầm một thú bông hỏi tên, con trả lời hộ con khác.",
+     "Con đi hỏi tên từng thú bông.",
+     "Từ 8 tuổi: đánh vần tên cho bố mẹ viết."
+    ]
+   },
+   "xem_lai": "Bạn thú nào tên khó nhớ nhất?",
+   "viec_ve_nha": "Hỏi tên một thú bông trước khi đi ngủ.",
+   "hay_nham": "Nói \"My name Bin\", quên chữ is. Sửa: bố mẹ nói lại cả câu chậm một lần, không bắt nhắc.",
+   "xong_khi": "Con tự hỏi tên ít nhất 2 thú bông.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Our friends: giới thiệu bạn",
+   "muc_tieu": "Con giới thiệu một người bạn bằng một câu.",
+   "khoi_dong": "Xem ảnh gia đình hoặc tranh, chỉ từng người.",
+   "bai_moi": [
+    "\"This is my friend, Nam.\" (Đây là bạn mình, Nam.)",
+    "\"Is this your friend?\" (Đây là bạn của bạn à?)",
+    "\"Yes, it is.\" (Đúng vậy.) \"No, it isn't.\" (Không phải.)",
+    "\"Hi, Nam!\" (Chào Nam!)"
+   ],
+   "luyen": {
+    "ten": "Dẫn bạn về nhà",
+    "lam": [
+     "Con cầm thú bông, giới thiệu với bố mẹ.",
+     "Bố mẹ cố tình đoán nhầm tên, con đáp Yes hoặc No.",
+     "Đổi vai, bố mẹ giới thiệu, con chào."
+    ]
+   },
+   "xem_lai": "Bạn của con trong trò chơi thích gì?",
+   "viec_ve_nha": "Vẽ một người bạn và nói câu This is.",
+   "hay_nham": "Dùng he, she lẫn nhau rồi bị sửa liên tục. Sửa: buổi này chỉ dùng This is, chưa cần he, she.",
+   "xong_khi": "Con giới thiệu được 2 bạn mà không cần nói theo.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Our bodies: bác sĩ thú bông",
+   "muc_tieu": "Con nghe và chạm đúng bộ phận cơ thể.",
+   "khoi_dong": "Cùng làm mặt ngộ nghĩnh, chỉ mũi, mắt.",
+   "bai_moi": [
+    "\"Touch your nose.\" (Chạm vào mũi.)",
+    "\"Open your mouth.\" (Há miệng ra.)",
+    "\"What's this?\" (Đây là gì?) \"It's an ear.\" (Là cái tai.)",
+    "\"It hurts.\" (Đau quá.)"
+   ],
+   "luyen": {
+    "ten": "Phòng khám thú bông",
+    "lam": [
+     "Bố mẹ làm bác sĩ, nói câu, con làm theo.",
+     "Thú bông kêu đau, con chỉ chỗ đau và nói.",
+     "Đổi vai cho con làm bác sĩ."
+    ]
+   },
+   "xem_lai": "Câu nào con làm theo nhanh nhất?",
+   "viec_ve_nha": "Lúc rửa mặt, gọi tên 2 bộ phận.",
+   "hay_nham": "Vừa nói vừa chỉ sẵn nên con chỉ nhìn tay. Sửa: nói xong đợi 5 giây rồi mới làm mẫu.",
+   "xong_khi": "Con chạm đúng ít nhất 3 bộ phận khi nghe.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "My hobbies: phỏng vấn ngôi sao",
+   "muc_tieu": "Con hỏi và nói một sở thích.",
+   "khoi_dong": "Đoán động tác: bơi, vẽ, hát, nhảy.",
+   "bai_moi": [
+    "\"What's your hobby?\" (Sở thích của bạn là gì?)",
+    "\"It's drawing.\" (Là vẽ.) \"It's swimming.\" (Là bơi.)",
+    "\"I like singing.\" (Mình thích hát.)",
+    "\"Me too!\" (Mình cũng thế!)"
+   ],
+   "luyen": {
+    "ten": "Micro bằng thìa",
+    "lam": [
+     "Con cầm thìa làm micro, hỏi bố mẹ.",
+     "Đổi vai, con trả lời kèm động tác.",
+     "Từ 8 tuổi: hỏi hai người rồi báo lại sở thích."
+    ]
+   },
+   "xem_lai": "Bố mẹ thích gì mà con mới biết?",
+   "viec_ve_nha": "Hỏi một người trong nhà về sở thích.",
+   "hay_nham": "Đáp một từ rồi bị bắt nói cả câu. Sửa: nhận câu trả lời, rồi bố mẹ nói lại thành câu.",
+   "xong_khi": "Con hỏi và đáp được mỗi loại 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kể chuyện: một ngày gặp bạn mới",
+   "muc_tieu": "Con kể chuyện 3 tranh bằng câu đã học.",
+   "khoi_dong": "Con chọn 2 thú bông làm nhân vật.",
+   "bai_moi": [
+    "Kể theo 3 tranh: gặp nhau, làm quen, cùng chơi.",
+    "\"Hello! My name is Bo.\" (Xin chào! Mình là Bo.)",
+    "\"This is my friend.\" (Đây là bạn mình.)",
+    "\"I like dancing.\" (Mình thích nhảy.) \"Goodbye!\" (Tạm biệt!)"
+   ],
+   "luyen": {
+    "ten": "Vẽ rồi diễn",
+    "lam": [
+     "Bố mẹ vẽ nhanh 3 ô, con tô.",
+     "Bố mẹ kể mẫu một lần, chỉ từng ô.",
+     "Con diễn lại bằng thú bông, quên thì chỉ tranh."
+    ]
+   },
+   "xem_lai": "Chuyện của con kết thúc ra sao?",
+   "viec_ve_nha": "Kể lại chuyện cho một người khác trong nhà.",
+   "hay_nham": "Nhắc từng chữ khi con đang kể. Sửa: chờ con, chỉ vào tranh, chỉ gợi từ đầu câu.",
+   "xong_khi": "Con kể được ít nhất 3 câu theo tranh.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: người bạn mới đến",
+   "muc_tieu": "Bố mẹ xem con tự nói được gì khi không có câu mẫu.",
+   "khoi_dong": "Hát một bài tiếng Anh ngắn con biết.",
+   "bai_moi": [
+    "Bố mẹ dùng thú bông lạ, chỉ hỏi: \"Hello! What's your name?\" (Chào! Bạn tên gì?)",
+    "\"What's this?\" (Đây là gì?) \"What's your hobby?\" (Bạn thích làm gì?)",
+    "\"Show me your hand.\" (Đưa tay cho mình xem.)"
+   ],
+   "luyen": {
+    "ten": "Việc của chặng",
+    "lam": [
+     "Con chào và nói tên.",
+     "Con gọi tên đồ vật và bộ phận cơ thể, đếm được bao nhiêu thì ghi.",
+     "Từ 8 tuổi: thêm tên, tuổi, lớp và tả một tranh bằng 3 câu.",
+     "Ghi ngày và những câu con tự nói."
+    ]
+   },
+   "xem_lai": "Con thấy câu nào dễ nhất?",
+   "viec_ve_nha": "Con chọn vai muốn chơi ở chặng sau.",
+   "hay_nham": "Gợi câu trả lời ngay khi con im. Sửa: đếm thầm đến 10, rồi mới hỏi lại chậm hơn.",
+   "xong_khi": "Con tự nói ít nhất 3 câu đúng ý.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Our school: dẫn khách thăm trường",
+   "muc_tieu": "Con gọi tên 3 chỗ trong trường hoặc trong nhà.",
+   "khoi_dong": "Con vẽ sơ đồ trường lên giấy.",
+   "bai_moi": [
+    "\"This is our school.\" (Đây là trường chúng mình.)",
+    "\"Is that the library?\" (Kia là thư viện à?)",
+    "\"Yes, it is.\" (Đúng rồi.) \"No, it isn't.\" (Không phải.)",
+    "\"That's the playground.\" (Kia là sân chơi.)"
+   ],
+   "luyen": {
+    "ten": "Hướng dẫn viên",
+    "lam": [
+     "Con chỉ sơ đồ, giới thiệu từng chỗ.",
+     "Bố mẹ làm khách, hỏi nhầm để con sửa.",
+     "Từ 8 tuổi: đổi sơ đồ nhà mình và dẫn khách đi thật."
+    ]
+   },
+   "xem_lai": "Chỗ nào con thích nhất ở trường?",
+   "viec_ve_nha": "Nói tên tiếng Anh một chỗ khi đi ngang qua.",
+   "hay_nham": "Đổi This và That rồi bị ngắt lời. Sửa: làm mẫu bằng tay: chỉ gần là this, xa là that.",
+   "xong_khi": "Con giới thiệu được 3 chỗ.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Classroom instructions: con làm cô giáo",
+   "muc_tieu": "Con nói được câu yêu cầu để người lớn làm theo.",
+   "khoi_dong": "Chơi làm theo lời: đứng, ngồi.",
+   "bai_moi": [
+    "\"Stand up, please.\" (Mời đứng lên.)",
+    "\"Sit down, please.\" (Mời ngồi xuống.)",
+    "\"Open your book.\" (Mở sách ra.)",
+    "\"May I go out?\" (Con xin ra ngoài được không?) \"Yes, you may.\" (Được.)"
+   ],
+   "luyen": {
+    "ten": "Đổi ghế giáo viên",
+    "lam": [
+     "Bố mẹ làm cô, con làm trò.",
+     "Con làm cô, bố mẹ làm trò và cố ý làm sai một lần.",
+     "Con sửa bố mẹ bằng cách nói lại câu."
+    ]
+   },
+   "xem_lai": "Làm cô giáo khó ở chỗ nào?",
+   "viec_ve_nha": "Dùng một câu please trước bữa cơm.",
+   "hay_nham": "Nói câu yêu cầu cụt, thiếu please. Sửa: bố mẹ giả chờ, mỉm cười đến khi nghe please.",
+   "xong_khi": "Con ra được ít nhất 3 lời cho bố mẹ làm.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "My school things: cửa hàng đồ dùng",
+   "muc_tieu": "Con hỏi mua và đưa đúng đồ.",
+   "khoi_dong": "Bày bút, thước, tẩy, vở thành quầy hàng.",
+   "bai_moi": [
+    "\"Can I help you?\" (Mình giúp gì được bạn?)",
+    "\"I want a ruler, please.\" (Cho mình một cái thước.)",
+    "\"Here you are.\" (Của bạn đây.)",
+    "\"Thank you.\" (Cảm ơn.) \"You're welcome.\" (Không có gì.)"
+   ],
+   "luyen": {
+    "ten": "Bán và mua",
+    "lam": [
+     "Bố mẹ bán, con mua 3 món.",
+     "Đổi vai, con bán và đưa đúng món nghe được.",
+     "Từ 8 tuổi: mua hai món trong một câu."
+    ]
+   },
+   "xem_lai": "Làm người bán thì con nói khác gì người mua?",
+   "viec_ve_nha": "Soạn cặp, gọi tên 3 món.",
+   "hay_nham": "Chỉ tay lấy đồ mà không nói. Sửa: người bán cười và hỏi lại Can I help you?",
+   "xong_khi": "Con mua được 2 món bằng lời.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Colours: tiệm bút màu",
+   "muc_tieu": "Con hỏi màu và chọn đúng màu khi mua.",
+   "khoi_dong": "Tìm nhanh đồ màu đỏ trong phòng.",
+   "bai_moi": [
+    "\"What colour is it?\" (Nó màu gì?)",
+    "\"It's red.\" (Màu đỏ.) \"It's blue.\" (Màu xanh dương.)",
+    "\"Do you have a green pen?\" (Có bút xanh lá không?)",
+    "\"Sorry, no.\" (Tiếc quá, không có.)"
+   ],
+   "luyen": {
+    "ten": "Khách kén màu",
+    "lam": [
+     "Bố mẹ đòi một màu, con tìm và đưa.",
+     "Giấu một màu để con tập nói Sorry, no.",
+     "Đổi vai, con làm khách."
+    ]
+   },
+   "xem_lai": "Lúc hết hàng, con nói thế nào cho lịch sự?",
+   "viec_ve_nha": "Nói màu áo của mình buổi sáng.",
+   "hay_nham": "Dạy quá nhiều màu một lần. Sửa: chỉ dùng 3 đến 4 màu có trên quầy.",
+   "xong_khi": "Con đưa đúng màu ít nhất 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Break time activities: quán giờ ra chơi",
+   "muc_tieu": "Con gọi món và mời bạn chơi.",
+   "khoi_dong": "Con chọn đồ chơi làm món ăn trong quán.",
+   "bai_moi": [
+    "\"What would you like?\" (Bạn muốn gì?)",
+    "\"Some milk, please.\" (Cho mình ít sữa.) \"A banana, please.\" (Cho một quả chuối.)",
+    "\"Let's play chess.\" (Mình chơi cờ đi.)",
+    "\"OK!\" (Đồng ý!)"
+   ],
+   "luyen": {
+    "ten": "Gọi món rồi rủ chơi",
+    "lam": [
+     "Bố mẹ bán quán, con gọi 2 món.",
+     "Ăn xong giả vờ, con rủ chơi một trò.",
+     "Đổi vai, con hỏi khách muốn gì."
+    ]
+   },
+   "xem_lai": "Con gọi món gì cho bố mẹ?",
+   "viec_ve_nha": "Gọi món bằng một câu tiếng Anh ở bữa phụ.",
+   "hay_nham": "Quên please khi gọi món. Sửa: bố mẹ làm mẫu please khi đến lượt mình gọi.",
+   "xong_khi": "Con gọi món và rủ chơi, mỗi việc 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Kể chuyện: đi học quên bút",
+   "muc_tieu": "Con kể chuyện có một chuyện rắc rối và cách giải quyết.",
+   "khoi_dong": "Đoán chuyện từ bức tranh cặp sách trống.",
+   "bai_moi": [
+    "\"I don't have a pen.\" (Mình không có bút.)",
+    "\"Can I borrow your pen?\" (Cho mình mượn bút được không?)",
+    "\"Sure. Here you are.\" (Được. Của bạn đây.)",
+    "\"Thank you, my friend.\" (Cảm ơn bạn.) \"Let's go!\" (Đi thôi!)"
+   ],
+   "luyen": {
+    "ten": "Chuyện ba ô",
+    "lam": [
+     "Con vẽ 3 ô: quên, mượn, cảm ơn.",
+     "Hai người diễn một lượt.",
+     "Con đổi món bị quên và diễn lại.",
+     "Từ 10 tuổi: tự thêm ô thứ tư và kể tiếp."
+    ]
+   },
+   "xem_lai": "Ngoài đời con nhờ bạn thế nào?",
+   "viec_ve_nha": "Kể chuyện cho người nhà nghe bằng tranh.",
+   "hay_nham": "Đòi con kể dài, đúng ngữ pháp. Sửa: khen con đã dám kể, chỉ sửa một câu.",
+   "xong_khi": "Con kể đủ 3 ô, mỗi ô ít nhất 1 câu.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp: một ngày làm khách và chủ",
+   "muc_tieu": "Bố mẹ xem con nghe làm theo và tự nói đến đâu.",
+   "khoi_dong": "Con tự bày cửa hàng.",
+   "bai_moi": [
+    "Bố mẹ nói 10 câu quen, ví dụ \"Touch your nose.\" (Chạm vào mũi.)",
+    "\"Show me the red one.\" (Đưa mình cái màu đỏ.)",
+    "\"What's this?\" (Đây là gì?) \"What would you like?\" (Bạn muốn gì?)"
+   ],
+   "luyen": {
+    "ten": "Nghe, làm, rồi đóng vai",
+    "lam": [
+     "Nói 10 câu, đếm số câu con làm đúng ngay lần đầu.",
+     "Con đóng trọn một lượt: chào, mua đồ, cảm ơn, tạm biệt.",
+     "Từ 8 tuổi: tả 2 tranh và nói 2 điểm khác. Từ 10 tuổi: nói 4 điểm khác.",
+     "Ghi ngày, so với trang ghi ở buổi 7."
+    ]
+   },
+   "xem_lai": "Con muốn đóng vai gì tiếp theo?",
+   "viec_ve_nha": "Con mời người nhà vào cửa hàng và bán một món.",
+   "hay_nham": "Chỉ đếm câu sai rồi chê. Sửa: kể trước điều con làm được, so với chính con lúc đầu.",
+   "xong_khi": "Con làm đúng ít nhất 5 trong 10 câu và mua được một món.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Kế hoạch Tiếng Anh 3 Global Success, trường đăng trên cổng Ninh Bình",
+   "vai_tro": "chinh",
+   "link": "https://thpt-hoangvanthu.ninhbinh.edu.vn/wp-content/uploads/2026/04/f56d1878-29a4-4b43-9e92-7cb568d4a3ce.pdf",
+   "lay_gi": "Thứ tự 10 bài đầu: chào hỏi, tên, bạn, cơ thể, sở thích, trường, lời trong lớp, đồ dùng, màu, giờ ra chơi."
+  },
+  {
+   "ten": "Imaginative role play with young children, British Council",
+   "vai_tro": "doi_chieu",
+   "link": "https://learnenglishkids.britishcouncil.org/parents/top-tips/imaginative-role-play-young-children",
+   "lay_gi": "Bày cửa hàng bằng vỏ hộp, thay nhau làm người bán và khách."
+  },
+  {
+   "ten": "Learn English with Friends, British Council",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.britishcouncil.in/sites/default/files/teacher_support_material_0.pdf",
+   "lay_gi": "Đóng vai mua hàng, khám bệnh với người mới học."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "How to start teaching kids English at home, LearnEnglish Kids",
+   "link": "https://learnenglishkids.britishcouncil.org/parents/helping-your-child/how-start-teaching-kids-english-home?page=7"
+  },
+  {
+   "ten": "Chương trình giáo dục phổ thông môn tiếng Anh, HoaTieu",
+   "link": "https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-mon-tieng-anh-1399"
+  }
+ ],
+ "ai_soan": "Câu mẫu, vai diễn, chuyện kể, bốn buổi kể chuyện và kiểm tra, mức đạt, số phút, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không cười, không nhại khi con nói sai. Nói lại câu đúng một lần rồi chơi tiếp.",
+   "Đồ chơi bán hàng không dùng hạt, đồng xu, vật nhỏ nếu trong nhà có em bé.",
+   "Dùng đồ ăn thật thì hỏi dị ứng trước. Dao, bếp, nước nóng không đưa vào trò chơi.",
+   "Đóng vai người lạ chỉ là trò chơi. Nhắc con ngoài đời không đi theo người lạ."
+  ],
+  "dung_khi": [
+   "Con khóc, cáu hoặc nói không muốn: dừng, chuyển sang kể chuyện bằng tiếng Việt.",
+   "Bố mẹ bắt đầu gắt vì con quên: nghỉ, hẹn hôm khác."
+  ],
+  "ghi_chu": "Chơi cho vui, không bắt con nói đúng từng chữ. Con ngại thì cho con dùng thú bông nói hộ."
+ },
+ "kiem_nguon": "Khóa chính là kế hoạch bổ trợ lớp 3 theo sách Global Success, có tên và số tiết từng bài, mỗi tiết 40 phút. Lấy thứ tự 10 bài đầu, không lấy câu trong sách. Đây là sách ở trường, không phải khóa đóng vai tại nhà, nên chưa có nội dung riêng cho 4 đến 6 tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

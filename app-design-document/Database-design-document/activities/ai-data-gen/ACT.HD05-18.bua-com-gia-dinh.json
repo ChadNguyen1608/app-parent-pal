@@ -1,0 +1,488 @@
+{
+ "ma": "GA-HD05-18-mac-dinh-1",
+ "bien_the": "HD05-18:mac_dinh",
+ "ten": "Bữa cơm gia đình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Cả nhà ngồi ăn cùng nhau, cất màn hình, chia việc và trò chuyện. Mỗi buổi thêm một điều nhỏ.",
+  "lich_su": "Quây quần quanh mâm cơm là nếp quen của nhiều gia đình Việt Nam.",
+  "vi_sao": "Ăn cùng nhau có liên quan đến nhiều điều tốt cho gia đình, dù chưa chắc là nguyên nhân. Con còn học ăn bằng cách nhìn người lớn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Mâm cơm thường ngày, một hộp đựng mẩu giấy ghi câu hỏi, giấy dán tủ lạnh. Không tivi, điện thoại.",
+    "choi_voi": "Cả nhà, ít nhất con và một người lớn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–5": 3,
+    "6–11": 3,
+    "12–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–5": 2,
+    "6–11": 3,
+    "12–18": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–5": 12,
+    "6–11": 16,
+    "12–18": 19
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "3–5": 3,
+    "6–11": 3,
+    "12–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con ngồi được bao lâu tính bấy nhiêu, không giữ con lại. Việc nhỏ: đặt thìa, mời cơm."
+  },
+  {
+   "tu": 6,
+   "den": 11,
+   "phut": 25,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con nhận một việc cố định và đặt câu hỏi cho cả nhà."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con cùng chọn ngày ăn chung, dẫn chuyện, nấu một phần."
+  }
+ ],
+ "qua_som": "Nhà đã quen nếp thì đi nhanh sang chặng sau. Tuần bận quá thì giữ một bữa chung ngắn cũng được.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Hẹn nhau ăn cơm",
+   "giai_doan": "HD05-18:mac_dinh#1",
+   "muc_tieu": "Cả nhà chọn được ngày ăn chung và cất màn hình trong bữa.",
+   "buoi": [
+    1,
+    3
+   ],
+   "buoi_choi": "Bữa chung bình thường theo ngày đã hẹn, chỉ cần có mặt và cất màn hình.",
+   "xong_khi": "Trong 2 tuần có ít nhất 4 bữa chung không màn hình."
+  },
+  {
+   "so": 2,
+   "ten": "Làm cho nhẹ nhàng",
+   "giai_doan": "HD05-18:mac_dinh#2",
+   "muc_tieu": "Con có việc cố định, được mời nếm mà không bị ép.",
+   "buoi": [
+    4,
+    6
+   ],
+   "buoi_choi": "Bữa chung theo lịch, con làm đúng việc của mình.",
+   "xong_khi": "Con làm việc được giao ở 3 bữa, người lớn nhắc không quá một lần mỗi bữa."
+  },
+  {
+   "so": 3,
+   "ten": "Làm cho vui",
+   "giai_doan": "HD05-18:mac_dinh#3",
+   "muc_tieu": "Con góp một trò hoặc một ý làm bữa cơm vui.",
+   "buoi": [
+    7,
+    9
+   ],
+   "buoi_choi": "Bữa chung kèm một trò con đã thích.",
+   "xong_khi": "Con đề xuất và dẫn được 2 trò quanh mâm."
+  },
+  {
+   "so": 4,
+   "ten": "Chuyện kể bên mâm",
+   "giai_doan": "HD05-18:mac_dinh#4",
+   "muc_tieu": "Cả nhà hỏi, nghe và kể chuyện nhà mình.",
+   "buoi": [
+    10,
+    12
+   ],
+   "buoi_choi": "Bữa chung, rút một câu hỏi trong hộp nếu cả nhà muốn.",
+   "xong_khi": "Trong 4 tuần gần nhất có ít nhất 12 bữa chung không màn hình."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Vì sao nhà mình ăn cùng",
+   "muc_tieu": "Mỗi người nói một điều mình thích ở bữa cơm.",
+   "khoi_dong": "Bố mẹ nói: \"Hôm nay mình ăn cùng, không ai phải vội\".",
+   "bai_moi": [
+    "Bố mẹ nói vì sao muốn giữ bữa chung, một câu thật của mình.",
+    "Hỏi con: \"Bữa cơm nào con thấy vui nhất?\"",
+    "Con chưa muốn nói thì nghe cũng được."
+   ],
+   "luyen": {
+    "ten": "Bữa mở đầu",
+    "lam": [
+     "Dọn món dễ, quen, không cần cầu kỳ.",
+     "Từng người kể một kỷ niệm quanh mâm cơm.",
+     "Từng người nói một điều muốn giữ và một điều muốn đổi.",
+     "Bố mẹ ghi lại, không cãi lại ý nào."
+    ]
+   },
+   "xem_lai": "Con muốn bữa cơm nhà mình có thêm điều gì?",
+   "viec_ve_nha": "Dán tờ ghi các ý lên tủ lạnh.",
+   "hay_nham": "Bố mẹ nói dài như họp. Sửa: mỗi người một câu, rồi ăn.",
+   "xong_khi": "Tờ giấy có ít nhất một ý của con.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chọn ngày và hộp cất điện thoại",
+   "muc_tieu": "Cả nhà ghi được các bữa chung trong tuần.",
+   "khoi_dong": "Con đi mời từng người vào mâm.",
+   "bai_moi": [
+    "Thêm một bữa chung mỗi tuần trước, chưa cần ngày nào cũng đủ.",
+    "Bữa sáng hoặc trưa cuối tuần cũng tính.",
+    "Điện thoại, tivi tắt với mọi người, kể cả bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Lịch bữa chung",
+    "lam": [
+     "Xem lịch của cả nhà, khoanh ngày ai cũng rảnh.",
+     "Con vẽ một cái bát vào những ngày đó.",
+     "Đặt một hộp ở xa bàn, ai cũng bỏ điện thoại vào.",
+     "Ăn bữa này theo cách mới."
+    ]
+   },
+   "xem_lai": "Lúc không có tivi, con thấy gì khác?",
+   "viec_ve_nha": "Con nhắc cả nhà trước bữa đã khoanh.",
+   "hay_nham": "Con phải cất máy còn bố mẹ vẫn xem. Sửa: bố mẹ bỏ máy vào hộp trước.",
+   "xong_khi": "Lịch có ngày khoanh và bữa này không ai dùng máy.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Cả nhà đếm được số bữa chung đã ăn.",
+   "khoi_dong": "Con đếm số bát đã vẽ trên lịch.",
+   "bai_moi": [
+    "Đếm cho cả nhà, không phải chấm con.",
+    "Thiếu bữa thì tìm lý do, không đổ lỗi."
+   ],
+   "luyen": {
+    "ten": "Đếm và chỉnh",
+    "lam": [
+     "Đánh dấu bữa đã ăn chung, không màn hình.",
+     "Nói một điều làm được, một điều còn vướng.",
+     "Đổi giờ hoặc ngày nếu cần."
+    ]
+   },
+   "xem_lai": "Điều gì làm nhà mình khó ngồi chung nhất?",
+   "viec_ve_nha": "Khoanh ngày cho 2 tuần tới.",
+   "hay_nham": "Trách người hay về muộn. Sửa: chọn lại giờ hoặc chọn bữa khác cho người đó.",
+   "xong_khi": "Có con số bữa đã ăn và một thay đổi đã chọn.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 4,
+   "chang": 2,
+   "ten": "Mỗi người một việc",
+   "muc_tieu": "Con làm một việc trước hoặc sau bữa.",
+   "khoi_dong": "Liệt kê những việc để có một bữa cơm.",
+   "bai_moi": [
+    "3–5 tuổi: đặt thìa, mang khăn. 6–11 tuổi: so đũa, xới cơm nguội bớt, lau bàn.",
+    "12–18 tuổi: nấu một món cùng người lớn hoặc lo rửa bát.",
+    "Phát huy việc đang ổn, đừng đổi hết một lúc."
+   ],
+   "luyen": {
+    "ten": "Bảng việc",
+    "lam": [
+     "Con chọn một việc trong các việc vừa kể.",
+     "Ghi hoặc vẽ tên từng người cạnh việc.",
+     "Làm thử ngay bữa này.",
+     "Cả nhà nói cảm ơn đúng việc: \"Cảm ơn con đã so đũa\"."
+    ]
+   },
+   "xem_lai": "Con muốn giữ việc này hay đổi?",
+   "viec_ve_nha": "Làm việc của mình ở một bữa khác.",
+   "hay_nham": "Làm lại ngay trước mặt con vì chưa gọn. Sửa: để con làm, lần sau chỉ mẫu một bước.",
+   "xong_khi": "Con làm xong việc đã chọn.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đếm màu và mời nếm",
+   "muc_tieu": "Con đếm màu rau quả và được tự quyết có nếm hay không.",
+   "khoi_dong": "Con đếm trong mâm có mấy màu rau quả.",
+   "bai_moi": [
+    "Món mới đặt cạnh món con đã quen.",
+    "Bố mẹ ăn món đó trước, nói vị mình thấy: giòn, chua, ngọt.",
+    "Một món có thể cần mời rất nhiều lần con mới nhận."
+   ],
+   "luyen": {
+    "ten": "Một miếng tò mò",
+    "lam": [
+     "Con gắp hoặc xúc phần của mình.",
+     "Mời con nhìn, ngửi, hoặc nếm một chút.",
+     "Con không muốn thì cất đi, không bình luận."
+    ]
+   },
+   "xem_lai": "Hôm nay món nào có mùi con nhớ?",
+   "viec_ve_nha": "Con chọn một loại rau cho bữa tới khi đi chợ.",
+   "hay_nham": "Nói \"ăn hết rau mới được ăn quả\". Sửa: bỏ điều kiện, dọn cả hai và để con chọn.",
+   "xong_khi": "Bữa ăn trôi qua không ai bị ép hay bị mắng.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhìn lại chặng 2",
+   "muc_tieu": "Con báo được khi đã no hoặc muốn thêm.",
+   "khoi_dong": "Hỏi bụng con đang đói nhiều hay ít.",
+   "bai_moi": [
+    "Con tự lấy ít trước, hết thì lấy thêm.",
+    "Con nói no thì tin con, để con ngồi thêm một lúc nếu muốn."
+   ],
+   "luyen": {
+    "ten": "Con tự phục vụ",
+    "lam": [
+     "Con làm việc của mình, không đợi nhắc.",
+     "Con tự xúc hoặc gắp phần ăn.",
+     "Bố mẹ quan sát, không giục.",
+     "Sau bữa, kể cho con một điều con đã tự làm."
+    ]
+   },
+   "xem_lai": "Làm sao con biết mình đã no?",
+   "viec_ve_nha": "Nói \"con no rồi\" hoặc \"con xin thêm\" ở một bữa.",
+   "hay_nham": "Thúc con ăn thêm vài miếng. Sửa: cất phần thừa, bữa sau lấy ít hơn.",
+   "xong_khi": "Con tự nói mức ăn của mình và được tôn trọng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 3,
+   "ten": "Trò chơi trên bàn ăn",
+   "muc_tieu": "Cả nhà chơi một trò nói không cần đồ vật.",
+   "khoi_dong": "Mỗi người bắt chước tiếng một con vật hoặc một âm thanh trong bếp.",
+   "bai_moi": [
+    "Trò phải chơi được khi đang ngồi, không đứng lên, không làm đổ.",
+    "Nuốt xong mới nói, không đùa làm người khác cười lúc đang nhai."
+   ],
+   "luyen": {
+    "ten": "Đoán món",
+    "lam": [
+     "Một người tả một món bằng 3 gợi ý.",
+     "Cả nhà đoán, không ai bị trừ điểm.",
+     "Từ 6 tuổi: thử nối chữ theo tên món ăn.",
+     "Con chọn người tả tiếp theo."
+    ]
+   },
+   "xem_lai": "Trò này vui chỗ nào?",
+   "viec_ve_nha": "Nghĩ sẵn một trò cho bữa sau.",
+   "hay_nham": "Chơi hăng quên ăn, cơm nguội. Sửa: chơi vài lượt rồi tạm dừng để ăn.",
+   "xong_khi": "Ai muốn cũng được ít nhất một lượt.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 3,
+   "ten": "Tối chủ đề của con",
+   "muc_tieu": "Con chọn một chủ đề cho bữa và chuẩn bị một chi tiết.",
+   "khoi_dong": "Rút một trong các chủ đề: quê ông bà, màu xanh, mời khách.",
+   "bai_moi": [
+    "Chủ đề nhỏ là đủ: một món, một cách bày, một câu hỏi.",
+    "Không cần mua thêm gì."
+   ],
+   "luyen": {
+    "ten": "Bữa của con",
+    "lam": [
+     "Con chọn chủ đề và một món trong khả năng của nhà.",
+     "Con vẽ thực đơn hoặc bày hoa lá sạch xa thức ăn.",
+     "Con giới thiệu bữa ăn khi mọi người ngồi vào."
+    ]
+   },
+   "xem_lai": "Lần sau con chọn chủ đề gì?",
+   "viec_ve_nha": "Hỏi ông bà hoặc người thân một món ngày xưa hay ăn.",
+   "hay_nham": "Bố mẹ làm thay cho đẹp. Sửa: để nguyên ý của con, chỉ giúp phần nóng và sắc.",
+   "xong_khi": "Bữa ăn có một chi tiết do con làm.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Nhìn lại chặng 3",
+   "muc_tieu": "Con tự dẫn một trò từ đầu đến cuối.",
+   "khoi_dong": "Con nhắc luật chơi cho cả nhà.",
+   "bai_moi": [
+    "Người dẫn cho mọi người lượt nói đều nhau.",
+    "Ai không muốn chơi thì được ngồi nghe."
+   ],
+   "luyen": {
+    "ten": "Con làm chủ trò",
+    "lam": [
+     "Con chọn một trò đã chơi hoặc trò mới.",
+     "Con giải thích và chơi 3 lượt.",
+     "Cả nhà kể lại điều mình thích."
+    ]
+   },
+   "xem_lai": "Dẫn trò khó nhất ở đâu?",
+   "viec_ve_nha": "Bỏ tên trò được thích vào hộp câu hỏi.",
+   "hay_nham": "Người lớn chen vào sửa luật. Sửa: chơi theo luật của con, góp ý sau bữa.",
+   "xong_khi": "Con dẫn đủ 3 lượt.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 10,
+   "chang": 4,
+   "ten": "Câu hỏi mở và lắng nghe",
+   "muc_tieu": "Con trả lời hoặc đặt một câu hỏi mở.",
+   "khoi_dong": "Mỗi người nói hôm nay vui ở đâu, mệt ở đâu.",
+   "bai_moi": [
+    "Thay \"Đi học thế nào?\" bằng \"Lúc nào hôm nay con cười?\"",
+    "Nghe hết câu, hỏi thêm \"Rồi sao nữa?\", chưa khuyên vội.",
+    "Con có quyền nói \"Con chưa muốn kể\"."
+   ],
+   "luyen": {
+    "ten": "Hộp câu hỏi",
+    "lam": [
+     "Mỗi người viết hoặc đọc cho bố mẹ viết một câu hỏi.",
+     "Rút một câu, ai muốn thì trả lời trước.",
+     "Bố mẹ trả lời thật như mọi người."
+    ]
+   },
+   "xem_lai": "Khi nào con thấy được nghe?",
+   "viec_ve_nha": "Thêm một câu hỏi vào hộp.",
+   "hay_nham": "Con vừa kể đã bị dạy bảo. Sửa: cảm ơn con đã kể, để lời khuyên cho lúc con hỏi.",
+   "xong_khi": "Có một câu chuyện được nghe hết mà không bị cắt ngang.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 4,
+   "ten": "Chuyện nhà mình",
+   "muc_tieu": "Con hỏi người lớn một chuyện hồi nhỏ.",
+   "khoi_dong": "Xem một tấm ảnh cũ trước khi dọn cơm.",
+   "bai_moi": [
+    "Chuyện hồi nhỏ, chuyện tên gọi ở nhà, chuyện một món quen.",
+    "Chuyện buồn của người lớn chỉ kể vừa sức con."
+   ],
+   "luyen": {
+    "ten": "Phóng viên bên mâm",
+    "lam": [
+     "Con nghĩ 2 câu hỏi.",
+     "Con hỏi bố mẹ hoặc ông bà, nghe trả lời.",
+     "Từ 6 tuổi: con kể lại một ý bằng lời mình."
+    ]
+   },
+   "xem_lai": "Điều gì về bố mẹ làm con bất ngờ?",
+   "viec_ve_nha": "Vẽ hoặc ghi lại chuyện vừa nghe.",
+   "hay_nham": "Biến chuyện xưa thành lời chê con bây giờ. Sửa: kể chuyện của mình, không so với con.",
+   "xong_khi": "Con hỏi được và nghe hết một chuyện.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 4,
+   "ten": "Nhìn lại cả đợt",
+   "muc_tieu": "Cả nhà đếm bữa chung 4 tuần và chọn nếp giữ lại.",
+   "khoi_dong": "Đọc lại tờ giấy ghi ý từ buổi đầu.",
+   "bai_moi": [
+    "Mốc gợi ý là 3 bữa mỗi tuần, 12 bữa trong 4 tuần.",
+    "Chưa đủ là việc của cả nhà, không phải lỗi của con."
+   ],
+   "luyen": {
+    "ten": "Giữ điều gì",
+    "lam": [
+     "Đếm bữa trên lịch.",
+     "Mỗi người chọn một điều muốn giữ.",
+     "Khoanh ngày ăn chung cho tháng tới."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, bữa cơm nhà mình khác gì?",
+   "viec_ve_nha": "Dán tờ \"nếp nhà mình\" lên tủ.",
+   "hay_nham": "Đặt thêm quá nhiều quy tắc. Sửa: giữ tối đa 3 điều.",
+   "xong_khi": "Nhà có con số bữa, 3 điều giữ lại và lịch tháng tới.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "4-week program, The Family Dinner Project",
+   "vai_tro": "chinh",
+   "link": "https://thefamilydinnerproject.org/4-week-program/week-1-make-the-commitment/",
+   "lay_gi": "Thứ tự: cam kết, làm cho đơn giản, làm cho vui, làm cho có ý nghĩa."
+  },
+  {
+   "ten": "Fussy eaters, NHS",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/",
+   "lay_gi": "Không ép ăn, mời lại nhiều lần, ăn cùng con, không thưởng bằng đồ ăn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Bộ tài liệu tổ chức chương trình, The Family Dinner Project",
+   "link": "https://thefamilydinnerproject.org/wp-content/uploads/2015/01/FDP-Organizers-Toolkit.pdf"
+  },
+  {
+   "ten": "Tuần 4, The Family Dinner Project",
+   "link": "https://thefamilydinnerproject.org/4-week-program/week-4-make-it-matter/"
+  },
+  {
+   "ten": "Phòng hóc nghẹn, NSW Health",
+   "link": "https://www.health.nsw.gov.au/heal/child/menu/pages/prevent-choking.aspx"
+  }
+ ],
+ "ai_soan": "Việc theo tuổi, trò chơi, câu hỏi, cách làm kiểu mâm cơm Việt, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Hỏi dị ứng trước khi cho con thử món mới.",
+   "Con nhỏ ngồi thẳng khi ăn, không chạy, không nằm. Người lớn nhìn thấy con.",
+   "Gỡ xương cá, cắt nhỏ thịt; bổ quả tròn nhỏ như nho, cà chua bi cho con nhỏ.",
+   "Nồi canh, lẩu, ấm nước nóng đặt xa mép bàn và xa con.",
+   "Mời nếm, con lắc đầu thì thôi. Hôm khác mời lại.",
+   "Bữa ăn không phải lúc trách mắng, tra hỏi điểm số."
+  ],
+  "dung_khi": [
+   "Con hóc, không ho được, không nói được, không thở được: gọi 115 ngay và sơ cứu hóc.",
+   "Con nổi mẩn, sưng môi, khó thở sau khi ăn: gọi 115.",
+   "Bàn ăn thành cãi vã: dừng câu chuyện đó, nói lại lúc khác, không có con ở đó nếu là việc người lớn.",
+   "Con bỏ ăn nhiều ngày, sợ ăn, sụt sức hoặc buồn lâu: đưa con đi khám."
+  ],
+  "ghi_chu": "Không ép con ăn, không ép con nói. Không dùng đồ ăn làm thưởng hay phạt."
+ },
+ "kiem_nguon": "Khóa chính có 4 tuần, mỗi tuần một chủ đề, không ghi tuổi và số phút từng tuần. Mỗi tuần thành một chặng 3 buổi, trải 2 tuần. Mời nếm không ép lấy theo NHS. Đã mở lại ngày 02/01/2027. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

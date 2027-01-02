@@ -1,0 +1,564 @@
+{
+ "ma": "GA-HD02-22-mac-dinh-1",
+ "bien_the": "HD02-22:mac_dinh",
+ "ten": "Tiếng Anh qua truyện tranh, phim, bài hát, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Bố mẹ và con cùng đọc truyện tranh, xem đoạn phim ngắn, hát bằng tiếng Anh. Sau đó hai bên trò chuyện về nội dung, mỗi đợt một chủ đề gần gũi.",
+  "lich_su": "Dùng tranh để học ngôn ngữ đã có từ lâu. Năm 1658, Comenius ra cuốn Orbis Pictus, dạy trẻ tiếng Latin bằng tranh kèm chữ.",
+  "vi_sao": "Con nghe tiếng Anh gắn với hình ảnh và hành động nên dễ đoán nghĩa. Bố mẹ không cần giỏi tiếng Anh, chỉ cần xem và đoán cùng con.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Truyện tranh tiếng Anh ít chữ (mượn thư viện hay bạn bè được), giấy, bút màu, đồ vật trong nhà.",
+    "choi_voi": "Bố hoặc mẹ cùng con."
+   },
+   {
+    "kieu": "Online (xem cùng con)",
+    "can": "Đoạn phim hoạt hình ngắn 1 đến 3 phút, bài hát thiếu nhi tiếng Anh, mở bằng tài khoản của bố mẹ.",
+    "choi_voi": "Bố mẹ ngồi cạnh."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 2,
+    "7–10": 3,
+    "11–15": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 3,
+    "7–10": 4,
+    "11–15": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–6": 3,
+    "7–10": 5,
+    "11–15": 9
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "4–6": 2,
+    "7–10": 3,
+    "11–15": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 10,
+   "phut_it_nhat": 8,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Bố mẹ đọc, con chỉ và làm động tác. Chưa cần đọc chữ."
+  },
+  {
+   "tu": 7,
+   "den": 10,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con chỉ vào chữ khi nghe, nói câu ngắn."
+  },
+  {
+   "tu": 11,
+   "den": 15,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự chọn truyện, phim hợp tuổi, bật phụ đề tiếng Anh, làm phần \"Từ 11 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được việc ở buổi kiểm tra sớm thì sang chặng sau. Chưa được thì ở lại thêm một tuần với truyện khác cùng chủ đề.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tên, trái cây, đồ đi học, ngày trong tuần",
+   "giai_doan": "HD02-22:mac_dinh#1",
+   "muc_tieu": "Con nghe và chỉ đúng hình, làm theo câu ngắn, hát theo vài chỗ.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Mở lại bài hát hoặc truyện con thích. Con chọn, bố mẹ làm cùng, không hỏi bài.",
+   "xong_khi": "Con làm đúng ngay ít nhất 3 trong 5 câu bố mẹ nói."
+  },
+  {
+   "so": 2,
+   "ten": "Môn học, giờ rảnh, tả người, quần áo",
+   "giai_doan": "HD02-22:mac_dinh#2",
+   "muc_tieu": "Con theo được một truyện tranh ngắn, đoán nghĩa qua tranh và trả lời bằng từ hoặc câu ngắn.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Con đọc lại truyện cũ cho thú bông hoặc em nghe theo tranh.",
+   "xong_khi": "Con đọc xong một truyện và kể được 2 ý, bằng tiếng Anh hoặc tiếng Việt."
+  },
+  {
+   "so": 3,
+   "ten": "Nhà, tháng, gia đình, vị trí đồ vật",
+   "giai_doan": "HD02-22:mac_dinh#3",
+   "muc_tieu": "Con nghe một đoạn phim ngắn, trả lời chuyện gì xảy ra và tự nói vài câu.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Chơi giấu đồ, hát lại bài cũ hoặc xem lại đoạn phim con chọn.",
+   "xong_khi": "Con đáp đúng ít nhất 6 trong 10 câu sau hai lượt nghe."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Đánh vần tên bằng bài hát chữ cái",
+   "muc_tieu": "Con nghe bài hát chữ cái và chỉ được các chữ trong tên mình.",
+   "khoi_dong": "Viết tên con thật to, cùng tô màu.",
+   "bai_moi": [
+    "Bài hát đánh vần bảng chữ cái: nghe một lần, chưa cần hát.",
+    "\"What's your name?\" (Con tên gì?) \"My name is Na.\" (Con tên là Na.)",
+    "Từ 7 tuổi: đánh vần tên mình từng chữ."
+   ],
+   "luyen": {
+    "ten": "Tìm chữ trong tên",
+    "lam": [
+     "Nghe lại bài hát, giơ tay khi nghe chữ có trong tên con.",
+     "Xếp hoặc viết các chữ của tên theo đúng thứ tự.",
+     "Từ 11 tuổi: đánh vần tên 3 người trong nhà cho bố mẹ viết."
+    ]
+   },
+   "xem_lai": "Chữ nào trong tên con đọc khó nhất?",
+   "viec_ve_nha": "Chỉ cho người nhà chữ đầu tên con và đọc chữ đó.",
+   "hay_nham": "Đọc tên chữ cái theo kiểu tiếng Việt. Sửa: nghe lại đoạn hát có chữ đó, đọc theo 3 lần.",
+   "xong_khi": "Con chỉ đúng ít nhất 3 chữ trong tên mình khi nghe.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Truyện về trái cây, rau củ",
+   "muc_tieu": "Con nghe tên 5 loại quả, rau và chỉ đúng hình.",
+   "khoi_dong": "Bày 5 loại quả, rau thật lên bàn, cùng ngửi và sờ.",
+   "bai_moi": [
+    "Đọc truyện tranh có đồ ăn, chỉ vào hình khi đọc tên.",
+    "\"I like bananas.\" (Con thích chuối.) \"I don't like onions.\" (Con không thích hành.)",
+    "\"Do you like apples?\" (Con thích táo không?)"
+   ],
+   "luyen": {
+    "ten": "Đọc và chỉ",
+    "lam": [
+     "Bố mẹ đọc truyện một lượt, chỉ hình, không dừng lại giảng.",
+     "Đọc lượt hai, dừng trước hình để con đoán tên.",
+     "Hỏi con thích gì, con trả lời bằng cử chỉ hoặc câu ngắn."
+    ]
+   },
+   "xem_lai": "Trong truyện, con muốn ăn món nào?",
+   "viec_ve_nha": "Khi rửa rau, gọi tên tiếng Anh một loại.",
+   "hay_nham": "Bắt con nhắc lại từng từ cho đúng. Sửa: bố mẹ nói lại đúng một lần rồi đọc tiếp.",
+   "xong_khi": "Con chỉ đúng ít nhất 3 trong 5 hình khi nghe tên.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Phim ngắn: đồ dùng đi học",
+   "muc_tieu": "Con xem đoạn phim hai lần và lấy đúng đồ được nhắc tới.",
+   "khoi_dong": "Con mở cặp, đặt bút, sách, thước, tẩy lên bàn.",
+   "bai_moi": [
+    "Xem đoạn hoạt hình ngắn ở lớp học. Lượt đầu chỉ xem.",
+    "\"Show me your pencil.\" (Đưa bút chì cho bố mẹ xem.)",
+    "\"Can I borrow a ruler?\" (Cho mượn thước được không?) \"Here you are.\" (Đây ạ.)"
+   ],
+   "luyen": {
+    "ten": "Nghe và giơ đồ",
+    "lam": [
+     "Lượt xem hai: con giơ đồ thật khi trong phim xuất hiện đồ đó.",
+     "Bố mẹ nói tên đồ, con giơ lên.",
+     "Đổi vai: con nói, bố mẹ giơ."
+    ]
+   },
+   "xem_lai": "Bạn trong phim mượn hay dùng đồ gì?",
+   "viec_ve_nha": "Tối soạn cặp, nói tên 2 món bằng tiếng Anh.",
+   "hay_nham": "Bấm dừng liên tục để dịch. Sửa: để phim chạy hết lượt, chỉ nói nghĩa câu con hỏi.",
+   "xong_khi": "Con giơ đúng ít nhất 3 đồ khi nghe.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Bài hát các ngày trong tuần",
+   "muc_tieu": "Con hát theo vài tên ngày và biết hôm nay là ngày gì.",
+   "khoi_dong": "Xem tờ lịch, con chỉ ngày hôm nay.",
+   "bai_moi": [
+    "Một bài hát thiếu nhi kể tên các ngày trong tuần.",
+    "\"What day is it today?\" (Hôm nay thứ mấy?) \"It's Monday.\" (Thứ Hai.)",
+    "Làm một động tác riêng cho ngày con thích."
+   ],
+   "luyen": {
+    "ten": "Hát và giơ thẻ",
+    "lam": [
+     "Viết hoặc vẽ 7 thẻ ngày, đọc cùng con.",
+     "Nghe bài hát, con giơ thẻ khi nghe tên ngày.",
+     "Từ 7 tuổi: xếp 7 thẻ theo thứ tự, không nhìn lịch."
+    ]
+   },
+   "xem_lai": "Ngày nào trong tuần con thích nhất?",
+   "viec_ve_nha": "Mỗi sáng nói tên ngày hôm đó.",
+   "hay_nham": "Vặn to và bật đi bật lại nhiều lần. Sửa: nghe 2 lần mỗi buổi, vặn vừa phải, hôm sau nghe tiếp.",
+   "xong_khi": "Con giơ đúng ít nhất 3 thẻ ngày khi nghe.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: nghe và làm theo",
+   "muc_tieu": "Bố mẹ xem con hiểu bao nhiêu câu quen mà không cần làm mẫu.",
+   "khoi_dong": "Con chọn một bài hát đã nghe để mở đầu.",
+   "bai_moi": [
+    "Bố mẹ chuẩn bị 5 câu, ví dụ \"Show me your book.\" (Đưa sách ra.)",
+    "Thêm câu \"Point to the banana.\" (Chỉ vào quả chuối.)"
+   ],
+   "luyen": {
+    "ten": "Năm câu lệnh",
+    "lam": [
+     "Đặt đồ thật và tranh lên bàn.",
+     "Nói từng câu một lần, chờ con 5 giây, không ra hiệu tay.",
+     "Đếm số câu con làm đúng ngay, ghi vào sổ cùng ngày.",
+     "Con làm người ra lệnh, bố mẹ làm theo."
+    ]
+   },
+   "xem_lai": "Con thích buổi nào nhất trong 4 buổi vừa rồi?",
+   "viec_ve_nha": "Khoe với người nhà một câu con nói được.",
+   "hay_nham": "Giúp con bằng cách nhìn hoặc chỉ vào đồ vật. Sửa: giữ tay trên đùi, nhìn vào con khi nói.",
+   "xong_khi": "Con làm đúng ngay ít nhất 3 trong 5 câu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Truyện ở trường: các môn học",
+   "muc_tieu": "Con nhận ra 4 tên môn học khi nghe truyện.",
+   "khoi_dong": "Vẽ nhanh môn con thích, đoán tranh của nhau.",
+   "bai_moi": [
+    "Truyện tranh về một ngày đi học. Trước khi đọc, xem bìa và đoán chuyện.",
+    "\"I like art.\" (Con thích mỹ thuật.) \"My favourite is maths.\" (Con thích nhất toán.)",
+    "Từ 7 tuổi: đặt ngón tay dưới chữ khi nghe."
+   ],
+   "luyen": {
+    "ten": "Đoán rồi đọc",
+    "lam": [
+     "Xem 3 trang đầu, con đoán chuyện gì sẽ xảy ra.",
+     "Đọc hết truyện, con vỗ tay khi nghe tên môn học.",
+     "Từ 11 tuổi: xếp 4 môn theo thứ con thích, nói một câu."
+    ]
+   },
+   "xem_lai": "Con đoán đúng chỗ nào?",
+   "viec_ve_nha": "Xem thời khóa biểu, nói tên 2 môn bằng tiếng Anh.",
+   "hay_nham": "Chê con đoán sai. Sửa: khen con đã đoán, rồi cùng lật trang xem.",
+   "xong_khi": "Con nhận đúng ít nhất 2 trong 4 môn khi nghe.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Phim ngắn: lúc rảnh làm gì",
+   "muc_tieu": "Con xem phim không phụ đề trước và đoán được nhân vật đang làm gì.",
+   "khoi_dong": "Đóng kịch câm: một người làm động tác, người kia đoán.",
+   "bai_moi": [
+    "Đoạn phim ngắn về sở thích: đá bóng, vẽ, đọc, bơi.",
+    "\"What do you like doing?\" (Con thích làm gì?) \"I like drawing.\" (Con thích vẽ.)",
+    "Lượt đầu tắt tiếng để đoán, lượt hai bật tiếng để kiểm."
+   ],
+   "luyen": {
+    "ten": "Tắt tiếng, bật tiếng",
+    "lam": [
+     "Xem tắt tiếng, con đoán bằng tiếng Việt.",
+     "Bật tiếng xem lại, con làm động tác khi nghe hoạt động.",
+     "Từ 11 tuổi: ghi 3 hoạt động nghe được, xem lại với phụ đề tiếng Anh để kiểm."
+    ]
+   },
+   "xem_lai": "Lượt bật tiếng cho con biết thêm điều gì?",
+   "viec_ve_nha": "Kể một việc con thích bằng câu I like.",
+   "hay_nham": "Cho xem đoạn dài hơn vì con đang thích. Sửa: dừng sau 2 lượt, hẹn đoạn mới vào buổi sau.",
+   "xong_khi": "Con nêu đúng ít nhất 2 hoạt động trong đoạn phim.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Truyện có nhiều nhân vật: tả người",
+   "muc_tieu": "Con tìm đúng nhân vật khi nghe tả tóc, mắt, chiều cao.",
+   "khoi_dong": "Soi gương, nói màu mắt, màu tóc của hai mẹ con hoặc bố con.",
+   "bai_moi": [
+    "\"She has long hair.\" (Bạn ấy tóc dài.) \"He is tall.\" (Bạn ấy cao.)",
+    "\"Who is it?\" (Đó là ai?)",
+    "Tả để nhận ra, không khen chê vẻ ngoài của ai."
+   ],
+   "luyen": {
+    "ten": "Đố nhân vật",
+    "lam": [
+     "Đọc truyện, dừng ở trang đông người.",
+     "Bố mẹ tả một nhân vật bằng 1 đến 2 câu, con chỉ.",
+     "Từ 7 tuổi: đổi vai, con tả cho bố mẹ chỉ."
+    ]
+   },
+   "xem_lai": "Nhân vật nào tử tế nhất trong truyện? Vì sao?",
+   "viec_ve_nha": "Vẽ một nhân vật và nói một câu tả.",
+   "hay_nham": "Đem người thật ra làm ví dụ để trêu. Sửa: chỉ tả nhân vật trong truyện hoặc thú bông.",
+   "xong_khi": "Con chỉ đúng nhân vật ít nhất 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bài hát về quần áo có động tác",
+   "muc_tieu": "Con làm đúng động tác mặc đồ khi nghe hát.",
+   "khoi_dong": "Bày áo, mũ, tất, giày ra giường.",
+   "bai_moi": [
+    "Một bài hát thiếu nhi về mặc quần áo, có động tác.",
+    "\"Put on your hat.\" (Đội mũ vào.) \"Take off your socks.\" (Cởi tất ra.)",
+    "\"I'm wearing a red T-shirt.\" (Con đang mặc áo phông đỏ.)"
+   ],
+   "luyen": {
+    "ten": "Hát và mặc",
+    "lam": [
+     "Nghe một lượt, bố mẹ làm động tác.",
+     "Nghe lượt hai, con mặc hoặc cởi đồ thật theo câu bố mẹ nói.",
+     "Từ 7 tuổi: nghe tả rồi vẽ bộ đồ, so lại với bố mẹ."
+    ]
+   },
+   "xem_lai": "Câu nào con làm theo nhanh nhất?",
+   "viec_ve_nha": "Sáng mai nói màu áo con mặc.",
+   "hay_nham": "Chỉ hát mà không làm gì. Sửa: cầm đồ thật lên đúng lúc nghe tên.",
+   "xong_khi": "Con làm đúng ít nhất 3 câu mặc hoặc cởi.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: đọc và kể lại",
+   "muc_tieu": "Bố mẹ xem con hiểu một truyện mới đến đâu.",
+   "khoi_dong": "Xem bìa truyện mới, con đoán chuyện.",
+   "bai_moi": [
+    "Chọn truyện tranh ngắn chưa đọc, thuộc một chủ đề đã học.",
+    "Hai câu hỏi dễ: \"Who is this?\" (Ai đây?) \"What is he doing?\" (Bạn ấy đang làm gì?)"
+   ],
+   "luyen": {
+    "ten": "Truyện mới",
+    "lam": [
+     "Đọc trọn truyện hai lượt, không dịch.",
+     "Hỏi 5 câu về truyện, con được đáp bằng tiếng Việt.",
+     "Con kể lại 2 ý theo tranh.",
+     "Ghi số câu con đáp đúng và một câu con nói được."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, giờ con làm được thêm gì?",
+   "viec_ve_nha": "Con chọn truyện cho đợt sau.",
+   "hay_nham": "Hỏi dồn như kiểm tra ở lớp. Sửa: hỏi từng câu, chờ, con không biết thì lật lại tranh.",
+   "xong_khi": "Con đáp đúng ít nhất 3 trong 5 câu và kể được 2 ý.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Truyện trong nhà: đồ vật quanh ta",
+   "muc_tieu": "Con chỉ được 5 đồ trong nhà khi nghe truyện.",
+   "khoi_dong": "Đi một vòng nhà, mỗi người sờ một món và đoán tên.",
+   "bai_moi": [
+    "Truyện tranh diễn ra trong nhà: bếp, phòng ngủ, phòng khách.",
+    "\"This is the kitchen.\" (Đây là bếp.) \"There is a lamp.\" (Có một cái đèn.)",
+    "\"Have you got a clock?\" (Nhà mình có đồng hồ không?)"
+   ],
+   "luyen": {
+    "ten": "Truyện và nhà thật",
+    "lam": [
+     "Đọc truyện, con chỉ đồ khi nghe tên.",
+     "Con tìm món giống vậy trong nhà.",
+     "Từ 11 tuổi: tả phòng mình bằng 3 câu There is."
+    ]
+   },
+   "xem_lai": "Nhà trong truyện khác nhà mình chỗ nào?",
+   "viec_ve_nha": "Dán 3 mảnh giấy ghi tên đồ, đọc khi đi qua.",
+   "hay_nham": "Dán quá nhiều nhãn nên con không nhìn nữa. Sửa: mỗi tuần chỉ 3 nhãn, rồi thay.",
+   "xong_khi": "Con tìm đúng ít nhất 3 đồ trong nhà khi nghe tên.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Bài hát các tháng và sinh nhật",
+   "muc_tieu": "Con nhận ra tháng sinh của mình và của một người thân khi nghe.",
+   "khoi_dong": "Ghi sinh nhật cả nhà lên một tờ giấy.",
+   "bai_moi": [
+    "Một bài hát hoặc bài đọc nhịp kể 12 tháng.",
+    "\"When is your birthday?\" (Sinh nhật con khi nào?) \"It's in May.\" (Vào tháng Năm.)",
+    "Tết thường rơi vào January hoặc February (tháng Một, tháng Hai)."
+   ],
+   "luyen": {
+    "ten": "Xếp hàng sinh nhật",
+    "lam": [
+     "Nghe bài, con vỗ tay ở tháng sinh của mình.",
+     "Xếp thẻ tên người nhà theo thứ tự tháng sinh.",
+     "Từ 7 tuổi: hỏi mỗi người một câu về sinh nhật."
+    ]
+   },
+   "xem_lai": "Nhà mình ai sinh sớm nhất trong năm?",
+   "viec_ve_nha": "Hỏi ông bà tháng sinh rồi nói tên tiếng Anh.",
+   "hay_nham": "Cố cho con thuộc 12 tháng trong một buổi. Sửa: buổi này chỉ nhớ tháng của người trong nhà.",
+   "xong_khi": "Con nói hoặc chỉ đúng 2 tháng sinh.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Phim ngắn về gia đình",
+   "muc_tieu": "Con xem phim hai lượt và nói được ai làm gì.",
+   "khoi_dong": "Xem vài ảnh gia đình, con chỉ từng người.",
+   "bai_moi": [
+    "Đoạn hoạt hình ngắn về một gia đình ở nhà.",
+    "\"This is my grandma.\" (Đây là bà của con.) \"She is cooking.\" (Bà đang nấu ăn.)",
+    "Gia đình mỗi nhà một khác, nhà nào cũng kể được."
+   ],
+   "luyen": {
+    "ten": "Ai đang làm gì",
+    "lam": [
+     "Lượt một chỉ xem, lượt hai dừng 2 lần để đoán tiếp.",
+     "Hỏi 3 câu Who và What về đoạn phim.",
+     "Con vẽ gia đình và giới thiệu 2 người.",
+     "Từ 11 tuổi: nghe không phụ đề trước, rồi bật phụ đề tiếng Anh."
+    ]
+   },
+   "xem_lai": "Trong phim, con thích việc mọi người làm cùng nhau nào?",
+   "viec_ve_nha": "Giới thiệu một người trong ảnh cho bố mẹ nghe.",
+   "hay_nham": "Ép con kể chuyện nhà khi con không muốn. Sửa: để con vẽ gia đình trong phim thay cho nhà mình.",
+   "xong_khi": "Con nói đúng ít nhất 2 ý về ai làm gì.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Truyện tìm đồ: ở đâu",
+   "muc_tieu": "Con hiểu in, on, under và tìm đúng đồ giấu.",
+   "khoi_dong": "Giấu một con thú bông, con đi tìm.",
+   "bai_moi": [
+    "Truyện hoặc phim về việc đi tìm đồ bị mất.",
+    "\"Where is the cat?\" (Con mèo đâu?) \"Under the table.\" (Dưới bàn.)",
+    "\"in\" là trong, \"on\" là trên, \"under\" là dưới."
+   ],
+   "luyen": {
+    "ten": "Giấu và tìm",
+    "lam": [
+     "Đọc truyện, con đoán đồ đang ở đâu trước khi lật trang.",
+     "Bố mẹ nói chỗ, con đặt thú bông vào đúng chỗ.",
+     "Đổi vai: con nói chỗ, bố mẹ đặt.",
+     "Từ 11 tuổi: vẽ căn phòng theo 5 câu bố mẹ đọc."
+    ]
+   },
+   "xem_lai": "Từ nào con hay lẫn: in, on hay under?",
+   "viec_ve_nha": "Khi tìm dép, hỏi và đáp bằng một câu tiếng Anh.",
+   "hay_nham": "Lẫn on với under. Sửa: làm tay đặt trên, đặt dưới mỗi khi nói.",
+   "xong_khi": "Con đặt đúng ít nhất 4 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: nghe một đoạn hai lần",
+   "muc_tieu": "Bố mẹ xem con nghe hiểu một đoạn mới và nói về nội dung.",
+   "khoi_dong": "Con chọn một bài hát đã thích nhất để mở đầu.",
+   "bai_moi": [
+    "Con 4 đến 7 tuổi: 10 câu lệnh quen, ví dụ \"Touch your nose.\" (Chạm vào mũi.)",
+    "Con từ 8 tuổi: đoạn kể ngắn mới, 20 đến 40 từ; lớn hơn thì dài dần.",
+    "Đoạn dùng lại từ về nhà, gia đình, quần áo, vị trí."
+   ],
+   "luyen": {
+    "ten": "Nghe và đáp",
+    "lam": [
+     "Đọc hoặc mở đoạn nghe đúng hai lần.",
+     "Con làm 10 câu lệnh, hoặc trả lời 10 câu hỏi dễ về đoạn nghe.",
+     "Đếm số câu đúng, ghi cùng ngày để lần sau so lại.",
+     "Con nói 2 câu về đoạn đó hoặc về một đoạn con thích."
+    ]
+   },
+   "xem_lai": "Con thấy nghe tiếng Anh giờ dễ hơn ở chỗ nào?",
+   "viec_ve_nha": "Con chọn chủ đề muốn xem tiếp.",
+   "hay_nham": "Đọc lại lần ba, lần bốn rồi mới đếm. Sửa: đếm sau hai lần, sau đó muốn nghe thêm thì mở lại cho vui.",
+   "xong_khi": "Con đúng ít nhất 6 trong 10 câu.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Learn English with Friends, British Council",
+   "vai_tro": "chinh",
+   "link": "https://www.britishcouncil.in/sites/default/files/teacher_support_material_0.pdf",
+   "lay_gi": "Thứ tự 12 chủ đề đầu, cách chia hoạt động từ vựng rồi đến câu giao tiếp."
+  },
+  {
+   "ten": "Greenman and the Magic Forest Starter, Cambridge",
+   "vai_tro": "doi_chieu",
+   "link": "https://curiuspic.cambridge.es/content/download/5647/40913/GREENMAN+LP+STARTER+ENG_web.pdf",
+   "lay_gi": "Mỗi chủ đề cho trẻ mầm non gắn một truyện và một bài hát."
+  },
+  {
+   "ten": "Activity booklet for parents, Cambridge English",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.cambridgeenglish.org/Images/425839-activity-booklet-parents-4pp-booklet.pdf",
+   "lay_gi": "Xem tắt tiếng rồi đoán, kể theo tranh, chấp nhận con nói sai."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "How to start teaching kids English at home, LearnEnglish Kids",
+   "link": "https://learnenglishkids.britishcouncil.org/parents/helping-your-child/how-start-teaching-kids-english-home?page=7"
+  },
+  {
+   "ten": "WHO: trẻ dưới 5 tuổi cần ngồi ít, chơi nhiều",
+   "link": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+  },
+  {
+   "ten": "Orbis Pictus, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Orbis_Pictus"
+  }
+ ],
+ "ai_soan": "Truyện, bài hát, phim gợi ý theo loại; câu tiếng Anh mẫu; bài tập; ba buổi kiểm tra và mức đạt; số phút, số tuần, nhóm tuổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Ngồi xem cùng con, không để con tự lướt sang video khác.",
+   "Con dưới 5 tuổi: cả ngày xem màn hình không quá 1 giờ, càng ít càng tốt.",
+   "Vặn tiếng vừa phải, ưu tiên loa hơn tai nghe.",
+   "Báo trước giờ tắt: \"One more, then stop\" (Một đoạn nữa rồi tắt).",
+   "Không nhập tên thật, trường, ảnh mặt của con vào trang hay ứng dụng."
+  ],
+  "dung_khi": [
+   "Con dụi mắt, kêu mỏi mắt hoặc đau đầu: tắt màn hình, nghỉ.",
+   "Đoạn phim có cảnh làm con sợ: tắt ngay, hỏi con và trấn an.",
+   "Con cáu vì bị hỏi nhiều: thôi hỏi, chỉ đọc hoặc hát cùng nhau."
+  ],
+  "ghi_chu": "Bố mẹ xem trước đoạn phim, bài hát rồi mới mở cho con. Tắt tự phát video kế tiếp và tính giờ xem vào quỹ màn hình của con."
+ },
+ "kiem_nguon": "Khóa chính có 30 video hoạt hình ngắn, mỗi video 3 hoạt động, cho người mới ở tiểu học và trung học; không ghi số phút, không dạy bằng truyện hay bài hát. Giáo án lấy thứ tự 12 video đầu, thêm truyện và bài hát do AI chọn loại. Chưa tìm được khóa chia buổi cho truyện và bài hát từ 4 đến 15 tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

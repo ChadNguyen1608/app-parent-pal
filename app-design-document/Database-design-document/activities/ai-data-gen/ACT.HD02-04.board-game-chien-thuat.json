@@ -1,0 +1,511 @@
+{
+ "ma": "GA-HD02-04-doi-khang-1",
+ "bien_the": "HD02-04:doi_khang",
+ "ten": "Board game chiến thuật, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Các trò trên bàn mà mỗi người một phe và phải nghĩ trước khi đi. Đợt này dùng caro, cờ gánh, ô ăn quan, cá ngựa và một trò đổi thẻ tự làm.",
+  "lich_su": "Ô ăn quan thuộc họ trò rải quân gọi chung là mancala, có ở nhiều nước. Bảo tàng Dân tộc học Việt Nam có trưng bày trò này cho trẻ tìm hiểu.",
+  "vi_sao": "Con tập nghĩ trước, chờ lượt, theo luật và chơi tiếp khi đang thua. Trò chơi là dịp thử cách làm mà sai cũng không sao.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy kẻ ô, bút hai màu, phấn, sỏi hoặc hạt to, hai màu nắp chai, xúc xắc, bộ bài tây hoặc thẻ giấy tự cắt. Không cần mua hộp trò mới.",
+    "choi_voi": "Bố mẹ, anh chị em, bạn. Từ 2 người."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 5,
+    "11–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 8,
+    "11–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 20,
+    "11–18": 27
+   }
+  },
+  {
+   "phan": "Xem lại, cất đồ",
+   "phut": {
+    "8–10": 7,
+    "11–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 7,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Người lớn chơi cùng, nói to suy nghĩ của mình. Ván dài thì hẹn giờ dừng."
+  },
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 50,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 7,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự ghi lại ván, làm thêm phần \"Từ 11 tuổi\" trong buổi."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau luôn. Chưa qua thì chơi thêm 1–2 tuần trò con còn lúng túng.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Học luật và chơi trọn ván",
+   "giai_doan": "HD02-04:doi_khang#1",
+   "muc_tieu": "Con chơi đúng luật caro, cờ gánh, ô ăn quan từ đầu đến hết ván.",
+   "buoi": [
+    1,
+    7
+   ],
+   "buoi_choi": "Chơi lại trò vừa học trong tuần, con chọn đối thủ.",
+   "xong_khi": "Con giải thích được luật một trò cho người mới và chơi hết 1 ván không phạm luật."
+  },
+  {
+   "so": 2,
+   "ten": "Chơi có chiến thuật",
+   "giai_doan": "HD02-04:doi_khang#2",
+   "muc_tieu": "Con nói được lý do chọn nước, đổi kế hoạch khi bị chặn và chơi tiếp khi thua.",
+   "buoi": [
+    8,
+    14
+   ],
+   "buoi_choi": "Con chọn một trò đã học, thử một mẹo của buổi học.",
+   "xong_khi": "Trong 1 ván, con nói trước kế hoạch ít nhất 2 lần và chơi đến hết."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Giao ước chơi và caro",
+   "muc_tieu": "Con chơi đúng luật caro và nói được 3 điều cả nhà đã hẹn.",
+   "khoi_dong": "Cả nhà chọn 3 điều hẹn, ví dụ chờ lượt, không đi lại, bắt tay cuối ván.",
+   "bai_moi": [
+    "Hai người lần lượt đánh dấu X và O vào ô giấy kẻ.",
+    "Ai có 5 dấu liền nhau theo ngang, dọc hoặc chéo thì thắng.",
+    "Trước khi đánh, nhìn cả bốn hướng quanh nước đối phương vừa đi."
+   ],
+   "luyen": {
+    "ten": "Năm quân liền",
+    "lam": [
+     "Kẻ bàn 10 x 10 ô.",
+     "Chơi thử một ván ba quân trên bàn 3 x 3.",
+     "Chơi 3 ván năm quân, đổi người đi trước sau mỗi ván."
+    ]
+   },
+   "xem_lai": "Đường nào con hay quên nhìn nhất?",
+   "viec_ve_nha": "Vẽ một thế có 4 quân liền, đố người nhà tìm ô thắng.",
+   "hay_nham": "Chỉ lo xếp quân mình. Sửa: trước mỗi nước, hỏi \"bạn đang có mấy quân liền\".",
+   "xong_khi": "Con chơi hết 3 ván, tự nhận ra khi có người thắng.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Caro: chặn đúng lúc",
+   "muc_tieu": "Con chặn được hàng ba hở hai đầu của đối phương.",
+   "khoi_dong": "Giải lại thế con đố hôm trước.",
+   "bai_moi": [
+    "Ba quân liền, hai đầu còn trống, là lời dọa phải chặn ngay.",
+    "Bốn quân liền còn một đầu trống cũng phải chặn ngay.",
+    "Nước chặn hay nhất vừa chặn bạn vừa nối quân mình."
+   ],
+   "luyen": {
+    "ten": "Thấy là chặn",
+    "lam": [
+     "Người lớn vẽ 5 thế có lời dọa, con chỉ ô cần chặn.",
+     "Chơi 2 ván, ai sắp có ba quân thì người kia phải nói \"thấy rồi\".",
+     "Từ 11 tuổi: thi với chính mình, mỗi nước nghĩ trong 20 giây."
+    ]
+   },
+   "xem_lai": "Ván nào con chặn kịp, ván nào chậm?",
+   "viec_ve_nha": "Chơi 1 ván ngắn với một người trong nhà.",
+   "hay_nham": "Đợi đối phương đủ bốn quân hở hai đầu mới chặn. Sửa: đếm ngay từ hàng ba.",
+   "xong_khi": "Con chỉ đúng ít nhất 4 trong 5 thế.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Cờ gánh: đi và gánh",
+   "muc_tieu": "Con bày đúng bàn, đi đúng đường và thực hiện được nước gánh.",
+   "khoi_dong": "Cùng vẽ bàn: lưới 4 x 4 ô vuông, thêm hai đường chéo lớn và hình thoi nối giữa bốn cạnh.",
+   "bai_moi": [
+    "Mỗi bên 8 quân: 5 quân ở cạnh nhà, 2 quân ở hai đầu hàng hai, 1 quân ở một đầu hàng ba.",
+    "Mỗi lượt đi một quân sang điểm trống kề bên, theo đường đã vẽ.",
+    "Đi vào giữa hai quân đối phương thẳng hàng thì gánh, hai quân đó thành quân mình."
+   ],
+   "luyen": {
+    "ten": "Gánh đầu tiên",
+    "lam": [
+     "Người lớn bày 4 thế, con tìm nước gánh.",
+     "Chơi 2 ván chỉ dùng luật đi và gánh, mỗi ván tối đa 30 lượt.",
+     "Hết ván đếm quân từng màu."
+    ]
+   },
+   "xem_lai": "Con gánh được mấy lần? Bị gánh lúc nào?",
+   "viec_ve_nha": "Dạy một người trong nhà cách bày quân.",
+   "hay_nham": "Đi chéo ở điểm không có đường chéo. Sửa: dùng ngón tay vạch theo đường kẻ trước khi đi.",
+   "xong_khi": "Con bày bàn đúng và tìm được ít nhất 3 trong 4 nước gánh.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Cờ gánh: vây quân",
+   "muc_tieu": "Con chơi trọn ván cờ gánh có cả gánh và vây.",
+   "khoi_dong": "Làm lại 2 thế gánh, mỗi thế dưới 30 giây.",
+   "bai_moi": [
+    "Quân hoặc nhóm quân hết đường đi thì bị vây, đổi sang màu bên vây.",
+    "Đổi hết quân đối phương sang màu mình là thắng.",
+    "Quân ở góc có ít đường thoát nhất."
+   ],
+   "luyen": {
+    "ten": "Khóa đường",
+    "lam": [
+     "Đặt 1 quân ở góc, con dùng quân mình khóa hết đường của nó.",
+     "Đặt 1 quân ở giữa cạnh, làm lại và đếm cần mấy quân.",
+     "Chơi 1–2 ván đủ luật."
+    ]
+   },
+   "xem_lai": "Vây ở góc và ở giữa cạnh, chỗ nào dễ hơn?",
+   "viec_ve_nha": "Vẽ một thế có quân bị vây để lần sau đố lại.",
+   "hay_nham": "Quên kiểm quân mình cũng có thể hết đường. Sửa: sau mỗi nước, đếm đường thoát của quân ở góc.",
+   "xong_khi": "Con chơi hết một ván, chỉ đúng quân nào bị vây.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Ô ăn quan: rải quân",
+   "muc_tieu": "Con rải quân đúng và biết khi nào hết lượt.",
+   "khoi_dong": "Vẽ bàn bằng phấn: 10 ô dân, 2 ô quan hình bán nguyệt ở hai đầu.",
+   "bai_moi": [
+    "Mỗi ô dân 5 viên sỏi, mỗi ô quan 1 viên to.",
+    "Lấy hết quân ở một ô bên mình, rải mỗi ô 1 viên theo một chiều đã chọn.",
+    "Rải hết mà ô kế còn dân thì bốc ô đó rải tiếp.",
+    "Ô kế là ô quan có quân, hoặc có hai ô trống liền nhau, thì mất lượt."
+   ],
+   "luyen": {
+    "ten": "Rải chậm",
+    "lam": [
+     "Người lớn rải mẫu một lượt, vừa làm vừa đếm to.",
+     "Con rải 5 lượt, mỗi lượt nói trước chọn chiều nào.",
+     "Hai người chơi nháp một ván, được hỏi lại luật."
+    ]
+   },
+   "xem_lai": "Lượt của con dừng vì lý do gì?",
+   "viec_ve_nha": "Rải thử 3 lượt một mình, đếm đủ sỏi sau khi xong.",
+   "hay_nham": "Bốc quân ở ô quan để rải. Sửa: ô quan chỉ nhận quân và bị ăn, không bốc.",
+   "xong_khi": "Con rải 5 lượt liền không bỏ sót ô nào.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Ô ăn quan: ăn quân và tính điểm",
+   "muc_tieu": "Con chơi trọn ván và đếm điểm đúng.",
+   "khoi_dong": "Con nhắc lại ba trường hợp: bốc tiếp, được ăn, mất lượt.",
+   "bai_moi": [
+    "Rải hết mà ô kế trống, ô sau nữa có quân, thì được ăn ô sau.",
+    "Cứ một ô trống rồi một ô có quân thì được ăn liên tiếp.",
+    "Đến lượt mà 5 ô nhà trống thì lấy 5 viên đã ăn đặt lại mỗi ô 1 viên.",
+    "Hết hai quan thì tàn ván, mỗi người thu dân bên mình. Một quan tính bằng 10 dân."
+   ],
+   "luyen": {
+    "ten": "Trọn ván",
+    "lam": [
+     "Người lớn bày 3 thế, con chỉ nước được ăn.",
+     "Chơi 1 ván đủ luật.",
+     "Xếp sỏi đã ăn thành nhóm 5 để đếm."
+    ]
+   },
+   "xem_lai": "Lần ăn nhiều nhất của con được mấy viên?",
+   "viec_ve_nha": "Chơi 1 ván với người chưa biết, nhắc luật cho họ.",
+   "hay_nham": "Ăn luôn ô ngay sau viên cuối dù ô đó có quân. Sửa: phải qua một ô trống mới được ăn.",
+   "xong_khi": "Con chơi hết ván và đếm điểm đúng.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con chơi đúng luật hết ván và dạy được một người mới.",
+   "khoi_dong": "Con chọn trò mình thích nhất trong ba trò và tự bày.",
+   "bai_moi": [
+    "Dạy luật theo thứ tự: mục đích, cách đi, cách ăn, khi nào kết thúc.",
+    "Nói đến đâu thì đi mẫu đến đó."
+   ],
+   "luyen": {
+    "ten": "Làm thầy",
+    "lam": [
+     "Con dạy luật cho một người mới hoặc người lớn đóng vai người mới.",
+     "Hai người chơi trọn một ván.",
+     "Bố mẹ đánh dấu việc con làm được: đúng luật, chờ lượt, nói vì sao chọn nước, cất đồ vui vẻ khi thua."
+    ]
+   },
+   "xem_lai": "Phần luật nào khó nói nhất?",
+   "viec_ve_nha": "Viết hoặc vẽ tờ luật ngắn cho trò đó.",
+   "hay_nham": "Nói luật một mạch quá dài. Sửa: nói một luật rồi cho người học thử ngay.",
+   "xong_khi": "Người mới chơi được, con không phạm luật quá 1 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Caro: tạo hai đường dọa",
+   "muc_tieu": "Con tạo được một nước cùng lúc mở hai hướng tấn công.",
+   "khoi_dong": "Chỉ ô cần chặn trong 3 thế, mỗi thế dưới 10 giây.",
+   "bai_moi": [
+    "Một nước làm thành hai hàng ba hở thì bạn chỉ chặn được một.",
+    "Muốn vậy, đặt trước các quân hở chéo và ngang, chừa ô giao nhau.",
+    "Đối phương cũng làm được, nên nhìn ô giao của họ."
+   ],
+   "luyen": {
+    "ten": "Ô giao nhau",
+    "lam": [
+     "Giấy đã có sẵn 4 quân do người lớn đặt, con tìm ô mở hai hướng.",
+     "Con tự bày một thế tương tự để đố lại.",
+     "Chơi 3 ván, khoanh tròn nước dọa hai đường nếu có."
+    ]
+   },
+   "xem_lai": "Con chuẩn bị nước đó từ mấy lượt trước?",
+   "viec_ve_nha": "Đố một người thế hai đường của con.",
+   "hay_nham": "Nối một hàng dài rồi bị chặn là hết cách. Sửa: nuôi hai hàng ngắn cắt nhau.",
+   "xong_khi": "Con tìm được ô giao trong thế người lớn bày.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Cờ gánh: gài bẫy",
+   "muc_tieu": "Con nhìn trước một nước của đối phương rồi gánh lại.",
+   "khoi_dong": "Một ván nhanh, tối đa 15 lượt.",
+   "bai_moi": [
+    "Có thể cố ý để một điểm trống khiến bạn đi vào rồi mình gánh lại.",
+    "Trước khi đi, tự hỏi: đi xong bạn gánh được mình không?",
+    "Mất một quân để lấy hai quân là đổi có lợi."
+   ],
+   "luyen": {
+    "ten": "Nghĩ hộ đối thủ",
+    "lam": [
+     "Trước mỗi nước, con nói \"nếu con đi đây thì bạn sẽ đi đâu\".",
+     "Chơi 2 ván theo cách đó.",
+     "Từ 11 tuổi: ghi lại 1 bẫy bằng hình vẽ bàn cờ."
+    ]
+   },
+   "xem_lai": "Con đoán đúng ý đối thủ mấy lần?",
+   "viec_ve_nha": "Kể cho bố mẹ một bẫy con đã thấy.",
+   "hay_nham": "Gài bẫy mà quên quân khác đang hở. Sửa: nhìn cả bàn trước khi đặt bẫy.",
+   "xong_khi": "Con đoán đúng nước đối thủ ít nhất 2 lần trong một ván.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Ô ăn quan: đếm trước khi bốc",
+   "muc_tieu": "Con đếm trước được một lượt rải và chọn ô, chọn chiều có lợi.",
+   "khoi_dong": "Đoán viên cuối của một ô ít quân sẽ rơi vào đâu, rồi rải thử.",
+   "bai_moi": [
+    "Đếm số viên trong ô rồi đếm trên bàn để biết viên cuối rơi đâu.",
+    "So hai chiều trước khi chọn.",
+    "Xem sau lượt mình, bạn ăn được gì."
+   ],
+   "luyen": {
+    "ten": "Đoán rồi rải",
+    "lam": [
+     "Với 5 thế, con nói viên cuối rơi vào ô nào rồi mới rải.",
+     "Chơi 1 ván, mỗi lượt nói lý do chọn ô.",
+     "Từ 11 tuổi: so hai ô, nói được và mất của từng ô."
+    ]
+   },
+   "xem_lai": "Lúc nào ăn ít bây giờ lại tốt hơn?",
+   "viec_ve_nha": "Đếm thử 2 lượt mà không đụng tay vào sỏi.",
+   "hay_nham": "Chọn ô nhiều quân nhất vì thích bốc nhiều. Sửa: đếm xem viên cuối dẫn tới đâu.",
+   "xong_khi": "Con đoán đúng ít nhất 3 trong 5 thế.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Cá ngựa: chọn quân khi có may rủi",
+   "muc_tieu": "Con chọn quân để đi dựa trên nguy cơ bị đá.",
+   "khoi_dong": "Gieo xúc xắc 12 lần, ghi lại mỗi mặt ra mấy lần.",
+   "bai_moi": [
+    "Xúc xắc là may rủi, chọn quân nào đi mới là phần mình quyết.",
+    "Quân đứng ngay trước quân bạn vài ô dễ bị đá.",
+    "Có lúc nên giữ quân gần chuồng, có lúc nên đá quân bạn."
+   ],
+   "luyen": {
+    "ten": "Đi quân nào?",
+    "lam": [
+     "Thống nhất luật ra quân, đá quân, về đích.",
+     "Chơi với 2 quân mỗi người, mỗi lượt có 2 lựa chọn thì nói lý do.",
+     "Từ 11 tuổi: đếm có mấy mặt xúc xắc khiến quân mình bị đá."
+    ]
+   },
+   "xem_lai": "Có lần nào chọn đúng mà vẫn xui không?",
+   "viec_ve_nha": "Kể một nước đi liều và một nước đi chắc.",
+   "hay_nham": "Nghĩ mình gieo xấu là mình chơi dở. Sửa: tách ra, xúc xắc là may, chọn quân là cách chơi.",
+   "xong_khi": "Con nói được lý do cho ít nhất 3 lần chọn quân.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Đổi luật, đổi cách chơi",
+   "muc_tieu": "Con bỏ mẹo cũ và tìm cách mới khi luật thay đổi.",
+   "khoi_dong": "Con nêu mẹo caro đang dùng.",
+   "bai_moi": [
+    "Luật mới: hàng năm bị chặn cả hai đầu thì không tính thắng.",
+    "Đổi một luật nhỏ có thể làm mẹo cũ hết tác dụng.",
+    "Chỉ đổi một luật mỗi lần và nói rõ trước ván."
+   ],
+   "luyen": {
+    "ten": "Thử luật lạ",
+    "lam": [
+     "Chơi 2 ván caro theo luật mới.",
+     "Con tự nghĩ một luật đổi cho cờ gánh hoặc ô ăn quan.",
+     "Chơi thử 1 ván, bàn xem giữ hay bỏ luật đó."
+    ]
+   },
+   "xem_lai": "Mẹo nào không dùng được nữa? Con thay bằng gì?",
+   "viec_ve_nha": "Viết luật mới của con thành 2 câu.",
+   "hay_nham": "Đổi luật giữa ván để mình được lợi. Sửa: chỉ đổi trước khi bắt đầu, cả hai cùng đồng ý.",
+   "xong_khi": "Con nêu được một cách chơi mới hợp với luật mới.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Đổi thẻ và thương lượng",
+   "muc_tieu": "Con đề nghị đổi, trả giá lịch sự và biết từ chối.",
+   "khoi_dong": "Cắt 12 thẻ: 3 loại hàng, mỗi loại 4 thẻ, hoặc dùng 3 bộ tứ quý của bài tây.",
+   "bai_moi": [
+    "Chia đều cho 3 người. Ai gom đủ 4 thẻ cùng loại trước thì thắng.",
+    "Đề nghị rõ: đưa gì, muốn nhận gì. Người kia được từ chối hoặc ra giá khác.",
+    "Đổi mà giúp bạn sắp thắng thì nên nghĩ lại."
+   ],
+   "luyen": {
+    "ten": "Phiên chợ",
+    "lam": [
+     "Chơi 3 ván, mỗi lượt được đề nghị đổi 1 lần.",
+     "Đổi tối đa 2 thẻ một lần, đặt úp khi trao.",
+     "Từ 11 tuổi: thêm một loại thẻ và đoán bạn đang gom gì."
+    ]
+   },
+   "xem_lai": "Câu đề nghị nào khiến người khác đồng ý?",
+   "viec_ve_nha": "Kể một lần ngoài đời con từng đổi đồ với ai, thế nào là công bằng.",
+   "hay_nham": "Nài ép hoặc nói dỗi khi bị từ chối. Sửa: nhận lời \"không\" rồi đưa đề nghị khác.",
+   "xong_khi": "Con ra được ít nhất 2 đề nghị rõ và nhận từ chối không cáu.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con chơi một ván dài có kế hoạch và nhìn lại được bước quyết định.",
+   "khoi_dong": "Con chọn trò và nói trước một điều muốn thử.",
+   "bai_moi": [
+    "Nhìn lại ván bằng ba câu: mình định gì, chuyện gì xảy ra, lần sau làm gì.",
+    "Nói về nước đi, không nói ai giỏi ai kém."
+   ],
+   "luyen": {
+    "ten": "Ván tổng kết",
+    "lam": [
+     "Con chơi một ván, nói kế hoạch 2 lượt tới ít nhất 2 lần.",
+     "Từ 14 tuổi: nêu hai cách chơi và lúc nào dùng cách nào.",
+     "Cuối ván, con chỉ ra một nước làm thay đổi thế trận.",
+     "Con dạy người khác một trò trong 5 phút."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, con làm khác điều gì khi thua?",
+   "viec_ve_nha": "Hẹn một tối cả nhà chơi trò con chọn.",
+   "hay_nham": "Nhìn lại chỉ nói \"tại xui\". Sửa: hỏi \"nước nào con có thể chọn khác\".",
+   "xong_khi": "Con đổi kế hoạch khi bị chặn ít nhất 1 lần và chơi đến hết ván.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Board Game Curriculum 2023–2024, Board Game Class",
+   "vai_tro": "chinh",
+   "link": "https://sph.edu/wp-content/uploads/2024/03/SPH-Summer-2024_Helovesus-Board-Game-Curriculum-Brochure-2023-2024.pdf",
+   "lay_gi": "Mỗi trò một khối hai buổi, các kỹ năng lập kế hoạch, thương lượng, xét rủi ro."
+  },
+  {
+   "ten": "Learning Problem-Solving Strategies by Using Games, David Moursund",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.mathlearningcenter.org/sites/default/files/pdfs/Learning-Problem-Solving-Strategies-Using-Games-s.pdf",
+   "lay_gi": "Đi từ trò nối quân sang caro, tập nghĩ trước vài nước."
+  },
+  {
+   "ten": "Learning Mathematics Through Games, NRICH",
+   "vai_tro": "doi_chieu",
+   "link": "https://nrich.maths.org/articles/learning-mathematics-through-games-series-2-types-games",
+   "lay_gi": "Trò chiến thuật có loại chiếm chỗ và loại đếm quân; đổi luật để giữ hứng."
+  },
+  {
+   "ten": "Game On!, Purdue SCALE K-12 (bản nháp)",
+   "vai_tro": "doi_chieu",
+   "link": "https://nanohub.org/resources/39047/download/DRAFT_SCALEK12_GameOn_curriculum_unit.pdf",
+   "lay_gi": "Buổi học 45 phút, chơi thử rồi chỉnh luật."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Ô ăn quan: luật và nguồn gốc, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/%C3%94_%C4%83n_quan"
+  },
+  {
+   "ten": "Cách chơi cờ gánh, FPT Shop",
+   "link": "https://fptshop.com.vn/tin-tuc/thu-thuat/cach-choi-co-ganh-175672"
+  },
+  {
+   "ten": "Vì sao dùng trò chơi khi học, NRICH",
+   "link": "https://nrich.maths.org/articles/learning-mathematics-through-games-series-1-why-games"
+  }
+ ],
+ "ai_soan": "Việc chọn trò dân gian, bài tập, thế đố, trò đổi thẻ, buổi kiểm tra, số phút, số buổi, số tuần. Luật chơi ghi theo cách phổ biến, mỗi nhà có thể khác.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Rửa sạch sỏi, nắp chai. Đếm và cất quân vào hộp sau khi chơi.",
+   "Thống nhất luật trước ván. Mỗi nơi chơi một kiểu, không ai đúng hơn ai.",
+   "Không chơi ăn tiền, ăn quà.",
+   "Thua thì không chọc, thắng thì không chê. Người lớn làm gương trước.",
+   "Ngồi nơi đủ sáng, hết một ván thì đứng dậy vươn vai."
+  ],
+  "dung_khi": [
+   "Con khóc, ném quân hoặc cãi gay gắt: dừng ván, nghỉ, nói chuyện sau.",
+   "Con mỏi, ngáp, đi bừa liên tục: cất bàn, để hôm khác.",
+   "Em bé cho quân vào miệng: lấy ra và cất hết. Em ho sặc, khó thở thì gọi 115."
+  ],
+  "ghi_chu": "Rủi ro chính là em bé nuốt phải quân nhỏ và cãi nhau khi thua. Giữ sỏi, hạt, nắp chai xa trẻ dưới 3 tuổi."
+ },
+ "kiem_nguon": "Chưa tìm được khóa chia buổi cho trò chiến thuật dân gian. Khóa chính là tờ giới thiệu 24 tuần của một lớp trả phí, mỗi trò hai tuần, không ghi số phút; chỉ lấy cách chia khối theo trò và kỹ năng. Thứ tự từ trò nối quân sang trò phức tạp dựa theo sách đối chiếu. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

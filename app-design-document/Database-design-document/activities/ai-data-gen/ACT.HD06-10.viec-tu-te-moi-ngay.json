@@ -1,0 +1,399 @@
+{
+ "ma": "GA-HD06-10-nha-1",
+ "bien_the": "HD06-10:nha",
+ "ten": "Việc tử tế mỗi ngày, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi ngày con chọn một việc nhỏ giúp người trong nhà, như rót nước hay nói lời cảm ơn. Tối kể lại người kia thế nào.",
+  "lich_su": "Quỹ Random Acts of Kindness ở Mỹ soạn bộ bài học về lòng tử tế cho trường học, dùng ý tưởng những việc tốt nhỏ hằng ngày.",
+  "vi_sao": "Muốn giúp đúng, con phải nhìn xem người khác đang cần gì. Việc nhỏ cũng cho con thấy mình có ích trong nhà.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một tờ giấy làm \"bảng việc tử tế\", bút màu, giấy nhỏ làm thiệp.",
+    "choi_voi": "Con tự làm trong nhà, bố mẹ trò chuyện vài phút buổi tối."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 1,
+    "7–12": 1
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 2,
+    "7–12": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–6": 4,
+    "7–12": 4
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "4–6": 1,
+    "7–12": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 8,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Bố mẹ gợi ý 2 việc để con chọn. Bảng dùng hình vẽ."
+  },
+  {
+   "tu": 7,
+   "den": 12,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Con tự nghĩ việc và tự ghi. Không muốn kể thì thôi."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của chặng 1 thì sang chặng 2. Chưa được thì giữ một việc quen thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Để ý và quan tâm trong nhà",
+   "giai_doan": "HD06-10:nha#1",
+   "muc_tieu": "Con nhìn ra ai cần gì và làm một việc nhỏ cho họ.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Những ngày còn lại con chọn một việc quen, tối kể một câu. Quên thì mai làm.",
+   "xong_khi": "Trong một tuần, con kể được việc tử tế của mình ít nhất 3 ngày."
+  },
+  {
+   "so": 2,
+   "ten": "Dám làm điều tốt",
+   "giai_doan": "HD06-10:nha#2",
+   "muc_tieu": "Con tự nghĩ việc, kể cả việc hơi ngại hoặc không ai biết.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Con tự chọn việc mỗi ngày còn lại. Bố mẹ chỉ hỏi một câu buổi tối.",
+   "xong_khi": "Con tự làm ít nhất 3 việc mỗi tuần mà không cần nhắc, và kể được 1 phản ứng của người nhận."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Tử tế trong nhà trông ra sao",
+   "muc_tieu": "Con kể được 3 việc quan tâm có thể làm ở nhà.",
+   "khoi_dong": "Bố mẹ kể một việc hôm nay ai đó làm cho mình.",
+   "bai_moi": [
+    "Tử tế là làm điều có ích cho người khác mà không đòi lại.",
+    "Việc rất nhỏ cũng tính: cất dép, lấy khăn, hỏi thăm.",
+    "Không ai bắt buộc phải nhận, nên hỏi trước khi giúp."
+   ],
+   "luyen": {
+    "ten": "Bảng việc tử tế",
+    "lam": [
+     "Cùng nghĩ việc, vẽ hoặc ghi 5 việc lên bảng.",
+     "Con chọn một việc làm ngay.",
+     "Vẽ một chấm cạnh việc đã thử."
+    ]
+   },
+   "xem_lai": "\"Việc nào con muốn làm nhất?\"",
+   "viec_ve_nha": "Làm một việc trong bảng.",
+   "hay_nham": "Biến bảng thành danh sách việc nhà bắt buộc. Sửa: con chọn, việc nhà được phân công để riêng.",
+   "xong_khi": "Bảng có ít nhất 3 việc do con nghĩ hoặc chọn.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nhận ra điều để cảm ơn",
+   "muc_tieu": "Con tìm được một việc người khác làm cho mình và cảm ơn.",
+   "khoi_dong": "Tìm trong nhà một món ai đó đã chuẩn bị cho con.",
+   "bai_moi": [
+    "Nhiều việc giúp ta diễn ra lặng lẽ: nấu cơm, giặt áo, đưa đón.",
+    "Cảm ơn rõ là nói tên người và việc."
+   ],
+   "luyen": {
+    "ten": "Đi tìm việc tốt",
+    "lam": [
+     "Con đi một vòng nhà, tìm 3 dấu vết việc người khác đã làm.",
+     "Đoán ai làm.",
+     "Chọn một người để nói hoặc vẽ lời cảm ơn."
+    ]
+   },
+   "xem_lai": "\"Nghe con cảm ơn, người ấy thế nào?\"",
+   "viec_ve_nha": "Nói thêm một lời cảm ơn cho việc con vừa để ý.",
+   "hay_nham": "Nhắc \"cảm ơn đi\" rồi bắt nói theo. Sửa: bố mẹ tự cảm ơn trước cho con thấy.",
+   "xong_khi": "Con nói được một lời cảm ơn kèm việc cụ thể.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đoán cảm xúc để giúp đúng",
+   "muc_tieu": "Con đoán người kia đang thấy gì và hỏi trước khi giúp.",
+   "khoi_dong": "Bố mẹ làm mặt mệt, vui, buồn; con đoán.",
+   "bai_moi": [
+    "Nhìn mặt, dáng ngồi, giọng nói để đoán.",
+    "Đoán xong thì hỏi: \"Mẹ mệt à, con giúp gì không?\"",
+    "Có lúc người ta muốn yên, để yên cũng là quan tâm."
+   ],
+   "luyen": {
+    "ten": "Đóng vai ba tình huống",
+    "lam": [
+     "Bố mẹ đóng người xách nặng, người mất đồ, người đang buồn.",
+     "Con đoán cảm xúc và chọn một việc.",
+     "Bố mẹ trả lời có hoặc không, con đáp lại."
+    ]
+   },
+   "xem_lai": "\"Con nhìn vào đâu mà biết?\"",
+   "viec_ve_nha": "Hỏi một người trong nhà hôm nay cần giúp gì.",
+   "hay_nham": "Giúp theo ý mình, như dọn luôn đồ anh đang xếp dở. Sửa: hỏi trước một câu.",
+   "xong_khi": "Con hỏi trước khi giúp ít nhất một lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Thiệp hỏi thăm",
+   "muc_tieu": "Con làm một tấm thiệp cho người đang ốm, mệt hoặc ở xa.",
+   "khoi_dong": "Nhớ lại lần mình ốm, điều gì làm mình dễ chịu.",
+   "bai_moi": [
+    "Quan tâm người ở xa bằng lời nhắn, hình vẽ, cuộc gọi.",
+    "Thiệp ngắn: một lời hỏi, một lời chúc, tên con."
+   ],
+   "luyen": {
+    "ten": "Một tấm thiệp",
+    "lam": [
+     "Con chọn người nhận, như ông bà.",
+     "Vẽ hoặc viết 2 câu của riêng con.",
+     "Bố mẹ giúp chuyển, hoặc gọi cho người đó."
+    ]
+   },
+   "xem_lai": "\"Con đoán người nhận sẽ thấy sao?\"",
+   "viec_ve_nha": "Đưa hoặc gửi thiệp.",
+   "hay_nham": "Sửa hình và chữ của con cho đẹp. Sửa: giữ nguyên, chỉ giúp khi con hỏi.",
+   "xong_khi": "Thiệp đến tay người nhận hoặc đã đọc qua điện thoại.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: bữa trà quan tâm",
+   "muc_tieu": "Bố mẹ quan sát con mời, chăm và để ý người khác quanh bàn.",
+   "khoi_dong": "Xem lại bảng, con chỉ việc đã làm.",
+   "bai_moi": [
+    "Lịch sự là một cách quan tâm: mời, chờ, đưa bằng tay.",
+    "Để ý ai chưa có cốc, ai cần thêm."
+   ],
+   "luyen": {
+    "ten": "Mời nước cả nhà",
+    "lam": [
+     "Con bày cốc, nước nguội hoặc trà nguội.",
+     "Mời từng người.",
+     "Con kể một việc tử tế đã làm trong tuần và người kia thế nào."
+    ]
+   },
+   "xem_lai": "\"Việc nào trong tuần con thích nhất?\"",
+   "viec_ve_nha": "Chọn một việc để làm đều trong tuần tới.",
+   "hay_nham": "Chê con làm đổ nước. Sửa: đưa khăn, cùng lau, cảm ơn lời mời.",
+   "xong_khi": "Con mời được người khác và kể được một việc mình đã làm.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Điểm mạnh của con để giúp người",
+   "muc_tieu": "Con nói được một việc mình làm tốt và dùng nó để giúp ai đó.",
+   "khoi_dong": "Mỗi người nói một việc mình làm được.",
+   "bai_moi": [
+    "Ai cũng có điều giúp được: khéo vẽ, nhớ dai, kiên nhẫn.",
+    "Dám thử việc mới cũng cần can đảm."
+   ],
+   "luyen": {
+    "ten": "Huy hiệu của con",
+    "lam": [
+     "Con vẽ một huy hiệu có hình điều mình làm được.",
+     "Nghĩ một người cần đến điều đó.",
+     "Làm thử, như đọc truyện cho em."
+    ]
+   },
+   "xem_lai": "\"Con dùng điểm mạnh đó giúp ai nữa được?\"",
+   "viec_ve_nha": "Dùng điểm mạnh đó thêm một lần.",
+   "hay_nham": "Khen chung chung \"con giỏi quá\". Sửa: kể việc con làm và người được giúp.",
+   "xong_khi": "Con nêu một điểm mạnh và một việc gắn với nó.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Mình làm, người kia thấy gì",
+   "muc_tieu": "Con đoán trước và hỏi lại tác động của việc mình làm.",
+   "khoi_dong": "Nhớ một lần ai đó làm con vui.",
+   "bai_moi": [
+    "Cùng một việc, người thích người không.",
+    "Làm xong thì nhìn mặt, nghe họ nói.",
+    "Bị từ chối không có nghĩa con làm sai."
+   ],
+   "luyen": {
+    "ten": "Đoán rồi xem",
+    "lam": [
+     "Con chọn một việc cho một người trong nhà.",
+     "Đoán họ sẽ nói gì.",
+     "Làm, rồi so với điều đã đoán."
+    ]
+   },
+   "xem_lai": "\"Đoán đúng không, con thấy gì khác?\"",
+   "viec_ve_nha": "Thử lại với một người khác trong nhà.",
+   "hay_nham": "Buồn vì không được cảm ơn. Sửa: nói rằng con vẫn đã làm điều tốt.",
+   "xong_khi": "Con kể được người nhận đã phản ứng ra sao.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Chăm chỗ dùng chung",
+   "muc_tieu": "Con dọn một góc chung mà không được phân công.",
+   "khoi_dong": "Đi tìm một chỗ trong nhà ai dùng cũng vướng.",
+   "bai_moi": [
+    "Chỗ chung gọn thì mọi người đỡ mệt.",
+    "Không dọn đồ riêng của người khác khi chưa hỏi."
+   ],
+   "luyen": {
+    "ten": "Năm phút một góc",
+    "lam": [
+     "Con chọn góc, như kệ dép hoặc bàn ăn.",
+     "Dọn trong khoảng 4 phút.",
+     "Từ 9 tuổi: nghĩ cách giữ góc đó gọn cả tuần."
+    ]
+   },
+   "xem_lai": "\"Ai sẽ được lợi từ góc này?\"",
+   "viec_ve_nha": "Ghé lại góc đó một lần nữa.",
+   "hay_nham": "Giao thêm việc ngay khi con vừa dọn xong. Sửa: cảm ơn rồi dừng.",
+   "xong_khi": "Góc đã gọn hơn và con nói được ai hưởng lợi.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Lời nhắn bí mật",
+   "muc_tieu": "Con làm một việc tốt mà không cần ai biết.",
+   "khoi_dong": "Đoán: tìm thấy mảnh giấy dễ thương thì ai cũng thấy gì.",
+   "bai_moi": [
+    "Làm tốt mà không được khen vẫn có ý nghĩa.",
+    "Bí mật vui này bố mẹ vẫn được biết.",
+    "Lời nhắn tử tế, không nói về hình dáng ai."
+   ],
+   "luyen": {
+    "ten": "Giấu giấy nhỏ",
+    "lam": [
+     "Con viết hoặc vẽ 2 lời nhắn.",
+     "Đặt vào chỗ người nhà sẽ thấy, như cạnh gối.",
+     "Cho bố mẹ biết đã đặt ở đâu."
+    ]
+   },
+   "xem_lai": "\"Làm mà không ai biết, con thấy thế nào?\"",
+   "viec_ve_nha": "Làm một việc giúp thầm lặng.",
+   "hay_nham": "Bố mẹ tiết lộ ngay là con làm. Sửa: giữ bí mật vui cho con đến khi con muốn nói.",
+   "xong_khi": "Có ít nhất một lời nhắn được đặt.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp: tuần tử tế của con",
+   "muc_tieu": "Con tự chọn 3 việc cho tuần và kể lại việc đã làm.",
+   "khoi_dong": "Cùng xem bảng từ buổi đầu.",
+   "bai_moi": [
+    "Con tự lập kế hoạch: việc gì, cho ai, ngày nào.",
+    "Từ 9 tuổi: nghĩ một việc cho hàng xóm, làm khi bố mẹ đi cùng hoặc đồng ý."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch ba việc",
+    "lam": [
+     "Con vẽ hoặc ghi 3 việc mình chọn.",
+     "Làm ngay việc đầu.",
+     "Kể một việc đã làm trước đó và người kia thế nào.",
+     "Chọn việc muốn giữ thành thói quen."
+    ]
+   },
+   "xem_lai": "\"So với tuần đầu, giờ con để ý được thêm gì?\"",
+   "viec_ve_nha": "Làm hai việc còn lại trong tuần.",
+   "hay_nham": "Đếm việc rồi so giữa các con. Sửa: mỗi con một tờ, chỉ so với chính mình.",
+   "xong_khi": "Có 3 việc con tự chọn và một câu chuyện con kể lại.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Kindness in the Classroom, Random Acts of Kindness Foundation",
+   "vai_tro": "chinh",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/other-materials/K-5_KiC_Quick_Start_Guide.pdf",
+   "lay_gi": "Thứ tự chủ đề: quan tâm rồi can đảm; mỗi chủ đề 4 bài."
+  },
+  {
+   "ten": "Caring Unit, mẫu giáo lớn",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_K_Caring_Unit_Introduction.pdf",
+   "lay_gi": "Quan tâm ở nhà, biết ơn, thiệp hỏi thăm, phép lịch sự bên bàn."
+  },
+  {
+   "ten": "Caring Unit, lớp 2",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_2_Caring_Unit_Introduction.pdf",
+   "lay_gi": "Đoán cảm xúc người khác, cảm ơn người giúp mình."
+  },
+  {
+   "ten": "Courage Unit, lớp 2",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_2_Courage_Unit_Introduction.pdf",
+   "lay_gi": "Điểm mạnh, tác động lên người khác, chăm chỗ chung, lời nhắn tử tế."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "30 Random Acts of Kindness, lớp 5",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_5_Courage_Lesson_4_30_Random_Acts_of_Kindness.pdf"
+  }
+ ],
+ "ai_soan": "Trò đóng vai, câu mẫu, chia 10 buổi, số phút, các buổi kiểm tra, việc ở nhà thay cho việc ở trường và phần An toàn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không thưởng quà, tiền hay sao cho việc tử tế. Không phạt khi con quên.",
+   "Con không phải ôm hay hôn ai để làm người đó vui.",
+   "Người lớn lạ nhờ giúp thì con từ chối và báo bố mẹ.",
+   "Ai nhờ con giúp rồi bắt giữ bí mật thì con kể bố mẹ ngay.",
+   "Việc có dao, bếp, nước sôi phải có người lớn làm cùng.",
+   "Nhặt rác thì đeo găng, không đụng vật sắc, mảnh vỡ hay kim tiêm."
+  ],
+  "dung_khi": [
+   "Con làm vì sợ bị chê hoặc cố làm vừa lòng mọi người đến mệt: nghỉ vài ngày, nói con không cần làm thế.",
+   "Con bị bạn lợi dụng, lấy đồ hay chê cười khi giúp: nghe con và cùng tìm cách, báo thầy cô nếu ở lớp.",
+   "Con kể bị ai làm đau hay dọa nạt: nghe con, gọi 111 khi lo con bị hại.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: đưa con gặp bác sĩ hoặc người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Tử tế không đổi lấy thưởng, và con luôn được nói không. Giúp người ngoài nhà thì phải hỏi bố mẹ trước."
+ },
+ "kiem_nguon": "Khóa chính có 4 bài mỗi chủ đề, 30–45 phút cho lớp học; giáo án lấy hai chủ đề đầu là quan tâm và can đảm, rút còn 8–10 phút ở nhà. Khóa viết cho lớp mẫu giáo lớn đến lớp 5; tuổi 4 và 12 là áp tuổi liền kề. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

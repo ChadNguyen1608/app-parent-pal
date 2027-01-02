@@ -1,0 +1,460 @@
+{
+ "ma": "GA-HD05-26-mac-dinh-1",
+ "bien_the": "HD05-26:mac_dinh",
+ "ten": "Đoán và đo thời gian việc của mình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con đoán một việc quen mất bao lâu, bấm giờ kiểm lại, rồi dùng số đo thật để xếp buổi tối của mình.",
+  "lich_su": "Đồng hồ cát được ghi nhận ở châu Âu từ thế kỷ 14, dùng để canh giờ trên tàu, khi nấu ăn hay lúc nghỉ tay.",
+  "vi_sao": "Trẻ đoán thời gian thường lệch so với đồng hồ. Đoán rồi đo cho con thấy số thật để xếp việc.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đồng hồ kim, đồng hồ bấm giờ hoặc đồng hồ cát, sổ, bút, giấy cắt thành thẻ việc.",
+    "choi_voi": "Con tự làm; buổi học mới có bố mẹ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 2,
+    "10–13": 1
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 2,
+    "10–13": 2
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 4,
+    "10–13": 5
+   }
+  },
+  {
+   "phan": "Xem lại, ghi sổ",
+   "phut": {
+    "7–9": 2,
+    "10–13": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Đo việc ngắn, tính theo phút tròn. Bố mẹ giúp ghi sổ."
+  },
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con tự ghi, tính chênh lệch và tự sửa thời gian biểu."
+  }
+ ],
+ "qua_som": "Con đã đọc giờ và tính khoảng thời gian tốt thì làm thử buổi kiểm tra chặng 1, rồi sang chặng sau.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Cảm được một phút",
+   "giai_doan": "HD05-26:mac_dinh#1",
+   "muc_tieu": "Con biết một phút dài cỡ nào và bấm giờ được việc ngắn.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đoán khi nào hết 1 phút, hoặc đoán việc của bố mẹ rồi cùng đo.",
+   "xong_khi": "Con đoán và đo được 3 việc quen, ghi đủ hai số."
+  },
+  {
+   "so": 2,
+   "ten": "So sánh và tính khoảng thời gian",
+   "giai_doan": "HD05-26:mac_dinh#2",
+   "muc_tieu": "Con so được việc lâu mau và tính từ lúc bắt đầu đến lúc xong.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Xếp thẻ việc theo lâu mau, hoặc đoán giờ xong khi nấu cơm cùng bố mẹ.",
+   "xong_khi": "Con đo được 5 việc và tính đúng khoảng thời gian trong 2 ví dụ."
+  },
+  {
+   "so": 3,
+   "ten": "Xếp buổi tối của mình",
+   "giai_doan": "HD05-26:mac_dinh#3",
+   "muc_tieu": "Con lập thời gian biểu buổi tối bằng số đo thật và biết sửa.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Làm theo thời gian biểu, đánh dấu việc xong; cuối tuần cùng xem lại.",
+   "xong_khi": "Con làm theo bảng của mình ít nhất 2 buổi tối và sửa được một chỗ."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Một phút dài bao nhiêu",
+   "muc_tieu": "Con thử cảm một phút mà không nhìn đồng hồ.",
+   "khoi_dong": "Kể 3 việc con làm từ sáng tới giờ.",
+   "bai_moi": [
+    "Một phút có 60 giây.",
+    "Một phút lúc chờ và lúc chơi cho cảm giác khác nhau.",
+    "Đoán sai là chuyện thường."
+   ],
+   "luyen": {
+    "ten": "Giơ tay khi hết phút",
+    "lam": [
+     "Con nhắm mắt, giơ tay khi nghĩ đã hết 1 phút.",
+     "Bố mẹ xem đồng hồ, nói số giây thật.",
+     "Thử lại một lần.",
+     "Ngồi yên nhìn đồng hồ đủ 1 phút."
+    ]
+   },
+   "xem_lai": "Lần hai con đổi cách đoán thế nào?",
+   "viec_ve_nha": "Đoán 1 phút khi đang chờ cơm rồi xem đồng hồ.",
+   "hay_nham": "Đếm thật nhanh nên giơ tay quá sớm. Sửa: đếm chậm theo nhịp kim giây.",
+   "xong_khi": "Con nói được 1 phút là 60 giây và đã thử 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bấm giờ cho đúng",
+   "muc_tieu": "Con tự bấm bắt đầu, dừng và đọc số phút, giây.",
+   "khoi_dong": "Đoán 30 giây bằng cách giơ tay.",
+   "bai_moi": [
+    "Bấm khi bắt đầu việc, bấm lại khi xong hẳn.",
+    "90 giây là 1 phút 30 giây.",
+    "Từ 10 tuổi: đổi 150 giây thành 2 phút 30 giây."
+   ],
+   "luyen": {
+    "ten": "Người giữ giờ",
+    "lam": [
+     "Con tập bấm, dừng, xoá số 3 lần.",
+     "Đo việc bố mẹ gấp một chiếc áo.",
+     "Con đo bố mẹ rót nước, đổi vai.",
+     "Ghi số vào sổ."
+    ]
+   },
+   "xem_lai": "Việc xong hẳn là khi nào?",
+   "viec_ve_nha": "Đo thời gian xếp dép ở cửa.",
+   "hay_nham": "Quên bấm dừng. Sửa: nói to \"xong\" rồi bấm ngay.",
+   "xong_khi": "Con đo được 2 việc mà không cần nhắc bấm.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đoán trước, đo sau",
+   "muc_tieu": "Con đoán thời gian 3 việc quen và kiểm lại.",
+   "khoi_dong": "Thử cảm 1 phút.",
+   "bai_moi": [
+    "Ghi số đoán trước khi làm, không sửa.",
+    "Chênh lệch là số lớn trừ số nhỏ.",
+    "Ví dụ đoán 5 phút, đo 8 phút, lệch 3 phút."
+   ],
+   "luyen": {
+    "ten": "Ba việc đầu tiên",
+    "lam": [
+     "Con chọn 3 việc như đánh răng, soạn cặp, cất đồ chơi.",
+     "Ghi số đoán cho từng việc.",
+     "Làm bình thường và bấm giờ.",
+     "Từ 10 tuổi: tự tính chênh lệch và đánh dấu đoán thiếu hay thừa."
+    ]
+   },
+   "xem_lai": "Việc nào con bất ngờ nhất?",
+   "viec_ve_nha": "Đo thêm một việc buổi tối.",
+   "hay_nham": "Làm vội cho khớp số đã đoán. Sửa: nói lại là số đo thật mới có ích.",
+   "xong_khi": "Sổ có đủ số đoán và số đo của 3 việc.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự đoán, bấm và ghi 3 việc mới.",
+   "khoi_dong": "Xem lại sổ ba buổi trước.",
+   "bai_moi": [
+    "Dựa vào việc đã đo để đoán việc giống nó.",
+    "Đoán là một con số, không phải \"một tí\"."
+   ],
+   "luyen": {
+    "ten": "Tự làm trọn vòng",
+    "lam": [
+     "Con chọn 3 việc chưa đo.",
+     "Ghi số đoán.",
+     "Tự bấm giờ, ghi số đo.",
+     "Từ 10 tuổi: tính chênh lệch từng việc."
+    ]
+   },
+   "xem_lai": "Lần này con dựa vào đâu để đoán?",
+   "viec_ve_nha": "Kể cho người nhà một việc lâu hơn con tưởng.",
+   "hay_nham": "Chỉ ghi số đo, quên đoán. Sửa: kẻ sẵn hai cột, đoán cột đầu rồi mới lấy đồng hồ.",
+   "xong_khi": "Con làm đủ 3 việc mà bố mẹ không phải nhắc bước.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Việc nào lâu hơn",
+   "muc_tieu": "Con xếp việc theo thứ tự lâu mau rồi kiểm lại.",
+   "khoi_dong": "Đoán một việc ngắn.",
+   "bai_moi": [
+    "Việc tính bằng giây, bằng phút, bằng giờ khác nhau.",
+    "Ví dụ rửa tay tính bằng giây, ăn cơm bằng phút, ngủ đêm bằng giờ."
+   ],
+   "luyen": {
+    "ten": "Xếp thẻ việc",
+    "lam": [
+     "Viết 6 việc lên 6 thẻ.",
+     "Con xếp từ nhanh đến lâu.",
+     "Đo 2 việc mà con phân vân.",
+     "Đổi chỗ thẻ theo số đo. Từ 10 tuổi: ghi số phút ước chừng lên thẻ."
+    ]
+   },
+   "xem_lai": "Thẻ nào phải đổi chỗ?",
+   "viec_ve_nha": "Thêm một thẻ việc mới vào đúng chỗ.",
+   "hay_nham": "Việc mình thích thì tưởng ngắn, việc ngại thì tưởng dài. Sửa: đo cả một việc thích và một việc ngại để so.",
+   "xong_khi": "Con xếp xong 6 thẻ và sửa được theo số đo.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Từ mấy giờ đến mấy giờ",
+   "muc_tieu": "Con tính được một việc kéo dài bao lâu từ hai giờ trên đồng hồ.",
+   "khoi_dong": "Đọc giờ hiện tại.",
+   "bai_moi": [
+    "Xem giờ lúc bắt đầu và lúc xong.",
+    "Đếm tiếp từng 5 phút trên mặt đồng hồ.",
+    "Từ 10 tuổi: từ 19 giờ 50 đến 20 giờ 15 là 10 phút cộng 15 phút, được 25 phút."
+   ],
+   "luyen": {
+    "ten": "Hai mốc giờ",
+    "lam": [
+     "Vẽ đường thẳng, đánh dấu giờ bắt đầu và kết thúc.",
+     "7–9 tuổi: từ 19 giờ 15 đến 19 giờ 40 là 25 phút.",
+     "Con tự đo một việc bằng đồng hồ kim.",
+     "Đoán giờ xong của một việc sắp làm."
+    ]
+   },
+   "xem_lai": "Bắt đầu 18 giờ 30, làm 20 phút thì xong lúc nào?",
+   "viec_ve_nha": "Ghi giờ bắt đầu và xong bữa tối.",
+   "hay_nham": "Tính giờ như số thường, 1 giờ thành 100 phút. Sửa: đếm trên mặt đồng hồ, đủ 60 phút thì sang giờ mới.",
+   "xong_khi": "Con tính đúng 2 khoảng thời gian.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chia việc thành bước nhỏ",
+   "muc_tieu": "Con đoán một việc dài bằng cách cộng các bước.",
+   "khoi_dong": "Tính một khoảng thời gian ngắn.",
+   "bai_moi": [
+    "Việc dài gồm nhiều bước nhỏ.",
+    "Thời gian đi lấy đồ và dọn cũng tính."
+   ],
+   "luyen": {
+    "ten": "Soạn cặp từng bước",
+    "lam": [
+     "Con kể các bước của soạn cặp hoặc tắm rửa.",
+     "Đoán từng bước rồi cộng lại.",
+     "Đo cả việc một lần.",
+     "Tìm bước bị bỏ quên. Từ 10 tuổi: làm với một việc học."
+    ]
+   },
+   "xem_lai": "Bước nào con quên tính?",
+   "viec_ve_nha": "Viết 3 bước của việc chuẩn bị đi ngủ.",
+   "hay_nham": "Chỉ tính phần chính, quên tìm đồ. Sửa: hỏi \"trước đó cần lấy gì, sau đó cất gì\".",
+   "xong_khi": "Con liệt kê ít nhất 3 bước và cộng thành số đoán.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: năm việc",
+   "muc_tieu": "Con đoán và đo 5 việc trong ngày, biết mình lệch bao nhiêu.",
+   "khoi_dong": "Xếp lại thẻ việc theo trí nhớ.",
+   "bai_moi": [
+    "Năm việc này sẽ được đo lại ở buổi cuối.",
+    "Cộng các số phút lệch để nhớ mốc của mình."
+   ],
+   "luyen": {
+    "ten": "Năm việc mốc",
+    "lam": [
+     "Chọn 5 việc quen, ghi số đoán.",
+     "Đo trong một đến hai ngày.",
+     "Ghi chênh lệch từng việc.",
+     "Từ 10 tuổi: cộng tổng, xem mình hay đoán thiếu hay thừa."
+    ]
+   },
+   "xem_lai": "Con hay đoán thiếu hay đoán thừa?",
+   "viec_ve_nha": "Đo nốt việc còn lại.",
+   "hay_nham": "Chọn 5 việc đã đo nhiều lần cho chắc. Sửa: giữ vài việc mới, đo thật.",
+   "xong_khi": "Đủ 5 việc với số đoán, số đo, chênh lệch.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Phải làm và muốn làm",
+   "muc_tieu": "Con chia việc buổi tối thành hai nhóm và tìm giờ cố định.",
+   "khoi_dong": "Đoán thời gian một việc muốn làm.",
+   "bai_moi": [
+    "Có việc phải làm, có việc muốn làm.",
+    "Giờ ăn, giờ ngủ là mốc cố định, đặt trước."
+   ],
+   "luyen": {
+    "ten": "Thẻ buổi tối",
+    "lam": [
+     "Viết mỗi việc một thẻ kèm số phút đã đo.",
+     "Chia hai chồng phải làm và muốn làm.",
+     "Đặt giờ ăn và giờ ngủ lên bàn trước.",
+     "Từ 10 tuổi: cộng phút các việc, so với quãng thời gian đang có."
+    ]
+   },
+   "xem_lai": "Việc muốn làm nào con không muốn bỏ?",
+   "viec_ve_nha": "Hỏi người nhà giờ ăn tối thường lệ.",
+   "hay_nham": "Quên giờ chơi và nghỉ. Sửa: thêm thẻ nghỉ như một việc thật.",
+   "xong_khi": "Có đủ thẻ việc, số phút và 2 mốc giờ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Lập bảng buổi tối",
+   "muc_tieu": "Con xếp các thẻ thành bảng có giờ bắt đầu và giờ xong.",
+   "khoi_dong": "Nhắc lại số phút của 3 việc.",
+   "bai_moi": [
+    "Giờ xong việc trước là giờ bắt đầu việc sau.",
+    "Chừa vài phút giữa các việc.",
+    "Ví dụ 18 giờ bắt đầu, tắm 10 phút, nghỉ 5 phút, bài 25 phút, xong lúc 18 giờ 40."
+   ],
+   "luyen": {
+    "ten": "Bảng của con",
+    "lam": [
+     "Con xếp thẻ theo thứ tự mình chọn.",
+     "Ghi giờ bắt đầu, giờ xong từng việc.",
+     "Kiểm xem có kịp giờ ngủ.",
+     "Dán bảng ở chỗ dễ thấy."
+    ]
+   },
+   "xem_lai": "Nếu không đủ giờ thì con chuyển việc nào?",
+   "viec_ve_nha": "Làm thử bảng tối nay.",
+   "hay_nham": "Xếp kín, không chừa chỗ trống. Sửa: thêm 5 phút dự phòng.",
+   "xong_khi": "Bảng có giờ từng việc và kịp giờ ngủ.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Khi có việc bất ngờ",
+   "muc_tieu": "Con sửa được bảng khi việc lâu hơn hoặc có khách.",
+   "khoi_dong": "Kể một chỗ bảng hôm trước không khớp.",
+   "bai_moi": [
+    "Bảng là dự định, được phép sửa.",
+    "Giữ giờ ngủ, đổi hoặc hoãn việc muốn làm."
+   ],
+   "luyen": {
+    "ten": "Tình huống thử",
+    "lam": [
+     "Bố mẹ nêu: bài lâu thêm 15 phút, con xếp lại.",
+     "Nêu: bà sang chơi, con chọn việc hoãn.",
+     "Từ 10 tuổi: tính lại giờ từng việc.",
+     "Con sửa số phút trong bảng theo số đo mới."
+    ]
+   },
+   "xem_lai": "Con đã đổi gì và vì sao?",
+   "viec_ve_nha": "Dùng bảng đã sửa một buổi tối.",
+   "hay_nham": "Lỡ một việc thì bỏ cả bảng. Sửa: làm tiếp từ việc đang tới, sửa giờ phía sau.",
+   "xong_khi": "Con đưa được cách sửa cho 2 tình huống.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con đo lại 5 việc mốc và trình bày bảng buổi tối.",
+   "khoi_dong": "Giơ tay khi hết 1 phút, so với lần đầu.",
+   "bai_moi": [
+    "So số lệch bây giờ với chính mình ở chặng 2.",
+    "Đoán chưa gần hơn cũng được, quan trọng là biết chừa thêm giờ."
+   ],
+   "luyen": {
+    "ten": "Đo lại và kể",
+    "lam": [
+     "Đoán và đo lại đúng 5 việc mốc, trong một đến hai ngày.",
+     "Đặt hai bảng cạnh nhau, tìm việc đã gần hơn.",
+     "Con giải thích bảng buổi tối của mình.",
+     "Chọn một chỗ sẽ sửa tuần sau."
+    ]
+   },
+   "xem_lai": "Con biết thêm điều gì về thời gian của mình?",
+   "viec_ve_nha": "Giữ bảng và đo lại một việc mỗi tuần.",
+   "hay_nham": "Chỉ nhìn việc chưa khớp. Sửa: tìm trước một việc đã đoán gần hơn hoặc đã làm được.",
+   "xong_khi": "Con đo đủ 5 việc, đọc được bảng của mình và nêu một chỗ sửa.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Tell the time and compare units of time, Oak National Academy",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/programmes/maths-primary-ks2/units/tell-the-time-to-the-nearest-minute-and-compare-units-of-time/lessons",
+   "lay_gi": "Nền đọc giờ, ước lượng và so thời lượng, đổi giây sang phút."
+  },
+  {
+   "ten": "Time Matters, NASA",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.nasa.gov/sites/default/files/atoms/files/esfl_es_time_matters.pdf",
+   "lay_gi": "Việc phải làm và muốn làm, đặt việc giờ cố định trước, chừa chỗ cho bất ngờ."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Nghiên cứu trẻ 8–12 tuổi đoán thời gian",
+   "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3295787/"
+  },
+  {
+   "ten": "Lịch sử đồng hồ cát",
+   "link": "https://en.wikipedia.org/wiki/Hourglass"
+  }
+ ],
+ "ai_soan": "Phần lớn giáo án do AI soạn: trò cảm một phút, đoán và đo, bài kiểm tra, cách chia tuổi, thời lượng và các tình huống.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không thúc, không đếm ngược dọa con.",
+   "Đánh răng, tắm, ăn thì làm đúng cách, không rút ngắn cho được số nhỏ.",
+   "Không bấm giờ khi con đang dùng dao, bếp, nước sôi hay qua đường.",
+   "Không so số đo với anh chị em."
+  ],
+  "dung_khi": [
+   "Con vội đến mức làm ẩu, ngã, nghẹn hoặc làm đổ vỡ.",
+   "Con lo, cáu hoặc liên tục hỏi mình có chậm không: cất đồng hồ vài ngày."
+  ],
+  "ghi_chu": "Đây là đo để hiểu mình, không phải đua nhanh. Đoán lệch không có gì sai."
+ },
+ "kiem_nguon": "Chưa tìm được khóa chia buổi cho đúng chủ đề này. Khóa chính là đơn vị Toán lớp 3 về thời gian, chỉ một bài về ước lượng, không ghi số phút; phần lập bảng lấy ý từ một bài của NASA. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

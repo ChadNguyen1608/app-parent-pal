@@ -1,0 +1,473 @@
+{
+ "ma": "GA-HD05-07-mac-dinh-1",
+ "bien_the": "HD05-07:mac_dinh",
+ "ten": "Giờ không màn hình của cả nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Cả nhà hẹn giờ cất điện thoại, máy tính bảng và tivi, nhất là lúc ăn và 60 phút trước ngủ. Bố mẹ cất cùng lúc với con.",
+  "lich_su": "Năm 2016, Viện Nhi khoa Hoa Kỳ đưa ra công cụ giúp mỗi gia đình tự lập kế hoạch dùng màn hình.",
+  "vi_sao": "Viện này khuyên có lúc và chỗ không màn hình để giúp con ngủ, học và gần gũi người nhà. Con cũng nhìn bố mẹ mà làm theo.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một chỗ để máy ở phòng khách, giấy, bút, sách hoặc cờ có sẵn. Đồng hồ báo thức thường nếu đang dùng điện thoại để báo thức.",
+    "choi_voi": "Cả nhà."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động, cất máy",
+   "phut": {
+    "3–5": 5,
+    "6–12": 5,
+    "13–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–5": 10,
+    "6–12": 10,
+    "13–18": 10
+   }
+  },
+  {
+   "phan": "Cùng làm",
+   "phut": {
+    "3–5": 35,
+    "6–12": 35,
+    "13–18": 35
+   }
+  },
+  {
+   "phan": "Xem lại, chuẩn bị ngủ",
+   "phut": {
+    "3–5": 10,
+    "6–12": 10,
+    "13–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 60,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Con chơi cạnh người lớn, đổi việc vài lần trong giờ."
+  },
+  {
+   "tu": 6,
+   "den": 12,
+   "phut": 60,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Con cùng đặt quy tắc và giữ đồng hồ."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Bàn bạc ngang hàng, tính giờ cần máy để học."
+  }
+ ],
+ "qua_som": "Nhà đã giữ được nếp thì sang chặng sau. Chưa được thì ở lại thêm một tuần, thu ngắn giờ.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đặt giờ và cất máy",
+   "giai_doan": "HD05-07:mac_dinh#1",
+   "muc_tieu": "Cả nhà biết giờ hẹn, chỗ để máy và cùng cất.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Những tối khác giữ đúng giờ hẹn, làm một việc quen: đọc sách, chơi cờ, xếp hình, trò chuyện.",
+   "xong_khi": "Người lớn và con cùng cất máy ít nhất 4 tối trong một tuần."
+  },
+  {
+   "so": 2,
+   "ten": "Kế hoạch cho từng người và giấc ngủ",
+   "giai_doan": "HD05-07:mac_dinh#2",
+   "muc_tieu": "Mỗi người có kế hoạch riêng và máy ngủ ngoài phòng ngủ.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Những tối khác giữ giờ cất máy, cuối giờ làm nếp ngủ: vệ sinh, đọc truyện hoặc nghỉ yên.",
+   "xong_khi": "Có ít nhất 4 tối trong tuần tắt màn hình đủ 60 phút trước ngủ."
+  },
+  {
+   "so": 3,
+   "ten": "Giữ nếp lâu dài",
+   "giai_doan": "HD05-07:mac_dinh#3",
+   "muc_tieu": "Nhà tự có việc thay thế và biết sửa kế hoạch khi đổi lịch.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Rút một việc trong hũ hoặc để mỗi người làm việc riêng yên tĩnh cạnh nhau.",
+   "xong_khi": "Đếm 4 tuần liền, đạt khoảng 20 trong 28 tối tắt màn hình trước ngủ."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Họp nhà chọn giờ",
+   "muc_tieu": "Cả nhà chọn được một giờ bắt đầu và một chỗ không màn hình.",
+   "khoi_dong": "Mỗi người kể một việc muốn làm cùng nhau khi không có máy.",
+   "bai_moi": [
+    "Quy tắc áp dụng cho cả người lớn.",
+    "Đích là 60 phút trước ngủ, mới đầu 30 phút cũng được.",
+    "Nói rõ việc gì được ngoại lệ, ví dụ bố mẹ trực cơ quan."
+   ],
+   "luyen": {
+    "ten": "Tờ hẹn của nhà",
+    "lam": [
+     "Hỏi con muốn giữ quy tắc nào.",
+     "Ghi hoặc vẽ giờ, chỗ và ngoại lệ lên một tờ giấy.",
+     "Dán tờ giấy ở nơi ai cũng thấy."
+    ]
+   },
+   "xem_lai": "Điều gì con thấy khó nhất?",
+   "viec_ve_nha": "Con vẽ thêm một hình lên tờ hẹn.",
+   "hay_nham": "Bố mẹ đọc luật cho con nghe. Sửa: hỏi con trước, chọn cùng nhau.",
+   "xong_khi": "Tờ hẹn có giờ, chỗ và ít nhất một ý của con.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Trạm sạc, bố mẹ cất trước",
+   "muc_tieu": "Mọi máy trong nhà về một chỗ đúng giờ.",
+   "khoi_dong": "Chọn tiếng chuông báo giờ, con bấm thử.",
+   "bai_moi": [
+    "Chọn một mặt bàn cứng, thoáng ở phòng khách.",
+    "Bố mẹ nhắn xong việc cần nhắn rồi đặt máy xuống trước.",
+    "Báo trước 10 phút để con kịp lưu bài, dừng trò."
+   ],
+   "luyen": {
+    "ten": "Chuyến về bến",
+    "lam": [
+     "Nghe chuông, mỗi người đặt máy vào bến.",
+     "Tắt tivi, người nhỏ nhất kiểm một vòng.",
+     "Cùng chơi một trò ngắn con chọn."
+    ]
+   },
+   "xem_lai": "Báo trước như vậy đã đủ chưa?",
+   "viec_ve_nha": "Làm nhãn tên cho từng chỗ để máy.",
+   "hay_nham": "Bố mẹ cầm lại máy \"xem một chút\". Sửa: cần gấp thì nói lý do, xong đặt lại.",
+   "xong_khi": "Không còn máy nào trên tay sau chuông.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bữa cơm không màn hình",
+   "muc_tieu": "Cả nhà ăn một bữa không tivi, không điện thoại.",
+   "khoi_dong": "Con dọn đũa bát và mang máy của mình ra bến.",
+   "bai_moi": [
+    "Bàn ăn là chỗ không màn hình dễ bắt đầu.",
+    "Mỗi người có một lượt kể, được qua lượt.",
+    "Con nhỏ ngồi ngắn, ăn xong được chơi đồ chơi bên cạnh."
+   ],
+   "luyen": {
+    "ten": "Câu hỏi trong bát",
+    "lam": [
+     "Mỗi người nghĩ một câu hỏi vui, ví dụ \"thích làm con gì\".",
+     "Rút một câu, lần lượt trả lời.",
+     "Nghe hết lượt rồi mới nói."
+    ]
+   },
+   "xem_lai": "Bữa này khác bữa có tivi chỗ nào?",
+   "viec_ve_nha": "Con nghĩ một câu hỏi cho bữa sau.",
+   "hay_nham": "Dùng bữa cơm để tra hỏi điểm số. Sửa: nói chuyện nhẹ, chuyện học để lúc khác.",
+   "xong_khi": "Hết bữa mà không ai cầm máy.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: đếm tối của cả nhà",
+   "muc_tieu": "Cả nhà nhìn lại được mấy tối cùng cất máy.",
+   "khoi_dong": "Lấy tờ hẹn xuống, con đọc hoặc chỉ giờ.",
+   "bai_moi": [
+    "Đánh dấu cho cả nhà, không lập bảng riêng để chê ai.",
+    "Tối lỡ hẹn thì ghi lý do, mai làm tiếp.",
+    "Khó ở đâu thì sửa quy tắc ở đó."
+   ],
+   "luyen": {
+    "ten": "Lịch dấu sao",
+    "lam": [
+     "Kẻ 7 ô cho tuần vừa rồi, tô những tối đã làm.",
+     "Mỗi người nói một điều dễ, một điều khó.",
+     "Chọn sửa một điểm trên tờ hẹn."
+    ]
+   },
+   "xem_lai": "Tối nào trong tuần khó giữ nhất?",
+   "viec_ve_nha": "Con tô ô của tối nay.",
+   "hay_nham": "Phạt con vì lỡ một tối. Sửa: bàn cách làm cho dễ hơn.",
+   "xong_khi": "Có ít nhất 4 ô được tô và một điểm đã sửa.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Kế hoạch của mỗi người",
+   "muc_tieu": "Mỗi người nêu một giờ cần máy và một giờ nghỉ máy.",
+   "khoi_dong": "Bố mẹ kể thật một lúc mình hay cầm máy theo thói quen.",
+   "bai_moi": [
+    "Mỗi người mỗi tuổi cần kế hoạch khác nhau.",
+    "Phân biệt việc cần máy và việc lướt cho qua giờ.",
+    "Bố mẹ cũng viết điều mình sẽ bỏ."
+   ],
+   "luyen": {
+    "ten": "Hai cột",
+    "lam": [
+     "Chia giấy thành \"cần máy\" và \"nghỉ máy\".",
+     "Mỗi người điền hoặc vẽ cho mình.",
+     "Con và bố mẹ góp ý cho nhau một điều."
+    ]
+   },
+   "xem_lai": "Con muốn bố mẹ bỏ máy lúc nào nhất?",
+   "viec_ve_nha": "Làm đúng một điều ở cột nghỉ máy.",
+   "hay_nham": "Chỉ viết kế hoạch cho con. Sửa: bố mẹ viết trước và đọc lên.",
+   "xong_khi": "Ai trong nhà cũng có ít nhất một điều cho mình.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Phòng ngủ không màn hình",
+   "muc_tieu": "Máy của cả nhà qua đêm ở ngoài phòng ngủ.",
+   "khoi_dong": "Cùng đi một vòng xem phòng nào đang có màn hình.",
+   "bai_moi": [
+    "Viện Nhi khoa Hoa Kỳ khuyên không để màn hình trong phòng ngủ của trẻ.",
+    "Đồng hồ thường báo thức thay điện thoại.",
+    "Ai buộc phải nghe máy đêm thì để chuông, đặt xa giường."
+   ],
+   "luyen": {
+    "ten": "Chúc máy ngủ ngon",
+    "lam": [
+     "Đặt đồng hồ báo thức, con thử chuông.",
+     "Đưa máy ra bến, cắm sạc đúng chỗ thoáng.",
+     "Vào phòng làm việc yên: đọc, kể chuyện, nghe nhau."
+    ]
+   },
+   "xem_lai": "Nằm không có máy bên cạnh, con thấy sao?",
+   "viec_ve_nha": "Sáng mai dậy theo đồng hồ, chưa cầm máy ngay.",
+   "hay_nham": "Bắt con để máy ngoài còn bố mẹ mang vào giường. Sửa: cả nhà cùng để ngoài.",
+   "xong_khi": "Giờ đi ngủ không còn máy trong phòng, trừ ngoại lệ đã ghi.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Bớt thứ kéo mình quay lại",
+   "muc_tieu": "Mỗi máy được tắt bớt thông báo hoặc tự phát video.",
+   "khoi_dong": "Đoán xem tiếng nào hay gọi mình cầm máy nhất.",
+   "bai_moi": [
+    "Thông báo và tự phát video làm ta khó dừng.",
+    "Bố mẹ cùng con mở cài đặt, làm công khai.",
+    "Con chưa có máy thì tập bấm tắt tivi khi hết tập."
+   ],
+   "luyen": {
+    "ten": "Gỡ móc câu",
+    "lam": [
+     "Bố mẹ tắt một thông báo trên máy mình trước.",
+     "Cùng con tắt tự phát ở ứng dụng hay xem.",
+     "Cất máy rồi làm đồ thủ công hoặc chơi trò cả nhà thích."
+    ]
+   },
+   "xem_lai": "Tiếng nào tắt đi mà không thấy thiếu?",
+   "viec_ve_nha": "Để ý hôm nay mình cầm máy vì tiếng gọi mấy lần.",
+   "hay_nham": "Cài lén trên máy con. Sửa: nói lý do và cho con tự bấm.",
+   "xong_khi": "Mỗi máy đã tắt ít nhất một thứ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: một tối đủ 60 phút",
+   "muc_tieu": "Cả nhà giữ trọn 60 phút không màn hình trước giờ ngủ.",
+   "khoi_dong": "Xem giờ ngủ, tính lùi 60 phút, con đặt chuông.",
+   "bai_moi": [
+    "Chuẩn bị sẵn cặp sách, quần áo trước khi vào giờ nghỉ.",
+    "Bài cần máy thì làm sớm hơn.",
+    "Con nhỏ chia giờ thành vài việc ngắn, yên dần."
+   ],
+   "luyen": {
+    "ten": "Đường về giường",
+    "lam": [
+     "Chuông kêu, mọi người cất máy.",
+     "Chọn hai việc chung và một việc riêng yên tĩnh.",
+     "Người lớn ghi giờ cất máy và giờ tắt đèn.",
+     "Đếm số tối đạt trong tuần trên lịch."
+    ]
+   },
+   "xem_lai": "Phần nào của tối nay con muốn lặp lại?",
+   "viec_ve_nha": "Tô ô lịch của tối nay.",
+   "hay_nham": "Dồn việc vặt và quát giục vào giờ này. Sửa: làm việc vặt trước chuông.",
+   "xong_khi": "Đủ 60 phút, người lớn cũng không mở máy ngoài ngoại lệ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Hũ việc vui",
+   "muc_tieu": "Cả nhà có ít nhất 8 việc làm thay màn hình.",
+   "khoi_dong": "Hỏi ông bà hoặc bố mẹ hồi nhỏ tối hay chơi gì.",
+   "bai_moi": [
+    "Có việc chờ sẵn thì đỡ nhớ máy.",
+    "Trộn việc động và tĩnh: ô ăn quan, đá cầu, vẽ, đọc, đi dạo.",
+    "Buồn chán một lúc cũng không sao, đừng vội lấp."
+   ],
+   "luyen": {
+    "ten": "Bốc thăm tối nay",
+    "lam": [
+     "Mỗi người viết hoặc vẽ vài việc vào mẩu giấy.",
+     "Bỏ vào hũ, em nhỏ bốc.",
+     "Làm việc vừa bốc, trời tối thì chọn việc trong nhà."
+    ]
+   },
+   "xem_lai": "Việc nào làm mọi người cười nhiều nhất?",
+   "viec_ve_nha": "Thêm một việc mới vào hũ.",
+   "hay_nham": "Bố mẹ phải bày trò mỗi tối. Sửa: cho con chọn và tự chơi.",
+   "xong_khi": "Hũ có ít nhất 8 mẩu, mỗi người góp ít nhất một.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Ngoại lệ nói rõ",
+   "muc_tieu": "Cả nhà thống nhất cách xin ngoại lệ mà không cãi.",
+   "khoi_dong": "Mỗi người kể một lần quy tắc bị vướng.",
+   "bai_moi": [
+    "Bài nộp gấp, gọi cho người thân ở xa là lý do thật.",
+    "Nói trước việc gì, bao lâu, dùng ở chỗ chung.",
+    "Người lớn xin ngoại lệ cũng nói như vậy."
+   ],
+   "luyen": {
+    "ten": "Đóng vai xin phép",
+    "lam": [
+     "Bố mẹ làm mẫu: \"Bố mẹ cần 10 phút trả lời việc gấp.\"",
+     "Con thử một tình huống của con.",
+     "Xong việc thì đặt máy lại, cùng chơi tiếp."
+    ]
+   },
+   "xem_lai": "Ngoại lệ nào đang thành thói quen?",
+   "viec_ve_nha": "Ghi các ngoại lệ đã thống nhất vào tờ hẹn.",
+   "hay_nham": "Ai cũng nói \"việc gấp\" mỗi tối. Sửa: hẹn lại giờ chung cho hợp lịch hơn.",
+   "xong_khi": "Mỗi người nói được một câu xin ngoại lệ đủ việc và thời gian.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Ngày nghỉ, khi có khách",
+   "muc_tieu": "Có kế hoạch riêng cho cuối tuần, kỳ nghỉ hoặc lúc đông người.",
+   "khoi_dong": "Nhìn lịch, đánh dấu ngày sắp khác thường.",
+   "bai_moi": [
+    "Lịch đổi thì quy tắc cũng cần xem lại.",
+    "Báo khách một cách vui: \"Nhà cháu đang giờ cất máy.\"",
+    "Không ép khách, nhà mình vẫn giữ phần mình."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch ngày khác",
+    "lam": [
+     "Chọn một dịp: Tết, về quê, nghỉ hè.",
+     "Chọn một giờ hoặc bữa không màn hình cho dịp đó.",
+     "Chơi thử một trò đông người."
+    ]
+   },
+   "xem_lai": "Đi chơi xa, mình giữ quy tắc nào?",
+   "viec_ve_nha": "Con vẽ tấm biển \"giờ của cả nhà\".",
+   "hay_nham": "Đặt luật ngày nghỉ quá chặt rồi bỏ hẳn. Sửa: giữ một mốc nhỏ, chắc làm được.",
+   "xong_khi": "Kế hoạch có dịp, giờ và trò đã chọn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối: sửa kế hoạch",
+   "muc_tieu": "Cả nhà đếm số tối đã giữ và chốt kế hoạch mới.",
+   "khoi_dong": "Bày tờ hẹn, lịch dấu sao và hũ việc ra bàn.",
+   "bai_moi": [
+    "Mốc 20 trên 28 tối là gợi ý, ít hơn thì xem vướng đâu.",
+    "Hỏi cả ngủ, ăn cơm, trò chuyện có khác gì không.",
+    "Xem lại kế hoạch đầu năm học, đầu hè."
+   ],
+   "luyen": {
+    "ten": "Họp nhìn lại",
+    "lam": [
+     "Đếm số tối đã tô trong 4 tuần.",
+     "Mỗi người nói điều muốn giữ, điều muốn đổi.",
+     "Viết kế hoạch mới và hẹn ngày xem lại."
+    ]
+   },
+   "xem_lai": "Giờ không màn hình cho con được điều gì?",
+   "viec_ve_nha": "Dán kế hoạch mới thay tờ cũ.",
+   "hay_nham": "Hứa rằng giữ nếp là con sẽ học giỏi. Sửa: chỉ nói điều nhà mình thật sự thấy.",
+   "xong_khi": "Có số tối đã đếm, kế hoạch mới và ngày hẹn.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "How to Make a Family Media Use Plan, AAP",
+   "vai_tro": "chinh",
+   "link": "https://www.healthychildren.org/English/family-life/media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
+   "lay_gi": "Quy tắc chung, chỗ không màn hình, kế hoạch cả người lớn, xem lại định kỳ."
+  },
+  {
+   "ten": "Healthy Sleep Habits, AAP",
+   "vai_tro": "doi_chieu",
+   "link": "https://healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx",
+   "lay_gi": "Tắt màn hình ít nhất 60 phút trước ngủ, không để trong phòng ngủ."
+  },
+  {
+   "ten": "Family Tech Planners, Common Sense Media",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.commonsensemedia.org/family-tech-planners",
+   "lay_gi": "Kế hoạch khác nhau theo tuổi (theo bản đọc trước đó)."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Tin AAP công bố công cụ Family Media Use Plan, 2016",
+   "link": "https://sciencedaily.com/releases/2016/10/161021121843.htm"
+  }
+ ],
+ "ai_soan": "Trò chơi, cách đếm tối, trạm sạc, mốc số tối, các buổi kiểm tra, số buổi và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Sạc máy trên mặt phẳng cứng, thoáng. Không sạc trên giường, dưới gối, trong hộp đậy kín.",
+   "Dây sạc và ổ điện để xa tầm em nhỏ.",
+   "Đi dạo buổi tối thì người lớn đi cùng, đi chỗ sáng và quen.",
+   "Không đọc trộm tin nhắn, không giật máy khỏi tay con."
+  ],
+  "dung_khi": [
+   "Cất máy thành giằng co, la hét: tạm dừng, nói chuyện lại lúc mọi người bình tĩnh.",
+   "Con sợ hay giấu giếm vì tin nhắn, hình ảnh hoặc người lạ trên mạng: nghe, không mắng, gọi 111 nếu lo con bị hại.",
+   "Con buồn lâu, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: ở bên con, đưa con gặp bác sĩ ngay."
+  ],
+  "ghi_chu": "Giữ một máy bật chuông cho cuộc gọi khẩn. Thiết bị y tế hay ứng dụng theo dõi bệnh không phải cất."
+ },
+ "kiem_nguon": "Khóa chính là hướng dẫn lập kế hoạch gia đình, không chia buổi, không ghi phút. Giáo án theo ba bước đặt quy tắc, kế hoạch từng người, xem lại; mốc 60 phút trước ngủ lấy từ trang giấc ngủ của cùng đơn vị. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

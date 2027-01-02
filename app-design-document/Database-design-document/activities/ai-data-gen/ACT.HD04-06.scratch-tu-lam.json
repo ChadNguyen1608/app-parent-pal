@@ -1,0 +1,537 @@
+{
+ "ma": "GA-HD04-06-tu-lam-1",
+ "bien_the": "HD04-06:tu_lam",
+ "ten": "Lập trình Scratch, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con ghép các khối lệnh màu để nhân vật đi, nói, nhảy. Từ đó con làm truyện tương tác và trò chơi nhỏ.",
+  "lich_su": "Scratch ra mắt năm 2007, là dự án của phòng thí nghiệm MIT Media Lab (Mỹ), hướng chủ yếu tới trẻ 8–16 tuổi.",
+  "vi_sao": "Con làm ra sản phẩm của mình, chạy thử thấy ngay kết quả và tập tự tìm chỗ sai.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút để vẽ ý tưởng và ghi sổ dự án.",
+    "choi_voi": "Con làm, bố mẹ hỏi chuyện."
+   },
+   {
+    "kieu": "Online (từ 8 tuổi)",
+    "can": "Máy tính, chuột, mạng. Trang Scratch chọn tiếng Việt; tài khoản nếu cần thì bố mẹ lập.",
+    "choi_voi": "Một mình, người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động, vẽ ý trên giấy",
+   "phut": {
+    "8–9": 7,
+    "10–13": 5,
+    "14–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–9": 8,
+    "10–13": 8,
+    "14–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập trên máy",
+   "phut": {
+    "8–9": 23,
+    "10–13": 25,
+    "14–18": 38
+   }
+  },
+  {
+   "phan": "Xem lại, lưu bài, giãn người",
+   "phut": {
+    "8–9": 7,
+    "10–13": 7,
+    "14–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 9,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ ngồi cùng lúc mở máy và lưu bài. Nghỉ mắt giữa buổi."
+  },
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự làm, làm thêm phần \"Từ 10 tuổi\" hoặc \"Từ 12 tuổi\"."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Đứng dậy nghỉ 5 phút ở giữa. Làm thêm phần \"Từ 14 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra ngay thì sang chặng sau. Đã biết Scratch thì bắt đầu từ chặng 2.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen khối lệnh và kể chuyện",
+   "giai_doan": "HD04-06:tu_lam#1",
+   "muc_tieu": "Con cho nhân vật đi, nói, đổi trang phục theo thứ tự.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Nghịch tự do: thử một khối chưa dùng và kể nó làm gì.",
+   "xong_khi": "Con tự làm được hoạt cảnh có 2 nhân vật nói chuyện theo lượt."
+  },
+  {
+   "so": 2,
+   "ten": "Trò chơi nhỏ",
+   "giai_doan": "HD04-06:tu_lam#2",
+   "muc_tieu": "Con dùng lặp, điều kiện và điểm số để làm trò chơi.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Chơi thử trò mình làm, mời người nhà góp ý.",
+   "xong_khi": "Con có trò chơi đếm điểm, người nhà chơi được."
+  },
+  {
+   "so": 3,
+   "ten": "Dự án của riêng con",
+   "giai_doan": "HD04-06:tu_lam#3",
+   "muc_tieu": "Con tự lên ý, chia phần, làm và trình bày một dự án.",
+   "buoi": [
+    11,
+    14
+   ],
+   "buoi_choi": "Vẽ thêm nhân vật, thu âm thanh đồ vật cho dự án.",
+   "xong_khi": "Dự án chạy 3 lần liền không lỗi lớn và con giải thích được từng phần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Điều bất ngờ đầu tiên",
+   "muc_tieu": "Con mở Scratch, làm nhân vật làm một việc bất ngờ và lưu bài.",
+   "khoi_dong": "Hỏi con thích làm gì: trò chơi, truyện hay hoạt hình. Ghi vào sổ.",
+   "bai_moi": [
+    "Bên trái là kho khối lệnh, giữa là chỗ ghép, bên phải là sân khấu.",
+    "Kéo khối ra, ghép lại, bấm vào để chạy thử.",
+    "Lưu bài về máy hoặc vào tài khoản bố mẹ lập."
+   ],
+   "luyen": {
+    "ten": "10 phút khám phá",
+    "lam": [
+     "Bố mẹ mở trang Scratch, chọn tiếng Việt.",
+     "Con tự thử khối, làm chú mèo làm một điều bất ngờ.",
+     "Đặt tên dự án, lưu, đóng rồi mở lại."
+    ]
+   },
+   "xem_lai": "Con phát hiện khối nào hay nhất?",
+   "viec_ve_nha": "Vẽ ra giấy một nhân vật muốn đưa vào Scratch.",
+   "hay_nham": "Tắt máy khi chưa lưu. Sửa: đặt thói quen lưu trước khi đứng dậy.",
+   "xong_khi": "Con mở lại được dự án vừa lưu.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Giới thiệu về con",
+   "muc_tieu": "Con làm dự án nói về sở thích của mình.",
+   "khoi_dong": "Vẽ nhanh 3 thứ con thích.",
+   "bai_moi": [
+    "Nhân vật và phông nền chọn từ thư viện hoặc tự vẽ.",
+    "Khối nói làm hiện lời thoại trong vài giây.",
+    "Khối bắt đầu khi bấm cờ xanh đặt trên cùng."
+   ],
+   "luyen": {
+    "ten": "Trang của mình",
+    "lam": [
+     "Chọn phông nền và một nhân vật.",
+     "Cho nhân vật chào bằng biệt danh và kể 2 sở thích.",
+     "Thêm một đồ vật, bấm vào thì nó phản ứng."
+    ]
+   },
+   "xem_lai": "Người xem biết gì về con qua dự án?",
+   "viec_ve_nha": "Cho một người trong nhà bấm thử.",
+   "hay_nham": "Các câu nói hiện cùng lúc rồi mất. Sửa: xếp các khối nói nối tiếp trong một chuỗi.",
+   "xong_khi": "Bấm cờ xanh thì thấy lời chào và bấm đồ vật thì có phản ứng.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nhân vật biết nhảy",
+   "muc_tieu": "Con ghép chuỗi lệnh đi, đổi trang phục và lặp.",
+   "khoi_dong": "Con nhảy một đoạn ngắn, kể lại từng động tác.",
+   "bai_moi": [
+    "Thứ tự khối là thứ tự máy làm.",
+    "Đổi trang phục liên tục tạo cảm giác cử động.",
+    "Khối lặp làm một đoạn chạy nhiều lần."
+   ],
+   "luyen": {
+    "ten": "Vũ công",
+    "lam": [
+     "Chọn nhân vật có ít nhất 2 trang phục.",
+     "Ghép: đi, chờ, đổi trang phục, đi lùi.",
+     "Bọc vào khối lặp 10 lần, thêm nhạc.",
+     "Từ 10 tuổi: cho hai nhân vật nhảy cùng lúc."
+    ]
+   },
+   "xem_lai": "Bỏ khối chờ thì chuyện gì xảy ra?",
+   "viec_ve_nha": "Vẽ điệu nhảy mới bằng 4 hình người que.",
+   "hay_nham": "Nhân vật trôi khỏi sân khấu. Sửa: thêm khối đưa về chỗ cũ ở đầu chuỗi.",
+   "xong_khi": "Điệu nhảy chạy đúng và lặp lại được.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Hai nhân vật trò chuyện",
+   "muc_tieu": "Con cho hai nhân vật nói theo lượt và đổi cảnh.",
+   "khoi_dong": "Bố mẹ và con đóng một đoạn đối thoại 4 câu.",
+   "bai_moi": [
+    "Cách một: nhân vật này chờ vài giây trong lúc nhân vật kia nói.",
+    "Cách hai: gửi tin nhắn ngầm giữa các nhân vật để báo tới lượt.",
+    "Đổi phông nền để sang cảnh mới."
+   ],
+   "luyen": {
+    "ten": "Màn kịch ngắn",
+    "lam": [
+     "Viết 4 câu thoại ra giấy.",
+     "Ghép lệnh cho từng nhân vật, chạy thử.",
+     "Thêm cảnh thứ hai.",
+     "Từ 12 tuổi: đổi hết sang cách gửi tin nhắn."
+    ]
+   },
+   "xem_lai": "Cách nào dễ sửa khi thêm một câu thoại?",
+   "viec_ve_nha": "Nghĩ một cái kết khác cho truyện.",
+   "hay_nham": "Hai nhân vật nói chồng lên nhau. Sửa: cộng số giây chờ đúng bằng thời gian người kia nói.",
+   "xong_khi": "Bốn câu thoại hiện lần lượt, không đè nhau.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự làm một hoạt cảnh và vừa chạy vừa giải thích.",
+   "khoi_dong": "Chọn đề: chuyện ở lớp, ở chợ hoặc trong khu vườn tưởng tượng.",
+   "bai_moi": [
+    "Lên kế hoạch 3 ô tranh: mở đầu, sự việc, kết.",
+    "Làm xong từng ô rồi chạy thử."
+   ],
+   "luyen": {
+    "ten": "Truyện của con",
+    "lam": [
+     "Vẽ 3 ô tranh.",
+     "Làm hoạt cảnh có 2 nhân vật, di chuyển, nói và đổi trang phục.",
+     "Lưu, đóng, mở lại.",
+     "Chạy cho bố mẹ xem và chỉ từng đoạn lệnh."
+    ]
+   },
+   "xem_lai": "Đoạn nào con tự hào nhất, vì sao?",
+   "viec_ve_nha": "Ghi vào sổ một điều muốn học tiếp.",
+   "hay_nham": "Mải chọn hình nên chưa kịp làm lệnh. Sửa: cho 5 phút chọn hình rồi ghép lệnh.",
+   "xong_khi": "Hoạt cảnh chạy từ đầu đến cuối và con giải thích được khi bố mẹ hỏi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Thợ bắt lỗi",
+   "muc_tieu": "Con tìm và sửa 3 lỗi bố mẹ tạo ra trong dự án cũ.",
+   "khoi_dong": "Bố mẹ đọc công thức pha nước chanh sai thứ tự, con sửa.",
+   "bai_moi": [
+    "Nói ra: con muốn gì, máy đang làm gì.",
+    "Tách một đoạn ngắn ra, bấm chạy riêng.",
+    "Mỗi lần sửa một chỗ."
+   ],
+   "luyen": {
+    "ten": "Ba con bọ",
+    "lam": [
+     "Làm một bản sao dự án cũ.",
+     "Bố mẹ đổi thứ tự khối, đổi số hoặc bỏ khối bắt đầu.",
+     "Con tìm, sửa, kể cách tìm.",
+     "Bố mẹ không cầm chuột sửa hộ."
+    ]
+   },
+   "xem_lai": "Lỗi nào khó thấy nhất?",
+   "viec_ve_nha": "Ghi 2 mẹo bắt lỗi vào sổ.",
+   "hay_nham": "Xóa hết làm lại. Sửa: giữ nguyên, thử từng đoạn để khoanh chỗ sai.",
+   "xong_khi": "Sửa được cả 3 lỗi, được gợi ý nhiều nhất 1 lần mỗi lỗi.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Điều khiển bằng phím",
+   "muc_tieu": "Con cho nhân vật đi theo 4 phím mũi tên trong mê cung.",
+   "khoi_dong": "Vẽ mê cung đơn giản trên giấy, đi bằng ngón tay.",
+   "bai_moi": [
+    "Khối sự kiện bấm phím làm lệnh chạy khi có phím.",
+    "Vị trí trên sân khấu tính theo hai số ngang và dọc.",
+    "Mê cung là phông nền con tự vẽ."
+   ],
+   "luyen": {
+    "ten": "Vào mê cung",
+    "lam": [
+     "Vẽ phông mê cung, đường đi rộng.",
+     "Thu nhỏ nhân vật.",
+     "Gắn lệnh cho 4 phím.",
+     "Đặt chỗ xuất phát khi bấm cờ xanh."
+    ]
+   },
+   "xem_lai": "Phím lên làm số nào thay đổi?",
+   "viec_ve_nha": "Thiết kế mê cung thứ hai trên giấy.",
+   "hay_nham": "Đường quá hẹp nên đi không lọt. Sửa: vẽ lại đường rộng gấp đôi nhân vật.",
+   "xong_khi": "Nhân vật đi được cả 4 hướng và về chỗ xuất phát.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Chạm tường thì quay về",
+   "muc_tieu": "Con dùng điều kiện để đặt luật cho mê cung.",
+   "khoi_dong": "Trò \"nếu chạm vạch thì về chỗ cũ\" trên sàn trống.",
+   "bai_moi": [
+    "Khối \"nếu\" kiểm tra một điều, đúng thì mới làm.",
+    "Khối cảm biến nhận ra chạm màu hay chạm nhân vật khác.",
+    "Đặt điều kiện trong vòng lặp mãi để máy kiểm tra liên tục."
+   ],
+   "luyen": {
+    "ten": "Luật chơi",
+    "lam": [
+     "Nếu chạm màu tường thì về xuất phát.",
+     "Thêm đích, chạm đích thì báo thắng.",
+     "Từ 10 tuổi: thêm một vật cản tự di chuyển."
+    ]
+   },
+   "xem_lai": "Vì sao điều kiện phải được kiểm tra liên tục?",
+   "viec_ve_nha": "Nghĩ thêm một luật cho trò chơi.",
+   "hay_nham": "Để khối \"nếu\" ngoài vòng lặp nên chỉ kiểm tra một lần. Sửa: kéo vào trong vòng lặp mãi.",
+   "xong_khi": "Chạm tường thì về, chạm đích thì thắng.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Điểm và thời gian",
+   "muc_tieu": "Con dùng biến để tính điểm trong trò chơi.",
+   "khoi_dong": "Nhìn bảng tỷ số một trận bóng, nói số nào đổi khi nào.",
+   "bai_moi": [
+    "Biến là hộp có tên giữ một con số.",
+    "Đặt về 0 khi bắt đầu, cộng thêm khi có việc xảy ra.",
+    "Có luật thắng và luật thua thì trò chơi có đích."
+   ],
+   "luyen": {
+    "ten": "Nhặt sao",
+    "lam": [
+     "Tạo biến \"điểm\".",
+     "Chạm ngôi sao thì cộng 1, sao nhảy tới chỗ ngẫu nhiên.",
+     "Đủ 5 điểm thì thắng.",
+     "Từ 12 tuổi: thêm đồng hồ đếm lùi, hết giờ thì thua."
+    ]
+   },
+   "xem_lai": "Vì sao phải đặt điểm về 0?",
+   "viec_ve_nha": "Hỏi người nhà muốn trò chơi dễ hơn hay khó hơn.",
+   "hay_nham": "Một lần chạm cộng nhiều điểm. Sửa: cho sao nhảy đi ngay sau khi cộng.",
+   "xong_khi": "Mỗi sao cộng đúng 1 điểm và đủ 5 thì thắng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con hoàn thiện trò chơi, cho người khác chơi và sửa theo góp ý.",
+   "khoi_dong": "Viết luật chơi trong 2 câu.",
+   "bai_moi": [
+    "Người chơi mới chưa biết luật, cần màn hướng dẫn.",
+    "Thử 3 tình huống: thắng, thua, chơi lại."
+   ],
+   "luyen": {
+    "ten": "Ngày chơi thử",
+    "lam": [
+     "Thêm câu hướng dẫn lúc mở đầu.",
+     "Tự thử 3 tình huống.",
+     "Mời người nhà chơi, con chỉ đứng xem.",
+     "Sửa một chỗ theo góp ý. Từ 14 tuổi: gom đoạn lặp thành khối riêng tự đặt tên."
+    ]
+   },
+   "xem_lai": "Người chơi vướng ở đâu?",
+   "viec_ve_nha": "Ghi một ý cho dự án riêng.",
+   "hay_nham": "Chơi lại mà điểm cũ còn. Sửa: đặt lại mọi biến và vị trí khi bấm cờ xanh.",
+   "xong_khi": "Người nhà chơi hết một lượt, điểm đếm đúng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chọn ý và chia phần",
+   "muc_tieu": "Con có bản kế hoạch chia dự án thành ít nhất 3 phần.",
+   "khoi_dong": "Xem lại sổ, chọn 3 ý tưởng, giữ 1.",
+   "bai_moi": [
+    "Nghĩ ai sẽ dùng và họ làm gì được với dự án.",
+    "Chia phần: mở đầu, phần chơi chính, kết thúc.",
+    "Làm bản nhỏ chạy được trước."
+   ],
+   "luyen": {
+    "ten": "Bản vẽ dự án",
+    "lam": [
+     "Vẽ các màn hình chính.",
+     "Ghi nhân vật, luật, biến cần dùng.",
+     "Từ 12 tuổi: viết các bước xử lý ra giấy trước khi ghép khối.",
+     "Từ 14 tuổi: nêu người dùng thật và hỏi họ cần gì."
+    ]
+   },
+   "xem_lai": "Phần nào làm được ngay, phần nào cần học thêm?",
+   "viec_ve_nha": "Hỏi một người xem ý tưởng có dễ hiểu không.",
+   "hay_nham": "Ý quá lớn. Sửa: giữ một màn chơi, phần còn lại để làm sau.",
+   "xong_khi": "Kế hoạch có 3 phần và thứ tự làm.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Làm bản chạy được",
+   "muc_tieu": "Con làm xong phần chơi chính.",
+   "khoi_dong": "Đọc lại kế hoạch, đánh dấu việc hôm nay.",
+   "bai_moi": [
+    "Xong một phần là chạy thử và lưu.",
+    "Bí thì xem lại bài cũ hoặc dự án mẫu, hiểu rồi mới dùng.",
+    "Đặt tên biến, tên nhân vật rõ nghĩa."
+   ],
+   "luyen": {
+    "ten": "Phần chính",
+    "lam": [
+     "Ghép lệnh cho nhân vật chính.",
+     "Thêm luật hoặc điểm.",
+     "Chạy thử, sửa lỗi đầu tiên.",
+     "Từ 14 tuổi: xử lý trường hợp người dùng gõ sai khi được hỏi."
+    ]
+   },
+   "xem_lai": "Con đang kẹt ở đâu, đã thử gì?",
+   "viec_ve_nha": "Ghi việc còn lại thành danh sách.",
+   "hay_nham": "Chép nguyên đoạn mẫu mà không hiểu. Sửa: nói được từng khối làm gì thì mới giữ.",
+   "xong_khi": "Phần chính chạy được, dù còn đơn giản.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Góp ý và sửa",
+   "muc_tieu": "Con nhận 2 góp ý và sửa ít nhất 1 điều.",
+   "khoi_dong": "Con nói trước chỗ mình muốn được góp ý.",
+   "bai_moi": [
+    "Góp ý gồm điều thích, điều chưa hiểu, điều thử thêm.",
+    "Con được chọn sửa gì, vì đây là dự án của con."
+   ],
+   "luyen": {
+    "ten": "Người dùng thử",
+    "lam": [
+     "Mời 1–2 người dùng, con không nhắc miệng.",
+     "Ghi góp ý vào sổ.",
+     "Sửa một điều, thêm phần mở đầu hoặc kết thúc.",
+     "Ghi nguồn hình, nhạc lấy của người khác."
+    ]
+   },
+   "xem_lai": "Góp ý nào con không làm theo, vì sao?",
+   "viec_ve_nha": "Tập giới thiệu dự án trong 2 phút.",
+   "hay_nham": "Nghe góp ý rồi buồn, muốn bỏ. Sửa: chỉ chọn một việc nhỏ và làm ngay.",
+   "xong_khi": "Có ít nhất 1 thay đổi nhờ người dùng thử.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: buổi ra mắt",
+   "muc_tieu": "Con trình bày dự án và đoạn lệnh quan trọng cho cả nhà.",
+   "khoi_dong": "Chạy thử 3 lần trước giờ ra mắt.",
+   "bai_moi": [
+    "Giới thiệu: làm cho ai, chơi thế nào, khó nhất ở đâu.",
+    "Nhìn lại giúp chọn việc học tiếp."
+   ],
+   "luyen": {
+    "ten": "Ra mắt",
+    "lam": [
+     "Tuổi 8–9: nhân vật di chuyển, kể chuyện theo bước, lưu và mở lại.",
+     "Tuổi 10–11: có lặp, rẽ nhánh, biến điểm, luật thắng thua.",
+     "Tuổi 12–14: thử 3 tình huống, giải thích từng phần.",
+     "Tuổi 15–18: có khối riêng tự đặt, xử lý nhập sai, được người dùng thật thử."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, con tự làm được thêm việc gì?",
+   "viec_ve_nha": "Lưu bản cuối, ghi một ý cho dự án sau.",
+   "hay_nham": "Sửa thêm ngay trước giờ ra mắt rồi hỏng. Sửa: giữ một bản sao đã chạy tốt.",
+   "xong_khi": "Dự án chạy trước cả nhà và con trả lời được 2 câu hỏi.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Creative Computing curriculum guide 2011, ScratchEd, Harvard",
+   "vai_tro": "chinh",
+   "link": "https://scratched.gse.harvard.edu/sites/default/files/curriculumguide-v20110923.pdf",
+   "lay_gi": "Thứ tự: làm quen, giới thiệu bản thân, nhảy, truyện, bắt lỗi, mê cung, dự án cuối."
+  },
+  {
+   "ten": "Creative Computing Curriculum, các đơn vị mới",
+   "vai_tro": "doi_chieu",
+   "link": "https://scratched.gse.harvard.edu/guide/curriculum.html",
+   "lay_gi": "Tên hoạt động theo đơn vị: trò chơi, điểm số, góp ý, trình diễn."
+  },
+  {
+   "ten": "Introduction to Scratch, Code Club",
+   "vai_tro": "doi_chieu",
+   "link": "https://codeclub.org/en/learn-code",
+   "lay_gi": "Lộ trình từ 8 tuổi, buổi 60 phút, học qua dự án."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Scratch Online Community, MIT Media Lab",
+   "link": "https://www.media.mit.edu/projects/scratch-online-community/overview/"
+  }
+ ],
+ "ai_soan": "Bài tập từng bước, mức theo tuổi, buổi điểm và thời gian, buổi kiểm tra, số phút và số tuần, phần an toàn mạng.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bố mẹ lập tài khoản, giữ mật khẩu và email. Tên tài khoản không chứa tên thật.",
+   "Chưa cần chia sẻ dự án. Muốn chia sẻ thì bố mẹ xem cùng trước.",
+   "Không nhắn tin riêng, không bấm liên kết lạ, không hẹn gặp ai quen trên mạng.",
+   "Cứ 20 phút nhìn xa khoảng 6 mét trong 20 giây.",
+   "Màn hình ngang tầm mắt hoặc thấp hơn một chút, đủ sáng.",
+   "Âm thanh để nhỏ vừa nghe."
+  ],
+  "dung_khi": [
+   "Con mỏi mắt, nhức đầu, đau cổ tay: nghỉ, đứng dậy. Còn đau nhiều ngày thì đi khám.",
+   "Con cáu, đập chuột, sắp khóc vì lỗi: nghỉ 5 phút, quay lại với một phần nhỏ hơn.",
+   "Con gặp nội dung khiến con sợ hoặc có người lạ hỏi chuyện riêng: đóng lại, kể bố mẹ. Con không có lỗi.",
+   "Quá giờ đã hẹn: lưu bài rồi tắt máy."
+  ],
+  "ghi_chu": "Ngồi máy không quá 45 phút liền. Không đăng tên thật, trường, địa chỉ, ảnh hay giọng nói lên mạng."
+ },
+ "kiem_nguon": "Khóa chính bản 2011 có 20 buổi, mỗi buổi 60 phút, không ghi tuổi. Rút còn 14 buổi, giữ thứ tự, và rút phút cho trẻ nhỏ. Giao diện Scratch đã đổi từ đó; bản mới hơn không mở được. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,477 @@
+{
+ "ma": "GA-HD02-17-mac-dinh-1",
+ "bien_the": "HD02-17:mac_dinh",
+ "ten": "Viết thư, nhắn tin cho người thân, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con viết thư hoặc tin nhắn thật cho ông bà, họ hàng, thầy cô hay bạn ở xa. Con học đủ các phần, đọc lại, gửi đi và trả lời.",
+  "lich_su": "Con người đã gửi thư cho nhau từ rất lâu. Năm 1874, Liên minh Bưu chính Thế giới được lập để việc gửi thư giữa các nước thống nhất hơn.",
+  "vi_sao": "Con tập viết cho một người đọc thật, nghĩ xem người đó cần biết gì. Đây cũng là dịp giữ liên lạc với người thân.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, bút màu, phong bì, tem nếu gửi bưu điện.",
+    "choi_voi": "Con viết một mình. Bố mẹ giúp chọn người nhận và gửi."
+   },
+   {
+    "kieu": "Online (khi người nhận ở xa)",
+    "can": "Tin nhắn hoặc thư điện tử bằng tài khoản của bố mẹ, theo tuổi tối thiểu của dịch vụ.",
+    "choi_voi": "Bố mẹ ngồi cùng khi gửi với trẻ dưới 13 tuổi."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–10": 2,
+    "11–14": 3,
+    "15–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–10": 4,
+    "11–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–10": 7,
+    "11–14": 9,
+    "15–18": 9
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "7–10": 2,
+    "11–14": 3,
+    "15–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 10,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thư 4–8 câu, có thể kèm hình vẽ. Thư dài thì chia hai lần viết."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 20,
+   "phut_it_nhat": 12,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Nói rõ mục đích, chọn xưng hô, tự sửa trước khi gửi."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thêm thư trang trọng và thư điện tử."
+  }
+ ],
+ "qua_som": "Con làm đủ việc trong buổi kiểm tra từ sớm thì sang chặng sau. Chưa đủ thì viết thêm một lá thư nữa.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Lá thư đầu tiên",
+   "giai_doan": "HD02-17:mac_dinh#1",
+   "muc_tieu": "Con viết được một lá thư ngắn có lời chào, nội dung và tên mình.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Vẽ thiệp, làm con tem giả hoặc gấp phong bì.",
+   "xong_khi": "Con có một lá thư đủ phần, người nhận đọc hiểu."
+  },
+  {
+   "so": 2,
+   "ten": "Lên ý, viết, sửa và gửi",
+   "giai_doan": "HD02-17:mac_dinh#2",
+   "muc_tieu": "Con tự lên ý, viết nháp, sửa và gửi thư.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Chơi bưu điện trong nhà: mỗi người bỏ mẩu thư vào hộp.",
+   "xong_khi": "Một lá thư do con tự soát đã được gửi đi."
+  },
+  {
+   "so": 3,
+   "ten": "Viết theo người nhận và hoàn cảnh",
+   "giai_doan": "HD02-17:mac_dinh#3",
+   "muc_tieu": "Con chọn đúng giọng cho tin nhắn, thư hỏi thăm và thư xin phép.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Mỗi tuần viết một mẩu nhắn cho người trong nhà.",
+   "xong_khi": "Con viết được một thư và một tin nhắn cho hai người khác nhau."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chọn người nhận",
+   "muc_tieu": "Con chọn được người muốn viết và một điều muốn kể.",
+   "khoi_dong": "Kể tên những người con nhớ hoặc muốn cảm ơn.",
+   "bai_moi": [
+    "Thư là nói chuyện với một người không ở trước mặt.",
+    "Mỗi người nhận muốn biết những điều khác nhau."
+   ],
+   "luyen": {
+    "ten": "Danh sách người thân",
+    "lam": [
+     "Con ghi 3 người.",
+     "Cạnh mỗi người ghi một điều muốn kể hoặc hỏi.",
+     "Khoanh một người cho lá thư đầu."
+    ]
+   },
+   "xem_lai": "Vì sao con chọn người này?",
+   "viec_ve_nha": "Hỏi bố mẹ một chuyện về người đó.",
+   "hay_nham": "Bố mẹ chọn hộ người nhận. Sửa: đưa vài lựa chọn, để con quyết.",
+   "xong_khi": "Con chọn được 1 người và 1 điều muốn nói.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Các phần của lá thư",
+   "muc_tieu": "Con chỉ được ngày, lời chào, nội dung, lời kết, tên.",
+   "khoi_dong": "Mỗi người nói một câu chào khác nhau.",
+   "bai_moi": [
+    "Đầu thư: nơi viết, ngày, lời chào người nhận.",
+    "Giữa thư: điều muốn kể và câu hỏi thăm.",
+    "Cuối thư: lời chúc và tên mình. Tái bút là ý nhớ thêm."
+   ],
+   "luyen": {
+    "ten": "Ghép mảnh thư",
+    "lam": [
+     "Bố mẹ viết một thư mẫu 5 câu, cắt rời từng phần.",
+     "Con xếp lại đúng thứ tự.",
+     "Con gọi tên từng phần."
+    ]
+   },
+   "xem_lai": "Thiếu phần nào thì người nhận khó hiểu nhất?",
+   "viec_ve_nha": "Tìm một tin nhắn hoặc thiệp ở nhà, chỉ lời chào.",
+   "hay_nham": "Bắt thuộc lòng một mẫu. Sửa: giữ khung, lời là của con.",
+   "xong_khi": "Con xếp đúng và gọi tên được ít nhất 3 phần.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Viết chung một lá thư cảm ơn",
+   "muc_tieu": "Con cùng bố mẹ viết thư cho một người đã giúp con.",
+   "khoi_dong": "Con kể một lần được ai giúp.",
+   "bai_moi": [
+    "Nói việc cụ thể: người đó đã làm gì.",
+    "Nói điều đó giúp con thế nào."
+   ],
+   "luyen": {
+    "ten": "Hai người một bút",
+    "lam": [
+     "Con nói, bố mẹ viết lời chào.",
+     "Con tự viết 2 câu nội dung. Trẻ lớn viết cả đoạn.",
+     "Cùng đọc to, con ký tên."
+    ]
+   },
+   "xem_lai": "Câu nào nghe giống lời con nhất?",
+   "viec_ve_nha": "Đưa hoặc gửi lá thư cho người nhận.",
+   "hay_nham": "Bố mẹ sửa câu con thành câu người lớn. Sửa: giữ nguyên lời, chỉ hỏi \"Ý con là gì?\"",
+   "xong_khi": "Thư có lời cảm ơn cho một việc cụ thể.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự viết một thư ngắn đủ phần.",
+   "khoi_dong": "Con nhắc tên các phần lá thư.",
+   "bai_moi": [
+    "Viết xong thì đọc to một lần.",
+    "Đầu câu viết hoa, cuối câu có dấu chấm."
+   ],
+   "luyen": {
+    "ten": "Thư tự viết",
+    "lam": [
+     "Con viết 4–5 câu cho người đã chọn ở buổi 1.",
+     "Con tự kiểm: có lời chào, có tên mình.",
+     "Bố mẹ đọc khi con cho phép, hỏi lại chỗ chưa hiểu, không chữa lên giấy."
+    ]
+   },
+   "xem_lai": "Con thích câu nào trong thư?",
+   "viec_ve_nha": "Cất thư vào hộp, chờ học gửi ở chặng 2.",
+   "hay_nham": "Chấm lỗi chính tả trên thư. Sửa: để con tự đọc soát.",
+   "xong_khi": "Thư có lời chào, ít nhất 4 câu và tên con.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Lên ý trước khi viết",
+   "muc_tieu": "Con có dàn ý ai, việc gì, khi nào.",
+   "khoi_dong": "Con kể miệng chuyện vui nhất tuần trong 1 phút.",
+   "bai_moi": [
+    "Vẽ ô giữa ghi người nhận, ba ô quanh ghi ba ý.",
+    "Người ở xa chưa biết gì, cần kể đủ."
+   ],
+   "luyen": {
+    "ten": "Sơ đồ ba ô",
+    "lam": [
+     "Chọn một chuyện của mình.",
+     "Ghi ai, việc gì, khi nào vào ô.",
+     "Thêm một câu hỏi dành cho người nhận."
+    ]
+   },
+   "xem_lai": "Người nhận sẽ tò mò điều gì?",
+   "viec_ve_nha": "Chụp hoặc vẽ một hình minh họa chuyện, không có mặt người lạ.",
+   "hay_nham": "Viết mọi chuyện một lúc. Sửa: chọn một chuyện chính.",
+   "xong_khi": "Sơ đồ có ít nhất 3 ý và 1 câu hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Viết nháp và xưng hô",
+   "muc_tieu": "Con viết nháp với cách xưng hô hợp người nhận.",
+   "khoi_dong": "Tập xưng hô với ông, cô, bạn thân.",
+   "bai_moi": [
+    "Viết cho ông bà khác viết cho bạn.",
+    "Mỗi đoạn một ý. Từ 11 tuổi: câu đầu nói vì sao viết."
+   ],
+   "luyen": {
+    "ten": "Từ sơ đồ thành thư",
+    "lam": [
+     "Viết lời chào theo người nhận.",
+     "Mỗi ô trong sơ đồ thành 1–2 câu.",
+     "Viết lời chúc và tên."
+    ]
+   },
+   "xem_lai": "Nếu gửi cho bạn thì con đổi chữ nào?",
+   "viec_ve_nha": "Để bản nháp qua một đêm.",
+   "hay_nham": "Dừng giữa chừng để sửa từng chữ. Sửa: viết hết ý rồi mới sửa.",
+   "xong_khi": "Bản nháp đủ mở đầu, nội dung, kết.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Tự soát và sửa",
+   "muc_tieu": "Con tự sửa được ít nhất một chỗ.",
+   "khoi_dong": "Đọc một câu cố tình thiếu ý, con bổ sung.",
+   "bai_moi": [
+    "Đọc to để nghe chỗ lủng củng.",
+    "Soát theo thứ tự: đủ ý, xưng hô, chính tả, dấu câu."
+   ],
+   "luyen": {
+    "ten": "Bút màu soát thư",
+    "lam": [
+     "Con đọc to bản nháp.",
+     "Đánh dấu chỗ muốn đổi và tự sửa.",
+     "Chép sạch, từ 15 tuổi được đánh máy."
+    ]
+   },
+   "xem_lai": "Sửa xong, câu nào hay hơn?",
+   "viec_ve_nha": "Hỏi cô hoặc tra từ điển một chữ còn phân vân.",
+   "hay_nham": "Bố mẹ chỉ ra hết lỗi. Sửa: con hỏi chỗ nào thì giúp chỗ đó.",
+   "xong_khi": "Con tự tìm và sửa ít nhất 1 chỗ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con hoàn thành và gửi một lá thư.",
+   "khoi_dong": "Đọc lại thư lần cuối.",
+   "bai_moi": [
+    "Phong bì ghi người nhận, người gửi, địa chỉ do bố mẹ kiểm.",
+    "Gửi ảnh chụp thư qua máy bố mẹ cũng được."
+   ],
+   "luyen": {
+    "ten": "Gửi đi thật",
+    "lam": [
+     "Con gấp thư, ghi phong bì cho người thân.",
+     "Bố mẹ kiểm địa chỉ.",
+     "Cùng đem gửi hoặc bấm gửi.",
+     "Ghi ngày gửi vào sổ."
+    ]
+   },
+   "xem_lai": "Con đoán người nhận sẽ nói gì?",
+   "viec_ve_nha": "Hẹn ngày hỏi thăm xem thư đến chưa.",
+   "hay_nham": "Gửi khi chưa đọc lại. Sửa: đọc một lượt rồi mới dán.",
+   "xong_khi": "Thư đã gửi, có đủ chào, nội dung, kết và tên.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Tin nhắn cho người lớn",
+   "muc_tieu": "Con nhắn một tin ngắn, lịch sự, đủ ý.",
+   "khoi_dong": "So tin \"ok\" với một câu trả lời đầy đủ.",
+   "bai_moi": [
+    "Tin nhắn cũng có chào, việc cần nói và cảm ơn.",
+    "Không viết tắt khó hiểu với người lớn tuổi.",
+    "Đọc lại trước khi bấm gửi."
+   ],
+   "luyen": {
+    "ten": "Sửa tin cụt",
+    "lam": [
+     "Bố mẹ đưa 3 tin cụt, con viết lại.",
+     "Con soạn một tin hỏi thăm thật.",
+     "Bố mẹ xem cùng rồi gửi."
+    ]
+   },
+   "xem_lai": "Tin nhắn khác thư ở chỗ nào?",
+   "viec_ve_nha": "Nhắn một lời chúc cho người thân.",
+   "hay_nham": "Gõ toàn chữ hoa hoặc thật nhiều dấu than. Sửa: viết thường, một dấu là đủ.",
+   "xong_khi": "Tin có lời chào, một việc rõ và tên hoặc cách xưng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Trả lời thư và chia sẻ chuyện khó",
+   "muc_tieu": "Con trả lời đúng điều người kia hỏi.",
+   "khoi_dong": "Đọc lại thư hoặc tin đã nhận.",
+   "bai_moi": [
+    "Trả lời câu hỏi của người kia trước, rồi kể chuyện mình.",
+    "Người kia ốm hay buồn: hỏi thăm, nói con đang nghĩ đến họ."
+   ],
+   "luyen": {
+    "ten": "Thư đáp",
+    "lam": [
+     "Gạch chân các câu hỏi trong thư nhận được. Chưa có thư thì bố mẹ viết một mẩu.",
+     "Viết thư đáp, trả lời từng câu.",
+     "Thêm một câu hỏi mới."
+    ]
+   },
+   "xem_lai": "Người kia sẽ thấy thế nào khi đọc?",
+   "viec_ve_nha": "Gửi thư đáp.",
+   "hay_nham": "Chỉ kể chuyện mình. Sửa: đếm xem đã trả lời đủ câu hỏi chưa.",
+   "xong_khi": "Thư đáp trả lời đủ các câu được hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Xin phép, góp ý, không đồng ý",
+   "muc_tieu": "Con nêu điều mình muốn và lý do một cách lịch sự.",
+   "khoi_dong": "Nói một điều con muốn xin, kèm một lý do.",
+   "bai_moi": [
+    "7–10 tuổi: nói điều con xin và vì sao.",
+    "11–14 tuổi: thêm một đề nghị cụ thể.",
+    "15–18 tuổi: thư điện tử trang trọng có tiêu đề, lời chào, từng đoạn một ý, việc cần người nhận làm."
+   ],
+   "luyen": {
+    "ten": "Thư đề nghị",
+    "lam": [
+     "Chọn việc thật: xin đi chơi, góp ý giờ dùng máy, xin thông tin.",
+     "Viết mục đích ở câu đầu, rồi lý do.",
+     "Đọc lại, bỏ lời trách móc.",
+     "Gửi cho người trong nhà hoặc người thật khi con muốn."
+    ]
+   },
+   "xem_lai": "Nếu là người nhận, con trả lời sao?",
+   "viec_ve_nha": "Nghe phản hồi, ghi lại một điều.",
+   "hay_nham": "Viết khi đang giận. Sửa: để nguội, mai đọc lại rồi gửi.",
+   "xong_khi": "Thư có mục đích và ít nhất 1 lý do, không có lời xúc phạm.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự viết một lá thư thật, đúng mức tuổi mình.",
+   "khoi_dong": "Xem lại lá thư đầu tiên trong hộp.",
+   "bai_moi": [
+    "Tự chọn người nhận và hình thức.",
+    "Dùng danh sách việc theo tuổi để tự kiểm."
+   ],
+   "luyen": {
+    "ten": "Lá thư tự làm trọn",
+    "lam": [
+     "Con tự lên ý, viết, soát và gửi.",
+     "7–8 tuổi: 4–5 câu, chào và tên, viết hoa, dấu chấm. 9–10 tuổi: mở, thân, kết, đủ ai, việc gì, khi nào.",
+     "11–14 tuổi: mục đích ở đầu, xưng hô đúng, có lý do, tự sửa. 15–18 tuổi: đúng thể thức, mỗi đoạn một ý, kết bằng việc cần làm.",
+     "Bố mẹ đánh dấu việc con làm được, không cho điểm."
+    ]
+   },
+   "xem_lai": "So với lá đầu, con làm được thêm điều gì?",
+   "viec_ve_nha": "Chọn một dịp trong tháng tới để viết tiếp.",
+   "hay_nham": "Đòi đủ mọi việc ngay. Sửa: ghi một việc để tập ở lá thư sau.",
+   "xong_khi": "Người nhận hiểu thư mà không phải hỏi lại, và con làm được ít nhất 3 việc của tuổi mình.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Mail Time, dùng truyện để dạy viết thư, ReadWriteThink",
+   "vai_tro": "chinh",
+   "link": "https://www.readwritethink.org/classroom-resources/lesson-plans/mail-using-literature-promote",
+   "lay_gi": "Thứ tự: các phần của thư và viết chung, tự viết và tự kiểm, sửa rồi gửi."
+  },
+  {
+   "ten": "Letters and Learning Genre, lớp 6–8, ReadWriteThink",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.readwritethink.org/classroom-resources/lesson-plans/letters-learning-genre",
+   "lay_gi": "So mức trang trọng, giọng văn theo người nhận."
+  },
+  {
+   "ten": "The Correspondence Project, lớp 9–12, ReadWriteThink",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.readwritethink.org/classroom-resources/lesson-plans/correspondence-project-lesson-letters",
+   "lay_gi": "Thư thân mật và thư trang trọng, tự sửa bản nháp."
+  },
+  {
+   "ten": "Viết thư cho người thân ở lớp 3, ThuVienPhapLuat",
+   "vai_tro": "doi_chieu",
+   "link": "https://thuvienphapluat.vn/phap-luat/viet-mot-buc-thu-ngan-khoang-10-dong-cho-ban-lop-3-viet-duoc-thu-cho-nguoi-than-hay-ban-be-la-yeu-c-103274-202927.html",
+   "lay_gi": "Chương trình lớp 3 có yêu cầu viết thư ngắn, viết tay hoặc thư điện tử."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lịch sử Liên minh Bưu chính Thế giới, UPU",
+   "link": "https://www.upu.int/en/Universal-Postal-Union/About-UPU/History"
+  }
+ ],
+ "ai_soan": "Bài tập từng buổi, phần tin nhắn, thư đáp, thư xin phép, an toàn, cách chia theo tuổi, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bố mẹ biết con gửi cho ai trước khi gửi.",
+   "Bố mẹ không viết đè, không chữa lỗi lên thư của con. Con tự soát và tự sửa.",
+   "Thư là của con. Bố mẹ hỏi trước khi đọc, nhất là với con từ 11 tuổi, trừ khi có dấu hiệu nguy hiểm.",
+   "Không bấm đường dẫn lạ, không trả lời tin xin tiền hay xin mã."
+  ],
+  "dung_khi": [
+   "Có người lạ nhắn, xin ảnh, đòi giữ bí mật hoặc làm con sợ: ngừng trả lời, giữ lại tin, báo bố mẹ. Lo con bị hại thì gọi 111.",
+   "Con mỏi tay, mỏi mắt: nghỉ, viết tiếp hôm khác.",
+   "Con buồn vì chưa được trả lời hoặc đang giận dữ: để thư lại đến mai rồi mới quyết định gửi."
+  ],
+  "ghi_chu": "Chỉ viết cho người cả nhà quen biết. Không gửi địa chỉ, trường lớp, mật khẩu hay ảnh mặt con cho người lạ."
+ },
+ "kiem_nguon": "Khóa chính có 3 tiết 50 phút cho lớp 3–5 tại Mỹ: học các phần thư, tự viết, sửa và gửi. Đã tách thành 8 buổi ngắn ở nhà, thêm 4 buổi từ khóa đối chiếu và AI soạn. Chưa tìm được khóa chia buổi phủ đủ 7–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

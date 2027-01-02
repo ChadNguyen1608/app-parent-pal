@@ -1,0 +1,652 @@
+{
+ "ma": "GA-HD02-24-mac-dinh-1",
+ "bien_the": "HD02-24:mac_dinh",
+ "ten": "Tập đọc âm vần cùng con lớp 1, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi tối bố mẹ cùng con ôn âm, vần đã học ở lớp, ghép thành tiếng và đọc câu ngắn. Giáo án đi theo học kỳ 1, mỗi buổi học ứng với một tuần học âm, vần ở trường.",
+  "lich_su": "Tiếng Việt ngày nay viết bằng chữ quốc ngữ, dùng chữ cái La-tinh. Năm 1651, cuốn từ điển Việt, Bồ, La của Alexandre de Rhodes được in ở Roma.",
+  "vi_sao": "Ôn ngắn và đều giúp con nhớ âm, vần vừa học. Bố mẹ cũng sớm thấy chỗ con còn vướng để trao đổi với cô.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sách Tiếng Việt 1 của con, thẻ chữ tự cắt từ bìa, bảng con hoặc giấy, bút.",
+    "choi_voi": "Bố hoặc mẹ ngồi cùng con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–7": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–7": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–7": 6
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "6–7": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 7,
+   "phut": 15,
+   "phut_it_nhat": 8,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Một buổi học cho âm, vần mới của tuần ở trường, ba buổi ôn. Số tuần thật của chặng đi theo lịch trường, khoảng 3–5 tuần."
+  }
+ ],
+ "qua_som": "Con đọc chắc rồi thì buổi đó rút còn 10 phút, dành thời gian đọc truyện cho vui. Không học trước bài của lớp.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Những âm đầu tiên",
+   "giai_doan": "HD02-24:mac_dinh#1",
+   "muc_tieu": "Con đọc được các âm đã học và ghép thành tiếng.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đi tìm chữ vừa học trên hộp sữa, biển hiệu, lịch treo tường.",
+   "xong_khi": "Con đọc đúng ít nhất 8 trên 10 thẻ âm và ghép được 5 tiếng."
+  },
+  {
+   "so": 2,
+   "ten": "Đủ bộ âm",
+   "giai_doan": "HD02-24:mac_dinh#2",
+   "muc_tieu": "Con đọc được các âm còn lại, kể cả âm viết hai, ba chữ.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Bố mẹ đọc tiếng, con ghép thẻ chữ thật nhanh, đếm xem ghép được mấy tiếng.",
+   "xong_khi": "Con đọc trơn được câu 5–7 tiếng đã học."
+  },
+  {
+   "so": 3,
+   "ten": "Vần đầu tiên",
+   "giai_doan": "HD02-24:mac_dinh#3",
+   "muc_tieu": "Con đọc được vần kết thúc bằng n, m, i, y, o, u, c, t, p đã học.",
+   "buoi": [
+    9,
+    14
+   ],
+   "buoi_choi": "Gia đình tiếng: chọn một vần, thay âm đầu để tạo tiếng mới, ví dụ lan, ban, tan.",
+   "xong_khi": "Con đọc đúng ít nhất 8 trên 10 tiếng có vần đã học."
+  },
+  {
+   "so": 4,
+   "ten": "Vần khó và đọc đoạn ngắn",
+   "giai_doan": "HD02-24:mac_dinh#4",
+   "muc_tieu": "Con đọc được vần có nhiều chữ và đọc đoạn ngắn.",
+   "buoi": [
+    15,
+    20
+   ],
+   "buoi_choi": "Bố mẹ viết mẩu giấy nhắn ngắn, con đọc rồi làm theo, ví dụ lấy cho mẹ cái thìa.",
+   "xong_khi": "Con đọc được một đoạn 3–4 câu đã học và nói được đoạn kể gì."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Âm a, b, c, e, ê",
+   "muc_tieu": "Con đọc 5 âm và ghép được tiếng có hai âm.",
+   "khoi_dong": "Con chỉ các nét, các chữ con đã biết trong tên người nhà.",
+   "bai_moi": [
+    "Đọc từng thẻ: a, b, c, e, ê.",
+    "Ghép phụ âm đứng trước, nguyên âm đứng sau: bờ, a, ba.",
+    "Thêm dấu huyền, dấu sắc: ba, bà, bá."
+   ],
+   "luyen": {
+    "ten": "Ghép thẻ",
+    "lam": [
+     "Bố mẹ đặt thẻ b, con chọn thẻ ghép thành ba, be, bê.",
+     "Con đọc 5 tiếng: ba, bà, bé, bê, cá.",
+     "Cùng đọc câu: Bà bế bé."
+    ]
+   },
+   "xem_lai": "Tiếng nào hôm nay con ghép nhanh nhất?",
+   "viec_ve_nha": "Đọc lại câu cho một người trong nhà nghe.",
+   "hay_nham": "Lẫn e và ê. Sửa: đặt hai thẻ cạnh nhau, chỉ vào cái mũ và đọc chậm từng âm.",
+   "xong_khi": "Con đọc đúng cả 5 thẻ âm, ghép được ít nhất 3 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Âm o, ô, d, đ, ơ",
+   "muc_tieu": "Con phân biệt được o, ô, ơ và d, đ.",
+   "khoi_dong": "Đọc nhanh các thẻ tuần trước.",
+   "bai_moi": [
+    "o, ô, ơ khác nhau ở cái mũ và cái râu.",
+    "đ có thêm nét gạch ngang so với d.",
+    "Nghe rồi chọn: bố mẹ đọc một âm, con giơ đúng thẻ."
+   ],
+   "luyen": {
+    "ten": "Nghe và giơ thẻ",
+    "lam": [
+     "Bố mẹ đọc 10 lượt âm, con giơ thẻ.",
+     "Con ghép: bo, bố, bơ, da, đá.",
+     "Cùng đọc câu: Bé có cờ đỏ."
+    ]
+   },
+   "xem_lai": "Hai âm nào con thấy giống nhau nhất?",
+   "viec_ve_nha": "Tìm trong nhà một thứ bắt đầu bằng âm đ.",
+   "hay_nham": "Đọc o thành ô. Sửa: cho con nhìn miệng bố mẹ khi đọc, rồi đọc lại cặp tiếng bo, bô.",
+   "xong_khi": "Con giơ đúng ít nhất 8 trên 10 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Âm i, k, h, l, u, ư, ch, kh",
+   "muc_tieu": "Con đọc được âm viết bằng hai chữ là ch, kh.",
+   "khoi_dong": "Con rút 5 thẻ cũ bất kỳ và đọc.",
+   "bai_moi": [
+    "ch và kh viết hai chữ nhưng đọc thành một âm.",
+    "k đi với e, ê, i. Còn c đi với a, o, ô, ơ, u, ư.",
+    "Đọc trơn: đọc thầm cách đánh vần rồi nói cả tiếng."
+   ],
+   "luyen": {
+    "ten": "Xếp tiếng vào đúng nhà",
+    "lam": [
+     "Vẽ hai ô c và k trên giấy.",
+     "Con xếp a, o, e, ê, i vào đúng ô rồi đọc tiếng.",
+     "Cùng đọc: Bé đi chợ cá. Bà cho bé khế."
+    ]
+   },
+   "xem_lai": "Khi nào mình viết k?",
+   "viec_ve_nha": "Nghe cô dặn gì thì kể lại cho bố mẹ.",
+   "hay_nham": "Đọc ch thành hai âm rời. Sửa: dán hai chữ lên một thẻ, luôn đọc một lần.",
+   "xong_khi": "Con ghép đúng ít nhất 4 tiếng có ch hoặc kh.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Bố mẹ xem âm nào con đã chắc, âm nào cần ôn.",
+   "khoi_dong": "Con chọn trò ghép thẻ con thích.",
+   "bai_moi": [
+    "Xếp thẻ thành hai chồng: đọc được ngay và còn nghĩ.",
+    "Chồng còn nghĩ được ôn trong các buổi sau."
+   ],
+   "luyen": {
+    "ten": "Đọc thẻ và ghép tiếng",
+    "lam": [
+     "Đưa 10 thẻ âm, con đọc từng thẻ.",
+     "Con tự ghép 5 tiếng và đọc.",
+     "Con đọc một câu ngắn trong sách đã học, rồi nói câu kể gì."
+    ]
+   },
+   "xem_lai": "Âm nào con muốn tập thêm?",
+   "viec_ve_nha": "Dán 2–3 thẻ còn nghĩ lên chỗ con hay nhìn.",
+   "hay_nham": "Nhắc ngay khi con đang nghĩ. Sửa: đợi 5 giây rồi mới giúp.",
+   "xong_khi": "Con đọc đúng ít nhất 8 trên 10 thẻ và ghép được 5 tiếng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Âm m, n, g, gi, gh, nh, ng, ngh",
+   "muc_tieu": "Con chọn đúng g hay gh, ng hay ngh khi ghép tiếng.",
+   "khoi_dong": "Đọc 8 thẻ cũ, ưu tiên thẻ còn nghĩ.",
+   "bai_moi": [
+    "gh và ngh đi với e, ê, i.",
+    "g và ng đi với a, o, ô, ơ, u, ư.",
+    "nh đọc thành một âm."
+   ],
+   "luyen": {
+    "ten": "Ai đi với ai",
+    "lam": [
+     "Đặt thẻ g, gh, ng, ngh thành bốn cột.",
+     "Con xếp e, ê, i, a, o vào cột đúng.",
+     "Đọc: ga, ghế, ngô, nghé. Rồi đọc câu: Nhà bé có nghé."
+    ]
+   },
+   "xem_lai": "e đi với ng hay ngh?",
+   "viec_ve_nha": "Tìm 2 tiếng có nh trong sách của con.",
+   "hay_nham": "Viết nghe thành nge. Sửa: dán tờ nhắc ba chữ e, ê, i cạnh thẻ ngh.",
+   "xong_khi": "Con chọn đúng ít nhất 4 trên 5 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Âm r, s, t, tr, th, ia, ua, ưa",
+   "muc_tieu": "Con đọc được tiếng có ia, ua, ưa.",
+   "khoi_dong": "Bố mẹ đọc 5 tiếng cũ, con ghép thẻ.",
+   "bai_moi": [
+    "ia, ua, ưa là một vần, đọc liền.",
+    "Phân biệt t, th, tr bằng cách nghe cô và bố mẹ đọc chậm.",
+    "r và s đọc theo cách cô dạy, giọng vùng miền có thể khác."
+   ],
+   "luyen": {
+    "ten": "Bộ ba gần giống",
+    "lam": [
+     "Bố mẹ đọc ta, tha, tra, con chỉ đúng thẻ.",
+     "Con ghép: mía, cua, dưa, sữa.",
+     "Đọc câu: Mẹ mua sữa cho bé."
+    ]
+   },
+   "xem_lai": "Tiếng nào khó phân biệt nhất?",
+   "viec_ve_nha": "Gọi tên một loại quả có vần ưa hoặc ua ở nhà.",
+   "hay_nham": "Đọc ua thành u rồi a. Sửa: viết hai chữ sát nhau, đọc một hơi.",
+   "xong_khi": "Con chỉ đúng ít nhất 7 trên 9 lượt t, th, tr.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Âm ph, qu, v, x, y",
+   "muc_tieu": "Con đọc trơn câu có các âm mới.",
+   "khoi_dong": "Thi với chính mình: đọc 10 thẻ, đếm số giây.",
+   "bai_moi": [
+    "ph đọc một âm.",
+    "qu luôn đi liền, không tách chữ q.",
+    "y và i đọc giống nhau, viết theo từ đã học."
+   ],
+   "luyen": {
+    "ten": "Đọc câu từng bước",
+    "lam": [
+     "Con chỉ tay, đọc từng tiếng.",
+     "Đọc lại cả câu liền một hơi.",
+     "Hai câu: Bà ra phố mua quà. Bố chở bé về quê.",
+     "Hỏi: Ai ra phố? Mua gì?"
+    ]
+   },
+   "xem_lai": "Câu vừa rồi kể chuyện gì?",
+   "viec_ve_nha": "Đọc hai câu đó cho người nhà nghe.",
+   "hay_nham": "Đoán tiếng theo tranh. Sửa: che tranh, cho con đánh vần rồi mới mở.",
+   "xong_khi": "Con đọc đúng hai câu và trả lời được 1 câu hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Bố mẹ xem con đọc và viết âm đã học đến đâu.",
+   "khoi_dong": "Con làm cô giáo, đọc thẻ cho bố mẹ ghép.",
+   "bai_moi": [
+    "Ôn lại ba cặp chính tả: c và k, g và gh, ng và ngh.",
+    "Nghe rồi viết: bố mẹ đọc chậm từng tiếng."
+   ],
+   "luyen": {
+    "ten": "Nghe, ghép, đọc",
+    "lam": [
+     "Bố mẹ đọc 5 tiếng, con viết hoặc ghép thẻ.",
+     "Con đọc một câu 5–7 tiếng trong sách đã học.",
+     "Con kể câu đó nói về ai, việc gì."
+    ]
+   },
+   "xem_lai": "Cặp chữ nào con hết nhầm rồi?",
+   "viec_ve_nha": "Cắt thêm thẻ cho những âm còn vướng.",
+   "hay_nham": "Chấm đỏ mọi lỗi chữ. Sửa: chọn một lỗi hay gặp nhất để ôn trong tuần sau.",
+   "xong_khi": "Con ghép đúng ít nhất 4 trên 5 tiếng và đọc trơn được một câu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Vần an, on, en, in, un và vần cùng nhóm",
+   "muc_tieu": "Con ghép âm đầu với vần thành tiếng.",
+   "khoi_dong": "Đọc nhanh các thẻ chữ ghép: ch, nh, th, tr, ngh.",
+   "bai_moi": [
+    "Vần gồm các chữ đọc liền. Đọc vần trước, thêm âm đầu sau.",
+    "Nhóm tuần này: an, ăn, ân, on, ôn, ơn, en, ên, in, un.",
+    "Thay âm đầu để ra tiếng mới."
+   ],
+   "luyen": {
+    "ten": "Máy ghép tiếng",
+    "lam": [
+     "Giữ thẻ vần an ở giữa, lần lượt đặt b, l, đ phía trước.",
+     "Đổi sang on và en, làm lại.",
+     "Đọc câu: Bạn Lan đan len."
+    ]
+   },
+   "xem_lai": "Đổi âm đầu thì tiếng đổi thế nào?",
+   "viec_ve_nha": "Nói 3 tiếng có vần an khi ăn cơm.",
+   "hay_nham": "Lẫn ăn và ân. Sửa: đọc cặp khăn, khân thật chậm, con nhìn miệng.",
+   "xong_khi": "Con ghép và đọc đúng ít nhất 6 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Vần kết thúc bằng m, i, y",
+   "muc_tieu": "Con phân biệt được ai, ay, ây khi nghe.",
+   "khoi_dong": "Chơi máy ghép tiếng với vần tuần trước.",
+   "bai_moi": [
+    "Nhóm vần m: am, ăm, âm, om, ôm, ơm, em, êm, im, um.",
+    "Nhóm vần i, y: ai, ay, ây, oi, ôi, ơi.",
+    "Đọc theo cặp gần giống để nghe chỗ khác."
+   ],
+   "luyen": {
+    "ten": "Nghe rồi chọn",
+    "lam": [
+     "Bố mẹ đọc tai, tay, tây, con chỉ thẻ.",
+     "Con đọc 6 tiếng có vần mới.",
+     "Đọc câu: Em bơi ở bể bơi."
+    ]
+   },
+   "xem_lai": "Tai và tay khác nhau chỗ nào?",
+   "viec_ve_nha": "Chỉ một bộ phận cơ thể và đánh vần tên.",
+   "hay_nham": "Đọc ay thành ai. Sửa: đọc ay ngắn và nhanh, ai kéo hơn, rồi cho con bắt chước.",
+   "xong_khi": "Con chọn đúng ít nhất 5 trên 6 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Vần kết thúc bằng o, u",
+   "muc_tieu": "Con đọc được các vần ui, ưi, ao, eo, au, âu, êu, iu, ưu.",
+   "khoi_dong": "Con bốc 5 thẻ vần cũ và đọc.",
+   "bai_moi": [
+    "Vần o: ao, eo. Vần u: au, âu, êu, iu, ưu.",
+    "Thêm ui, ưi.",
+    "Một tiếng gồm âm đầu, vần và dấu thanh."
+   ],
+   "luyen": {
+    "ten": "Xây tiếng ba tầng",
+    "lam": [
+     "Chọn âm đầu, rồi vần, rồi dấu.",
+     "Con đọc tiếng vừa xây: mèo, cau, cầu, lựu.",
+     "Đọc câu: Chú mèo leo cau."
+    ]
+   },
+   "xem_lai": "Dấu nào làm tiếng đổi nghĩa?",
+   "viec_ve_nha": "Ghép một tiếng con thích rồi vẽ hình.",
+   "hay_nham": "Quên đọc dấu thanh. Sửa: đọc tiếng không dấu trước, rồi thêm dấu.",
+   "xong_khi": "Con xây và đọc đúng ít nhất 5 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Vần kết thúc bằng c, t",
+   "muc_tieu": "Con đọc đúng tiếng kết thúc bằng c và t.",
+   "khoi_dong": "Đọc lại câu tuần trước thật trơn.",
+   "bai_moi": [
+    "Vần c: ac, ăc, âc, oc, ôc, uc, ưc.",
+    "Vần t: at, ăt, ât, ot, ôt, ơt.",
+    "Tiếng có đuôi c, t trong bài chỉ đi với dấu sắc hoặc dấu nặng."
+   ],
+   "luyen": {
+    "ten": "Hai giỏ tiếng",
+    "lam": [
+     "Vẽ hai giỏ: giỏ c và giỏ t.",
+     "Con đọc từng thẻ tiếng rồi bỏ vào giỏ: bác, bát, hạc, hạt.",
+     "Đọc câu: Bạn hát rất to."
+    ]
+   },
+   "xem_lai": "Bác và bát khác nhau chữ nào?",
+   "viec_ve_nha": "Nói tên 2 đồ trong bếp có đuôi c hoặc t.",
+   "hay_nham": "Lẫn đuôi c với t vì giọng địa phương. Sửa: cho con nhìn chữ cuối, đọc chậm, đừng chê giọng.",
+   "xong_khi": "Con bỏ đúng ít nhất 6 trên 8 thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Vần et, ut, ap, op và vần cùng nhóm",
+   "muc_tieu": "Con đọc được vần kết thúc bằng p.",
+   "khoi_dong": "Chơi hai giỏ với 6 thẻ c, t.",
+   "bai_moi": [
+    "Vần t: et, êt, it, ut, ưt.",
+    "Vần p: ap, ăp, âp, op, ôp, ơp.",
+    "Miệng khép lại khi đọc đuôi p."
+   ],
+   "luyen": {
+    "ten": "Đọc tiếng, đọc câu",
+    "lam": [
+     "Con đọc: tết, bút, tháp, hộp, lớp.",
+     "Bố mẹ đọc 3 tiếng, con ghép thẻ.",
+     "Đọc câu: Bé đạp xe ra sân tập."
+    ]
+   },
+   "xem_lai": "Khi đọc đuôi p, môi con thế nào?",
+   "viec_ve_nha": "Tìm một đồ vật có tiếng hộp hoặc bút.",
+   "hay_nham": "Đọc ap thành at. Sửa: đặt gương nhỏ, con nhìn môi khép khi đọc ap.",
+   "xong_khi": "Con đọc đúng 4 trên 5 tiếng và cả câu.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Bố mẹ xem con ghép vần mới thành tiếng và hiểu câu.",
+   "khoi_dong": "Con chọn một gia đình tiếng và đọc cả nhà.",
+   "bai_moi": [
+    "Đọc tiếng lạ: ghép âm đã học thành tiếng chưa gặp.",
+    "Đọc xong nói lại ý câu bằng lời của con."
+   ],
+   "luyen": {
+    "ten": "Mười tiếng và hai câu",
+    "lam": [
+     "Con đọc 10 tiếng có vần của chặng, xếp lộn xộn.",
+     "Con đọc 2 câu ngắn trong bài đã học.",
+     "Con trả lời: câu nói về ai, làm gì."
+    ]
+   },
+   "xem_lai": "Vần nào con đọc chưa chắc?",
+   "viec_ve_nha": "Ghi 3 vần còn vướng lên bìa, dán cạnh bàn.",
+   "hay_nham": "Lấy đoạn chưa học để thử. Sửa: chỉ dùng vần cô đã dạy.",
+   "xong_khi": "Con đọc đúng ít nhất 8 trên 10 tiếng và trả lời được câu hỏi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Vần anh, ach, ang và ep, ip, up",
+   "muc_tieu": "Con phân biệt vần đuôi nh, ch, ng.",
+   "khoi_dong": "Đọc 3 vần còn vướng trên tấm bìa.",
+   "bai_moi": [
+    "Nhóm p còn lại: ep, êp, ip, up.",
+    "Nhóm nh, ch: anh, ênh, inh, ach, êch, ich.",
+    "Nhóm ng: ang, ăng, âng."
+   ],
+   "luyen": {
+    "ten": "Đuôi nào đây",
+    "lam": [
+     "Bố mẹ đọc bàn, bàng, bành, con chọn thẻ.",
+     "Con đọc: bếp, sách, kênh, măng.",
+     "Đọc câu: Bé xếp sách lên kệ cạnh bàn."
+    ]
+   },
+   "xem_lai": "bàn và bàng khác nhau ở đâu?",
+   "viec_ve_nha": "Đọc tên 2 cuốn sách hoặc nhãn vở.",
+   "hay_nham": "Lẫn an và ang. Sửa: viết hai tiếng cạnh nhau, con khoanh chữ g.",
+   "xong_khi": "Con đọc đúng ít nhất 6 trên 8 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Vần ong, ung và vần iê, yê",
+   "muc_tieu": "Con đọc được vần có iê, yêu.",
+   "khoi_dong": "Chơi đuôi nào đây với 5 tiếng.",
+   "bai_moi": [
+    "Vần ng: ong, ông, ung, ưng.",
+    "Vần iê: iêc, iên, iêp, iêng, iêm, iêt, iêu.",
+    "Chữ yê, yêu dùng khi vần đứng đầu tiếng. Xem đúng vần trong sách của con."
+   ],
+   "luyen": {
+    "ten": "Ghép thẻ iê",
+    "lam": [
+     "Giữ thẻ iê, ghép đuôi n, ng, m, t, u.",
+     "Con đọc: biển, chiêng, xiếc, yêu.",
+     "Đọc câu: Chiều nay ông trồng cúc bên hiên."
+    ]
+   },
+   "xem_lai": "Khi nào con thấy chữ y đứng đầu?",
+   "viec_ve_nha": "Nói một câu có tiếng yêu.",
+   "hay_nham": "Đọc iê thành i rồi ê rời. Sửa: đọc iê liền một hơi trước khi thêm đuôi.",
+   "xong_khi": "Con đọc đúng 5 tiếng và cả câu.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 4,
+   "ten": "Vần uô, ươi, ươu",
+   "muc_tieu": "Con đọc được vần có uô và ươi.",
+   "khoi_dong": "Con đọc 5 tiếng iê đã học.",
+   "bai_moi": [
+    "Vần uô: uôi, uôm, uôc, uôt, uôn, uông.",
+    "Vần ươ đầu tiên: ươi, ươu.",
+    "Học từng cặp uô và ươ để khỏi lẫn."
+   ],
+   "luyen": {
+    "ten": "Cặp song sinh",
+    "lam": [
+     "Đặt cạnh nhau: buổi, bưởi.",
+     "Con đọc: chuối, ruộng, cười, hươu.",
+     "Đọc đoạn: Buổi chiều, bé ra ruộng. Chuồn chuồn bay."
+    ]
+   },
+   "xem_lai": "Bé nhìn thấy con gì ở ruộng?",
+   "viec_ve_nha": "Tìm trong bữa ăn một thứ có vần uô.",
+   "hay_nham": "Lẫn uô với ươ. Sửa: cho con tô màu dấu móc ở ư, ơ.",
+   "xong_khi": "Con đọc đúng đoạn, sai không quá 2 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 4,
+   "ten": "Vần ươc, ươn, ương và oa, oe",
+   "muc_tieu": "Con đọc được vần bắt đầu bằng o đứng trước âm chính.",
+   "khoi_dong": "Chơi cặp song sinh với 4 cặp tiếng.",
+   "bai_moi": [
+    "Vần ươ còn lại: ươc, ươt, ươm, ươp, ươn, ương.",
+    "oa, oe: môi tròn lại rồi mở ra."
+   ],
+   "luyen": {
+    "ten": "Đọc đoạn ba câu",
+    "lam": [
+     "Con đọc: nước, vườn, hoa, khoe.",
+     "Đọc đoạn: Trường em có vườn hoa. Hoa nở đỏ. Bé thích lắm.",
+     "Con nói đoạn kể về nơi nào, có gì."
+    ]
+   },
+   "xem_lai": "Vườn trường trong đoạn có gì?",
+   "viec_ve_nha": "Vẽ vườn hoa và viết một tiếng dưới hình.",
+   "hay_nham": "Bỏ âm o, đọc hoa thành ha. Sửa: đọc mẫu chậm, chỉ môi tròn.",
+   "xong_khi": "Con đọc đúng đoạn và nói được 1 ý.",
+   "the_co": []
+  },
+  {
+   "so": 19,
+   "chang": 4,
+   "ten": "Vần oan, oai, uy, uân, uyên",
+   "muc_tieu": "Con đọc được vần ba, bốn chữ.",
+   "khoi_dong": "Đọc lại đoạn tuần trước cho trơn.",
+   "bai_moi": [
+    "Nhóm đầu: oan, oăn, oat, oăt, oai, uê, uy.",
+    "Nhóm sau: uân, uât, uyên, uyêt.",
+    "Chia vần dài: âm tròn môi trước, phần còn lại sau."
+   ],
+   "luyen": {
+    "ten": "Bóc tách vần",
+    "lam": [
+     "Lấy ngón tay che chữ đầu của vần, con đọc phần còn lại.",
+     "Mở tay, đọc cả vần rồi cả tiếng: khoan, xoài, thuyền.",
+     "Đọc đoạn: Bạn Tuấn khoe quyển truyện mới. Truyện kể về con thuyền."
+    ]
+   },
+   "xem_lai": "Quyển truyện kể về cái gì?",
+   "viec_ve_nha": "Đọc tên một loại quả hoặc đồ vật có vần mới.",
+   "hay_nham": "Con sợ vần dài. Sửa: mỗi lần chỉ tập 2 vần, khen khi con chịu thử.",
+   "xong_khi": "Con đọc đúng ít nhất 4 trên 5 tiếng có vần dài.",
+   "the_co": []
+  },
+  {
+   "so": 20,
+   "chang": 4,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Bố mẹ xem con đọc trơn sau học kỳ 1, so với chính con.",
+   "khoi_dong": "Con chọn đoạn đã học mà con thích và đọc.",
+   "bai_moi": [
+    "Đọc to 1 phút một đoạn hợp lớp 1, con chưa đọc, chỉ gồm vần đã học.",
+    "Đếm số tiếng đọc đúng. Ghi lại cùng ngày tháng để so với lần sau."
+   ],
+   "luyen": {
+    "ten": "Một phút đọc",
+    "lam": [
+     "Nói trước: đọc thong thả, vấp thì đọc tiếp.",
+     "Con đọc to 1 phút, bố mẹ đếm kín đáo.",
+     "Hỏi 2 câu về đoạn vừa đọc."
+    ]
+   },
+   "xem_lai": "Con thấy mình đọc được gì mà hồi đầu chưa đọc được?",
+   "viec_ve_nha": "Chọn một cuốn truyện chữ to để đọc cùng trong kỳ sau.",
+   "hay_nham": "Giục con đọc nhanh. Sửa: nhắc đọc đúng trước, nhanh sẽ đến dần.",
+   "xong_khi": "Con đọc hết phần của mình không bỏ cuộc và trả lời được 1 trên 2 câu.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Phân phối chương trình Tiếng Việt 1 (Kết nối tri thức), Tiểu học Nguyễn Bỉnh Khiêm",
+   "vai_tro": "chinh",
+   "link": "https://lop1.edu.vn/phan-phoi-chuong-trinh-mon-tieng-viet-khoi-1-sach-ket-noi-tri-thuc-voi-cuoc-song-truong-th-nguyen-binh-khiem-389/",
+   "lay_gi": "Thứ tự âm, vần theo tuần 2–17 của học kỳ 1."
+  },
+  {
+   "ten": "Red Rose Letters and Sounds, hạt Lancashire (Anh)",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.lancashire.gov.uk/media/937566/1-red-rose-letters-and-sounds-planning-document.pdf",
+   "lay_gi": "Mỗi buổi: ôn, học mới, tập, dùng; buổi ngắn, đều trong tuần."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Bộ sách Kết nối tri thức được chọn dùng thống nhất toàn quốc, báo Nhân Dân",
+   "link": "https://nhandan.vn/post-933311.html"
+  },
+  {
+   "ten": "Từ điển Việt, Bồ, La, Wikipedia tiếng Anh",
+   "link": "https://en.wikipedia.org/wiki/Alexandre_de_Rhodes"
+  }
+ ],
+ "ai_soan": "Trò chơi, câu và đoạn để đọc, cách sửa lỗi, buổi kiểm tra, số phút và số buổi ở nhà.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đọc âm theo cách cô dạy ở lớp. Không chắc thì hỏi cô.",
+   "Trường học thứ tự khác thì theo thứ tự của trường.",
+   "Không mắng, không chê, không so con với bạn.",
+   "Ngồi thẳng, đèn đủ sáng, sách cách mắt chừng một cẳng tay.",
+   "Thẻ nhỏ và nam châm để xa em bé."
+  ],
+  "dung_khi": [
+   "Con đau mỏi mắt, nheo mắt hoặc ghé sát sách. Lặp lại nhiều lần thì đưa con đi khám mắt.",
+   "Con sợ giờ đọc, đau bụng hoặc khóc khi thấy sách.",
+   "Nhiều tuần con vẫn không nhớ được âm đã ôn: trao đổi với cô, cần thì gặp người có chuyên môn."
+  ],
+  "ghi_chu": "Đi theo nhịp của cô, không dạy vượt bài. Con mệt, khóc hoặc cáu thì dừng, mai ôn tiếp."
+ },
+ "kiem_nguon": "Khóa chính là phân phối chương trình một trường tiểu học, đăng trên trang tổng hợp, không ghi năm học. Nguồn có vài lỗi gõ ở vần tuần 14–15, bố mẹ đối chiếu sách của con. Khóa chính không nói cách ôn ở nhà, phần này lấy khung 4 bước của khóa ghép âm tiếng Anh. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

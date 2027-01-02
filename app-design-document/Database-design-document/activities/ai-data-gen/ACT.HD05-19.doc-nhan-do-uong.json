@@ -1,0 +1,341 @@
+{
+ "ma": "GA-HD05-19-mac-dinh-1",
+ "bien_the": "HD05-19:mac_dinh",
+ "ten": "Đọc nhãn đồ uống cùng con, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tìm dòng đường trên nhãn, tính cả chai có bao nhiêu gam, đổi ra muỗng rồi tự chọn.",
+  "lich_su": "Nhãn là phần chữ in trên bao bì để người mua biết bên trong có gì.",
+  "vi_sao": "Con nhìn thấy đường bằng muỗng thật, tập đọc và tính trước khi mua.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Vỏ chai, hộp đồ uống đã rửa khô, đường, muỗng cà phê, ly nhỏ, giấy bút.",
+    "choi_voi": "Hai người: con và một người lớn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 3,
+    "11–15": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 5,
+    "11–15": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 9,
+    "11–15": 10
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "8–10": 3,
+    "11–15": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Số chẵn trước, đong muỗng thật, được dùng máy tính."
+  },
+  {
+   "tu": 11,
+   "den": 15,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Tự tính theo 100 ml, so các cỡ chai và đọc thêm quảng cáo."
+  }
+ ],
+ "qua_som": "Con tính đúng ngay thì sang chặng sau. Con chưa học nhân chia thì người lớn bấm máy, con đong muỗng.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tìm đường trên nhãn",
+   "giai_doan": "HD05-19:mac_dinh#1",
+   "muc_tieu": "Con tìm được dòng đường, khẩu phần, dung tích và đổi gam ra muỗng.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Không có buổi riêng. Lúc đi chợ, con có thể chỉ chỗ ghi đường trên một chai.",
+   "xong_khi": "Con tính đúng số muỗng của ít nhất 2 trên 3 chai."
+  },
+  {
+   "so": 2,
+   "ten": "So sánh và tự chọn",
+   "giai_doan": "HD05-19:mac_dinh#2",
+   "muc_tieu": "Con so hai đồ uống công bằng và tự nói lựa chọn của mình.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Không có buổi riêng. Khi mua nước, con đọc nhãn trước rồi mới chọn.",
+   "xong_khi": "Con trả lời đúng ít nhất 7 trên 10 câu về 3 chai thật."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Thám tử tìm nhãn",
+   "muc_tieu": "Con chỉ được dung tích, bảng dinh dưỡng và hạn dùng.",
+   "khoi_dong": "Con chọn một vỏ chai hoặc hộp mình hay uống.",
+   "bai_moi": [
+    "Dung tích ghi bằng ml hoặc lít, cho biết cả chai có bao nhiêu.",
+    "Bảng dinh dưỡng là khung chữ, số, thường ở mặt sau hoặc bên hông.",
+    "Hạn dùng thường ở nắp hoặc đáy."
+   ],
+   "luyen": {
+    "ten": "Khoanh ba chỗ",
+    "lam": [
+     "Con tìm dung tích trên 3 vỏ.",
+     "Con tìm bảng dinh dưỡng và dòng có chữ đường.",
+     "Chai không ghi đường thì để riêng. Dòng carbohydrate không phải là số đường."
+    ]
+   },
+   "xem_lai": "Chỗ nào trên nhãn khó tìm nhất?",
+   "viec_ve_nha": "Tìm thêm một hộp có ghi đường trong nhà.",
+   "hay_nham": "Chỉ nhìn hình quả ở mặt trước. Sửa: xoay chai tìm khung chữ số.",
+   "xong_khi": "Con chỉ đúng ba chỗ trên ít nhất một vỏ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Gam đường thành muỗng",
+   "muc_tieu": "Con đổi số gam đường ra số muỗng cà phê.",
+   "khoi_dong": "Con đoán một muỗng đường nặng mấy gam.",
+   "bai_moi": [
+    "Khoảng 4 gam đường là một muỗng cà phê gạt ngang.",
+    "Số muỗng bằng số gam chia cho 4.",
+    "Ví dụ: 12 gam là 3 muỗng, 20 gam là 5 muỗng, 18 gam là 4 muỗng rưỡi."
+   ],
+   "luyen": {
+    "ten": "Xếp muỗng",
+    "lam": [
+     "Con đong 12 gam, tức 3 muỗng, vào ly.",
+     "Con đong 20 gam, tức 5 muỗng, vào ly khác.",
+     "Con tự đổi 28 gam ra muỗng. Đáp số là 7."
+    ]
+   },
+   "xem_lai": "Nhìn hai ly, con thấy gì?",
+   "viec_ve_nha": "Đố một người nhà 16 gam là mấy muỗng.",
+   "hay_nham": "Nhân với 4 thay vì chia. Sửa: nhớ rằng 4 gam mới được một muỗng.",
+   "xong_khi": "Con đổi đúng 3 số bất kỳ chia hết cho 4.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Một phần và cả chai",
+   "muc_tieu": "Con tính được đường của cả chai.",
+   "khoi_dong": "Rót nước vào ly con hay dùng rồi đoán bao nhiêu ml.",
+   "bai_moi": [
+    "Nhãn có thể ghi đường cho 100 ml hoặc cho một khẩu phần, chưa phải cả chai.",
+    "Ghi theo 100 ml: lấy gam đường nhân dung tích, rồi chia 100.",
+    "Ghi theo khẩu phần: xem chai có mấy khẩu phần rồi nhân lên."
+   ],
+   "luyen": {
+    "ten": "Tính cả chai",
+    "lam": [
+     "10 gam mỗi 100 ml, chai 330 ml: 33 gam, khoảng 8 muỗng.",
+     "Khẩu phần 200 ml có 16 gam, chai 400 ml: 2 khẩu phần, 32 gam, 8 muỗng.",
+     "Con tính một chai thật trong nhà, người lớn kiểm lại bằng máy tính."
+    ]
+   },
+   "xem_lai": "Uống nửa chai thì tính thế nào?",
+   "viec_ve_nha": "Xem một hộp sữa ghi theo 100 ml hay theo khẩu phần.",
+   "hay_nham": "Tưởng số trên nhãn là của cả chai. Sửa: đọc chữ ngay cạnh số, \"trong 100 ml\" hay \"một khẩu phần\".",
+   "xong_khi": "Con tính đúng một chai ghi theo 100 ml.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự đi từ nhãn đến số muỗng cho 3 chai.",
+   "khoi_dong": "Con nhắc 3 bước: tìm đường, tính cả chai, chia 4.",
+   "bai_moi": [
+    "Số lẻ thì làm tròn đến nửa muỗng.",
+    "Ví dụ: 12 gam mỗi 100 ml, hộp 180 ml là 21,6 gam, khoảng 5 muỗng rưỡi."
+   ],
+   "luyen": {
+    "ten": "Ba chai, ba ly",
+    "lam": [
+     "Người lớn đặt 3 vỏ khác nhau.",
+     "Con tính từng chai và ghi ra giấy.",
+     "Con đong đường đặt cạnh mỗi chai.",
+     "Cùng kiểm lại, sai chỗ nào tính lại chỗ đó."
+    ]
+   },
+   "xem_lai": "Bước nào con làm chắc nhất?",
+   "viec_ve_nha": "Giải thích cách tính cho một người trong nhà.",
+   "hay_nham": "Quên nhân dung tích. Sửa: viết dung tích lên giấy trước khi tính.",
+   "xong_khi": "Đúng ít nhất 2 trên 3 chai.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "So hai chai cho công bằng",
+   "muc_tieu": "Con phân biệt ít đường hơn trên 100 ml và trên cả chai.",
+   "khoi_dong": "Con đoán trong hai chai, chai nào nhiều đường hơn.",
+   "bai_moi": [
+    "So độ ngọt thì so cùng 100 ml.",
+    "So lượng mình uống thì tính cả chai hoặc đúng phần uống.",
+    "Hai cách có thể cho hai đáp án khác nhau."
+   ],
+   "luyen": {
+    "ten": "Hai câu trả lời",
+    "lam": [
+     "Chai A: 7 gam mỗi 100 ml, 500 ml. Cả chai là 35 gam, gần 9 muỗng.",
+     "Chai B: 10 gam mỗi 100 ml, 330 ml. Cả chai là 33 gam, hơn 8 muỗng.",
+     "Con nói chai nào ít hơn trên 100 ml, chai nào ít hơn cả chai.",
+     "Làm lại với hai vỏ thật."
+    ]
+   },
+   "xem_lai": "Vì sao chai nhạt hơn mà cả chai lại nhiều đường hơn?",
+   "viec_ve_nha": "So hai hộp cùng loại ở nhà.",
+   "hay_nham": "So gam của chai to với 100 ml của chai nhỏ. Sửa: ghi cả hai về cùng một đơn vị.",
+   "xong_khi": "Con trả lời đúng cả hai câu cho một cặp chai.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Thành phần và hình quảng cáo",
+   "muc_tieu": "Con đọc được 3 thành phần đầu và so với hình vẽ.",
+   "khoi_dong": "Che phần chữ, con đoán trong chai có gì qua hình.",
+   "bai_moi": [
+    "Thành phần thường xếp từ nhiều đến ít.",
+    "Đường có thể mang tên khác: si rô, đường fructose, mật ong.",
+    "Hình quả tươi không cho biết có bao nhiêu nước quả."
+   ],
+   "luyen": {
+    "ten": "Hình và chữ",
+    "lam": [
+     "Con đọc 3 thành phần đầu của 2 chai.",
+     "Con tìm các tên chỉ đường.",
+     "Từ 11 tuổi: tìm tỉ lệ phần trăm nước quả, nếu nhãn có ghi."
+    ]
+   },
+   "xem_lai": "Hình vẽ làm con nghĩ gì, chữ nói gì?",
+   "viec_ve_nha": "Xem một quảng cáo đồ uống, nói nó muốn mình cảm thấy gì.",
+   "hay_nham": "Thấy chữ \"vị cam\" là nghĩ có nhiều cam. Sửa: tìm cam nằm thứ mấy trong thành phần.",
+   "xong_khi": "Con nêu một điểm hình và chữ không giống nhau.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đồ không nhãn và lựa chọn của con",
+   "muc_tieu": "Con tự pha một ly và chọn độ ngọt.",
+   "khoi_dong": "Kể các đồ uống không có nhãn: trà sữa, nước mía, nước chanh.",
+   "bai_moi": [
+    "Không có nhãn thì không đoán số gam.",
+    "Có thể hỏi quán xin ít đường, hoặc tự pha để biết số muỗng.",
+    "Nước lọc là đồ uống quen dùng hằng ngày. Đồ ngọt vẫn có thể có lúc vui."
+   ],
+   "luyen": {
+    "ten": "Ly chanh của con",
+    "lam": [
+     "Con pha nước chanh với 1 muỗng đường, nếm.",
+     "Thêm nửa muỗng nếu muốn, nếm lại.",
+     "Con ghi số muỗng và số gam. 1 muỗng rưỡi là khoảng 6 gam."
+    ]
+   },
+   "xem_lai": "Con chọn mấy muỗng, vì sao?",
+   "viec_ve_nha": "Nghĩ một việc nhỏ con muốn thử khi khát. Không bắt buộc.",
+   "hay_nham": "Người lớn quyết thay con. Sửa: hỏi con chọn gì, nghe hết rồi mới góp ý.",
+   "xong_khi": "Con nói được lựa chọn và lý do của mình.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con trả lời 10 câu về 3 chai thật.",
+   "khoi_dong": "Con tự bày 3 vỏ, giấy bút, muỗng.",
+   "bai_moi": [
+    "Đọc kỹ câu hỏi: hỏi 100 ml, một khẩu phần hay cả chai.",
+    "Không chắc thì chỉ vào nhãn để tìm, đừng đoán."
+   ],
+   "luyen": {
+    "ten": "Mười câu",
+    "lam": [
+     "Hỏi khẩu phần, dung tích, gam đường của 1 chai, cả chai mấy gam, mấy muỗng.",
+     "Hỏi chai nào ít đường hơn trên 100 ml, chai nào ít hơn cả chai.",
+     "Hỏi hạn dùng, thành phần đứng đầu, một tên khác của đường.",
+     "Đếm câu đúng cùng con, xem lại câu sai."
+    ]
+   },
+   "xem_lai": "Lần đi mua tới, con sẽ nhìn chỗ nào trước?",
+   "viec_ve_nha": "Dẫn bố mẹ đọc một nhãn ở cửa hàng, không bắt buộc mua.",
+   "hay_nham": "Coi số câu đúng là điểm để khen chê. Sửa: chỉ dùng để biết chỗ cần tập thêm.",
+   "xong_khi": "Đúng ít nhất 7 trên 10 câu.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "How Much Sugar is in Your Favorite Drink, Oregon State University",
+   "vai_tro": "chinh",
+   "link": "https://lpi.prod.acquia.cws.oregonstate.edu/sites/lpi.oregonstate.edu/files/pdf/hyp/lessons-manuals/how_much_sugar_in_your_drink-08.16.pdf",
+   "lay_gi": "Thứ tự: tìm nhãn, đọc gam đường, đong 4 gam một muỗng, so các đồ uống; 20 phút."
+  },
+  {
+   "ten": "Read the Label, 4-H Arkansas theo tài liệu FDA",
+   "vai_tro": "doi_chieu",
+   "link": "https://4h.uada.edu/staff/curriculum-hub/FDAReadtheLabelAfterSchoolLeadersGuideEnglish.pdf",
+   "lay_gi": "Xem khẩu phần và số khẩu phần trong gói trước, cho tuổi 9–13."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Rethink Your Drink, The Kids Research Institute Australia",
+   "link": "https://discoverycentre.thekids.org.au/siteassets/pdfs/poo-and-you/for-teachers/8---lesson-plan---rethink-your-drink-final.pdf"
+  }
+ ],
+ "ai_soan": "Các ví dụ số, cách tính theo 100 ml, so sánh chai, đọc thành phần, pha nước chanh, buổi kiểm tra và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Dùng vỏ nhựa, hộp giấy, lon không có mép sắc. Hạn chế chai thủy tinh.",
+   "Rửa và để khô vỏ trước khi dùng.",
+   "Nắp chai nhỏ để xa em bé vì dễ hóc.",
+   "Đường đong xong đổ lại vào hũ hoặc dùng nấu ăn, không cho con ăn thử cả muỗng.",
+   "Bố mẹ cũng đọc nhãn đồ mình uống, không chỉ soi đồ của con."
+  ],
+  "dung_khi": [
+   "Con buồn, xấu hổ vì món mình thích: dừng tính, nói rằng thích món ngọt là chuyện bình thường.",
+   "Con bắt đầu sợ ăn uống, đếm đường mọi thứ hoặc bỏ bữa: dừng hoạt động, đưa con gặp bác sĩ.",
+   "Con chán, cáu vì tính nhiều: dùng máy tính cầm tay hoặc nghỉ."
+  ],
+  "ghi_chu": "Không dọa, không gọi đồ uống nào là xấu, không nói chuyện hình dáng cơ thể. Con đọc và tự rút ra."
+ },
+ "kiem_nguon": "Khóa chính chỉ có 1 bài 20 phút cho mầm non lớn đến lớp 5. Bài đó mở thành chặng 1; chặng 2 do AI soạn, nối ý đọc khẩu phần của khóa FDA. Chưa có khóa chia buổi cho 11–15 tuổi. Đã mở lại ngày 02/01/2027. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

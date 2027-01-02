@@ -1,0 +1,453 @@
+{
+ "ma": "GA-HD02-27-mac-dinh-1",
+ "bien_the": "HD02-27:mac_dinh",
+ "ten": "Nghe ông bà kể chuyện gia đình, Tết, lễ hội, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chuẩn bị câu hỏi, ngồi nghe ông bà kể chuyện gia đình, Tết và lễ hội. Con ghi hoặc vẽ lại, làm cây gia đình và một cuốn sách nhỏ.",
+  "lich_su": "Kể chuyện miệng là cách người ta truyền hiểu biết qua nhiều đời từ rất lâu. UNESCO xếp truyền khẩu vào di sản văn hóa phi vật thể.",
+  "vi_sao": "Con tập nghe hết một chuyện, hỏi thêm khi chưa rõ. Con cũng biết thêm về người thân và gốc gác của nhà mình.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút màu, ảnh cũ hoặc đồ vật cũ trong nhà, sổ nhỏ.",
+    "choi_voi": "Con, ông bà hoặc người lớn tuổi; bố mẹ ngồi cùng."
+   },
+   {
+    "kieu": "Online (khi ông bà ở xa)",
+    "can": "Cuộc gọi video hoặc điện thoại của bố mẹ.",
+    "choi_voi": "Bố mẹ gọi và ngồi cạnh con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–8": 3,
+    "9–14": 4
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–8": 5,
+    "9–14": 6
+   }
+  },
+  {
+   "phan": "Hỏi, nghe, làm",
+   "phut": {
+    "5–8": 9,
+    "9–14": 15
+   }
+  },
+  {
+   "phan": "Cảm ơn, xem lại",
+   "phut": {
+    "5–8": 3,
+    "9–14": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 8,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con vẽ thay chữ, bố mẹ ghi hộ."
+  },
+  {
+   "tu": 9,
+   "den": 14,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự hỏi, tự ghi, làm thêm phần \"Từ 9 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được việc của buổi kiểm tra sớm thì sang chặng sau. Chưa được thì nghe thêm một chuyện nữa trước khi đi tiếp. Dịp Tết, giỗ có thể làm sớm buổi phỏng vấn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Dòng thời gian và người trong nhà",
+   "giai_doan": "HD02-27:mac_dinh#1",
+   "muc_tieu": "Con xếp được việc theo trước sau và nghe trọn một chuyện.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Lật ảnh cũ cùng nhau, ai muốn kể gì thì kể.",
+   "xong_khi": "Con nghe một chuyện không ngắt lời và kể lại được 1 ý."
+  },
+  {
+   "so": 2,
+   "ten": "Ảnh, đồ vật, cây gia đình và ngày Tết",
+   "giai_doan": "HD02-27:mac_dinh#2",
+   "muc_tieu": "Con hỏi được về một tấm ảnh, một đồ vật và một tục lệ của nhà.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Bày một góc kỷ niệm, con giới thiệu món đồ cho khách trong nhà.",
+   "xong_khi": "Con hỏi 3 câu về Tết hoặc lễ và ghi, vẽ lại được câu trả lời."
+  },
+  {
+   "so": 3,
+   "ten": "Ngày xưa và ngày nay",
+   "giai_doan": "HD02-27:mac_dinh#3",
+   "muc_tieu": "Con phỏng vấn về tuổi thơ của ông bà, kể lại đúng ý và so xưa với nay.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Chơi một trò hồi nhỏ ông bà từng chơi.",
+   "xong_khi": "Con kể lại một chuyện của ông bà, đúng trước sau, người kể gật đầu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Một ngày của con",
+   "muc_tieu": "Con xếp 4 việc trong ngày theo thứ tự.",
+   "khoi_dong": "Kể nhanh sáng nay đã làm gì.",
+   "bai_moi": [
+    "Dòng thời gian là đường kẻ, việc trước đặt bên trái, việc sau bên phải.",
+    "Dùng các từ trước, sau, rồi."
+   ],
+   "luyen": {
+    "ten": "Vẽ ngày của con",
+    "lam": [
+     "Vẽ 4 việc trong ngày lên 4 mảnh giấy.",
+     "Xếp lên một đường kẻ theo thứ tự.",
+     "Từ 9 tuổi: thêm giờ, rồi hỏi ông bà hồi nhỏ giờ đó làm gì."
+    ]
+   },
+   "xem_lai": "Việc nào con làm đầu tiên?",
+   "viec_ve_nha": "Chỉ cho ông bà xem dòng thời gian.",
+   "hay_nham": "Vẽ quá đẹp nên hết giờ mà chưa xếp. Sửa: vẽ hình que, xếp trước, tô sau.",
+   "xong_khi": "Con xếp đúng 4 việc và nói theo thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đời của con đến hôm nay",
+   "muc_tieu": "Con đặt được 4 mốc của đời mình lên đường thời gian.",
+   "khoi_dong": "Xem một tấm ảnh con lúc bé, đoán con mấy tuổi.",
+   "bai_moi": [
+    "Mốc là chuyện đáng nhớ: sinh ra, biết đi, vào lớp Một.",
+    "Muốn biết chuyện con không nhớ thì hỏi người đã chứng kiến."
+   ],
+   "luyen": {
+    "ten": "Hỏi về lúc con bé",
+    "lam": [
+     "Con hỏi bố mẹ hoặc ông bà: hồi bé con hay làm gì?",
+     "Vẽ mỗi mốc một hình, ghi số tuổi.",
+     "Từ 9 tuổi: hỏi hai người về cùng một mốc, xem có khác nhau không."
+    ]
+   },
+   "xem_lai": "Chuyện nào về mình mà con mới biết?",
+   "viec_ve_nha": "Hỏi thêm một chuyện lúc con còn bé.",
+   "hay_nham": "Đoán thay vì hỏi. Sửa: chưa biết thì để dấu hỏi, đi hỏi người lớn.",
+   "xong_khi": "Đường thời gian có ít nhất 4 mốc đúng thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Ai là ai trong nhà",
+   "muc_tieu": "Con gọi đúng cách xưng hô 5 người thân.",
+   "khoi_dong": "Đố: mẹ của bố thì con gọi là gì?",
+   "bai_moi": [
+    "Từ chỉ người thân: ông bà nội ngoại, bác, chú, cô, cậu, dì.",
+    "Cách gọi mỗi miền có thể khác, theo cách nhà mình."
+   ],
+   "luyen": {
+    "ten": "Thẻ người thân",
+    "lam": [
+     "Vẽ hoặc dán ảnh mỗi người lên một thẻ.",
+     "Xếp thẻ thành hai bên nội, ngoại.",
+     "Từ 9 tuổi: hỏi ông bà tên và quê của thế hệ trước."
+    ]
+   },
+   "xem_lai": "Có ai con chưa gặp bao giờ?",
+   "viec_ve_nha": "Gọi điện chào một người thân cùng bố mẹ.",
+   "hay_nham": "Bắt con nhớ cả họ trong một buổi. Sửa: chỉ làm người con từng gặp trước, thêm dần sau.",
+   "xong_khi": "Con xưng hô đúng ít nhất 5 người.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: nghe chuyện đầu tiên",
+   "muc_tieu": "Con ngồi nghe ông bà kể một chuyện và nhắc lại được một ý.",
+   "khoi_dong": "Con rót nước mời người kể.",
+   "bai_moi": [
+    "Khi nghe: nhìn người kể, để người kể nói hết rồi mới hỏi.",
+    "Câu mở đầu: \"Ông bà kể cho con chuyện hồi bé được không ạ?\"",
+    "Đây là lần nghe thứ nhất trong ba lần."
+   ],
+   "luyen": {
+    "ten": "Nghe trọn chuyện",
+    "lam": [
+     "Ông bà kể một chuyện ngắn, con nghe.",
+     "Con hỏi 1 câu về chuyện.",
+     "Con kể lại 1 ý; từ 9 tuổi hỏi tiếp cho rõ và nhắc lại đúng ý.",
+     "Bố mẹ ghi ngày, ghi điều con làm được."
+    ]
+   },
+   "xem_lai": "Con nhớ nhất chỗ nào trong chuyện?",
+   "viec_ve_nha": "Vẽ một hình về chuyện và tặng người kể.",
+   "hay_nham": "Ngắt lời để hỏi ngay khi nghĩ ra. Sửa: giơ một ngón tay để nhớ, đợi hết đoạn rồi hỏi.",
+   "xong_khi": "Con nghe hết chuyện, hỏi 1 câu, kể lại 1 ý.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Tấm ảnh cũ kể gì",
+   "muc_tieu": "Con nhìn ảnh, nói 3 điều thấy được và 2 điều muốn hỏi.",
+   "khoi_dong": "Chọn một tấm ảnh cũ nhà mình.",
+   "bai_moi": [
+    "Ta biết về ngày xưa qua người kể, ảnh, giấy tờ, đồ vật.",
+    "Tách điều mình thấy với điều mình đoán."
+   ],
+   "luyen": {
+    "ten": "Thám tử ảnh",
+    "lam": [
+     "Con tả người, chỗ, quần áo trong ảnh.",
+     "Con đoán, rồi hỏi ông bà để kiểm.",
+     "Từ 9 tuổi: ghi vào hai cột thấy và được kể."
+    ]
+   },
+   "xem_lai": "Điều nào con đoán khác với lời kể?",
+   "viec_ve_nha": "Tìm thêm một tấm ảnh cho lần sau.",
+   "hay_nham": "Coi lời đoán là sự thật. Sửa: nói \"con đoán là\", rồi hỏi lại người biết.",
+   "xong_khi": "Con nêu đủ 3 điều thấy và hỏi 2 câu.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đồ vật ngày trước",
+   "muc_tieu": "Con hỏi được công dụng của một đồ cũ.",
+   "khoi_dong": "Sờ một món đồ, đoán nó dùng làm gì.",
+   "bai_moi": [
+    "Đồ vật cho biết người xưa sống ra sao.",
+    "Câu hỏi mở bắt đầu bằng thế nào, vì sao, lúc đó."
+   ],
+   "luyen": {
+    "ten": "Đố đồ vật",
+    "lam": [
+     "Ông bà đưa một món đồ, con đoán trước.",
+     "Con hỏi: dùng thế nào, ai dùng, có khi nào?",
+     "Vẽ món đồ, ghi một câu; từ 9 tuổi so với đồ thay nó hôm nay."
+    ]
+   },
+   "xem_lai": "Nếu không có món này, người ta làm thế nào?",
+   "viec_ve_nha": "Tìm trong bếp một món dùng lâu năm.",
+   "hay_nham": "Chỉ hỏi câu đáp có hoặc không. Sửa: đổi thành câu bắt đầu bằng thế nào.",
+   "xong_khi": "Con hỏi ít nhất 2 câu mở về món đồ.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Cây gia đình",
+   "muc_tieu": "Con vẽ cây gia đình của mình.",
+   "khoi_dong": "Xếp lại thẻ người thân ở buổi 3.",
+   "bai_moi": [
+    "Mỗi tầng là một đời: ông bà, bố mẹ, con.",
+    "Nhà nào cũng có cây riêng; thiếu ai, thêm ai đều được.",
+    "Không ép giải thích chuyện ly hôn hay người đã mất."
+   ],
+   "luyen": {
+    "ten": "Vẽ cây",
+    "lam": [
+     "Vẽ thân cây, dán ông bà, bố mẹ, con theo tầng.",
+     "Con hỏi tên từng người còn thiếu.",
+     "Từ 9 tuổi: đủ 3 đời, ghi quê và nghề của mỗi người nếu biết."
+    ]
+   },
+   "xem_lai": "Con thấy mình ở đâu trên cây?",
+   "viec_ve_nha": "Cho ông bà xem và sửa chỗ sai.",
+   "hay_nham": "Vẽ theo mẫu trên mạng rồi ép nhà mình vào. Sửa: bắt đầu từ chính con, vẽ nhánh đúng như nhà có.",
+   "xong_khi": "Cây có ít nhất 3 đời và con chỉ được từng người.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: Tết và tục lệ nhà mình",
+   "muc_tieu": "Con phỏng vấn ông bà về một tục lệ và ghi lại.",
+   "khoi_dong": "Kể tên món ăn, việc con thích nhất ngày Tết.",
+   "bai_moi": [
+    "Ba câu hỏi chuẩn bị: nhà mình làm gì ngày đó, có từ bao giờ, vì sao quan trọng.",
+    "Có thể chọn Tết, giỗ, Trung thu hoặc lễ của nhà theo đạo.",
+    "Đây là lần nghe thứ hai."
+   ],
+   "luyen": {
+    "ten": "Phỏng vấn ngắn",
+    "lam": [
+     "Con đọc hoặc nhớ 3 câu hỏi, hỏi lần lượt.",
+     "Hỏi tiếp 1 câu từ điều vừa nghe.",
+     "Con vẽ hoặc viết lại tục lệ đó.",
+     "Cảm ơn người kể."
+    ]
+   },
+   "xem_lai": "Tục lệ nào con muốn cùng làm năm nay?",
+   "viec_ve_nha": "Nhận một việc nhỏ trong dịp lễ tới.",
+   "hay_nham": "Đọc liền ba câu mà không chờ trả lời. Sửa: hỏi một câu, đếm thầm đến năm sau khi ông bà ngừng.",
+   "xong_khi": "Con hỏi đủ 3 câu, thêm 1 câu tiếp và có bản vẽ hoặc ghi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Xưa và nay, chuẩn bị câu hỏi",
+   "muc_tieu": "Con xếp tranh việc xưa, việc nay và soạn câu hỏi.",
+   "khoi_dong": "Đố: hồi ông bà bé đã có tủ lạnh chưa?",
+   "bai_moi": [
+    "So cùng một việc: đi học, đồ chơi, nấu cơm, đi lại.",
+    "Soạn câu hỏi trước giúp không quên điều muốn biết."
+   ],
+   "luyen": {
+    "ten": "Soạn câu hỏi",
+    "lam": [
+     "Vẽ 6 tranh, xếp vào hai nhóm xưa và nay.",
+     "Chọn 5 câu hỏi; trẻ 5 đến 8 tuổi chọn 3.",
+     "Tập hỏi bố mẹ trước một lượt."
+    ]
+   },
+   "xem_lai": "Câu nào con tò mò nhất?",
+   "viec_ve_nha": "Hẹn giờ với ông bà.",
+   "hay_nham": "Soạn câu quá rộng như kể đời ông bà đi. Sửa: thu lại thành một việc, ví dụ \"ông đi học bằng gì?\".",
+   "xong_khi": "Con có đủ câu hỏi và tập hỏi một lượt.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Phỏng vấn về tuổi thơ",
+   "muc_tieu": "Con hỏi, nghe và hỏi tiếp về tuổi thơ người kể.",
+   "khoi_dong": "Cho người kể xem tranh xưa nay đã vẽ.",
+   "bai_moi": [
+    "Hỏi về đồ chơi, trường lớp, đi lại, việc nhà, điều thay đổi.",
+    "Nhắc lại để kiểm: con nghe là..., đúng không ạ?"
+   ],
+   "luyen": {
+    "ten": "Buổi phỏng vấn chính",
+    "lam": [
+     "Con hỏi từng câu, bố mẹ ghi hộ nếu cần.",
+     "Con hỏi thêm khi chưa rõ.",
+     "Con nhắc lại một ý cho người kể xác nhận.",
+     "Xin phép chụp một tấm chung."
+    ]
+   },
+   "xem_lai": "Điều gì làm con bất ngờ?",
+   "viec_ve_nha": "Kể lại cho bố hoặc mẹ một điều vừa nghe.",
+   "hay_nham": "Bố mẹ hỏi thay con. Sửa: bố mẹ ngồi im, chỉ nhắc con câu tiếp khi con bí.",
+   "xong_khi": "Con tự hỏi ít nhất 3 câu và 1 câu hỏi tiếp.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Dòng đời của ông bà",
+   "muc_tieu": "Con xếp 5 mốc đời người kể theo thứ tự.",
+   "khoi_dong": "Nhớ lại đường thời gian của chính con ở buổi 2.",
+   "bai_moi": [
+    "Tiểu sử là chuyện đời một người, kể từ sớm đến muộn.",
+    "Mốc nào không chắc thì hỏi lại, không tự thêm."
+   ],
+   "luyen": {
+    "ten": "Làm tiểu sử",
+    "lam": [
+     "Ghi hoặc vẽ mỗi mốc một thẻ.",
+     "Xếp lên đường thời gian, đặt cạnh đường của con.",
+     "Đọc cho người kể nghe, sửa theo lời họ.",
+     "Từ 9 tuổi: viết 5 câu tiểu sử."
+    ]
+   },
+   "xem_lai": "Lúc bằng tuổi con, người kể đang làm gì?",
+   "viec_ve_nha": "Hỏi lại một mốc còn thiếu.",
+   "hay_nham": "Viết điều người kể không muốn người khác biết. Sửa: hỏi trước điều nào được ghi, bỏ điều họ ngại.",
+   "xong_khi": "Có 5 mốc và người kể đã nghe lại.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: sách nhỏ xưa và nay",
+   "muc_tieu": "Con kể lại một chuyện đã nghe và tặng cuốn sách nhỏ.",
+   "khoi_dong": "Xem lại tranh, cây gia đình, ghi chép.",
+   "bai_moi": [
+    "Sách nhỏ: mỗi trang một việc, nửa xưa nửa nay.",
+    "Nghe thêm chuyện thứ ba rồi so với lần đầu."
+   ],
+   "luyen": {
+    "ten": "Nghe, đóng sách, kể lại",
+    "lam": [
+     "Người kể kể một chuyện, con nghe và hỏi tiếp.",
+     "Đóng 4 trang thành sách; từ 9 tuổi 6 trang kèm cây gia đình.",
+     "Con kể lại một chuyện cho cả nhà.",
+     "Bố mẹ nói điều con làm được hơn so với lần nghe đầu."
+    ]
+   },
+   "xem_lai": "Con muốn hỏi ông bà chuyện gì nữa?",
+   "viec_ve_nha": "Tặng sách cho người kể.",
+   "hay_nham": "Chê con kể thiếu trước mặt mọi người. Sửa: khen một chỗ con nhớ đúng, người kể bổ sung nhẹ nhàng.",
+   "xong_khi": "Con kể được chuyện có đầu, giữa, cuối và sách đủ trang.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Exploring Family History, Porter và Hutton, đăng trên CSUSB",
+   "vai_tro": "chinh",
+   "link": "https://www.csusb.edu/sites/default/files/Exploring%20Family%20History%202.1.pdf",
+   "lay_gi": "Thứ tự: dòng thời gian, lịch sử gia đình, sinh hoạt xưa và nay, sách so sánh."
+  },
+  {
+   "ten": "Conduct Your Own Oral History, U.S. House of Representatives",
+   "vai_tro": "doi_chieu",
+   "link": "https://history.house.gov/Education/Lesson-Plans/Oral-History-Lesson-Plans/Conduct-Oral-History/",
+   "lay_gi": "Xin đồng ý, soạn câu hỏi trước, hỏi tiếp, nhìn lại điều bất ngờ."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "What is Intangible Cultural Heritage, UNESCO",
+   "link": "https://ich.unesco.org/en/what-is-intangible-heritage-00003"
+  }
+ ],
+ "ai_soan": "Câu hỏi mẫu, cách ứng xử khi ông bà xúc động, chuyện Tết và lễ, ba buổi kiểm tra, số phút, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Xin phép ông bà trước khi ghi âm, chụp ảnh. Không đăng lên mạng.",
+   "Hỏi ông bà lúc khỏe, rảnh; thấy mệt thì dừng.",
+   "Ảnh cũ cầm ở mép, tay sạch. Đồ thờ, kỷ vật thì xin phép mới động vào.",
+   "Không có ông bà ở gần hoặc ông bà đã mất: hỏi cô, bác hay người hàng xóm nhà mình quen."
+  ],
+  "dung_khi": [
+   "Ông bà xúc động, khóc hoặc lặng đi: ngừng hỏi, ngồi cạnh, đổi sang chuyện vui.",
+   "Người lớn bắt đầu cãi nhau về chuyện cũ: bố mẹ khép lại, đưa con đi việc khác.",
+   "Con chán, ngọ nguậy: cảm ơn ông bà rồi hẹn lần sau."
+  ],
+  "ghi_chu": "Ông bà chỉ kể điều mình muốn kể. Gặp chuyện buồn như mất mát, chiến tranh, con không hỏi dồn."
+ },
+ "kiem_nguon": "Khóa chính có 4 bài cho lớp 2, không ghi số phút; 4 bài được tách thành 12 buổi theo cùng thứ tự. Khóa không phủ 5 đến 14 tuổi, phần cho trẻ lớn lấy hướng phỏng vấn từ khóa đối chiếu và AI soạn. Chưa tìm được khóa chia buổi có số phút. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

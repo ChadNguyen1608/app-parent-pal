@@ -1,0 +1,557 @@
+{
+ "ma": "GA-HD03-04-mac-dinh-1",
+ "bien_the": "HD03-04:mac_dinh",
+ "ten": "Nhiếp ảnh nghệ thuật, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tập nhìn ánh sáng, khung hình, góc máy, rồi làm một bộ ảnh kể một câu chuyện nhỏ.",
+  "lich_su": "Bức ảnh chụp bằng máy cổ nhất còn giữ được do Niépce làm ở Pháp khoảng năm 1826. Ảnh chụp cảnh nhìn từ cửa sổ.",
+  "vi_sao": "Con tập quan sát kỹ trước khi bấm và biết hỏi ý người được chụp.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Điện thoại hoặc máy ảnh sẵn có, dây đeo, khăn mềm lau ống kính, một tờ bìa khoét khung.",
+    "choi_voi": "Một mình, người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–11": 4,
+    "12–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–11": 6,
+    "12–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–11": 15,
+    "12–18": 22
+   }
+  },
+  {
+   "phan": "Xem lại ảnh",
+   "phut": {
+    "8–11": 5,
+    "12–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 11,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ ở cạnh, chụp trong nhà và sân là chính."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con làm thêm phần \"Từ 12 tuổi\". Ra ngoài phải báo bố mẹ."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì chụp lại cùng đề tài ở chỗ khác.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Nhìn và chụp cho rõ",
+   "giai_doan": "HD03-04:mac_dinh#1",
+   "muc_tieu": "Con chụp ảnh nét, có điểm nhấn và xin phép trước khi chụp người.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Đố ảnh cận cảnh, săn màu trong nhà.",
+   "xong_khi": "Con chọn được 3 ảnh nét, mỗi ảnh một điểm nhấn."
+  },
+  {
+   "so": 2,
+   "ten": "Khung hình và góc máy",
+   "giai_doan": "HD03-04:mac_dinh#2",
+   "muc_tieu": "Con chủ động chọn chỗ đặt điểm nhấn, góc máy và nền.",
+   "buoi": [
+    7,
+    11
+   ],
+   "buoi_choi": "Đi săn ảnh theo một màu hoặc hình dạng, trong sân hay công viên cùng bố mẹ.",
+   "xong_khi": "Con có ảnh đủ 3 góc và chỉ được 2 chỗ đã cải thiện."
+  },
+  {
+   "so": 3,
+   "ten": "Kể chuyện bằng ảnh",
+   "giai_doan": "HD03-04:mac_dinh#3",
+   "muc_tieu": "Con làm một bộ 5 ảnh có chú thích kể một chuyện.",
+   "buoi": [
+    12,
+    16
+   ],
+   "buoi_choi": "Ghi lại một ngày nghỉ của gia đình bằng ảnh, có xin phép.",
+   "xong_khi": "Con trưng bày bộ 5 ảnh và giải thích được từng ảnh."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Làm quen máy và điều con muốn kể",
+   "muc_tieu": "Con tự mở máy, chụp, xem lại và nói được một đề tài mình thích.",
+   "khoi_dong": "Bố mẹ và con kể 3 thứ trong nhà mà con quý.",
+   "bai_moi": [
+    "Đeo dây hoặc cầm hai tay.",
+    "Lau ống kính trước khi chụp.",
+    "Ảnh đẹp bắt đầu từ điều mình quan tâm."
+   ],
+   "luyen": {
+    "ten": "Săn chữ cái",
+    "lam": [
+     "Tìm đồ vật có hình giống chữ cái.",
+     "Chụp 5 chữ, mỗi chữ một ảnh.",
+     "Xem lại, chọn ảnh dễ nhận nhất."
+    ]
+   },
+   "xem_lai": "Con muốn kể về ai, nơi nào?",
+   "viec_ve_nha": "Kể cho người nhà đề tài con chọn.",
+   "hay_nham": "Bấm liên tục hàng chục ảnh. Sửa: ngắm 3 giây rồi mới bấm.",
+   "xong_khi": "Có 5 ảnh chữ cái và một đề tài.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Xin phép và đọc ảnh",
+   "muc_tieu": "Con xin phép đúng cách và phân biệt điều thấy với điều đoán trong ảnh.",
+   "khoi_dong": "Con nói cảm giác khi bị chụp lúc không muốn.",
+   "bai_moi": [
+    "Nói rõ chụp để làm gì rồi chờ đồng ý.",
+    "Trong ảnh có điều nhìn thấy và điều mình đoán.",
+    "Không sắp đặt rồi nói là chuyện thật."
+   ],
+   "luyen": {
+    "ten": "Tập hỏi và soi ảnh",
+    "lam": [
+     "Đóng vai xin phép, bố mẹ lúc đồng ý lúc từ chối.",
+     "Xem một ảnh không chú thích, nêu 3 điều thấy, 2 điều đoán.",
+     "Chụp người đã đồng ý một ảnh."
+    ]
+   },
+   "xem_lai": "Bị từ chối thì con làm gì?",
+   "viec_ve_nha": "Xin phép một người trong nhà và chụp một ảnh.",
+   "hay_nham": "Chụp trước hỏi sau. Sửa: giơ máy chỉ khi đã được gật đầu.",
+   "xong_khi": "Con hỏi trước ở cả hai lần và tôn trọng câu trả lời.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Giữ vững và lấy nét",
+   "muc_tieu": "Con chụp được ảnh không nhòe, nét đúng chỗ muốn.",
+   "khoi_dong": "Đứng một chân cầm máy, rồi đứng vững hai chân, so độ rung.",
+   "bai_moi": [
+    "Tì khuỷu tay vào người.",
+    "Chạm màn hình vào chỗ muốn nét.",
+    "Vật chuyển động thì chờ đủ sáng hoặc chờ nó dừng."
+   ],
+   "luyen": {
+    "ten": "Một vật, tám kiểu",
+    "lam": [
+     "Chọn một đồ vật quý.",
+     "Chụp 8 ảnh khác nhau: xa, gần, cạnh, sau.",
+     "Phóng to kiểm độ nét, chụp lại ảnh nhòe."
+    ]
+   },
+   "xem_lai": "Ảnh nào con thích nhất, vì sao?",
+   "viec_ve_nha": "Chụp một vật nhỏ thật nét.",
+   "hay_nham": "Đưa máy quá gần nên mờ. Sửa: lùi ra đến khi máy lấy được nét.",
+   "xong_khi": "Ít nhất 5 trong 8 ảnh nét đúng chỗ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Ánh sáng từ đâu tới",
+   "muc_tieu": "Con nhận ra sáng trước, sáng bên, ngược sáng.",
+   "khoi_dong": "Dùng đèn pin chiếu một quả từ ba phía, xem bóng.",
+   "bai_moi": [
+    "Sáng bên làm vật có khối.",
+    "Ngược sáng làm vật thành bóng đen.",
+    "Ánh sáng gần cửa sổ dịu, dễ chụp."
+   ],
+   "luyen": {
+    "ten": "Ba hướng sáng",
+    "lam": [
+     "Đặt vật gần cửa sổ.",
+     "Chụp ba ảnh, xoay vật hoặc đổi chỗ đứng.",
+     "Đặt cạnh nhau và chọn.",
+     "Từ 12 tuổi: dùng tờ giấy trắng hắt sáng vào phía tối."
+    ]
+   },
+   "xem_lai": "Hướng nào hợp với vật này?",
+   "viec_ve_nha": "Nhìn bóng của một đồ vật lúc chiều.",
+   "hay_nham": "Bật đèn flash cho mọi ảnh. Sửa: tắt flash, đưa vật lại gần cửa sổ.",
+   "xong_khi": "Có ba ảnh và nói đúng hướng sáng từng ảnh.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Chơi với bóng",
+   "muc_tieu": "Con dùng bóng và hình cắt tối để tạo ảnh có ý.",
+   "khoi_dong": "Làm con vật bằng bóng tay trên tường.",
+   "bai_moi": [
+    "Bóng cũng là một nhân vật.",
+    "Hình tối rõ nét khi nền phía sau sáng.",
+    "Chạm chỗ sáng để máy giảm sáng."
+   ],
+   "luyen": {
+    "ten": "Nhà hát bóng",
+    "lam": [
+     "Chụp bóng của đồ chơi, của bàn tay.",
+     "Chụp một hình cắt tối trước cửa sổ.",
+     "Đặt tên cho mỗi ảnh."
+    ]
+   },
+   "xem_lai": "Người xem đoán ra vật gì?",
+   "viec_ve_nha": "Chụp một cái bóng bất ngờ trong nhà.",
+   "hay_nham": "Hình dính vào nhau không nhận ra. Sửa: tách các phần, quay nghiêng.",
+   "xong_khi": "Có 2 ảnh bóng mà bố mẹ đoán đúng.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con chụp ảnh rõ, có điểm nhấn, xin phép đúng.",
+   "khoi_dong": "Con nhắc lại quy tắc xin phép và cầm máy.",
+   "bai_moi": [
+    "Điểm nhấn là chỗ mắt nhìn vào đầu tiên.",
+    "Giữ điểm nhấn rõ bằng nét và sáng."
+   ],
+   "luyen": {
+    "ten": "Năm ảnh đầu tay",
+    "lam": [
+     "Chụp 5 ảnh: đồ vật, bóng, góc nhà, người đồng ý, tự chọn.",
+     "Con chọn 3 ảnh.",
+     "Bố mẹ nói mắt mình nhìn đâu đầu tiên.",
+     "Cất vào một thư mục ghi ngày."
+    ]
+   },
+   "xem_lai": "Bố mẹ nhìn đúng chỗ con muốn không?",
+   "viec_ve_nha": "Giữ bộ ảnh để so cuối khóa.",
+   "hay_nham": "Giữ hết vì tiếc. Sửa: chọn đúng 3 ảnh và nói lý do.",
+   "xong_khi": "3 ảnh nét, mỗi ảnh một điểm nhấn.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Khung hình và một phần ba",
+   "muc_tieu": "Con đặt điểm nhấn ở giữa hoặc lệch một phần ba một cách có chủ ý.",
+   "khoi_dong": "Ghép ngón tay thành khung, dạo quanh phòng tìm cảnh.",
+   "bai_moi": [
+    "Bật lưới trên màn hình chia ba ngang, ba dọc.",
+    "Đặt điểm nhấn gần chỗ hai đường cắt nhau.",
+    "Ở giữa cũng được nếu con cố ý."
+   ],
+   "luyen": {
+    "ten": "Giữa hay lệch",
+    "lam": [
+     "Chụp một vật ở giữa khung.",
+     "Chụp lại lệch một phần ba.",
+     "Làm với 3 vật, so từng cặp.",
+     "Từ 12 tuổi: để khoảng trống phía vật đang nhìn."
+    ]
+   },
+   "xem_lai": "Cặp nào khác nhau rõ nhất?",
+   "viec_ve_nha": "Tìm một ảnh trong sách, chỉ điểm nhấn.",
+   "hay_nham": "Lúc nào cũng đặt giữa theo thói quen. Sửa: bật lưới, thử thêm một chỗ.",
+   "xong_khi": "Có 3 cặp ảnh và con nói mình chọn cái nào.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Đổi góc máy",
+   "muc_tieu": "Con chụp cùng một thứ từ ngang mắt, từ thấp, từ trên, cận cảnh.",
+   "khoi_dong": "Bố mẹ và con nhìn cái ghế từ trên rồi từ sát sàn.",
+   "bai_moi": [
+    "Góc thấp làm vật trông to.",
+    "Góc trên cho thấy cách sắp xếp.",
+    "Lại gần bỏ bớt thứ thừa."
+   ],
+   "luyen": {
+    "ten": "Bốn góc một nhân vật",
+    "lam": [
+     "Chọn một cái cây hoặc thú bông.",
+     "Chụp đủ bốn kiểu, đứng chỗ an toàn.",
+     "Đặt tên cảm giác cho mỗi ảnh."
+    ]
+   },
+   "xem_lai": "Góc nào làm con bất ngờ?",
+   "viec_ve_nha": "Chụp một đồ quen từ góc lạ, đố người nhà.",
+   "hay_nham": "Chỉ đứng thẳng mà chụp. Sửa: ngồi xổm hoặc quỳ trước khi bấm.",
+   "xong_khi": "Đủ 4 góc của cùng một thứ.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Nền gọn và đường dẫn",
+   "muc_tieu": "Con dọn được nền rối và dùng đường có sẵn để dẫn mắt.",
+   "khoi_dong": "Nhìn một ảnh cũ, chỉ thứ thừa phía sau.",
+   "bai_moi": [
+    "Nhìn bốn mép khung trước khi bấm.",
+    "Đổi chỗ đứng để bỏ vật thừa.",
+    "Lối đi, mép bàn, hàng gạch dẫn mắt tới điểm nhấn."
+   ],
+   "luyen": {
+    "ten": "Săn đường nét",
+    "lam": [
+     "Chụp một ảnh nền rối rồi sửa lại.",
+     "Tìm 2 đường dẫn trong nhà hoặc sân.",
+     "Tìm một khung tự nhiên như ô cửa."
+    ]
+   },
+   "xem_lai": "Bỏ bớt gì thì ảnh rõ hơn?",
+   "viec_ve_nha": "Chụp lại một góc bàn cho gọn.",
+   "hay_nham": "Cột, dây như mọc trên đầu người. Sửa: bước sang bên một chút.",
+   "xong_khi": "Có một cặp trước sau và 2 ảnh có đường dẫn.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Chân dung",
+   "muc_tieu": "Con chụp người đã đồng ý, thấy rõ mắt và một điều về họ.",
+   "khoi_dong": "Hỏi người được chụp thích làm gì.",
+   "bai_moi": [
+    "Nói trước mình định chụp thế nào.",
+    "Lấy nét vào mắt, sáng từ bên cửa sổ.",
+    "Thêm đồ hoặc chỗ quen để kể về người đó."
+   ],
+   "luyen": {
+    "ten": "Chân dung người nhà",
+    "lam": [
+     "Xin phép và trò chuyện 2 phút.",
+     "Chụp cận mặt, nửa người, đang làm việc mình thích.",
+     "Cho họ xem, xóa ảnh họ không ưng.",
+     "Viết hai câu về người đó."
+    ]
+   },
+   "xem_lai": "Người được chụp thích ảnh nào?",
+   "viec_ve_nha": "Gửi lời cảm ơn người mẫu.",
+   "hay_nham": "Bắt người ta cười và đứng cứng. Sửa: để họ làm việc quen rồi chụp.",
+   "xong_khi": "Có 3 ảnh, người được chụp đồng ý giữ ít nhất 1.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Nhìn lại chặng 2",
+   "muc_tieu": "Con dùng được một phần ba và 3 góc máy trong một đề tài.",
+   "khoi_dong": "Con xem 3 ảnh chặng 1, chọn một ảnh muốn chụp lại.",
+   "bai_moi": [
+    "Chụp lại là cách sửa bài của người chụp ảnh.",
+    "Chọn góc theo điều muốn nói."
+   ],
+   "luyen": {
+    "ten": "Chụp lại tốt hơn",
+    "lam": [
+     "Chụp lại đề tài cũ với 3 góc.",
+     "Dùng lưới hoặc nền gọn.",
+     "Đặt ảnh cũ và mới cạnh nhau, chỉ 2 chỗ đổi."
+    ]
+   },
+   "xem_lai": "Đổi gì làm ảnh khác nhất?",
+   "viec_ve_nha": "Treo hoặc mở cặp ảnh cho cả nhà xem.",
+   "hay_nham": "Nói \"đẹp hơn\" mà không rõ vì sao. Sửa: chỉ vào chỗ cụ thể.",
+   "xong_khi": "Con chỉ được 2 thay đổi và có đủ 3 góc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Bắt khoảnh khắc thật",
+   "muc_tieu": "Con chụp người đang làm việc mà không bảo họ tạo dáng.",
+   "khoi_dong": "Bố mẹ làm một việc bếp, con đoán lúc nào đáng bấm.",
+   "bai_moi": [
+    "Xin phép trước cả buổi, sau đó không xen vào.",
+    "Chờ lúc tay, mắt nói lên việc đang làm."
+   ],
+   "luyen": {
+    "ten": "Một việc trong nhà",
+    "lam": [
+     "Chọn việc tưới cây, xếp đồ hoặc gấp áo.",
+     "Đứng chỗ không vướng, xa bếp nóng.",
+     "Chụp 10 ảnh, chọn 2. Từ 12 tuổi: ghi thời điểm mình đã chờ."
+    ]
+   },
+   "xem_lai": "Khoảnh khắc nào không thể bảo làm lại?",
+   "viec_ve_nha": "Quan sát một việc và đoán lúc hay nhất.",
+   "hay_nham": "Bảo người ta dừng lại nhìn máy. Sửa: im lặng và chờ.",
+   "xong_khi": "Có 2 ảnh tự nhiên thấy rõ việc đang làm.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Kể một quy trình",
+   "muc_tieu": "Con chụp 4–6 ảnh theo thứ tự để người xem hiểu một việc.",
+   "khoi_dong": "Kể việc pha nước chanh thành 4 bước.",
+   "bai_moi": [
+    "Cần ảnh toàn cảnh, ảnh tay làm, ảnh kết quả.",
+    "Lên danh sách cảnh trước.",
+    "Mỗi ảnh thêm một thông tin mới."
+   ],
+   "luyen": {
+    "ten": "Chuyện từng bước",
+    "lam": [
+     "Chọn việc gói quà hoặc trồng hạt.",
+     "Viết danh sách cảnh.",
+     "Chụp lần lượt.",
+     "Bố mẹ xếp lại thứ tự ảnh bị xáo."
+    ]
+   },
+   "xem_lai": "Thiếu bước nào thì khó hiểu?",
+   "viec_ve_nha": "Nghĩ đề tài cho bộ ảnh cuối.",
+   "hay_nham": "Sáu ảnh cùng một cỡ, một góc. Sửa: xen toàn cảnh và cận cảnh.",
+   "xong_khi": "Bố mẹ xếp đúng thứ tự mà không cần hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Chú thích",
+   "muc_tieu": "Con viết chú thích nói điều ảnh không tự nói được.",
+   "khoi_dong": "Đặt ba chú thích cho một ảnh, xem nghĩa đổi ra sao.",
+   "bai_moi": [
+    "Ghi ai, làm gì, ở đâu, khi nào ở mức cần thiết.",
+    "Không ghi tên đầy đủ, địa chỉ, trường.",
+    "Ảnh đã ghép, sửa nhiều thì nói rõ."
+   ],
+   "luyen": {
+    "ten": "Viết cho năm ảnh",
+    "lam": [
+     "Chọn 5 ảnh cũ.",
+     "Viết mỗi ảnh một câu.",
+     "Đọc cho người trong ảnh nghe, sửa chỗ họ không đồng ý.",
+     "Từ 12 tuổi: thêm một lời kể của người được chụp, có xin phép."
+    ]
+   },
+   "xem_lai": "Câu nào thêm được điều mới?",
+   "viec_ve_nha": "Sửa một chú thích cho ngắn hơn.",
+   "hay_nham": "Tả lại đúng cái đã thấy. Sửa: nói thêm chuyện phía sau.",
+   "xong_khi": "Có 5 chú thích đúng sự thật.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Chọn và chỉnh nhẹ",
+   "muc_tieu": "Con chọn ảnh theo câu chuyện và chỉnh sáng, cắt khung vừa phải.",
+   "khoi_dong": "Xem 10 ảnh, loại nhanh 5 ảnh yếu.",
+   "bai_moi": [
+    "Giữ bản gốc, chỉnh trên bản sao.",
+    "Chỉnh sáng, cắt, làm thẳng là đủ.",
+    "Không bóp méo mặt, hình người."
+   ],
+   "luyen": {
+    "ten": "Dựng bộ ảnh",
+    "lam": [
+     "Chọn 5–8 ảnh cùng đề tài.",
+     "Chỉnh tối đa ba việc mỗi ảnh.",
+     "Xếp mở đầu, giữa, kết.",
+     "Nhờ một người xem và nói câu chuyện họ hiểu."
+    ]
+   },
+   "xem_lai": "Ảnh nào con bỏ dù thích?",
+   "viec_ve_nha": "Đặt tên cho bộ ảnh.",
+   "hay_nham": "Dùng bộ lọc màu đậm cho mọi ảnh. Sửa: so với bản gốc, giảm bớt.",
+   "xong_khi": "Bộ ảnh có thứ tự, bản gốc vẫn còn.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Triển lãm ở nhà",
+   "muc_tieu": "Con trưng bày bộ 5 ảnh, giải thích lựa chọn của mình.",
+   "khoi_dong": "Con mở bộ 3 ảnh đầu tay để so.",
+   "bai_moi": [
+    "Người xem hiểu khác ý mình là điều bình thường.",
+    "Chỉ trưng ảnh người đã đồng ý."
+   ],
+   "luyen": {
+    "ten": "Buổi xem ảnh",
+    "lam": [
+     "Bày 5 ảnh kèm chú thích và tên bộ.",
+     "Con giới thiệu đề tài, người nhà hỏi.",
+     "Con nói một ảnh muốn làm lại. Từ 12 tuổi: nói vì sao xếp theo thứ tự đó."
+    ]
+   },
+   "xem_lai": "So với ảnh đầu tiên, mắt con để ý thêm gì?",
+   "viec_ve_nha": "Chọn một ảnh tặng người được chụp.",
+   "hay_nham": "Bố mẹ chấm đẹp xấu. Sửa: hỏi con muốn người xem cảm thấy gì.",
+   "xong_khi": "Bộ 5 ảnh cùng đề tài, con giải thích được từng ảnh.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Photo workshop guide, Monique Woo, đăng trên trang Reynolds Journalism Institute",
+   "vai_tro": "chinh",
+   "link": "https://rjionline.org/wp-content/uploads/sites/2/2021/02/photoworkshop-guide.pdf",
+   "lay_gi": "Thứ tự: hứng thú, đạo đức và đọc ảnh, kỹ thuật, chân dung, tư liệu, chuyện ảnh, chú thích, biên tập, trưng bày."
+  },
+  {
+   "ten": "Photography Curriculum, 4-H Wisconsin Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://4h.extension.wisc.edu/4h-resources/photography-curricula/",
+   "lay_gi": "Chương trình ảnh cho lớp 3–12 xoay quanh thiết bị, ánh sáng, bố cục, thực hành."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "The Niépce Heliograph, Harry Ransom Center",
+   "link": "https://www.hrc.utexas.edu/niepce-heliograph/"
+  }
+ ],
+ "ai_soan": "Bài tập chia buổi, chơi với bóng, lưới một phần ba, nền và đường dẫn, quy tắc an toàn ngoài trời, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Hỏi \"con chụp được không\" và chờ đồng ý. Trẻ em khác thì hỏi cả bố mẹ của bạn.",
+   "Người ta không muốn thì thôi, đã chụp thì xóa nếu họ yêu cầu.",
+   "Đứng yên rồi mới bấm. Không vừa đi vừa nhìn màn hình, không đi lùi.",
+   "Không trèo lan can, đứng sát đường, bờ ao để lấy góc lạ.",
+   "Không chĩa máy hay nhìn qua ống ngắm thẳng vào mặt trời.",
+   "Máy của bố mẹ: tắt mạng hoặc khóa ứng dụng khác khi con dùng."
+  ],
+  "dung_khi": [
+   "Có người khó chịu hoặc người lạ đến hỏi, đi theo: cất máy, về bên bố mẹ.",
+   "Con mỏi mắt, cáu, chỉ dán vào màn hình: cất máy, nghỉ.",
+   "Máy nóng, pin phồng, màn hình vỡ: không dùng tiếp, đưa người lớn."
+  ],
+  "ghi_chu": "Xin phép trước khi chụp người. Không đăng ảnh lên mạng. Ra đường hoặc gần nước, người lớn đi cùng."
+ },
+ "kiem_nguon": "Khóa chính có 10 bài cho 12–17 tuổi, mỗi buổi 1,5–2 giờ; đã giữ thứ tự và cắt thành 16 buổi ngắn. Phần cho 8–11 tuổi là AI điều chỉnh. Đã đọc đề cương 10 bài ngày 02/01/2027, chưa đọc phần cuối của tài liệu. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

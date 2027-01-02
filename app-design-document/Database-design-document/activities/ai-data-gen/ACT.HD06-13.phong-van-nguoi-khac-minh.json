@@ -1,0 +1,397 @@
+{
+ "ma": "GA-HD06-13-mac-dinh-1",
+ "bien_the": "HD06-13:mac_dinh",
+ "ten": "Phỏng vấn một người khác mình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chọn một người khác mình về tuổi, nghề hoặc vùng miền, xin phép rồi phỏng vấn. Sau đó con kể lại đúng ý người ấy và điều làm con bất ngờ.",
+  "lich_su": "Phỏng vấn để ghi lại đời người gọi là lịch sử truyền miệng. Đại học Columbia (Mỹ) lập chương trình nghiên cứu về việc này từ năm 1948.",
+  "vi_sao": "Con tập hỏi, nghe hết câu và thử nhìn chuyện từ phía người khác. Đây là dịp gặp người mà ngày thường con ít trò chuyện.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sổ, bút, máy ghi âm của bố mẹ nếu người được hỏi đồng ý.",
+    "choi_voi": "Con và người được phỏng vấn; người lớn ngồi cùng."
+   },
+   {
+    "kieu": "Online (khi ở xa)",
+    "can": "Cuộc gọi video bằng tài khoản của bố mẹ.",
+    "choi_voi": "Bố mẹ sắp xếp và ngồi cạnh."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "13–15": 5,
+    "16–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "13–15": 10,
+    "16–18": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "13–15": 22,
+    "16–18": 35
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "13–15": 8,
+    "16–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 13,
+   "den": 15,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "5 câu hỏi, phỏng vấn ít nhất 10 phút."
+  },
+  {
+   "tu": 16,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "8 đến 10 câu, phỏng vấn ít nhất 20 phút, viết một trang."
+  }
+ ],
+ "qua_som": "Con làm được việc của buổi kiểm tra sớm thì sang chặng sau. Người được hỏi bận thì đổi thứ tự, làm phần chuẩn bị trước.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chọn người, xin phép, soạn câu hỏi",
+   "giai_doan": "HD06-13:mac_dinh#1",
+   "muc_tieu": "Con chọn được người, được người ấy đồng ý, soạn câu hỏi mở và tập hỏi.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Không bắt buộc. Con nghe thử một chương trình phỏng vấn hợp tuổi rồi nhặt một câu hỏi hay.",
+   "xong_khi": "Con có người đã đồng ý, đủ câu hỏi và hỏi thử được ít nhất 2 câu tiếp."
+  },
+  {
+   "so": 2,
+   "ten": "Gặp, kể lại và nhìn lại",
+   "giai_doan": "HD06-13:mac_dinh#2",
+   "muc_tieu": "Con phỏng vấn thật, kể lại đúng ý người ấy và nêu điều mình nghĩ khác trước.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Không bắt buộc. Con chép lại ghi chú, nghe lại đoạn ghi.",
+   "xong_khi": "Người được hỏi, hoặc bản ghi, cho thấy con kể đúng ý và đúng lời cho phép."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Phỏng vấn để làm gì",
+   "muc_tieu": "Con phân biệt được nghe một đời người với tra hỏi.",
+   "khoi_dong": "Bố mẹ và con kể một lần mình bị hiểu lầm.",
+   "bai_moi": [
+    "Lịch sử truyền miệng: ghi lại điều người trong cuộc nhớ và nghĩ.",
+    "Trí nhớ có thể sai, đó là một góc nhìn, không phải toàn bộ sự thật.",
+    "Tôn trọng nghĩa là để người kể chọn điều muốn chia sẻ."
+   ],
+   "luyen": {
+    "ten": "Câu nên hỏi, câu không nên",
+    "lam": [
+     "Bố mẹ đọc 8 câu, con xếp vào hai nhóm nên và không nên.",
+     "Con sửa 2 câu tò mò chuyện riêng thành câu lịch sự.",
+     "Con ghi 3 kiểu người khác mình mà con muốn hiểu."
+    ]
+   },
+   "xem_lai": "Câu nào người khác hỏi sẽ làm con khó chịu?",
+   "viec_ve_nha": "Để ý một người mà con ít khi trò chuyện.",
+   "hay_nham": "Chọn đề tài vì nghe ly kỳ. Sửa: hỏi mình có dám trả lời câu đó không.",
+   "xong_khi": "Con sửa đúng 2 câu và nêu được lý do.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chọn người và xin đồng ý",
+   "muc_tieu": "Con chọn một người và xin phép rõ ràng.",
+   "khoi_dong": "Vẽ sơ đồ người quen, đánh dấu người khác con nhất.",
+   "bai_moi": [
+    "Khác về tuổi, nghề, vùng miền hoặc cách sống, qua người nhà giới thiệu.",
+    "Lời xin gồm: con là ai, để làm gì, bao lâu, ai được xem.",
+    "Người ta từ chối là bình thường."
+   ],
+   "luyen": {
+    "ten": "Lời mời",
+    "lam": [
+     "Con viết lời mời 4 câu.",
+     "Tập nói với bố mẹ, bố mẹ đóng người bận.",
+     "Bố mẹ liên hệ hoặc ngồi cạnh khi con mời."
+    ]
+   },
+   "xem_lai": "Vì sao con chọn người này?",
+   "viec_ve_nha": "Chuẩn bị người dự phòng.",
+   "hay_nham": "Nói mơ hồ nên người ta không biết mình đồng ý điều gì. Sửa: nói rõ thời gian, việc ghi âm và ai đọc bài.",
+   "xong_khi": "Có người đồng ý, hẹn được ngày.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Tìm hiểu nền",
+   "muc_tieu": "Con biết trước vài điều về nghề hoặc quê của người ấy.",
+   "khoi_dong": "Nói 3 điều con nghĩ mình biết về nghề hoặc quê đó.",
+   "bai_moi": [
+    "Đọc sách, báo, xem bản đồ để hỏi trúng hơn.",
+    "Không lục tìm thông tin riêng của người ấy trên mạng.",
+    "Điều con nghĩ sẵn chỉ là phỏng đoán."
+   ],
+   "luyen": {
+    "ten": "Trang ghi trước",
+    "lam": [
+     "Tìm 2 nguồn về nghề, vùng hoặc thời người ấy sống.",
+     "Ghi 5 đề tài có thể hỏi.",
+     "Viết 3 điều con đoán, cất lại để đối chiếu sau."
+    ]
+   },
+   "xem_lai": "Điều gì con chưa tìm ra, phải hỏi trực tiếp?",
+   "viec_ve_nha": "Xin người nhà một chi tiết về vùng hoặc nghề đó.",
+   "hay_nham": "Đọc xong tưởng đã hiểu người ấy. Sửa: đổi điều mình đọc thành câu hỏi.",
+   "xong_khi": "Có 5 đề tài và 3 điều đoán.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Soạn câu hỏi mở",
+   "muc_tieu": "Con có bộ câu hỏi mở xếp theo thứ tự dễ đến sâu.",
+   "khoi_dong": "Đố: đổi câu có hay không thành câu mở.",
+   "bai_moi": [
+    "Câu mở bắt đầu bằng thế nào, vì sao, kể cho cháu nghe.",
+    "Bắt đầu câu dễ, cuối cùng hỏi điều người ấy muốn người khác hiểu.",
+    "Gửi đề tài cho người được hỏi để họ bỏ hoặc thêm."
+   ],
+   "luyen": {
+    "ten": "Bộ câu hỏi",
+    "lam": [
+     "Con 13 đến 15 viết 5 câu; 16 đến 18 viết 8 đến 10 câu.",
+     "Đánh dấu câu nhạy cảm, bỏ hoặc sửa.",
+     "Gửi đề tài qua bố mẹ, sửa theo phản hồi."
+    ]
+   },
+   "xem_lai": "Câu nào dễ làm người ấy khó xử?",
+   "viec_ve_nha": "Đọc to bộ câu hỏi một lần.",
+   "hay_nham": "Câu hỏi đã gài sẵn ý mình. Sửa: bỏ chữ \"chắc là\", \"đúng không\", hỏi để người ấy tự nói.",
+   "xong_khi": "Đủ số câu, tất cả là câu mở.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: phỏng vấn thử",
+   "muc_tieu": "Con hỏi thử với người nhà, biết nghe và hỏi tiếp.",
+   "khoi_dong": "Ngồi đối mặt, cất điện thoại 1 phút.",
+   "bai_moi": [
+    "Hỏi tiếp từ chính lời vừa nghe.",
+    "Im lặng vài giây cho người ta nghĩ.",
+    "Nhắc lại ý để kiểm: theo cháu hiểu thì..."
+   ],
+   "luyen": {
+    "ten": "Buổi tập",
+    "lam": [
+     "Con xin phép ghi, rồi hỏi bố mẹ 3 câu.",
+     "Mỗi câu thử một câu hỏi tiếp.",
+     "Bố mẹ nói một chỗ được, một chỗ muốn con đổi."
+    ]
+   },
+   "xem_lai": "Lúc nào con chen ý mình vào?",
+   "viec_ve_nha": "Sửa 2 câu chưa ổn.",
+   "hay_nham": "Vội sang câu kế khi người ta đang kể dở. Sửa: đếm thầm đến 3 trước khi hỏi tiếp.",
+   "xong_khi": "Con xin phép ghi, hỏi được ít nhất 2 câu tiếp, không cắt lời.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Chuẩn bị giờ gặp",
+   "muc_tieu": "Con sẵn sàng đồ dùng, lời mở đầu và cách xử lý lúc bí.",
+   "khoi_dong": "Hít thở chậm, đọc lại lời chào.",
+   "bai_moi": [
+    "Thử máy ghi trước, vẫn mang sổ.",
+    "Mở đầu: cảm ơn, nhắc mục đích, hỏi lại có được ghi không.",
+    "Người ấy không muốn trả lời thì nói: Dạ không sao ạ."
+   ],
+   "luyen": {
+    "ten": "Diễn ba tình huống",
+    "lam": [
+     "Bố mẹ đóng người trả lời quá ngắn.",
+     "Đóng người lạc đề, con dẫn về lịch sự.",
+     "Đóng người không muốn ghi âm, con chuyển sang ghi tay."
+    ]
+   },
+   "xem_lai": "Con lo nhất điều gì, làm gì nếu nó xảy ra?",
+   "viec_ve_nha": "Sạc máy, in hoặc chép câu hỏi.",
+   "hay_nham": "Bám giấy đọc từng câu. Sửa: chỉ ghi từ khóa của câu hỏi lên thẻ.",
+   "xong_khi": "Con xử lý được cả 3 tình huống.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Buổi phỏng vấn",
+   "muc_tieu": "Con phỏng vấn trọn vẹn, có người lớn ngồi cùng.",
+   "khoi_dong": "Chào hỏi, trò chuyện vài câu cho thoải mái.",
+   "bai_moi": [
+    "Xin phép lại trước khi bấm ghi.",
+    "Nghe là chính, ghi vài chữ, hỏi tiếp.",
+    "Gần hết giờ thì hỏi người ấy muốn thêm gì."
+   ],
+   "luyen": {
+    "ten": "Gặp thật",
+    "lam": [
+     "Hỏi theo thứ tự, linh hoạt theo chuyện.",
+     "13 đến 15 trò chuyện ít nhất 10 phút; 16 đến 18 ít nhất 20 phút.",
+     "Nghỉ khi người ấy mệt.",
+     "Cảm ơn và hẹn gửi lại bài."
+    ]
+   },
+   "xem_lai": "Câu nào mở ra chuyện hay nhất?",
+   "viec_ve_nha": "Ngay tối đó ghi 5 điều còn nhớ.",
+   "hay_nham": "Tranh luận khi người ấy nói khác ý mình. Sửa: ghi lại, hỏi \"vì sao bác nghĩ vậy?\", bàn với bố mẹ sau.",
+   "xong_khi": "Con đi hết bộ câu hỏi chính hoặc người ấy chủ động kết thúc vui vẻ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kể lại theo góc nhìn người ấy",
+   "muc_tieu": "Con viết hoặc kể lại đúng ý, tách ý mình ra riêng.",
+   "khoi_dong": "Nghe lại một đoạn ghi âm.",
+   "bai_moi": [
+    "Lời người ấy để trong phần kể, cảm nghĩ của con để phần riêng.",
+    "Không cắt câu làm đổi nghĩa.",
+    "Dùng tên gọi khác nếu người ấy không muốn nêu tên."
+   ],
+   "luyen": {
+    "ten": "Bản kể",
+    "lam": [
+     "Chọn 3 ý chính người ấy muốn nói.",
+     "13 đến 15 kể miệng 2 phút kèm 5 dòng; 16 đến 18 viết một trang.",
+     "Đối chiếu với bản ghi, sửa chỗ thêm thắt."
+    ]
+   },
+   "xem_lai": "Nếu người ấy đọc, họ có thấy đúng là mình không?",
+   "viec_ve_nha": "Hoàn thành bản nháp.",
+   "hay_nham": "Chỉ chọn chỗ lạ cho bài hấp dẫn. Sửa: giữ cả điều người ấy coi là quan trọng.",
+   "xong_khi": "Có 3 ý chính khớp bản ghi, ý con để riêng.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Xin người ấy duyệt",
+   "muc_tieu": "Con gửi lại bản kể và nhận lời cho phép dùng.",
+   "khoi_dong": "Tập nói: bác xem cháu viết đúng chưa ạ?",
+   "bai_moi": [
+    "Người kể được sửa, bỏ, quyết định ai được xem.",
+    "Lời cho phép nên ghi một dòng, có ngày.",
+    "Bỏ phần nào thì xóa cả trong bản ghi nếu họ muốn."
+   ],
+   "luyen": {
+    "ten": "Duyệt và sửa",
+    "lam": [
+     "Bố mẹ sắp xếp gửi hoặc đọc bản kể cho người ấy.",
+     "Con ghi những chỗ cần sửa và sửa ngay.",
+     "Ghi một dòng ai được xem, file cất ở đâu."
+    ]
+   },
+   "xem_lai": "Người ấy sửa điều gì, con hiểu sai vì đâu?",
+   "viec_ve_nha": "Viết lời cảm ơn.",
+   "hay_nham": "Chia sẻ cho bạn bè trước khi người ấy đồng ý. Sửa: chỉ đưa cho người có tên trong lời cho phép.",
+   "xong_khi": "Người ấy đã xem và cho biết ai được đọc.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp: điều con nghĩ khác trước",
+   "muc_tieu": "Con trình bày bài và nhìn lại cả quá trình.",
+   "khoi_dong": "Mở lại 3 điều con đoán ở buổi 3.",
+   "bai_moi": [
+    "So điều đoán với điều nghe được.",
+    "Một người không đại diện cho cả nghề hay cả vùng.",
+    "Khác ý vẫn có thể tôn trọng."
+   ],
+   "luyen": {
+    "ten": "Kể và nhìn lại",
+    "lam": [
+     "Con kể chuyện trong 3 phút cho bố mẹ.",
+     "Nêu một điều bất ngờ, một điều nghĩ khác trước hoặc vẫn chưa đồng ý.",
+     "Bố mẹ xem đủ 5 việc: câu mở, hỏi tiếp, xin phép, kể đúng, điều nghĩ khác.",
+     "Gửi lời cảm ơn."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn hỏi ai, đổi cách hỏi thế nào?",
+   "viec_ve_nha": "Gửi bản đã được đồng ý cho người kể.",
+   "hay_nham": "Kết luận \"người vùng đó ai cũng vậy\". Sửa: nói lại \"bác ấy kể rằng...\".",
+   "xong_khi": "Con có đủ 5 việc trên, nhìn thấy trong bản ghi hoặc bài.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Conduct Your Own Oral History, U.S. House of Representatives",
+   "vai_tro": "chinh",
+   "link": "https://history.house.gov/Education/Lesson-Plans/Oral-History-Lesson-Plans/Conduct-Oral-History/",
+   "lay_gi": "Thứ tự: giới thiệu, chọn người và xin đồng ý, tìm hiểu nền, soạn câu, phỏng vấn, ký cho phép, nhìn lại."
+  },
+  {
+   "ten": "Tips for Effective Interviews, StoryCorps",
+   "vai_tro": "doi_chieu",
+   "link": "https://storycorpsorg-staging.s3.amazonaws.com/uploads/SC.TipsforEffectiveInterviews.LessonPlan.pdf",
+   "lay_gi": "Tiết 45 phút, phỏng vấn thử theo cặp, hỏi người được phỏng vấn có thấy mình được nghe."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Columbia Center for Oral History Research, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Columbia_Center_for_Oral_History_Research"
+  }
+ ],
+ "ai_soan": "Tình huống tập, câu không nên hỏi, góc nhìn và bài kể, bước người kể duyệt lại, hai buổi kiểm tra, số phút, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Xin phép trước khi ghi âm, chụp ảnh. Không đăng lên mạng.",
+   "Gặp ở nhà người quen hoặc nơi công cộng, vào ban ngày.",
+   "Không hỏi chuyện riêng: tiền, bệnh, tôn giáo, chính trị, chuyện gia đình, trừ khi người ấy tự kể.",
+   "Người ấy có quyền bỏ qua câu hỏi, dừng bất cứ lúc nào, rút lại phần đã kể.",
+   "Không đưa cho người ngoài địa chỉ, trường, số điện thoại của con."
+  ],
+  "dung_khi": [
+   "Người được hỏi khó chịu, buồn hoặc muốn nghỉ: cảm ơn và dừng.",
+   "Có lời nói, cử chỉ làm con không thoải mái: bố mẹ kết thúc ngay và đưa con về.",
+   "Con căng thẳng, không muốn hỏi nữa: nghỉ, bố mẹ nói lời cảm ơn thay."
+  ],
+  "ghi_chu": "Người lớn chọn cùng con, liên hệ, sắp xếp và ngồi cùng suốt buổi. Không phỏng vấn người lạ gặp ngoài đường hay quen trên mạng."
+ },
+ "kiem_nguon": "Khóa chính liệt kê các bước phỏng vấn lịch sử truyền miệng, một buổi hỏi 30 đến 60 phút, ít nhất 10 câu; không chia buổi, không ghi tuổi. Các bước được chia thành 10 buổi, số câu và phút hỏi theo bài kiểm tra của kho. Khóa nói về người thân hoặc bạn gia đình, phần \"người khác mình\" là AI soạn. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

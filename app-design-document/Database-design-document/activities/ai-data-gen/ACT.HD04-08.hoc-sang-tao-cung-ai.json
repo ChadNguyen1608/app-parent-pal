@@ -1,0 +1,628 @@
+{
+ "ma": "GA-HD04-08-mac-dinh-1",
+ "bien_the": "HD04-08:mac_dinh",
+ "ten": "Học và sáng tạo cùng AI có kiểm chứng, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con hiểu trợ lý AI trò chuyện làm việc ra sao, cách hỏi, cách kiểm lại, và tự viết bằng lời của mình. AI gợi ý, con quyết định.",
+  "lich_su": "Tên gọi \"trí tuệ nhân tạo\" gắn với một đợt nghiên cứu mùa hè năm 1956 ở Đại học Dartmouth, Mỹ.",
+  "vi_sao": "AI có thể nói sai mà nghe rất chắc. Con tập nghi ngờ đúng chỗ, đối chiếu nguồn và chịu trách nhiệm về bài của mình.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sách giáo khoa, sách tra cứu, báo chính thống, sổ ghi, thẻ giấy.",
+    "choi_voi": "Bố mẹ và con."
+   },
+   {
+    "kieu": "Online (trợ lý AI trò chuyện)",
+    "can": "Máy tính hoặc điện thoại, tài khoản đúng quy định tuổi của dịch vụ.",
+    "choi_voi": "Con dưới 14 tuổi dùng cùng bố mẹ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "11–13": 3,
+    "14–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "11–13": 7,
+    "14–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "11–13": 11,
+    "14–18": 19
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "11–13": 4,
+    "14–18": 6
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 11,
+   "den": 13,
+   "phut": 25,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ cầm tài khoản và ngồi cạnh suốt buổi."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Con tự làm khi đủ tuổi dịch vụ, cuối buổi kể cho bố mẹ. Làm thêm phần \"Từ 14 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì làm lại cách kiểm với một câu hỏi khác.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Hiểu AI và đặt quy ước",
+   "giai_doan": "HD04-08:mac_dinh#1",
+   "muc_tieu": "Con giải thích được AI học từ đâu, vì sao có thể sai hoặc lệch.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Trò đoán đồ vật theo gợi ý, trò máy đoán chữ với người nhà, không cần thiết bị.",
+   "xong_khi": "Con nói được 3 quy ước và 2 lý do AI có thể sai."
+  },
+  {
+   "so": 2,
+   "ten": "Hỏi, kiểm và tự làm",
+   "giai_doan": "HD04-08:mac_dinh#2",
+   "muc_tieu": "Con hỏi rõ, kiểm bằng nguồn ngoài AI và tự viết lại.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Đố nhau tin nào đáng ngờ, thi tra sách tìm một con số.",
+   "xong_khi": "Con làm một trang có 2 ý đã kiểm và ghi phần AI giúp."
+  },
+  {
+   "so": 3,
+   "ten": "Dùng có suy nghĩ, sáng tạo có chủ",
+   "giai_doan": "HD04-08:mac_dinh#3",
+   "muc_tieu": "Con giữ được ranh giới với AI và làm sản phẩm mang ý của mình.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Kể chuyện tiếp sức cả nhà, không dùng máy.",
+   "xong_khi": "Con xử đúng 5 tình huống dùng hay không dùng AI."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "AI là gì, và quy ước nhà mình",
+   "muc_tieu": "Con kể được AI làm được gì, dở gì và nói được 3 quy ước khi dùng.",
+   "khoi_dong": "Kể tên việc trong ngày có thể có máy gợi ý, ví dụ bàn phím đoán chữ.",
+   "bai_moi": [
+    "Trợ lý AI tạo câu trả lời từ những mẫu đã học, không phải người.",
+    "Nó giúp gợi ý, giải thích, nhưng có thể sai.",
+    "Xem tuổi tối thiểu của dịch vụ trước khi dùng."
+   ],
+   "luyen": {
+    "ten": "Lập quy ước liêm chính",
+    "lam": [
+     "Cùng đọc quy định tuổi của dịch vụ định dùng.",
+     "Viết 3 điều: không nhập thông tin riêng, luôn kiểm, không làm hộ bài.",
+     "Dán tờ quy ước cạnh máy."
+    ]
+   },
+   "xem_lai": "Điều nào con thấy khó giữ nhất?",
+   "viec_ve_nha": "Để ý thêm một chỗ trong nhà có máy gợi ý.",
+   "hay_nham": "Nghĩ AI biết hết. Sửa: hỏi thử một chuyện chỉ nhà mình biết.",
+   "xong_khi": "Tờ quy ước đủ 3 điều và con đọc lại được.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "AI học từ dữ liệu",
+   "muc_tieu": "Con giải thích được dữ liệu thiếu thì đoán sai.",
+   "khoi_dong": "Bố mẹ chỉ cho xem 3 quả tròn rồi hỏi con \"quả\" là hình gì.",
+   "bai_moi": [
+    "Máy học từ rất nhiều ví dụ.",
+    "Ví dụ ít hoặc lệch thì kết luận lệch.",
+    "Điều mới xảy ra có thể máy chưa biết."
+   ],
+   "luyen": {
+    "ten": "Trò dạy máy bằng thẻ",
+    "lam": [
+     "Vẽ 5 thẻ \"cốc\", đều có quai.",
+     "Đưa một cốc không quai, bố mẹ đóng vai máy đoán.",
+     "Thêm ví dụ để máy đoán đúng hơn. Từ 14 tuổi: nghĩ một việc thật mà dữ liệu thiếu gây hại."
+    ]
+   },
+   "xem_lai": "Vì sao \"máy\" đoán sai lúc đầu?",
+   "viec_ve_nha": "Kể lại trò này cho một người trong nhà.",
+   "hay_nham": "Tưởng AI tự hiểu như người. Sửa: hỏi \"nó đã được xem ví dụ nào\".",
+   "xong_khi": "Con nêu được một ví dụ dữ liệu thiếu làm đoán sai.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Của ai, được dùng không",
+   "muc_tieu": "Con phân biệt ý của mình, của người khác và của AI trong một bài.",
+   "khoi_dong": "Con kể một thứ mình làm ra mà không muốn ai lấy.",
+   "bai_moi": [
+    "Tranh, bài viết, nhạc có người làm ra.",
+    "Dùng lại cần được phép hoặc ghi nguồn tùy trường hợp.",
+    "Phần AI giúp phải nói rõ."
+   ],
+   "luyen": {
+    "ten": "Tô ba màu",
+    "lam": [
+     "Viết 5 câu về một con vật, có đọc sách và hỏi AI một ý.",
+     "Tô màu câu của con, câu từ sách, câu từ AI.",
+     "Ghi nguồn dưới bài."
+    ]
+   },
+   "xem_lai": "Màu nào nhiều nhất? Con muốn vậy không?",
+   "viec_ve_nha": "Tìm tên tác giả trên một cuốn sách ở nhà.",
+   "hay_nham": "Nghĩ hỏi AI thì thành của mình. Sửa: chỉ nhận phần con tự nghĩ, tự viết.",
+   "xong_khi": "Bài có ba màu và dòng nguồn.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Thiên lệch từ đâu ra",
+   "muc_tieu": "Con chỉ được một chỗ câu trả lời nghiêng về một phía hoặc một khuôn mẫu.",
+   "khoi_dong": "Nhắm mắt tả một \"người làm bếp\", nói vì sao hình đó hiện ra.",
+   "bai_moi": [
+    "Dữ liệu từ con người nên có thể mang định kiến.",
+    "Câu hỏi \"ai bị thiếu ở đây\" giúp phát hiện.",
+    "AI viết trôi chảy không có nghĩa là công bằng."
+   ],
+   "luyen": {
+    "ten": "Hỏi năm nghề",
+    "lam": [
+     "Hỏi AI tả ngắn một bác sĩ, thợ điện, giáo viên, nông dân, đầu bếp.",
+     "Đánh dấu giới tính, tuổi, nơi ở mà AI tự gán.",
+     "Hỏi lại cho đa dạng hơn và so hai lần. Từ 14 tuổi: thử cùng câu bằng tiếng Anh rồi so."
+    ]
+   },
+   "xem_lai": "Ai ít được nhắc tới?",
+   "viec_ve_nha": "Tìm một nhân vật ngoài đời khác với khuôn mẫu đó.",
+   "hay_nham": "Một lần thử đã kết luận AI luôn lệch. Sửa: thử thêm vài lần, nói \"lần này\".",
+   "xong_khi": "Con nêu được một chỗ khuôn mẫu và cách hỏi lại.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Lệch thì ảnh hưởng tới ai",
+   "muc_tieu": "Con nói được một hậu quả khi tin máy mà không xem lại.",
+   "khoi_dong": "Đoán xem app xem video gợi ý cho bố mẹ khác con ở đâu.",
+   "bai_moi": [
+    "Máy được dùng để gợi ý, lọc, xếp hạng.",
+    "Sai lệch có thể làm người thật bị thiệt.",
+    "Quyết định quan trọng cần người xem lại."
+   ],
+   "luyen": {
+    "ten": "Ba người trong một chuyện",
+    "lam": [
+     "Bố mẹ kể chuyện giả định: máy chấm bài hiểu nhầm giọng viết.",
+     "Con đóng vai bạn bị chấm, thầy cô, người làm máy.",
+     "Mỗi vai nói một việc cần làm. Từ 14 tuổi: viết 3 điều kiện để được dùng máy chấm."
+    ]
+   },
+   "xem_lai": "Ai nên có quyền sửa kết quả?",
+   "viec_ve_nha": "Hỏi bố mẹ một lần máy gợi ý sai ở chỗ làm hoặc khi mua đồ.",
+   "hay_nham": "Đổ hết cho máy. Sửa: hỏi người nào dùng kết quả và người nào kiểm.",
+   "xong_khi": "Con nói được ai bị ảnh hưởng và ai phải xem lại.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con giải thích cho người nhà AI là gì và giữ đúng quy ước.",
+   "khoi_dong": "Con đọc quy ước dán cạnh máy.",
+   "bai_moi": [
+    "Một người hiểu AI biết cả điểm giúp và điểm dở.",
+    "Người dùng chịu trách nhiệm cuối cùng."
+   ],
+   "luyen": {
+    "ten": "Con làm thầy giáo",
+    "lam": [
+     "Con giảng 3 phút: AI học từ đâu, sao có thể sai.",
+     "Bố mẹ hỏi 3 câu.",
+     "Con tự soát một lần dùng gần đây theo quy ước."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào con chưa trả lời được?",
+   "viec_ve_nha": "Ghi câu đó vào sổ để tìm.",
+   "hay_nham": "Đọc thuộc mà không có ví dụ. Sửa: kèm một chuyện đã gặp.",
+   "xong_khi": "Con nói được 1 điểm giúp, 1 điểm dở và 3 quy ước.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chọn nguồn cho đúng việc",
+   "muc_tieu": "Con chọn được nên hỏi AI, mở sách hay hỏi người.",
+   "khoi_dong": "Bố mẹ nêu 3 câu hỏi, con chỉ chỗ mình sẽ tìm.",
+   "bai_moi": [
+    "Sự kiện mới, sức khỏe, luật: tìm nguồn chính thức.",
+    "Xin ý tưởng hoặc giải thích lại: AI giúp được.",
+    "Chuyện riêng của nhà: hỏi người."
+   ],
+   "luyen": {
+    "ten": "Xếp thẻ câu hỏi",
+    "lam": [
+     "Viết 8 câu hỏi lên thẻ.",
+     "Xếp vào ba ô: sách và trang chính thức, người thật, AI rồi kiểm.",
+     "Giải thích hai thẻ khó."
+    ]
+   },
+   "xem_lai": "Thẻ nào có thể vào hai ô?",
+   "viec_ve_nha": "Tra một câu trong sách ở nhà.",
+   "hay_nham": "Việc gì cũng hỏi AI trước. Sửa: tự đoán, rồi mới chọn nguồn.",
+   "xong_khi": "Xếp hợp lý ít nhất 6 trong 8 thẻ và nói được lý do.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Đọc ngang",
+   "muc_tieu": "Con kiểm một ý của AI bằng cách mở nguồn khác.",
+   "khoi_dong": "Bố mẹ nói 3 câu, trong đó 1 câu sai, con chọn câu đáng ngờ.",
+   "bai_moi": [
+    "Đừng chỉ đọc lại câu trả lời, hãy rời nó đi tìm nơi khác.",
+    "Xem ai viết trang đó và viết khi nào.",
+    "Ba nơi độc lập khớp nhau thì đáng tin hơn."
+   ],
+   "luyen": {
+    "ten": "Kiểm một con số",
+    "lam": [
+     "Hỏi AI chiều cao một ngọn núi ở Việt Nam.",
+     "Mở sách hoặc trang chính thức để so.",
+     "Tìm thêm nguồn thứ ba.",
+     "Ghi khớp hay lệch."
+    ]
+   },
+   "xem_lai": "Nguồn nào con tin hơn, vì sao?",
+   "viec_ve_nha": "Kiểm một điều con nghe được trong ngày.",
+   "hay_nham": "Hỏi chính AI \"có đúng không\" rồi tin. Sửa: kiểm ở ngoài AI.",
+   "xong_khi": "Có bảng ghi ý, hai nguồn đối chiếu và kết luận.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bắt lỗi AI",
+   "muc_tieu": "Con tìm ra ít nhất một chỗ AI nói sai hoặc bịa.",
+   "khoi_dong": "Con kể một lần mình nói chắc mà hóa ra nhầm.",
+   "bai_moi": [
+    "AI có thể bịa tên sách, năm, lời nói của người khác.",
+    "Câu chữ tự tin không phải bằng chứng.",
+    "Hỏi về điều con biết rõ dễ thấy lỗi hơn."
+   ],
+   "luyen": {
+    "ten": "Đố AI trên sân nhà",
+    "lam": [
+     "Hỏi 5 câu về bài con đã học chắc.",
+     "Đánh dấu đúng, sai, không kiểm được.",
+     "Hỏi xin nguồn và mở xem nguồn có thật không. Từ 14 tuổi: thử một phép tính nhiều bước và soát từng bước."
+    ]
+   },
+   "xem_lai": "Lỗi nào khó thấy nhất?",
+   "viec_ve_nha": "Kể cho người nhà một lỗi tìm được.",
+   "hay_nham": "Không thấy lỗi thì kết luận luôn đúng. Sửa: ghi \"lần này chưa thấy\".",
+   "xong_khi": "Chỉ ra một chỗ sai, hoặc nói rõ câu nào đã kiểm bằng gì.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Hỏi cho rõ",
+   "muc_tieu": "Con viết được câu hỏi có bối cảnh, yêu cầu và độ dài.",
+   "khoi_dong": "Bố mẹ bảo \"vẽ cái nhà\", con vẽ, rồi xem khác ý bố mẹ ở đâu.",
+   "bai_moi": [
+    "Nói rõ mình đang học gì, ở mức nào, muốn dạng nào.",
+    "Lạc ý thì hỏi lại, thêm chi tiết.",
+    "Thêm chi tiết về bài, không thêm thông tin về người."
+   ],
+   "luyen": {
+    "ten": "Ba phiên bản câu hỏi",
+    "lam": [
+     "Hỏi cộc: giải thích quang hợp.",
+     "Thêm lớp học và yêu cầu một ví dụ.",
+     "Thêm yêu cầu dưới 5 câu, rồi so ba câu trả lời.",
+     "Gạch ý cần kiểm."
+    ]
+   },
+   "xem_lai": "Thêm điều gì thì khác nhất?",
+   "viec_ve_nha": "Viết một câu hỏi tốt cho bài ngày mai.",
+   "hay_nham": "Dán cả tên lớp, tên trường. Sửa: chỉ ghi trình độ, bỏ tên.",
+   "xong_khi": "Câu hỏi có đủ ba phần và không có thông tin riêng.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Tự làm trước, hỏi sau",
+   "muc_tieu": "Con tự thử một bài rồi mới nhờ AI gợi ý từng bước.",
+   "khoi_dong": "Con nhẩm nhanh một phép tính rồi giải thích cách làm.",
+   "bai_moi": [
+    "Tự nghĩ trước thì biết mình kẹt ở đâu.",
+    "Xin gợi ý, đừng xin đáp án.",
+    "Sau đó tự làm một bài tương tự không có máy."
+   ],
+   "luyen": {
+    "ten": "Gia sư chỉ gợi ý",
+    "lam": [
+     "Con làm một bài khó vừa trong 5 phút.",
+     "Dặn AI chỉ hỏi gợi mở, không đưa đáp án.",
+     "Làm tiếp, kiểm đáp án với sách.",
+     "Làm bài tương tự tự lực."
+    ]
+   },
+   "xem_lai": "Không có gợi ý con làm lại được không?",
+   "viec_ve_nha": "Làm lại bài đó trên giấy trắng.",
+   "hay_nham": "Chép lời giải vì thấy hiểu. Sửa: gập máy, giảng lại bằng lời mình.",
+   "xong_khi": "Con làm được bài tương tự không mở máy.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm chứng trọn vòng",
+   "muc_tieu": "Con hỏi, kiểm, viết lại một đề tài nhỏ và nói rõ AI giúp phần nào.",
+   "khoi_dong": "Con nói lại cách đọc ngang bằng hai câu.",
+   "bai_moi": [
+    "Kết luận có thể là đúng, sai, hoặc chưa đủ để biết.",
+    "Ý nào không tìm được nguồn ngoài AI thì bỏ, không đưa vào bài."
+   ],
+   "luyen": {
+    "ten": "Bài một trang",
+    "lam": [
+     "Chọn đề tài, ví dụ vì sao có mưa.",
+     "Tự ghi điều đã biết, rồi hỏi AI.",
+     "Kiểm 2 ý bằng sách hoặc trang chính thức.",
+     "Gập máy, viết 5 câu và dòng \"AI giúp phần nào\"."
+    ]
+   },
+   "xem_lai": "Ý nào con bỏ vì không kiểm được?",
+   "viec_ve_nha": "Đọc bài cho bố mẹ nghe.",
+   "hay_nham": "Viết mà vẫn nhìn câu của AI. Sửa: đóng màn hình trước khi viết.",
+   "xong_khi": "Bài có 2 ý đã kiểm, nguồn và phần AI giúp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Giọng như người nhưng không phải người",
+   "muc_tieu": "Con nói được vì sao trò chuyện với AI dễ có cảm giác như với người.",
+   "khoi_dong": "Đọc một câu \"mình hiểu bạn\", đoán ai hoặc cái gì viết ra.",
+   "bai_moi": [
+    "AI được làm để nói giống người.",
+    "Nó không nhớ và không quan tâm như bạn thật.",
+    "Đằng sau là công ty có mục đích riêng."
+   ],
+   "luyen": {
+    "ten": "Soi lời ngọt",
+    "lam": [
+     "Bố mẹ viết 6 câu kiểu trợ lý hay nói.",
+     "Con gạch chữ làm người ta thấy thân.",
+     "Viết lại thành câu thông tin trung tính."
+    ]
+   },
+   "xem_lai": "Câu nào làm con muốn nói chuyện tiếp?",
+   "viec_ve_nha": "Để ý một ứng dụng hay khen người dùng.",
+   "hay_nham": "Tin máy giữ bí mật cho mình. Sửa: coi mọi thứ đã gõ là có thể bị lưu.",
+   "xong_khi": "Con chỉ ra được 3 chữ tạo cảm giác thân.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "AI và tình bạn",
+   "muc_tieu": "Con phân biệt được việc nên hỏi máy và việc nên nói với người thật.",
+   "khoi_dong": "Kể một lần bạn hoặc người nhà làm con thấy đỡ buồn.",
+   "bai_moi": [
+    "Bạn thật có lúc không đồng ý, và đó là điều có ích.",
+    "Máy thường chiều theo ý người hỏi.",
+    "Buồn, sợ, bị dọa thì tìm người lớn tin cậy."
+   ],
+   "luyen": {
+    "ten": "Vòng người tin cậy",
+    "lam": [
+     "Con tự viết tên 3 người có thể nói chuyện, không ép nói ra chuyện riêng.",
+     "Xếp thẻ tình huống: hỏi máy được, hay cần người.",
+     "Bố mẹ nói một câu: con kể lúc nào cũng được."
+    ]
+   },
+   "xem_lai": "Điều gì người làm được mà máy không?",
+   "viec_ve_nha": "Nhắn hoặc nói một câu với một người trong vòng.",
+   "hay_nham": "Bố mẹ tra hỏi con đã tâm sự gì với máy. Sửa: hỏi nhẹ, nghe trước.",
+   "xong_khi": "Con chọn đúng người cho các tình huống cần người.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Máy gợi ý biết gì về mình",
+   "muc_tieu": "Con đoán được hành động nào làm app gợi ý nội dung giống nhau.",
+   "khoi_dong": "Nhớ lại 3 video gần nhất được gợi ý.",
+   "bai_moi": [
+    "Xem lâu, bấm thích, tìm kiếm đều là tín hiệu.",
+    "Gợi ý giống nhau dễ làm tưởng ai cũng nghĩ vậy.",
+    "Mình chỉnh được: xóa lịch sử, bấm không quan tâm."
+   ],
+   "luyen": {
+    "ten": "Nhật ký gợi ý",
+    "lam": [
+     "Ghi 8 mục được gợi ý, không ghi tên tài khoản.",
+     "Nhóm theo chủ đề.",
+     "Đoán vì sao và thử một cách làm mới. Từ 14 tuổi: xem phần cài đặt quyền riêng tư cùng bố mẹ."
+    ]
+   },
+   "xem_lai": "Chủ đề nào chiếm nhiều nhất?",
+   "viec_ve_nha": "Chủ động tìm một chủ đề mới bổ ích.",
+   "hay_nham": "Nghĩ app đọc được ý nghĩ. Sửa: lần lại mình đã bấm gì.",
+   "xong_khi": "Bảng 8 mục đã nhóm và một thay đổi đã thử.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Ảnh giả và sự đồng ý",
+   "muc_tieu": "Con nói được vì sao không ghép, sửa ảnh người khác khi chưa được phép.",
+   "khoi_dong": "Con chọn: có muốn người khác sửa ảnh mình rồi gửi đi không.",
+   "bai_moi": [
+    "AI làm được ảnh, giọng, video giả như thật.",
+    "Dùng mặt hoặc giọng người khác cần họ đồng ý.",
+    "Gặp ảnh xấu giả về mình hay bạn: không chuyển tiếp, báo bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Ba tình huống cần quyết định",
+    "lam": [
+     "Bố mẹ nêu: ghép mặt bạn cho vui, giả giọng người thân xin tiền, nhận ảnh lạ.",
+     "Con nói sẽ làm gì ở từng chuyện.",
+     "Đặt một mật hiệu gia đình để kiểm cuộc gọi lạ. Không làm ảnh giả để thử."
+    ]
+   },
+   "xem_lai": "Ai bị hại nếu mình chuyển tiếp?",
+   "viec_ve_nha": "Dặn người nhà về mật hiệu.",
+   "hay_nham": "Nghĩ đùa thì không sao. Sửa: hỏi người trong ảnh thấy thế nào.",
+   "xong_khi": "Con xử đúng 3 tình huống: không làm, không chuyển, báo người lớn.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Sáng tạo cùng AI, con làm chủ",
+   "muc_tieu": "Con làm một sản phẩm nhỏ mà ý chính và quyết định cuối là của mình.",
+   "khoi_dong": "Con nghĩ 3 ý cho một câu chuyện trong 2 phút, không mở máy.",
+   "bai_moi": [
+    "Nghĩ trước, rồi xin AI phản biện hoặc gợi thêm.",
+    "Chọn, bỏ, sửa là việc của con.",
+    "Ghi rõ chỗ nào dùng gợi ý."
+   ],
+   "luyen": {
+    "ten": "Truyện hoặc lời giới thiệu",
+    "lam": [
+     "Con viết nháp 5–8 câu.",
+     "Hỏi AI: chỗ nào khó hiểu.",
+     "Con tự sửa, nhận tối đa 2 gợi ý.",
+     "Đặt bản đầu và bản cuối cạnh nhau."
+    ]
+   },
+   "xem_lai": "Gợi ý nào con từ chối, vì sao?",
+   "viec_ve_nha": "Đọc sản phẩm cho cả nhà.",
+   "hay_nham": "Nhờ AI viết lại cả bài. Sửa: xin nhận xét, tự tay viết.",
+   "xong_khi": "Có hai bản và con chỉ được phần của mình.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Dùng hay không dùng",
+   "muc_tieu": "Con quyết được lúc nào không nên dùng AI và nói lý do.",
+   "khoi_dong": "Con xem lại tờ quy ước, sửa một điều nếu cần.",
+   "bai_moi": [
+    "Không dùng khi đang tập kỹ năng, khi bài cấm, khi chuyện riêng tư.",
+    "Bài nộp có AI tham gia thì ghi rõ."
+   ],
+   "luyen": {
+    "ten": "Năm tình huống và một bài thật",
+    "lam": [
+     "Xếp 5 tình huống: dùng, dùng rồi kiểm, không dùng.",
+     "Làm một bài ngắn thật theo cách đã chọn.",
+     "Kể cho bố mẹ cách kiểm. Từ 14 tuổi: nêu AI có thể lệch ở đâu trong bài này."
+    ]
+   },
+   "xem_lai": "So với tuần đầu, con dùng AI khác gì?",
+   "viec_ve_nha": "Dán quy ước bản mới cạnh máy.",
+   "hay_nham": "Nói \"không bao giờ\" hoặc \"lúc nào cũng được\". Sửa: xét từng việc.",
+   "xong_khi": "Con giải thích được 5 lựa chọn và không đưa thông tin riêng vào máy.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "AI Literacy Lessons lớp 6–12, Common Sense Education",
+   "vai_tro": "chinh",
+   "link": "https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-6-12",
+   "lay_gi": "Thứ tự chủ đề: AI là gì, dữ liệu, quyền tác giả, thiên lệch, chọn nguồn, trợ lý trò chuyện, gợi ý, ảnh giả."
+  },
+  {
+   "ten": "Truth, Tricks, and AI, Day of AI",
+   "vai_tro": "doi_chieu",
+   "link": "https://dayofai.org/units/truth-tricks-and-ai-learning-to-verify-information",
+   "lay_gi": "Đọc ngang và đối chiếu ba nguồn cho trẻ từ 11 tuổi."
+  },
+  {
+   "ten": "Grade 7: Thinking Critically About AI, Day of AI",
+   "vai_tro": "doi_chieu",
+   "link": "https://dayofai.org/units/grade-7-thinking-critically-about-ai",
+   "lay_gi": "AI mắc lỗi, không đối xử với mọi người như nhau."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Điều khoản sử dụng của OpenAI",
+   "link": "https://openai.com/en-GB/policies/row-terms-of-use/"
+  },
+  {
+   "ten": "Gemini cho trẻ dưới 13 tuổi, Google",
+   "link": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+  },
+  {
+   "ten": "Tuổi tối thiểu của các dịch vụ AI, While You Create",
+   "link": "https://whileyoucreate.com/edades-ia/en"
+  },
+  {
+   "ten": "Artificial Intelligence Coined at Dartmouth, Dartmouth College",
+   "link": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth"
+  }
+ ],
+ "ai_soan": "Bài tập, trò chơi, tình huống, các bài về cách hỏi, tự làm trước, đọc ngang chi tiết, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không nhập tên thật, trường, lớp, địa chỉ, số điện thoại, ảnh mặt, chuyện riêng của mình hay của người khác.",
+   "Câu trả lời nào quan trọng cũng kiểm lại ở ít nhất một nguồn ngoài AI.",
+   "Không để AI làm bài hộ rồi nộp. Theo quy định của thầy cô trước.",
+   "Chuyện sức khỏe, thuốc, nguy hiểm: hỏi bố mẹ, bác sĩ, không hỏi AI thay người.",
+   "AI không phải bạn hay người thân. Buồn, lo thì nói với người thật."
+  ],
+  "dung_khi": [
+   "AI đưa nội dung không hợp tuổi, xúi làm việc nguy hiểm hoặc bảo giữ bí mật với bố mẹ.",
+   "Con trò chuyện với AI thay vì với người, giấu màn hình, khó chịu khi phải tắt.",
+   "Con buồn lâu hoặc nói muốn làm đau mình: tắt máy, ở bên con và đưa con gặp người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Xem tuổi tối thiểu của dịch vụ trước khi mở. Có dịch vụ từ 13 tuổi và cần bố mẹ đồng ý khi dưới 18, có dịch vụ chỉ cho người từ 18 tuổi. Con chưa đủ tuổi thì bố mẹ cầm máy, con chỉ đọc và bàn cùng."
+ },
+ "kiem_nguon": "Khóa chính có 11 bài cho lớp 6–8 (15–20 phút), không phải chuỗi buổi liền mạch; đã giữ thứ tự chủ đề, bỏ bài nhận diện khuôn mặt và thêm bài kiểm chứng. Đã mở lại trang khóa chính ngày 02/01/2027 nhưng chỉ thấy mô tả ngắn, không thấy giáo án từng bài. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}
