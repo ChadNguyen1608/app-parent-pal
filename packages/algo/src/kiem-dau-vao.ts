@@ -30,14 +30,14 @@ export type ConNhap = Partial<Omit<HoSoCon, 'id' | 'thucDay' | 'lopNgoai'>> & { 
 export type NhaNhap = Partial<Omit<GiaDinh, 'trong'>> & { tinh?: string; chuaRo?: string[]; trong?: { ngayHoc?: GiaDinh['trong'][number]; cuoiTuan?: GiaDinh['trong'][number] } };
 export interface HoSoNhap { ngayBatDau: string; soTuan?: number; cacCon: ConNhap[]; giaDinh: NhaNhap }
 
-export interface CauHoi { truong: string; con?: string; cau: string; nut: string[]; batBuoc: boolean; /** Chỉ với DV-A12: mục tiêu ứng với từng nút, trừ nút cuối "Pal cứ chọn giúp" (ghi DV-A12 vào `chuaRo`). */ chon?: GoiYMucTieu[] }
+export interface CauHoi { truong: string; con?: string; cau: string; nut: string[]; batBuoc: boolean; /** Ở `nenHoiThem`: điền thì lịch tốt hơn ở điểm nào, để app hiện cạnh ô điền (DV-R15). */ loiIch?: string; /** Chỉ với DV-A12: mục tiêu ứng với từng nút, trừ nút cuối "Pal cứ chọn giúp" (ghi DV-A12 vào `chuaRo`). */ chon?: GoiYMucTieu[] }
 export interface KetQuaKiem {
   ketQua: 'du' | 'du_voi_gia_dinh' | 'thieu';
   /** Trường bắt buộc còn thiếu. */
   thieu: { truong: string; con?: string }[];
   /** Lượt hỏi kế tiếp, tối đa 3 câu; rỗng khi đã đủ. */
   cauHoiTiep: CauHoi[];
-  /** Đã đủ để xếp nhưng biết thêm thì lịch sát hơn; hỏi dần, không chặn. */
+  /** Mục "Thông tin nên bổ sung" (DV-R15): đã đủ để xếp nhưng biết thêm thì lịch sát hơn. App hiện để bố mẹ điền dần, không chặn, không hỏi dồn. */
   nenHoiThem: CauHoi[];
   giaDinh: { truong: string; con?: string; giaTri: unknown; lyDo: string }[];
   /** Chỉ có khi đã đủ. */
@@ -45,6 +45,13 @@ export interface KetQuaKiem {
 }
 
 const NGUOI = ['Bố mẹ', 'Người trông: ông bà, người giúp việc, anh chị lớn', 'Con tự ở nhà'];
+/** Điền mục này thì lịch tốt hơn ở điểm nào (DV-R15). */
+const LOI_ICH: Record<string, string> = {
+  'DV-A03': 'Lịch theo đúng ngày nghỉ, ngày thi của tỉnh.', 'DV-A13': 'App bỏ qua việc con đã biết, rèn đúng việc con chưa làm được.', 'DV-A15': 'Giờ học ở nhà được chia đúng môn con thấy khó.',
+  'DV-A16': 'App chọn đúng lúc và cách giúp con.', 'DV-B03': 'Có thêm hoạt động ngoài trời.', 'DV-B05': 'Giờ đi lại đúng thật, không còn là tạm tính.', 'DV-B06': 'App chỉ gợi ý đồ, lớp vừa với mức chi của nhà.',
+  'DV-B07': 'App gợi ý đúng việc nhà mình có chỗ và có đồ.', 'DV-B12': 'Cuối tuần có sẵn giờ cả nhà chơi cùng.', 'DV-B13': 'App biết việc nào gần nhau để gợi ý gom vào một chuyến, đỡ đi lại.',
+  'DV-C05': 'Giờ ngủ, giờ dậy đúng nếp của nhà.', 'DV-C06': 'Buổi tối chừa đúng giờ học bài.',
+};
 const DI = ['Dưới 10 phút', '10–20 phút', '20–40 phút', 'Trên 40 phút', 'Chưa biết'];
 const lopTheoTuoi = (tuoi: number) => Math.max(0, Math.min(12, tuoi - 5));
 const tuoiCua = (c: ConNhap) => c.tuoi ?? (c.lop ? c.lop + 5 : undefined);
@@ -71,6 +78,11 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
     for (const l of c.lopNgoai ?? []) {
       them(3, 'DV-C02', l.batDau === undefined || l.ketThuc === undefined, true, `Lớp "${l.ten}" bắt đầu và kết thúc lúc mấy giờ?`, [], c.id);
       them(4, 'DV-B05', l.diaDiem !== 'nha' && (l.diDen === undefined || l.diVe === undefined), false, `Đi đến lớp "${l.ten}" và về nhà mất khoảng bao lâu, tính cả lúc chờ đón?`, DI, c.id);
+    }
+    // DV-B13: luôn ở lượt cuối để không chen vào các câu đang hỏi; bố mẹ điền dần (DV-R15).
+    for (const l of (c.lopNgoai ?? []).filter((x, i, ds) => x.diaDiem !== 'nha' && ds.findIndex((y) => y.ten === x.ten) === i)) {
+      const khac = [...new Map(hs.cacCon.flatMap((k) => k.lopNgoai ?? []).filter((x) => x.id !== l.id && x.ten !== l.ten && x.diaDiem !== 'nha').map((x) => [x.ten, `Gần lớp "${x.ten}"`])).values()];
+      them(9, 'DV-B13', l.ganVoi === undefined, false, `Lớp "${l.ten}" gần nơi nào?`, ['Gần nhà', 'Gần trường', ...khac, 'Không gần nơi nào'], c.id);
     }
     them(4, 'DV-B05', !!c.truong?.some(Boolean) && c.diTruong === undefined, false, 'Từ nhà đến trường mất khoảng bao lâu, tính cả lúc chờ đón?', DI, c.id);
     if (tuoi !== undefined && lop !== undefined) {
@@ -108,7 +120,7 @@ export function kiemHoSo(hs: HoSoNhap): KetQuaKiem {
   const dau = can.slice(0, 3), cuoi = dau.at(-1)?.luot ?? 0;
   const tuyChon = xep.filter((x) => !x.batBuoc && dau.some((y) => y.luot === x.luot) && (dau.length === can.length || x.luot <= cuoi));
   const cauHoiTiep = [...dau, ...tuyChon.slice(0, 3 - dau.length)].sort((a, b) => a.luot - b.luot || a.thu - b.thu).map(bo);
-  const nenHoiThem = xep.filter((x) => !x.batBuoc).map(bo);
+  const nenHoiThem = xep.filter((x) => !x.batBuoc).map(bo).map((x) => ({ ...x, ...(LOI_ICH[x.truong] ? { loiIch: LOI_ICH[x.truong] } : {}) }));
   if (thieu.length) return { ketQua: 'thieu', thieu, cauHoiTiep, nenHoiThem: [], giaDinh: [] };
 
   const giaDinh: KetQuaKiem['giaDinh'] = [];
