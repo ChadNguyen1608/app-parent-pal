@@ -1,6 +1,8 @@
 # Quy tắc lập lịch của Pal (nguồn chuẩn)
 
-Cập nhật: 27/12/2026 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
+Cập nhật: 02/01/2027 · Áp dụng cho app (A-lite E1, rồi Plan A), skill `lap-lich-sinh-hoat-tre` và làm căn cứ đối chiếu cho bản thử "Pal – Lập lịch cho con".
+
+**Thay đổi 02/01/2027** theo QD-94 (sổ quyết định D-139): F12 thêm môn dài học hè.
 
 **Thay đổi 27/12/2026 (lần 3)** theo QD-78..82 (sổ quyết định D-121): B1 thêm câu hỏi của chuyên đề; F9 thêm việc con thích mà cũng rèn mục tiêu; E8 mới: lịch bố mẹ khai không tự đổi; G7 thành đề xuất chờ duyệt; Q8 mới: chơi với bạn; S8 mới: con cận.
 
@@ -164,7 +166,7 @@ Standard bar mặc định khác theo tuổi [MĐ] (ăn uống và vệ sinh ch�
 | F9 | **Thứ tự ưu tiên khi các khối tranh nhau** (QD-35): (1) sàn và lịch cố định, gồm khối bài tập buổi tối; (2) buổi nhóm B của đợt đang chạy, xếp như một buổi học; (3) hoạt động đang giữa giai đoạn; (4) hoạt động con thích, trong đó việc con thích **mà cũng rèn mục tiêu đang theo** xếp trước các việc hỗ trợ khác (QD-78); (5) khám phá. Không vừa khung thì dời hoặc để sau kèm lý do, không xóa; phải rút thì rút từ mức 5 lên, Pal đề xuất, bố mẹ chọn. Không đủ giờ thì bớt phần gia đình đặt tỷ lệ thấp nhất trong Family bar. Không trùng giờ, không trùng nội dung rèn trong cùng giai đoạn (QD-53). Bữa tối không tính là nghỉ thật giữa hai buổi học (C3). Chi tiết: thuật toán 5.9, 5.12 | SP |
 | F10 | **Vòng đời hoạt động** (QD-28, QD-41): hoạt động chạy theo giai đoạn có mục tiêu, nhịp, thời lượng mỗi buổi (tối thiểu – thường – tối đa). Mỗi biến thể có **mốc tìm hiểu** (1 buổi hiểu luật + 2–3 buổi chơi), đếm từ buổi đầu tiên. Pal chỉ gợi ý đổi khi có yêu cầu, xong mục tiêu, hoặc qua mốc tìm hiểu mà có tín hiệu không hợp (đổi biến thể trước); sang giai đoạn sau thì cần tín hiệu lặp lại 2 lần; biến thể theo khóa đổi khi hết khóa. Chi tiết: thuật toán mục 6 | SP; mốc [MĐ] |
 | F11 | **Nhà nhiều con** (QD-24): một lịch gia đình chung, mỗi con có hồ sơ và thùng tải riêng; ưu tiên hoạt động các con cùng làm, có bố mẹ tham gia nếu được; tính người đưa đón (một người không ở hai nơi), hạn chế di chuyển dài; giữ 10–15′/ngày chơi cùng riêng từng con. Hai con trùng người đưa đón: thử gom giờ hoặc địa điểm, không được thì đưa bố mẹ hai phương án. Bố mẹ không đủ thời gian riêng cho từng con: Pal đề xuất luân phiên mỗi ngày một con (D-105). Chi tiết: thuật toán 5.12, 7.1 | SP |
-| F12 | **Kế hoạch dài** (từ 1 tháng) phải đủ chỗ ở **từng tuần** theo nhịp, không chỉ đủ tổng số buổi (QD-52). Tuần thiếu thì Pal nêu rõ và đề xuất giảm nhịp, kéo dài hoặc bớt hoạt động; không tự dồn buổi. Số mục tiêu chạy cùng lúc theo thời điểm trong năm (QD-91, chờ duyệt). Chi tiết: thuật toán 5.13 | SP; mốc [MĐ] |
+| F12 | **Kế hoạch dài** (từ 1 tháng) phải đủ chỗ ở **từng tuần** theo nhịp, không chỉ đủ tổng số buổi (QD-52). Tuần thiếu thì Pal nêu rõ và đề xuất giảm nhịp, kéo dài hoặc bớt hoạt động; không tự dồn buổi. Số mục tiêu chạy cùng lúc theo thời điểm trong năm (QD-91, chờ duyệt). **Môn dài** (giáo án trên 16 buổi) không mở trong năm học, để dành cho hè, 2–3 buổi mỗi tuần (QD-94). Chi tiết: thuật toán 5.13 | SP; mốc [MĐ] |
 
 ## G. Nhịp một ngày
 

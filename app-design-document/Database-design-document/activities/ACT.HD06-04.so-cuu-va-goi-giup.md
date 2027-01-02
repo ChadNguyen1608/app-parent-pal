@@ -76,9 +76,9 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 | Tuổi | Phút một buổi | Phút ít nhất | Tuần mỗi chặng | Buổi học mỗi tuần | Buổi chơi mỗi tuần | Ghi chú |
 |---|---|---|---|---|---|---|
-| 8–10 | 30 | 20 | 8 | 1 | 0 | Chỉ nhận ra, gọi giúp và việc đơn giản. Đóng vai nhiều, nói ít. |
-| 11–14 | 40 | 25 | 8 | 1 | 0 | Thêm thứ tự xử lý đầy đủ. Từ 12 tuổi nên học lớp ép tim. |
-| 15–18 | 45 | 30 | 8 | 1 | 0 | Đăng ký lớp có chứng nhận, học ép tim và xử lý hóc trên hình nộm. |
+| 8–10 | 30 | 20 | 3 | 3 | 0 | Học hè. Chỉ nhận ra, gọi giúp và việc đơn giản. Đóng vai nhiều, nói ít. |
+| 11–14 | 40 | 25 | 3 | 3 | 0 | Học hè. Thêm thứ tự xử lý đầy đủ. Từ 12 tuổi nên học lớp ép tim. |
+| 15–18 | 45 | 30 | 3 | 3 | 0 | Học hè. Đăng ký lớp có chứng nhận, học ép tim và xử lý hóc trên hình nộm. |
 
 ### Một buổi gồm
 

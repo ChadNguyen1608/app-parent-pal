@@ -4,6 +4,7 @@ K = pathlib.Path(__file__).parent
 doc = lambda f: json.load(open(K / f"knowledge.{f}.json", encoding="utf-8"))
 CAM = re.compile(r"giảm cân|béo|thừa cân|hơn các bạn|cùng trang lứa|vượt trội", re.I)
 BT = {b["ma"] for b in doc("bien_the_hoat_dong.v1")}
+NEP = {b["ma"] for b in doc("bien_the_hoat_dong.v1") if b.get("la_nep")}
 GD = {g["ma"]: g for g in doc("giai_doan_bien_the.v1")}
 GA = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((K.parent / "activities" / "ai-data-gen").glob("ACT.*.json"))]
 loi = [] if GA else ["không thấy giáo án nào"]
@@ -26,6 +27,8 @@ for g in GA:
     for t in g["thoi_gian"]:
         nhom = f"{t['tu']}–{t['den']}"
         can(sum(p["phut"][nhom] for p in g["khung_buoi"]) == t["phut"], f"tổng phút tuổi {nhom} không bằng {t['phut']}")
+        # Môn dài học hè, 2–3 buổi mỗi tuần (QD-94). Chỉ kiểm bản chi tiết; bản cũ được thay dần.
+        can(not (g.get("muc_nguon") and len(so) > 16 and t["phut"] >= 20 and g["bien_the"] not in NEP) or 2 <= t["buoi_hoc_tuan"] <= 3, f"môn dài, tuổi {nhom} cần 2–3 buổi học mỗi tuần")
         can(not DUYET or all(GD[c["giai_doan"]]["nhip_mac_dinh"] == t["buoi_hoc_tuan"] + t["buoi_choi_tuan"] for c in g["chang"]), "nhịp không khớp kho")
     can(sum(k["vai_tro"] == "chinh" for k in g["khoa_hoc"]) == 1 and len(g["khoa_hoc"]) >= 2, "cần 1 khóa chính và ít nhất 1 khóa đối chiếu")
     can(all(k["link"].startswith("http") for k in g["khoa_hoc"] + g["nguon_khac"]), "thiếu link nguồn")

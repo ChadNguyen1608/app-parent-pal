@@ -4,7 +4,7 @@
  */
 import { baiCuaHoatDong } from './cham-diem.ts';
 import { ganSoThich, khoUngVien, thoiLuong } from './chon-hoat-dong.ts';
-import { kho, type BaiTest, type BienThe } from './du-lieu.ts';
+import { kho, monDai, type BaiTest, type BienThe } from './du-lieu.ts';
 import { bam, phuHop } from './loc-cung.ts';
 import { ngan } from './ten-ngan.ts';
 import { bacNangLuc, daDatTot } from './theo-diem.ts';
@@ -42,19 +42,22 @@ function dichCua(b: BaiTest, tuoi: number): string {
 
 /** Hoạt động hợp nhất của một nhóm: phần con còn yếu, điều con thích, rồi xoay theo kỳ. */
 function chon(c: HoSoCon, g: GiaDinh, ngay: string, nhom: Nhom, ky: Ky, tranh: Set<string>): MucTieuKem | undefined {
-  const nhip = ky === 'he' ? NHIP_HE[nhom] : 1;
   const ds = khoUngVien(c, g).flatMap(({ bt }) => {
+    // QD-94: môn dài để dành cho hè và học dày hơn; năm học chỉ mở môn học xong trong một học kỳ.
+    const dai = monDai(bt.ma), nhip = ky === 'he' ? Math.max(NHIP_HE[nhom], dai?.nhipHe ?? 0) : 1;
+    if (ky !== 'he' && dai) return [];
     if (bt.la_nep || tranh.has(bt.ma_hd) || (bt.w_max ?? 7) < nhip || thoiLuong(c, bt, undefined, true).dai < PHUT_IT || phuHop(c, bt) >= 2 || daDatTot(c, bt)) return [];
     const bai = baiCuaHoatDong(bt.ma_hd, c, ngay).filter((b) => ['bai_do', 'danh_sach', 'san_pham'].includes(b.cach) && nhomCua(bt, b) === nhom && !tranh.has(b.ma) && b.ai_cham.startsWith('Bố mẹ') && !b.ten.startsWith('An toàn'))
       .sort((a, b) => a.do_chac.localeCompare(b.do_chac) || a.hoat_dong.length - b.hoat_dong.length || a.ma.localeCompare(b.ma))[0];
-    return bai ? [{ bt, bai, yeu: bacNangLuc(c, bt) < 0, thich: c.thich.some((t) => t.split(':')[0] === bt.ma_hd) }] : [];
-  }).map((x) => ({ ...x, d: [x.yeu ? 0 : 1, x.thich ? 0 : ganSoThich(c, x.bt) <= 3 ? 1 : 2, phuHop(c, x.bt), x.bai.do_chac === 'C' ? 1 : 0, bam(c, `${ky}${ngay.slice(0, 4)}${x.bt.ma_hd}`)] }))
+    return bai ? [{ bt, bai, nhip, dai, yeu: bacNangLuc(c, bt) < 0, thich: c.thich.some((t) => t.split(':')[0] === bt.ma_hd) }] : [];
+  }).map((x) => ({ ...x, d: [x.yeu ? 0 : 1, x.thich ? 0 : ganSoThich(c, x.bt) <= 3 ? 1 : 2, x.dai ? 0 : 1, phuHop(c, x.bt), x.bai.do_chac === 'C' ? 1 : 0, bam(c, `${ky}${ngay.slice(0, 4)}${x.bt.ma_hd}`)] }))
     .sort((a, b) => a.d.reduce((r, v, i) => r || v - b.d[i], 0) || a.bt.ma.localeCompare(b.bt.ma));
   const x = ds[0];
   if (!x) return undefined;
   const ten = ngan(x.bt.tenHd);
-  return { nhom, maHd: x.bt.ma_hd, ten, bai: x.bai.ma, dich: dichCua(x.bai, c.tuoi), nhip, cuoiTuan: ky !== 'he',
-    lyDo: x.yeu ? 'Bài test cho thấy con cần rèn thêm phần này.' : x.thich ? 'Con thích hoạt động này.' : `Để con phát triển thêm phần ${TEN_NHOM[nhom].toLowerCase()}.` };
+  return { nhom, maHd: x.bt.ma_hd, ten, bai: x.bai.ma, dich: dichCua(x.bai, c.tuoi), nhip: x.nhip, cuoiTuan: ky !== 'he',
+    lyDo: (x.yeu ? 'Bài test cho thấy con cần rèn thêm phần này.' : x.thich ? 'Con thích hoạt động này.' : `Để con phát triển thêm phần ${TEN_NHOM[nhom].toLowerCase()}.`)
+      + (x.dai ? ` Môn này ${x.dai.soBuoi} buổi nên học hè cho liền mạch.` : '') };
 }
 
 /** Các mục tiêu kèm của một kỳ. `soChinh` = số mục tiêu chính đang chạy; `tranh` = mã hoạt động và mã bài test đã làm mục tiêu trong năm; `truoc` = nhóm đã dùng ở học kỳ trước. */

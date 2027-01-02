@@ -25,6 +25,7 @@ Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua,
 - Các nguồn lệch nhau thì ghi khoảng, không chọn đại một số.
 - Sửa giai đoạn trong Excel biến thể – giai đoạn cho khớp, rồi chạy `excel-to-json.py --write`.
 - Con qua bài kiểm tra sớm thì sang chặng sau luôn.
+- **Môn dài (QD-94):** trên 16 buổi, mỗi buổi từ 20 phút, không phải nếp và không theo lịch lớp thì ghi nhịp học hè 2–3 buổi mỗi tuần, cả cấp gọn trong khoảng 12 tuần.
 - **Chờ duyệt (D-136):** giáo án mới để `khung_trang_thai: nhap`. Bộ xếp lịch bỏ qua giáo án nháp, nên lịch chưa đổi. Chủ sản phẩm duyệt thì đổi thành `da_duyet` và sửa giai đoạn trong Excel cho khớp, cùng một PR.
 
 ## Bước 4. Lưu file (D-134, D-135)

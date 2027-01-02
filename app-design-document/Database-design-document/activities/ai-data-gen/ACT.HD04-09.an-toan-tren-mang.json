@@ -59,33 +59,33 @@
    "den": 10,
    "phut": 20,
    "phut_it_nhat": 15,
-   "tuan_moi_chang": 20,
-   "buoi_hoc_tuan": 1,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Mỗi tháng chỉ một buổi. Dùng thẻ giấy, không mở mạng xã hội."
+   "ghi_chu": "Học hè, 2 buổi mỗi tuần. Dùng thẻ giấy, không mở mạng xã hội."
   },
   {
    "tu": 11,
    "den": 13,
    "phut": 25,
    "phut_it_nhat": 20,
-   "tuan_moi_chang": 20,
-   "buoi_hoc_tuan": 1,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Mỗi tháng một buổi. Thêm cài đặt, nút chặn và báo cáo trên máy bố mẹ."
+   "ghi_chu": "Học hè, 2 buổi mỗi tuần. Thêm cài đặt, nút chặn và báo cáo trên máy bố mẹ."
   },
   {
    "tu": 14,
    "den": 18,
    "phut": 30,
    "phut_it_nhat": 20,
-   "tuan_moi_chang": 20,
-   "buoi_hoc_tuan": 1,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Mỗi tháng một buổi. Con tự làm trên máy mình, quyết định đưa bố mẹ xem đến đâu."
+   "ghi_chu": "Học hè, 2 buổi mỗi tuần. Con tự làm trên máy mình, quyết định đưa bố mẹ xem đến đâu."
   }
  ],
- "qua_som": "Con qua buổi kiểm tra thì sang chặng sau. Có ứng dụng hay máy mới thì làm ngay buổi liên quan, không đợi đủ tháng.",
+ "qua_som": "Con qua buổi kiểm tra thì sang chặng sau. Có ứng dụng hay máy mới thì làm ngay buổi liên quan, không đợi tới hè.",
  "chang": [
   {
    "so": 1,
@@ -1215,7 +1215,7 @@
    "link": "https://www.unicef.org/vietnam/vi/nhung-dieu-can-biet-de-toan-trong-khong-gian-mang"
   }
  ],
- "ai_soan": "Nhân vật, thẻ tin, địa chỉ mẫu, lời nói mẫu, trò diễn, phần cho 14–18 ở hầu hết buổi, các buổi kiểm tra, nhịp mỗi tháng.",
+ "ai_soan": "Nhân vật, thẻ tin, địa chỉ mẫu, lời nói mẫu, trò diễn, phần cho 14–18 ở hầu hết buổi, các buổi kiểm tra, nhịp học hè.",
  "nguoi_soan": "AI",
  "khung_trang_thai": "nhap",
  "trang_thai": "nhap",
@@ -1241,7 +1241,7 @@
  "muc_nguon": "khoa",
  "chua_du_tot": [
   "14–18 tuổi: khóa chính chỉ tới lớp 6; phần tuổi này chủ yếu AI chỉnh. Cần khóa chia buổi đúng tuổi.",
-  "19 buổi, mỗi tháng một buổi là khoảng 19 tháng. Cần chủ sản phẩm quyết nhịp dày hơn.",
+  "Kho đang ghi tối đa 1 buổi mỗi tháng. Khi duyệt phải sửa số này cho khớp nhịp học hè.",
   "Chưa có nguồn luật Việt Nam cho buổi 17; tình huống lấy từ Úc. Cần người am hiểu luật xem.",
   "CEOP và NetSmartz chỉ đọc được phần mô tả; tài liệu đầy đủ cần đăng ký.",
   "Buổi 16 nên có chuyên gia bảo vệ trẻ em xem trước khi phát hành; kiểm lại số VN-COP."

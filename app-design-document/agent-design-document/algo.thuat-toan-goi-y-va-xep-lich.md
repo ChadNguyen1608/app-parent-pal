@@ -7,6 +7,7 @@
 - **v0.4 (10/12):** lấp khoảng trống theo 3 yếu tố độ căng, thời gian, địa điểm (QD-33); ngủ nằm trong Family bar với ngưỡng cứng theo cấp học (QD-34); thứ tự ưu tiên khi các khối tranh nhau, nhóm B xếp trước (QD-35); tiêu chí đạt cho môi trường kiểm thử (QD-36, mục 13).
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
+- **v0.13, bổ sung lần 10 (02/01/2027, D-139):** môn dài để dành cho hè, 2–3 buổi mỗi tuần (QD-94; 5.13).
 - **v0.13, bổ sung lần 8 (02/01/2027, D-129):** hè bớt việc thử, thêm buổi cho mục tiêu kèm (QD-92; 5.13).
 - **v0.13, bổ sung lần 9 (02/01/2027, D-133):** hoạt động có giáo án thì phút và số tuần theo giáo án (QD-93); cờ vua có 4 giai đoạn.
 - **v0.13, bổ sung lần 7 (01/01/2027, D-128, chờ duyệt):** số mục tiêu theo thời điểm trong năm: năm học 2, hè 3–4 (QD-91; 5.13).
@@ -447,6 +448,11 @@ Hoạt động không vừa khung bị dời sang ngày khác hoặc để sau, 
 - **Thứ tự chọn:** phần con đang yếu theo bài test → việc con thích → việc gần sở thích → xoay theo kỳ. Hoạt động phải hợp tuổi, hợp nhà, một buổi từ 20 phút [MĐ], và kho cho phép đủ số buổi mỗi tuần.
 - **Hè** chọn mỗi nhóm một mục tiêu, Thể chất trước. Nhóm không có hoạt động hợp thì lấy thêm ở nhóm khác, trừ Thể chất. Mục tiêu kèm bắt đầu ngay tuần hè đầu tiên, không chờ đợt hè của giáo trình.
 - **Hè ít việc thử, thêm buổi cho mục tiêu** (QD-92, chủ sản phẩm đồng ý 02/01/2027): giờ rèn luyện còn lại dành cho mục tiêu kèm trước, lần lượt từng mục tiêu, tới 5 buổi (Thể chất) hoặc 4 buổi (nhóm khác) mỗi tuần; được hơn mức tối đa của kho 1 buổi, trừ hoạt động cường độ mạnh [MĐ]. Sau đó mỗi tuần chỉ 4 việc thử khác nhau, lặp lại được; còn thiếu trên 45 phút so với phần Rèn luyện của ngày thì mở tới 6 [MĐ]. Phần còn lại để con chơi.
+- **Môn dài học hè** (QD-94, chủ sản phẩm yêu cầu 02/01/2027): hoạt động có giáo án trên **16 buổi** là môn dài, vì năm học mỗi tuần chỉ có một buổi cuối tuần, một học kỳ không đủ [MĐ].
+  - Năm học: không mở môn dài làm mục tiêu kèm. Con vẫn được chơi, thử môn đó. Việc con đang học dở, lớp con đã đăng ký và mục tiêu bố mẹ tự chọn thì giữ nguyên.
+  - Hè: môn dài được ưu tiên trước môn ngắn khi con cần và thích như nhau. Nhịp 2 buổi mỗi tuần, trên 24 buổi thì 3 buổi, để gọn trong khoảng 12 tuần hè [MĐ].
+  - Việc gấp không chờ hè: con có máy mới, tài khoản mới, hay chuyện vừa xảy ra thì làm ngay buổi liên quan.
+  - Không áp dụng cho nếp hằng ngày, buổi dưới 20 phút, và môn học ở lớp theo lịch của lớp.
 - **Không lặp** hoạt động hay bài test đã làm mục tiêu trong năm. Học kỳ sau đổi sang nhóm khác nếu có hoạt động hợp.
 - **Không thêm giờ:** mục tiêu kèm thay chỗ việc thử, vẫn theo phần Rèn luyện của Family Bar. Không xếp được buổi thì thử hoạt động khác tối đa hai lần; vẫn không được thì bớt mục tiêu và báo lý do.
 - Bố mẹ tự chọn hai mục tiêu thì mục tiêu thứ hai tính là một trong số này, và chỉ giữ khi **mọi tuần** đủ chỗ.
@@ -677,6 +683,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-91 | (01/01/2027, D-128, chờ duyệt) **Số mục tiêu theo thời điểm trong năm.** Năm học: 1 mục tiêu chính và 1 mục tiêu kèm chỉ ở cuối tuần, kéo dài cả học kỳ. Hè: 4 mục tiêu, lớp 2 trở xuống 3. Mục tiêu kèm đo bằng bài test của hoạt động và không thêm giờ rèn luyện (5.13). Thay quy định "mặc định một, tối đa hai" của QD-52 |
 | QD-92 | (02/01/2027, D-129, chủ sản phẩm duyệt) **Hè: bớt việc thử, thêm buổi cho mục tiêu.** Mỗi tuần 4 việc thử khác nhau, tối đa 6 khi còn thiếu nhiều; mục tiêu kèm tới 4–5 buổi mỗi tuần (5.13) |
 | QD-93 | (02/01/2027, D-133, chủ sản phẩm duyệt thời gian) **Hoạt động có giáo án** (file `.json` trong `Database-design-document/activities/ai-data-gen/`, D-134, D-135): phút một buổi và số tuần mỗi chặng theo giáo án ở tuổi của con, thay cho phút của giai đoạn. Số phút đã gồm bày và dọn. Không cắt theo phiên học của lớp (ngoại lệ của QD-57), vì một buổi chia 5 phần, phần dài nhất 14 phút. Chỉ dùng giáo án có `khung_trang_thai = da_duyet` (D-136); giáo án nháp không làm đổi lịch |
+| QD-94 | (02/01/2027, D-139, chủ sản phẩm yêu cầu) **Môn dài học hè.** Giáo án trên 16 buổi không mở làm mục tiêu kèm trong năm học, để dành cho hè với nhịp 2–3 buổi mỗi tuần (5.13). Ngưỡng 16 buổi và 12 tuần hè là [MĐ]. Chỉ áp cho giáo án đã duyệt |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 
