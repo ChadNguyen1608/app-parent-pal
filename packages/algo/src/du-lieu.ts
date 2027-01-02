@@ -1,5 +1,5 @@
 /** Nạp dữ liệu kho một lần; mọi nơi đọc qua đây. Giá trị biến thể = biến thể ghép lên hoạt động gốc (Phụ lục A.2). */
-import { readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 export interface BienThe {
   ma: string; ma_hd: string; ten: string; tenHd: string; mac_dinh: boolean; group: string;
@@ -62,6 +62,10 @@ export interface Kho {
 
 const doc = (duong: string): any => JSON.parse(readFileSync(new URL(duong, import.meta.url), 'utf8'));
 const KHO = '../../../app-design-document/Database-design-document/ai-data-gen/knowledge.';
+const HOAT_DONG = new URL('../../../app-design-document/Database-design-document/activities/', import.meta.url);
+/** Giáo án nằm trong thư mục riêng của từng hoạt động, file .json sinh từ .md (D-134). */
+const docGiaoAn = (): GiaoAn[] => readdirSync(HOAT_DONG).filter((t) => t.startsWith('ACT.')).sort()
+  .map((t) => new URL(`${t}/${t}.json`, HOAT_DONG)).filter((u) => existsSync(u)).map((u) => JSON.parse(readFileSync(u, 'utf8')));
 let luu: Kho | null = null;
 
 export function kho(): Kho {
@@ -105,7 +109,7 @@ export function kho(): Kho {
   const ut = new Map<string, Ut>();
   for (const u of doc(`${KHO}uu_tien_ky_nang.v1.json`).ut) ut.set(u.ma_UT, u);
   luu = {
-    giaoAn: new Map(doc(`${KHO}giao_an.v1.json`).map((g: GiaoAn) => [g.bien_the, g])),
+    giaoAn: new Map(docGiaoAn().map((g) => [g.bien_the, g])),
     bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting, compChinh, baiTest: new Map(doc(`${KHO}bai_test.v1.json`).map((b: BaiTest) => [b.ma, b])),
     truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'), kyNang: doc('../data/kiem-ky-nang.v1.json'),
   };
