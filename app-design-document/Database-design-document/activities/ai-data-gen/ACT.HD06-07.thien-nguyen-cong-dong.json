@@ -1,0 +1,396 @@
+{
+ "ma": "GA-HD06-07-mac-dinh-1",
+ "bien_the": "HD06-07:mac_dinh",
+ "ten": "Thiện nguyện và phụng sự cộng đồng, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tìm xem ai đang cần gì, chuẩn bị, làm một việc thật để góp sức rồi cùng bố mẹ nhìn lại. Có ba lần đi làm thật, từ việc gần nhà đến một dự án nhỏ.",
+  "lich_su": "Góp sức giúp nhau lúc khó khăn là nếp quen ở Việt Nam, thường được nhắc bằng câu \"lá lành đùm lá rách\".",
+  "vi_sao": "Con có dịp thấy phần mình góp giúp được gì và tập nhận một việc, làm xong đúng hẹn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy bút, đồ có sẵn để góp (sách cũ còn tốt), găng tay, khẩu trang, túi đựng rác khi đi dọn.",
+    "choi_voi": "Bố mẹ đi cùng, hoặc nhóm của trường, khu phố, tổ chức đã kiểm tra."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "9–10": 7,
+    "11–14": 10,
+    "15–18": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "9–10": 10,
+    "11–14": 15,
+    "15–18": 15
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "9–10": 23,
+    "11–14": 28,
+    "15–18": 28
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "9–10": 5,
+    "11–14": 7,
+    "15–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 9,
+   "den": 10,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi 1, 3, 4, 6, 7, 9 ngắn, ở nhà. Buổi 2, 5, 8 dài, đi làm thật, chọn việc nhẹ; phút trong bảng không tính ba buổi này."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi 1, 3, 4, 6, 7, 9 ngắn, ở nhà. Buổi 2, 5, 8 dài, đi làm thật. Con tự hỏi người phụ trách, bố mẹ đứng cạnh."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi 1, 3, 4, 6, 7, 9 ngắn, ở nhà. Buổi 2, 5, 8 dài, đi làm thật. Con lập kế hoạch, bố mẹ duyệt và biết chỗ."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì làm lại một việc nhỏ quen thuộc trước.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Vì sao góp sức, việc gần nhà",
+   "giai_doan": "HD06-07:mac_dinh#1",
+   "muc_tieu": "Con nói được một lý do muốn giúp và làm xong một việc nhỏ cho nơi mình sống.",
+   "buoi": [
+    1,
+    3
+   ],
+   "buoi_choi": "Không bắt buộc. Con có thể tự làm một việc giúp người nhà, không cần thưởng.",
+   "xong_khi": "Con làm xong 1 việc đã nhận và ghi lại được số giờ."
+  },
+  {
+   "so": 2,
+   "ten": "Góp bằng cách nào, làm cùng tổ chức",
+   "giai_doan": "HD06-07:mac_dinh#2",
+   "muc_tieu": "Con chọn cách góp hợp với mình và làm đúng điều nơi nhận cần.",
+   "buoi": [
+    4,
+    6
+   ],
+   "buoi_choi": "Không bắt buộc. Lọc sách, đồ dùng còn tốt để dành, hỏi người nhà trước khi lấy.",
+   "xong_khi": "Con làm 1 việc ở nơi đã hẹn, chào hỏi tôn trọng và không chụp người nhận."
+  },
+  {
+   "so": 3,
+   "ten": "Một dự án nhỏ của con",
+   "giai_doan": "HD06-07:mac_dinh#3",
+   "muc_tieu": "Con đề xuất một việc, lập kế hoạch ngắn, làm thật và nói kết quả thật.",
+   "buoi": [
+    7,
+    9
+   ],
+   "buoi_choi": "Không bắt buộc. Đọc hoặc xem một chuyện người trẻ giúp cộng đồng, do bố mẹ chọn trước.",
+   "xong_khi": "Dự án được làm, có kế hoạch, số giờ và 1 điều con sẽ làm tiếp."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Vì sao mình giúp",
+   "muc_tieu": "Con kể được một lần được giúp và chọn một việc gần nhà để làm.",
+   "khoi_dong": "Bố mẹ kể một lần được người khác giúp và cảm thấy thế nào. Con kể nếu muốn.",
+   "bai_moi": [
+    "Có người giúp vì được khen, có người giúp vì thấy việc đó đáng làm. Cả hai đều có thật.",
+    "Cùng góp sức khác với ban ơn: người nhận cũng có điều hay để mình học.",
+    "Cộng đồng gồm cả hàng xóm, ngõ, lớp học, không chỉ người ở xa."
+   ],
+   "luyen": {
+    "ten": "Đi tìm việc cần làm",
+    "lam": [
+     "Nhìn quanh nhà, ngõ hoặc ban công, viết 3 việc đang cần người làm.",
+     "Đánh dấu việc con làm được cùng bố mẹ.",
+     "Hỏi người liên quan xem việc đó có thật sự cần không."
+    ]
+   },
+   "xem_lai": "Con muốn làm việc này vì điều gì?",
+   "viec_ve_nha": "Chuẩn bị đồ cần dùng và ghi ngày làm lên lịch.",
+   "hay_nham": "Bố mẹ chọn sẵn việc rồi giao. Sửa: đưa 2–3 việc an toàn, để con chọn.",
+   "xong_khi": "Con chọn được 1 việc, có ngày làm.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đi làm thật: việc gần nhà",
+   "muc_tieu": "Con làm xong phần việc đã nhận.",
+   "khoi_dong": "Nhắc quy tắc an toàn, đeo găng, chia phần cho từng người.",
+   "bai_moi": [
+    "Đây là buổi dài, khoảng 2 giờ, vào buổi sáng hoặc chiều cuối tuần.",
+    "Ví dụ: dọn một đoạn ngõ, xếp lại tủ sách chung, chăm bồn cây.",
+    "Nhận ít mà làm xong tốt hơn nhận nhiều rồi bỏ dở."
+   ],
+   "luyen": {
+    "ten": "Làm đến xong",
+    "lam": [
+     "Con làm phần của mình, bố mẹ làm bên cạnh, không giành việc.",
+     "Giữa buổi nghỉ uống nước, xem còn lại bao nhiêu.",
+     "Cất dụng cụ, rửa tay, nhìn lại chỗ vừa làm."
+    ]
+   },
+   "xem_lai": "Chỗ này khác lúc đầu ở điểm nào?",
+   "viec_ve_nha": "Ghi vào sổ: ngày, việc đã làm, số giờ.",
+   "hay_nham": "Chỉ lo chụp ảnh kết quả. Sửa: làm xong đã, nếu chụp thì chỉ chụp chỗ, không chụp người.",
+   "xong_khi": "Phần việc đã nhận được làm xong.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nhìn lại việc đầu tiên",
+   "muc_tieu": "Con kể được đã thấy gì, cảm thấy gì và muốn làm khác điều gì.",
+   "khoi_dong": "Mở sổ giờ, đọc lại việc đã làm.",
+   "bai_moi": [
+    "Bốn câu hỏi nhìn lại: thấy gì, cảm thấy gì, rút ra gì, lần sau làm khác ra sao.",
+    "Không cần câu trả lời hay. Nói thật, kể cả \"con thấy mệt\"."
+   ],
+   "luyen": {
+    "ten": "Kiểm tra chặng 1",
+    "lam": [
+     "Con kể hoặc vẽ lại việc đã làm.",
+     "Bố mẹ hỏi lần lượt bốn câu, chờ con nghĩ.",
+     "Cộng số giờ trong sổ và kiểm việc đã nhận có xong không."
+    ]
+   },
+   "xem_lai": "Nếu làm lại, con đổi một điều gì?",
+   "viec_ve_nha": "Cảm ơn một người đã cùng làm.",
+   "hay_nham": "Bố mẹ trả lời hộ bằng bài học có sẵn. Sửa: im lặng chờ, hỏi thêm \"con thấy ở đâu\".",
+   "xong_khi": "Con kể được 1 điều đã thấy, 1 điều muốn đổi, sổ có số giờ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 4,
+   "chang": 2,
+   "ten": "Bốn thứ có thể góp",
+   "muc_tieu": "Con nêu được mình góp gì và biết nơi nhận đang cần gì.",
+   "khoi_dong": "Mỗi người kể một việc mình làm khá.",
+   "bai_moi": [
+    "Góp được bốn thứ: thời gian, tài năng, đồ hoặc tiền, và việc giới thiệu người quen biết.",
+    "Không có tiền vẫn góp được nhiều thứ.",
+    "Hỏi nơi nhận cần gì trước, đừng đoán hộ.",
+    "Chọn nơi tin được: biết người phụ trách, địa chỉ, cách dùng đồ quyên góp."
+   ],
+   "luyen": {
+    "ten": "Chọn nơi và cách góp",
+    "lam": [
+     "Con viết 4 ô, mỗi ô một thứ mình có thể góp.",
+     "Bố mẹ nêu 2 nơi đã kiểm tra, con chọn một.",
+     "Con soạn 3 câu hỏi cho người phụ trách. Bố mẹ gọi, từ 11 tuổi con hỏi cùng.",
+     "Từ 15 tuổi: con ghi lịch, người liên lạc, đồ cần mang vào một trang."
+    ]
+   },
+   "xem_lai": "Nơi đó đang cần gì nhất?",
+   "viec_ve_nha": "Soạn đồ đúng danh sách, bỏ đồ rách, hỏng.",
+   "hay_nham": "Mang đồ mình không thích cho đi. Sửa: chỉ mang thứ sạch, còn tốt và được hỏi tới.",
+   "xong_khi": "Đã hẹn được ngày và có danh sách việc, đồ.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đi làm thật: cùng một tổ chức",
+   "muc_tieu": "Con làm đúng việc được giao và nói chuyện tôn trọng với người mình gặp.",
+   "khoi_dong": "Tập câu chào và câu hỏi \"Cháu giúp việc này được không ạ?\".",
+   "bai_moi": [
+    "Đây là buổi dài, khoảng 2–4 giờ, bố mẹ ở cùng.",
+    "Nhìn và nghe trước, làm theo người phụ trách.",
+    "Người nhận có quyền từ chối. Không hỏi dồn chuyện buồn của họ.",
+    "Không chụp ảnh người nhận, không quay cảnh trao quà để đăng."
+   ],
+   "luyen": {
+    "ten": "Làm cùng nhóm",
+    "lam": [
+     "Con đến đúng giờ, tự giới thiệu tên gọi.",
+     "Con làm một việc rõ ràng: phân loại, xếp, phát, dọn.",
+     "Trước khi về, 15 phút ngồi vòng tròn: học được gì từ người vừa gặp."
+    ]
+   },
+   "xem_lai": "Người con gặp có điều gì làm con nể?",
+   "viec_ve_nha": "Ghi số giờ và một câu về người đã gặp, không ghi tên họ.",
+   "hay_nham": "Nói \"tội quá\" trước mặt người nhận. Sửa: chào hỏi bình thường, làm việc cùng họ nếu họ muốn.",
+   "xong_khi": "Con làm xong việc được giao và không có ảnh người nhận.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhìn lại và kiểm tra cách góp",
+   "muc_tieu": "Con phân biệt được cùng góp sức với ban ơn qua ví dụ của chính mình.",
+   "khoi_dong": "Mỗi người nói một điều nhớ nhất ở chuyến vừa rồi.",
+   "bai_moi": [
+    "Giúp có ích là giúp đúng thứ người ta cần.",
+    "Giữ chuyện riêng của người khác là một cách tôn trọng."
+   ],
+   "luyen": {
+    "ten": "Kiểm tra chặng 2",
+    "lam": [
+     "Con đọc lại 4 ô và nói đã góp thứ nào.",
+     "Bố mẹ đưa 3 tình huống: xin chụp ảnh, mang đồ hỏng, người ta từ chối. Con nói cách làm.",
+     "Cộng số giờ trong sổ."
+    ]
+   },
+   "xem_lai": "Nơi đó còn cần gì mà mình chưa làm được?",
+   "viec_ve_nha": "Viết hoặc vẽ một lời cảm ơn gửi người phụ trách.",
+   "hay_nham": "Chấm xem con \"tốt bụng\" đến đâu. Sửa: chỉ kể việc con đã làm, so với lần trước.",
+   "xong_khi": "Con trả lời được 3 tình huống theo hướng tôn trọng người nhận.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 3,
+   "ten": "Chọn dự án và lập kế hoạch",
+   "muc_tieu": "Con viết được kế hoạch một trang cho một dự án nhỏ.",
+   "khoi_dong": "Kể một chuyện trẻ em làm được việc có ích. Hỏi: bạn ấy bắt đầu từ đâu?",
+   "bai_moi": [
+    "Chọn một vấn đề nhỏ, gần, đã thấy tận mắt.",
+    "Nghĩ chuỗi \"nếu mình làm việc này, thì điều gì sẽ đổi\".",
+    "Chia việc, ngày làm, người lớn phụ trách, điều có thể trục trặc."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch một trang",
+    "lam": [
+     "9–10 tuổi: vẽ 3 ô gồm việc cần, việc làm, người giúp.",
+     "Từ 11 tuổi: thêm ngày giờ, đồ cần, số người.",
+     "Từ 15 tuổi: thêm cách biết dự án có ích, ai xác nhận. Muốn quyên tiền thì do tổ chức hoặc người lớn đứng ra.",
+     "Đưa kế hoạch cho người sẽ được giúp hoặc người phụ trách góp ý, rồi sửa."
+    ]
+   },
+   "xem_lai": "Điều gì có thể làm kế hoạch không chạy?",
+   "viec_ve_nha": "Mời một người cùng làm, báo người phụ trách.",
+   "hay_nham": "Dự án quá to, như \"làm sạch cả sông\". Sửa: thu lại thành một đoạn, một buổi, tránh xa mép nước.",
+   "xong_khi": "Kế hoạch có việc, ngày, người lớn phụ trách và được đồng ý.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 3,
+   "ten": "Đi làm thật: dự án của con",
+   "muc_tieu": "Con làm theo kế hoạch và xử lý một chỗ trục trặc.",
+   "khoi_dong": "Con đọc kế hoạch, chia việc, người lớn nhắc an toàn.",
+   "bai_moi": [
+    "Đây là buổi dài, khoảng 2–4 giờ, ở chỗ đã được đồng ý.",
+    "Gặp trục trặc thì dừng, bàn cách khác, không bỏ ngay.",
+    "Mỗi người biết việc của mình và lúc kết thúc."
+   ],
+   "luyen": {
+    "ten": "Chạy dự án",
+    "lam": [
+     "Con hướng dẫn phần việc đầu tiên cho người cùng làm.",
+     "Giữa buổi xem kế hoạch, đổi phần không hợp.",
+     "Dọn gọn, cảm ơn mọi người."
+    ]
+   },
+   "xem_lai": "Lúc trục trặc con đã làm gì?",
+   "viec_ve_nha": "Ghi số giờ, việc xong và việc còn dở.",
+   "hay_nham": "Bố mẹ làm thay khi chậm. Sửa: hỏi \"con cần giúp chỗ nào\", chỉ làm đúng chỗ đó.",
+   "xong_khi": "Các việc chính trong kế hoạch được làm hoặc được đổi có lý do.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con nói được kết quả thật của ba lần góp sức và chọn việc làm tiếp.",
+   "khoi_dong": "Bày sổ giờ, kế hoạch, lời cảm ơn lên bàn.",
+   "bai_moi": [
+    "Kết quả thật gồm cả việc chưa được như ý.",
+    "Giúp đều một việc nhỏ dễ giữ hơn làm một lần thật lớn."
+   ],
+   "luyen": {
+    "ten": "Kể cho cả nhà",
+    "lam": [
+     "Con kể 3 việc đã làm, mỗi việc một câu về điều đã đổi.",
+     "Cộng tổng giờ. Bố mẹ có thể so với mốc 4 giờ trong 4 tuần nếu con làm hằng tuần.",
+     "Con chọn một việc làm tiếp và ngày hẹn.",
+     "Bố mẹ kể một thay đổi nhìn thấy ở con, có ví dụ."
+    ]
+   },
+   "xem_lai": "Con muốn giữ việc nào, bỏ việc nào? Vì sao?",
+   "viec_ve_nha": "Ghi việc làm tiếp lên lịch gia đình.",
+   "hay_nham": "Đếm giờ thành cuộc đua. Sửa: giờ chỉ để nhớ mình đã làm gì, ít vẫn được ghi nhận.",
+   "xong_khi": "Sổ đủ ba lần đi, con chọn được 1 việc làm tiếp.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Bộ bài trung học cơ sở, GivingTuesday",
+   "vai_tro": "chinh",
+   "link": "https://www.givingtuesday.org/educator-resource-hub/lesson-plans-middle-school/",
+   "lay_gi": "Thứ tự 4 chủ đề, 60 phút mỗi bài."
+  },
+  {
+   "ten": "Bài lập kế hoạch dự án, 14–18 tuổi, GivingTuesday",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.givingtuesday.org/wp-content/uploads/2026/06/AGES-14-18_Lesson-4_Designing-for-Impact_-Project-Planning-and-Theory-of-Change_Lesson-Plan-and-Handout.pdf",
+   "lay_gi": "Lập kế hoạch dự án, nghĩ chuỗi việc làm và thay đổi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Bộ bài trung học cơ sở, GivingTuesday",
+   "link": "https://www.givingtuesday.org/educator-resource-hub/lesson-plans-middle-school/"
+  }
+ ],
+ "ai_soan": "Ba lần đi làm thật, các buổi nhìn lại, cách chia theo tuổi, quy tắc an toàn và ảnh, tiêu chí kiểm tra, số phút 9–10 tuổi, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đi qua trường, tổ dân phố hoặc tổ chức kiểm chứng được. Hỏi trước người phụ trách là ai, làm gì, ở đâu.",
+   "Không vào nhà người lạ, không ở riêng với người lớn không quen.",
+   "Xin phép trước khi chụp ảnh. Không chụp mặt người nhận, không kể hoàn cảnh riêng của họ.",
+   "Không cho số điện thoại, địa chỉ nhà, tên trường của con cho người mới gặp.",
+   "Đi dọn rác: đeo găng, đi giày kín, không nhặt kim tiêm, mảnh kính, xác vật, chai lạ. Tránh lòng đường và mép nước.",
+   "Đồ mang cho phải sạch, còn dùng được và đúng thứ nơi nhận đang cần."
+  ],
+  "dung_khi": [
+   "Chỗ đến khác với lời hẹn, có người cãi cọ hoặc làm con sợ: đưa con về.",
+   "Con mệt, choáng vì nắng, bị đứt tay: nghỉ, cho uống nước, rửa và băng vết thương.",
+   "Tai nạn nặng, bất tỉnh, khó thở, đập đầu: gọi 115.",
+   "Con buồn lâu hoặc mất ngủ sau chuyến đi: ở bên con, nghe con kể, cần thì gặp người có chuyên môn."
+  ],
+  "ghi_chu": "Bố mẹ đi cùng, chỉ tham gia nơi đã biết rõ. Không chụp người được giúp để đăng và không để con tự quyên tiền trên mạng."
+ },
+ "kiem_nguon": "Khóa chính có 4 bài 60 phút cho 11–14 tuổi (vì sao cho đi, cho bằng cách nào, chuyện trẻ em cho đi, trở thành người tạo thay đổi), không có buổi đi làm thật. Bốn bài được rải vào buổi 1, 4, 7, 9. Chưa mở được nguồn Learning to Give và chưa có khóa chia buổi phủ đủ 9–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

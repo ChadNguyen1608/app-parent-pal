@@ -1,0 +1,360 @@
+{
+ "ma": "GA-HD02-08-mac-dinh-1",
+ "bien_the": "HD02-08:mac_dinh",
+ "ten": "Mật thư và kho báu, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con giải những lời nhắn đã giấu bằng quy luật, rồi lần theo đó tới kho báu. Cuối đợt con tự làm đường săn cho cả nhà.",
+  "lich_su": "Theo sử gia La Mã Suetonius, Julius Caesar đã dịch mỗi chữ đi ba bậc để giữ kín thư quân sự.",
+  "vi_sao": "Con tập tìm quy luật, chia việc khó thành mẩu nhỏ và thử lại khi sai.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, phong bì, băng dính, kéo đầu tròn. Kho báu là phiếu vui hoặc món có sẵn.",
+    "choi_voi": "Bố mẹ, anh chị em, vài bạn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–8": 5,
+    "9–12": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–8": 8,
+    "9–12": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–8": 22,
+    "9–12": 35
+   }
+  },
+  {
+   "phan": "Giải lại, xem lại",
+   "phut": {
+    "6–8": 5,
+    "9–12": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 40,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 8,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Hai tuần một buổi. Người lớn cùng tra bảng, thư ngắn."
+  },
+  {
+   "tu": 9,
+   "den": 12,
+   "phut": 60,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 8,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Hai tuần một buổi. Tự làm vòng chữ, tự ra thư."
+  }
+ ],
+ "qua_som": "Con giải nhanh thì thêm một trạm hoặc ghép hai khóa. Con còn lúng túng thì chơi lại kiểu mã đó với lời nhắn mới.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đọc thư giấu chữ và thay chữ",
+   "giai_doan": "HD02-08:mac_dinh#1",
+   "muc_tieu": "Con giải được thư giấu chữ, thay số và dịch 3 bậc.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Khi rảnh, con và bố mẹ gửi nhau một thư ngắn dán ở tủ.",
+   "xong_khi": "Con tự lần qua 3 trạm, dùng không quá 2 thẻ gợi ý."
+  },
+  {
+   "so": 2,
+   "ten": "Đổi chỗ, tọa độ và tự ra đề",
+   "giai_doan": "HD02-08:mac_dinh#2",
+   "muc_tieu": "Con đọc được thư đổi chỗ, thư tọa độ và tự làm đường săn.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Khi rảnh, con ra một thư đố người trong nhà.",
+   "xong_khi": "Người nhà đi hết 3 trạm con làm và tìm được kho báu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chữ giấu trong câu",
+   "muc_tieu": "Con đọc được thư giấu bằng chữ đầu và bằng cách đọc ngược.",
+   "khoi_dong": "Bố mẹ nói ngược tên một đồ vật, con đoán.",
+   "bai_moi": [
+    "Mật thư là lời nhắn giấu đi, người biết cách mới đọc được.",
+    "Cách dùng để giấu gọi là khóa.",
+    "Cả đợt viết tiếng Việt không dấu, Đ viết thành D."
+   ],
+   "luyen": {
+    "ten": "Hai chiếc thư đầu",
+    "lam": [
+     "Nói luật săn: tìm trong khu đã hẹn, không trèo, không đụng ổ điện. Giấu sẵn một thẻ kho báu ở tủ sách và một thẻ dưới gối.",
+     "Mật thư chữ đầu: Tối uống sữa, ăn cơm hẹ. Đáp án bố mẹ giữ: TU SACH.",
+     "Mật thư đọc ngược: IOG IOUD. Đáp án bố mẹ giữ: DUOI GOI.",
+     "Con đọc xong thư nào thì đến đúng chỗ đó lấy thẻ. Nhà không có chỗ ấy thì dán tên chỗ lên một hộp."
+    ]
+   },
+   "xem_lai": "Khóa của thư thứ nhất là gì?",
+   "viec_ve_nha": "Đặt một câu giấu tên mình bằng chữ đầu.",
+   "hay_nham": "Đọc cả câu để tìm nghĩa. Sửa: gạch chân chữ cái đầu mỗi tiếng.",
+   "xong_khi": "Con tìm được cả 2 thẻ và nói được 2 cách giấu.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Mật thư thay số",
+   "muc_tieu": "Con đổi số thành chữ bằng bảng khóa tự viết.",
+   "khoi_dong": "Đọc bảng chữ cái, vỗ tay ở mỗi chữ thứ năm.",
+   "bai_moi": [
+    "Viết 26 chữ A đến Z, đánh số 1 đến 26.",
+    "Mỗi số là một chữ. Dấu gạch ngang nối các chữ, dấu / ngăn hai tiếng.",
+    "Người gửi và người nhận phải dùng cùng một bảng."
+   ],
+   "luyen": {
+    "ten": "Đường săn ba trạm số",
+    "lam": [
+     "Mật thư thay số: 3-8-1-14 / 2-1-14. Đáp án bố mẹ giữ: CHAN BAN.",
+     "Mật thư thay số: 19-1-21 / 3-21-1. Đáp án bố mẹ giữ: SAU CUA.",
+     "Mật thư thay số: 8-15-16 / 2-21-20. Đáp án bố mẹ giữ: HOP BUT.",
+     "Đặt mỗi thư ở trạm trước, thư đầu đưa tận tay. Trạm cuối để một phiếu đọc truyện cùng nhau."
+    ]
+   },
+   "xem_lai": "Chữ nào con tra lâu nhất?",
+   "viec_ve_nha": "Viết tên một đồ vật bằng số để đố người nhà.",
+   "hay_nham": "Đếm lệch một chữ. Sửa: viết số ngay dưới từng chữ, không đếm nhẩm.",
+   "xong_khi": "Con giải đúng cả 3 thư và tới được trạm cuối.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Dịch ba chữ",
+   "muc_tieu": "Con giải và viết được mật thư dịch chữ đi 3 bậc.",
+   "khoi_dong": "Bố mẹ nói một chữ, con nói chữ đứng sau nó 3 bậc.",
+   "bai_moi": [
+    "Khi viết thư, A thành D, B thành E, cứ thế đi 3 bậc.",
+    "Khi đọc thì lùi 3 bậc. Hết Z quay về A.",
+    "Làm hai vòng giấy chồng nhau cho dễ tra."
+   ],
+   "luyen": {
+    "ten": "Vòng chữ",
+    "lam": [
+     "Cắt hai vòng tròn to nhỏ, viết bảng chữ quanh mỗi vòng, ghim giữa bằng đinh giấy hoặc chỉ.",
+     "Mật thư dịch 3: WX JLDB. Đáp án bố mẹ giữ: TU GIAY.",
+     "Mật thư dịch 3: JRF VDQ. Đáp án bố mẹ giữ: GOC SAN.",
+     "Từ 9 tuổi: con viết một thư 2 tiếng để bố mẹ giải."
+    ]
+   },
+   "xem_lai": "Viết thư thì đi tới hay lùi?",
+   "viec_ve_nha": "Gửi cho người nhà một chữ đã dịch 3 bậc.",
+   "hay_nham": "Giải thư mà lại đi tới. Sửa: nhớ câu viết thì tiến, đọc thì lùi.",
+   "xong_khi": "Con giải đúng 2 thư, được dùng vòng chữ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: săn trong nhà",
+   "muc_tieu": "Con tự giải ba loại thư và giải thích cách làm.",
+   "khoi_dong": "Con kể lại ba cách giấu đã học.",
+   "bai_moi": [
+    "Nhìn thư trước: toàn số, chữ lạ hay một câu bình thường.",
+    "Đoán kiểu, giải thử một tiếng, có nghĩa mới làm tiếp.",
+    "Bí quá 3 phút thì xin thẻ gợi ý, đó là một phần của trò chơi."
+   ],
+   "luyen": {
+    "ten": "Ba trạm, ba khóa",
+    "lam": [
+     "Bố mẹ chuẩn bị trước 3 thẻ gợi ý: tên kiểu mã, chữ đầu tiên, cách tra.",
+     "Mật thư thay số: 20-21 / 12-1-14-8. Đáp án bố mẹ giữ: TU LANH.",
+     "Mật thư dịch 3: NH VDFK. Đáp án bố mẹ giữ: KE SACH.",
+     "Thư cuối là một câu chữ đầu do bố mẹ đặt, chỉ tới chỗ giấu kho báu. Con đi lần lượt, cuối cùng giải lại cả ba cho bố mẹ nghe."
+    ]
+   },
+   "xem_lai": "Thư nào khó nhất? Con đã gỡ bằng cách nào?",
+   "viec_ve_nha": "Vẽ sơ đồ đường săn hôm nay.",
+   "hay_nham": "Đoán bừa chỗ giấu rồi chạy đi tìm. Sửa: giải xong cả tiếng mới đi.",
+   "xong_khi": "Con tới được kho báu, dùng không quá 2 thẻ gợi ý, giải thích được ít nhất 2 khóa.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đổi chỗ chữ",
+   "muc_tieu": "Con đọc được thư mà chữ giữ nguyên nhưng bị đảo chỗ.",
+   "khoi_dong": "Xáo 4 thẻ chữ, con xếp lại thành một tiếng.",
+   "bai_moi": [
+    "Kiểu đổi chỗ không thay chữ, chỉ xếp lại thứ tự.",
+    "Hai hàng: chữ thứ 1, 3, 5 ở hàng trên, chữ 2, 4, 6 ở hàng dưới.",
+    "Đọc cột: viết lời nhắn thành 3 hàng 4 chữ, rồi chép từng cột từ trên xuống."
+   ],
+   "luyen": {
+    "ten": "Hai kiểu xáo",
+    "lam": [
+     "Thư hai hàng đọc chéo trên, dưới, trên, dưới. Mật thư hai hàng: TOGUO / RNTA. Đáp án bố mẹ giữ: TRONG TU AO.",
+     "Mật thư hai hàng: DOTMHM / UIATA. Đáp án bố mẹ giữ: DUOI TAM THAM.",
+     "Thư đọc cột: kẻ khung 3 hàng 4 cột, chép mỗi nhóm vào một cột rồi đọc theo hàng. Mật thư đọc cột: TGN RNB OGA NAN. Đáp án bố mẹ giữ: TRONG NGAN BAN.",
+     "Con 6–8 tuổi dùng thẻ chữ rời để xếp."
+    ]
+   },
+   "xem_lai": "Thư này khác thư dịch chữ ở đâu?",
+   "viec_ve_nha": "Xáo tên mình theo kiểu hai hàng.",
+   "hay_nham": "Đọc hết hàng trên rồi mới xuống hàng dưới. Sửa: đặt ngón tay đi chéo qua lại.",
+   "xong_khi": "Con giải đúng ít nhất 2 trong 3 thư.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Bảng tọa độ và bản đồ",
+   "muc_tieu": "Con tra chữ theo hàng, cột và đi theo bản đồ tự vẽ.",
+   "khoi_dong": "Con chỉ đường từ cửa đến giường bằng bước chân và trái, phải.",
+   "bai_moi": [
+    "Kẻ bảng 5 hàng 5 cột, điền A đến Z, bỏ chữ J.",
+    "Mỗi chữ là hai số: hàng trước, cột sau. Ví dụ 23 là H.",
+    "Bản đồ nhìn từ trên xuống, đánh dấu chỗ đứng và vài đồ lớn."
+   ],
+   "luyen": {
+    "ten": "Thư tọa độ",
+    "lam": [
+     "Con tự kẻ và điền bảng.",
+     "Mật thư tọa độ: 23 34 35 / 12 45 44. Đáp án bố mẹ giữ: HOP BUT.",
+     "Mật thư tọa độ: 22 11 32 / 12 11 33 / 23 34 13. Đáp án bố mẹ giữ: GAM BAN HOC.",
+     "Vẽ bản đồ một phòng, đánh dấu X chỗ giấu, để người khác theo bản đồ đi tìm. Từ 9 tuổi: ghi thêm số bước."
+    ]
+   },
+   "xem_lai": "Bản đồ thiếu gì khiến người tìm bị lạc?",
+   "viec_ve_nha": "Vẽ bản đồ chỗ ngồi ăn của cả nhà.",
+   "hay_nham": "Đảo cột trước hàng. Sửa: đọc to hàng mấy, rồi cột mấy.",
+   "xong_khi": "Con giải đúng 2 thư và bản đồ giúp người khác tìm ra.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Tự làm đường săn",
+   "muc_tieu": "Con thiết kế 3 trạm dùng 3 kiểu mã và thử trước.",
+   "khoi_dong": "Con chọn người sẽ chơi và kho báu, ví dụ thẻ được chọn món chơi tối nay.",
+   "bai_moi": [
+    "Làm ngược: chọn chỗ giấu kho báu trước, rồi viết thư dẫn tới đó.",
+    "Mỗi thư chỉ một đáp án, chỗ giấu an toàn và với tới được.",
+    "Người ra đề giải thử lại thư của mình trước khi đưa."
+   ],
+   "luyen": {
+    "ten": "Xưởng mật thư",
+    "lam": [
+     "Vẽ đường đi 3 trạm ra giấy.",
+     "Viết 3 thư, mỗi thư một kiểu mã đã học.",
+     "Đổi vai: con giải lại từ mật thư, đối chiếu với lời gốc.",
+     "Viết 2 thẻ gợi ý cho thư khó nhất."
+    ]
+   },
+   "xem_lai": "Thư nào người chơi dễ kẹt nhất?",
+   "viec_ve_nha": "Cất phong bì và kho báu vào một hộp, giữ bí mật.",
+   "hay_nham": "Ra đề quá dài, quá khó. Sửa: mỗi thư 2–3 tiếng.",
+   "xong_khi": "Đủ 3 thư giải ra đúng chỗ và 2 thẻ gợi ý.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp: con làm chủ trò",
+   "muc_tieu": "Con tổ chức cuộc săn cho người nhà và gỡ rối khi họ bí.",
+   "khoi_dong": "Con đọc luật: khu được tìm, chỗ cấm, cách xin gợi ý.",
+   "bai_moi": [
+    "Người ra đề quan sát, không nói đáp án.",
+    "Người chơi bí thì đưa từng thẻ gợi ý, từ nhẹ đến rõ.",
+    "Xong cuộc chơi thì cả nhà cùng giải lại mọi thư."
+   ],
+   "luyen": {
+    "ten": "Ngày hội kho báu",
+    "lam": [
+     "Con đặt thư vào 3 trạm, người chơi đợi ở phòng khác.",
+     "Cả nhà chơi, con phát gợi ý khi được hỏi.",
+     "Con giải thích từng khóa trong 5 phút cuối.",
+     "Bố mẹ kể hai điều thấy con làm được so với buổi 1."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn đổi điều gì?",
+   "viec_ve_nha": "Ghi ý tưởng cho cuộc săn tháng sau.",
+   "hay_nham": "Sốt ruột nên mách đáp án. Sửa: đếm đến 20 rồi mới đưa thẻ gợi ý.",
+   "xong_khi": "Người chơi tới được kho báu và con giải thích đúng cả 3 khóa.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Cryptography Session Plan, Technocamps",
+   "vai_tro": "chinh",
+   "link": "https://www.technocamps.com/wp-content/uploads/V3_Cryptography_SessionPlanEN.pdf",
+   "lay_gi": "Thứ tự: giấu tin, mã hóa, thay chữ, đổi chỗ, thử thách cuối; khối 45–60 phút."
+  },
+  {
+   "ten": "Codebreaking and Ciphers, Royal Institution",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.rigb.org/sites/default/files/attachments/ots_codebreaking_session_leader_notes_2.pdf",
+   "lay_gi": "Mã đổi chỗ, mã dịch 3 bậc, vòng chữ."
+  },
+  {
+   "ten": "Some Secret Codes, NRICH",
+   "vai_tro": "doi_chieu",
+   "link": "https://nrich.maths.org/7992/note?nomenu=1",
+   "lay_gi": "Trẻ 7–11 tuổi tìm quy luật rồi tự đặt mã."
+  },
+  {
+   "ten": "Code Breaker, Scouting America",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.scouting.org/cub-scout-activities/code-breaker/",
+   "lay_gi": "Viết chỉ dẫn bằng mã, đội khác giải và đi theo."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Mật mã Caesar, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Caesar_cipher"
+  }
+ ],
+ "ai_soan": "Toàn bộ mật thư và đáp án (kiểm bằng máy là giải ra đúng chữ), bản đồ, cách tổ chức săn, buổi kiểm tra, số phút, số buổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không giấu gần bếp, ổ điện, thuốc, hóa chất, ao, bể nước, ban công, cửa sổ, đường xe.",
+   "Không trèo ghế, leo tủ, không mở cửa ra ngoài một mình.",
+   "Đi bộ trong nhà, không chạy đua, dọn dây và đồ dễ vấp.",
+   "Chơi ngoài sân, công viên thì người lớn nhìn thấy con suốt.",
+   "Không dùng vật nhỏ làm kho báu khi có em dưới 3 tuổi."
+  ],
+  "dung_khi": [
+   "Con bực, khóc vì bí: đưa gợi ý hoặc cùng giải, để hôm khác chơi tiếp.",
+   "Các con giành, xô nhau: dừng, chia lại vai.",
+   "Con ngã đập đầu, bất tỉnh, khó thở hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Bố mẹ chọn khu được tìm trước khi chơi và luôn ở gần. Chỗ giấu phải thấp, dễ với."
+ },
+ "kiem_nguon": "Khóa chính là kế hoạch một ngày 275 phút: giấu tin, mã hóa, thay chữ, đổi chỗ, mở hộp. Nó không ghi tuổi và không ghi đơn vị phát hành rõ. Đã tách thành 8 buổi, thêm bản đồ và việc viết chỉ dẫn từ khóa đối chiếu. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

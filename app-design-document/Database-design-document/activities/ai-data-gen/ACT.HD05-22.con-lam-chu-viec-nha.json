@@ -1,0 +1,457 @@
+{
+ "ma": "GA-HD05-22-mac-dinh-1",
+ "bien_the": "HD05-22:mac_dinh",
+ "ten": "Con làm chủ một việc của nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con nhận trọn một việc thật của nhà, như dọn góc kho hay chuẩn bị sinh nhật ông bà. Con lên kế hoạch, nhờ người cùng làm, theo đến khi xong rồi cùng cả nhà nhìn lại.",
+  "lich_su": "Để theo dõi việc, người ta vẽ sơ đồ thanh ghi việc nào làm khi nào. Karol Adamiecki làm bản đầu năm 1896, Henry Gantt làm bản được đặt tên theo ông khoảng 1910–1915.",
+  "vi_sao": "Con tập nghĩ trước khi làm, nhờ người khác cho rõ ràng và theo một việc đến cùng. Cả nhà được chia sẻ một phần việc thật.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy khổ to, bút, giấy dán ghi việc, lịch treo tường.",
+    "choi_voi": "Cả nhà. Một người lớn làm người hỗ trợ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "11–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "11–14": 10,
+    "15–18": 15
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "11–14": 22,
+    "15–18": 30
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "11–14": 8,
+    "15–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chọn việc gói trong nhà, ít người, xong trong khoảng 2 tháng."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Việc lớn hơn, có nhiều người và có khoản chi do bố mẹ duyệt."
+  }
+ ],
+ "qua_som": "Con làm được các việc ở buổi kiểm tra thì sang chặng sau. Chưa được thì thêm một tuần, thu việc nhỏ lại.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chọn việc và chia nhỏ",
+   "giai_doan": "HD05-22:mac_dinh#1",
+   "muc_tieu": "Con viết được bản nhận việc và tách việc lớn thành các việc nhỏ.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Con làm một việc nhà quen thuộc từ đầu đến cuối, rồi kể nó gồm mấy bước.",
+   "xong_khi": "Con có tờ giấy ghi việc, hạn, người liên quan và ít nhất 6 việc nhỏ."
+  },
+  {
+   "so": 2,
+   "ten": "Xếp lịch, chia người, bắt tay làm",
+   "giai_doan": "HD05-22:mac_dinh#2",
+   "muc_tieu": "Con nhờ được người khác làm một phần và báo tiến độ trên bảng việc.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Con làm một việc nhỏ trên bảng rồi chuyển giấy sang cột \"Xong\".",
+   "xong_khi": "Bảng việc có tên người và ngày cho từng việc, ít nhất 3 việc đã xong."
+  },
+  {
+   "so": 3,
+   "ten": "Xử lý thay đổi và khép việc",
+   "giai_doan": "HD05-22:mac_dinh#3",
+   "muc_tieu": "Con đổi được kế hoạch khi có trục trặc, làm xong và nhìn lại.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Con làm tiếp các việc còn lại và cập nhật bảng.",
+   "xong_khi": "Việc đạt ít nhất 2 trong 3 dấu hiệu đã viết, hoặc con nói được vì sao chưa đạt."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Việc làm một lần và việc hằng ngày",
+   "muc_tieu": "Con phân biệt được hai loại việc và chọn một việc để làm chủ.",
+   "khoi_dong": "Mỗi người kể một việc gần đây mình đã lo từ đầu đến cuối.",
+   "bai_moi": [
+    "Việc hằng ngày lặp mãi, như quét nhà. Dự án có điểm bắt đầu, điểm kết thúc và kết quả riêng.",
+    "Việc để con làm chủ nên có thật, vừa sức và cả nhà đang cần.",
+    "Làm chủ là lo cho kết quả, không phải tự tay làm hết."
+   ],
+   "luyen": {
+    "ten": "Chọn một việc",
+    "lam": [
+     "Con và bố mẹ ghi 10 việc của nhà, đánh dấu việc nào là dự án.",
+     "Con chọn 3 dự án mình muốn lo, nói vì sao.",
+     "Bố mẹ gạch việc không an toàn hoặc quá lớn, con chốt 1 việc."
+    ]
+   },
+   "xem_lai": "Vì sao con chọn việc này?",
+   "viec_ve_nha": "Hỏi một người trong nhà họ mong việc này xong ra sao.",
+   "hay_nham": "Bố mẹ chọn hộ cho nhanh. Sửa: bố mẹ chỉ loại việc không an toàn, để con chốt.",
+   "xong_khi": "Con nói được tên việc và lý do nhận.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bản nhận việc",
+   "muc_tieu": "Con viết bản nhận việc một trang, trả lời đủ sáu câu hỏi.",
+   "khoi_dong": "Con đọc lại lời người nhà mong đợi đã hỏi ở việc về nhà.",
+   "bai_moi": [
+    "Sáu câu hỏi: làm gì, vì sao, ai liên quan, ở đâu, khi nào xong, làm cách nào.",
+    "Người liên quan là người làm cùng, người hưởng và người cho phép.",
+    "Viết hạn bằng ngày cụ thể."
+   ],
+   "luyen": {
+    "ten": "Viết và ký",
+    "lam": [
+     "Con viết câu trả lời cho sáu câu hỏi, mỗi câu một dòng.",
+     "Con vẽ tên những người liên quan quanh tên việc.",
+     "Con đọc cho bố mẹ nghe, bố mẹ hỏi lại chỗ chưa rõ rồi cùng ký."
+    ]
+   },
+   "xem_lai": "Nếu thiếu một người trong hình vẽ thì việc kẹt ở đâu?",
+   "viec_ve_nha": "Dán bản nhận việc ở nơi cả nhà thấy.",
+   "hay_nham": "Hạn ghi \"khi nào rảnh\". Sửa: chọn một ngày trên lịch treo tường.",
+   "xong_khi": "Bản nhận việc đủ sáu câu và có ngày hạn.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Thế nào là xong",
+   "muc_tieu": "Con nêu được ít nhất 3 dấu hiệu cho biết việc đã xong.",
+   "khoi_dong": "Đố nhanh: \"dọn xong phòng\" với bố mẹ và với con có giống nhau không?",
+   "bai_moi": [
+    "Nói rõ trước thế nào là đạt để khỏi cãi lúc cuối.",
+    "Ghi cả phần không làm, để việc không phình ra.",
+    "Ghi giới hạn: thời gian, đồ dùng, số tiền bố mẹ cho."
+   ],
+   "luyen": {
+    "ten": "Vẽ khung việc",
+    "lam": [
+     "Con kẻ hai ô: trong việc này và ngoài việc này.",
+     "Con viết 3 dấu hiệu đạt, mỗi dấu hiệu nhìn thấy hoặc đếm được.",
+     "Từ 15 tuổi: con lập bảng khoản chi dự kiến, bố mẹ duyệt."
+    ]
+   },
+   "xem_lai": "Dấu hiệu nào khó kiểm nhất? Viết lại thế nào?",
+   "viec_ve_nha": "Xem trong nhà đã có sẵn đồ gì dùng được, ghi ra.",
+   "hay_nham": "Ghi \"đẹp\", \"gọn\" mà không tả. Sửa: đổi thành điều nhìn thấy, như \"sàn không còn thùng giấy\".",
+   "xong_khi": "Khung việc có đủ hai ô và 3 dấu hiệu đạt.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: tách việc lớn",
+   "muc_tieu": "Con tự tách việc thành ít nhất 6 việc nhỏ và trình bày cho cả nhà.",
+   "khoi_dong": "Con nhắc lại việc, hạn và 3 dấu hiệu đạt mà không nhìn giấy.",
+   "bai_moi": [
+    "Chia việc lớn thành vài phần, rồi chia mỗi phần thành việc nhỏ.",
+    "Việc nhỏ tốt là việc một người làm được trong một lần ngồi."
+   ],
+   "luyen": {
+    "ten": "Cây việc",
+    "lam": [
+     "Con ghi mỗi việc nhỏ lên một giấy dán, xếp theo từng phần.",
+     "Con trình bày bản nhận việc và cây việc trong 5 phút, không ai nhắc.",
+     "Cả nhà mỗi người hỏi một câu, con trả lời hoặc ghi lại để tìm hiểu."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào của cả nhà làm con phải sửa kế hoạch?",
+   "viec_ve_nha": "Thêm việc còn sót vào cây việc.",
+   "hay_nham": "Một giấy ghi cả một phần lớn. Sửa: hỏi \"làm xong việc này thì thấy gì\", rồi tách tiếp.",
+   "xong_khi": "Con nêu đúng việc và hạn, có ít nhất 6 việc nhỏ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Thứ tự và lịch",
+   "muc_tieu": "Con xếp các việc nhỏ theo thứ tự và gắn ngày cho từng việc.",
+   "khoi_dong": "Xếp các bước đi học buổi sáng, tìm bước nào phải xong trước.",
+   "bai_moi": [
+    "Có việc phải chờ việc khác, như mua đồ xong mới trang trí được.",
+    "Có việc làm song song được, nhờ hai người.",
+    "Ước lượng giờ rồi chừa dư một ít."
+   ],
+   "luyen": {
+    "ten": "Bảng ba cột",
+    "lam": [
+     "Con kẻ bảng: Chưa làm, Đang làm, Xong.",
+     "Con xếp giấy việc theo thứ tự và ghi ngày lên từng tờ.",
+     "Đếm ngược từ ngày hạn xem có việc nào bị dồn."
+    ]
+   },
+   "xem_lai": "Việc nào trễ thì cả dự án trễ?",
+   "viec_ve_nha": "Treo bảng lên và làm việc đầu tiên.",
+   "hay_nham": "Dồn mọi việc vào tuần cuối. Sửa: đặt một mốc giữa chừng và ghi việc phải xong trước mốc.",
+   "xong_khi": "Mỗi việc nhỏ có ngày, bảng treo ở chỗ cả nhà thấy.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhờ người và lường trước vướng mắc",
+   "muc_tieu": "Con nhờ ít nhất một người và nói rõ phần việc, hạn.",
+   "khoi_dong": "Bố mẹ nhờ con một việc theo kiểu mơ hồ, con hỏi lại cho rõ.",
+   "bai_moi": [
+    "Câu nhờ đủ ý: việc gì, xong ra sao, trước ngày nào, cần thì hỏi ai.",
+    "Chọn người theo sức và theo thời gian họ có.",
+    "Rủi ro là điều có thể xảy ra, nghĩ trước một cách xử lý."
+   ],
+   "luyen": {
+    "ten": "Nhờ thật",
+    "lam": [
+     "Con tập nói câu nhờ với bố mẹ một lần.",
+     "Con nhờ người nhà thật và ghi tên họ lên giấy việc.",
+     "Con ghi 2 điều có thể trục trặc và cách xử lý từng điều.",
+     "Từ 15 tuổi: con hỏi mỗi người thích và giỏi phần nào trước khi chia."
+    ]
+   },
+   "xem_lai": "Người được nhờ có nhắc lại đúng việc không?",
+   "viec_ve_nha": "Làm một việc của riêng con trên bảng.",
+   "hay_nham": "Nói \"mẹ giúp con vụ sinh nhật nhé\". Sửa: nói đúng một việc và một ngày.",
+   "xong_khi": "Có ít nhất một giấy việc mang tên người khác đã đồng ý.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Họp đứng năm phút",
+   "muc_tieu": "Con dẫn một cuộc họp ngắn để biết việc nào xong, việc nào kẹt.",
+   "khoi_dong": "Mỗi người nói một câu: hôm nay mình bận gì.",
+   "bai_moi": [
+    "Họp đứng là họp ngắn, mọi người đứng quanh bảng việc.",
+    "Mỗi người nói ba ý: đã làm gì, sắp làm gì, đang vướng gì.",
+    "Vướng mắc thì ghi lại, bàn riêng sau họp."
+   ],
+   "luyen": {
+    "ten": "Họp rồi làm",
+    "lam": [
+     "Con dẫn họp trong 5 phút, tự canh giờ.",
+     "Con chuyển giấy việc sang đúng cột.",
+     "Cả nhà làm một việc trên bảng trong phần thời gian còn lại."
+    ]
+   },
+   "xem_lai": "Họp xong, con biết thêm điều gì?",
+   "viec_ve_nha": "Hỏi thăm một người đang giữ việc, không thúc.",
+   "hay_nham": "Họp thành buổi nhắc lỗi. Sửa: chỉ hỏi ba ý, lỗi thì tìm cách gỡ.",
+   "xong_khi": "Con tự dẫn họp và bảng được cập nhật ngay tại chỗ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: báo tiến độ",
+   "muc_tieu": "Con báo cáo 3 phút về tiến độ, đúng với bảng việc.",
+   "khoi_dong": "Con nhìn bảng và đếm số việc ở mỗi cột.",
+   "bai_moi": [
+    "Báo cáo ngắn gồm: đã xong gì, còn gì, vướng gì, cần ai giúp.",
+    "Báo sớm khi trễ thì còn kịp sửa."
+   ],
+   "luyen": {
+    "ten": "Báo cáo cho bố mẹ",
+    "lam": [
+     "Con viết 4 dòng báo cáo.",
+     "Con nói cho bố mẹ nghe, bố mẹ so với bảng việc.",
+     "Con và bố mẹ cùng làm một việc con đang cần giúp."
+    ]
+   },
+   "xem_lai": "Việc nào con đang theo tốt, việc nào con quên?",
+   "viec_ve_nha": "Làm xong một việc trước ngày ghi trên bảng.",
+   "hay_nham": "Nói \"ổn hết\" khi còn việc kẹt. Sửa: đọc từng giấy ở cột \"Đang làm\".",
+   "xong_khi": "Có ít nhất 3 việc ở cột \"Xong\" và báo cáo khớp bảng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Khi kế hoạch phải đổi",
+   "muc_tieu": "Con đưa ra 2 cách xử lý cho một thay đổi và chọn một.",
+   "khoi_dong": "Rút một thẻ tình huống do bố mẹ viết, như \"ông bà về trễ một ngày\".",
+   "bai_moi": [
+    "Thay đổi có thể làm lệch việc cần làm hoặc lịch.",
+    "Nghĩ ít nhất 2 cách rồi mới chọn.",
+    "Ghi lại đã đổi gì và vì sao."
+   ],
+   "luyen": {
+    "ten": "Sửa bảng",
+    "lam": [
+     "Con nói thay đổi này ảnh hưởng tới việc nào.",
+     "Con đưa 2 cách, nói được và mất của mỗi cách.",
+     "Con sửa ngày, người trên bảng và báo người liên quan."
+    ]
+   },
+   "xem_lai": "Ai cần biết về thay đổi này?",
+   "viec_ve_nha": "Ghi một thay đổi thật trong tuần, nếu có.",
+   "hay_nham": "Đổi trong đầu mà không báo ai. Sửa: sửa trên bảng trước, rồi nói với người giữ việc.",
+   "xong_khi": "Bảng mới có ngày, người đã sửa và người liên quan đã biết.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đang vướng và có thể vướng",
+   "muc_tieu": "Con phân biệt được chuyện đã xảy ra với chuyện có thể xảy ra.",
+   "khoi_dong": "Bố mẹ nêu 4 câu, con xếp vào \"đang vướng\" hoặc \"có thể vướng\".",
+   "bai_moi": [
+    "Đang vướng thì gỡ ngay. Có thể vướng thì chuẩn bị trước.",
+    "Nhắc người khác bằng câu hỏi, không bằng lời trách.",
+    "Xong sơ bộ thì soát theo 3 dấu hiệu đạt."
+   ],
+   "luyen": {
+    "ten": "Tổng soát",
+    "lam": [
+     "Con rà từng giấy việc chưa xong.",
+     "Con gỡ một việc đang kẹt, nhờ người lớn nếu cần.",
+     "Con tập câu nhắc: \"Việc này đang thế nào, có cần con giúp không?\""
+    ]
+   },
+   "xem_lai": "Khi phải nhắc người khác, con thấy khó nhất điều gì?",
+   "viec_ve_nha": "Hoàn tất việc cuối cùng của phần mình.",
+   "hay_nham": "Giành làm luôn phần người khác khi sốt ruột. Sửa: hỏi trước, đợi họ trả lời.",
+   "xong_khi": "Mọi việc còn lại có người và ngày chốt.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Bài học và lời cảm ơn",
+   "muc_tieu": "Con kể được 2 điều làm tốt, 1 điều sẽ đổi và cảm ơn người giúp.",
+   "khoi_dong": "Cùng xem lại bản nhận việc đã ký ở buổi 2.",
+   "bai_moi": [
+    "Nhìn lại là tìm cách làm, không tìm người có lỗi.",
+    "Cảm ơn nói rõ việc người kia đã làm.",
+    "Kết quả chưa tốt thì người làm chủ nói phần mình trước."
+   ],
+   "luyen": {
+    "ten": "Khép việc",
+    "lam": [
+     "Con cho cả nhà xem kết quả, so với 3 dấu hiệu đạt.",
+     "Con nói 2 điều làm tốt và 1 điều lần sau đổi.",
+     "Con cảm ơn từng người đã giúp bằng một việc cụ thể."
+    ]
+   },
+   "xem_lai": "Làm lại việc này, con đổi bước nào đầu tiên?",
+   "viec_ve_nha": "Viết điều sẽ đổi lên đầu một tờ giấy, cất cho lần sau.",
+   "hay_nham": "Bố mẹ nhận xét dài trước khi con nói. Sửa: để con nói xong, bố mẹ chỉ thêm 2 ý.",
+   "xong_khi": "Con nói đủ 2 điều tốt, 1 điều đổi và có lời cảm ơn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3: tự mở việc mới",
+   "muc_tieu": "Con tự lập kế hoạch một việc nhỏ mới mà bố mẹ không gợi ý.",
+   "khoi_dong": "Con chọn một việc nhà đang cần trong tuần tới.",
+   "bai_moi": [
+    "Việc nhỏ vẫn cần hạn, dấu hiệu xong, việc chia ra và người làm.",
+    "Người lớn chỉ trả lời khi con hỏi."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch một trang",
+    "lam": [
+     "Con tự viết kế hoạch trong 20 phút.",
+     "Con chia việc, nhờ người và trả lời câu hỏi của họ.",
+     "Bố mẹ kể lại 2 điều con làm khác so với buổi 1."
+    ]
+   },
+   "xem_lai": "Phần nào con tự làm được mà trước đây chưa làm?",
+   "viec_ve_nha": "Làm việc nhỏ đầu tiên của kế hoạch mới.",
+   "hay_nham": "Bỏ qua bước viết dấu hiệu xong. Sửa: hỏi \"nhìn vào đâu thì biết là xong\".",
+   "xong_khi": "Kế hoạch có đủ việc, hạn, người làm và dấu hiệu xong, con tự viết.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Project Management Skills for Life, PMI Educational Foundation",
+   "vai_tro": "chinh",
+   "link": "https://www.pmi.org/-/media/pmi/documents/public/pdf/pmief/skills-for-life-educator-guide-english.pdf",
+   "lay_gi": "Thứ tự: khái niệm, khởi đầu, lập kế hoạch, thực hiện, theo dõi, kết thúc. Khối 45–60 phút."
+  },
+  {
+   "ten": "4-H Teen Leadership, Michigan State University Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.canr.msu.edu/cheboygan/uploads/files/CYI_2017_4H_Teen_Leadership_Curriculum_WEB.pdf",
+   "lay_gi": "Việc có người làm và hạn, kiểm tiến độ, nhìn lại, ăn mừng."
+  },
+  {
+   "ten": "Family Life merit badge, Scouting America",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.scouting.org/merit-badges/family-life",
+   "lay_gi": "Con tự lên kế hoạch và làm một dự án có cả nhà tham gia."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Gantt chart, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Gantt_chart"
+  }
+ ],
+ "ai_soan": "Ví dụ việc nhà, các bước luyện tập, buổi kiểm tra, cách chia theo tuổi, số tuần và phần an toàn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Trước khi nhận việc, cùng con gạch ra phần nào phải có người lớn làm hoặc đứng cạnh.",
+   "Việc cần bếp, dao, nước sôi thì làm theo hoạt động nấu ăn, luôn có người lớn.",
+   "Việc cần đặt hàng, trả tiền thì bố mẹ là người làm.",
+   "Người được con nhờ có quyền từ chối. Con hỏi lại người khác hoặc đổi cách làm.",
+   "Người lớn chỉ giúp khi con hỏi, trừ khi có nguy hiểm."
+  ],
+  "dung_khi": [
+   "Có việc nguy hiểm phát sinh, như phải trèo cao hay đụng ổ điện: dừng và gọi người lớn.",
+   "Cả nhà cãi nhau vì phân việc: nghỉ, uống nước, để hôm sau bàn tiếp.",
+   "Con căng thẳng, khóc hoặc mất ngủ vì lo việc: thu nhỏ việc lại, làm cùng con."
+  ],
+  "ghi_chu": "Việc con nhận phải vừa sức và không nguy hiểm. Bố mẹ giữ phần tiền, điện, leo cao, vật nặng và hóa chất."
+ },
+ "kiem_nguon": "Khóa chính của PMIEF chia 6 phần theo vòng đời dự án, có số phút gợi ý nhưng không ghi tuổi và không viết cho việc nhà. Giáo án giữ thứ tự đó, chia thành 12 buổi. Đã mở lại ngày 02/01/2027. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

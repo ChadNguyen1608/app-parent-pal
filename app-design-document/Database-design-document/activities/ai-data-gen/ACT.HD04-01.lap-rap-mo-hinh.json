@@ -1,0 +1,474 @@
+{
+ "ma": "GA-HD04-01-tu-do-1",
+ "bien_the": "HD04-01:tu_do",
+ "ten": "Lắp ráp mô hình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con dựng nhà, tháp, cầu, xe từ khối xếp, giấy cứng và que. Công trình đổ thì tìm chỗ yếu, sửa rồi thử lại.",
+  "lich_su": "Đồ chơi lắp ráp có nhiều loại. Loại gạch nhựa khớp bằng núm và ống quen thuộc được hãng LEGO nộp đơn xin bằng sáng chế năm 1958.",
+  "vi_sao": "Con tập hình dung hình khối trong đầu, dùng hai tay khéo và kiên nhẫn thử lại khi công trình đổ.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Khối gỗ hoặc gạch lắp ghép, bìa hộp cũ, ống giấy, que kem, băng giấy, kéo đầu tròn, bút chì, thước. Dùng đồ có sẵn trước.",
+    "choi_voi": "Một mình hoặc cùng anh chị em; người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–5": 5,
+    "6–8": 5,
+    "9–13": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–5": 5,
+    "6–8": 8,
+    "9–13": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–5": 15,
+    "6–8": 20,
+    "9–13": 28
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "4–5": 5,
+    "6–8": 7,
+    "9–13": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 5,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ làm cùng. Dùng mảnh to, mỗi buổi một việc nhỏ."
+  },
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ làm mẫu bước khó rồi để con tự làm."
+  },
+  {
+   "tu": 9,
+   "den": 13,
+   "phut": 50,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự đặt đề, ghi lại các lần thử. Chưa xong thì để buổi sau."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra sớm thì sang chặng sau luôn. Chưa được thì chơi tự do thêm 1–2 tuần rồi thử lại.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Hình khối và lắp tự do",
+   "giai_doan": "HD04-01:tu_do#1",
+   "muc_tieu": "Con tự lắp được một mô hình và kể nó dùng để làm gì.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Lắp tự do theo ý con. Bố mẹ chỉ hỏi \"con đang làm gì\", không sửa hộ.",
+   "xong_khi": "Con tự lắp 1 mô hình đứng vững khi nhấc nhẹ mặt bàn, rồi kể được 2 điều về nó."
+  },
+  {
+   "so": 2,
+   "ten": "Làm cho công trình vững",
+   "giai_doan": "HD04-01:tu_do#2",
+   "muc_tieu": "Con biết 3 cách làm vững: đáy rộng, thanh chống, mối nối chắc.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Lắp tự do, thử dùng một cách làm vững mới học.",
+   "xong_khi": "Con dựng được cầu qua khe đỡ được vật đặt lên trong 10 giây."
+  },
+  {
+   "so": 3,
+   "ten": "Làm theo đề bài",
+   "giai_doan": "HD04-01:tu_do#3",
+   "muc_tieu": "Con chọn một đề, vẽ, làm, thử và sửa một công trình sân chơi hoặc xe.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Lắp thêm người, cây, đường quanh công trình để chơi đóng vai.",
+   "xong_khi": "Công trình đạt 2 yêu cầu con đặt ra và con giải thích được 1 chỗ đã sửa."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Săn hình quanh nhà",
+   "muc_tieu": "Con chỉ ra được 3 hình và 2 loại vật liệu trong đồ vật quanh nhà.",
+   "khoi_dong": "Đổ hộp mảnh ra, cùng chia theo hình: vuông, dài, tròn.",
+   "bai_moi": [
+    "Mỗi đồ vật có hình được chọn có lý do: bánh xe tròn để lăn.",
+    "Vật liệu cũng được chọn: gỗ cứng để đỡ, vải mềm để ngồi êm.",
+    "Vẽ phác giúp con nhìn kỹ hơn, nét xấu cũng được."
+   ],
+   "luyen": {
+    "ten": "Vẽ rồi lắp",
+    "lam": [
+     "Chọn một thứ ở nhà hoặc ngoài sân chơi, ví dụ cái ghế, cầu trượt.",
+     "Con vẽ phác và chỉ ra các hình trong đó. Bé 4–5 tuổi chỉ cần chỉ tay.",
+     "Lắp lại thứ đó bằng mảnh có sẵn."
+    ]
+   },
+   "xem_lai": "Trong mô hình của con, mảnh nào giống đồ thật nhất?",
+   "viec_ve_nha": "Tìm thêm 2 đồ vật có hình tam giác.",
+   "hay_nham": "Muốn làm giống y đồ thật nên nản. Sửa: chỉ cần giữ 2–3 phần chính.",
+   "xong_khi": "Con gọi tên được hình và lắp xong một mô hình đơn giản.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Tháp cao đầu tiên",
+   "muc_tieu": "Con dựng tháp cao và biết đáy rộng thì khó đổ hơn.",
+   "khoi_dong": "Xếp chồng 4 khối thật thẳng, rồi thổi nhẹ xem có đổ.",
+   "bai_moi": [
+    "Đặt mảnh to, nặng ở dưới, mảnh nhỏ, nhẹ ở trên.",
+    "Đáy rộng giúp tháp đứng vững.",
+    "Xếp thẳng hàng, tháp nghiêng thì chỉnh ngay từ tầng thấp."
+   ],
+   "luyen": {
+    "ten": "Hai cái tháp",
+    "lam": [
+     "Dựng tháp thứ nhất đáy hẹp.",
+     "Dựng tháp thứ hai đáy rộng, cùng số mảnh. Bé 4–5 tuổi hướng tới 10 khối.",
+     "Lay nhẹ mặt bàn, xem tháp nào đổ trước."
+    ]
+   },
+   "xem_lai": "Vì sao con nghĩ tháp kia đổ trước?",
+   "viec_ve_nha": "Xếp tháp bằng hộp rỗng trong nhà bếp, có người lớn ở gần.",
+   "hay_nham": "Đặt mảnh to lên trên cho đẹp rồi đổ. Sửa: dỡ tầng trên, đổi mảnh to xuống đáy.",
+   "xong_khi": "Tháp đáy rộng đứng được khi con đếm đến 10.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Tường xếp so le",
+   "muc_tieu": "Con xếp được bức tường 3 hàng theo kiểu so le.",
+   "khoi_dong": "Nhìn tường gạch ở nhà hoặc trong ảnh, tìm các khe nối.",
+   "bai_moi": [
+    "So le là viên hàng trên nằm đè lên khe giữa hai viên hàng dưới.",
+    "Khe thẳng hàng từ dưới lên thì tường dễ tách ra.",
+    "Ở góc, cho viên gạch của hai bức tường đan vào nhau."
+   ],
+   "luyen": {
+    "ten": "Đẩy thử tường",
+    "lam": [
+     "Xếp một tường thẳng khe, một tường so le.",
+     "Dùng một ngón tay đẩy nhẹ giữa mỗi tường.",
+     "Từ 9 tuổi: xây 2 bức tường nối nhau thành góc vuông."
+    ]
+   },
+   "xem_lai": "Tường nào giữ chặt hơn khi đẩy?",
+   "viec_ve_nha": "Tìm một chỗ khác ngoài nhà có gạch xếp so le.",
+   "hay_nham": "Hàng hai lại đặt đúng lên hàng một. Sửa: bắt đầu hàng hai bằng nửa viên hoặc lùi nửa viên.",
+   "xong_khi": "Tường 3 hàng không có khe nào chạy thẳng từ đáy lên đỉnh.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự nghĩ, tự lắp một mô hình và giới thiệu nó.",
+   "khoi_dong": "Con chọn trước một thứ muốn làm và nói tên.",
+   "bai_moi": [
+    "Nghĩ trước khi lắp: làm cái gì, cần phần nào.",
+    "Đổ thì xem chỗ nào rời ra trước, sửa đúng chỗ đó."
+   ],
+   "luyen": {
+    "ten": "Công trình của con",
+    "lam": [
+     "Bé 4–5 tuổi: lắp lại mẫu 6–8 mảnh do bố mẹ làm, rồi tự làm thêm một thứ.",
+     "Từ 6 tuổi: tự lắp một mô hình có ít nhất 2 phần nối nhau.",
+     "Con đặt tên và kể nó làm gì. Bố mẹ chụp ảnh mô hình để lưu."
+    ]
+   },
+   "xem_lai": "Chỗ nào con phải sửa, con sửa thế nào?",
+   "viec_ve_nha": "Bày mô hình một ngày, kể lại cho một người trong nhà.",
+   "hay_nham": "Bố mẹ lắp giúp cho đẹp. Sửa: để tay ra ngoài, chỉ hỏi \"chỗ nào đang lung lay\".",
+   "xong_khi": "Mô hình đứng được và con kể được mà không cần nhắc từng câu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Thanh chống chéo",
+   "muc_tieu": "Con làm khung vuông hết xộc xệch bằng một thanh chéo.",
+   "khoi_dong": "Nối 4 que thành hình vuông bằng ghim hoặc băng giấy, rồi đẩy nghiêng.",
+   "bai_moi": [
+    "Khung bốn cạnh dễ bị xô thành hình méo.",
+    "Thêm một thanh chéo tạo ra hai tam giác, khung giữ dáng hơn.",
+    "Khung giống bộ xương: chỉ cần các thanh, không cần kín mặt."
+   ],
+   "luyen": {
+    "ten": "Vuông và tam giác",
+    "lam": [
+     "Đẩy khung vuông và khung tam giác, so độ méo.",
+     "Dán thanh chéo vào khung vuông rồi đẩy lại.",
+     "Từ 9 tuổi: làm một khối hộp bằng que và chống chéo 4 mặt bên."
+    ]
+   },
+   "xem_lai": "Ở ngoài đường con thấy thanh chéo ở đâu?",
+   "viec_ve_nha": "Tìm một đồ có thanh chéo, ví dụ thang, giá phơi, cột điện.",
+   "hay_nham": "Thanh chéo ngắn, không nối tới góc. Sửa: đo từ góc này tới góc đối diện rồi mới cắt.",
+   "xong_khi": "Khung có thanh chéo đẩy nhẹ không đổi hình.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đế rộng, neo và mối nối",
+   "muc_tieu": "Con giữ được một vật cao đứng thẳng mà không cần tay đỡ.",
+   "khoi_dong": "Dựng một ống giấy rỗng, phẩy tay tạo gió xem có đổ.",
+   "bai_moi": [
+    "Thêm chân đế rộng giúp vật cao đứng vững.",
+    "Neo là dán hoặc buộc chân công trình xuống một tấm bìa.",
+    "Nối bằng tai gấp: gấp chân thành các mảnh nhỏ rồi dán xòe ra."
+   ],
+   "luyen": {
+    "ten": "Cột cờ đứng thẳng",
+    "lam": [
+     "Bố mẹ làm mẫu một chân ống có 4 tai gấp.",
+     "Con dán cột xuống tấm bìa, gắn cờ giấy.",
+     "Quạt nhẹ bằng quyển vở, xem cột còn đứng không."
+    ]
+   },
+   "xem_lai": "Cách nào giúp nhiều nhất: đế rộng hay neo?",
+   "viec_ve_nha": "Thử làm chân đế khác cho cùng cây cột.",
+   "hay_nham": "Dán quá nhiều băng mà chân vẫn hẹp. Sửa: xòe tai gấp hoặc thêm đế trước, dán sau.",
+   "xong_khi": "Cột đứng được khi quạt nhẹ 5 cái.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chuẩn bị vật liệu cho chắc",
+   "muc_tieu": "Con biết gấp, cuộn, ghép giấy để vật liệu yếu thành cứng hơn.",
+   "khoi_dong": "Đặt một tờ giấy bắc qua hai quyển sách, thả vài đồng xu lên.",
+   "bai_moi": [
+    "Gấp giấy kiểu quạt làm tờ giấy chịu được nhiều hơn.",
+    "Cuộn giấy thành ống tạo ra cột khá cứng.",
+    "Ống hút hay ống giấy mềm có thể luồn thêm que hoặc kẽm nhung vào trong.",
+    "Đo và vạch dấu trước rồi mới cắt."
+   ],
+   "luyen": {
+    "ten": "Ba loại mặt cầu",
+    "lam": [
+     "Thử lần lượt giấy phẳng, giấy gấp quạt, giấy cuộn ống.",
+     "Đếm số đồng xu mỗi loại đỡ được.",
+     "Bé 4–5 tuổi chỉ so hai loại đầu. Từ 9 tuổi ghi số vào bảng."
+    ]
+   },
+   "xem_lai": "Cùng một tờ giấy, sao cách gấp lại làm nó khỏe hơn?",
+   "viec_ve_nha": "Cuộn sẵn 6 ống giấy, cất vào hộp.",
+   "hay_nham": "Đổi cả khe hở lẫn kiểu gấp nên không so được. Sửa: giữ nguyên hai quyển sách, chỉ đổi tờ giấy.",
+   "xong_khi": "Con chỉ ra loại đỡ được nhiều xu nhất.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: cầu qua khe",
+   "muc_tieu": "Con dựng cầu qua khe và thử tải theo cỡ tuổi.",
+   "khoi_dong": "Xem vài ảnh cầu, chỉ ra mặt cầu, trụ và thanh chống.",
+   "bai_moi": [
+    "Mặt cầu để đi, trụ hoặc hai đầu để đỡ.",
+    "Cầu võng ở giữa thì thêm trụ, gấp giấy hoặc thêm thanh chống."
+   ],
+   "luyen": {
+    "ten": "Thử tải",
+    "lam": [
+     "Bé 4–5 tuổi: bắc cầu khối qua khe 10 cm, cho ô tô đồ chơi đi qua.",
+     "Tuổi 6–8: cầu qua khe 20 cm, đặt lên một quyển sách mỏng.",
+     "Tuổi 9–13: cầu giấy qua khe 30 cm, thử dần tới chai nước 1 lít.",
+     "Đặt vật nặng sát mặt bàn để nếu sập không rơi trúng chân."
+    ]
+   },
+   "xem_lai": "Cầu yếu nhất ở đâu, con biết nhờ dấu hiệu gì?",
+   "viec_ve_nha": "Sửa một chỗ yếu rồi thử lại lần nữa.",
+   "hay_nham": "Thả vật nặng xuống thật mạnh. Sửa: đặt nhẹ, tăng dần từng món.",
+   "xong_khi": "Cầu đỡ được mức tải của tuổi trong 10 giây.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Đặt đề và vẽ thiết kế",
+   "muc_tieu": "Con có bản vẽ ghi rõ công trình phải làm được gì.",
+   "khoi_dong": "Kể lại lần đi sân chơi hoặc công viên gần nhất: thích trò gì.",
+   "bai_moi": [
+    "Nói trước yêu cầu, ví dụ: cầu trượt cao 15 cm, cho thú nhỏ trượt được.",
+    "Bản vẽ ghi tên bộ phận và vật liệu dự định dùng.",
+    "Một việc lớn chia thành các phần: thang, sàn, máng trượt."
+   ],
+   "luyen": {
+    "ten": "Hai ý, chọn một",
+    "lam": [
+     "Con vẽ nhanh 2 ý khác nhau. Bé 4–5 tuổi có thể chỉ nói, bố mẹ vẽ.",
+     "Chọn một ý và nói vì sao chọn.",
+     "Gom vật liệu cần dùng vào một khay. Từ 9 tuổi ghi kích thước từng phần."
+    ]
+   },
+   "xem_lai": "Công trình xong thì con thử nó bằng cách nào?",
+   "viec_ve_nha": "Tìm thêm một vật liệu cũ có thể dùng.",
+   "hay_nham": "Đề quá to, ví dụ cả công viên. Sửa: chọn đúng một trò chơi trong công viên.",
+   "xong_khi": "Có bản vẽ và 2 yêu cầu dễ kiểm bằng mắt.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Dựng khung chính",
+   "muc_tieu": "Con làm xong phần khung theo bản vẽ.",
+   "khoi_dong": "Xem lại bản vẽ, xếp các phần theo thứ tự làm trước sau.",
+   "bai_moi": [
+    "Làm phần đỡ trước, phần trang trí sau.",
+    "Làm xong một phần thì lay thử ngay.",
+    "Khác bản vẽ cũng được, miễn con nói được vì sao đổi."
+   ],
+   "luyen": {
+    "ten": "Khung sân chơi",
+    "lam": [
+     "Dán hoặc lắp đế.",
+     "Dựng cột, sàn, thang.",
+     "Lay nhẹ, chỗ nào lung lay thì thêm thanh chống."
+    ]
+   },
+   "xem_lai": "Phần nào khó hơn con nghĩ?",
+   "viec_ve_nha": "Đặt công trình ở chỗ cao ráo, xa em nhỏ, chờ keo khô.",
+   "hay_nham": "Trang trí ngay khi khung còn lỏng. Sửa: lay thử đạt rồi mới tô vẽ.",
+   "xong_khi": "Khung đứng được khi nhấc cả tấm đế lên.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Thêm bộ phận chuyển động",
+   "muc_tieu": "Con thêm được một phần quay, trượt hoặc bập bênh.",
+   "khoi_dong": "Tìm trong nhà 3 thứ quay được hoặc gập được.",
+   "bai_moi": [
+    "Trục là que xuyên qua ống để bánh xe hay đu quay xoay được.",
+    "Bập bênh là thanh đặt trên điểm tựa, hai đầu nâng hạ.",
+    "Lỗ quá chật thì không quay, quá rộng thì lắc."
+   ],
+   "luyen": {
+    "ten": "Cho nó động đậy",
+    "lam": [
+     "Chọn một: bập bênh, vòng quay, máng trượt hoặc cửa mở.",
+     "Bé 4–5 tuổi làm bập bênh từ ống giấy và que.",
+     "Từ 9 tuổi: thử dịch điểm tựa hoặc lắp hai bánh răng nếu bộ đồ chơi có.",
+     "Trang trí sau khi phần động chạy được."
+    ]
+   },
+   "xem_lai": "Đẩy ở đâu thì nhẹ tay nhất?",
+   "viec_ve_nha": "Chơi thử 5 lần, nhớ chỗ nào hay kẹt.",
+   "hay_nham": "Dán cứng cả trục nên không quay. Sửa: chỉ dán hai đầu giữ, chừa ống quay tự do.",
+   "xong_khi": "Phần động chạy được 5 lần liền mà không rời.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: thử và giới thiệu",
+   "muc_tieu": "Con thử công trình theo yêu cầu đã đặt, sửa và trình bày cho cả nhà.",
+   "khoi_dong": "Đọc lại 2 yêu cầu ghi ở bản vẽ.",
+   "bai_moi": [
+    "Thử từng yêu cầu một, đánh dấu đạt hay chưa.",
+    "Chưa đạt là thông tin để sửa, không phải là thua."
+   ],
+   "luyen": {
+    "ten": "Ngày khánh thành",
+    "lam": [
+     "Con thử từng yêu cầu trước mặt bố mẹ.",
+     "Sửa một chỗ rồi thử lại.",
+     "Giới thiệu: làm gì, vững nhờ đâu, lần sau đổi gì.",
+     "Cùng con phân mảnh vào hộp, chụp ảnh công trình để giữ kỷ niệm."
+    ]
+   },
+   "xem_lai": "So với tháp đầu tiên, giờ con biết thêm cách gì?",
+   "viec_ve_nha": "Nghĩ một đề mới cho lần chơi sau.",
+   "hay_nham": "Bố mẹ chỉ khen đẹp. Sửa: nhắc đúng việc con làm, ví dụ \"con đã thêm thanh chống khi nó lắc\".",
+   "xong_khi": "Con nói được ít nhất 1 chỗ đã sửa và lý do sửa.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Freestanding structures: playgrounds, Year 2, Oak National Academy",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/curriculum/design-technology-primary/units/freestanding-structures-playgrounds",
+   "lay_gi": "Thứ tự: hình và vật liệu, kết cấu đơn giản, làm vững, chuẩn bị vật liệu, thiết kế, làm, hoàn thiện, thử."
+  },
+  {
+   "ten": "Designing Bridges, Engineering is Elementary",
+   "vai_tro": "doi_chieu",
+   "link": "https://yes.mos.org/unit/to-get-to-the-other-side-designing-bridges",
+   "lay_gi": "Tìm hiểu lực, làm thử cầu, vòng thiết kế rồi cải tiến."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "The stud-and-tube principle, LEGO History",
+   "link": "https://www.lego.com/en-gb/history/articles/d-the-stud-and-tube-principle"
+  },
+  {
+   "ten": "Toys safety education, U.S. Consumer Product Safety Commission",
+   "link": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys"
+  }
+ ],
+ "ai_soan": "Bài tập, kích thước, mức tải, mức theo tuổi, buổi cầu qua khe, buổi bộ phận chuyển động, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không cho mảnh vào miệng, mũi, tai.",
+   "Không dùng nam châm viên nhỏ hay pin cúc áo trong mô hình.",
+   "Súng bắn keo nóng: người lớn bắn. Từ 9 tuổi con chỉ bắn khi người lớn ngồi sát bên.",
+   "Dao rọc giấy chỉ người lớn dùng. Con dùng kéo đầu tròn.",
+   "Công trình cao không quá ngực con. Không trèo lên ghế để xếp thêm.",
+   "Xong buổi thì nhặt hết mảnh trên sàn để không ai giẫm trượt."
+  ],
+  "dung_khi": [
+   "Con hóc, ho sặc, khó thở: gọi 115 ngay.",
+   "Nghi con nuốt pin hoặc nam châm: đi cấp cứu ngay, không chờ có triệu chứng.",
+   "Con bỏng keo nóng: xả nước mát khoảng 20 phút, vết rộng hoặc phồng nhiều thì đi khám.",
+   "Con bực, ném mảnh hoặc khóc vì đổ nhiều lần: nghỉ, để công trình đó hôm sau làm tiếp."
+  ],
+  "ghi_chu": "Mảnh nhỏ có thể làm em bé hóc. Nhà có trẻ dưới 3 tuổi thì chơi trên bàn cao và cất hộp có nắp."
+ },
+ "kiem_nguon": "Khóa chính có 8 bài cho Year 2 (6–7 tuổi), không ghi số phút; ghép thành 12 buổi, thêm cầu và chuyển động. Chưa tìm được khóa chia buổi phủ đủ 4–13 tuổi. Mức tải theo bài test T56 của kho. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

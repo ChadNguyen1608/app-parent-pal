@@ -1,0 +1,444 @@
+{
+ "ma": "GA-HD05-25-mac-dinh-1",
+ "bien_the": "HD05-25:mac_dinh",
+ "ten": "Theo đuổi một mục tiêu 4 tuần, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chọn một mục tiêu nhỏ đo được, chia thành 4 mốc tuần và làm mỗi ngày một ít. Mỗi chặng là một mục tiêu.",
+  "lich_su": "Cách viết mục tiêu SMART (rõ, đo được, có hạn...) được George Doran viết ra năm 1981, ban đầu cho người quản lý.",
+  "vi_sao": "Con được đi trọn một việc dài, thấy mình tiến từng tuần và tập xử lý khi gặp khó.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Bảng 4 hàng (mỗi hàng một tuần, 7 ô), bút màu, sổ nhỏ, đồ đã có cho mục tiêu.",
+    "choi_voi": "Con tự làm, bố mẹ xem lại cùng mỗi tuần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "9–11": 3,
+    "12–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "9–11": 4,
+    "12–18": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "9–11": 6,
+    "12–18": 7
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "9–11": 2,
+    "12–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 9,
+   "den": 11,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Mục tiêu một việc nhìn thấy được, bố mẹ giúp chia mốc. Ngày làm việc nhỏ 10 phút."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 18,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Con tự chia mốc và ghi số liệu. Ngày làm việc 10–20 phút."
+  }
+ ],
+ "qua_som": "Con đạt mục tiêu trước hạn thì giữ bảng tới hết tuần 4, thêm một bậc khó nhỏ nếu con muốn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Mục tiêu đầu tiên",
+   "giai_doan": "HD05-25:mac_dinh#1",
+   "muc_tieu": "Con viết một mục tiêu đo được, chia 4 mốc và theo nó trong 4 tuần.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Những ngày khác, con làm 10–20 phút cho mục tiêu rồi đánh dấu một ô.",
+   "xong_khi": "Bảng 4 tuần có ít nhất 12 lần làm đúng kế hoạch và con nói được kết quả so với ngày đầu."
+  },
+  {
+   "so": 2,
+   "ten": "Mục tiêu thứ hai, con làm chủ hơn",
+   "giai_doan": "HD05-25:mac_dinh#2",
+   "muc_tieu": "Con tự đặt mục tiêu mới, dùng kế hoạch \"nếu... thì\" và quay lại sau ngày lỡ.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Những ngày khác, con làm 10–20 phút cho mục tiêu mới rồi ghi số đo.",
+   "xong_khi": "Có ít nhất 12 lần làm đúng kế hoạch và con tự dẫn được buổi xem lại cuối."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Từ mong ước đến mục tiêu",
+   "muc_tieu": "Con phân biệt được điều mong ước và mục tiêu có kế hoạch.",
+   "khoi_dong": "Con kể một việc mình từng không làm được mà giờ làm được.",
+   "bai_moi": [
+    "Mong ước thành mục tiêu khi con quyết theo đuổi nó.",
+    "Việc lớn đi qua nhiều bước nhỏ, thường có người giúp.",
+    "Thứ tự các bước có thể khác nhau."
+   ],
+   "luyen": {
+    "ten": "Xếp đường đi",
+    "lam": [
+     "Bố mẹ kể một việc mình từng làm được trong nhiều tuần.",
+     "Ghi các bước lên giấy dán, con xếp thứ tự.",
+     "Con nêu 2–3 điều muốn làm được trong 4 tuần tới."
+    ]
+   },
+   "xem_lai": "Điều nào con muốn nhất, và vì sao?",
+   "viec_ve_nha": "Nghĩ thêm về điều đã chọn và hỏi một người từng làm.",
+   "hay_nham": "Bố mẹ chọn hộ. Sửa: đưa vài ví dụ rồi để con tự quyết.",
+   "xong_khi": "Con nói được một điều muốn làm, bằng lời của con.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Viết mục tiêu rõ ràng",
+   "muc_tieu": "Con viết một câu mục tiêu có số đếm và ngày xong.",
+   "khoi_dong": "So hai câu \"đọc nhiều hơn\" và \"đọc xong cuốn này trước Chủ nhật\".",
+   "bai_moi": [
+    "Mục tiêu tốt: cụ thể, đo được, vừa sức, có lý do, có ngày xong. Người ta gọi là SMART.",
+    "Đo trước mức hiện tại để biết mình bắt đầu từ đâu.",
+    "Nên có một hoặc hai người ủng hộ."
+   ],
+   "luyen": {
+    "ten": "Tờ mục tiêu",
+    "lam": [
+     "Đo mức hiện tại, ví dụ nhảy dây được mấy cái liền.",
+     "Con viết câu mục tiêu và ngày xong.",
+     "Từ 12 tuổi: viết thêm một dòng lý do với riêng mình.",
+     "Ghi tên 2 người có thể giúp và giúp bằng cách nào."
+    ]
+   },
+   "xem_lai": "Làm sao biết là con đã đạt?",
+   "viec_ve_nha": "Dán tờ mục tiêu chỗ con hay thấy.",
+   "hay_nham": "Mục tiêu quá lớn cho 4 tuần. Sửa: lấy một phần nhỏ của nó làm mục tiêu lần này.",
+   "xong_khi": "Câu mục tiêu có số đếm được, ngày xong và người ủng hộ.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bốn mốc và bảng theo dõi",
+   "muc_tieu": "Con chia mục tiêu thành 4 mốc tuần và chọn giờ làm mỗi ngày.",
+   "khoi_dong": "Con đếm từ hôm nay tới ngày xong còn bao nhiêu ngày.",
+   "bai_moi": [
+    "Mỗi tuần một mốc, mốc sau cao hơn mốc trước một chút.",
+    "Tuần đầu nên dễ để con bắt được nhịp.",
+    "Gắn giờ làm vào một việc quen, ví dụ sau bữa tối."
+   ],
+   "luyen": {
+    "ten": "Dựng bảng",
+    "lam": [
+     "Ghi mốc cho tuần 1 đến tuần 4.",
+     "Chia tuần 1 thành 3 việc nhỏ.",
+     "Kẻ bảng, chọn giờ làm cố định.",
+     "Làm thử luôn phần nhỏ của hôm nay."
+    ]
+   },
+   "xem_lai": "Mốc nào con thấy khó nhất?",
+   "viec_ve_nha": "Làm phần ngày mai và đánh dấu.",
+   "hay_nham": "Dồn phần khó vào tuần cuối. Sửa: chia đều, giữ tuần 4 để chỉnh và hoàn thành.",
+   "xong_khi": "Bảng có 4 mốc, 3 việc tuần đầu và một ô đã đánh dấu.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Chuẩn bị cho chỗ tắc",
+   "muc_tieu": "Con đoán trước trở ngại và nghĩ đường vòng cho từng cái.",
+   "khoi_dong": "Cùng xem bảng tuần 1: hôm nào làm được, hôm nào chưa, vì sao.",
+   "bai_moi": [
+    "Có trở ngại mình lo được, như quên hay mải chơi.",
+    "Có trở ngại ngoài tay mình, như mưa hay ốm.",
+    "Nghĩ sẵn cách vòng thì đỡ bỏ cuộc."
+   ],
+   "luyen": {
+    "ten": "Con muốn... nhưng...",
+    "lam": [
+     "Con viết: \"Mình muốn..., nhưng...\" với 2 trở ngại.",
+     "Khoanh trở ngại con lo được.",
+     "Mỗi trở ngại nghĩ một cách vòng, và một người có thể hỏi giúp."
+    ]
+   },
+   "xem_lai": "Trở ngại nào dễ xảy ra nhất tuần này?",
+   "viec_ve_nha": "Thử một cách vòng khi gặp chỗ tắc.",
+   "hay_nham": "Chỉ ghi \"cố hơn\". Sửa: hỏi \"cố bằng việc gì, lúc nào?\".",
+   "xong_khi": "Có 2 trở ngại, mỗi cái kèm một việc làm cụ thể.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Chỉnh giữa chặng",
+   "muc_tieu": "Con xem số liệu giữa chặng và chỉnh kế hoạch.",
+   "khoi_dong": "Con đếm số ô đã đánh dấu từ ngày đầu.",
+   "bai_moi": [
+    "Chậm thì đổi cách làm hoặc lùi hạn, chưa cần bỏ mục tiêu.",
+    "Bước nhỏ đã làm cũng đáng được ghi nhận."
+   ],
+   "luyen": {
+    "ten": "Xem giữa đường",
+    "lam": [
+     "Đo lại mức hiện tại, so với ngày đầu.",
+     "Con nói một việc giúp được, một việc chưa giúp.",
+     "Con đổi đúng một điều cho 2 tuần còn lại."
+    ]
+   },
+   "xem_lai": "Con đã giỏi lên ở chỗ nào, dù nhỏ?",
+   "viec_ve_nha": "Làm theo điều mới đổi.",
+   "hay_nham": "Thấy chậm là bỏ hẳn. Sửa: giảm phần mỗi ngày còn một nửa trong vài hôm.",
+   "xong_khi": "Bảng có số đo mới và một điều đổi do con chọn.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con trình bày kết quả 4 tuần và rút ra một điều cho lần sau.",
+   "khoi_dong": "Con cho bố mẹ xem tờ mục tiêu đầu tiên.",
+   "bai_moi": [
+    "Đạt hay chưa đều xem được cách mình đã làm.",
+    "Kết quả so với chính con ngày đầu."
+   ],
+   "luyen": {
+    "ten": "Buổi báo cáo nhỏ",
+    "lam": [
+     "Con làm thử việc trong mục tiêu, bố mẹ đếm hoặc xem.",
+     "Con đếm số lần làm đúng kế hoạch.",
+     "Nhìn tờ mục tiêu: có số đo, ngày xong, mốc, cách vòng chưa.",
+     "Con chọn cách ăn mừng đơn giản cùng cả nhà."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn làm khác điều gì?",
+   "viec_ve_nha": "Ghi một trang: đã làm gì, khó gì, ai giúp.",
+   "hay_nham": "Chỉ hỏi \"đạt chưa\". Sửa: hỏi thêm \"con đã làm cách nào?\".",
+   "xong_khi": "Có số lần đã làm, kết quả đo được và một điều rút ra.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chọn mục tiêu mới từ bài học cũ",
+   "muc_tieu": "Con chọn mục tiêu thứ hai và nói đã sửa gì từ lần trước.",
+   "khoi_dong": "Đọc lại trang ghi chép của chặng 1.",
+   "bai_moi": [
+    "Mục tiêu vừa sức: khó hơn một chút so với việc đã quen.",
+    "Chọn điều mình thấy có ý nghĩa thì dễ giữ hơn."
+   ],
+   "luyen": {
+    "ten": "Tờ mục tiêu thứ hai",
+    "lam": [
+     "Con nghĩ 3 mục tiêu, chọn một.",
+     "Con tự viết số đo, ngày xong và lý do.",
+     "Con đặt người ủng hộ và giờ làm."
+    ]
+   },
+   "xem_lai": "Con đã sửa điều gì so với lần trước?",
+   "viec_ve_nha": "Đo mức ban đầu của mục tiêu mới.",
+   "hay_nham": "Chọn lại việc đã làm được dễ dàng. Sửa: thêm số lần, độ khó hoặc chọn việc mới.",
+   "xong_khi": "Con tự viết xong tờ mục tiêu mà bố mẹ chỉ hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Hình dung kết quả tốt nhất",
+   "muc_tieu": "Con nói được mong muốn và điều tốt nhất khi đạt được.",
+   "khoi_dong": "Ngồi yên, hít thở chậm vài nhịp.",
+   "bai_moi": [
+    "Cách WOOP có 4 bước: mong muốn, kết quả, trở ngại, kế hoạch.",
+    "Mong muốn nên khó mà làm được.",
+    "Đi đúng thứ tự, buổi này tập hai bước đầu."
+   ],
+   "luyen": {
+    "ten": "Hai bước đầu",
+    "lam": [
+     "Con viết mong muốn trong vài chữ.",
+     "Nhắm mắt nghĩ về kết quả tốt nhất và cảm giác lúc đó.",
+     "Con vẽ hoặc viết lại điều vừa hình dung.",
+     "Chia 4 mốc tuần cho mong muốn đó."
+    ]
+   },
+   "xem_lai": "Điều gì ở kết quả làm con muốn làm?",
+   "viec_ve_nha": "Dán hình hoặc câu đó cạnh bảng.",
+   "hay_nham": "Nói theo ý bố mẹ. Sửa: cho con nghĩ im lặng và viết trước khi kể.",
+   "xong_khi": "Có mong muốn, kết quả của riêng con và 4 mốc.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Trở ngại trong mình và kế hoạch nếu... thì",
+   "muc_tieu": "Con lập được 2 kế hoạch \"nếu... thì\" cho trở ngại của chính mình.",
+   "khoi_dong": "Con đọc lại mong muốn và kết quả.",
+   "bai_moi": [
+    "Trở ngại bên trong là thói quen, cảm giác của mình, như ngại hay mải xem máy.",
+    "Kế hoạch: \"Nếu... xảy ra, thì mình sẽ...\" với việc nhìn thấy được."
+   ],
+   "luyen": {
+    "ten": "Hai bước cuối",
+    "lam": [
+     "Con chọn trở ngại lớn nhất trong mình.",
+     "Viết một câu nếu... thì cho nó.",
+     "Đóng vai: bố mẹ nói tình huống, con làm đúng việc đã ghi.",
+     "Viết thêm một câu cho trở ngại thứ hai."
+    ]
+   },
+   "xem_lai": "Câu nào dễ làm theo nhất?",
+   "viec_ve_nha": "Dùng câu nếu... thì khi chuyện xảy ra, rồi ghi lại.",
+   "hay_nham": "Việc sau chữ \"thì\" quá mơ hồ. Sửa: đổi thành một hành động, ví dụ \"cất điện thoại sang phòng khác\".",
+   "xong_khi": "Có 2 câu nếu... thì và đã diễn thử một câu.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Đọc số liệu của mình",
+   "muc_tieu": "Con ghi số đo và đọc được mình đang tăng, đứng yên hay giảm.",
+   "khoi_dong": "Đoán số đo hôm nay rồi làm thử.",
+   "bai_moi": [
+    "Đánh dấu cho biết đã làm, số đo cho biết tiến bộ.",
+    "Vài ngày đứng yên là chuyện thường."
+   ],
+   "luyen": {
+    "ten": "Đường của con",
+    "lam": [
+     "Con vẽ các số đo thành cột hoặc chấm nối.",
+     "Con chỉ ngày tốt, ngày khó và đoán lý do.",
+     "Từ 12 tuổi: đổi cách tập nếu đứng yên một tuần."
+    ]
+   },
+   "xem_lai": "Hình vẽ cho con biết điều gì?",
+   "viec_ve_nha": "Ghi số đo thêm 3 ngày.",
+   "hay_nham": "Sửa số cho đẹp. Sửa: nói rõ số thấp giúp biết chỗ cần đổi.",
+   "xong_khi": "Có hình vẽ ít nhất 5 số đo.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Quay lại sau ngày lỡ",
+   "muc_tieu": "Con có cách bắt đầu lại sau khi bỏ một hoặc vài ngày.",
+   "khoi_dong": "Bố mẹ kể một lần mình bỏ dở rồi làm lại.",
+   "bai_moi": [
+    "Lỡ ngày không xóa những ngày đã làm.",
+    "Hôm ngại, làm phần nhỏ nhất, ví dụ 2 phút."
+   ],
+   "luyen": {
+    "ten": "Phần nhỏ nhất",
+    "lam": [
+     "Con tìm một ô trống trên bảng và nói lý do.",
+     "Con viết \"phần nhỏ nhất\" của mục tiêu.",
+     "Làm ngay phần đó."
+    ]
+   },
+   "xem_lai": "Điều gì giúp con bắt đầu lại?",
+   "viec_ve_nha": "Khi ngại, làm phần nhỏ nhất rồi đánh dấu màu khác.",
+   "hay_nham": "Làm bù gấp đôi rồi mệt. Sửa: chỉ làm phần của hôm đó.",
+   "xong_khi": "Con nói được phần nhỏ nhất và đã làm thử.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự dẫn buổi xem lại và so hai mục tiêu.",
+   "khoi_dong": "Con bày hai tờ mục tiêu và hai bảng.",
+   "bai_moi": [
+    "So cách mình làm ở lần một và lần hai.",
+    "Giữ lại điều đã giúp cho mục tiêu sau."
+   ],
+   "luyen": {
+    "ten": "Con chủ trì",
+    "lam": [
+     "Con cho xem kết quả của mục tiêu thứ hai.",
+     "Con đếm số lần làm đúng kế hoạch.",
+     "Con chỉ một lần dùng câu nếu... thì hoặc quay lại sau ngày lỡ.",
+     "Con nói điều mang sang mục tiêu tiếp theo."
+    ]
+   },
+   "xem_lai": "Bây giờ con bắt đầu một việc dài khác lúc đầu ra sao?",
+   "viec_ve_nha": "Viết \"công thức của mình\" gồm 3 dòng.",
+   "hay_nham": "Bố mẹ dẫn buổi thay. Sửa: bố mẹ ngồi nghe, chỉ hỏi khi con dừng lại.",
+   "xong_khi": "Con tự trình bày đủ kết quả, số lần và điều giữ lại.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Setting Goals I, Roads to Success lớp 7",
+   "vai_tro": "chinh",
+   "link": "https://secure.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit2_settinggoals-lesson1.pdf",
+   "lay_gi": "Thứ tự: mong ước thành mục tiêu, viết kế hoạch, chọn mục tiêu một tháng, người ủng hộ."
+  },
+  {
+   "ten": "Setting Goals II, Roads to Success lớp 7",
+   "vai_tro": "doi_chieu",
+   "link": "https://secure.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit2_settinggoals-lesson2.pdf",
+   "lay_gi": "Trở ngại trong và ngoài tầm tay, đường vòng, chỉnh hạn thay vì bỏ."
+  },
+  {
+   "ten": "WOOP, Character Lab",
+   "vai_tro": "doi_chieu",
+   "link": "https://characterlab.org/wp-content/uploads/2019/03/characterlab_WOOP.pdf",
+   "lay_gi": "Bốn bước đúng thứ tự, kế hoạch nếu... thì."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "A brief history of SMART goals, Project Smart",
+   "link": "https://www.projectsmart.co.uk/brief-history-of-smart-goals.php"
+  }
+ ],
+ "ai_soan": "Bài tập từng buổi, mốc 4 tuần, bảng theo dõi, phần nhỏ nhất, toàn bộ cách ghép chặng 2, số buổi và số phút.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không chọn mục tiêu về hình dáng cơ thể hay ăn uống kiêng khem.",
+   "Mục tiêu vận động: khởi động trước, tập nơi trống và khô, tăng số lần từ từ.",
+   "Bố mẹ khen cách làm và sự bền bỉ, không so con với ai.",
+   "Không đăng tiến độ hay ảnh của con lên mạng để thúc con."
+  ],
+  "dung_khi": [
+   "Con đau, chóng mặt hoặc khó thở khi tập: dừng ngay; khó thở hoặc ngất thì gọi 115.",
+   "Con cáu gắt, khóc hoặc mất ngủ vì mục tiêu: nghỉ, làm nhỏ lại hoặc đổi mục tiêu.",
+   "Con buồn kéo dài hoặc tự chê mình nặng nề: đưa con gặp người có chuyên môn."
+  ],
+  "ghi_chu": "Mục tiêu vừa sức và do con chọn. Lỡ một ngày không phạt, hôm sau làm tiếp phần của hôm đó, không làm bù gấp đôi."
+ },
+ "kiem_nguon": "Khóa chính có 2 bài 45 phút cho lớp 7, có mục tiêu trong một tháng và trở ngại; không chia mốc từng tuần. Đã mở rộng thành 6 buổi mỗi mục tiêu và ghép WOOP ở chặng 2. Khóa không phủ đủ 9–18. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,490 @@
+{
+ "ma": "GA-HD05-01-mac-dinh-1",
+ "bien_the": "HD05-01:mac_dinh",
+ "ten": "Góc riêng và việc nhà cố định, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con giữ gọn một góc của mình và nhận một việc nhà làm đều mỗi ngày. Mỗi tuần có một hai buổi học cách làm mới, các ngày còn lại làm lại.",
+  "lich_su": "Năm 1907, Maria Montessori mở lớp Casa dei Bambini đầu tiên ở Rome. Lớp của bà có các bài tập việc đời sống hằng ngày cho trẻ.",
+  "vi_sao": "Con tập tự lo đồ của mình và góp việc cho cả nhà. Một khảo sát trẻ 5–13 tuổi thấy trẻ làm nhiều việc nhà thì nhớ việc và kìm mình tốt hơn, nhưng chưa rõ cái nào gây ra cái nào.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Hộp, giỏ, nhãn dán tự làm, khăn lau, chổi vừa tay. Đồ có sẵn trong nhà là đủ.",
+    "choi_voi": "Bố mẹ làm cùng lúc đầu, sau đó con tự làm."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–7": 2,
+    "8–11": 3,
+    "12–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–7": 3,
+    "8–11": 5,
+    "12–18": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–7": 8,
+    "8–11": 9,
+    "12–18": 11
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "4–7": 2,
+    "8–11": 3,
+    "12–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 7,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Làm cùng con. Mỗi lần một việc nhỏ. Chưa gọn cũng được."
+  },
+  {
+   "tu": 8,
+   "den": 11,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Con làm, bố mẹ đứng xem và nhắc ít dần."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Con tự chọn việc và giờ, làm thêm phần \"Từ 12 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau luôn. Chưa qua thì làm lại việc cũ thêm một hai tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Góc của con",
+   "giai_doan": "HD05-01:mac_dinh#1",
+   "muc_tieu": "Con biết mỗi món đồ của mình để ở đâu và cất về đúng chỗ.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Những ngày còn lại, con dọn góc của mình vào đúng giờ đã chọn, khoảng 5–10 phút.",
+   "xong_khi": "Trong 7 tối, góc của con gọn ít nhất 5 tối."
+  },
+  {
+   "so": 2,
+   "ten": "Một việc cố định của con",
+   "giai_doan": "HD05-01:mac_dinh#2",
+   "muc_tieu": "Con nhận một việc nhà và biết làm từ lấy đồ đến cất đồ.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Những ngày còn lại, con làm việc đã nhận vào đúng giờ và giữ góc riêng gọn.",
+   "xong_khi": "Trong 7 ngày, con làm việc của mình ít nhất 5 ngày."
+  },
+  {
+   "so": 3,
+   "ten": "Việc chung và tự bắt đầu",
+   "giai_doan": "HD05-01:mac_dinh#3",
+   "muc_tieu": "Con góp một phần việc chung và tự bắt đầu việc của mình.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Những ngày còn lại, cả nhà cùng dọn chỗ chung 5–10 phút, mỗi người một phần.",
+   "xong_khi": "Trong 7 ngày, con tự bắt đầu việc của mình ít nhất 5 ngày, không quá một lần nhắc."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chọn góc và giờ dọn",
+   "muc_tieu": "Con chỉ được góc của mình và nói được giờ dọn mỗi ngày.",
+   "khoi_dong": "Bố mẹ và con đi quanh nhà, tìm chỗ hay bừa nhất của con.",
+   "bai_moi": [
+    "Góc của con là một chỗ nhỏ, rõ ranh giới: bàn học, kệ đồ chơi hoặc giường.",
+    "Gắn giờ dọn với một việc có sẵn, ví dụ trước khi đánh răng buổi tối.",
+    "Chụp ảnh góc lúc gọn để làm mẫu, ảnh chỉ để trong nhà."
+   ],
+   "luyen": {
+    "ten": "Dọn lần đầu",
+    "lam": [
+     "Bỏ rác vào thùng.",
+     "Đưa đồ không thuộc góc về đúng phòng.",
+     "Xếp phần còn lại cho thoáng rồi chụp ảnh mẫu. Từ 12 tuổi: con tự đặt quy ước góc của mình."
+    ]
+   },
+   "xem_lai": "Món nào con hay để bừa nhất?",
+   "viec_ve_nha": "Dán ảnh mẫu ở góc.",
+   "hay_nham": "Dọn cả phòng ngay ngày đầu nên nản. Sửa: chỉ dọn một góc nhỏ.",
+   "xong_khi": "Có ảnh mẫu và giờ dọn đã chọn.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Mỗi món một nhà",
+   "muc_tieu": "Con phân đồ vào ít nhất 3 hộp hoặc ngăn có nhãn.",
+   "khoi_dong": "Con nhìn ảnh mẫu và tìm chỗ đang khác ảnh.",
+   "bai_moi": [
+    "Đồ cùng loại ở chung một chỗ.",
+    "Nhãn vẽ hình cho con nhỏ, viết chữ cho con lớn.",
+    "Đồ dùng hằng ngày để thấp, vừa tầm tay."
+   ],
+   "luyen": {
+    "ten": "Làm nhãn và xếp",
+    "lam": [
+     "Chia đồ thành 3 nhóm.",
+     "Làm nhãn cho từng hộp hoặc ngăn.",
+     "Bố mẹ đọc tên một món, con đặt về đúng nhà. Từ 12 tuổi: lọc đồ không dùng, hỏi trước khi cho đi."
+    ]
+   },
+   "xem_lai": "Món nào chưa có nhà?",
+   "viec_ve_nha": "Tìm nhà cho một món còn lại.",
+   "hay_nham": "Bố mẹ tự xếp cho đẹp nên con không nhớ. Sửa: để con chọn chỗ và dán nhãn.",
+   "xong_khi": "Con cất 5 món đúng chỗ mà không cần chỉ.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Gấp và cất quần áo",
+   "muc_tieu": "Con gấp 5 món của mình và cất đúng ngăn.",
+   "khoi_dong": "Phân quần áo thành đống sạch và đống bẩn.",
+   "bai_moi": [
+    "Quần áo bẩn vào giỏ ngay sau khi thay.",
+    "Trải phẳng trên giường, gập từng nếp một.",
+    "Bắt đầu từ món dễ: khăn, quần, rồi mới đến áo."
+   ],
+   "luyen": {
+    "ten": "Gấp theo mẫu",
+    "lam": [
+     "Bố mẹ gấp mẫu thật chậm, ít nói.",
+     "Con 4–7 tuổi gấp khăn và quần; từ 8 tuổi gấp cả áo.",
+     "Con cất từng chồng vào ngăn. Từ 12 tuổi: treo đồ đi học và chuẩn bị đồ cho ngày mai."
+    ]
+   },
+   "xem_lai": "Món nào khó gấp nhất?",
+   "viec_ve_nha": "Tự cất đồ sạch của mình một lần.",
+   "hay_nham": "Làm lại chồng đồ trước mặt con. Sửa: để nguyên, lần sau làm mẫu một nếp cho rõ.",
+   "xong_khi": "Đồ đã gấp nằm đúng ngăn, dù chưa phẳng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự đưa góc của mình về giống ảnh mẫu mà không cần nhắc từng bước.",
+   "khoi_dong": "Con chỉ cho bố mẹ nhà của từng nhóm đồ.",
+   "bai_moi": [
+    "Cách tự kiểm: đứng lùi lại, so góc với ảnh, sửa chỗ khác.",
+    "Nhìn lại 7 tối bằng dấu tích trên tờ lịch."
+   ],
+   "luyen": {
+    "ten": "Dọn một mình",
+    "lam": [
+     "Bố mẹ làm bừa nhẹ vài món cùng con.",
+     "Con tự dọn, bố mẹ chỉ xem.",
+     "Con so với ảnh mẫu và đếm số món sai chỗ."
+    ]
+   },
+   "xem_lai": "Con thấy dọn lúc nào dễ nhất?",
+   "viec_ve_nha": "Giữ tờ lịch tích cho chặng sau.",
+   "hay_nham": "Chê chỗ chưa gọn. Sửa: nói một chỗ con làm được rồi hỏi chỗ con muốn sửa.",
+   "xong_khi": "Không quá 2 món sai chỗ và lịch có ít nhất 5 dấu trong 7 tối.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Chọn việc và làm thẻ việc",
+   "muc_tieu": "Con chọn một việc hợp tuổi và nói được khi nào việc đó xong.",
+   "khoi_dong": "Cả nhà kể nhanh những việc phải làm trong một ngày.",
+   "bai_moi": [
+    "4–7 tuổi: cất đồ chơi, bỏ đồ bẩn vào giỏ, lau bàn, cho cây uống nước.",
+    "8–11 tuổi: úp bát, quét một phòng, phơi và cất đồ, phụ dọn cơm.",
+    "Từ 12 tuổi: lau nhà, dọn phòng tắm bằng đồ dịu nhẹ, lo một phần bữa ăn."
+   ],
+   "luyen": {
+    "ten": "Thẻ việc của con",
+    "lam": [
+     "Con chọn một trong hai hoặc ba việc bố mẹ đưa ra.",
+     "Vẽ hoặc viết 3 bước lên thẻ.",
+     "Ghi giờ làm, dán thẻ ở nơi dễ thấy."
+    ]
+   },
+   "xem_lai": "Nếu con quên việc này thì nhà mình gặp chuyện gì?",
+   "viec_ve_nha": "Đọc thẻ và làm thử một lần.",
+   "hay_nham": "Giao nhiều việc một lúc. Sửa: chỉ một việc, làm quen rồi mới thêm.",
+   "xong_khi": "Thẻ có tên việc, 3 bước và giờ làm.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Lau bàn và mặt phẳng",
+   "muc_tieu": "Con lau sạch một mặt bàn theo thứ tự.",
+   "khoi_dong": "Rắc vài vụn giấy lên bàn, con đoán cần đồ gì để dọn.",
+   "bai_moi": [
+    "Gạt vụn trước, lau ướt sau.",
+    "Lau từ trong ra ngoài, từ trái sang phải, hàng nối hàng.",
+    "Vắt khăn đến khi không nhỏ giọt, xong thì giặt và phơi khăn."
+   ],
+   "luyen": {
+    "ten": "Bàn sạch",
+    "lam": [
+     "Con lấy khăn và chậu nước nhỏ.",
+     "Gạt vụn vào lòng tay hoặc đồ hốt.",
+     "Lau hết mặt bàn, lau khô, cất đồ. Từ 12 tuổi: lau cả bếp nguội, hỏi người lớn trước."
+    ]
+   },
+   "xem_lai": "Nhìn nghiêng mặt bàn, còn chỗ nào dính?",
+   "viec_ve_nha": "Lau bàn sau một bữa ăn.",
+   "hay_nham": "Khăn sũng nước làm bàn và sàn ướt. Sửa: xoắn khăn hai đầu ngược nhau trên chậu.",
+   "xong_khi": "Bàn khô, không còn vụn, khăn đã phơi.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Quét nhà và hốt rác",
+   "muc_tieu": "Con quét một khoảng sàn và hốt được rác vào thùng.",
+   "khoi_dong": "Dán một ô vuông băng dính trên sàn làm đích gom rác.",
+   "bai_moi": [
+    "Quét từ mép vào giữa, gom về một chỗ.",
+    "Nhát chổi ngắn, đầu chổi sát sàn để bụi không bay.",
+    "Giữ đồ hốt nghiêng sát sàn rồi mới đưa rác vào."
+   ],
+   "luyen": {
+    "ten": "Gom vào ô",
+    "lam": [
+     "Con quét vụn giấy về ô băng dính.",
+     "Hốt và đổ vào thùng.",
+     "Tăng dần: góc phòng, gầm bàn, rồi cả phòng. Từ 12 tuổi: quét rồi lau khu đó."
+    ]
+   },
+   "xem_lai": "Chỗ nào rác hay trốn?",
+   "viec_ve_nha": "Quét dưới bàn ăn một lần.",
+   "hay_nham": "Vung chổi cao làm bụi bay. Sửa: đếm chậm mỗi nhát, đầu chổi không rời sàn quá một gang tay.",
+   "xong_khi": "Khoảng đã quét không còn vụn thấy được.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con làm trọn việc đã nhận, từ lấy đồ đến cất đồ, không cần làm mẫu.",
+   "khoi_dong": "Con đọc hoặc chỉ 3 bước trên thẻ việc.",
+   "bai_moi": [
+    "Một việc xong gồm cả cất và giặt dụng cụ.",
+    "Khi làm hỏng hay đổ, con báo và cùng sửa, không ai mắng."
+   ],
+   "luyen": {
+    "ten": "Trình diễn việc của con",
+    "lam": [
+     "Con tự lấy dụng cụ.",
+     "Con làm việc, bố mẹ chỉ nhìn.",
+     "Con tự kiểm, cất đồ và báo xong."
+    ]
+   },
+   "xem_lai": "Bước nào con muốn đổi trên thẻ?",
+   "viec_ve_nha": "Sửa thẻ việc nếu cần.",
+   "hay_nham": "Nhảy vào làm giúp khi con chậm. Sửa: chờ, chỉ giúp khi con nhờ hoặc khi không an toàn.",
+   "xong_khi": "Việc xong đủ 3 bước và lịch có ít nhất 5 dấu trong 7 ngày.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Bày và dọn bữa cơm",
+   "muc_tieu": "Con bày bát đũa đủ số người và dọn phần mình sau bữa.",
+   "khoi_dong": "Con đếm người ăn hôm nay.",
+   "bai_moi": [
+    "Bày theo từng người: bát, đũa, thìa.",
+    "Bưng hai tay, ít đồ một lần, đi chậm.",
+    "Canh và nồi nóng là việc của người lớn."
+   ],
+   "luyen": {
+    "ten": "Bàn ăn nhà mình",
+    "lam": [
+     "Con lau bàn như buổi 6.",
+     "Con bày đủ cho từng người.",
+     "Sau bữa, con mang bát của mình vào chậu. Từ 8 tuổi: rửa hoặc úp bát nhựa, bát không dễ vỡ trước."
+    ]
+   },
+   "xem_lai": "Có ai thiếu đũa hay bát không?",
+   "viec_ve_nha": "Bày một bữa nữa trong tuần.",
+   "hay_nham": "Chồng cao bát để đi một chuyến. Sửa: mỗi chuyến tối đa bằng số đồ con cầm chắc.",
+   "xong_khi": "Đủ chỗ cho mọi người và không rơi đồ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đồ giặt từ giỏ đến tủ",
+   "muc_tieu": "Con làm một phần đường đi của quần áo: phân loại, phơi, cất.",
+   "khoi_dong": "Con tìm xem đồ của ai trong đống đồ khô.",
+   "bai_moi": [
+    "Tách đồ trắng, đồ màu, đồ lót trước khi giặt.",
+    "Phơi giũ phẳng, mắc vào giá vừa tầm, không trèo ghế.",
+    "Từ 10 tuổi: học dùng máy giặt khi người lớn chỉ và đứng gần."
+   ],
+   "luyen": {
+    "ten": "Một mẻ đồ",
+    "lam": [
+     "4–7 tuổi: ghép tất thành đôi và chia đồ theo người.",
+     "8–11 tuổi: phơi đồ nhỏ, thu và cất.",
+     "Từ 12 tuổi: tự làm trọn một mẻ đồ của mình."
+    ]
+   },
+   "xem_lai": "Nếu bỏ quên đồ ướt trong máy thì sao?",
+   "viec_ve_nha": "Lo phần đồ của con ở mẻ sau.",
+   "hay_nham": "Để xà phòng giặt, viên giặt trong tầm em nhỏ. Sửa: đóng nắp và cất lên cao ngay.",
+   "xong_khi": "Đồ về đúng người, đúng ngăn.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Lịch việc cả nhà và khi lỡ quên",
+   "muc_tieu": "Con biết việc của mỗi người và cách bù khi quên.",
+   "khoi_dong": "Mỗi người kể một việc người khác làm cho mình.",
+   "bai_moi": [
+    "Ghi lên một tờ lịch: ai làm gì, lúc nào.",
+    "Quên việc thì để hệ quả tự nhiên diễn ra, ví dụ đồ chưa giặt thì chưa có để mặc, rồi làm bù.",
+    "Không phạt, không thêm việc để trừng. Không để hệ quả gây mất an toàn hay đói."
+   ],
+   "luyen": {
+    "ten": "Họp ngắn về việc nhà",
+    "lam": [
+     "Con nói việc nào muốn giữ, việc nào muốn đổi.",
+     "Cả nhà thống nhất một cách tự nhắc: giờ báo thức, thẻ lật.",
+     "Từ 12 tuổi: con tự lên lịch tuần và nhận thêm một việc khi bố mẹ bận."
+    ]
+   },
+   "xem_lai": "Cách nhắc nào giúp con nhất?",
+   "viec_ve_nha": "Đặt cách nhắc đã chọn.",
+   "hay_nham": "Bố mẹ nhắc liên tục nên con chờ được nhắc. Sửa: chỉ vào lịch một lần rồi đợi.",
+   "xong_khi": "Lịch có tên việc của mỗi người và con chọn được cách tự nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con cho thấy góc riêng, việc cố định và phần việc chung đã thành nếp đến đâu.",
+   "khoi_dong": "Xem lại ảnh mẫu và tờ lịch từ đầu.",
+   "bai_moi": [
+    "Nhìn lại 2 tuần: đánh dấu việc con đã làm trong danh sách hợp tuổi.",
+    "Chọn một việc mới cho đợt sau, khó hơn một chút."
+   ],
+   "luyen": {
+    "ten": "Một buổi tự lo",
+    "lam": [
+     "Con tự bắt đầu việc của mình đúng giờ.",
+     "Con dọn góc riêng và phần chỗ chung.",
+     "Con dạy bố mẹ hoặc em một việc con làm được."
+    ]
+   },
+   "xem_lai": "So với ngày đầu, con tự làm thêm được gì?",
+   "viec_ve_nha": "Ghi việc mới lên lịch cả nhà.",
+   "hay_nham": "So con với anh chị em. Sửa: chỉ so với tờ lịch tuần đầu của chính con.",
+   "xong_khi": "Con tự bắt đầu ít nhất 5 trong 7 ngày gần nhất và chọn được việc tiếp theo.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Primary Practical Life, Public Montessori",
+   "vai_tro": "chinh",
+   "link": "https://www.public-montessori.org/wp-content/uploads/2022/10/PrimaryPracticalLife_p1.pdf",
+   "lay_gi": "Thứ tự: xếp, gấp, chăm đồ của mình, rồi lau, quét, phơi, bày dọn bàn."
+  },
+  {
+   "ten": "Chores and Children, AACAP",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Chores_and_Children-125.aspx",
+   "lay_gi": "Việc theo tuổi, gắn việc với giờ có sẵn, giữ đều."
+  },
+  {
+   "ten": "Chores and Responsibility, HealthyChildren (Viện Hàn lâm Nhi khoa Mỹ)",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Chores-and-Responsibility.aspx",
+   "lay_gi": "Mỗi lần thêm một việc, dùng bảng việc, khen cố gắng, họp nhà nhìn lại."
+  },
+  {
+   "ten": "Chores for children, Raising Children Network (Úc)",
+   "vai_tro": "doi_chieu",
+   "link": "https://raisingchildren.net.au/pre-teens/family-life/routines-rituals-rules/chores-for-children",
+   "lay_gi": "Làm cùng đến khi con tự làm được, việc quá sức thì nguy hiểm."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Khảo sát việc nhà và khả năng tự điều khiển, British Psychological Society",
+   "link": "https://www.bps.org.uk/research-digest/doing-more-chores-linked-better-executive-functioning-kids-direction-effect-unclear"
+  },
+  {
+   "ten": "The first Casa dei Bambini, Montessori Australia",
+   "link": "https://my.montessori.org.au/docs/montessori/about-montessori/the-first-casa-dei-bambini/"
+  },
+  {
+   "ten": "The first Casa dei Bambini, ngày khai trương, AMI",
+   "link": "https://montessori-ami.org/news/day-first-casa-dei-bambini"
+  },
+  {
+   "ten": "Cất giữ chất tẩy rửa an toàn, HSE Ireland",
+   "link": "https://www.hse.ie/babies-children/child-safety/at-home/safely-store-household-poisons/"
+  }
+ ],
+ "ai_soan": "Cách chia chặng và buổi, các bước luyện tập, số lần, số ngày đạt, cách xử lý khi quên, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chất tẩy rửa để trên tủ cao, có khóa, giữ trong chai gốc, không đổ sang chai nước.",
+   "Không trộn hai chất tẩy rửa với nhau.",
+   "Con nhỏ chỉ lau bằng nước sạch. Khăn vắt ráo để sàn không trơn.",
+   "Đồ nặng, đồ thủy tinh vỡ, ổ điện, quạt đang chạy là việc của người lớn.",
+   "Dùng máy giặt, bếp, đồ điện chỉ khi người lớn đã chỉ cách và ở gần."
+  ],
+  "dung_khi": [
+   "Chất tẩy rửa bắn vào mắt: xả nước sạch chảy nhẹ 15 phút rồi đi khám, mang theo chai.",
+   "Con nuốt chất tẩy rửa: gọi 115 ngay, không móc họng cho nôn, giữ lại chai.",
+   "Con ngã đập đầu, đứt tay sâu, bỏng: sơ cứu, đưa đi khám, nặng thì gọi 115.",
+   "Vỡ thủy tinh: con đứng yên tránh xa, người lớn dọn.",
+   "Con khóc, cáu gắt nhiều vì quá sức: nghỉ, lần sau chia việc nhỏ hơn."
+  ],
+  "ghi_chu": "Con không dùng chất tẩy rửa mạnh, dao sắc, nước sôi, không trèo cao và không tự sửa đồ điện. Không lấy việc nhà làm hình phạt."
+ },
+ "kiem_nguon": "Không tìm được khóa việc nhà chia buổi cho 4–18 tuổi. Khóa chính là danh mục việc đời sống Montessori mầm non, chỉ có thứ tự nhóm việc, không số buổi, phút. Việc cho tuổi lớn lấy theo hướng dẫn của hội tâm thần trẻ em và nhi khoa Mỹ. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,467 @@
+{
+ "ma": "GA-HD05-16-khong-bep-1",
+ "bien_the": "HD05-16:khong_bep",
+ "ten": "Tự làm bữa phụ lành mạnh, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tự chọn, tự bày và dọn một bữa nhỏ, không dùng bếp và dao sắc.",
+  "lich_su": "Bữa phụ là bữa nhỏ giữa hai bữa chính. Nhiều nhà Việt Nam quen gọi là bữa xế.",
+  "vi_sao": "Con tập tự lo cho mình khi đói, biết phối vài nhóm thức ăn và dọn chỗ sau khi ăn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Quả bóc tay được hoặc người lớn cắt sẵn, sữa chua không đường, sữa, bánh mì, đồ chín sẵn, dao phết đầu tròn, thìa, bát, khăn lau.",
+    "choi_voi": "Một mình, người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 2,
+    "10–13": 2,
+    "14–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 3,
+    "10–13": 3,
+    "14–18": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 7,
+    "10–13": 7,
+    "14–18": 7
+   }
+  },
+  {
+   "phan": "Dọn, xem lại",
+   "phut": {
+    "7–9": 3,
+    "10–13": 3,
+    "14–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Một món, ít bước. Người lớn cắt sẵn đồ cần cắt."
+  },
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 15,
+   "phut_it_nhat": 8,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Phối hai nhóm thức ăn, tự xem hạn dùng."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Chuẩn bị trước 2–3 ngày, lo cả việc mang đi."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra sớm thì sang chặng sau. Ngày không đói thì không cần làm bữa phụ.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Một món tự làm",
+   "giai_doan": "HD05-16:khong_bep#1",
+   "muc_tieu": "Con tự làm một món bữa phụ và dọn chỗ.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Ngày thường sau giờ học, con đói thì tự làm lại một món đã học rồi dọn.",
+   "xong_khi": "Con tự làm và dọn 3 lần không cần nhắc."
+  },
+  {
+   "so": 2,
+   "ten": "Tự chọn và phối món",
+   "giai_doan": "HD05-16:khong_bep#2",
+   "muc_tieu": "Con tự chọn món theo đồ có trong nhà, phối 2 nhóm.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Con mở tủ, chọn đồ đang có và làm một bữa phụ, đổi món ít nhất một lần trong tuần.",
+   "xong_khi": "Con tự lên danh sách 3 món cho tuần."
+  },
+  {
+   "so": 3,
+   "ten": "Lo bữa phụ cho vài ngày",
+   "giai_doan": "HD05-16:khong_bep#3",
+   "muc_tieu": "Con chuẩn bị trước, mang đi an toàn và tự chọn theo cơn đói.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Con lấy hộp đã chuẩn bị, hoặc làm bữa phụ mang đi học, đi chơi.",
+   "xong_khi": "Trong một tuần con tự lo được ít nhất 3 bữa phụ."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Các nhóm thức ăn",
+   "muc_tieu": "Con xếp đồ trong nhà vào 4 nhóm thức ăn.",
+   "khoi_dong": "Con kể bữa phụ gần nhất đã ăn gì.",
+   "bai_moi": [
+    "Bốn nhóm dễ nhớ: rau quả, cơm bánh khoai, đồ giàu đạm, sữa và đồ từ sữa.",
+    "Bữa phụ nhỏ hơn bữa chính, để còn bụng ăn cơm.",
+    "Người lớn để sẵn 3–4 thứ, con chọn."
+   ],
+   "luyen": {
+    "ten": "Xếp bàn bốn góc",
+    "lam": [
+     "Vẽ 4 ô trên giấy, mỗi ô một nhóm.",
+     "Con lấy đồ thật trong bếp đặt vào ô.",
+     "Con chọn một thứ ăn được ngay và bày ra đĩa."
+    ]
+   },
+   "xem_lai": "Nhóm nào trong nhà mình đang nhiều nhất?",
+   "viec_ve_nha": "Dán tờ 4 ô lên tủ lạnh.",
+   "hay_nham": "Xếp mọi loại bánh kẹo vào nhóm cơm bánh. Sửa: để riêng một góc đồ thỉnh thoảng mới ăn.",
+   "xong_khi": "Con xếp đúng ít nhất 6 món.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Rau chấm sữa chua",
+   "muc_tieu": "Con rửa rau quả và trộn một bát chấm.",
+   "khoi_dong": "Nhìn tờ 4 ô, chỉ ra nhóm rau quả.",
+   "bai_moi": [
+    "Rửa dưới vòi, xoa nhẹ từng quả rồi để ráo.",
+    "Dưa chuột, cà rốt cần cắt thì người lớn cắt trước.",
+    "Bát chấm trộn từng ít một, nếm bằng thìa sạch."
+   ],
+   "luyen": {
+    "ten": "Đĩa chấm",
+    "lam": [
+     "Con rửa cà chua bi, dưa chuột.",
+     "Người lớn cắt dưa và bổ đôi cà chua bi.",
+     "Con trộn sữa chua không đường với một chút muối, chanh.",
+     "Con bày đĩa, mời một người."
+    ]
+   },
+   "xem_lai": "Con thích chấm thứ nào nhất?",
+   "viec_ve_nha": "Rửa rau quả giúp một bữa.",
+   "hay_nham": "Đổ cả hộp muối nhỏ vào bát. Sửa: nhón một chút, khuấy, nếm rồi mới thêm.",
+   "xong_khi": "Đĩa rau đã rửa, bát chấm trộn đều.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Tay sạch, đồ đủ, quả ngon",
+   "muc_tieu": "Con rửa tay đúng và làm bát quả trộn.",
+   "khoi_dong": "Bỏ vài dụng cụ vào túi, con sờ và đoán tên.",
+   "bai_moi": [
+    "Rửa tay với xà phòng khoảng 20 giây, cả kẽ tay, móng.",
+    "Bày đủ đồ ra trước rồi mới làm.",
+    "Chuối, quýt bóc tay; chuối cắt được bằng dao phết."
+   ],
+   "luyen": {
+    "ten": "Bát quả ba màu",
+    "lam": [
+     "Xoa chút bột lên tay, rửa rồi xem còn sót chỗ nào.",
+     "Con bóc quýt, cắt chuối bằng dao phết.",
+     "Con trộn với sữa chua hoặc để nguyên.",
+     "Con mở sổ, vẽ hoặc ghi món vừa làm."
+    ]
+   },
+   "xem_lai": "Chỗ nào trên tay khó sạch nhất?",
+   "viec_ve_nha": "Rửa tay đủ 20 giây trước bữa tối.",
+   "hay_nham": "Rửa tay xong lại cầm điện thoại. Sửa: cất điện thoại trước, lỡ cầm thì rửa lại.",
+   "xong_khi": "Con có bát quả tự làm và một trang sổ món.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự chọn, làm và dọn một món có quả hoặc sữa.",
+   "khoi_dong": "Con tự hỏi: hôm nay có món nào mình không được ăn?",
+   "bai_moi": [
+    "Thứ tự cả buổi: rửa tay, lấy đồ, làm, ăn, dọn.",
+    "Đồ thừa đậy lại, cất tủ lạnh; bát thìa rửa hoặc xếp vào chậu."
+   ],
+   "luyen": {
+    "ten": "Con làm một mình",
+    "lam": [
+     "Con chọn món trong 3–4 thứ để sẵn.",
+     "Con làm, bố mẹ đứng xa và không nhắc.",
+     "Con ăn ở bàn rồi dọn."
+    ]
+   },
+   "xem_lai": "Bước nào con từng quên mà nay tự nhớ?",
+   "viec_ve_nha": "Dạy một người trong nhà món con vừa làm.",
+   "hay_nham": "Để hộp sữa chua còn lại trên bàn. Sửa: cất tủ lạnh trước khi ngồi ăn.",
+   "xong_khi": "Đủ rửa tay, làm món, dọn chỗ mà không ai nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đong một phần vừa",
+   "muc_tieu": "Con đong đồ ăn ra bát thay vì ăn cả gói.",
+   "khoi_dong": "Đoán một nắm tay của con được mấy thìa bỏng ngô.",
+   "bai_moi": [
+    "Đồ khô đong bằng cốc gạt ngang, đồ lỏng nhìn ngang vạch.",
+    "Lấy một phần ra bát, cất gói đi. Còn đói thì lấy thêm.",
+    "Bánh mì, khoai, ngô cho con no lâu hơn bánh kẹo."
+   ],
+   "luyen": {
+    "ten": "Túi hạt trộn của con",
+    "lam": [
+     "Chọn 2–3 thứ khô đã hỏi dị ứng: ngũ cốc, quả sấy cắt nhỏ, lạc rang.",
+     "Con đong từng thứ bằng thìa hoặc cốc.",
+     "Trộn, chia vào hai hộp, dán nhãn ngày."
+    ]
+   },
+   "xem_lai": "Một hộp này đủ cho mấy người?",
+   "viec_ve_nha": "Đong sữa ra cốc thay vì uống từ hộp to.",
+   "hay_nham": "Vừa xem tivi vừa bốc từ gói. Sửa: đong ra bát, ngồi ở bàn.",
+   "xong_khi": "Hai hộp chia gần bằng nhau, có ghi ngày.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đọc hạn dùng và chữ nguyên hạt",
+   "muc_tieu": "Con tìm được hạn dùng trên 3 gói đồ.",
+   "khoi_dong": "Xếp 3 gói lên bàn, đoán gói nào hết hạn trước.",
+   "bai_moi": [
+    "Hạn dùng thường in ở nắp, đáy hoặc mép gói.",
+    "Thứ gần hết hạn thì dùng trước. Quá hạn thì không ăn.",
+    "Bánh có ghi nguyên cám, nguyên hạt còn giữ phần vỏ hạt."
+   ],
+   "luyen": {
+    "ten": "Kiểm tủ",
+    "lam": [
+     "Con tìm hạn dùng trên 3 gói.",
+     "Xếp từ gần hết hạn đến còn lâu.",
+     "Làm một lát bánh mì phết bơ lạc hoặc sữa chua đặc, đã hỏi dị ứng."
+    ]
+   },
+   "xem_lai": "Gói nào nên dùng trong tuần này?",
+   "viec_ve_nha": "Đưa một món gần hết hạn lên trước trong tủ.",
+   "hay_nham": "Đọc nhầm ngày sản xuất thành hạn dùng. Sửa: tìm chữ HSD hoặc \"dùng trước ngày\".",
+   "xong_khi": "Con chỉ đúng hạn trên cả 3 gói.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đồ giàu đạm và chỗ phải gọi người lớn",
+   "muc_tieu": "Con phối đồ đạm đã chín với rau hoặc bánh.",
+   "khoi_dong": "Đi quanh bếp, con chỉ chỗ nóng và chỗ sắc.",
+   "bai_moi": [
+    "Đồ giàu đạm: trứng, đậu, cá, thịt, lạc.",
+    "Con chỉ dùng đồ đã chín sẵn. Bật bếp, lò là việc có người lớn.",
+    "Cần hâm, luộc thì nhờ người lớn, hoặc để sang giờ bếp khác."
+   ],
+   "luyen": {
+    "ten": "Bánh kẹp nguội",
+    "lam": [
+     "Người lớn luộc trứng hoặc đậu từ trước, để nguội.",
+     "Con bóc trứng, dầm bằng thìa.",
+     "Con kẹp vào bánh mì với dưa chuột đã cắt sẵn."
+    ]
+   },
+   "xem_lai": "Việc nào hôm nay con phải nhờ?",
+   "viec_ve_nha": "Kể tên 3 món đạm nhà mình hay có.",
+   "hay_nham": "Tự bật bếp hâm cho nhanh. Sửa: dừng tay, gọi người lớn hoặc chọn món ăn nguội.",
+   "xong_khi": "Bánh kẹp đủ đạm và rau, không ai phải nhắc chuyện bếp.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con lập danh sách 3 món phụ cho tuần tới.",
+   "khoi_dong": "Con xem trong tủ đang có gì.",
+   "bai_moi": [
+    "Mỗi món nên có 2 nhóm, ví dụ chuối với sữa chua.",
+    "Ba món khác nhau cho đỡ chán."
+   ],
+   "luyen": {
+    "ten": "Thực đơn xế",
+    "lam": [
+     "Con viết hoặc vẽ 3 món, ghi nhóm của từng món.",
+     "Con đánh dấu thứ còn thiếu để bố mẹ quyết mua.",
+     "Con làm món đầu tiên trong danh sách."
+    ]
+   },
+   "xem_lai": "Món nào dùng được đồ sẵn trong nhà?",
+   "viec_ve_nha": "Dán danh sách lên tủ, làm xong món nào thì đánh dấu.",
+   "hay_nham": "Chọn món phải mua hết mới làm được. Sửa: bắt đầu từ đồ đang có.",
+   "xong_khi": "Danh sách đủ 3 món, mỗi món 2 nhóm.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Sữa, sữa chua và đậu",
+   "muc_tieu": "Con làm ly sữa chua nhiều lớp.",
+   "khoi_dong": "Gõ nhẹ khuỷu tay, đầu gối, nói xem xương cần được nuôi.",
+   "bai_moi": [
+    "Sữa, sữa chua, phô mai, đậu phụ, cá nhỏ ăn cả xương có nhiều canxi cho xương.",
+    "Không uống được sữa thì hỏi người lớn thứ thay.",
+    "Đồ lạnh lấy ra dùng ngay, phần thừa cất lại."
+   ],
+   "luyen": {
+    "ten": "Ly nhiều lớp",
+    "lam": [
+     "Múc một lớp sữa chua không đường.",
+     "Thêm một lớp quả, một lớp ngũ cốc.",
+     "Con làm 2 ly, một ly mời người khác."
+    ]
+   },
+   "xem_lai": "Trong ly có mấy nhóm thức ăn?",
+   "viec_ve_nha": "Tìm thêm một món có canxi trong nhà.",
+   "hay_nham": "Múc thẳng từ hộp to bằng thìa đang ăn. Sửa: múc ra bát bằng thìa sạch.",
+   "xong_khi": "Hai ly có lớp rõ, hộp to đã cất.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "So hai gói đồ ăn vặt",
+   "muc_tieu": "Con so thành phần của hai gói cùng loại.",
+   "khoi_dong": "Con đoán gói nào ngọt hơn khi chỉ nhìn vỏ.",
+   "bai_moi": [
+    "Thành phần ghi theo thứ tự từ nhiều đến ít.",
+    "Hình trên vỏ là quảng cáo, chữ thành phần mới cho biết bên trong.",
+    "Không có món cấm. Có thứ ăn thường, có thứ thỉnh thoảng."
+   ],
+   "luyen": {
+    "ten": "Đặt cạnh nhau",
+    "lam": [
+     "Con đọc 3 thành phần đầu của mỗi gói.",
+     "Con chọn gói hợp cho ngày thường và nói lý do.",
+     "Con làm một bữa phụ có gói đó kèm một loại quả."
+    ]
+   },
+   "xem_lai": "Vỏ gói và thành phần có khớp điều con nghĩ không?",
+   "viec_ve_nha": "Đọc thành phần một món con hay ăn.",
+   "hay_nham": "Chỉ nhìn hình quả trên vỏ. Sửa: lật ra sau, đọc dòng thành phần.",
+   "xong_khi": "Con nói được thành phần đứng đầu của cả hai gói.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chuẩn bị trước và mang đi",
+   "muc_tieu": "Con chuẩn bị hộp cho 2 ngày, giữ được lạnh.",
+   "khoi_dong": "Nhìn lịch tuần, chỉ ngày nào về muộn hoặc tập thể thao.",
+   "bai_moi": [
+    "Ngày vận động nhiều có thể cần thêm đồ no: bánh mì, khoai, sữa.",
+    "Sữa chua, trứng, thịt mang đi phải có túi giữ lạnh.",
+    "Đồ khô, quả còn vỏ dễ mang hơn."
+   ],
+   "luyen": {
+    "ten": "Hai hộp",
+    "lam": [
+     "Con chọn món cho 2 ngày theo lịch.",
+     "Con xếp vào hộp sạch, đậy kín, ghi ngày.",
+     "Món cần lạnh để tủ lạnh, món khô để cặp."
+    ]
+   },
+   "xem_lai": "Hộp nào cần túi lạnh?",
+   "viec_ve_nha": "Mang một hộp đi và kể còn thừa gì.",
+   "hay_nham": "Để hộp sữa chua trong cặp cả ngày. Sửa: không có túi lạnh thì chọn quả hoặc đồ khô.",
+   "xong_khi": "Hai hộp ghi ngày, để đúng chỗ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự lo bữa phụ từ chọn đến dọn, hợp với ngày của mình.",
+   "khoi_dong": "Con tự hỏi mình đang đói nhiều, đói ít hay chỉ buồn miệng.",
+   "bai_moi": [
+    "Đói thì ăn, no thì dừng. Khát thì uống nước trước.",
+    "Nhìn lại tuần: món nào tiện, món nào bỏ dở."
+   ],
+   "luyen": {
+    "ten": "Tuần của con",
+    "lam": [
+     "Con xem danh sách và hộp đã dùng trong tuần.",
+     "Con làm một bữa phụ hôm nay, không hỏi cách làm.",
+     "Con đề ra 3 món cho tuần sau."
+    ]
+   },
+   "xem_lai": "Con muốn giữ món nào lâu dài?",
+   "viec_ve_nha": "Ghi 3 món tuần sau lên tủ.",
+   "hay_nham": "Ăn cho hết hộp dù đã no. Sửa: đậy lại, cất cho lần sau.",
+   "xong_khi": "Con làm, dọn và lên món tuần sau mà không cần nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Healthy Snacks, Utah 4-H, Utah State University Extension",
+   "vai_tro": "chinh",
+   "link": "https://extension.usu.edu/sanpete/files/Healthy_SnacksCurriculum.pdf",
+   "lay_gi": "Thứ tự: nhóm thức ăn và rau, rửa tay và quả, đong và ngũ cốc, đạm và an toàn bếp, canxi, chọn đồ ăn vặt."
+  },
+  {
+   "ten": "Teen Cuisine, Virginia Tech Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://ext.vt.edu/content/dam/ext_vt_edu/topics/food-health/family-nutrition-program/VCE-Teen-Cuisine.pdf",
+   "lay_gi": "Có một buổi riêng về đồ ăn vặt cho tuổi lớn; trang chỉ ghi tên buổi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Phòng hóc nghẹn, NSW Health",
+   "link": "https://www.health.nsw.gov.au/heal/child/menu/pages/prevent-choking.aspx"
+  }
+ ],
+ "ai_soan": "Món Việt, cách làm không bếp, cách tách mỗi bài thành 2 buổi, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Hỏi dị ứng sữa, trứng, đậu phộng, các loại hạt, bột mì trước khi bày đồ.",
+   "Ngồi xuống mới ăn, nhai xong mới nói, cười. Tuổi nào cũng có thể hóc.",
+   "Nhà có em dưới 3 tuổi: không để em với tới hạt nguyên, bỏng ngô, nho nguyên quả, đồ cứng sống.",
+   "Rửa tay bằng xà phòng trước khi làm.",
+   "Món có sữa, trứng, thịt không để ngoài quá 2 giờ; trời nóng thì cất sớm hơn.",
+   "Đồ ăn không dùng làm thưởng hay phạt."
+  ],
+  "dung_khi": [
+   "Con ho sặc: để con ho. Không nói được, không ho được, không thở được thì gọi 115 ngay và sơ cứu hóc.",
+   "Con nổi mẩn, ngứa miệng sau khi ăn: ngừng ăn, báo người lớn. Khó thở, sưng môi lưỡi thì gọi 115.",
+   "Đồ ăn có mùi lạ, mốc, quá hạn: bỏ đi, không nếm thử."
+  ],
+  "ghi_chu": "Hỏi dị ứng trước. Không bếp, không dao sắc; việc cần nấu, cắt đồ cứng thì người lớn làm."
+ },
+ "kiem_nguon": "Khóa chính có 6 buổi sinh hoạt về bữa phụ, không ghi tuổi, số phút, không nhắc dị ứng, có món cần lò. Mỗi buổi được tách làm 2 và đổi sang món không nấu. Đã mở khóa chính ngày 02/01/2027. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

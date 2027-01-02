@@ -1,0 +1,473 @@
+{
+ "ma": "GA-HD05-23-mac-dinh-1",
+ "bien_the": "HD05-23:mac_dinh",
+ "ten": "Lên kế hoạch chuyến đi của nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con cùng lên kế hoạch cho một buổi đi chơi hay chuyến đi thật của nhà: chọn nơi, xếp giờ, tính tiền, chuẩn bị đồ. Đi về thì so kế hoạch với thực tế.",
+  "lich_su": "Đi chơi theo kế hoạch trọn gói đã có từ lâu. Ngày 5/7/1841, Thomas Cook tổ chức cho 485 người đi tàu hỏa từ Leicester đến Loughborough (Anh), mỗi người trả một shilling.",
+  "vi_sao": "Con dùng phép tính vào việc thật, tập chia tiền và giờ, và biết đổi kế hoạch khi có trục trặc.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, máy tính bỏ túi, lịch, bản đồ giấy nếu có.",
+    "choi_voi": "Cả nhà, mỗi người một vai."
+   },
+   {
+    "kieu": "Online (dùng cùng bố mẹ)",
+    "can": "Bản đồ, trang thời tiết, trang bán vé chính thức trên máy bố mẹ.",
+    "choi_voi": "Bố mẹ ngồi cạnh, bố mẹ là người đặt và trả tiền."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "10–11": 5,
+    "12–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "10–11": 7,
+    "12–14": 10,
+    "15–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "10–11": 13,
+    "12–14": 18,
+    "15–18": 27
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "10–11": 5,
+    "12–14": 7,
+    "15–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 10,
+   "den": 11,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chặng 2, 3 làm phần chung, bố mẹ tính cùng. Buổi đi chơi thật dài theo chuyến."
+  },
+  {
+   "tu": 12,
+   "den": 14,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự lập lịch giờ, so hai nguồn giá, có phương án mưa."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 50,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự giữ ngân sách, cùng bố mẹ đặt vé, theo dõi việc."
+  }
+ ],
+ "qua_som": "Con làm được các việc ở buổi kiểm tra thì sang chặng sau, không cần đợi đủ tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Một buổi đi chơi gần nhà",
+   "giai_doan": "HD05-23:mac_dinh#1",
+   "muc_tieu": "Con chọn được nơi đi, xếp thứ tự việc và viết danh sách đồ cần mang.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Cả nhà đi bộ quanh khu, con chỉ đường trên bản đồ và đoán mất bao lâu.",
+   "xong_khi": "Nhà đi được một buổi theo kế hoạch một trang do con viết."
+  },
+  {
+   "so": 2,
+   "ten": "Trọn một ngày",
+   "giai_doan": "HD05-23:mac_dinh#2",
+   "muc_tieu": "Con lập lịch theo giờ, ước tính chi phí, có phương án mưa và giao vai.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Đi chợ hoặc xem vé cùng bố mẹ, con đoán giá trước rồi so.",
+   "xong_khi": "Lịch ngày có giờ, tiền, phương án mưa và tên người phụ trách, đã dùng thật."
+  },
+  {
+   "so": 3,
+   "ten": "Chuyến hai ngày một đêm",
+   "giai_doan": "HD05-23:mac_dinh#3",
+   "muc_tieu": "Con giữ kế hoạch trong ngân sách, theo dõi việc và so với thực tế. Nhà không đi xa được thì làm trên giấy.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Chơi \"đại lý du lịch\": mỗi người giới thiệu một nơi với cùng số tiền.",
+   "xong_khi": "Kế hoạch hai ngày có tổng tiền không quá mức bố mẹ đặt và bảng việc đã đánh dấu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chọn nơi đi",
+   "muc_tieu": "Con đưa ra 3 nơi, chọn 1 và nêu 2 lý do.",
+   "khoi_dong": "Mỗi người kể một chỗ từng đi mà nhớ nhất.",
+   "bai_moi": [
+    "Chọn nơi theo bốn câu: đi xa không, tốn bao nhiêu, ai cũng chơi được không, mùa này có hợp không.",
+    "Hỏi người lớn tuổi trong nhà về nơi định đi.",
+    "Bố mẹ nói rõ trước số tiền và số giờ cho phép."
+   ],
+   "luyen": {
+    "ten": "Bảng ba nơi",
+    "lam": [
+     "Con kẻ bảng 3 nơi và 4 câu hỏi trên.",
+     "Con tìm trên bản đồ, đo khoảng cách từ nhà tới từng nơi.",
+     "Cả nhà nghe con giới thiệu rồi bỏ phiếu."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào làm con loại một nơi?",
+   "viec_ve_nha": "Hỏi một người trong nhà thích làm gì ở nơi đã chọn.",
+   "hay_nham": "Chọn theo ý mình thích mà quên người khác. Sửa: ghi mỗi người một điều họ muốn.",
+   "xong_khi": "Có nơi được chọn và 2 lý do viết ra.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Thứ tự các việc trong ngày",
+   "muc_tieu": "Con xếp đúng thứ tự ít nhất 6 việc từ lúc đi đến lúc về.",
+   "khoi_dong": "Xáo 6 thẻ việc buổi sáng, con xếp lại.",
+   "bai_moi": [
+    "Bắt đầu từ giờ phải về rồi tính ngược lên.",
+    "Tính cả giờ đi đường, ăn, nghỉ, đi vệ sinh.",
+    "Chừa một khoảng trống để khỏi vội."
+   ],
+   "luyen": {
+    "ten": "Dải thời gian",
+    "lam": [
+     "Con viết mỗi việc lên một mảnh giấy.",
+     "Con xếp thành dải từ sáng đến chiều.",
+     "Bố mẹ hỏi \"nếu tắc đường 30 phút thì bỏ gì\", con trả lời."
+    ]
+   },
+   "xem_lai": "Việc nào không được bỏ? Vì sao?",
+   "viec_ve_nha": "Đếm xem từ lúc thức dậy đến lúc ra khỏi nhà mất bao lâu.",
+   "hay_nham": "Xếp các việc sát nhau. Sửa: thêm 15 phút dư sau mỗi chặng đi đường.",
+   "xong_khi": "Dải thời gian đủ giờ đi, giờ về và không chồng nhau.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đồ mang theo và tiền",
+   "muc_tieu": "Con viết danh sách đồ và cộng đúng tổng tiền dự kiến.",
+   "khoi_dong": "Trò nhớ đồ: mỗi người thêm một món vào ba lô tưởng tượng.",
+   "bai_moi": [
+    "Chia đồ thành ba nhóm: nhà đã có, phải mượn, phải mua.",
+    "Ví dụ 4 người có 300.000 đồng: xe buýt 80.000, ăn 140.000, nước 40.000.",
+    "Tổng là 260.000 đồng, còn dư 40.000 đồng. Đây là giá ví dụ."
+   ],
+   "luyen": {
+    "ten": "Tính cho nhà mình",
+    "lam": [
+     "Con lập danh sách đồ theo ba nhóm và ai mang.",
+     "Con hỏi hoặc tìm giá thật cho đi lại, vé, ăn uống.",
+     "Con cộng tổng, trừ vào số tiền bố mẹ cho, ghi số còn lại."
+    ]
+   },
+   "xem_lai": "Món nào nhà có sẵn nên không phải mua?",
+   "viec_ve_nha": "Gom các món đồ nhà đã có vào một chỗ.",
+   "hay_nham": "Tính vé một người rồi quên nhân lên. Sửa: ghi dạng giá một người nhân số người.",
+   "xong_khi": "Danh sách đủ ba nhóm và phép trừ đúng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: đi theo kế hoạch",
+   "muc_tieu": "Con trình kế hoạch một trang và điều phối buổi đi chơi thật.",
+   "khoi_dong": "Con đọc nơi đi, giờ đi, giờ về cho cả nhà.",
+   "bai_moi": [
+    "Trong chuyến đi, người lập kế hoạch nhắc giờ và đánh dấu việc xong.",
+    "Lệch kế hoạch là chuyện thường, ghi lại để lần sau sửa."
+   ],
+   "luyen": {
+    "ten": "Đi thật",
+    "lam": [
+     "Con kiểm đồ theo danh sách trước khi ra cửa.",
+     "Con nhắc việc tiếp theo ở mỗi chặng.",
+     "Về nhà, mỗi người nói một điều thích và một điều nên đổi."
+    ]
+   },
+   "xem_lai": "Việc nào diễn ra khác với giấy?",
+   "viec_ve_nha": "Viết 2 dòng cho lần sau.",
+   "hay_nham": "Bố mẹ tự làm hết lúc vội. Sửa: để con đọc danh sách, bố mẹ chỉ nhắc con xem giấy.",
+   "xong_khi": "Con đã chọn nơi có lý do, có danh sách đồ, thứ tự việc và nhà đã đi theo.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đường đi và lịch theo giờ",
+   "muc_tieu": "Con ước tính giờ đi đường và ghi lịch theo giờ.",
+   "khoi_dong": "Đoán từ nhà đến trường mất mấy phút, rồi so với thực tế.",
+   "bai_moi": [
+    "Giờ đi đường bằng quãng đường chia cho tốc độ trung bình.",
+    "Ví dụ 45 km, đi trung bình 45 km một giờ, mất khoảng 60 phút.",
+    "Xem giờ mở cửa và giờ chuyến xe trước khi xếp lịch."
+   ],
+   "luyen": {
+    "ten": "Lịch một ngày",
+    "lam": [
+     "Con tìm đường và quãng đường trên bản đồ.",
+     "Con tính giờ đi, cộng 20 phút dư.",
+     "Con viết lịch từ giờ ra khỏi nhà đến giờ về."
+    ]
+   },
+   "xem_lai": "Giờ trên bản đồ và giờ con tính lệch bao nhiêu?",
+   "viec_ve_nha": "Kiểm giờ mở cửa ở một nguồn chính thức.",
+   "hay_nham": "Quên giờ đi về. Sửa: ghi chiều về thành một dòng riêng trong lịch.",
+   "xong_khi": "Lịch có giờ cho từng việc, gồm cả đi và về.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "So hai nguồn giá",
+   "muc_tieu": "Con lập bảng chi phí và chọn giá rẻ hơn khi cùng điều kiện.",
+   "khoi_dong": "Tính nhẩm: 4 vé giá 60.000 đồng là bao nhiêu.",
+   "bai_moi": [
+    "Ví dụ: 4 vé lẻ hết 240.000 đồng, vé nhóm 4 người 200.000 đồng, rẻ hơn 40.000 đồng.",
+    "Xem giá gồm những gì trước khi so.",
+    "Để một khoản dự phòng."
+   ],
+   "luyen": {
+    "ten": "Bảng chi phí một ngày",
+    "lam": [
+     "Ví dụ có 1.000.000 đồng: đi lại 200.000, vé 240.000, trưa 280.000, ăn nhẹ 80.000, dự phòng 100.000.",
+     "Con cộng lại: 900.000 đồng, còn 100.000 đồng.",
+     "Con làm bảng của nhà mình, mỗi giá lớn tìm 2 nguồn."
+    ]
+   },
+   "xem_lai": "Giá rẻ hơn có thiếu thứ gì không?",
+   "viec_ve_nha": "Hỏi người quen đã đi xem có khoản nào con quên.",
+   "hay_nham": "So vé có ăn với vé không ăn. Sửa: viết ra từng thứ trong vé rồi mới so.",
+   "xong_khi": "Bảng cộng đúng, có dự phòng và hai nguồn cho giá lớn.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Phương án mưa và chia vai",
+   "muc_tieu": "Con viết một phương án đổi khi mưa và giao mỗi người một việc.",
+   "khoi_dong": "Rút thẻ tình huống: mưa to, hết vé, xe trễ.",
+   "bai_moi": [
+    "Đặt trước dấu hiệu đổi kế hoạch, ví dụ dự báo mưa lớn thì đi bảo tàng.",
+    "Vai thường có: tìm chỗ, giữ tiền cùng bố mẹ, lo đồ, nhắc giờ.",
+    "Người nhận vai được nói mình làm được đến đâu."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch dự phòng",
+    "lam": [
+     "Con xem dự báo thời tiết cùng bố mẹ.",
+     "Con viết lịch thay thế và số tiền của nó.",
+     "Con đề nghị vai cho từng người và hỏi họ đồng ý không."
+    ]
+   },
+   "xem_lai": "Khi nào thì cả nhà chuyển sang phương án hai?",
+   "viec_ve_nha": "Xem lại dự báo một ngày trước khi đi.",
+   "hay_nham": "Phương án mưa vẫn ở ngoài trời. Sửa: kiểm xem chỗ thay thế có mái che và còn mở cửa.",
+   "xong_khi": "Có phương án hai và mỗi người có một việc đã nhận.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: ngày đi và so sánh",
+   "muc_tieu": "Con điều phối một ngày đi và so tiền, giờ thực tế với kế hoạch.",
+   "khoi_dong": "Con đọc lịch, vai và phương án mưa trước khi đi.",
+   "bai_moi": [
+    "Giữ phiếu hoặc ghi ngay mỗi khoản chi.",
+    "Chênh lệch bằng số thực tế trừ số dự kiến."
+   ],
+   "luyen": {
+    "ten": "Đi và ghi",
+    "lam": [
+     "Con đánh dấu việc xong theo lịch và ghi khoản chi.",
+     "Về nhà, con cộng tiền thật, ví dụ dự kiến 900.000, thực chi 950.000, vượt 50.000 đồng.",
+     "Con nói một khoản lệch và lý do."
+    ]
+   },
+   "xem_lai": "Lần sau con dự trù khoản nào khác đi?",
+   "viec_ve_nha": "Sửa bảng giá của nhà theo số thật.",
+   "hay_nham": "Chỉ nhớ khoản lớn. Sửa: ghi ngay vào một tờ giấy trong túi.",
+   "xong_khi": "Có lịch theo giờ, phương án mưa, vai đã giao và bảng so tiền đúng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Chia ngày và chọn chỗ nghỉ",
+   "muc_tieu": "Con chia giờ cho từng điểm và so 2 chỗ nghỉ.",
+   "khoi_dong": "Chia 12 ô giờ trong một ngày cho ngủ, ăn, đi, chơi.",
+   "bai_moi": [
+    "Điểm chính được nhiều giờ hơn, ví dụ chơi biển 4 giờ, chợ 2 giờ là tỷ lệ 2:1.",
+    "Chỗ nghỉ so theo giá, khoảng cách, đánh giá và việc có cho trẻ ở."
+   ],
+   "luyen": {
+    "ten": "Khung hai ngày",
+    "lam": [
+     "Con chọn tối đa 2 điểm mỗi ngày.",
+     "Con ghi giờ cho từng điểm.",
+     "Con đưa 2 chỗ nghỉ cho bố mẹ chọn."
+    ]
+   },
+   "xem_lai": "Con đã bỏ điểm nào để lịch không quá dày?",
+   "viec_ve_nha": "Tìm một điều cần biết về nơi đến, như giờ chợ họp.",
+   "hay_nham": "Nhét quá nhiều điểm. Sửa: giữ mỗi buổi một điểm chính.",
+   "xong_khi": "Khung hai ngày có giờ và một chỗ nghỉ đã chọn.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Giữ trong ngân sách",
+   "muc_tieu": "Con chỉnh bảng chi để không vượt số tiền đã định.",
+   "khoi_dong": "Nhẩm 10 phần trăm của 3.000.000 đồng.",
+   "bai_moi": [
+    "Ví dụ mức 3.000.000 đồng: xe khứ hồi 1.200.000, phòng 600.000, ăn 600.000.",
+    "Thêm vé 320.000 và dự phòng 300.000 thì tổng 3.020.000, vượt 20.000 đồng.",
+    "Đổi vé còn 200.000 thì tổng 2.900.000, còn dư 100.000 đồng."
+   ],
+   "luyen": {
+    "ten": "Cắt và giữ",
+    "lam": [
+     "Con cộng bảng chi của nhà mình.",
+     "Nếu vượt, con đưa 2 cách giảm và nói mất gì ở mỗi cách.",
+     "Nếu chưa vượt, con thử với mức thấp hơn 500.000 đồng."
+    ]
+   },
+   "xem_lai": "Khoản nào con không muốn cắt? Vì sao?",
+   "viec_ve_nha": "Hỏi giá thật của khoản lớn nhất ở nguồn thứ hai.",
+   "hay_nham": "Lấy tiền dự phòng để mua thêm. Sửa: để dự phòng thành một dòng riêng, chỉ dùng khi có sự cố.",
+   "xong_khi": "Tổng chi không quá mức, phép tính được bố mẹ kiểm đúng.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Đặt vé và bảng theo dõi",
+   "muc_tieu": "Con lập bảng việc và cùng bố mẹ kiểm một lượt đặt vé.",
+   "khoi_dong": "Liệt kê nhanh những việc phải xong trước ngày đi.",
+   "bai_moi": [
+    "Trước khi đặt, đọc ngày, giờ, số người và điều kiện đổi, hủy.",
+    "Bảng việc có ba cột: việc, người làm, xong chưa."
+   ],
+   "luyen": {
+    "ten": "Đặt cùng nhau",
+    "lam": [
+     "Con tìm chuyến và giá, đọc to điều kiện hủy.",
+     "Bố mẹ đặt hoặc tập đến bước cuối rồi dừng, không trả tiền nếu chưa đi.",
+     "Con điền bảng việc và đánh dấu việc đã xong."
+    ]
+   },
+   "xem_lai": "Nếu phải hủy thì mất bao nhiêu?",
+   "viec_ve_nha": "Làm một việc trong bảng.",
+   "hay_nham": "Đọc lướt ngày đi. Sửa: con và bố mẹ cùng đọc ngày, giờ thành tiếng.",
+   "xong_khi": "Bảng việc có đủ người làm và thông tin đặt đã được đọc lại.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3: trình và nhìn lại",
+   "muc_tieu": "Con trình cả kế hoạch trong 10 phút và nêu điều sẽ đổi.",
+   "khoi_dong": "Con xem lại tờ kế hoạch buổi đi chơi đầu tiên.",
+   "bai_moi": [
+    "Trình theo thứ tự: nơi đi, lịch, tiền, phương án mưa, vai.",
+    "Đã đi thật thì so từng mục với thực tế. Chưa đi thì nêu chỗ rủi ro nhất."
+   ],
+   "luyen": {
+    "ten": "Trình cho cả nhà",
+    "lam": [
+     "Con trình kế hoạch, cả nhà hỏi 3 câu.",
+     "Con chỉ trên bảng việc gì xong, việc gì chưa.",
+     "Cả nhà nói điều nên giữ và điều nên bỏ."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, con tự làm thêm được việc gì?",
+   "viec_ve_nha": "Cất tờ kế hoạch vào một bìa để dùng lần sau.",
+   "hay_nham": "Chỉ kể chuyện vui mà bỏ phần tiền. Sửa: đọc tổng dự kiến và tổng thật trước.",
+   "xong_khi": "Tổng tiền trong mức, bảng việc có đánh dấu và con nêu 1 điều sẽ đổi.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Summer Holiday, dự án Level 3, Education Above All",
+   "vai_tro": "chinh",
+   "link": "https://admin-resources.educationaboveall.org/sites/default/files/resources/attachments/2024-07/PBL_Summer%20Holiday_Level3_EN.docx.pdf",
+   "lay_gi": "Thứ tự và thời lượng: chọn nơi, lịch trình, tính chi phí, chỉnh cho vừa tiền, nhìn lại."
+  },
+  {
+   "ten": "Trip Across TN, UT Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://fcs.tennessee.edu/wp-content/uploads/sites/23/2026/02/PFTT-Trip-Across-TN-lesson-plan.pdf",
+   "lay_gi": "Đổi kế hoạch khi gặp sự cố, trình bày kế hoạch và tiền."
+  },
+  {
+   "ten": "Missouri Vacation Learning Unit, Truman Library",
+   "vai_tro": "doi_chieu",
+   "link": "https://trumanlibrary.gov/education/lesson-plans/missouri-vacation-learning-unit",
+   "lay_gi": "Dùng bản đồ tính đường, giữ chi phí trong mức, ghi theo ngày."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Thomas Cook, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Thomas_Cook"
+  }
+ ],
+ "ai_soan": "Toàn bộ ví dụ tiền bằng đồng, phương án mưa, chia vai, đặt vé, buổi kiểm tra, chia tuổi, số tuần và phần an toàn. Mọi giá trong bài là ví dụ.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đặt vé, đặt phòng bằng tài khoản bố mẹ. Không cho con nhập số giấy tờ, số thẻ hay mật khẩu.",
+   "Không đăng trước lên mạng ngày nhà đi vắng hay địa chỉ chỗ ở.",
+   "Đi đường đội mũ bảo hiểm, thắt dây an toàn đúng quy định.",
+   "Nơi có nước phải có người lớn trông sát. Mang nước uống, mũ, thuốc đang dùng.",
+   "Dặn con số điện thoại bố mẹ và điểm hẹn khi lạc."
+  ],
+  "dung_khi": [
+   "Có cảnh báo bão, mưa lớn, lũ hay nắng nóng gay gắt: hoãn hoặc đổi sang phương án trong nhà.",
+   "Trong chuyến đi có người mệt, sốt, say nắng: nghỉ, chăm người đó trước, bỏ bớt lịch.",
+   "Cả nhà cãi nhau về tiền hay nơi đi: dừng bàn, hôm sau bỏ phiếu lại."
+  ],
+  "ghi_chu": "Bố mẹ duyệt nơi đi và giữ mọi việc trả tiền. Con chỉ tìm, tính và đề xuất."
+ },
+ "kiem_nguon": "Khóa chính của EAA có 4 ngày, mỗi ngày 40–60 phút, lập kế hoạch kỳ nghỉ trên giấy, không ghi tuổi. Giáo án giữ thứ tự chọn nơi, lịch trình, chi phí, chỉnh và nhìn lại, rồi nâng dần thành 12 buổi. Đã mở lại ngày 02/01/2027. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

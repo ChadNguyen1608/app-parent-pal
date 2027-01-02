@@ -1,0 +1,469 @@
+{
+ "ma": "GA-HD06-08-mac-dinh-1",
+ "bien_the": "HD06-08:mac_dinh",
+ "ten": "Sống xanh, phân loại rác, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con học chia rác trong nhà thành ba nhóm, bớt dùng đồ một lần và tận dụng đồ cũ. Mỗi ngày con giữ một việc nhỏ.",
+  "lich_su": "Luật Bảo vệ môi trường năm 2020 đặt ra việc phân loại rác sinh hoạt tại nhà. Các tỉnh phải triển khai chậm nhất ngày 31/12/2024.",
+  "vi_sao": "Con có một việc thật trong nhà, thấy rác đi đâu và góp phần bớt rác bằng việc làm.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Ba thùng, hộp hoặc túi cũ có nhãn; găng tay; kẹp gắp; túi vải; bình nước; sổ.",
+    "choi_voi": "Cả nhà cùng làm."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–5": 3,
+    "6–8": 4,
+    "9–12": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–5": 3,
+    "6–8": 6,
+    "9–12": 7
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–5": 6,
+    "6–8": 11,
+    "9–12": 13
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "4–5": 3,
+    "6–8": 4,
+    "9–12": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 5,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Chỉ chia 2 nhóm: đồ ăn thừa và đồ còn lại. Bố mẹ đọc, con làm."
+  },
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Chia đủ 3 nhóm, vẽ nhãn thùng."
+  },
+  {
+   "tu": 9,
+   "den": 12,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Giải thích lý do, ghi số liệu, làm phần \"Từ 9 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Việc hằng ngày vẫn giữ.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Ba nhóm rác trong nhà",
+   "giai_doan": "HD06-08:mac_dinh#1",
+   "muc_tieu": "Con bỏ đúng rác quen thuộc vào thùng ở nhà.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Mỗi ngày 5–10 phút, con bỏ rác của mình đúng thùng và cùng người lớn đổ thùng thực phẩm.",
+   "xong_khi": "Con xếp đúng 8 trên 10 món quen. Trẻ 4–5 tuổi xếp 2 nhóm, đúng 6 trên 10."
+  },
+  {
+   "so": 2,
+   "ten": "Rác đi đâu",
+   "giai_doan": "HD06-08:mac_dinh#2",
+   "muc_tieu": "Con biết rác rời nhà thì còn đó, và một số thứ phân hủy được.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Mỗi ngày con đổ đúng thùng, ngó chậu thử và hộp ủ một lát.",
+   "xong_khi": "Con kể được đường đi của 2 loại rác và 1 điểm khác nhau khi chôn thử."
+  },
+  {
+   "so": 3,
+   "ten": "Bớt rác, dùng lại",
+   "giai_doan": "HD06-08:mac_dinh#3",
+   "muc_tieu": "Con chọn dùng lại và từ chối đồ một lần trong vài việc hằng ngày.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Mỗi ngày con tự mang bình nước, túi vải khi cần và đánh dấu vào lịch.",
+   "xong_khi": "Con giữ một việc bớt rác ít nhất 5 ngày trong một tuần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Lập góc phân loại",
+   "muc_tieu": "Con biết tên các thùng và đặt được nhãn cho chúng.",
+   "khoi_dong": "Cùng xem thùng rác nhà mình hôm nay có những gì, chỉ nhìn, không bới.",
+   "bai_moi": [
+    "Nhóm một: tái sử dụng, tái chế, như giấy, chai nhựa, lon.",
+    "Nhóm hai: thực phẩm, như cơm thừa, vỏ rau quả.",
+    "Nhóm ba: rác khác. Trẻ 4–5 tuổi gộp nhóm một và ba.",
+    "Phường, xã có thể quy định túi, màu, giờ thu riêng; bố mẹ hỏi và làm theo."
+   ],
+   "luyen": {
+    "ten": "Dán nhãn thùng",
+    "lam": [
+     "Con vẽ hình lên nhãn cho từng thùng.",
+     "Đặt thùng nơi con với tới được.",
+     "Bỏ 5 món sạch vào đúng thùng, nói tên nhóm."
+    ]
+   },
+   "xem_lai": "Vỏ chuối vào thùng nào?",
+   "viec_ve_nha": "Chỉ góc phân loại cho một người trong nhà.",
+   "hay_nham": "Đặt thùng xa bếp nên không ai dùng. Sửa: đặt ở chỗ rác phát sinh nhiều.",
+   "xong_khi": "Các thùng có nhãn do con làm.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Trò chơi xếp thẻ rác",
+   "muc_tieu": "Con xếp đúng nhóm và biết làm sạch trước khi bỏ.",
+   "khoi_dong": "Bố mẹ nói tên món, con chạy đến thẻ nhóm tương ứng.",
+   "bai_moi": [
+    "Chai, hộp tái chế: đổ hết phần thừa, tráng nếu bẩn, ép dẹt.",
+    "Khăn giấy đã dùng, tã, hộp xốp thuộc rác khác.",
+    "Bã cà phê, vỏ trai ốc, lá cây được xếp vào rác khác."
+   ],
+   "luyen": {
+    "ten": "Mười lăm tấm thẻ",
+    "lam": [
+     "Vẽ hoặc cắt 15 thẻ món rác ở nhà.",
+     "Con xếp vào các nhóm, đọc to lý do.",
+     "Cùng đổi lại thẻ sai. Từ 9 tuổi: tự ra thẻ khó đố bố mẹ."
+    ]
+   },
+   "xem_lai": "Món nào làm con phân vân nhất?",
+   "viec_ve_nha": "Rửa và ép một hộp giấy hoặc chai.",
+   "hay_nham": "Bỏ chai còn nước vào thùng tái chế. Sửa: đổ hết, để ráo rồi mới bỏ.",
+   "xong_khi": "Con xếp đúng ít nhất 10 trên 15 thẻ, trẻ 4–5 tuổi 8 trên 15.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đi săn rác gần nhà",
+   "muc_tieu": "Con nhặt rác an toàn ở một góc sạch được chọn trước và phân nhóm.",
+   "khoi_dong": "Đeo găng, thử kẹp 5 viên giấy vào túi.",
+   "bai_moi": [
+    "Người lớn xem chỗ trước, chỉ chọn nơi không có xe, kính vỡ, kim.",
+    "Thấy vật lạ, sắc thì đứng yên, gọi người lớn."
+   ],
+   "luyen": {
+    "ten": "Mười phút dọn",
+    "lam": [
+     "Mang hai túi: tái chế và rác khác.",
+     "Nhặt 5–10 phút ở sân hoặc lối đi quen.",
+     "Đếm số món mỗi túi, đem bỏ đúng chỗ, rửa tay."
+    ]
+   },
+   "xem_lai": "Món nào gặp nhiều nhất?",
+   "viec_ve_nha": "Đề xuất một cách để món đó bớt xuất hiện.",
+   "hay_nham": "Dùng tay trần nhặt cho nhanh. Sửa: dừng lại, đeo găng hoặc dùng kẹp.",
+   "xong_khi": "Con đếm và phân nhóm rác đã nhặt, không chạm tay trần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự phân loại 10 món thật, sạch.",
+   "khoi_dong": "Con đọc tên các thùng.",
+   "bai_moi": [
+    "Pin là rác nguy hại trong nhóm khác: để hộp riêng, giữ nguyên, không tháo.",
+    "Không chắc thì để riêng và hỏi."
+   ],
+   "luyen": {
+    "ten": "Mười món thật",
+    "lam": [
+     "Bố mẹ bày 10 món sạch, không có vật sắc; pin chỉ dùng hình.",
+     "Con bỏ từng món vào thùng, không được gợi ý.",
+     "Cùng đếm số đúng, ghi ngày."
+    ]
+   },
+   "xem_lai": "Món nào con muốn nhớ kỹ hơn?",
+   "viec_ve_nha": "Nhắc cả nhà một món hay bị bỏ nhầm.",
+   "hay_nham": "Bố mẹ liếc mắt gợi ý. Sửa: quay đi, đợi con xếp xong rồi cùng xem.",
+   "xong_khi": "Con xếp đúng 8 trên 10 món, trẻ 4–5 tuổi 6 trên 10.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Người gom rác và rác vứt bừa",
+   "muc_tieu": "Con biết ai xử lý rác của nhà mình và vì sao không vứt bừa.",
+   "khoi_dong": "Đoán: sáng nay túi rác nhà mình đi đâu.",
+   "bai_moi": [
+    "Rác vứt ra đường có thể làm tắc cống, con vật ăn phải.",
+    "Người thu gom cầm vào túi rác của mình, nên cần gói gọn, tách vật sắc."
+   ],
+   "luyen": {
+    "ten": "Lời cảm ơn",
+    "lam": [
+     "Bố mẹ cùng con đứng xem giờ thu gom, từ chỗ an toàn.",
+     "Nếu tiện, hỏi người thu gom một câu, xin phép trước.",
+     "Con vẽ tấm thiệp hoặc viết bốn câu ngắn về rác."
+    ]
+   },
+   "xem_lai": "Mình làm gì để người thu gom đỡ vất vả?",
+   "viec_ve_nha": "Buộc gọn một túi rác cùng người lớn.",
+   "hay_nham": "Dọa con rằng không học thì đi gom rác. Sửa: nói đó là công việc cần và đáng quý.",
+   "xong_khi": "Con nói được một điều giúp người thu gom.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Chôn thử, chờ xem",
+   "muc_tieu": "Con đoán món nào đổi nhiều sau nhiều tuần trong đất.",
+   "khoi_dong": "Xếp 4 món theo thứ tự con đoán sẽ mủn nhanh nhất.",
+   "bai_moi": [
+    "Lá, vỏ rau được sinh vật nhỏ trong đất làm mủn.",
+    "Nhựa rất lâu mới thay đổi."
+   ],
+   "luyen": {
+    "ten": "Chậu thời gian",
+    "lam": [
+     "Chọn lá, mẩu giấy, vỏ rau, mảnh nắp nhựa to.",
+     "Đeo găng, vùi từng món ở một góc chậu, cắm que ghi tên.",
+     "Vẽ trước khi vùi, hẹn mỗi tuần xem một lần trong 4–12 tuần."
+    ]
+   },
+   "xem_lai": "Con đoán món nào còn nguyên?",
+   "viec_ve_nha": "Giữ đất hơi ẩm, không để đọng nước.",
+   "hay_nham": "Bới lên hằng ngày. Sửa: ghi ngày xem vào lịch.",
+   "xong_khi": "Có hình vẽ trước khi vùi và lời đoán.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Hộp ủ nhỏ",
+   "muc_tieu": "Con làm một hộp ủ từ vỏ rau quả và lá khô.",
+   "khoi_dong": "Phân hai đống: thứ cho vào hộp ủ và thứ không.",
+   "bai_moi": [
+    "Cho vỏ rau quả, lá khô; không cho thịt, cá, dầu mỡ.",
+    "Một lớp ướt, một lớp khô; hộp có lỗ thoáng, có nắp.",
+    "Cần vài tháng mới thành mùn."
+   ],
+   "luyen": {
+    "ten": "Lớp xanh, lớp nâu",
+    "lam": [
+     "Người lớn đục lỗ hộp.",
+     "Con rải lần lượt lá khô và vỏ rau cắt nhỏ sẵn.",
+     "Phun ẩm nhẹ, ghi ngày. Từ 9 tuổi: lên lịch đảo nửa tháng một lần."
+    ]
+   },
+   "xem_lai": "Vì sao cần lá khô?",
+   "viec_ve_nha": "Xem hộp có mùi hôi không, nếu có thì thêm lá khô.",
+   "hay_nham": "Đổ nhiều đồ ướt nên hôi, có ruồi. Sửa: phủ lá khô hoặc giấy vụn lên trên.",
+   "xong_khi": "Hộp có ít nhất hai lớp và ghi ngày.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con kể được rác thực phẩm và chai nhựa đi những đường khác nhau.",
+   "khoi_dong": "Mở sổ, xem hình trước khi vùi.",
+   "bai_moi": [
+    "Một số thứ về lại đất, một số được tái chế, phần còn lại đem xử lý.",
+    "Bớt tạo rác vẫn đỡ hơn lo xử lý."
+   ],
+   "luyen": {
+    "ten": "Đường đi của rác",
+    "lam": [
+     "Con vẽ mũi tên cho vỏ chuối và chai nhựa.",
+     "Xem chậu thử, ghi món đã đổi.",
+     "Kể cho cả nhà theo hình. Từ 9 tuổi: cân rác thực phẩm một ngày và ghi."
+    ]
+   },
+   "xem_lai": "Điều gì khác với con đoán?",
+   "viec_ve_nha": "Tiếp tục xem chậu mỗi tuần.",
+   "hay_nham": "Nghĩ bỏ vào thùng là rác biến mất. Sửa: cùng nói tiếp \"rồi sau đó đi đâu\".",
+   "xong_khi": "Con kể được 2 đường đi và 1 điểm khác ở chậu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Từ chối, bớt, dùng lại",
+   "muc_tieu": "Con chọn được một việc bớt rác của riêng mình.",
+   "khoi_dong": "Đếm đồ dùng một lần thấy trong nhà hôm nay.",
+   "bai_moi": [
+    "Không cần thì nói \"dạ thôi ạ\", như ống hút, thìa nhựa.",
+    "Dùng bình nước, túi vải, hộp cơm nhiều lần.",
+    "Ông bà ngày trước thường đựng, gói đồ bằng gì cũng đáng hỏi."
+   ],
+   "luyen": {
+    "ten": "Hỏi chuyện và chọn việc",
+    "lam": [
+     "Con hỏi một người lớn tuổi trong nhà cách dùng lại ngày xưa.",
+     "Đóng vai đi chợ, con tập từ chối lịch sự.",
+     "Chọn một việc, làm bảng đánh dấu 7 ngày."
+    ]
+   },
+   "xem_lai": "Việc nào con làm được mà không cần ai nhắc?",
+   "viec_ve_nha": "Chuẩn bị túi hoặc bình cho hôm sau.",
+   "hay_nham": "Mua thêm nhiều đồ \"xanh\" mới. Sửa: dùng đồ nhà đang có trước.",
+   "xong_khi": "Con có một việc và bảng 7 ngày.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đồ cũ có việc mới",
+   "muc_tieu": "Con làm một món dùng được hoặc chơi được từ đồ bỏ đi sạch.",
+   "khoi_dong": "Cầm một hộp giấy, mỗi người nghĩ một cách dùng.",
+   "bai_moi": [
+    "Chọn đồ sạch, không sắc, không từng đựng thuốc hay hóa chất.",
+    "Làm cho dùng thật, tránh làm xong lại bỏ."
+   ],
+   "luyen": {
+    "ten": "Xưởng đồ cũ",
+    "lam": [
+     "Chọn một: hộp đựng bút, tranh ghép bìa, trống hoặc lắc bằng hộp.",
+     "Người lớn cắt phần khó, con dán và trang trí.",
+     "Lắc trống dùng hạt to, dán kín nắp; không đưa cho em bé."
+    ]
+   },
+   "xem_lai": "Món này sẽ dùng ở đâu?",
+   "viec_ve_nha": "Dùng hoặc chơi món vừa làm.",
+   "hay_nham": "Dùng nhiều đồ mới để trang trí. Sửa: lấy giấy, vải vụn có sẵn.",
+   "xong_khi": "Có một món được dùng lại trong tuần.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Một tuần nhìn lại thùng rác",
+   "muc_tieu": "Con đếm và so rác tái chế, rác khác của gia đình.",
+   "khoi_dong": "Xem bảng 7 ngày và chậu thử.",
+   "bai_moi": [
+    "Đếm trước khi đổ thì biết nhà mình thải gì nhiều.",
+    "Một số đồ còn tốt thì cho, tặng thay vì bỏ."
+   ],
+   "luyen": {
+    "ten": "Kiểm kê",
+    "lam": [
+     "Gom riêng đồ tái chế sạch trong vài ngày, đếm theo loại.",
+     "Vẽ cột cho từng loại.",
+     "Chọn một loại muốn bớt. Từ 9 tuổi: viết kế hoạch hai tuần cho cả nhà."
+    ]
+   },
+   "xem_lai": "Loại nào nhiều nhất, bớt bằng cách nào?",
+   "viec_ve_nha": "Cùng người lớn đem đồ tái chế đi bán, cho người thu mua hoặc điểm thu gom.",
+   "hay_nham": "Trách người trong nhà bỏ sai. Sửa: dán hình nhắc cạnh thùng.",
+   "xong_khi": "Có hình cột và một loại được chọn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con phân loại 20 món hoặc thẻ hình và kể việc xanh mình giữ.",
+   "khoi_dong": "Con kiểm nhãn thùng, thay nhãn đã rách.",
+   "bai_moi": [
+    "Vật sắc, pin, bóng đèn chỉ dùng hình khi thử.",
+    "Điều đáng kể là việc làm mỗi ngày, không chỉ nhớ tên nhóm."
+   ],
+   "luyen": {
+    "ten": "Hai mươi món",
+    "lam": [
+     "Bố mẹ chuẩn bị 20 món sạch hoặc thẻ.",
+     "Con xếp nhóm; 4–5 tuổi xếp 2 nhóm.",
+     "Con kể một việc đã giữ và một việc muốn thêm."
+    ]
+   },
+   "xem_lai": "So với ngày đầu, giờ con tự làm được gì?",
+   "viec_ve_nha": "Chọn việc xanh tiếp theo cùng cả nhà.",
+   "hay_nham": "Coi đạt rồi thì thôi. Sửa: giữ góc phân loại và việc hằng ngày.",
+   "xong_khi": "Đúng 12 trên 20 với 4–5 tuổi, 15 với 6–8, 17 với 9–12.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Litter Less lesson plans, Eco-Schools",
+   "vai_tro": "chinh",
+   "link": "https://ecoschools.global/s/FINAL_LLC_Lesson_Plans_for_young_children_ES.pdf",
+   "lay_gi": "Thứ tự: phân loại, trò chơi, săn rác, xả rác, người thu gom, chôn thử, ủ, giảm và dùng lại, làm đồ từ rác."
+  },
+  {
+   "ten": "Công văn 9368/BTNMT-KSON về phân loại rác sinh hoạt",
+   "vai_tro": "doi_chieu",
+   "link": "https://cdn.thuvienphapluat.vn/uploads/danluatfile/2023/11/08/cong-van-9368-btnmt-kson-2023-ve-phan-loai-chat-thai-ran-sinh-hoat.pdf",
+   "lay_gi": "Ba nhóm rác, ví dụ món, cách sơ chế, pin, vật sắc."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Phân loại rác theo Luật mới, báo Nông nghiệp và Môi trường",
+   "link": "https://nongnghiepmoitruong.vn/phan-loai-rac-theo-luat-moi-quyen-chu-dong-di-doi-voi-trach-nhiem-dong-bo-d846069.html"
+  },
+  {
+   "ten": "Hướng dẫn phân loại rác từ hộ gia đình, Bộ Công Thương",
+   "link": "https://moit.gov.vn/bao-ve-moi-truong/huong-dan-ky-thuat-ve-phan-loai-chat-thai-ran-sinh-hoat-phat-sinh-tu-ho-gia-dinh-ca-nhan.html"
+  },
+  {
+   "ten": "Văn bản hợp nhất Luật Bảo vệ môi trường, Cổng Chính phủ",
+   "link": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+  }
+ ],
+ "ai_soan": "Bài tập từng buổi, ngưỡng đúng ở buổi kiểm tra, số phút, số tuần, việc hằng ngày, phần kiểm kê và an toàn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đeo găng hoặc dùng kẹp khi nhặt. Xong thì rửa tay bằng xà phòng.",
+   "Không thò tay vào thùng rác, không bới bãi rác, không nhặt gần đường xe chạy.",
+   "Mảnh sắc gói kỹ, ghi chữ bên ngoài để người thu gom không bị đứt tay.",
+   "Pin cất trong hộp có nắp, xa em bé. Pin cúc áo nuốt vào rất nguy hiểm.",
+   "Rác thực phẩm đậy kín, đổ hằng ngày.",
+   "Không đốt rác."
+  ],
+  "dung_khi": [
+   "Con nuốt hoặc nghi nuốt pin, thuốc, hóa chất: gọi 115 và đi viện ngay, không đợi có triệu chứng.",
+   "Đứt, đâm do rác bẩn hoặc kim: rửa dưới vòi nước với xà phòng, đi khám ngay.",
+   "Bóng đèn huỳnh quang hay nhiệt kế thủy ngân vỡ: đưa trẻ ra khỏi phòng, mở cửa, người lớn dọn."
+  ],
+  "ghi_chu": "Con chỉ cầm rác sạch, khô do người lớn đã chọn. Vật sắc nhọn, kim tiêm, thuốc, pin hỏng, bóng đèn vỡ là việc của người lớn."
+ },
+ "kiem_nguon": "Khóa chính có 12 bài, 20–60 phút, chủ yếu 6–8 tuổi; giáo án gộp bài thơ, tranh khảm, nhạc cụ vào buổi 5 và 10. Ba nhóm rác theo công văn 9368/BTNMT-KSON. Theo báo Nông nghiệp và Môi trường (18/12/2026), từ 01/3/2027 luật mới yêu cầu ít nhất 2 nhóm, khuyến khích 3 nhóm, và tỉnh, thành quyết định cách phân loại. Cần kiểm lại khi có quy định của từng nơi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,403 @@
+{
+ "ma": "GA-HD02-20-mac-dinh-1",
+ "bien_the": "HD02-20:mac_dinh",
+ "ten": "Tham quan bảo tàng, di tích, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con cùng bố mẹ đi xem bảo tàng hoặc di tích, chọn vài thứ để nhìn kỹ, rồi về kể lại. Cấp này có 3 chuyến, mỗi chuyến gồm buổi chuẩn bị ở nhà, buổi đi và buổi nhìn lại.",
+  "lich_su": "Bảo tàng Ashmolean ở Oxford (Anh), lập năm 1683, được Đại học Oxford gọi là bảo tàng công cộng đầu tiên trên thế giới.",
+  "vi_sao": "Con được thấy đồ thật, tự đặt câu hỏi và tập kể lại cho người chưa đi.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sổ nhỏ, bút chì, nước uống, giày dễ đi. Chọn nơi gần nhà: bảo tàng tỉnh, thành phố, bảo tàng lịch sử, dân tộc học, đền, chùa, nhà cổ, khu di tích.",
+    "choi_voi": "Bố mẹ đi cùng. Anh chị em, bạn đi cùng càng vui."
+   },
+   {
+    "kieu": "Online (xem trước)",
+    "can": "Bố mẹ mở trang chính thức của nơi sẽ đến để xem ảnh, giờ mở cửa, vé và nội quy.",
+    "choi_voi": "Xem cùng bố mẹ."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 5,
+    "10–13": 5,
+    "14–18": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 10,
+    "10–13": 10,
+    "14–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 35,
+    "10–13": 50,
+    "14–18": 60
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "7–9": 10,
+    "10–13": 10,
+    "14–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 60,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Số phút là cho buổi đi. Buổi ở nhà chỉ 20–30 phút. Mỗi chặng khoảng một tháng, một chuyến."
+  },
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 75,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi ở nhà 20–30 phút. Con tự tra một phần, làm thêm phần \"Từ 10 tuổi\"."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 90,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi ở nhà khoảng 30 phút. Con lên kế hoạch chuyến đi, làm thêm phần \"Từ 14 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của buổi nhìn lại thì chuyến sau chọn nơi mới và việc khó hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chuyến đầu: chọn và nhìn kỹ",
+   "giai_doan": "HD02-20:mac_dinh#1",
+   "muc_tieu": "Con chọn 3 thứ muốn xem, hỏi được điều mình thắc mắc và kể lại.",
+   "buoi": [
+    1,
+    3
+   ],
+   "buoi_choi": "Không bắt buộc. Đi ngang tượng đài, nhà cổ thì dừng lại hỏi một câu.",
+   "xong_khi": "Sau chuyến đi, con kể được 3 thứ đã thấy và 1 điều thích nhất."
+  },
+  {
+   "so": 2,
+   "ten": "Chuyến hai: câu chuyện sau hiện vật",
+   "giai_doan": "HD02-20:mac_dinh#2",
+   "muc_tieu": "Con tìm hiểu ai dùng, ở đâu, khi nào của một hiện vật và nối với điều đã biết.",
+   "buoi": [
+    4,
+    6
+   ],
+   "buoi_choi": "Không bắt buộc. Đố nhau đoán công dụng đồ cũ ở nhà ông bà.",
+   "xong_khi": "Con kể được ai, ở đâu, khi nào của 1 hiện vật và hỏi ít nhất 1 câu tại chỗ."
+  },
+  {
+   "so": 3,
+   "ten": "Chuyến ba: con dẫn đường",
+   "giai_doan": "HD02-20:mac_dinh#3",
+   "muc_tieu": "Con chuẩn bị, dẫn cả nhà xem một phần và kể có mở, giữa, kết.",
+   "buoi": [
+    7,
+    9
+   ],
+   "buoi_choi": "Không bắt buộc. Mở \"bảo tàng ở nhà\" với đồ cũ, có thẻ chú thích.",
+   "xong_khi": "Con giới thiệu được 2 hiện vật tại chỗ và nói vì sao nơi đó đáng giữ."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chuẩn bị ở nhà: thấy gì, nghĩ tới gì, hỏi gì",
+   "muc_tieu": "Con chọn nơi đến cùng bố mẹ và đặt 2 câu hỏi trước khi đi.",
+   "khoi_dong": "Mỗi người lấy một đồ cũ trong nhà, đoán xem ai từng dùng.",
+   "bai_moi": [
+    "Bảo tàng giữ và bày đồ vật; di tích là nơi chuyện đã xảy ra hoặc công trình còn lại.",
+    "Nhìn một vật theo 3 bước: mình thấy gì, nó làm mình nghĩ tới gì, mình muốn hỏi gì.",
+    "Quy tắc khi vào: đi bộ, nói nhỏ, không sờ, hỏi trước khi chụp."
+   ],
+   "luyen": {
+    "ten": "Xem ảnh trước",
+    "lam": [
+     "Bố mẹ đưa 2 nơi, con chọn một.",
+     "Xem vài ảnh hiện vật trên trang chính thức.",
+     "Con nói 3 bước với một ảnh, ghi 2 câu hỏi vào sổ.",
+     "Hẹn chỗ gặp và người nhờ giúp nếu lạc."
+    ]
+   },
+   "xem_lai": "Con tò mò nhất về điều gì?",
+   "viec_ve_nha": "Hỏi ông bà hoặc bố mẹ đã từng đến nơi đó chưa.",
+   "hay_nham": "Bố mẹ giảng trước hết mọi thứ. Sửa: chỉ gợi mở, để phần khám phá cho buổi đi.",
+   "xong_khi": "Sổ có tên nơi đến và 2 câu hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đi xem: ba thứ của con",
+   "muc_tieu": "Con tự chọn 3 thứ và nhìn mỗi thứ ít nhất 2 phút.",
+   "khoi_dong": "Ở cửa, chỉ chỗ gặp, đọc lại nội quy và 2 câu hỏi.",
+   "bai_moi": [
+    "Không cần xem hết. Ba thứ xem kỹ là đủ.",
+    "Bảng chú thích cho biết tên, thời gian, nơi tìm thấy."
+   ],
+   "luyen": {
+    "ten": "Săn ba thứ",
+    "lam": [
+     "Đi một vòng ngắn, con dừng ở đâu thì đứng lại đó.",
+     "Con chọn 3 thứ, vẽ nhanh hoặc ghi tên.",
+     "Với mỗi thứ, bố mẹ hỏi \"Con thấy gì?\" rồi \"Con thắc mắc gì?\".",
+     "Từ 10 tuổi: tự đọc chú thích và kể lại một ý."
+    ]
+   },
+   "xem_lai": "Thứ nào con muốn đứng xem thêm?",
+   "viec_ve_nha": "Trên đường về, mỗi người kể một thứ mình nhớ.",
+   "hay_nham": "Kéo con đi cho hết các phòng. Sửa: theo chỗ con thích, mệt thì về.",
+   "xong_khi": "Sổ có 3 thứ con chọn.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nhìn lại chuyến đầu",
+   "muc_tieu": "Con kể 3 thứ đã thấy trong vòng một ngày sau chuyến đi.",
+   "khoi_dong": "Mở sổ và vài ảnh đã chụp.",
+   "bai_moi": [
+    "Kể theo thứ tự: đi đâu, thấy gì trước, thấy gì sau, thích gì nhất.",
+    "Câu chưa có đáp án thì ghi lại để tìm."
+   ],
+   "luyen": {
+    "ten": "Kể cho người chưa đi",
+    "lam": [
+     "Con vẽ thứ nhớ nhất.",
+     "Con kể 3 thứ theo thứ tự trước sau.",
+     "Con nói thích gì nhất và vì sao.",
+     "Từ 14 tuổi: nêu một điều còn thắc mắc và nói sẽ tìm ở đâu."
+    ]
+   },
+   "xem_lai": "Có điều gì khác với con tưởng trước khi đi?",
+   "viec_ve_nha": "Dán tranh hoặc ảnh lên một trang \"chuyến 1\".",
+   "hay_nham": "Hỏi dồn như kiểm tra bài. Sửa: hỏi từng câu, chờ con nghĩ.",
+   "xong_khi": "Con kể được 3 thứ và 1 điều thích nhất, có nhìn sổ cũng được.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 4,
+   "chang": 2,
+   "ten": "Làm thám tử đồ vật",
+   "muc_tieu": "Con chọn một chủ đề và viết 3 câu hỏi để đi tìm câu trả lời.",
+   "khoi_dong": "Xem lại trang \"chuyến 1\", chọn điều muốn biết thêm.",
+   "bai_moi": [
+    "Ba câu hỏi gốc: ai làm hoặc dùng, ở đâu, khi nào.",
+    "Chọn nơi khác chuyến trước, ví dụ chuyến trước xem bảo tàng thì nay xem di tích."
+   ],
+   "luyen": {
+    "ten": "Phiếu thám tử",
+    "lam": [
+     "Con chọn chủ đề: đồ ăn, quần áo, đi lại, đồ chơi, đánh giặc.",
+     "Tra hoặc hỏi người lớn một điều về nơi sắp đến.",
+     "Ghi 3 câu hỏi, chừa chỗ trả lời."
+    ]
+   },
+   "xem_lai": "Câu nào con nghĩ chỉ đến tận nơi mới biết?",
+   "viec_ve_nha": "Tìm nơi sắp đến trên bản đồ cùng bố mẹ.",
+   "hay_nham": "Chọn chủ đề quá rộng như \"lịch sử\". Sửa: thu lại còn một loại đồ hoặc một người.",
+   "xong_khi": "Có phiếu ghi chủ đề và 3 câu hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đi xem: tìm câu trả lời tại chỗ",
+   "muc_tieu": "Con điền phiếu từ hiện vật, chú thích hoặc người hướng dẫn.",
+   "khoi_dong": "Đoán trước câu trả lời cho một câu trong phiếu.",
+   "bai_moi": [
+    "Bằng chứng có thể là chất liệu, vết mòn, hình khắc, chữ trên bảng.",
+    "Không biết thì hỏi nhân viên hoặc thuyết minh viên, chào và cảm ơn."
+   ],
+   "luyen": {
+    "ten": "Điều tra",
+    "lam": [
+     "Tìm một hiện vật đúng chủ đề.",
+     "Vẽ nó, ghi ai, ở đâu, khi nào nếu tìm được.",
+     "Con hỏi một câu với người ở đó, bố mẹ đứng cạnh.",
+     "Từ 14 tuổi: tìm hiện vật thứ hai để so."
+    ]
+   },
+   "xem_lai": "Con đoán đúng hay khác?",
+   "viec_ve_nha": "Đánh dấu câu còn trống trên phiếu.",
+   "hay_nham": "Chỉ chép chữ trên bảng mà không nhìn vật. Sửa: nhìn vật một phút trước khi đọc.",
+   "xong_khi": "Phiếu có ít nhất 2 ô được điền.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhìn lại chuyến hai",
+   "muc_tieu": "Con kể câu chuyện một hiện vật trong 2 phút.",
+   "khoi_dong": "Bố mẹ tả một vật đã thấy, con đoán tên, rồi đổi vai.",
+   "bai_moi": [
+    "Nối với điều đã biết: bài học ở trường, chuyện ông bà, phim đã xem.",
+    "Nói rõ đâu là điều đọc được, đâu là điều con đoán."
+   ],
+   "luyen": {
+    "ten": "Hai phút của con",
+    "lam": [
+     "Con xếp ý: vật gì, ai, ở đâu, khi nào.",
+     "Kể cho người chưa đi. Trẻ 7–9 tuổi kể ngắn hơn, kèm tranh.",
+     "Từ 10 tuổi: nêu một chỗ giống hoặc khác ngày nay."
+    ]
+   },
+   "xem_lai": "So với lần kể trước, lần này con thêm được gì?",
+   "viec_ve_nha": "Tìm câu trả lời cho một ô còn trống, ghi nguồn.",
+   "hay_nham": "Đoán rồi nói như thật. Sửa: thêm \"con nghĩ là\" trước điều chưa chắc.",
+   "xong_khi": "Người nghe nhắc lại được ai, ở đâu hoặc khi nào của vật đó.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 3,
+   "ten": "Lập kế hoạch làm người dẫn",
+   "muc_tieu": "Con chọn đường đi ngắn và 2 hiện vật sẽ giới thiệu.",
+   "khoi_dong": "Con kể một người dẫn hay thì làm gì.",
+   "bai_moi": [
+    "Kế hoạch gồm: đi đâu, xem gì trước, nghỉ ở đâu, mấy giờ về.",
+    "Mỗi hiện vật: một điều để nhìn, một chuyện, một câu hỏi cho người xem."
+   ],
+   "luyen": {
+    "ten": "Thẻ người dẫn",
+    "lam": [
+     "Con xem sơ đồ hoặc ảnh trên trang chính thức.",
+     "Chọn 2 hiện vật, làm mỗi cái một thẻ.",
+     "Từ 14 tuổi: tự tra đường, giờ mở cửa, nội quy rồi trình bố mẹ."
+    ]
+   },
+   "xem_lai": "Người nghe có thể hỏi con điều gì?",
+   "viec_ve_nha": "Tập nói một thẻ trước gương.",
+   "hay_nham": "Viết thẻ dài rồi đứng đọc. Sửa: mỗi thẻ chỉ 3 ý bằng từ khóa.",
+   "xong_khi": "Có đường đi và 2 thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 3,
+   "ten": "Đi xem: con giới thiệu",
+   "muc_tieu": "Con dẫn người nhà đến 2 hiện vật và giới thiệu.",
+   "khoi_dong": "Con nhắc chỗ gặp và nội quy cho cả nhà.",
+   "bai_moi": [
+    "Để người xem nhìn trước, rồi mới kể.",
+    "Được hỏi mà không biết thì nói \"mình chưa biết, mình sẽ tìm\"."
+   ],
+   "luyen": {
+    "ten": "Người dẫn nhí",
+    "lam": [
+     "Con dẫn đường theo kế hoạch, bố mẹ vẫn đi sát.",
+     "Tại mỗi hiện vật, con hỏi người xem thấy gì.",
+     "Con kể chuyện trong thẻ, nói vừa đủ nghe.",
+     "Từ 10 tuổi: so hai hiện vật hoặc hai thời kỳ."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào của người xem làm con bất ngờ?",
+   "viec_ve_nha": "Ghi lại câu con chưa trả lời được.",
+   "hay_nham": "Bố mẹ chen vào nói thay. Sửa: chờ con xong, hỏi như một khách tham quan.",
+   "xong_khi": "Con đứng giới thiệu được 2 hiện vật, dù còn nhìn thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Nhìn lại cuối cấp",
+   "muc_tieu": "Con kể cả chuyến có mở, giữa, kết và nói vì sao nơi đó đáng giữ.",
+   "khoi_dong": "Đặt 3 trang của 3 chuyến cạnh nhau.",
+   "bai_moi": [
+    "Vì sao đáng giữ: nơi đó cho mình biết điều gì mà nơi khác không có.",
+    "So hai chuyến: giống gì, khác gì."
+   ],
+   "luyen": {
+    "ten": "Bài kể cuối",
+    "lam": [
+     "Con chọn một nơi trong 3 nơi.",
+     "Kể mở, giữa, kết. Trẻ 7–9 tuổi có thể vẽ 3 khung tranh.",
+     "Con nói một lý do nên giữ nơi đó.",
+     "Con chọn nơi muốn đi lần sau."
+    ]
+   },
+   "xem_lai": "Từ chuyến đầu đến giờ, con hỏi khác đi thế nào?",
+   "viec_ve_nha": "Đóng 3 trang thành một cuốn sổ tham quan.",
+   "hay_nham": "Đòi con nhớ năm tháng, tên người. Sửa: cho mở sổ, quan trọng là con hiểu và hỏi.",
+   "xong_khi": "Bài kể đủ mở, giữa, kết và có một lý do.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "The Science Museum for Primary Schools, Science Museum Group",
+   "vai_tro": "chinh",
+   "link": "https://learning.sciencemuseumgroup.org.uk/wp-content/uploads/2017/09/The-Science-Museum-for-Primary-Schools.pdf",
+   "lay_gi": "Thứ tự trước, trong, sau; câu hỏi thấy, nghĩ tới, thắc mắc; tập trung khoảng 3 đồ vật."
+  },
+  {
+   "ten": "Grades 3-5 visit lessons, West Virginia State Museum",
+   "vai_tro": "doi_chieu",
+   "link": "https://wvstatemuseumed.wv.gov/site/assets/3-5/3-5Visit-Complete.pdf",
+   "lay_gi": "Buổi trước và sau chuyến đi, so xưa và nay."
+  },
+  {
+   "ten": "Planning a school group visit, Smithsonian Education",
+   "vai_tro": "doi_chieu",
+   "link": "https://smithsonianeducation.org/educators/field_trips/approach/index.html",
+   "lay_gi": "Câu hỏi mở, chừa giờ tự xem."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Đại học Oxford, về Bảo tàng Ashmolean",
+   "link": "https://www.glam.ox.ac.uk/node/239231"
+  }
+ ],
+ "ai_soan": "Chia 3 chuyến thành 9 buổi, bài tập, phiếu, buổi con dẫn đường, an toàn khi đi, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Xem trước trên kênh chính thức: giờ mở cửa, vé, nội quy, đường đi.",
+   "Cho con biết nhờ nhân viên mặc đồng phục hoặc bảo vệ khi lạc, không theo người lạ ra ngoài.",
+   "Không sờ hiện vật, không trèo lên bia, tượng, tường cổ.",
+   "Ở đền, chùa, nghĩa trang: mặc kín đáo, nói nhỏ.",
+   "Hỏi trước khi chụp ảnh. Không đăng mạng ảnh có mặt con hay người khác.",
+   "Đi đường đội mũ bảo hiểm, thắt dây an toàn. Ngoài trời nắng thì đội mũ, uống nước."
+  ],
+  "dung_khi": [
+   "Con mệt, đói, chóng mặt: ra chỗ mát, ngồi nghỉ, ăn uống rồi mới tính tiếp.",
+   "Con sợ một phòng trưng bày (chiến tranh, mộ, nhà tù): rời phòng, không ép xem.",
+   "Không thấy con: báo ngay nhân viên, bảo vệ; cần thì gọi 113.",
+   "Con ngã đập đầu, khó thở, bất tỉnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Trước khi vào cửa, hẹn sẵn chỗ gặp và người con nhờ giúp nếu lạc. Trẻ nhỏ luôn đi trong tầm mắt bố mẹ."
+ },
+ "kiem_nguon": "Khóa chính là hướng dẫn trước, trong, sau chuyến thăm, không chia buổi và không có số phút cho cả chuyến. Tuổi tiểu học là chính; phần 14–18 tuổi là AI soạn. Buổi nhìn lại dựa theo bài kiểm tra trong kho. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

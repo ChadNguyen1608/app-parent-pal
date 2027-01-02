@@ -1,0 +1,464 @@
+{
+ "ma": "GA-HD06-05-chau-1",
+ "bien_the": "HD06-05:chau",
+ "ten": "Chăm cây trong chậu, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con có chậu cây của riêng mình ở ban công, hiên hoặc cửa sổ. Mỗi ngày con xem đất và tưới khi cần, mỗi tuần học một việc mới, đến khi hái được rau.",
+  "lich_su": "Người bản địa châu Mỹ có cách trồng chung ngô, đậu và bí, thường gọi là vườn Ba Chị Em. Nay cách này trồng được cả trong chậu lớn.",
+  "vi_sao": "Con giữ một việc của riêng mình mỗi ngày, tập chờ và thấy việc mình làm ảnh hưởng đến cây.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Chậu hoặc hộp đựng thực phẩm cũ có đục lỗ đáy, đất trồng sạch, hạt giống rau, bình tưới nhỏ, xẻng nhỏ, thước, sổ.",
+    "choi_voi": "Mỗi con một chậu; người lớn làm mẫu."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 2,
+    "7–10": 2,
+    "11–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 2,
+    "7–10": 3,
+    "11–18": 3
+   }
+  },
+  {
+   "phan": "Làm với cây",
+   "phut": {
+    "4–6": 4,
+    "7–10": 7,
+    "11–18": 7
+   }
+  },
+  {
+   "phan": "Ghi và dọn",
+   "phut": {
+    "4–6": 2,
+    "7–10": 3,
+    "11–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Bố mẹ làm cùng, con tưới bằng bình nhỏ, vẽ thay ghi."
+  },
+  {
+   "tu": 7,
+   "den": 10,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Tự tưới, tự đo; làm chung phần khó với người lớn."
+  },
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 6,
+   "ghi_chu": "Tự lập kế hoạch, ghi nhật ký, làm phần \"Từ 11 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì học buổi mới luôn. Cây lớn chậm thì cứ chờ, không thúc thêm nước hay phân.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tưới đều",
+   "giai_doan": "HD06-05:chau#1",
+   "muc_tieu": "Con biết sờ đất để quyết định tưới và nhớ giờ xem cây.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Mỗi sáng sau khi đánh răng, con sờ đất, tưới nếu khô, đánh một dấu vào lịch.",
+   "xong_khi": "Con xem cây 2 tuần liền, được nhắc không quá 2 lần một tuần."
+  },
+  {
+   "so": 2,
+   "ten": "Gieo hạt rau",
+   "giai_doan": "HD06-05:chau#2",
+   "muc_tieu": "Con gieo một chậu rau ăn lá hoặc gia vị và theo dõi đến khi có lá thật.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Các ngày khác con xem đất, giữ ẩm nhẹ, vẽ khi thấy đổi khác.",
+   "xong_khi": "Có ít nhất 5 cây con và nhật ký ghi ngày hạt nảy."
+  },
+  {
+   "so": 3,
+   "ten": "Chăm đến lúc hái",
+   "giai_doan": "HD06-05:chau#3",
+   "muc_tieu": "Con nhận ra cây thiếu nước, bị sâu và hái được lứa rau đầu.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Các ngày khác con xem đất, lật lá tìm sâu, ghi khi có điều lạ.",
+   "xong_khi": "Con hái được rau hoặc lá gia vị từ chậu của mình, dùng trong bữa ăn."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Nhận chậu của con",
+   "muc_tieu": "Con có một chậu mang tên mình và biết cây cần gì.",
+   "khoi_dong": "Đi quanh nhà, đếm các chậu cây và nói tên cây mình biết.",
+   "bai_moi": [
+    "Cây cần nắng, nước, đất và không khí.",
+    "Đáy chậu phải có lỗ cho nước thừa chảy ra.",
+    "Lót sỏi dưới đáy không giúp thoát nước tốt hơn."
+   ],
+   "luyen": {
+    "ten": "Làm thẻ tên",
+    "lam": [
+     "Con chọn một cây khỏe trong nhà, hoặc một chậu mới.",
+     "Lật xem lỗ thoát nước cùng người lớn.",
+     "Viết hoặc vẽ thẻ tên, cắm vào chậu."
+    ]
+   },
+   "xem_lai": "Chỗ đặt chậu có nắng lúc nào?",
+   "viec_ve_nha": "Để ý chậu có nắng buổi sáng hay chiều.",
+   "hay_nham": "Chọn chậu to nặng không tự chăm được. Sửa: chọn chậu vừa tầm, đặt thấp.",
+   "xong_khi": "Chậu có thẻ tên và con nói được 3 thứ cây cần.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Ngón tay thử đất",
+   "muc_tieu": "Con phân biệt đất khô và đất ẩm rồi mới tưới.",
+   "khoi_dong": "Sờ hai cốc đất, một khô một ẩm, khi nhắm mắt.",
+   "bai_moi": [
+    "Ấn ngón tay sâu khoảng một đốt: khô thì tưới, ẩm thì thôi.",
+    "Tưới chậm vào gốc đến khi nước vừa rỉ ra đáy.",
+    "Trời nóng, chậu nhỏ thì đất khô nhanh hơn."
+   ],
+   "luyen": {
+    "ten": "Tưới đúng cách",
+    "lam": [
+     "Con sờ đất và nói khô hay ẩm.",
+     "Nếu khô, rót từng ít một quanh gốc.",
+     "Đợi 1 phút, xem nước ở đĩa lót, đổ đi."
+    ]
+   },
+   "xem_lai": "Hôm nay cây có cần nước không, vì sao?",
+   "viec_ve_nha": "Dán lịch tưới cạnh chỗ đánh răng.",
+   "hay_nham": "Ngày nào cũng đổ đầy dù đất còn ướt. Sửa: sờ trước, tưới sau.",
+   "xong_khi": "Con sờ đất rồi mới cầm bình, 3 ngày liền.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đo cây, vẽ cây",
+   "muc_tieu": "Con đo được chiều cao và đếm lá để so sau này.",
+   "khoi_dong": "Đoán cây cao mấy đốt ngón tay rồi đo thử.",
+   "bai_moi": [
+    "Đo từ mặt đất đến ngọn, lần nào cũng như thế.",
+    "Lá vàng, rũ hay có lỗ là điều cây đang \"báo\"."
+   ],
+   "luyen": {
+    "ten": "Trang đầu nhật ký",
+    "lam": [
+     "Đặt thước sát gốc, đọc số.",
+     "Đếm lá. Trẻ nhỏ đếm lá to.",
+     "Ghi ngày, vẽ cây. Từ 11 tuổi: lập bảng ngày, cao, số lá, thời tiết."
+    ]
+   },
+   "xem_lai": "Con nghĩ tuần sau cây cao bao nhiêu?",
+   "viec_ve_nha": "Giữ lịch tưới, thêm dấu sao ngày cây có lá mới.",
+   "hay_nham": "Kéo thẳng ngọn để được số lớn. Sửa: để cây đứng tự nhiên, chỉ chạm thước.",
+   "xong_khi": "Trang nhật ký có ngày, số đo, hình vẽ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự chăm chậu từ đầu đến cuối và kể cây cần gì.",
+   "khoi_dong": "Xem lịch tưới, cùng đếm các dấu.",
+   "bai_moi": [
+    "Quên một hôm thì xem đất rồi tưới, không đổ bù thật nhiều.",
+    "Chậu là việc của con; người lớn hỏi \"lá hôm nay thế nào?\" chứ không tưới thay."
+   ],
+   "luyen": {
+    "ten": "Con làm, bố mẹ xem",
+    "lam": [
+     "Con sờ đất, quyết định, tưới.",
+     "Đo và ghi so với trang đầu.",
+     "Nói cây cần gì và gọi tên 3 cây trong nhà."
+    ]
+   },
+   "xem_lai": "Hôm nào dễ quên, làm gì để nhớ?",
+   "viec_ve_nha": "Tự chọn một giờ xem cây cố định.",
+   "hay_nham": "Bố mẹ lặng lẽ tưới hộ. Sửa: để lá hơi rũ, cùng nhìn rồi để con tưới.",
+   "xong_khi": "Con làm đủ các bước mà không cần chỉ từng việc.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Gieo hạt",
+   "muc_tieu": "Con gieo đúng độ sâu và phủ đất nhẹ.",
+   "khoi_dong": "Xem vài loại hạt, đoán hạt nào thành cây gì.",
+   "bai_moi": [
+    "Chọn rau lớn nhanh, dễ trồng: rau muống, cải ngọt, mồng tơi, rau dền.",
+    "Đọc gói hạt để biết mùa gieo; hỏi người trong vùng đang trồng gì.",
+    "Làm ẩm đất trước, đất cách miệng chậu một đốt ngón tay."
+   ],
+   "luyen": {
+    "ten": "Gieo một chậu",
+    "lam": [
+     "Cho đất vào chậu, tưới ẩm, không sũng.",
+     "Rải hạt thưa, phủ lớp đất mỏng theo hướng dẫn trên gói.",
+     "Cắm thẻ ghi tên rau và ngày gieo, rửa tay."
+    ]
+   },
+   "xem_lai": "Con đoán mấy ngày nữa thấy mầm?",
+   "viec_ve_nha": "Mỗi ngày xem đất, phun ẩm nếu mặt đất khô.",
+   "hay_nham": "Gieo dày và sâu. Sửa: rải từng nhúm nhỏ, phủ mỏng.",
+   "xong_khi": "Chậu có thẻ ngày gieo, đất ẩm đều.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Mầm lên",
+   "muc_tieu": "Con đếm mầm và tả một cây con.",
+   "khoi_dong": "Nhìn lại lời đoán ngày mọc, đếm xem đã qua mấy ngày.",
+   "bai_moi": [
+    "Lá đầu tiên thường khác hình lá mọc sau.",
+    "Mầm cần nắng; thiếu nắng thì thân dài, yếu.",
+    "Tưới nhẹ như mưa bụi để mầm không ngã."
+   ],
+   "luyen": {
+    "ten": "Đếm mầm",
+    "lam": [
+     "Đếm số mầm, ghi số.",
+     "Soi một mầm, vẽ to.",
+     "Xoay hoặc dời chậu ra chỗ nhiều nắng hơn nếu mầm nghiêng."
+    ]
+   },
+   "xem_lai": "Mầm nghiêng về phía nào, vì sao?",
+   "viec_ve_nha": "Đo mầm cao nhất hai lần trong tuần.",
+   "hay_nham": "Bới đất xem hạt chưa mọc. Sửa: chờ thêm vài ngày, giữ ẩm.",
+   "xong_khi": "Nhật ký có số mầm và ngày thấy mầm đầu.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Tỉa thưa, nhổ cỏ",
+   "muc_tieu": "Con tỉa bớt để cây còn lại có chỗ lớn.",
+   "khoi_dong": "Cả nhà đứng sát nhau rồi giãn ra, nói xem chỗ nào dễ cử động.",
+   "bai_moi": [
+    "Cây mọc chen nhau thì tranh nắng, nước.",
+    "Cỏ là cây mình không gieo, thường khác hình lá.",
+    "Không chắc là cỏ hay rau thì hỏi trước khi nhổ."
+   ],
+   "luyen": {
+    "ten": "Làm thoáng chậu",
+    "lam": [
+     "Bố mẹ chỉ mẫu một cây cỏ, một cây yếu.",
+     "Con nhổ nhẹ, một tay giữ đất.",
+     "Chừa khoảng cách cỡ hai đốt ngón tay. Từ 11 tuổi: ghi khoảng cách đã chừa."
+    ]
+   },
+   "xem_lai": "Con giữ lại cây nào, dựa vào đâu?",
+   "viec_ve_nha": "Một tuần nữa xem phần tỉa và phần dày khác nhau không.",
+   "hay_nham": "Tiếc nên không tỉa. Sửa: tỉa cây yếu trước, để lại cây mập.",
+   "xong_khi": "Các cây còn lại không đè lá nhau.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con kể được hành trình từ hạt đến cây con.",
+   "khoi_dong": "Lật nhật ký, tìm trang ngày gieo.",
+   "bai_moi": [
+    "So hai lần đo cho biết cây lớn nhanh hay chậm.",
+    "Một chậu hỏng vẫn học được: đoán nguyên nhân rồi gieo lại."
+   ],
+   "luyen": {
+    "ten": "Báo cáo vườn",
+    "lam": [
+     "Con đếm cây, đo cây cao nhất.",
+     "Kể theo thứ tự: gieo, nảy, tỉa.",
+     "Nói một điều sẽ làm khác. Gieo lại nếu chậu không mọc."
+    ]
+   },
+   "xem_lai": "Điều gì xảy ra khác với con đoán?",
+   "viec_ve_nha": "Chỉ cho người nhà cách thử đất.",
+   "hay_nham": "Coi cây chết là con làm dở. Sửa: cùng tìm nguyên nhân: nước, nắng, hạt, thời tiết.",
+   "xong_khi": "Con kể đủ 3 mốc có ngày trong nhật ký.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Vườn năm giác quan",
+   "muc_tieu": "Con trồng thêm một cây thơm và nhận ra bằng mùi, bằng tay.",
+   "khoi_dong": "Bịt mắt ngửi lá húng, hành, tía tô đã được người lớn chọn.",
+   "bai_moi": [
+    "Húng, tía tô, hành lá thường trồng được từ cành hoặc gốc còn rễ.",
+    "Mỗi cây thích lượng nước và nắng khác nhau."
+   ],
+   "luyen": {
+    "ten": "Trồng gốc, cắm cành",
+    "lam": [
+     "Cắm 2–3 gốc hành còn rễ hoặc một cành húng vào đất ẩm.",
+     "Đặt thẻ tên, để chỗ nắng dịu.",
+     "Vẽ bảng so cây mới với rau gieo hạt."
+    ]
+   },
+   "xem_lai": "Trồng từ gốc khác gieo hạt thế nào?",
+   "viec_ve_nha": "Xem lá mới trên gốc hành sau vài ngày.",
+   "hay_nham": "Để cành mới cắm giữa nắng gắt. Sửa: để chỗ dịu đến khi ra lá mới.",
+   "xong_khi": "Cây mới đứng vững và có thẻ tên.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Thám tử lá",
+   "muc_tieu": "Con tìm dấu hiệu sâu, thiếu nước hoặc úng và chọn cách xử lý.",
+   "khoi_dong": "Nhìn lá thật kỹ, mỗi người tìm một điểm lạ.",
+   "bai_moi": [
+    "Lá rũ mà đất khô là thiếu nước; lá vàng mà đất sũng thường là thừa nước.",
+    "Lỗ trên lá, chấm trứng mặt dưới là dấu sâu.",
+    "Bọ và ong đến hoa có ích, không giết."
+   ],
+   "luyen": {
+    "ten": "Khám cây",
+    "lam": [
+     "Lật từng lá, xem mặt dưới.",
+     "Bắt sâu bằng kẹp cùng người lớn hoặc xịt nước lã cho trôi.",
+     "Ghi dấu hiệu và việc đã làm. Từ 11 tuổi: gom lá rụng, vỏ rau vào hộp ủ có lỗ thoáng."
+    ]
+   },
+   "xem_lai": "Cây đang báo điều gì?",
+   "viec_ve_nha": "Hai ngày sau xem lại lá đó.",
+   "hay_nham": "Thấy vàng lá là tưới thêm. Sửa: sờ đất trước.",
+   "xong_khi": "Con nói được một dấu hiệu và cách xử lý.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Hái lứa đầu",
+   "muc_tieu": "Con hái đúng cách và góp rau vào bữa ăn.",
+   "khoi_dong": "Đo cây lần cuối, so với ngày mầm mới nhú.",
+   "bai_moi": [
+    "Cắt phía trên vài lá dưới thì nhiều loại rau mọc lại.",
+    "Rau vừa hái vẫn phải rửa sạch."
+   ],
+   "luyen": {
+    "ten": "Từ chậu đến bàn ăn",
+    "lam": [
+     "Người lớn làm mẫu chỗ cắt.",
+     "Con cắt bằng kéo đầu tròn hoặc ngắt tay.",
+     "Rửa rau cùng người lớn, cả nhà dùng trong một món."
+    ]
+   },
+   "xem_lai": "Từ ngày gieo đến hôm nay là bao lâu?",
+   "viec_ve_nha": "Tiếp tục tưới và xem cây có mọc lại.",
+   "hay_nham": "Nhổ cả gốc khi chỉ cần lá. Sửa: giữ gốc bằng một tay, cắt phía trên.",
+   "xong_khi": "Rau của con có trong bữa cơm, không ai ép con ăn.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự lên kế hoạch cho vụ tiếp theo.",
+   "khoi_dong": "Xem cả cuốn nhật ký, chọn trang con thích.",
+   "bai_moi": [
+    "Hết một vụ thì nhổ gốc già, xới đất, thêm đất mới rồi gieo tiếp.",
+    "Đổi loại cây theo mùa nóng, mùa mát, mùa mưa."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch của con",
+    "lam": [
+     "Con chỉ dấu hiệu thiếu nước và sâu trên cây hoặc hình vẽ.",
+     "Chọn cây cho vụ sau, nói vì sao hợp chỗ nhà mình.",
+     "Ghi 3 việc và ngày bắt đầu. Từ 11 tuổi: tự trộn đất mới với phần đã ủ hoai."
+    ]
+   },
+   "xem_lai": "Việc nào giờ con tự làm được?",
+   "viec_ve_nha": "Giữ giờ xem cây đã chọn.",
+   "hay_nham": "Kế hoạch quá nhiều chậu. Sửa: giữ số chậu con chăm được mỗi ngày.",
+   "xong_khi": "Có kế hoạch vụ mới do con nêu và con vẫn tưới đều.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Elementary Educators' Guide to Container Gardens, KidsGardening",
+   "vai_tro": "chinh",
+   "link": "https://kidsgardening.org/wp-content/uploads/2023/04/Elementary-Educators-Guide-to-Container-Gardens-sm.pdf",
+   "lay_gi": "Chậu, đất, gieo, thử đất rồi tưới; vườn rau lá, đo cây, giác quan, thụ phấn."
+  },
+  {
+   "ten": "Container gardening, RHS School Gardening",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/container-gardening",
+   "lay_gi": "Chọn cây hợp chậu, thoát nước, theo dõi sức khỏe cây."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Đổ nước đọng hằng tuần để phòng muỗi, WHO Việt Nam",
+   "link": "https://www.who.int/vietnam/vi/news/detail/16-07-2019-dengue-increase-likely-during-rainy-season-ministry-of-health-who-warn"
+  }
+ ],
+ "ai_soan": "Thứ tự chặng, việc hằng ngày, chọn rau hợp Việt Nam, dấu hiệu bệnh cây, buổi kiểm tra, số phút, số tuần và phần an toàn ban công.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chậu đặt thấp, vững; chậu nặng để người lớn bê.",
+   "Dùng đất trồng sạch. Chậu trồng rau không từng đựng hóa chất, sơn, thuốc.",
+   "Không dùng thuốc trừ sâu, thuốc diệt cỏ. Phân bón do người lớn cất và bón.",
+   "Không cho tay đất lên mắt, miệng. Làm xong rửa tay bằng xà phòng. Tay xước thì đeo găng.",
+   "Chỉ ăn thứ nhà mình gieo, đã được người lớn nhận đúng và rửa sạch.",
+   "Đổ nước đọng ở đĩa lót, xô, lọ mỗi tuần để muỗi không đẻ.",
+   "Không tưới xuống người đi đường, nhà tầng dưới."
+  ],
+  "dung_khi": [
+   "Con ngứa, nổi mẩn khi chạm cây: rửa sạch, thôi chạm cây đó.",
+   "Con ăn phải lá, quả, hạt lạ hoặc phân bón: gọi 115 hoặc đưa đi viện, mang theo mẫu.",
+   "Bị vật bẩn đâm sâu, đứt sâu: rửa, cầm máu, đi khám để được xét tiêm uốn ván.",
+   "Nắng gắt, con đỏ mặt, chóng mặt: vào chỗ mát, uống nước."
+  ],
+  "ghi_chu": "Không để chậu trên lan can, không kê ghế gần lan can để tưới. Trẻ nhỏ chỉ ra ban công khi có người lớn."
+ },
+ "kiem_nguon": "Khóa chính có 10 vườn theo chủ đề và cách trồng trong chậu, không ghi tuổi, thời lượng, không phải bài nối tiếp. Giáo án lấy rau lá, đo cây, giác quan, thụ phấn và cách chăm chậu. Tên rau và thời gian lớn chưa kiểm bằng nguồn Việt Nam. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

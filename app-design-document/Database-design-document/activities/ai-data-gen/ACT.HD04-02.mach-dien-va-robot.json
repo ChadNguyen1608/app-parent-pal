@@ -1,0 +1,541 @@
+{
+ "ma": "GA-HD04-02-mac-dinh-1",
+ "bien_the": "HD04-02:mac_dinh",
+ "ten": "Mạch điện và robot, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con nối pin, đèn, mô-tơ thành mạch chạy được. Sau đó con viết lệnh cho micro:bit, một bo mạch nhỏ có đèn, nút bấm và cảm biến.",
+  "lich_su": "Bo mạch micro:bit do đài BBC cùng nhiều đối tác làm ra. Tháng 3 năm 2016, bo được phát cho học sinh khoảng 11–12 tuổi ở Anh.",
+  "vi_sao": "Con thấy ngay việc mình nối hay viết gây ra điều gì. Mạch không chạy thì con tập dò lỗi từng chỗ.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Bộ mạch học tập hoặc: hộp 2 pin AA, dây kẹp, đèn nhỏ 3V, công tắc, mô-tơ đồ chơi 3V. Giấy, bút.",
+    "choi_voi": "Một mình hoặc nhóm 2–4 bạn, người lớn ở gần."
+   },
+   {
+    "kieu": "Online (từ 9 tuổi, dùng máy của bố mẹ)",
+    "can": "Trang MakeCode cho micro:bit, có hình bo mạch chạy thử trên màn hình. Bo micro:bit thật mua sau cũng được.",
+    "choi_voi": "Con làm, bố mẹ ngồi cùng lúc đầu."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "9–11": 7,
+    "12–14": 5,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "9–11": 13,
+    "12–14": 12,
+    "15–18": 13
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "9–11": 30,
+    "12–14": 33,
+    "15–18": 47
+   }
+  },
+  {
+   "phan": "Xem lại, cất đồ",
+   "phut": {
+    "9–11": 10,
+    "12–14": 10,
+    "15–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 9,
+   "den": 11,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ ngồi cùng, đọc giúp chữ tiếng Anh trên trang lập trình."
+  },
+  {
+   "tu": 12,
+   "den": 14,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự làm, ghi lại các lần thử. Làm thêm phần \"Từ 12 tuổi\"."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 75,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Con tự học nhanh hơn, làm thêm phần \"Từ 15 tuổi\"."
+  }
+ ],
+ "qua_som": "Con đã biết mạch đơn giản thì làm buổi 4 luôn. Đạt thì sang chặng 2.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Mạch điện với pin",
+   "giai_doan": "HD04-02:mac_dinh#1",
+   "muc_tieu": "Con tự nối mạch có pin, công tắc, đèn hoặc mô-tơ và tìm được một chỗ hỏng.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Nối lại mạch theo ý mình, ví dụ đèn cho nhà đồ chơi hoặc quạt giấy.",
+   "xong_khi": "Con nối đúng 2 mạch khác nhau và sửa được 1 mạch bố mẹ làm hỏng."
+  },
+  {
+   "so": 2,
+   "ten": "Viết lệnh cho micro:bit",
+   "giai_doan": "HD04-02:mac_dinh#2",
+   "muc_tieu": "Con viết được chương trình có vòng lặp, nút bấm và một số đếm.",
+   "buoi": [
+    5,
+    9
+   ],
+   "buoi_choi": "Đổi hình, đổi chữ trong các chương trình đã làm rồi chạy thử.",
+   "xong_khi": "Con làm được 3 chương trình chạy đúng trên bo thật hoặc hình mô phỏng."
+  },
+  {
+   "so": 3,
+   "ten": "Cảm biến, trò chơi và điều khiển",
+   "giai_doan": "HD04-02:mac_dinh#3",
+   "muc_tieu": "Con dùng lệnh \"nếu… thì…\" để máy tự phản ứng và sửa được khi nó phản ứng sai.",
+   "buoi": [
+    10,
+    14
+   ],
+   "buoi_choi": "Cải tiến đèn ngủ hoặc trò oẳn tù tì, rủ người nhà chơi.",
+   "xong_khi": "Con có 1 dự án dùng cảm biến, chạy đúng 3 lần thử liên tiếp."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Thắp sáng một bóng đèn",
+   "muc_tieu": "Con nối được một vòng kín để đèn sáng.",
+   "khoi_dong": "Kể 5 đồ trong nhà dùng pin, đoán bên trong có gì.",
+   "bai_moi": [
+    "Điện cần một vòng kín: từ một cực pin, qua đèn, về cực kia.",
+    "Pin có cực cộng và cực trừ.",
+    "Điện ổ cắm rất nguy hiểm, các bài này chỉ dùng pin."
+   ],
+   "luyen": {
+    "ten": "Vòng kín đầu tiên",
+    "lam": [
+     "Bố mẹ chỉ quy tắc an toàn, con nhắc lại.",
+     "Con vẽ mạch sẽ nối, rồi nối pin với đèn.",
+     "Tháo một đầu dây, xem đèn thế nào, nối lại."
+    ]
+   },
+   "xem_lai": "Đèn tắt khi vòng bị hở ở đâu?",
+   "viec_ve_nha": "Vẽ lại mạch bằng ký hiệu con tự nghĩ.",
+   "hay_nham": "Cả hai dây cùng nối vào một cực. Sửa: lấy ngón tay dò đường từ cực cộng tới cực trừ.",
+   "xong_khi": "Đèn sáng và con chỉ được đường đi của vòng.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Công tắc và vật dẫn điện",
+   "muc_tieu": "Con biết vật nào cho điện đi qua và dùng công tắc bật tắt đèn.",
+   "khoi_dong": "Nối lại mạch buổi trước, xem mất mấy phút.",
+   "bai_moi": [
+    "Công tắc là chỗ đóng hoặc mở vòng.",
+    "Kim loại thường dẫn điện; nhựa, gỗ khô thường không.",
+    "Chỉ thử vật bằng mạch pin, không bao giờ thử ở ổ điện."
+   ],
+   "luyen": {
+    "ten": "Máy thử dẫn điện",
+    "lam": [
+     "Chừa một khoảng hở trong mạch có đèn.",
+     "Đoán trước rồi đặt thử 6 vật: thìa, thước nhựa, chìa khóa, que gỗ, giấy bạc, cục tẩy.",
+     "Ghi bảng: đèn sáng hay không. Thay khoảng hở bằng công tắc."
+    ]
+   },
+   "xem_lai": "Vật nào khác với điều con đoán?",
+   "viec_ve_nha": "Nhìn dây sạc, nói phần nào dẫn điện, phần nào bọc cách điện.",
+   "hay_nham": "Để hai đầu dây chạm nhau khi đổi vật. Sửa: giữ hai đầu cách xa, thử xong thì tắt nguồn.",
+   "xong_khi": "Bảng có đủ 6 vật và công tắc bật tắt được đèn.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hai đèn và một mô-tơ",
+   "muc_tieu": "Con nối được hai đèn theo hai cách và làm mô-tơ quay.",
+   "khoi_dong": "Đoán: thêm một đèn nữa thì sáng hơn hay mờ hơn?",
+   "bai_moi": [
+    "Nối tiếp: hai đèn nằm trên cùng một đường, tháo một đèn thì cả hai tắt.",
+    "Nối song song: mỗi đèn một nhánh riêng.",
+    "Mô-tơ biến điện thành chuyển động, đảo hai dây thì quay ngược."
+   ],
+   "luyen": {
+    "ten": "So hai cách nối",
+    "lam": [
+     "Nối tiếp hai đèn, ghi độ sáng.",
+     "Nối song song, ghi độ sáng, thử tháo một đèn.",
+     "Nối mô-tơ, dán cánh giấy, đảo dây xem chiều quay.",
+     "Từ 12 tuổi: vẽ sơ đồ bằng ký hiệu chuẩn trong sách Khoa học hoặc Vật lí."
+    ]
+   },
+   "xem_lai": "Đèn trong nhà tắt một cái, các cái khác vẫn sáng, vậy nối kiểu nào?",
+   "viec_ve_nha": "Giải thích hai cách nối cho một người trong nhà.",
+   "hay_nham": "Nối quá nhiều thứ, đèn không sáng nên tưởng hỏng. Sửa: bớt còn một đèn rồi thêm dần.",
+   "xong_khi": "Con chỉ được mạch nào nối tiếp, mạch nào song song.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: thợ sửa mạch",
+   "muc_tieu": "Con tìm ra và sửa một lỗi trong mạch bằng cách thử từng phần.",
+   "khoi_dong": "Liệt kê những lý do khiến đèn không sáng.",
+   "bai_moi": [
+    "Dò lỗi theo thứ tự: pin, dây, mối kẹp, công tắc, đèn.",
+    "Mỗi lần chỉ đổi một thứ để biết lỗi ở đâu."
+   ],
+   "luyen": {
+    "ten": "Ba mạch bệnh",
+    "lam": [
+     "Bố mẹ làm hỏng một chỗ: kẹp lỏng, công tắc mở hoặc pin lắp ngược.",
+     "Con tìm và nói lỗi, làm 3 lượt, mỗi lượt một lỗi khác.",
+     "Con tự làm một mạch có ích, ví dụ đèn cửa nhà búp bê.",
+     "Từ 15 tuổi: viết lại các bước dò lỗi thành sơ đồ."
+    ]
+   },
+   "xem_lai": "Con kiểm chỗ nào trước, vì sao?",
+   "viec_ve_nha": "Cất bộ mạch, đếm đủ linh kiện, tháo pin.",
+   "hay_nham": "Tháo hết ra làm lại. Sửa: giữ nguyên, kiểm từng mối từ pin trở đi.",
+   "xong_khi": "Con sửa được ít nhất 2 trong 3 lỗi và kể cách tìm.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Bảng tên điện tử",
+   "muc_tieu": "Con viết chương trình đầu tiên cho chữ chạy trên đèn.",
+   "khoi_dong": "Một người làm \"máy\", con ra lệnh 3 bước để máy vẫy tay.",
+   "bai_moi": [
+    "Chương trình là chuỗi lệnh máy làm theo đúng thứ tự.",
+    "Trên trang MakeCode, kéo khối lệnh rồi ghép vào nhau.",
+    "Hình bo mạch bên cạnh cho xem thử ngay."
+   ],
+   "luyen": {
+    "ten": "Bảng tên",
+    "lam": [
+     "Bố mẹ mở trang MakeCode, tạo dự án mới. Không cần tài khoản.",
+     "Con ghép khối hiện chữ, gõ biệt danh, không gõ họ tên thật.",
+     "Xem trên hình mô phỏng. Có bo thật thì chép chương trình sang.",
+     "Từ 12 tuổi: cho chữ khác nhau khi bấm nút A và nút B."
+    ]
+   },
+   "xem_lai": "Khối đặt ngoài khung thì có chạy không?",
+   "viec_ve_nha": "Vẽ một hình trên lưới 5 x 5 ô cho buổi sau.",
+   "hay_nham": "Khối bị mờ vì chưa ghép vào khung. Sửa: kéo vào trong khung \"khi bắt đầu\" hoặc khung lặp mãi.",
+   "xong_khi": "Biệt danh chạy trên đèn.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Trái tim đập",
+   "muc_tieu": "Con làm hoạt hình 2 hình lặp lại.",
+   "khoi_dong": "Vỗ tay theo mẫu lặp: to, nhỏ, to, nhỏ.",
+   "bai_moi": [
+    "Vòng lặp mãi làm các lệnh chạy đi chạy lại.",
+    "Hai hình đổi nhau tạo cảm giác chuyển động.",
+    "Lệnh tạm dừng giúp mắt kịp nhìn."
+   ],
+   "luyen": {
+    "ten": "Tim to tim nhỏ",
+    "lam": [
+     "Đặt hình tim to và tim nhỏ trong vòng lặp mãi.",
+     "Đổi thời gian dừng: 100, 500, 1000 phần nghìn giây.",
+     "Dùng hình đã vẽ để làm hoạt hình của riêng con, ít nhất 3 khung hình."
+    ]
+   },
+   "xem_lai": "Số dừng nhỏ đi thì tim đập nhanh hay chậm?",
+   "viec_ve_nha": "Nghĩ một hoạt hình 4 khung, vẽ ra giấy.",
+   "hay_nham": "Quên tạm dừng nên hình nhấp nháy rối. Sửa: thêm lệnh dừng sau mỗi hình.",
+   "xong_khi": "Hoạt hình lặp đều, con chỉ được khối nào làm nó lặp.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Huy hiệu cảm xúc",
+   "muc_tieu": "Con cho bo hiện hình khác nhau theo nút bấm.",
+   "khoi_dong": "Đoán cảm xúc qua nét mặt, rồi vẽ mặt đó trên lưới ô.",
+   "bai_moi": [
+    "Sự kiện là việc xảy ra, như bấm nút, làm lệnh chạy.",
+    "Đầu vào là nút bấm, đầu ra là đèn.",
+    "Mỗi nút gắn một khung lệnh riêng."
+   ],
+   "luyen": {
+    "ten": "Ba khuôn mặt",
+    "lam": [
+     "Bấm A hiện mặt vui, bấm B hiện mặt buồn.",
+     "Bấm cả A và B hiện hình thứ ba do con vẽ.",
+     "Đưa bo cho người nhà bấm thử, sửa chỗ khó hiểu."
+    ]
+   },
+   "xem_lai": "Trong nhà còn thứ gì có đầu vào và đầu ra?",
+   "viec_ve_nha": "Tìm 3 cặp đầu vào và đầu ra, ví dụ chuông cửa.",
+   "hay_nham": "Nhét cả ba hình vào vòng lặp mãi. Sửa: đặt mỗi hình vào khung của nút tương ứng.",
+   "xong_khi": "Ba cách bấm cho ba hình đúng ý.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Đếm bước chân",
+   "muc_tieu": "Con dùng một biến để đếm số lần lắc.",
+   "khoi_dong": "Đếm số lần nhảy của nhau bằng vạch trên giấy.",
+   "bai_moi": [
+    "Biến là cái hộp có tên, giữ một con số thay đổi được.",
+    "Cảm biến gia tốc nhận ra bo bị lắc.",
+    "Mỗi lần lắc: cộng 1 vào hộp rồi hiện số."
+   ],
+   "luyen": {
+    "ten": "Máy đếm bước",
+    "lam": [
+     "Tạo biến tên \"buoc\", đặt bằng 0 lúc bắt đầu.",
+     "Khi lắc thì cộng 1 và hiện số.",
+     "Đi 20 bước, so số máy đếm với số con đếm.",
+     "Từ 12 tuổi: nút B đưa về 0, ghi sai lệch của 3 lần thử."
+    ]
+   },
+   "xem_lai": "Vì sao máy đếm khác số bước thật?",
+   "viec_ve_nha": "Nghĩ thêm một thứ có thể đếm bằng máy này.",
+   "hay_nham": "Đặt lệnh về 0 trong vòng lặp mãi nên số không tăng. Sửa: chuyển lệnh đó vào khung khi bắt đầu.",
+   "xong_khi": "Số tăng khi lắc và về 0 khi mở lại.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: món đồ của con",
+   "muc_tieu": "Con tự chọn nhiệm vụ, viết chương trình và giải thích nó.",
+   "khoi_dong": "Xem lại 4 chương trình cũ, nói mỗi cái dùng gì.",
+   "bai_moi": [
+    "Viết ra trước: bấm hay lắc gì, máy phải làm gì.",
+    "Thử từng phần nhỏ, đúng rồi mới ghép thêm."
+   ],
+   "luyen": {
+    "ten": "Tự thiết kế",
+    "lam": [
+     "Con chọn một đề, ví dụ máy đếm lượt nhảy dây hoặc bảng báo \"đang học bài\".",
+     "Viết kế hoạch 3 dòng, làm chương trình có nút bấm hoặc lắc.",
+     "Thử, sửa, thử lại ít nhất 2 lần.",
+     "Từ 15 tuổi: chuyển sang chế độ chữ viết và sửa một dòng lệnh."
+    ]
+   },
+   "xem_lai": "Con đã sửa gì, vì sao?",
+   "viec_ve_nha": "Cho người nhà dùng thử và ghi một góp ý.",
+   "hay_nham": "Đề quá lớn nên không kịp. Sửa: làm trước một chức năng, phần còn lại để buổi chơi.",
+   "xong_khi": "Chương trình chạy đúng việc đã viết và con giải thích được từng khối.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đèn ngủ tự bật",
+   "muc_tieu": "Con cho đèn tự sáng khi trời tối.",
+   "khoi_dong": "Chơi \"nếu tối thì ngáp, không thì vươn vai\".",
+   "bai_moi": [
+    "Bo đo được độ sáng, số càng nhỏ là càng tối.",
+    "\"Nếu… thì… không thì…\" chọn một trong hai việc.",
+    "Ngưỡng là con số ranh giới giữa sáng và tối."
+   ],
+   "luyen": {
+    "ten": "Đèn ngủ",
+    "lam": [
+     "Trong vòng lặp mãi: nếu độ sáng dưới ngưỡng thì bật đèn, không thì tắt.",
+     "Hiện số độ sáng ở chỗ sáng và chỗ che tay, ghi lại.",
+     "Chọn ngưỡng nằm giữa hai số đó."
+    ]
+   },
+   "xem_lai": "Đem sang phòng khác thì ngưỡng cũ còn đúng không?",
+   "viec_ve_nha": "Kể một thiết bị tự bật tắt con từng thấy.",
+   "hay_nham": "Đặt ngưỡng quá cao nên đèn sáng cả ban ngày. Sửa: đo lại rồi hạ ngưỡng.",
+   "xong_khi": "Che tay thì sáng, bỏ tay thì tắt.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chỉnh cảm biến cho đỡ sai",
+   "muc_tieu": "Con ghi số đo ở nhiều chỗ và chỉnh chương trình theo số đó.",
+   "khoi_dong": "Đoán chỗ nào trong nhà sáng nhất, tối nhất.",
+   "bai_moi": [
+    "Cảm biến cho số dao động, không đứng yên.",
+    "Đo vài lần ở mỗi chỗ mới tin được.",
+    "Dùng hai ngưỡng bật và tắt giúp đèn đỡ chớp liên tục."
+   ],
+   "luyen": {
+    "ten": "Sổ đo ánh sáng",
+    "lam": [
+     "Đo 5 chỗ, mỗi chỗ 3 lần, ghi bảng.",
+     "Chỉnh ngưỡng đèn ngủ theo bảng, thử lại.",
+     "Từ 12 tuổi: thử hai ngưỡng khác nhau để bật và tắt.",
+     "Từ 15 tuổi: lấy trung bình 5 lần đo trước khi quyết định."
+    ]
+   },
+   "xem_lai": "Thay đổi nào làm đèn chạy ổn hơn?",
+   "viec_ve_nha": "Tắt một thiết bị không dùng trong nhà và nói vì sao.",
+   "hay_nham": "Để màn hình máy tính chiếu vào bo khi đo. Sửa: đặt bo cùng chỗ, cùng hướng mỗi lần đo.",
+   "xong_khi": "Có bảng 15 số và đèn đổi đúng ở chỗ tối nhất, sáng nhất.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Oẳn tù tì",
+   "muc_tieu": "Con làm trò chơi chọn ngẫu nhiên khi lắc.",
+   "khoi_dong": "Oẳn tù tì 10 ván, đếm mỗi kiểu ra mấy lần.",
+   "bai_moi": [
+    "Số ngẫu nhiên là số máy bốc, không biết trước.",
+    "Bốc 1, 2 hoặc 3; mỗi số một hình.",
+    "\"Nếu… thì… không thì nếu…\" xử lý ba trường hợp."
+   ],
+   "luyen": {
+    "ten": "Trò chơi lắc",
+    "lam": [
+     "Khi lắc: bốc số từ 1 đến 3, cất vào biến.",
+     "Gắn hình búa, kéo, bao cho từng số.",
+     "Lắc 30 lần, đếm mỗi hình, xem có công bằng không.",
+     "Từ 12 tuổi: thêm điểm số bấm bằng nút A."
+    ]
+   },
+   "xem_lai": "30 lần chưa chia đều thì đã kết luận máy ăn gian được chưa?",
+   "viec_ve_nha": "Chơi 5 ván với người nhà bằng bo hoặc hình mô phỏng.",
+   "hay_nham": "Bốc số mới ở mỗi nhánh so sánh. Sửa: bốc một lần, cất vào biến rồi mới so.",
+   "xong_khi": "Mỗi lần lắc ra đúng một trong ba hình.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Ra lệnh cho xe",
+   "muc_tieu": "Con viết chuỗi lệnh đi, rẽ, dừng và sửa cho tới đúng đích.",
+   "khoi_dong": "Bố mẹ bịt mắt nhẹ bằng tay, đi đúng theo lệnh của con trên sàn trống.",
+   "bai_moi": [
+    "Robot gồm cảm biến để nhận, chương trình để quyết, mô-tơ để làm.",
+    "Rẽ bằng cách cho hai bánh chạy khác nhau.",
+    "Pin yếu hoặc sàn trơn làm xe đi lệch."
+   ],
+   "luyen": {
+    "ten": "Đường về đích",
+    "lam": [
+     "Dán đích và một vật cản trên sàn.",
+     "Có xe robot: viết lệnh theo hướng dẫn của bộ xe, chạy thử, chỉnh số giây.",
+     "Chưa có xe: viết lệnh ra giấy, người nhà làm robot đi theo.",
+     "Từ 15 tuổi: thêm một cảm biến để dừng trước vật cản nếu xe có."
+    ]
+   },
+   "xem_lai": "Xe lệch vì lệnh hay vì sàn, pin?",
+   "viec_ve_nha": "Chọn đề cho dự án cuối và vẽ phác.",
+   "hay_nham": "Đổi nhiều số cùng lúc. Sửa: đổi một số, chạy lại, ghi kết quả.",
+   "xong_khi": "Xe hoặc \"robot\" tới đích 2 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: trình diễn dự án",
+   "muc_tieu": "Con làm một dự án, cho chạy và kể đã sửa những gì.",
+   "khoi_dong": "Đọc lại 5 việc cần có: nhiệm vụ rõ, lý do thiết kế, chạy được, đã thử sửa, giải thích được.",
+   "bai_moi": [
+    "Nhiệm vụ rõ: máy giúp ai, làm gì, khi nào.",
+    "Ghi mỗi lần thử: thấy gì, đổi gì."
+   ],
+   "luyen": {
+    "ten": "Buổi trình diễn",
+    "lam": [
+     "Tuổi 9–11: đèn sáng theo công tắc hoặc chương trình đi đúng một việc.",
+     "Tuổi 12–14: dự án làm 2 việc, có ghi các lần thử.",
+     "Tuổi 15–18: dự án dùng cảm biến, xử lý được lúc đo sai.",
+     "Con trình diễn cho cả nhà, trả lời 2 câu hỏi, rồi tháo pin cất đồ."
+    ]
+   },
+   "xem_lai": "Nếu làm thêm một tuần, con đổi gì?",
+   "viec_ve_nha": "Chụp sản phẩm, không chụp mặt, lưu cùng ghi chép.",
+   "hay_nham": "Chỉ bấm cho xem mà không giải thích. Sửa: kể theo thứ tự nhận gì, nghĩ gì, làm gì.",
+   "xong_khi": "Dự án chạy đúng theo mức tuổi và con kể được ít nhất 1 lần sửa.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "First lessons with MakeCode and the micro:bit, Micro:bit Educational Foundation",
+   "vai_tro": "chinh",
+   "link": "https://microbit.org/teach/lessons/first-lessons-with-makecode-and-the-microbit/",
+   "lay_gi": "Thứ tự: bảng tên, trái tim, huy hiệu cảm xúc, đếm bước, đèn ngủ, oẳn tù tì."
+  },
+  {
+   "ten": "Elementary Circuit Explorers, Boise State University",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.boisestate.edu/microelectronics/education-resources/elementary-circuit-explorers/",
+   "lay_gi": "Mạch đơn giản, vật dẫn điện, nối tiếp và song song."
+  },
+  {
+   "ten": "Introduction to Arduino, Science Buddies",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.sciencebuddies.org/teacher-resources/lesson-plans/introduction-to-arduino",
+   "lay_gi": "Dò lỗi mạch, thử trên mô phỏng, dùng nút bấm."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Electrical product guidance, micro:bit",
+   "link": "https://microbit.org/get-started/user-guide/electrical-product-guidance"
+  },
+  {
+   "ten": "Milestones for the BBC micro:bit",
+   "link": "https://microbit.org/impact/case-studies/milestones-for-the-bbc-microbit/"
+  }
+ ],
+ "ai_soan": "Toàn bộ bài tập từng bước, mức theo tuổi, chặng mạch điện chi tiết, buổi chỉnh cảm biến, buổi xe robot, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không dùng pin cúc áo, pin lithium rời, pin điện thoại. Không dùng pin sạc trong các bài này.",
+   "Không nối thẳng hai cực pin bằng dây kim loại. Dây và pin sẽ nóng lên.",
+   "Lắp và sửa dây khi đã tắt công tắc hoặc tháo pin.",
+   "micro:bit cấp điện bằng cáp USB cắm máy tính hoặc hộp pin đúng loại. Không cắm vào củ sạc hay sạc dự phòng.",
+   "Để vật kim loại xa mặt bo mạch. Tay khô, bàn khô, không có cốc nước.",
+   "Không trộn pin cũ với pin mới. Cất pin, linh kiện nhỏ xa trẻ dưới 8 tuổi.",
+   "Mô-tơ không cắm thẳng vào micro:bit; chỉ chạy qua mạch của bộ xe."
+  ],
+  "dung_khi": [
+   "Pin, dây hoặc bo nóng, có mùi khét, khói: rút nguồn nếu chạm được an toàn, để ra xa đồ dễ cháy.",
+   "Pin phồng, chảy nước: người lớn bỏ pin, con không chạm. Dính da hay mắt thì rửa nhiều nước và đi khám.",
+   "Nghi trẻ nuốt pin hoặc nam châm: đi cấp cứu ngay, gọi 115.",
+   "Có người bị điện giật từ đồ dùng trong nhà: ngắt cầu dao trước, không chạm vào người, gọi 115."
+  ],
+  "ghi_chu": "Chỉ dùng pin AA hoặc cổng USB máy tính. Không bao giờ nối bất cứ thứ gì vào ổ điện trong nhà."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài cho 7–11 tuổi, không ghi số phút. Chặng 2 và 3 theo thứ tự 6 bài đó; thêm 4 buổi mạch điện và các buổi mở rộng. Chưa tìm được khóa chia buổi phủ đủ 9–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

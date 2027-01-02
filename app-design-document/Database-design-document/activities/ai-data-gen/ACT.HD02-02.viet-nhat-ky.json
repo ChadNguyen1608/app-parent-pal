@@ -1,0 +1,477 @@
+{
+ "ma": "GA-HD02-02-mac-dinh-1",
+ "bien_the": "HD02-02:mac_dinh",
+ "ten": "Viết nhật ký nhìn lại, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con viết hoặc vẽ vài dòng về chuyện trong ngày: chuyện gì xảy ra, con thấy sao, con học được gì. Nhật ký là của riêng con.",
+  "lich_su": "Con người ghi chép theo ngày từ rất lâu, như cuốn sổ vận chuyển đá của Merer ở Ai Cập cổ. Nhật ký Ả Rập của Ibn al-Banna, thế kỷ 11, đã ghi theo ngày gần giống ngày nay.",
+  "vi_sao": "Viết ra giúp con dừng lại gọi tên cảm xúc và nghĩ về việc mình vừa làm. Nhìn lại việc đã làm là một phần của việc tự học.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một cuốn sổ riêng do con chọn, bút, bút màu, vài thẻ tranh hoặc ảnh cũ. Có chỗ cất riêng.",
+    "choi_voi": "Con viết một mình. Bố mẹ trò chuyện khi con muốn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 3,
+    "11–14": 3,
+    "15–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 3,
+    "11–14": 4,
+    "15–18": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 7,
+    "11–14": 11,
+    "15–18": 14
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "8–10": 2,
+    "11–14": 2,
+    "15–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Được vẽ và nói. Bố mẹ làm mẫu bằng chuyện của bố mẹ."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự viết, thêm vì sao và cách nghĩ lúc đó."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự chọn hình thức. Bố mẹ chỉ đưa gợi ý rồi để con riêng."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra sớm thì sang chặng sau. Chưa được thì lặp lại một hai buổi với chuyện mới, không thúc.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Cùng nhìn lại một ngày",
+   "giai_doan": "HD02-02:mac_dinh#1",
+   "muc_tieu": "Con ghi được một chuyện trong ngày và một cảm xúc, bằng chữ hoặc hình.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Vẽ hoặc viết tự do về bất cứ điều gì con thích, không cần theo khung.",
+   "xong_khi": "Con tự kể được 1 chuyện, 1 cảm xúc và 1 điều con làm được."
+  },
+  {
+   "so": 2,
+   "ten": "Tự viết theo ba câu hỏi",
+   "giai_doan": "HD02-02:mac_dinh#2",
+   "muc_tieu": "Con tự viết theo ba câu: chuyện gì, thấy sao, học được gì.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Rút một thẻ tranh hoặc ảnh cũ, viết hay vẽ điều nó gợi lại.",
+   "xong_khi": "Con tự ghi đủ 3 ý trong một buổi, không cần bố mẹ nhắc câu hỏi."
+  },
+  {
+   "so": 3,
+   "ten": "Đọc lại và chọn bước tiếp",
+   "giai_doan": "HD02-02:mac_dinh#3",
+   "muc_tieu": "Con đọc lại trang cũ của mình và đặt một việc nhỏ để thử.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Viết thư không gửi cho chính mình, một người bạn tưởng tượng hoặc một đồ vật.",
+   "xong_khi": "Con đặt 1 mục tiêu nhỏ, thử ít nhất 2 ngày và ghi lại kết quả."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Cuốn sổ của riêng con",
+   "muc_tieu": "Con có sổ riêng, biết ai được đọc và ghi trang đầu.",
+   "khoi_dong": "Con chọn một đồ vật trên bàn, nhìn 1 phút rồi tả 3 điều thấy được.",
+   "bai_moi": [
+    "Bố mẹ nói: \"Sổ này của con. Bố mẹ chỉ xem khi con mời.\"",
+    "Bố mẹ nói luôn: nếu lo con gặp nguy hiểm, bố mẹ sẽ hỏi thẳng con.",
+    "Nhật ký không cần hay hay đúng. Viết, vẽ, dán đều được."
+   ],
+   "luyen": {
+    "ten": "Trang bìa của con",
+    "lam": [
+     "Con trang trí bìa hoặc trang đầu theo ý thích.",
+     "Con chọn chỗ cất sổ.",
+     "Con ghi ngày và một dòng hoặc một hình về hôm nay."
+    ]
+   },
+   "xem_lai": "Con muốn cất sổ ở đâu để thấy yên tâm?",
+   "viec_ve_nha": "Ghi ngày và một hình nhỏ vào một hôm nữa.",
+   "hay_nham": "Bố mẹ ghé nhìn khi con đang viết. Sửa: ngồi chỗ khác, làm việc của mình.",
+   "xong_khi": "Con có trang đầu ghi ngày và tự cất sổ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chuyện gì đã xảy ra",
+   "muc_tieu": "Con kể một chuyện theo thứ tự trước, sau.",
+   "khoi_dong": "Cả hai nhắm mắt 1 phút, nhớ lại từ lúc ngủ dậy đến giờ.",
+   "bai_moi": [
+    "Kể việc xảy ra trước, rồi mới đến ý kiến của mình.",
+    "Câu mở đầu: \"Hôm nay con đã...\", \"Lúc đó...\", \"Sau đó...\".",
+    "Bố mẹ làm mẫu bằng một chuyện nhỏ của bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Ba khung hình trong ngày",
+    "lam": [
+     "Chia trang làm 3 ô: đầu, giữa, cuối.",
+     "Vẽ hoặc ghi mỗi ô một ý về cùng một chuyện.",
+     "Từ 11 tuổi: thêm một chi tiết nghe được hoặc thấy được vào mỗi ô."
+    ]
+   },
+   "xem_lai": "Chuyện đó bắt đầu từ đâu?",
+   "viec_ve_nha": "Đến bữa tối, nghĩ thầm một chuyện đáng nhớ trong ngày.",
+   "hay_nham": "Viết \"hôm nay bình thường\" rồi dừng. Sửa: hỏi con ăn gì, gặp ai, chơi gì, rồi chọn một việc.",
+   "xong_khi": "Con có 3 ô hoặc 3 câu về cùng một chuyện.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Con thấy thế nào",
+   "muc_tieu": "Con gọi tên được cảm xúc đi cùng chuyện đã kể.",
+   "khoi_dong": "Nhìn một tấm tranh, đoán người trong tranh đang thấy gì.",
+   "bai_moi": [
+    "Vài từ cảm xúc: vui, buồn, giận, lo, ngại, tự hào, nhẹ người.",
+    "Một chuyện có thể làm con thấy hai cảm xúc cùng lúc.",
+    "Cảm xúc nào cũng được ghi, không có cảm xúc sai."
+   ],
+   "luyen": {
+    "ten": "Màu của cảm xúc",
+    "lam": [
+     "Con chọn một chuyện trong tuần.",
+     "Tô một màu cho cảm xúc, ghi tên cảm xúc bên cạnh.",
+     "Viết một câu: \"Con thấy... khi...\"."
+    ]
+   },
+   "xem_lai": "Trong người con lúc đó thấy sao, ví dụ nóng mặt hay nặng bụng?",
+   "viec_ve_nha": "Một hôm, ghi một từ cảm xúc vào góc trang.",
+   "hay_nham": "Bố mẹ nói \"có gì đâu mà buồn\". Sửa: chỉ nói \"bố mẹ nghe rồi\", để con giữ cảm xúc của mình.",
+   "xong_khi": "Trang có một cảm xúc được đặt tên hoặc tô màu, con tự chọn.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Nhìn lại chặng đầu",
+   "muc_tieu": "Con kể lại được chuyện, cảm xúc và một điều làm được.",
+   "khoi_dong": "Con tự lấy sổ, ghi ngày, ngồi yên 1 phút.",
+   "bai_moi": [
+    "Con viết hoặc vẽ về một việc trong ngày, không có gợi ý sẵn.",
+    "Từ 11 tuổi: thêm vì sao việc đó thành hoặc chưa thành.",
+    "Bố mẹ không xem trang. Con kể miệng phần con muốn kể."
+   ],
+   "luyen": {
+    "ten": "Tự ghi, rồi kể",
+    "lam": [
+     "Con viết 3–5 câu, hoặc vẽ và ghi chú.",
+     "Con kể một điều con làm tốt.",
+     "Bố mẹ nghe hết, cảm ơn con, không sửa."
+    ]
+   },
+   "xem_lai": "Hôm nay viết dễ hơn hay khó hơn buổi đầu?",
+   "viec_ve_nha": "Chọn một hôm tuỳ ý để viết thêm.",
+   "hay_nham": "Biến buổi này thành hỏi dồn. Sửa: hỏi một câu, chờ, con không muốn thì thôi.",
+   "xong_khi": "Con tự kể được 1 chuyện, 1 cảm xúc và 1 điều làm được.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Kho chuyện để viết",
+   "muc_tieu": "Con lập được danh sách ít nhất 5 chuyện có thể viết.",
+   "khoi_dong": "Bố mẹ và con thay nhau nói một việc nhỏ trong tuần, mỗi người 3 việc.",
+   "bai_moi": [
+    "Chuyện nhỏ cũng đáng viết: một câu khen, một lần quên đồ.",
+    "Có thể nhớ theo nơi chốn: ở nhà, ở lớp, ngoài đường.",
+    "Chuyện khó thì con được để sau hoặc bỏ qua."
+   ],
+   "luyen": {
+    "ten": "Danh sách của con",
+    "lam": [
+     "Ghi nhanh càng nhiều chuyện càng tốt trong 3 phút.",
+     "Khoanh một chuyện muốn viết hôm nay.",
+     "Viết hoặc vẽ về chuyện đó."
+    ]
+   },
+   "xem_lai": "Vì sao con chọn chuyện này?",
+   "viec_ve_nha": "Thêm 2 chuyện mới vào danh sách.",
+   "hay_nham": "Chỉ nhớ chuyện không vui. Sửa: thêm cột \"việc làm con thấy dễ chịu\".",
+   "xong_khi": "Danh sách có ít nhất 5 chuyện, một chuyện đã được viết.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Khung ba câu",
+   "muc_tieu": "Con ghi một trang có đủ chuyện, cảm xúc, điều học được.",
+   "khoi_dong": "Nhìn ra cửa sổ 1 phút, ghi 3 điều đang diễn ra.",
+   "bai_moi": [
+    "Ba câu: Chuyện gì đã xảy ra? Mình thấy thế nào? Mình học được gì?",
+    "Điều học được có thể rất nhỏ, ví dụ \"soạn cặp từ tối\".",
+    "Chưa học được gì thì ghi \"con chưa biết\", vẫn được."
+   ],
+   "luyen": {
+    "ten": "Một trang ba phần",
+    "lam": [
+     "Vẽ hai vạch ngang chia trang làm ba phần.",
+     "Trả lời mỗi câu một đến ba dòng.",
+     "Từ 11 tuổi: thêm câu \"lúc đó mình nghĩ gì\"."
+    ]
+   },
+   "xem_lai": "Câu nào trong ba câu khó trả lời nhất?",
+   "viec_ve_nha": "Dán một mảnh giấy ghi ba câu vào bìa sau.",
+   "hay_nham": "Viết điều học được cho vừa lòng người lớn. Sửa: nhắc con không ai đọc, ghi điều con thật sự nghĩ.",
+   "xong_khi": "Con có một trang đủ ba phần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Điều làm được, điều muốn làm khác",
+   "muc_tieu": "Con ghi một việc mình làm tốt và một cách làm khác.",
+   "khoi_dong": "Mỗi người kể một việc hôm nay mình đã cố gắng.",
+   "bai_moi": [
+    "Nhìn vào việc làm, không chê bản thân. Viết \"con quên vở\", không viết \"con đoảng\".",
+    "\"Lần sau\" là một việc cụ thể, làm được.",
+    "Lần không như ý thì tìm chỗ sửa được, bỏ qua chỗ không sửa được."
+   ],
+   "luyen": {
+    "ten": "Hai ô đối nhau",
+    "lam": [
+     "Chọn một việc chưa như ý nhẹ nhàng.",
+     "Ô trái ghi phần con đã làm được.",
+     "Ô phải ghi một việc con sẽ thử lần sau."
+    ]
+   },
+   "xem_lai": "Việc lần sau đó con bắt đầu được khi nào?",
+   "viec_ve_nha": "Thử việc đã ghi một lần, đánh dấu vào trang.",
+   "hay_nham": "Ghi \"lần sau cố hơn\". Sửa: đổi thành hành động, ví dụ \"hỏi cô ngay khi chưa hiểu\".",
+   "xong_khi": "Trang có một việc làm được và một việc cụ thể sẽ thử.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Nhìn lại chặng hai",
+   "muc_tieu": "Con tự viết đủ ba ý mà không nhìn mảnh giấy gợi ý.",
+   "khoi_dong": "Con che mảnh giấy ba câu, thử đọc lại ba câu từ trí nhớ.",
+   "bai_moi": [
+    "Con tự chọn chuyện và hình thức: viết, vẽ hay ghi âm giữ riêng.",
+    "Từ 11 tuổi: giải thích vì sao và đặt một việc nhỏ cho tuần sau.",
+    "Từ 15 tuổi: thử nghĩ người kia trong chuyện đã thấy gì."
+   ],
+   "luyen": {
+    "ten": "Trang tự làm",
+    "lam": [
+     "Con làm trang một mình trong phòng hoặc góc riêng.",
+     "Con nói với bố mẹ đã ghi được mấy ý.",
+     "Nếu muốn, con kể một ý. Không đưa sổ cũng được."
+    ]
+   },
+   "xem_lai": "Giờ con muốn viết vào lúc nào trong ngày?",
+   "viec_ve_nha": "Viết một lần vào đúng giờ con vừa chọn.",
+   "hay_nham": "Bố mẹ xin xem sổ để \"kiểm tra\". Sửa: chỉ hỏi con đã ghi được mấy ý.",
+   "xong_khi": "Con nói đã ghi đủ 3 ý mà không được nhắc câu hỏi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Một chuyện, hai cách hiểu",
+   "muc_tieu": "Con ghi được hai cách hiểu cho cùng một chuyện.",
+   "khoi_dong": "Nhìn một tấm ảnh, nghĩ ra hai câu chuyện khác nhau về nó.",
+   "bai_moi": [
+    "Bạn không chào có thể vì giận, cũng có thể vì không thấy.",
+    "Đổi cách hiểu thì cảm xúc có khi đổi, có khi không.",
+    "Không dùng cách này để bắt con bỏ qua chuyện bị bắt nạt hay bị làm hại."
+   ],
+   "luyen": {
+    "ten": "Hai lời giải thích",
+    "lam": [
+     "Chọn một chuyện nhỏ làm con khó chịu.",
+     "Ghi cách hiểu đầu tiên và cảm xúc đi kèm.",
+     "Ghi một cách hiểu khác, xem cảm xúc có đổi không."
+    ]
+   },
+   "xem_lai": "Con cần biết thêm gì để biết cách hiểu nào đúng?",
+   "viec_ve_nha": "Khi bực một chuyện nhỏ, thử nghĩ thêm một lý do.",
+   "hay_nham": "Ép con nghĩ tốt cho người kia. Sửa: hai cách hiểu đều để đó, con tự cân.",
+   "xong_khi": "Trang có hai cách hiểu cho một chuyện.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Con giỏi gì, đang học gì",
+   "muc_tieu": "Con ghi 3 điều mình làm được kèm ví dụ thật.",
+   "khoi_dong": "Lật lại các trang cũ, đánh dấu trang con thấy thích.",
+   "bai_moi": [
+    "Điểm mạnh nên đi kèm ví dụ: \"kiên nhẫn, vì ghép hình đến xong\".",
+    "\"Đang học\" là việc chưa quen, không phải việc dở.",
+    "So con với chính con trước đây, không so với ai."
+   ],
+   "luyen": {
+    "ten": "Bản đồ của con",
+    "lam": [
+     "Vẽ vòng tròn ghi tên con ở giữa trang.",
+     "Nối ra 3 điều con làm được, mỗi điều một ví dụ.",
+     "Nối ra 2 điều con đang học."
+    ]
+   },
+   "xem_lai": "Điều nào trên bản đồ làm con ngạc nhiên?",
+   "viec_ve_nha": "Thêm một ví dụ mới khi gặp.",
+   "hay_nham": "Con bảo không giỏi gì. Sửa: bố mẹ kể một việc đã thấy con làm được, để con tự quyết có ghi không.",
+   "xong_khi": "Bản đồ có 3 điều làm được và 2 điều đang học.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Một mục tiêu nhỏ",
+   "muc_tieu": "Con đặt một việc nhỏ, biết khi nào làm và cách biết đã làm.",
+   "khoi_dong": "Đọc thầm lại hai trang \"lần sau làm khác\" đã ghi.",
+   "bai_moi": [
+    "Mục tiêu tốt: nhỏ, của con, làm được trong một tuần.",
+    "Ghi rõ làm lúc nào, ở đâu, mấy lần.",
+    "Nghĩ trước một cản trở và cách xử lý."
+   ],
+   "luyen": {
+    "ten": "Thẻ mục tiêu",
+    "lam": [
+     "Con chọn một việc từ trang cũ hoặc từ bản đồ.",
+     "Ghi: \"Con sẽ... vào lúc..., mấy lần...\".",
+     "Vẽ 7 ô nhỏ để đánh dấu từng ngày."
+    ]
+   },
+   "xem_lai": "Điều gì dễ làm con quên nhất?",
+   "viec_ve_nha": "Đánh dấu ô vào ngày con làm việc đó.",
+   "hay_nham": "Bố mẹ đặt mục tiêu thay con. Sửa: chỉ hỏi \"việc này của con hay của bố mẹ?\".",
+   "xong_khi": "Có thẻ mục tiêu ghi đủ việc, lúc làm và 7 ô.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Nhìn lại cả đợt",
+   "muc_tieu": "Con nói được một điều đã đổi và chỉnh mục tiêu.",
+   "khoi_dong": "Con tự đếm số trang đã ghi, lật xem trang đầu một mình.",
+   "bai_moi": [
+    "Nhìn thẻ mục tiêu: đã làm mấy ô, điều gì giúp, điều gì cản.",
+    "Mục tiêu chưa làm được thì thu nhỏ hoặc đổi, không phải lỗi.",
+    "Con quyết có viết tiếp không và viết mấy lần mỗi tuần."
+   ],
+   "luyen": {
+    "ten": "Trang nối lại",
+    "lam": [
+     "Viết một trang: so với lúc đầu, con thấy gì khác.",
+     "Giữ, sửa hoặc thay mục tiêu.",
+     "Nếu muốn, con kể cho bố mẹ một điều."
+    ]
+   },
+   "xem_lai": "Con muốn giữ điều gì từ việc viết này?",
+   "viec_ve_nha": "Chọn ngày viết cho tuần tới.",
+   "hay_nham": "Bố mẹ đếm trang để khen chê. Sửa: hỏi con thấy viết giúp được gì, nghe cả câu \"chưa giúp gì\".",
+   "xong_khi": "Con nói được 1 điều đã đổi, hoặc nói rõ chưa thấy đổi, và chốt mục tiêu.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Reflection Journal, Manitoba Education (Canada)",
+   "vai_tro": "chinh",
+   "link": "https://www.edu.gov.mb.ca/k12/tech/imym/6/ole/8.pdf",
+   "lay_gi": "Thứ tự ba bước, nhịp cách ngày, khoảng 20 phút, đặt mục tiêu từ trang đã viết."
+  },
+  {
+   "ten": "Reflective Journaling, Learning to Give",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.learningtogive.org/units/mighty-pens-writers-positive-change/reflective-journaling",
+   "lay_gi": "Ghi cảm xúc và chi tiết cụ thể, không đánh giá nội dung; bài dành cho lớp 9–12."
+  },
+  {
+   "ten": "American History through American Lives, Yale-New Haven Teachers Institute",
+   "vai_tro": "doi_chieu",
+   "link": "https://teachers.yale.edu/curriculum/units/2020/1/4/14",
+   "lay_gi": "Viết nhiều lần trong sổ riêng, có cả viết tự do."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Diary, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Diary"
+  },
+  {
+   "ten": "Metacognition and self-regulation, Education Endowment Foundation",
+   "link": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation"
+  }
+ ],
+ "ai_soan": "Toàn bộ bài tập từng buổi, khung ba câu, quy tắc riêng tư, buổi kiểm tra, số buổi, số tuần và phần lớn số phút.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Nói trước với con: sổ là của con, con chọn đọc phần nào hoặc không đọc gì.",
+   "Nói trước luôn: nếu lo con gặp nguy hiểm, bố mẹ sẽ hỏi thẳng con, không đọc lén.",
+   "Không chấm chính tả, chữ đẹp, câu văn. Không đem lời con viết ra kể hay đùa.",
+   "Con được vẽ, nói hoặc gạch đầu dòng thay cho viết dài.",
+   "Không chụp trang nhật ký, không đưa lên mạng."
+  ],
+  "dung_khi": [
+   "Con buồn bực hơn sau khi viết, cứ nghĩ mãi một chuyện: cất sổ, ngồi với con, đổi sang việc nhẹ.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: dừng, ở bên con và đưa con đi gặp bác sĩ ngay.",
+   "Con kể bị ai làm hại hoặc đe dọa: tin con, giữ con an toàn, gọi 111."
+  ],
+  "ghi_chu": "Bố mẹ không mở, không đọc nhật ký khi con chưa mời. Anh chị em cũng vậy."
+ },
+ "kiem_nguon": "Chưa tìm được khóa viết nhật ký chia từng buổi cho 8–18 tuổi. Khóa chính chỉ có trình tự ba bước (cùng nhìn lại, gợi nhớ theo nhóm, tự viết rồi đặt mục tiêu) và nhịp khoảng 20 phút cách ngày. Bỏ phần đăng bài lên trang lớp và gửi giáo viên sửa để giữ riêng tư. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,655 @@
+{
+ "ma": "GA-HD02-05-mac-dinh-1",
+ "bien_the": "HD02-05:mac_dinh",
+ "ten": "Thí nghiệm khoa học ở bếp, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con làm thí nghiệm nhỏ bằng đồ trong bếp theo bốn bước: hỏi, đoán, thử, kể. Con ghi hoặc vẽ điều thấy được vào sổ.",
+  "lich_su": "Từ năm 1825, Viện Hoàng gia Anh đã mở loạt bài giảng khoa học dịp Giáng sinh dành cho người trẻ.",
+  "vi_sao": "Con tập đặt câu hỏi thử được, đổi một thứ rồi xem kết quả, và ghi đúng điều mình thấy.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Cốc trong, thìa, khay, khăn lau, kính lúp, sổ. Muối, đường, bột, dầu ăn, giấm, muối nở (baking soda), màu thực phẩm. Kính bảo hộ hoặc kính mắt.",
+    "choi_voi": "Một hoặc vài con, người lớn ngồi cạnh."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Hỏi và đoán",
+   "phut": {
+    "5–7": 5,
+    "8–10": 8,
+    "11–14": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 5,
+    "8–10": 7,
+    "11–14": 10
+   }
+  },
+  {
+   "phan": "Thử",
+   "phut": {
+    "5–7": 15,
+    "8–10": 22,
+    "11–14": 32
+   }
+  },
+  {
+   "phan": "Kể và dọn",
+   "phut": {
+    "5–7": 5,
+    "8–10": 8,
+    "11–14": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Đoán bằng lời, vẽ thay viết, người lớn rót giúp. Bỏ phần \"Từ 11 tuổi\"."
+  },
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Tự rót, tự ghi bảng hai cột, kết luận một câu."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Chỉ đổi một yếu tố, đo ít nhất 3 lần, làm thêm phần \"Từ 11 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau luôn. Chưa qua thì làm lại một thí nghiệm con thích, đổi một yếu tố khác.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Hỏi, đoán, thử, kể",
+   "giai_doan": "HD02-05:mac_dinh#1",
+   "muc_tieu": "Con đi hết bốn bước hỏi, đoán, thử, kể với một thí nghiệm đơn giản.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Không bắt buộc. Con thích thì cho làm lại thí nghiệm trong tuần, có người lớn ngồi cạnh.",
+   "xong_khi": "Con đoán trước khi thử và ghi được 1 kết quả đúng như thấy, trong 2 thí nghiệm liền nhau."
+  },
+  {
+   "so": 2,
+   "ten": "Soi và thử chất rắn",
+   "giai_doan": "HD02-05:mac_dinh#2",
+   "muc_tieu": "Con phân biệt vài chất bột trong bếp bằng mắt, tay và nước.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Không bắt buộc. Con có thể soi kính lúp cát, gạo, đường và vẽ lại.",
+   "xong_khi": "Con phân biệt được 3 chất bột bằng 2 cách thử mà không nếm."
+  },
+  {
+   "so": 3,
+   "ten": "Chất lỏng và sự hòa tan",
+   "giai_doan": "HD02-05:mac_dinh#3",
+   "muc_tieu": "Con đổi đúng một yếu tố để xem chất lỏng và sự tan thay đổi ra sao.",
+   "buoi": [
+    11,
+    14
+   ],
+   "buoi_choi": "Không bắt buộc. Con có thể pha màu nước thành nhiều sắc và đặt tên.",
+   "xong_khi": "Con nói đúng thứ đã đổi và thứ giữ nguyên trong 2 thí nghiệm."
+  },
+  {
+   "so": 4,
+   "ten": "Biến đổi, nổi chìm và thí nghiệm của con",
+   "giai_doan": "HD02-05:mac_dinh#4",
+   "muc_tieu": "Con quan sát sự biến đổi và tự làm trọn một thí nghiệm.",
+   "buoi": [
+    15,
+    19
+   ],
+   "buoi_choi": "Không bắt buộc. Con có thể thử thêm vật nổi chìm trong chậu, có người lớn ngồi cạnh.",
+   "xong_khi": "Con trình bày được một thí nghiệm tự chọn đủ câu hỏi, đoán, số liệu, kết luận."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Quy tắc bàn thí nghiệm, giọt màu",
+   "muc_tieu": "Con nói được 3 quy tắc an toàn và xem giọt màu lan trong nước.",
+   "khoi_dong": "Cùng bày khay, đặt tên từng món. Hỏi: món nào không được nếm?",
+   "bai_moi": [
+    "Ba quy tắc: không nếm, hỏi trước khi trộn, làm xong rửa tay.",
+    "Bốn bước: hỏi, đoán, thử, kể.",
+    "Đoán sai không sao. Đoán giúp mình biết cần nhìn cái gì."
+   ],
+   "luyen": {
+    "ten": "Một giọt màu",
+    "lam": [
+     "Rót nửa cốc nước, để yên cho mặt nước lặng.",
+     "Con đoán giọt màu sẽ nằm đâu sau 1 phút.",
+     "Nhỏ 1 giọt, không khuấy, nhìn và vẽ lúc đầu, sau 1 phút, sau 5 phút."
+    ]
+   },
+   "xem_lai": "Điều gì khác với con đoán?",
+   "viec_ve_nha": "Đọc lại 3 quy tắc cho một người trong nhà.",
+   "hay_nham": "Khuấy ngay nên không kịp thấy gì. Sửa: đặt hai tay lên đùi trong 1 phút đầu.",
+   "xong_khi": "Con có 3 hình vẽ và nói được 3 quy tắc.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Màu chạy từ viên kẹo",
+   "muc_tieu": "Con đặt được một câu hỏi thử được về màu kẹo.",
+   "khoi_dong": "Nhìn viên kẹo bọc màu, mỗi người nói một câu \"Con thắc mắc là...\".",
+   "bai_moi": [
+    "Câu hỏi thử được là câu làm thử rồi nhìn thấy câu trả lời.",
+    "\"Màu nào đẹp hơn\" không thử được. \"Màu nào lan nhanh hơn\" thử được."
+   ],
+   "luyen": {
+    "ten": "Vòng màu",
+    "lam": [
+     "Đặt 1 viên kẹo giữa đĩa nông.",
+     "Con đoán màu sẽ lan thế nào, rồi rót nước nhẹ quanh kẹo cho ngập một nửa.",
+     "Đợi 2 phút, dùng thước đo vòng màu, vẽ lại.",
+     "Từ 11 tuổi: làm 3 đĩa giống nhau, ghi 3 số đo."
+    ]
+   },
+   "xem_lai": "Con còn muốn hỏi gì về viên kẹo?",
+   "viec_ve_nha": "Ghi một câu hỏi mới vào sổ.",
+   "hay_nham": "Rót mạnh làm màu trôi lung tung. Sửa: rót sát thành đĩa, thật chậm.",
+   "xong_khi": "Con có hình vẽ vòng màu và 1 câu hỏi thử được.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hai màu gặp nhau",
+   "muc_tieu": "Con dự đoán và mô tả chỗ hai màu chạm nhau.",
+   "khoi_dong": "Xem lại hình vẽ buổi trước, đoán nếu đặt hai viên thì sao.",
+   "bai_moi": [
+    "Nói điều nhìn thấy trước, giải thích sau.",
+    "Lời đoán nên có chữ \"vì\": con đoán thế này, vì..."
+   ],
+   "luyen": {
+    "ten": "Đường ranh",
+    "lam": [
+     "Đặt 2 viên kẹo khác màu cách nhau 5 cm.",
+     "Con đoán: màu sẽ trộn hay dừng lại, vì sao.",
+     "Rót nước, không lay đĩa, vẽ sau 1 phút và 3 phút.",
+     "Từ 11 tuổi: thử thêm 3 viên, đoán đường ranh trước khi rót."
+    ]
+   },
+   "xem_lai": "Con thấy gì, và con nghĩ vì sao?",
+   "viec_ve_nha": "Kể thí nghiệm cho người nhà theo bốn bước.",
+   "hay_nham": "Sửa lại lời đoán sau khi thấy kết quả. Sửa: ghi lời đoán trước, gạch một đường dưới rồi mới thử.",
+   "xong_khi": "Lời đoán ghi trước khi thử và hình vẽ đúng điều thấy.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Chỉ đổi một thứ: nước ấm, nước thường",
+   "muc_tieu": "Con làm một phép so sánh công bằng giữa hai cốc.",
+   "khoi_dong": "Hỏi: hai người thi chạy mà một người đi trước thì có công bằng không?",
+   "bai_moi": [
+    "So công bằng là hai bên giống hệt nhau, chỉ khác một thứ.",
+    "Hôm nay chỉ khác nhiệt độ: nước thường và nước ấm vừa tay."
+   ],
+   "luyen": {
+    "ten": "Cuộc đua màu",
+    "lam": [
+     "Người lớn rót hai đĩa cùng lượng nước, một ấm một thường.",
+     "Con đặt cùng lúc 2 viên kẹo cùng màu.",
+     "Đếm giây đến khi màu chạm mép đĩa, ghi hai số.",
+     "Từ 11 tuổi: làm 3 lần, xem kết quả có giống nhau."
+    ]
+   },
+   "xem_lai": "Hai đĩa khác nhau đúng một chỗ nào?",
+   "viec_ve_nha": "Nghĩ một thứ khác có thể đổi, ghi vào sổ.",
+   "hay_nham": "Hai đĩa khác màu kẹo và khác lượng nước. Sửa: kiểm từng thứ \"giống chưa?\" trước khi thả.",
+   "xong_khi": "Con nói được thứ đã đổi và thứ giữ nguyên.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự đi bốn bước để trả lời: nước đường có làm màu lan khác không.",
+   "khoi_dong": "Con nhắc 3 quy tắc và bốn bước, không nhìn sổ.",
+   "bai_moi": [
+    "Lần này con chọn cách so sánh, người lớn chỉ hỏi lại.",
+    "Kết luận một câu dựa trên điều đã ghi."
+   ],
+   "luyen": {
+    "ten": "Nước lã và nước đường",
+    "lam": [
+     "Con pha một đĩa nước đường, một đĩa nước lã cùng lượng.",
+     "Con ghi lời đoán, thả kẹo, đo vòng màu sau 2 phút.",
+     "Con kể lại: hỏi gì, đoán gì, thấy gì."
+    ]
+   },
+   "xem_lai": "Nếu làm lại, con sẽ làm khác chỗ nào?",
+   "viec_ve_nha": "Chỉ cho người nhà trang sổ con thích nhất.",
+   "hay_nham": "Kết luận theo lời đoán chứ không theo số đo. Sửa: chỉ tay vào số đã ghi rồi mới nói.",
+   "xong_khi": "Đủ bốn bước, người lớn không làm thay bước nào.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Soi hạt bằng kính lúp",
+   "muc_tieu": "Con tả được 3 chất bột khác nhau ở đâu.",
+   "khoi_dong": "Trò \"đoán bằng tay\": sờ gạo, đậu, đá sỏi trong túi kín.",
+   "bai_moi": [
+    "Tả bằng từ cụ thể: hình gì, to nhỏ, óng hay đục, mịn hay nhám.",
+    "Hai thứ cùng màu trắng vẫn có thể khác nhau."
+   ],
+   "luyen": {
+    "ten": "Ba đống trắng",
+    "lam": [
+     "Đặt muối, đường, bột bắp lên 3 mảnh giấy tối màu, dán nhãn.",
+     "Con soi kính lúp và vẽ một hạt của mỗi loại.",
+     "Ghi 2 từ tả cho mỗi loại. Từ 11 tuổi: lập bảng đặc điểm."
+    ]
+   },
+   "xem_lai": "Nếu mất nhãn, con dựa vào đâu để nhận ra?",
+   "viec_ve_nha": "Soi một thứ khác trong bếp cùng người lớn.",
+   "hay_nham": "Chỉ ghi \"màu trắng\". Sửa: hỏi thêm \"hạt góc cạnh hay tròn?\".",
+   "xong_khi": "Mỗi chất có 1 hình vẽ và 2 từ tả.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Nghiền thử",
+   "muc_tieu": "Con so xem chất nào vỡ vụn, chất nào khó vỡ.",
+   "khoi_dong": "Xem lại hình vẽ hạt, đoán loại nào dễ nghiền nhất.",
+   "bai_moi": [
+    "Nghiền làm hạt nhỏ đi, nhưng muối vẫn là muối.",
+    "So công bằng: cùng lượng, cùng số lần miết."
+   ],
+   "luyen": {
+    "ten": "Mười lần miết",
+    "lam": [
+     "Lấy một nhúm muối hạt, đường, gạo, để riêng từng đĩa.",
+     "Dùng đáy cốc nhựa dày hoặc thìa miết mỗi loại đúng 10 lần.",
+     "Soi lại, vẽ trước và sau."
+    ]
+   },
+   "xem_lai": "Loại nào đổi nhiều nhất sau 10 lần miết?",
+   "viec_ve_nha": "Tìm trong nhà một thứ dễ vỡ vụn và một thứ khó.",
+   "hay_nham": "Loại mình đoán khó vỡ thì miết mạnh hơn. Sửa: đếm to và giữ tay đều.",
+   "xong_khi": "Con xếp được 3 loại từ dễ vỡ đến khó vỡ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Tan hay không tan",
+   "muc_tieu": "Con thử và phân nhóm chất tan, chất không tan trong nước.",
+   "khoi_dong": "Đoán: trong muối, cát sạch, đường, bột bắp, thứ nào biến mất trong nước?",
+   "bai_moi": [
+    "Tan là hạt không còn nhìn thấy, nước vẫn trong.",
+    "Nước đục rồi lắng cặn nghĩa là không tan hết."
+   ],
+   "luyen": {
+    "ten": "Bốn cốc",
+    "lam": [
+     "Rót 4 cốc cùng lượng nước, dán nhãn.",
+     "Thêm mỗi cốc 1 thìa nhỏ, khuấy đúng 20 vòng.",
+     "Đợi 3 phút, nhìn đáy cốc, ghi \"tan\" hoặc \"không tan\".",
+     "Từ 11 tuổi: đếm xem cốc nước tan được mấy thìa đường rồi mới lắng."
+    ]
+   },
+   "xem_lai": "Đường tan rồi thì còn trong cốc không? Con nghĩ sao?",
+   "viec_ve_nha": "Để nguyên 4 cốc, tối xem lại đáy cốc.",
+   "hay_nham": "Thấy nước đục thì ghi là tan. Sửa: đợi cho lắng rồi mới ghi.",
+   "xong_khi": "Bảng 4 dòng khớp với điều thấy trong cốc.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Lấy lại muối",
+   "muc_tieu": "Con đoán và theo dõi muối hiện ra khi nước bay đi.",
+   "khoi_dong": "Hỏi: muối tan trong cốc hôm trước đã đi đâu?",
+   "bai_moi": [
+    "Nước bay hơi dần, muối ở lại.",
+    "Có thí nghiệm cần chờ vài ngày và ghi mỗi ngày."
+   ],
+   "luyen": {
+    "ten": "Đĩa muối ngoài nắng",
+    "lam": [
+     "Khuấy 2 thìa muối vào nửa cốc nước ấm.",
+     "Rót một lớp mỏng ra đĩa, đặt nơi nắng, tránh gió bụi.",
+     "Vẽ đĩa hôm nay và ghi lời đoán ngày mai.",
+     "Từ 11 tuổi: thêm đĩa để trong râm để so."
+    ]
+   },
+   "xem_lai": "Con nghĩ phải mấy ngày mới thấy muối?",
+   "viec_ve_nha": "Mỗi ngày nhìn đĩa 1 phút và vẽ, đến khi khô.",
+   "hay_nham": "Đổ nước đầy đĩa nên chờ quá lâu. Sửa: chỉ rót lớp nước thật mỏng.",
+   "xong_khi": "Có ít nhất 3 hình theo ngày và thấy cặn muối.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con tìm ra 3 cốc bột không nhãn là chất nào.",
+   "khoi_dong": "Con xem lại bảng đặc điểm trong sổ.",
+   "bai_moi": [
+    "Dùng hơn một cách thử thì chắc hơn một cách.",
+    "Chưa chắc thì nói \"con chưa chắc, cần thử thêm\"."
+   ],
+   "luyen": {
+    "ten": "Bột bí ẩn",
+    "lam": [
+     "Người lớn đặt muối, đường, bột bắp vào 3 cốc số 1, 2, 3.",
+     "Con soi, rồi thử tan với cùng lượng nước. Không nếm.",
+     "Con ghi đáp án và bằng chứng cho từng cốc."
+    ]
+   },
+   "xem_lai": "Cốc nào khó đoán nhất? Vì sao?",
+   "viec_ve_nha": "Đố người nhà phân biệt bằng mắt.",
+   "hay_nham": "Đoán theo cảm giác rồi thôi. Sửa: mỗi đáp án phải kèm \"vì con thấy...\".",
+   "xong_khi": "Mỗi cốc có đáp án kèm bằng chứng, không nếm lần nào.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chất lỏng trông giống nhau",
+   "muc_tieu": "Con nghĩ ra cách phân biệt nước, dầu ăn và nước muối mà không nếm.",
+   "khoi_dong": "Nhìn 3 cốc dán số, đoán trong đó là gì.",
+   "bai_moi": [
+    "Nhìn giống nhau chưa chắc là một.",
+    "Nhỏ giọt lên giấy sáp hoặc mặt đĩa để so hình giọt và cách chảy."
+   ],
+   "luyen": {
+    "ten": "Đường đua giọt",
+    "lam": [
+     "Nhỏ mỗi loại 1 giọt lên đầu một khay đĩa phẳng.",
+     "Con đoán giọt nào chảy đến cuối trước.",
+     "Nghiêng khay nhẹ, đếm giây, ghi kết quả.",
+     "Từ 11 tuổi: làm 3 lần, giữ cùng độ nghiêng."
+    ]
+   },
+   "xem_lai": "Giọt nào khác hẳn hai giọt kia?",
+   "viec_ve_nha": "Lau khay và kể một điều mới thấy.",
+   "hay_nham": "Nhỏ giọt to, giọt nhỏ khác nhau. Sửa: dùng cùng một ống hút hoặc thìa nhỏ.",
+   "xong_khi": "Con chỉ ra được cốc dầu và nói dựa vào đâu.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Tan trong nước, tan trong dầu",
+   "muc_tieu": "Con thấy một chất có thể tan ở chất lỏng này mà không tan ở chất lỏng khác.",
+   "khoi_dong": "Đoán: đường bỏ vào dầu ăn có tan không?",
+   "bai_moi": [
+    "Lần này giữ nguyên chất rắn, đổi chất lỏng.",
+    "Màu thực phẩm loại nước thường hòa với nước, không hòa đều với dầu."
+   ],
+   "luyen": {
+    "ten": "Hai cốc khác nhau",
+    "lam": [
+     "Một cốc nước, một cốc dầu, cùng lượng.",
+     "Thêm nửa thìa đường mỗi cốc, khuấy 20 vòng, ghi.",
+     "Nhỏ 1 giọt màu vào mỗi cốc, quan sát."
+    ]
+   },
+   "xem_lai": "Vì sao phải dùng hai cốc cùng lượng?",
+   "viec_ve_nha": "Hỏi người lớn vì sao rửa bát dính dầu khó hơn.",
+   "hay_nham": "Dùng chung một thìa khuấy cho hai cốc. Sửa: mỗi cốc một thìa.",
+   "xong_khi": "Con ghi được điểm khác nhau giữa hai cốc.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Bọt khí trong nước",
+   "muc_tieu": "Con quan sát khí thoát ra từ nước có ga ấm và lạnh.",
+   "khoi_dong": "Hỏi: bọt trong chai nước có ga ở đâu ra?",
+   "bai_moi": [
+    "Chất khí cũng hòa được trong nước.",
+    "Mở chai thì khí thoát ra thành bọt."
+   ],
+   "luyen": {
+    "ten": "Ấm và lạnh",
+    "lam": [
+     "Người lớn rót cùng lượng nước có ga vào 2 cốc.",
+     "Đặt một cốc vào tô nước đá, một cốc vào tô nước ấm.",
+     "Con đoán cốc nào nhiều bọt hơn, nhìn 3 phút rồi ghi."
+    ]
+   },
+   "xem_lai": "Để nước ngọt có ga ngoài trời nóng thì ra sao?",
+   "viec_ve_nha": "Để nguyên hai cốc, 30 phút sau xem còn bọt không.",
+   "hay_nham": "Lắc chai trước khi rót nên mất khí. Sửa: rót nhẹ, nghiêng cốc, cả hai rót cùng lúc.",
+   "xong_khi": "Con nói được cốc nào sủi nhiều hơn theo điều thấy.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con tự thiết kế phép thử: đường tan nhanh hơn nhờ điều gì.",
+   "khoi_dong": "Con kể 2 thí nghiệm về sự tan đã làm.",
+   "bai_moi": [
+    "Có thể đổi: nước ấm hay thường, khuấy hay không, đường hạt hay đường xay.",
+    "Chọn đúng một thứ, giữ nguyên các thứ còn lại."
+   ],
+   "luyen": {
+    "ten": "Cuộc đua tan",
+    "lam": [
+     "Con chọn yếu tố muốn đổi, ghi câu hỏi và lời đoán.",
+     "Chuẩn bị 2 cốc, thêm đường cùng lúc.",
+     "Đếm giây đến khi hết hạt, ghi số. Từ 11 tuổi: đo 3 lần.",
+     "Con nói kết luận một câu."
+    ]
+   },
+   "xem_lai": "Yếu tố nào con muốn thử tiếp?",
+   "viec_ve_nha": "Vẽ lại thí nghiệm thành 3 khung tranh.",
+   "hay_nham": "Vừa đổi nước vừa khuấy một cốc. Sửa: ghi trước dòng \"chỉ khác ở...\".",
+   "xong_khi": "Hai cốc khác đúng một thứ và có số ghi lại.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Giấm gặp muối nở",
+   "muc_tieu": "Con thấy khi hai chất gặp nhau có thể sinh ra chất khí.",
+   "khoi_dong": "Đeo kính, lót khay. Đoán điều gì xảy ra khi rót giấm vào muối nở.",
+   "bai_moi": [
+    "Bọt là khí mới sinh ra, không phải nước sôi.",
+    "Chỉ trộn đúng hai thứ này, trong cốc cao, miệng mở."
+   ],
+   "luyen": {
+    "ten": "Một thìa, hai thìa",
+    "lam": [
+     "Cho 1 thìa nhỏ muối nở vào cốc A, 2 thìa vào cốc B.",
+     "Rót cùng lượng giấm, khoảng 3 thìa canh, thật chậm.",
+     "Đánh dấu chỗ bọt lên cao nhất, đo bằng thước.",
+     "Từ 11 tuổi: thử thêm 3 thìa, vẽ biểu đồ cột."
+    ]
+   },
+   "xem_lai": "Thêm muối nở thì bọt luôn cao hơn không?",
+   "viec_ve_nha": "Rửa cốc, cất muối nở và giấm đúng chỗ.",
+   "hay_nham": "Cúi sát miệng cốc để nhìn. Sửa: nhìn từ bên hông, mắt cách một cánh tay.",
+   "xong_khi": "Con có số đo hai cốc và nói được cốc nào cao hơn.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Nước bắp cải tím đổi màu",
+   "muc_tieu": "Con dùng nước bắp cải tím để xếp các chất lỏng trong bếp theo màu.",
+   "khoi_dong": "Xem nước bắp cải, đoán thêm giấm vào thì còn tím không.",
+   "bai_moi": [
+    "Nước này đổi màu khi gặp chất chua hoặc chất như muối nở.",
+    "Người lớn cắt bắp cải; con vò trong túi có nước ấm."
+   ],
+   "luyen": {
+    "ten": "Dãy cốc màu",
+    "lam": [
+     "Rót nước tím vào 4 cốc.",
+     "Thêm lần lượt nước lã, giấm, nước chanh, nước muối nở.",
+     "Xếp các cốc theo màu, ghi bảng."
+    ]
+   },
+   "xem_lai": "Hai chất nào cho màu gần giống nhau?",
+   "viec_ve_nha": "Đoán một chất nữa để hỏi người lớn thử hôm sau.",
+   "hay_nham": "Dùng lại thìa nên cốc này lẫn cốc kia. Sửa: mỗi chất một thìa riêng.",
+   "xong_khi": "Bảng có 4 dòng màu, đúng như con thấy.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 4,
+   "ten": "Nước bay đi đâu, giọt ở đâu ra",
+   "muc_tieu": "Con quan sát nước bay hơi và nước đọng ngoài cốc lạnh.",
+   "khoi_dong": "Hỏi: quần áo ướt phơi ra, nước đi đâu?",
+   "bai_moi": [
+    "Nước bay hơi nhanh hơn ở chỗ nắng, có gió.",
+    "Hơi nước trong không khí gặp thành cốc lạnh thì đọng lại."
+   ],
+   "luyen": {
+    "ten": "Vệt ướt và cốc đá",
+    "lam": [
+     "Vẽ bằng nước hai vệt giống nhau trên sân: một nắng, một râm.",
+     "Đo thời gian mỗi vệt khô.",
+     "Bỏ đá vào cốc, lau khô bên ngoài, đợi 5 phút rồi sờ."
+    ]
+   },
+   "xem_lai": "Giọt bên ngoài cốc có phải nước rỉ ra không?",
+   "viec_ve_nha": "Tìm một chỗ trong nhà có hơi nước đọng.",
+   "hay_nham": "Nghĩ nước đá thấm qua thành cốc. Sửa: thử lại với nước đá có màu và xem giọt ngoài có màu không.",
+   "xong_khi": "Con nói được vệt nào khô trước và chỉ ra giọt đọng.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 4,
+   "ten": "Nổi hay chìm, trứng trong nước muối",
+   "muc_tieu": "Con thấy pha muối vào nước có thể làm vật đang chìm nổi lên.",
+   "khoi_dong": "Đoán 5 món: thìa, nắp nhựa, quả chanh, hòn sỏi, miếng gỗ.",
+   "bai_moi": [
+    "Nặng hay nhẹ chưa đủ để đoán nổi chìm.",
+    "Nước muối đỡ vật khỏe hơn nước lã."
+   ],
+   "luyen": {
+    "ten": "Trứng nổi lên",
+    "lam": [
+     "Thả 5 món, ghi nổi hay chìm.",
+     "Thả nhẹ một quả trứng sống còn nguyên vào cốc nước lã.",
+     "Thêm từng thìa muối, khuấy nhẹ, đếm số thìa đến khi trứng nổi.",
+     "Rửa tay bằng xà phòng sau khi cầm trứng."
+    ]
+   },
+   "xem_lai": "Cần mấy thìa muối? Vì sao con nghĩ trứng nổi?",
+   "viec_ve_nha": "Chọn một câu hỏi trong sổ cho buổi cuối.",
+   "hay_nham": "Khuấy mạnh làm vỡ trứng. Sửa: nhấc trứng ra, khuấy xong mới thả lại.",
+   "xong_khi": "Con ghi được số thìa muối lúc trứng nổi.",
+   "the_co": []
+  },
+  {
+   "so": 19,
+   "chang": 4,
+   "ten": "Kiểm tra cuối cấp: thí nghiệm của con",
+   "muc_tieu": "Con chọn câu hỏi riêng, làm thử và trình bày cho cả nhà.",
+   "khoi_dong": "Đọc lại các câu hỏi trong sổ, chọn một câu làm được với đồ đã quen.",
+   "bai_moi": [
+    "Người lớn duyệt vật liệu trước: chỉ đồ đã dùng trong các buổi.",
+    "Trình bày theo thứ tự: hỏi, đoán, làm, thấy, kết luận."
+   ],
+   "luyen": {
+    "ten": "Buổi trình bày",
+    "lam": [
+     "Ghi câu hỏi, lời đoán và lý do.",
+     "Làm các bước, ghi số liệu. Từ 11 tuổi: đo ít nhất 3 lần.",
+     "Kể lại cho cả nhà, trả lời 1–2 câu hỏi."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, giờ con làm được việc gì mới?",
+   "viec_ve_nha": "Cất sổ, ghi một câu hỏi để lần sau.",
+   "hay_nham": "Người lớn làm giúp cho đẹp. Sửa: người lớn chỉ hỏi \"tiếp theo con làm gì?\".",
+   "xong_khi": "Con làm đúng các bước và kết luận dựa trên điều đã ghi.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Inquiry in Action, American Chemical Society",
+   "vai_tro": "chinh",
+   "link": "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/3/38814/files/2017/05/InquiryinAction-r3xgmo.pdf",
+   "lay_gi": "Thứ tự: câu hỏi khoa học, chất rắn, chất lỏng, hòa tan, biến đổi hóa học, trạng thái, khối lượng riêng; đeo kính bảo hộ."
+  },
+  {
+   "ten": "CREST Star, British Science Association",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.crestawards.org/crest-star",
+   "lay_gi": "Thử thách khoảng 1 giờ, ít nhất 6 thử thách, trẻ nhỏ."
+  },
+  {
+   "ten": "Kitchen Concoctions, Đại học York",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.york.ac.uk/media/ciec/kitchenconcoctions/fullpdf/KitchenConcoctions-full-EDITED.pdf",
+   "lay_gi": "Thí nghiệm bếp 30–60 phút cho 7–11 tuổi, so sánh công bằng, kiểm dị ứng."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "200 năm bài giảng Giáng sinh, Royal Institution",
+   "link": "https://rigb.org/node/5944"
+  }
+ ],
+ "ai_soan": "Chia buổi, lượng vật liệu, số lần, số phút, số tuần, buổi kiểm tra và phần thay thế cho trẻ 5–7 tuổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không nếm, không ngửi sát bất cứ thứ gì trên bàn thí nghiệm, kể cả đồ ăn được.",
+   "Đeo kính khi dùng giấm, muối nở, nước muối. Không dụi mắt; làm xong rửa tay.",
+   "Chỉ dùng nước ấm vừa tay. Nước sôi, dao, bếp là việc của người lớn.",
+   "Chỉ trộn đúng những thứ ghi trong buổi. Muốn thử thứ khác thì hỏi người lớn trước.",
+   "Không đậy kín chai hay lọ đang sủi bọt, vì có thể bật nắp.",
+   "Dán nhãn mọi cốc. Không đựng chất thử trong chai nước uống.",
+   "Nhà có em bé: cất kẹo, hạt, muối nở, giấm ngoài tầm với."
+  ],
+  "dung_khi": [
+   "Chất bắn vào mắt: rửa ngay bằng nước sạch chảy nhẹ 15 phút, còn đau thì đi khám.",
+   "Con nuốt phải thứ lạ, ho sặc, khó thở: gọi 115 ngay.",
+   "Đổ vỡ cốc thủy tinh: con tránh ra, người lớn dọn.",
+   "Con đùa, hắt nước hoặc mệt: dừng, dọn, làm tiếp hôm khác."
+  ],
+  "ghi_chu": "Người lớn chọn và bày chất trước, ngồi cạnh suốt buổi. Không dùng lửa, điện lưới, thuốc hay chất tẩy rửa trong bất kỳ thí nghiệm nào."
+ },
+ "kiem_nguon": "Khóa chính có bài theo thứ tự cho lớp 3–8, phần đã đọc không ghi số phút. Giáo án lấy thứ tự chủ đề, bỏ bài dùng hóa chất khó mua, gộp phần khối lượng riêng vào nổi chìm. Trẻ 5–7 tuổi chưa có khóa chia bài, phần rút gọn là tự soạn. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

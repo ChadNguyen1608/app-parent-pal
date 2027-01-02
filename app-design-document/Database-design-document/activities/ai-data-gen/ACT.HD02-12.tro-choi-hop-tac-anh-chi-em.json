@@ -1,0 +1,475 @@
+{
+ "ma": "GA-HD02-12-mac-dinh-1",
+ "bien_the": "HD02-12:mac_dinh",
+ "ten": "Trò chơi hợp tác cho anh chị em, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Các con cùng làm một việc chung, cùng được hoặc cùng làm lại. Mỗi buổi tập thêm một kỹ năng: rủ chơi, từ chối tử tế, hiểu ý nhau, gỡ tranh cãi. Con một thì chơi với bố mẹ hoặc anh em họ.",
+  "lich_su": "Tiến sĩ Laurie Kramer và học trò ở Đại học Illinois (Mỹ) làm chương trình dạy anh chị em chơi vui với nhau.",
+  "vi_sao": "Khi cùng một đội, mỗi con có một phần việc và cần đến nhau. Bố mẹ có dịp tập cho con cách nói khi chưa đồng ý.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đồ xếp hình hoặc hộp giấy rỗng, giấy lớn, bút màu, khăn tắm, quả bóng mềm hoặc tất cuộn tròn, băng dính giấy.",
+    "choi_voi": "Anh chị em; con một thì chơi với bố mẹ hoặc anh em họ. Có người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 4,
+    "7–12": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 5,
+    "7–12": 7
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–6": 12,
+    "7–12": 18
+   }
+  },
+  {
+   "phan": "Dọn, xem lại",
+   "phut": {
+    "4–6": 4,
+    "7–12": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Người lớn chơi cùng, làm mẫu câu nói. Mỗi lượt chơi ngắn."
+  },
+  {
+   "tu": 7,
+   "den": 12,
+   "phut": 35,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự đặt luật, người lớn ở gần. Nhà có con lệch nhóm thì theo thời gian của con nhỏ."
+  }
+ ],
+ "qua_som": "Các con làm được dấu hiệu của chặng sớm thì sang chặng sau. Chưa được thì chơi lại trò con thích thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Rủ nhau chơi",
+   "giai_doan": "HD02-12:mac_dinh#1",
+   "muc_tieu": "Con biết rủ chơi, nhận lời và từ chối mà không làm người kia tổn thương.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Các con chọn lại một trò đã chơi. Người rủ đổi lượt mỗi tuần.",
+   "xong_khi": "Mỗi con rủ được ít nhất 2 lần và làm xong phần việc của mình trong 1 trò chung."
+  },
+  {
+   "so": 2,
+   "ten": "Hiểu ý và cảm xúc của nhau",
+   "giai_doan": "HD02-12:mac_dinh#2",
+   "muc_tieu": "Con đoán được người kia muốn gì, gọi tên cảm xúc và tự làm dịu.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Chơi lại trò chuyển bóng hoặc vẽ theo lời, đổi người chỉ dẫn.",
+   "xong_khi": "Mỗi con nói \"con thấy...\" ít nhất 1 lần và dùng 1 cách làm dịu khi được nhắc."
+  },
+  {
+   "so": 3,
+   "ten": "Gỡ tranh cãi cùng nhau",
+   "giai_doan": "HD02-12:mac_dinh#3",
+   "muc_tieu": "Khi vướng, các con dừng, nói ý, nghĩ cách và thử một cách.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Các con tự bày một trò chung, người lớn chỉ đến khi được gọi.",
+   "xong_khi": "Trong 3 buổi chơi, có ít nhất 1 lần tranh cãi được gỡ bằng lời."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Cách rủ chơi",
+   "muc_tieu": "Con rủ anh chị em bằng tên và một việc cụ thể.",
+   "khoi_dong": "Mỗi người bắt chước một con vật, người khác đoán.",
+   "bai_moi": [
+    "Người lớn nói: \"Rủ chơi là gọi tên, rồi nói chơi gì.\"",
+    "Làm mẫu: \"Bin ơi, xây nhà cho gấu với chị không?\"",
+    "Rủ khi người kia đã dừng tay và nhìn mình."
+   ],
+   "luyen": {
+    "ten": "Xây chung một ngôi nhà",
+    "lam": [
+     "Một con rủ, con kia trả lời.",
+     "Con nhỏ tìm mảnh, con lớn xếp móng.",
+     "Sau 5 phút đổi việc.",
+     "Cả hai đặt tên cho ngôi nhà."
+    ]
+   },
+   "xem_lai": "\"Nghe rủ kiểu nào con muốn chơi?\"",
+   "viec_ve_nha": "Rủ một người trong nhà chơi một trò ngắn.",
+   "hay_nham": "Ra lệnh \"lại đây chơi ngay\". Sửa: đổi thành câu hỏi có chữ \"không\".",
+   "xong_khi": "Mỗi con rủ được một lần đủ tên và việc.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nhận lời và chọn vai",
+   "muc_tieu": "Con đáp lại lời rủ và nhận một vai.",
+   "khoi_dong": "Chuyền tất cuộn thành vòng, ai nhận thì gọi tên người tiếp theo.",
+   "bai_moi": [
+    "Nhận lời: nhìn người rủ và nói \"được, em làm gì?\".",
+    "Vai rõ thì đỡ giành: một người chỉ đường, một người đặt mảnh.",
+    "Từ 7 tuổi: người chỉ đường chỉ nói, không cầm tay làm thay."
+   ],
+   "luyen": {
+    "ten": "Đường hầm cho bóng",
+    "lam": [
+     "Dùng hộp giấy và băng dính làm đường cho bóng lăn.",
+     "Mỗi con nói vai mình nhận.",
+     "Thử lăn bóng; bóng kẹt thì cùng sửa.",
+     "Đổi vai và kéo đường dài thêm một đoạn."
+    ]
+   },
+   "xem_lai": "\"Vai nào con thích hơn?\"",
+   "viec_ve_nha": "Đáp một lời rủ trong ngày bằng cả câu.",
+   "hay_nham": "Con lớn làm hết cho nhanh. Sửa: giao cho con nhỏ việc chỉ con làm, như đặt bóng và đếm.",
+   "xong_khi": "Bóng lăn hết đường và cả hai đều có góp phần.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Từ chối tử tế",
+   "muc_tieu": "Con từ chối mà có hẹn lúc khác hoặc gợi ý trò khác.",
+   "khoi_dong": "Gương soi: một người làm động tác chậm, người kia làm theo, rồi đổi.",
+   "bai_moi": [
+    "Ai cũng được nói \"chưa muốn\".",
+    "Mẫu câu: \"Giờ em chưa muốn, lát nữa nhé.\"",
+    "Người bị từ chối được buồn, rồi chọn việc khác."
+   ],
+   "luyen": {
+    "ten": "Đóng kịch thú bông",
+    "lam": [
+     "Người lớn cho gấu rủ thỏ, thỏ gạt đi; hỏi con gấu thấy sao.",
+     "Các con diễn lại cách thỏ từ chối tử tế.",
+     "Mỗi con tập từ chối một lần và gợi ý trò khác.",
+     "Cùng vẽ một bức tranh, mỗi người thêm một nét theo lượt."
+    ]
+   },
+   "xem_lai": "\"Khi bị từ chối, con làm gì cho đỡ buồn?\"",
+   "viec_ve_nha": "Khi chưa muốn chơi, thử nói câu đã tập.",
+   "hay_nham": "Bố mẹ ép \"chơi với em đi\". Sửa: cho con chọn lúc chơi trong ngày.",
+   "xong_khi": "Con từ chối bằng lời, không xô đẩy hay bỏ đi im lặng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: một công trình chung",
+   "muc_tieu": "Bố mẹ quan sát con rủ chơi, chờ lượt và làm xong phần mình.",
+   "khoi_dong": "Con chọn trò khởi động đã chơi.",
+   "bai_moi": [
+    "Giới thiệu thử thách: xây một chiếc cầu cho xe đồ chơi đi qua.",
+    "Cả đội cùng được khi xe qua cầu, đổ thì cùng làm lại."
+   ],
+   "luyen": {
+    "ten": "Cầu cho xe",
+    "lam": [
+     "Một con rủ và nêu việc.",
+     "Các con chia vai, đặt mảnh lần lượt.",
+     "Cho xe chạy thử 3 lần, sửa chỗ yếu.",
+     "Bố mẹ ghi mỗi con một việc làm được."
+    ]
+   },
+   "xem_lai": "\"Bạn trong đội đã giúp con việc gì?\"",
+   "viec_ve_nha": "Kể cho một người lớn nghe cầu được xây thế nào.",
+   "hay_nham": "Chấm ai giỏi hơn. Sửa: chỉ kể việc từng con làm, so với buổi đầu của chính con.",
+   "xong_khi": "Có lời rủ, có lượt rõ và mỗi con làm xong phần mình.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nhìn từ chỗ người kia",
+   "muc_tieu": "Con hiểu người ngồi đối diện thấy khác mình.",
+   "khoi_dong": "Đặt một đồ chơi giữa bàn, mỗi người tả thứ mình thấy từ chỗ ngồi.",
+   "bai_moi": [
+    "Cùng một vật, hai chỗ ngồi thấy hai mặt.",
+    "Muốn biết người kia nghĩ gì thì hỏi, đừng đoán rồi làm."
+   ],
+   "luyen": {
+    "ten": "Vẽ theo lời",
+    "lam": [
+     "Hai người ngồi quay lưng vào nhau, mỗi người một tờ giấy.",
+     "Người chỉ dẫn tả 4 hình đơn giản, người kia vẽ.",
+     "So hai tờ, cùng tìm câu nào làm hiểu khác.",
+     "Đổi vai, người vẽ được hỏi lại."
+    ]
+   },
+   "xem_lai": "\"Câu nào của con giúp người kia vẽ đúng?\"",
+   "viec_ve_nha": "Hỏi một người trong nhà thích gì ở trò họ hay chơi.",
+   "hay_nham": "Chê \"vẽ sai rồi\". Sửa: nói \"để tả lại rõ hơn nhé\".",
+   "xong_khi": "Lượt sau hai hình giống nhau hơn hoặc con biết hỏi lại.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Gọi tên cảm xúc",
+   "muc_tieu": "Con đoán cảm xúc qua mặt và giọng, rồi hỏi lại.",
+   "khoi_dong": "Người lớn làm mặt vui, buồn, bực; các con đoán.",
+   "bai_moi": [
+    "Bốn từ dễ dùng: vui, buồn, bực, lo. Từ 7 tuổi thêm: ghen, ngại, thất vọng.",
+    "Đoán xong thì hỏi: \"Em đang bực à?\"",
+    "Mẫu câu: \"Con thấy ... vì ...\""
+   ],
+   "luyen": {
+    "ten": "Khăn chở bóng",
+    "lam": [
+     "Hai người cầm bốn góc khăn, đặt bóng lên.",
+     "Đi từ đầu phòng đến đầu kia mà bóng không rơi.",
+     "Bóng rơi thì mỗi người nói mình đang thấy gì, rồi đi lại.",
+     "Khó hơn: tung bóng lên và hứng 5 lần."
+    ]
+   },
+   "xem_lai": "\"Lúc bóng rơi, mặt người kia thế nào?\"",
+   "viec_ve_nha": "Đoán cảm xúc một người trong nhà rồi hỏi lại cho chắc.",
+   "hay_nham": "Nói thay cảm xúc của con. Sửa: hỏi và chấp nhận khi con bảo không phải.",
+   "xong_khi": "Con gọi được tên một cảm xúc của mình hoặc người kia.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Làm dịu khi đang bực",
+   "muc_tieu": "Con chọn một cách làm dịu và thử giữa trò khó.",
+   "khoi_dong": "Giả thổi nến, hít vào chậm rồi thổi ra dài, 3 lần.",
+   "bai_moi": [
+    "Bực là bình thường, đánh và ném thì không.",
+    "Ba cách để chọn: thở chậm, uống nước, xin nghỉ một lúc.",
+    "Mỗi con chỉ ra cách của mình trước khi chơi."
+   ],
+   "luyen": {
+    "ten": "Tháp cao",
+    "lam": [
+     "Cùng xếp tháp bằng hộp giấy, mỗi người đặt một hộp theo lượt.",
+     "Tháp đổ thì dừng, mỗi người làm cách dịu của mình.",
+     "Cùng nói một điều sẽ đổi rồi xếp lại.",
+     "Lượt sau thử cao thêm 2 hộp."
+    ]
+   },
+   "xem_lai": "\"Cách nào giúp con muốn chơi tiếp?\"",
+   "viec_ve_nha": "Tập cách làm dịu một lần lúc đang vui.",
+   "hay_nham": "Bảo \"có gì mà bực\". Sửa: nói \"đổ tiếc thật\", rồi mời con thở.",
+   "xong_khi": "Tháp đổ mà con dùng được cách dịu, có thể cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: đội chở kho báu",
+   "muc_tieu": "Bố mẹ quan sát con nghe nhau, giữ vai và nói cảm xúc.",
+   "khoi_dong": "Mỗi người nói hôm nay mình thấy thế nào.",
+   "bai_moi": [
+    "Thử thách: chở 5 món đồ qua phòng bằng khăn, không chạm tay vào đồ.",
+    "Trước khi đi, cả đội nói cách làm."
+   ],
+   "luyen": {
+    "ten": "Chở kho báu",
+    "lam": [
+     "Chia vai: người chỉ đường, người xếp đồ.",
+     "Chở lần lượt, rơi thì nhặt về chỗ đầu.",
+     "Giữa chừng đổi vai.",
+     "Cả đội đếm số món đã đến nơi."
+    ]
+   },
+   "xem_lai": "\"Có lúc nào con thấy người kia buồn hay vui không?\"",
+   "viec_ve_nha": "Cảm ơn người cùng đội vì một việc cụ thể.",
+   "hay_nham": "Người lớn nhắc liên tục. Sửa: chờ khoảng 10 giây để các con tự nói với nhau.",
+   "xong_khi": "Con nghe hết lời người kia và làm xong vai của mình.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Đặt luật chung",
+   "muc_tieu": "Các con thống nhất 2–3 luật trước khi chơi.",
+   "khoi_dong": "Chơi trò đang thích mà không có luật trong 1 phút, xem vướng gì.",
+   "bai_moi": [
+    "Luật ngắn, cả hai đồng ý.",
+    "Đồ chung thì chia lượt; đồ riêng thì phải hỏi.",
+    "Em nhỏ có luật dễ hơn cũng là công bằng."
+   ],
+   "luyen": {
+    "ten": "Thành phố giấy",
+    "lam": [
+     "Nói 2 luật, vẽ hình nhắc lên giấy.",
+     "Cùng vẽ đường, nhà, cây trên một tờ lớn với hộp bút chung.",
+     "Muốn lấy bút đang dùng thì hỏi và chờ.",
+     "Xong thì sửa một luật chưa hợp."
+    ]
+   },
+   "xem_lai": "\"Luật nào giúp đỡ giành nhất?\"",
+   "viec_ve_nha": "Cùng đặt một luật cho một món đồ hay giành.",
+   "hay_nham": "Con lớn đặt luật có lợi cho mình. Sửa: con nhỏ được đồng ý hoặc xin đổi từng luật.",
+   "xong_khi": "Có 2 luật được cả hai gật đầu.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Dừng, nói, nghĩ cách",
+   "muc_tieu": "Con đi qua ba bước khi có chuyện.",
+   "khoi_dong": "Trò tượng: có tiếng vỗ tay thì đứng yên.",
+   "bai_moi": [
+    "Dừng tay và làm dịu.",
+    "Mỗi người nói một lần mình muốn gì, người kia nhắc lại.",
+    "Nghĩ 2–3 cách, chưa chê cách nào."
+   ],
+   "luyen": {
+    "ten": "Thú bông giành xe",
+    "lam": [
+     "Người lớn diễn hai con thú giành một chiếc xe.",
+     "Các con giúp thú dừng và nói mong muốn.",
+     "Cùng nghĩ 3 cách cho chúng.",
+     "Diễn lại một chuyện thật, nếu các con muốn kể."
+    ]
+   },
+   "xem_lai": "\"Bước nào con thấy khó?\"",
+   "viec_ve_nha": "Dán hình ba bước ở chỗ hay chơi.",
+   "hay_nham": "Tìm xem ai sai trước. Sửa: hỏi \"giờ mỗi con muốn gì\".",
+   "xong_khi": "Các con nghĩ được ít nhất 2 cách.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Thử cách đã chọn",
+   "muc_tieu": "Con chọn một cách, thử và đổi nếu chưa ổn.",
+   "khoi_dong": "Nắm tay thành vòng, cùng nâng tất cuộn bằng mu bàn tay.",
+   "bai_moi": [
+    "Chọn cách cả hai chịu được: chia lượt, làm chung, đổi món.",
+    "Thử vài phút rồi hỏi \"ổn chưa\".",
+    "Giúp người kia bằng cách gợi ý, không làm thay."
+   ],
+   "luyen": {
+    "ten": "Gỡ nút nhẹ",
+    "lam": [
+     "Hai hoặc ba người nắm tay bắt chéo nhau, có người lớn thì càng vui.",
+     "Bàn cách bước qua, xoay người để gỡ mà cố không buông tay.",
+     "Ai mỏi thì được buông và làm lại.",
+     "Nhà chỉ có hai người thì cùng gỡ một đoạn dây rối to trên bàn."
+    ]
+   },
+   "xem_lai": "\"Cách đầu có được không, mình đã đổi gì?\"",
+   "viec_ve_nha": "Khi vướng thật, thử một cách đã nghĩ.",
+   "hay_nham": "Kéo tay mạnh để gỡ cho nhanh. Sửa: đi chậm, kêu đau là dừng ngay.",
+   "xong_khi": "Các con thử ít nhất một cách và nói được nó ổn hay chưa.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: trò do các con bày",
+   "muc_tieu": "Các con tự chọn trò, đặt luật và gỡ chỗ vướng.",
+   "khoi_dong": "Mỗi con chọn một trò cũ, cùng quyết trò nào làm trước.",
+   "bai_moi": [
+    "Thử thách: tự nghĩ một trò cả đội cùng được, có một mục tiêu đếm được.",
+    "Từ 9 tuổi: nghĩ cách để người nhỏ hơn cũng có việc thật."
+   ],
+   "luyen": {
+    "ten": "Trò của đội mình",
+    "lam": [
+     "Đặt tên trò và mục tiêu, như chuyền bóng 10 lần không rơi.",
+     "Đặt luật và chia vai.",
+     "Chơi thử, vướng thì dùng ba bước.",
+     "Dạy trò đó cho một người lớn."
+    ]
+   },
+   "xem_lai": "\"So với buổi đầu, con làm được thêm điều gì?\"",
+   "viec_ve_nha": "Chơi lại trò của đội trong tuần.",
+   "hay_nham": "Bố mẹ sửa trò cho hay hơn. Sửa: chơi đúng luật các con đặt, chỉ chặn khi không an toàn.",
+   "xong_khi": "Trò có mục tiêu, luật, vai và các con chơi hết một lượt.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Fun with Sisters and Brothers, Đại học Illinois",
+   "vai_tro": "chinh",
+   "link": "https://funwithsistersandbrothers.org/welcome/",
+   "lay_gi": "Thứ tự: chơi vui cùng nhau, góc nhìn, cảm xúc và làm dịu, giải quyết mâu thuẫn; mỗi tuần một bài."
+  },
+  {
+   "ten": "More Fun with Sisters and Brothers, nghiên cứu của Kennedy và Kramer 2008",
+   "vai_tro": "doi_chieu",
+   "link": "https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/d/3128/files/2023/02/Kennedy-Kramer-2008.pdf",
+   "lay_gi": "Rủ chơi, nhận lời, từ chối; 5 buổi 1 giờ cho trẻ 4–8 tuổi."
+  },
+  {
+   "ten": "Cooperative Movement Challenges, The PE Dept",
+   "vai_tro": "doi_chieu",
+   "link": "https://thepedept.com/lessons/reception/outdoor-adventurous-activities/cooperative-movement-challenges",
+   "lay_gi": "6 bài hợp tác 30–45 phút: làm đôi, chuyển đồ chung."
+  },
+  {
+   "ten": "Cooperative Games, kế hoạch bài dạy lớp 6",
+   "vai_tro": "doi_chieu",
+   "link": "https://amandabjorge.weebly.com/uploads/3/0/1/3/30131037/cooperative_games_unit_plan_grade_6.pdf",
+   "lay_gi": "8 bài 30 phút; ý trò gỡ nút và giữ vật không rơi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Trang giới thiệu Fun with Sisters and Brothers",
+   "link": "https://funwithsistersandbrothers.org/"
+  }
+ ],
+ "ai_soan": "Toàn bộ trò chơi, câu mẫu, chia 12 buổi, số phút, cách chơi cho con một và phần An toàn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Có em dưới 3 tuổi trong nhà thì cất mảnh nhỏ, pin, nam châm.",
+   "Dọn chỗ trống, tránh góc bàn nhọn, đồ dễ vỡ và sàn trơn.",
+   "Không trùm đầu, không buộc tay chân, không leo lên ghế để chơi.",
+   "Khen việc cả đội làm được, không khen con này để chê con kia.",
+   "Ai cũng được nói \"dừng\" và được nghỉ."
+  ],
+  "dung_khi": [
+   "Đánh, cắn, xô hoặc ném đồ: tách ra ngay, xem có ai đau.",
+   "Một con luôn bị giành phần hoặc tỏ ra sợ anh chị em: dừng, nghe riêng từng con.",
+   "Con mệt, đói, cáu: nghỉ, chơi lúc khác.",
+   "Con đập đầu mạnh, bất tỉnh, khó thở hoặc nghi gãy xương: gọi 115.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: đưa con gặp bác sĩ hoặc người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Người lớn ở gần và nghe được. Con lớn cùng chơi, không phải người trông em."
+ },
+ "kiem_nguon": "Khóa chính bản trên mạng có 4 bài theo tuần cho nhà có con 4–8 tuổi, không ghi số phút và không có trò cụ thể. Giáo án nối mỗi chủ đề với trò cùng thắng, gộp thành 12 buổi và mở rộng tới 12 tuổi. Phần 9–12 tuổi là áp tuổi liền kề. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

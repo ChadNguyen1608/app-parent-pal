@@ -1,0 +1,558 @@
+{
+ "ma": "GA-HD02-15-mac-dinh-1",
+ "bien_the": "HD02-15:mac_dinh",
+ "ten": "Trò chơi dừng, đi và đổi luật, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con làm theo tín hiệu: đi, dừng, vỗ, giậm. Rồi luật bị đảo, con phải hãm thói quen cũ và làm theo luật mới.",
+  "lich_su": "Đèn đỏ đèn xanh là trò quen ở nhiều nơi. Các nhà nghiên cứu gắn với Đại học Oregon State dựng nó thành chương trình Red Light, Purple Light cho mẫu giáo.",
+  "vi_sao": "Con tập nghe kỹ, dừng đúng lúc và đổi theo luật mới trong khi chơi.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy màu, hộp nhựa làm trống, vài món đồ nhỏ nhiều màu, khoảng trống 2 x 3 m.",
+    "choi_voi": "2–4 người, có người lớn làm quản trò."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–4": 2,
+    "5–9": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–4": 3,
+    "5–9": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–4": 5,
+    "5–9": 8
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "3–4": 2,
+    "5–9": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 4,
+   "phut": 12,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chơi chậm, 2 tín hiệu là đủ. Số lần đạt chỉ để tham khảo."
+  },
+  {
+   "tu": 5,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chơi nhanh dần, thêm tín hiệu và đảo luật."
+  }
+ ],
+ "qua_som": "Con đúng gần hết từ sớm thì sang chặng sau. Còn khó thì chơi lại chặng đó thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đi và dừng theo tín hiệu",
+   "giai_doan": "HD02-15:mac_dinh#1",
+   "muc_tieu": "Con đi khi có tín hiệu đi và dừng khi có tín hiệu dừng.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Nhảy theo nhạc, nhạc tắt thì đứng yên. Không ai bị loại.",
+   "xong_khi": "Con dừng đúng ít nhất 7 trong 10 tín hiệu."
+  },
+  {
+   "so": 2,
+   "ten": "Đảo luật",
+   "giai_doan": "HD02-15:mac_dinh#2",
+   "muc_tieu": "Con làm được luật ngược sau khi đã quen luật thường.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Làm này, làm nọ: nghe \"làm này\" thì bắt chước, \"làm nọ\" thì đứng yên.",
+   "xong_khi": "Từ 5 tuổi: đúng ít nhất 6 trong 10 lệnh ngược. Trẻ 3–4 tuổi: đúng ít nhất 2 lệnh."
+  },
+  {
+   "so": 3,
+   "ten": "Thêm dấu hiệu, thêm nhịp",
+   "giai_doan": "HD02-15:mac_dinh#3",
+   "muc_tieu": "Con theo được 3 tín hiệu và nhịp do người chơi dẫn.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Simon nói: chỉ làm khi câu bắt đầu bằng \"Simon nói\". Không loại ai.",
+   "xong_khi": "Con giữ được 3 tín hiệu qua 10 lượt, đúng ít nhất 7 lượt."
+  },
+  {
+   "so": 4,
+   "ten": "Phân loại và con làm quản trò",
+   "giai_doan": "HD02-15:mac_dinh#4",
+   "muc_tieu": "Con đổi được cách phân loại giữa chừng và tự ra luật.",
+   "buoi": [
+    13,
+    16
+   ],
+   "buoi_choi": "Đoán luật của tôi: một người xếp đồ theo một đặc điểm, người kia đoán.",
+   "xong_khi": "Con đổi cách xếp khi được báo và tự ra một trò có luật ngược."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Đèn đỏ, đèn xanh",
+   "muc_tieu": "Con đi và dừng theo lời gọi.",
+   "khoi_dong": "Cùng vỗ tay theo một bài hát ngắn quen thuộc.",
+   "bai_moi": [
+    "\"Đèn xanh\" thì đi, \"đèn đỏ\" thì đứng yên.",
+    "Lỡ đi tiếp thì cười rồi chơi tiếp, không ai bị loại."
+   ],
+   "luyen": {
+    "ten": "Về đích",
+    "lam": [
+     "Bố mẹ làm mẫu: đi, rồi dừng hẳn.",
+     "Con đi chậm từ cách 3 bước, bố mẹ gọi 10 lượt.",
+     "Đổi vai: con gọi, bố mẹ đi."
+    ]
+   },
+   "xem_lai": "Con làm gì để dừng kịp?",
+   "viec_ve_nha": "Chơi 3 lượt trên đường từ phòng này sang phòng khác.",
+   "hay_nham": "Bố mẹ gọi dồn dập. Sửa: đợi 2–3 giây giữa hai lệnh.",
+   "xong_khi": "Con dừng được khi nghe \"đèn đỏ\".",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đèn bằng giấy màu",
+   "muc_tieu": "Con làm theo màu nhìn thấy, không cần nghe lời gọi.",
+   "khoi_dong": "Tìm trong nhà 2 đồ màu xanh và 2 đồ màu đỏ.",
+   "bai_moi": [
+    "Giơ giấy xanh là đi, giơ giấy đỏ là đứng.",
+    "Mắt nhìn người giơ giấy, miệng người đó im lặng."
+   ],
+   "luyen": {
+    "ten": "Nhìn thẻ mà đi",
+    "lam": [
+     "Con nói lại màu nào làm gì.",
+     "Bố mẹ giơ thẻ, đổi 10 lượt, chậm trước.",
+     "Con cầm thẻ, bố mẹ đi."
+    ]
+   },
+   "xem_lai": "Nhìn màu và nghe lời, cái nào dễ hơn?",
+   "viec_ve_nha": "Con tô hai thẻ màu mới để dành.",
+   "hay_nham": "Giơ thẻ khuất tầm mắt. Sửa: đứng ngay trước mặt con, thẻ ngang mắt.",
+   "xong_khi": "Con theo đúng thẻ màu phần lớn các lượt.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đóng băng",
+   "muc_tieu": "Con đứng yên như tượng khi nhạc tắt, giữ 3 giây.",
+   "khoi_dong": "Lắc người, giậm chân tại chỗ.",
+   "bai_moi": [
+    "Nhạc chạy thì nhảy, nhạc tắt thì đứng yên.",
+    "Giữ tượng 3 giây, trẻ lớn giữ 5 giây."
+   ],
+   "luyen": {
+    "ten": "Tượng đá",
+    "lam": [
+     "Mở nhạc hoặc bố mẹ tự hát, rồi ngừng bất chợt.",
+     "Con giữ tư thế, bố mẹ đếm chậm.",
+     "Chơi 8 lượt, mỗi lượt con chọn một kiểu tượng."
+    ]
+   },
+   "xem_lai": "Lúc nào khó đứng yên nhất?",
+   "viec_ve_nha": "Chơi 3 lượt đóng băng trước giờ tắm.",
+   "hay_nham": "Bắt đứng một chân ngay từ đầu. Sửa: hai chân trước, vững rồi mới đổi dáng.",
+   "xong_khi": "Con giữ yên được 3 giây ít nhất 5 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra: tín hiệu đi dừng",
+   "muc_tieu": "Con theo đúng cả lời gọi và thẻ màu.",
+   "khoi_dong": "Con chọn trò khởi động yêu thích.",
+   "bai_moi": [
+    "Lần này đổi xen kẽ: lúc gọi, lúc giơ thẻ.",
+    "Bố mẹ chỉ đếm, không nhắc."
+   ],
+   "luyen": {
+    "ten": "Mười tín hiệu",
+    "lam": [
+     "Con nhắc lại luật.",
+     "Bố mẹ phát 10 tín hiệu xen lời và thẻ.",
+     "Đếm số lần đúng ngay và số lần con tự sửa."
+    ]
+   },
+   "xem_lai": "Con thấy mình giỏi ở chỗ nào?",
+   "viec_ve_nha": "Con làm quản trò cho một người nhà.",
+   "hay_nham": "Bố mẹ nhắc trước khi con kịp nghĩ. Sửa: đợi 2 giây, ghi lại đúng điều con làm.",
+   "xong_khi": "Con đúng hoặc tự sửa ít nhất 7 trong 10 tín hiệu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Ngày ngược đời",
+   "muc_tieu": "Con đứng khi thấy xanh và đi khi thấy đỏ.",
+   "khoi_dong": "Chơi một lượt ngắn theo luật cũ.",
+   "bai_moi": [
+    "Hôm nay đổi: đỏ là đi, xanh là đứng.",
+    "Nói to luật mới trước khi chơi."
+   ],
+   "luyen": {
+    "ten": "Đỏ đi xanh đứng",
+    "lam": [
+     "Con nhắc lại luật mới.",
+     "Chơi 6 lượt thật chậm.",
+     "Dừng, hỏi luật, rồi chơi thêm 6 lượt."
+    ]
+   },
+   "xem_lai": "Lúc nào con quên luật mới?",
+   "viec_ve_nha": "Kể cho người nhà luật ngược hôm nay.",
+   "hay_nham": "Con làm theo luật cũ rồi nản. Sửa: bảo đó là chỗ khó thật, nói lại luật và chậm lại.",
+   "xong_khi": "Con làm đúng luật ngược ít nhất 3 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Vỗ và giậm",
+   "muc_tieu": "Con gắn hai màu mới với hai động tác và đổi chỗ.",
+   "khoi_dong": "Tập riêng 5 cái vỗ tay, 5 cái giậm chân.",
+   "bai_moi": [
+    "Tròn xanh dương là vỗ, tròn cam là giậm.",
+    "Khi đã quen thì đổi ngược hai động tác."
+   ],
+   "luyen": {
+    "ten": "Hai vòng tròn",
+    "lam": [
+     "Con giúp cắt hoặc tô hai vòng tròn.",
+     "Bố mẹ giơ 8 lượt theo luật thường.",
+     "Đổi luật, giơ 8 lượt.",
+     "Con giơ, bố mẹ làm."
+    ]
+   },
+   "xem_lai": "Lượt trước hay lượt sau khó hơn?",
+   "viec_ve_nha": "Con nghĩ một cặp màu và động tác mới.",
+   "hay_nham": "Đổi luật khi con chưa quen luật đầu. Sửa: đúng khoảng 6 trên 8 mới đổi.",
+   "xong_khi": "Con làm được cả hai luật, mỗi luật ít nhất 5 lượt đúng.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Giả vờ ngủ",
+   "muc_tieu": "Con làm ngược: gọi dậy thì ngủ, gọi ngủ thì dậy.",
+   "khoi_dong": "Vươn vai, ngáp thật to.",
+   "bai_moi": [
+    "Luật thường: \"ngủ\" thì nằm, \"dậy\" thì ngồi.",
+    "Luật ngược đổi lại, đứng lên ngồi xuống từ từ."
+   ],
+   "luyen": {
+    "ten": "Ngủ ngược",
+    "lam": [
+     "Trải thảm, bỏ đồ cứng xung quanh.",
+     "Chơi 6 lượt luật thường.",
+     "Chơi 6 lượt luật ngược, thêm một con thú để bắt chước khi dậy."
+    ]
+   },
+   "xem_lai": "Con nhắc mình bằng cách nào?",
+   "viec_ve_nha": "Chơi 3 lượt trước khi dọn giường.",
+   "hay_nham": "Con nhào mạnh xuống sàn. Sửa: luật là hạ người từ từ, ai nhanh không được tính.",
+   "xong_khi": "Từ 5 tuổi đúng ít nhất 4 trong 6 lượt ngược; trẻ 3–4 tuổi đúng ít nhất 1.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra: làm ngược lệnh",
+   "muc_tieu": "Con chạm ngược chỗ bố mẹ nói.",
+   "khoi_dong": "Cùng chỉ đầu, ngón chân, gối, vai.",
+   "bai_moi": [
+    "Nói \"chạm đầu\" thì chạm ngón chân, và ngược lại.",
+    "Trẻ từ 7 tuổi thêm cặp gối và vai."
+   ],
+   "luyen": {
+    "ten": "Mười lệnh ngược",
+    "lam": [
+     "Tập thử 2 lệnh cho hiểu.",
+     "Đọc 10 lệnh, thứ tự trộn lẫn.",
+     "Đếm đúng ngay, tự sửa và nhầm. Ghi để so với chính con sau này."
+    ]
+   },
+   "xem_lai": "Lệnh nào hay đánh lừa con?",
+   "viec_ve_nha": "Con đố lại bố mẹ 5 lệnh ngược.",
+   "hay_nham": "Coi số lần nhầm là kém. Sửa: đây là trò chơi, trẻ càng nhỏ càng hay nhầm.",
+   "xong_khi": "Con chơi hết 10 lệnh. Từ 5 tuổi đúng hoặc tự sửa từ 6 lệnh, trẻ 3–4 tuổi từ 2 lệnh.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Ba đèn",
+   "muc_tieu": "Con nhớ thêm đèn vàng là đi chậm.",
+   "khoi_dong": "Đi nhanh, đi chậm quanh phòng.",
+   "bai_moi": [
+    "Xanh đi, đỏ đứng, vàng đi như rùa.",
+    "Thêm từng đèn một, quen mới thêm."
+   ],
+   "luyen": {
+    "ten": "Ba màu trên đường",
+    "lam": [
+     "Con nói lại 3 luật bằng tay chỉ.",
+     "Chơi 10 lượt bằng thẻ màu.",
+     "Từ 6 tuổi: đổi nghĩa của thẻ vàng thành đi lùi một bước."
+    ]
+   },
+   "xem_lai": "Con hay quên đèn nào?",
+   "viec_ve_nha": "Con vẽ 3 đèn và ghi hoặc vẽ động tác.",
+   "hay_nham": "Thêm nhiều màu một lúc. Sửa: quay về 2 màu, đúng rồi mới thêm.",
+   "xong_khi": "Con làm đúng đèn vàng ít nhất 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Nhạc trưởng",
+   "muc_tieu": "Con đổi to nhỏ, nhanh chậm theo tay người chỉ huy.",
+   "khoi_dong": "Vỗ nhẹ rồi vỗ to.",
+   "bai_moi": [
+    "Tay giơ cao là gõ to, hạ thấp là gõ khẽ.",
+    "Nắm tay lại là im hẳn."
+   ],
+   "luyen": {
+    "ten": "Dàn nhạc trong nhà",
+    "lam": [
+     "Dùng hộp nhựa, thìa gỗ hoặc vỗ tay.",
+     "Bố mẹ chỉ huy chậm, đổi 10 lần.",
+     "Đảo luật: tay cao là khẽ, tay thấp là to.",
+     "Con làm nhạc trưởng."
+    ]
+   },
+   "xem_lai": "Con nhìn vào đâu để biết lúc đổi?",
+   "viec_ve_nha": "Chỉ huy cả nhà vỗ tay một đoạn ngắn.",
+   "hay_nham": "Gõ quá to gây ồn và cáu. Sửa: dùng vỗ tay, đặt mức \"to nhất\" vừa phải.",
+   "xong_khi": "Con dừng ngay khi tay nắm lại ở ít nhất 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Nhịp trống",
+   "muc_tieu": "Con đổi cách đi theo tiếng trống.",
+   "khoi_dong": "Gõ tên mỗi người theo từng tiếng.",
+   "bai_moi": [
+    "Trống chậm thì bước dài, trống nhanh thì bước ngắn.",
+    "Trống ngừng thì đứng yên."
+   ],
+   "luyen": {
+    "ten": "Đi theo trống",
+    "lam": [
+     "Bố mẹ gõ đều trên hộp, con đi theo.",
+     "Đổi nhịp 8 lần, ngừng bất chợt 3 lần.",
+     "Từ 6 tuổi: nhanh thì đi chậm, chậm thì đi nhanh."
+    ]
+   },
+   "xem_lai": "Tai con nghe thấy gì trước khi đổi bước?",
+   "viec_ve_nha": "Gõ một nhịp ngắn cho bố mẹ bắt chước.",
+   "hay_nham": "Con chạy khi trống nhanh. Sửa: nhắc chỉ đi bộ, bước ngắn.",
+   "xong_khi": "Con đứng yên khi trống ngừng ít nhất 2 trong 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra: ba tín hiệu",
+   "muc_tieu": "Con giữ 3 tín hiệu trong một lượt chơi dài.",
+   "khoi_dong": "Con chọn nhạc cụ hoặc thẻ màu muốn dùng.",
+   "bai_moi": [
+    "Dùng lại 3 đèn hoặc 3 tín hiệu trống con thích.",
+    "Bố mẹ giữ nhịp đều, không cố gài."
+   ],
+   "luyen": {
+    "ten": "Đường đua ba luật",
+    "lam": [
+     "Con giải thích 3 luật cho bố mẹ.",
+     "Chơi 10 lượt.",
+     "Đếm lượt đúng, rồi để con tự nhận xét."
+    ]
+   },
+   "xem_lai": "Luật nào giờ đã dễ?",
+   "viec_ve_nha": "Dạy luật ba đèn cho một người khác.",
+   "hay_nham": "Tăng tốc lúc kiểm tra. Sửa: giữ nhịp như các buổi trước.",
+   "xong_khi": "Con đúng ít nhất 7 trong 10 lượt.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 4,
+   "ten": "Xếp theo màu, rồi theo hình",
+   "muc_tieu": "Con xếp đồ theo màu, sau đó đổi sang hình.",
+   "khoi_dong": "Đi tìm 12 món nhỏ, đủ to để không nuốt được.",
+   "bai_moi": [
+    "Một nhóm đồ có thể chia theo nhiều cách.",
+    "Nghe \"đổi\" thì bỏ cách cũ."
+   ],
+   "luyen": {
+    "ten": "Hai rổ đổi luật",
+    "lam": [
+     "Xếp 12 món theo màu.",
+     "Bố mẹ nói \"đổi\", xếp lại theo hình hoặc cỡ.",
+     "Trộn thẻ, đưa từng món, gọi \"màu\" hoặc \"hình\" cho từng món."
+    ]
+   },
+   "xem_lai": "Con đổi cách nghĩ thế nào?",
+   "viec_ve_nha": "Giúp phân loại tất hoặc thìa đũa theo hai cách.",
+   "hay_nham": "Đưa đồ quá nhanh. Sửa: đợi con đặt xong mới đưa món tiếp.",
+   "xong_khi": "Con xếp đúng theo cả hai cách.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 4,
+   "ten": "Simon đổi luật",
+   "muc_tieu": "Con chuyển được giữa nghe lời và làm ngược.",
+   "khoi_dong": "Chơi 4 lệnh Simon nói quen thuộc.",
+   "bai_moi": [
+    "Có \"Simon nói\" thì làm, không có thì đứng yên.",
+    "Khi bố mẹ đội mũ, đảo lại: có \"Simon nói\" thì đứng yên."
+   ],
+   "luyen": {
+    "ten": "Chiếc mũ đổi luật",
+    "lam": [
+     "Chơi 8 lệnh không đội mũ.",
+     "Đội mũ, nói rõ luật mới, chơi 8 lệnh.",
+     "Từ 6 tuổi: đội và bỏ mũ bất chợt, chơi 8 lệnh."
+    ]
+   },
+   "xem_lai": "Chiếc mũ bảo con làm gì?",
+   "viec_ve_nha": "Chọn đồ làm dấu đổi luật cho lần sau.",
+   "hay_nham": "Bố mẹ đổi luật mà không báo bằng dấu rõ. Sửa: đội mũ chậm, ngay trước mặt con.",
+   "xong_khi": "Con làm đúng ít nhất 5 trong 8 lệnh ở mỗi luật.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Con làm quản trò",
+   "muc_tieu": "Con đặt luật, làm mẫu và đổi một luật.",
+   "khoi_dong": "Kể tên các trò đã chơi.",
+   "bai_moi": [
+    "Luật ngắn: một tín hiệu, một động tác.",
+    "Quản trò nói luật, làm mẫu, rồi mới bắt đầu."
+   ],
+   "luyen": {
+    "ten": "Trò của con",
+    "lam": [
+     "Con chọn 2 tín hiệu và 2 động tác an toàn.",
+     "Con làm quản trò 8 lượt.",
+     "Con đảo một luật và chơi thêm 6 lượt."
+    ]
+   },
+   "xem_lai": "Làm quản trò khó ở đâu?",
+   "viec_ve_nha": "Đặt tên và vẽ trò của con.",
+   "hay_nham": "Bố mẹ sửa luật của con. Sửa: chỉ ngăn khi không an toàn, còn lại cứ chơi theo.",
+   "xong_khi": "Con giải thích được luật và đổi được một luật.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Kiểm tra cuối đợt",
+   "muc_tieu": "Con đổi luật giữa chừng và so với chính mình lúc đầu.",
+   "khoi_dong": "Con chọn một trò yêu thích nhất.",
+   "bai_moi": [
+    "Làm lại trò 10 lệnh ngược, thêm đảo luật giữa chừng nếu từ 7 tuổi.",
+    "So với lần ghi ở Buổi 8, không so với trẻ khác."
+   ],
+   "luyen": {
+    "ten": "Làm ngược lần hai",
+    "lam": [
+     "Nhắc luật, tập thử 2 lệnh.",
+     "Đọc 10 lệnh, trẻ từ 7 tuổi đảo luật sau lệnh thứ 5.",
+     "Xem lại ghi chép cũ và nói một điều con tiến bộ hoặc còn khó."
+    ]
+   },
+   "xem_lai": "Con muốn chơi tiếp trò nào?",
+   "viec_ve_nha": "Chọn 1 trò làm trò quen của cả nhà.",
+   "hay_nham": "Chỉ nhìn con số. Sửa: để ý cả việc con tự sửa và chịu chơi tiếp.",
+   "xong_khi": "Con làm hết bài và bố mẹ ghi được một thay đổi nhìn thấy.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Red Light, Purple Light, tóm tắt của What Works Clearinghouse",
+   "vai_tro": "chinh",
+   "link": "https://ies.ed.gov/ncee/WWC/Docs/InterventionReports/WWC_red-light-purple-light-brief.pdf",
+   "lay_gi": "16 buổi, 2 buổi mỗi tuần, tín hiệu đơn rồi đảo và thêm tín hiệu, trẻ làm quản trò."
+  },
+  {
+   "ten": "Red Light, Purple Light, Blueprints for Healthy Youth Development",
+   "vai_tro": "doi_chieu",
+   "link": "https://blueprintsprograms.org/programs/1500999999/red-light-purple-light-a-self-regulation-intervention/print",
+   "lay_gi": "Tuổi 3–5, 15–20 phút, tên các trò: đóng băng, giả ngủ, nhạc trưởng, nhịp trống."
+  },
+  {
+   "ten": "Executive Function Activities 5–7, Harvard Center on the Developing Child",
+   "vai_tro": "doi_chieu",
+   "link": "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Executive-Function-Activities-for-5-to-7-year-olds.pdf",
+   "lay_gi": "Simon nói, làm này làm nọ, đoán luật, chọn mức khó vừa sức."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Red Light, Purple Light, Oregon State University",
+   "link": "https://health.oregonstate.edu/research/kreadiness/intervention"
+  }
+ ],
+ "ai_soan": "Luật cụ thể, số lượt, chia 4 chặng, trò phân loại và Simon trong từng buổi, buổi kiểm tra, phút theo tuổi. Các trò theo chương trình được viết lại cho chơi ở nhà.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bỏ đồ sắc, cạnh bàn, dây điện khỏi chỗ chơi.",
+   "Đi chân trần hoặc giày đế bám, không đi tất trên sàn trơn.",
+   "Đứng cách tường và cách nhau ít nhất một sải tay.",
+   "Không loại người thua, không trêu khi con nhầm.",
+   "Đồ phân loại phải to, nhất là khi có em bé ở gần."
+  ],
+  "dung_khi": [
+   "Con đau cổ chân, đi khập khiễng: nghỉ chơi; sưng hoặc không đứng được thì đi khám.",
+   "Con mệt, cáu, khóc hoặc đùa xô đẩy.",
+   "Ngã đập đầu mà bất tỉnh, nôn, lơ mơ, khó thở hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Dọn chỗ chơi trước khi bắt đầu. Chơi trong nhà thì đi bộ, không chạy."
+ },
+ "kiem_nguon": "Khóa chính có 16 buổi, 2 buổi mỗi tuần, khoảng 15–20 phút cho mẫu giáo 3–5 tuổi, nhưng không công bố trò của từng buổi. Thứ tự từ tín hiệu đơn đến đảo luật theo khóa chính; phần 6–9 tuổi dựa hướng dẫn của Harvard. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

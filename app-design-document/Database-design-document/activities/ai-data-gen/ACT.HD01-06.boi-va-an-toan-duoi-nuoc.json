@@ -1,0 +1,720 @@
+{
+ "ma": "GA-HD01-06-hoc-1",
+ "bien_the": "HD01-06:hoc",
+ "ten": "Bơi và an toàn dưới nước, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con học ở bể bơi, có thầy dạy: vào ra nước, thở, nổi, lướt, đạp chân rồi bơi khoảng 10 m. Con cũng học kêu cứu và không nhảy xuống cứu người.",
+  "lich_su": "Người ta đã bơi từ rất lâu. Một hang đá ở Ai Cập có hình người trông như đang bơi, vẽ khoảng 6.000 đến 9.000 năm trước, dù giới nghiên cứu chưa thống nhất ý nghĩa.",
+  "vi_sao": "Biết nổi và bơi giúp giảm nguy cơ đuối nước. Học bơi không làm hết nguy cơ, người lớn vẫn phải trông sát.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đồ bơi vừa người, kính, mũ bơi, khăn, nước uống. Phao hỗ trợ theo thầy dặn. Đi sông, hồ, biển thì cần áo phao vừa người.",
+    "choi_voi": "Thầy dạy bơi; bố mẹ ngồi bờ nhìn con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động trên cạn",
+   "phut": {
+    "4–6": 5,
+    "7–11": 7,
+    "12–18": 7
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 10,
+    "7–11": 10,
+    "12–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập dưới nước",
+   "phut": {
+    "4–6": 18,
+    "7–11": 20,
+    "12–18": 20
+   }
+  },
+  {
+   "phan": "Lên bờ, xem lại",
+   "phut": {
+    "4–6": 7,
+    "7–11": 8,
+    "12–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 14,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Dưới nước khoảng 25–30 phút. Rét run thì lên sớm."
+  },
+  {
+   "tu": 7,
+   "den": 11,
+   "phut": 45,
+   "phut_it_nhat": 35,
+   "tuan_moi_chang": 10,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Dưới nước khoảng 30–35 phút."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 35,
+   "tuan_moi_chang": 8,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bơi chưa được thì vẫn bắt đầu từ buổi 1, lớp cùng tuổi."
+  }
+ ],
+ "qua_som": "Thầy xác nhận con làm chắc thì sang bài sau. Nhiều con cần vài buổi cho một bài, cứ ở lại; không vội.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen nước",
+   "giai_doan": "HD01-06:hoc#1",
+   "muc_tieu": "Con tự vào ra bể, đi 5 m ba hướng, nổi rồi đứng lên, lướt ngắn và nói được 2 luật bể.",
+   "buoi": [
+    1,
+    8
+   ],
+   "buoi_choi": "Vào bể nông cùng bố mẹ biết bơi, trong tầm tay: đi trong nước, thổi bong bóng, ôn việc thầy đã dạy.",
+   "xong_khi": "Con làm được buổi kiểm tra 8 với thầy đứng sát: nổi ngửa rồi tự đứng lên, lướt sấp, nói 2 luật."
+  },
+  {
+   "so": 2,
+   "ten": "Nổi vững và bơi được 10 m",
+   "giai_doan": "HD01-06:hoc#2",
+   "muc_tieu": "Con nổi không đỡ, xoay lật, quay về thành bể, bơi 10 m sấp và ngửa; biết cách giúp người từ trên bờ.",
+   "buoi": [
+    9,
+    21
+   ],
+   "buoi_choi": "Đi bể cùng bố mẹ biết bơi: ôn nổi ngửa, đạp chân, quay về thành. Con chưa biết bơi luôn trong tầm tay.",
+   "xong_khi": "Con làm được buổi kiểm tra 21: bơi 10 m không phao, nổi ngửa 10 giây, quay về thành, nói đúng cách gọi giúp."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Luật bể, xuống và lên bờ",
+   "muc_tieu": "Con xuống, lên bể bằng bậc thang và nói được 2 luật bể.",
+   "khoi_dong": "Trên bờ: xoay vai, cổ tay, cổ chân. Cùng bố mẹ chỉ chỗ thầy đứng và chỗ cứu hộ ngồi.",
+   "bai_moi": [
+    "Chỉ xuống nước khi thầy hoặc người lớn cho phép.",
+    "Đi chậm trên thành bể, không xô đẩy.",
+    "Xuống bậc thang thì quay mặt vào thành, tay vịn chắc."
+   ],
+   "luyen": {
+    "ten": "Xuống rồi lên",
+    "lam": [
+     "Con ngồi mép bể, đá chân nhẹ trong nước, thầy ngồi sát.",
+     "Con vịn thang xuống chỗ nông, đứng vững rồi lên. Làm 3 lần.",
+     "Con nói lại 2 luật cho thầy nghe."
+    ]
+   },
+   "xem_lai": "Trước khi xuống nước con phải làm gì?",
+   "viec_ve_nha": "Con vẽ một luật bể bơi, dán cạnh túi đồ bơi.",
+   "hay_nham": "Nhảy ào xuống vì thích. Sửa: tập câu \"Con xuống được chưa?\" rồi mới bước.",
+   "xong_khi": "Con xuống, lên đủ 3 lần bằng thang và nói được 2 luật.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đi trong nước ba hướng",
+   "muc_tieu": "Con đi tới, đi lùi, đi ngang, mỗi hướng 5 m ở chỗ đứng được.",
+   "khoi_dong": "Trên bờ: giậm chân, vung tay, bước ngang như cua.",
+   "bai_moi": [
+    "Nước đẩy người nên bước chậm hơn trên cạn.",
+    "Hai tay gạt nước giúp giữ thăng bằng.",
+    "Mất thăng bằng thì đứng hai chân xuống trước."
+   ],
+   "luyen": {
+    "ten": "Đi như cua, đi giật lùi",
+    "lam": [
+     "Đi tới 5 m, tay vịn thành.",
+     "Đi ngang, rồi đi lùi 5 m, thầy đi bên cạnh.",
+     "Thử lại một hướng không vịn thành."
+    ]
+   },
+   "xem_lai": "Đi hướng nào khó nhất?",
+   "viec_ve_nha": "Ở nhà, con tập bước ngang và bước lùi trên sàn khô, giữ thăng bằng.",
+   "hay_nham": "Nhón chân, ngửa người ra sau nên trượt. Sửa: đặt cả bàn chân, người hơi ngả về trước.",
+   "xong_khi": "Con đi đủ 5 m mỗi hướng, không cần bế.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nước lên mặt và thổi bong bóng",
+   "muc_tieu": "Con vốc nước rửa mặt, chịu nước dội đầu và thổi bong bóng ít nhất 1 lần.",
+   "khoi_dong": "Trên bờ: phồng má, chúm môi thổi nhẹ vào lòng bàn tay.",
+   "bai_moi": [
+    "Nước vào mặt thì chớp mắt và thở ra, không cần dụi mạnh.",
+    "Miệng chạm nước thì chỉ thổi ra, không hít vào.",
+    "Con được nói \"dừng\" bất cứ lúc nào."
+   ],
+   "luyen": {
+    "ten": "Mưa nhỏ và bong bóng",
+    "lam": [
+     "Con tự vốc nước rửa mặt 3 lần.",
+     "Thầy dội nhẹ nước lên đầu con, báo trước khi dội.",
+     "Con đặt môi sát mặt nước thổi bong bóng, thử úp cả mũi nếu muốn."
+    ]
+   },
+   "xem_lai": "Thổi bong bóng nghe thế nào?",
+   "viec_ve_nha": "Con thổi một chiếc lông chim hoặc mẩu giấy bay trên bàn.",
+   "hay_nham": "Hít vào khi miệng còn dưới nước. Sửa: tập \"ngẩng lên hít, xuống nước thổi\" trên cạn trước.",
+   "xong_khi": "Con để nước lên mặt, lên đầu mà vẫn bình tĩnh và thổi được bong bóng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Nổi ngửa rồi đứng lên",
+   "muc_tieu": "Con nằm ngửa trên nước có đỡ, rồi tự đứng dậy.",
+   "khoi_dong": "Trên bờ: nằm ngửa trên sàn, dang tay, nhìn trần, thở chậm.",
+   "bai_moi": [
+    "Tai chìm trong nước, mắt nhìn lên, bụng nâng nhẹ.",
+    "Muốn đứng lên: co gối về ngực, ngẩng đầu, đặt chân xuống.",
+    "Nổi ngửa giúp nghỉ và thở khi mệt."
+   ],
+   "luyen": {
+    "ten": "Nằm như sao biển",
+    "lam": [
+     "Thầy đỡ dưới lưng, con nằm ngửa 5 giây.",
+     "Thầy đỡ nhẹ dần, tay vẫn ngay dưới lưng.",
+     "Con co gối đứng dậy. Làm 4 lần."
+    ]
+   },
+   "xem_lai": "Nằm trên nước con nhìn thấy gì?",
+   "viec_ve_nha": "Con tập co gối rồi ngồi dậy từ tư thế nằm ngửa trên sàn.",
+   "hay_nham": "Ngẩng đầu nhìn chân nên mông chìm. Sửa: nhìn trần, cằm để tự nhiên.",
+   "xong_khi": "Con nổi ngửa 5 giây có đỡ và đứng lên được 3 trong 4 lần.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nổi sấp rồi đứng lên",
+   "muc_tieu": "Con úp người nổi trên nước rồi tự đứng dậy.",
+   "khoi_dong": "Trên bờ: hít vào, thổi ra từ từ trong lúc đếm đến 5.",
+   "bai_moi": [
+    "Hít một hơi, úp mặt, thả lỏng cổ.",
+    "Đứng lên: co gối dưới bụng, ấn tay xuống nước, ngẩng đầu.",
+    "Chỉ úp mặt ngắn, thấy khó chịu thì ngẩng lên ngay."
+   ],
+   "luyen": {
+    "ten": "Con sứa nhỏ",
+    "lam": [
+     "Con vịn tay thầy, úp mặt, duỗi chân nổi 3 giây.",
+     "Tập co gối, đứng dậy khi còn vịn tay.",
+     "Dùng phao tấm, nổi rồi đứng lên 3 lần."
+    ]
+   },
+   "xem_lai": "Lúc nổi, chân con làm gì?",
+   "viec_ve_nha": "Con tập tư thế co gối trên ghế: ôm gối, thở ra chậm.",
+   "hay_nham": "Duỗi thẳng chân khi muốn đứng nên bị chới với. Sửa: co gối trước, đặt chân sau.",
+   "xong_khi": "Con nổi sấp 3 giây và đứng dậy được mà không cần bế.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Đạp thành, lướt sấp",
+   "muc_tieu": "Con đẩy chân vào thành bể và lướt sấp một đoạn ngắn.",
+   "khoi_dong": "Trên bờ: duỗi hai tay qua đầu, kẹp sát tai, đứng kiễng chân 5 giây.",
+   "bai_moi": [
+    "Người thẳng như mũi tên thì lướt xa hơn.",
+    "Đạp cả hai bàn chân vào thành, đẩy nhẹ.",
+    "Lướt hết đà thì co gối đứng lên."
+   ],
+   "luyen": {
+    "ten": "Mũi tên",
+    "lam": [
+     "Thầy đứng trước mặt, cách thành một sải tay.",
+     "Con đạp thành lướt tới tay thầy. Làm 4 lần.",
+     "Thầy lùi thêm một bước khi con đã chắc."
+    ]
+   },
+   "xem_lai": "Tay để đâu thì lướt xa nhất?",
+   "viec_ve_nha": "Nằm sấp trên sàn, duỗi thẳng như mũi tên 5 giây, làm 3 lần.",
+   "hay_nham": "Ngẩng cao đầu nên chân chìm. Sửa: nhìn xuống đáy, tai giữa hai tay.",
+   "xong_khi": "Con lướt sấp tới tay thầy và đứng lên được 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Lướt ngửa và ra hiệu cần giúp",
+   "muc_tieu": "Con lướt ngửa ngắn và biết nổi ngửa, gọi giúp khi mệt.",
+   "khoi_dong": "Trên bờ: tập hô to \"Cứu con với!\" và giơ một tay.",
+   "bai_moi": [
+    "Mệt hoặc sợ thì lật ngửa hoặc bám thành, rồi gọi.",
+    "Chỉ hô \"cứu\" khi thật sự cần, trong giờ tập thì báo trước là đang tập.",
+    "Đạp thành ở tư thế ngửa: tay xuôi theo người, mắt nhìn trần."
+   ],
+   "luyen": {
+    "ten": "Nổi và gọi",
+    "lam": [
+     "Con lướt ngửa, thầy đỡ sẵn dưới đầu. Làm 3 lần.",
+     "Con nổi ngửa có đỡ, giơ một tay và gọi thầy.",
+     "Con bám thành, đứng ngay ngắn và gọi người lớn."
+    ]
+   },
+   "xem_lai": "Mệt ở dưới nước con làm gì?",
+   "viec_ve_nha": "Con kể cho cả nhà hai việc làm khi thấy mệt trong bể.",
+   "hay_nham": "Quẫy cả hai tay khi gọi nên người chìm. Sửa: giơ một tay, tay kia gạt nước nhẹ.",
+   "xong_khi": "Con lướt ngửa được và nói đúng: nổi ngửa hoặc bám thành, rồi gọi.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con làm liền các việc đã học, thầy đứng sát.",
+   "khoi_dong": "Con tự nói lại 2 luật bể trước khi xuống.",
+   "bai_moi": [
+    "Thấy người khác gặp nạn thì hô to, gọi người lớn ngay.",
+    "Không nhảy xuống, không đưa tay kéo, đứng xa mép nước.",
+    "Người lớn gọi 115 khi có người đuối nước."
+   ],
+   "luyen": {
+    "ten": "Một vòng ở chỗ nông",
+    "lam": [
+     "Xuống thang, đi 5 m, úp mặt thổi bong bóng.",
+     "Nổi ngửa rồi đứng lên; đạp thành lướt sấp.",
+     "Lên bờ an toàn. Thầy hỏi: \"Bạn bị đuối, con làm gì?\""
+    ]
+   },
+   "xem_lai": "Việc nào con thấy mình làm tốt hơn buổi đầu?",
+   "viec_ve_nha": "Con chỉ cho bố mẹ chỗ đứng an toàn khi thấy người dưới nước.",
+   "hay_nham": "Muốn nhảy xuống giúp vì đã biết nổi. Sửa: nhắc \"con gọi, người lớn cứu\".",
+   "xong_khi": "Con làm đủ: xuống lên, nổi ngửa rồi đứng, lướt sấp, nói được \"hô to, không nhảy xuống\".",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Thở ba nhịp",
+   "muc_tieu": "Con thổi bong bóng 3 lần liền, mặt úp dưới nước.",
+   "khoi_dong": "Trên bờ: hít bằng miệng, thở ra chậm, lặp 5 lần.",
+   "bai_moi": [
+    "Hít nhanh khi ngẩng lên, thở ra từ từ khi úp mặt.",
+    "Thở ra cả bằng mũi để nước không vào mũi.",
+    "Không nín thở lâu để thi."
+   ],
+   "luyen": {
+    "ten": "Nhịp lên xuống",
+    "lam": [
+     "Vịn thành, đếm \"hít\" rồi úp mặt thổi.",
+     "Làm liền 3 nhịp, nghỉ, làm lại.",
+     "Vịn thành đạp chân nhẹ trong lúc thở."
+    ]
+   },
+   "xem_lai": "Con thở ra lúc nào?",
+   "viec_ve_nha": "Con tập nhịp hít nhanh, thở ra đếm đến 4, ngồi trên ghế.",
+   "hay_nham": "Ngậm hơi dưới nước rồi vội thở ra khi ngẩng lên. Sửa: thổi hết khi còn úp mặt.",
+   "xong_khi": "Con làm được 3 nhịp liền, không sặc.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Nổi không ai đỡ",
+   "muc_tieu": "Con tự nổi ngửa và nổi sấp, rồi tự đứng lên.",
+   "khoi_dong": "Trên bờ: nằm sao biển, thả lỏng từ vai đến chân.",
+   "bai_moi": [
+    "Người thả lỏng thì dễ nổi hơn gồng cứng.",
+    "Hít đầy phổi giúp người nổi cao hơn.",
+    "Thầy đứng sát, chỉ đỡ khi cần."
+   ],
+   "luyen": {
+    "ten": "Buông tay từ từ",
+    "lam": [
+     "Nổi ngửa 3 giây không đỡ, rồi tăng đến 5 giây.",
+     "Nổi sấp không đỡ 5 giây.",
+     "Từ mỗi tư thế, co gối đứng dậy."
+    ]
+   },
+   "xem_lai": "Ngửa và sấp, kiểu nào dễ hơn?",
+   "viec_ve_nha": "Con vẽ hình mình đang nổi, chỉ chỗ thả lỏng.",
+   "hay_nham": "Gồng cổ vì sợ nước vào tai. Sửa: để tai chìm, mắt nhìn một điểm trên trần.",
+   "xong_khi": "Con nổi ngửa và sấp 5 giây, tự đứng lên.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Đạp chân ngửa 5 m",
+   "muc_tieu": "Con đạp chân đi ngửa 5 m, không phao, chân rời đáy.",
+   "khoi_dong": "Trên bờ: ngồi mép ghế, đá chân duỗi, mũi chân thẳng.",
+   "bai_moi": [
+    "Đạp từ hông, gối chỉ cong nhẹ.",
+    "Bàn chân duỗi, đầu gối không nhô khỏi nước.",
+    "Mắt nhìn trần, bụng nâng."
+   ],
+   "luyen": {
+    "ten": "Thuyền ngửa",
+    "lam": [
+     "Vịn thành đạp chân tại chỗ.",
+     "Đạp ngửa có thầy đỡ đầu 3 m.",
+     "Đạp ngửa 5 m, thầy đi sát bên."
+    ]
+   },
+   "xem_lai": "Chân đạp từ đâu thì đi nhanh?",
+   "viec_ve_nha": "Con nằm ngửa trên giường đá chân 10 lần, gối gần thẳng.",
+   "hay_nham": "Đạp kiểu đạp xe. Sửa: duỗi chân, đá lên xuống ngắn và đều.",
+   "xong_khi": "Con đi ngửa 5 m, không phao, không chạm đáy.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Đạp chân sấp 5 m",
+   "muc_tieu": "Con đạp chân đi sấp 5 m, không phao.",
+   "khoi_dong": "Trên bờ: nằm sấp trên ghế dài, đá chân nhẹ.",
+   "bai_moi": [
+    "Lướt trước rồi mới đạp.",
+    "Chân đạp ngắn, đều, sát mặt nước.",
+    "Cần thở thì đứng lên hoặc lật ngửa."
+   ],
+   "luyen": {
+    "ten": "Mũi tên có máy",
+    "lam": [
+     "Vịn thành, úp mặt, đạp chân và thổi bong bóng.",
+     "Đạp thành lướt rồi đạp 3 m tới tay thầy.",
+     "Tăng dần lên 5 m."
+    ]
+   },
+   "xem_lai": "Khi hết hơi con làm gì?",
+   "viec_ve_nha": "Con đứng vịn bàn đá từng chân ra sau, mỗi bên 10 lần.",
+   "hay_nham": "Gập gối sâu, chân đập tung nước. Sửa: duỗi chân hơn, đạp nhỏ.",
+   "xong_khi": "Con đi sấp 5 m, không phao, không chạm đáy.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Lật và lăn người",
+   "muc_tieu": "Con lật từ sấp sang ngửa rồi ngược lại, sau đó đứng lên.",
+   "khoi_dong": "Trên bờ: lăn trên thảm từ sấp sang ngửa, 3 vòng mỗi bên.",
+   "bai_moi": [
+    "Cách 1: co gối lại rồi xoay người sang tư thế kia.",
+    "Cách 2: giữ người thẳng, quay đầu và vai, cả thân lăn theo.",
+    "Lật ngửa được là có chỗ để thở và nghỉ."
+   ],
+   "luyen": {
+    "ten": "Lật như khúc gỗ",
+    "lam": [
+     "Thầy giữ hông, con lăn sấp sang ngửa.",
+     "Co gối lật sấp sang ngửa, rồi ngửa sang sấp.",
+     "Lăn không đỡ, nổi ngửa 5 giây rồi đứng."
+    ]
+   },
+   "xem_lai": "Đang úp mặt mà hết hơi, con xoay kiểu nào?",
+   "viec_ve_nha": "Con lăn trên thảm, nói \"sấp, xoay, ngửa, thở\".",
+   "hay_nham": "Ngóc đầu lên trước khi xoay nên chìm. Sửa: quay đầu theo hướng lăn, tai chạm nước.",
+   "xong_khi": "Con lật được cả hai chiều theo cả hai cách, thầy không cần đỡ.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Xuống bằng nhảy chân, lên bờ tự lực",
+   "muc_tieu": "Con nhảy chân xuống trước khi thầy ra hiệu và lên bờ không cần đỡ.",
+   "khoi_dong": "Trên bờ: bật nhảy tại chỗ, tiếp đất mềm gối.",
+   "bai_moi": [
+    "Chỉ nhảy ở chỗ thầy chọn, khi dưới trống và đủ sâu.",
+    "Nhảy chân xuống trước, không lộn, không cắm đầu.",
+    "Ao, hồ, sông: không bao giờ nhảy, vì không biết đáy."
+   ],
+   "luyen": {
+    "ten": "Bước xuống có hiệu lệnh (tập ở lớp)",
+    "lam": [
+     "Con ngồi mép bể, trượt xuống, quay lại bám thành.",
+     "Con đứng, nhìn dưới, chờ thầy đếm rồi nhảy chân. Con chưa muốn thì thôi.",
+     "Con chống tay ở thành hoặc dùng thang để lên."
+    ]
+   },
+   "xem_lai": "Trước khi nhảy con nhìn gì?",
+   "viec_ve_nha": "Con kể cho bố mẹ 3 chỗ không được nhảy.",
+   "hay_nham": "Nhảy khi có người bên dưới. Sửa: nhìn, chờ thầy ra hiệu, rồi mới nhảy.",
+   "xong_khi": "Con chờ hiệu lệnh, xuống nước an toàn và tự lên bờ.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 2,
+   "ten": "Kiểm tra giữa chặng",
+   "muc_tieu": "Con ghép thở, nổi, đạp chân và lật người.",
+   "khoi_dong": "Con tự khởi động và nhắc luật bể.",
+   "bai_moi": [
+    "Đổi tư thế để nghỉ: đang sấp thì lật ngửa.",
+    "Nghỉ bằng nổi ngửa rồi mới đi tiếp."
+   ],
+   "luyen": {
+    "ten": "Chuỗi liền",
+    "lam": [
+     "Xuống nước theo cách thầy chọn, thổi bong bóng 3 lần.",
+     "Đạp sấp 5 m, đứng lên; đạp ngửa 5 m.",
+     "Nổi sấp, lật ngửa, đứng dậy; tự lên bờ."
+    ]
+   },
+   "xem_lai": "Đoạn nào con còn cần thầy?",
+   "viec_ve_nha": "Bố mẹ và con ghi lại việc đã làm được, chỉ so với buổi trước.",
+   "hay_nham": "Làm vội để xong cả chuỗi. Sửa: nghỉ giữa các việc, làm chắc từng việc.",
+   "xong_khi": "Con làm đủ chuỗi, không phao; chỗ nào còn cần đỡ thì tập lại trước buổi 16.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 16,
+   "chang": 2,
+   "ten": "Chìm xuống rồi lướt",
+   "muc_tieu": "Con cho người xuống dưới mặt nước, đạp thành lướt thẳng.",
+   "khoi_dong": "Trên bờ: đứng dựa tường, ép người thẳng, tay kẹp tai.",
+   "bai_moi": [
+    "Thở ra một ít giúp người xuống thấp.",
+    "Dưới mặt nước, tay thẳng, đầu giữa hai tay.",
+    "Chỉ lặn ngắn, có thầy nhìn từng con."
+   ],
+   "luyen": {
+    "ten": "Tàu ngầm (tập ở lớp)",
+    "lam": [
+     "Vịn thành, xuống ngập đầu rồi lên ngay.",
+     "Xuống thấp, đạp thành lướt, nổi lên.",
+     "Lướt sấp rồi lăn ngửa; lướt ngửa rồi lăn sấp."
+    ]
+   },
+   "xem_lai": "Người thẳng và người cong, cái nào lướt xa?",
+   "viec_ve_nha": "Con tập tư thế mũi tên nằm ngửa trên sàn, 5 giây, 3 lần.",
+   "hay_nham": "Nín thở lâu để lướt xa hơn. Sửa: hết đà thì nổi lên thở, không thi.",
+   "xong_khi": "Con lướt dưới mặt nước, rồi lăn sang tư thế kia và nổi lên.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 2,
+   "ten": "Bơi ra, quay về thành",
+   "muc_tieu": "Con đạp sấp 5 m, lật ngửa và quay về thành bể, lên không dùng thang.",
+   "khoi_dong": "Trên bờ: nhìn bể, chỉ chỗ thành gần nhất.",
+   "bai_moi": [
+    "Ngã xuống nước thì nổi, thở, rồi mới tìm thành bể.",
+    "Quay người bằng cách xoay đầu và vai về phía muốn đi.",
+    "Tới thành thì bám hai tay, rồi leo lên."
+   ],
+   "luyen": {
+    "ten": "Đường về",
+    "lam": [
+     "Đạp sấp ra 5 m, thầy đi sát.",
+     "Co gối lật ngửa, đạp chân trở về.",
+     "Bám thành, chống tay lên bờ; yếu tay thì dùng thang."
+    ]
+   },
+   "xem_lai": "Xa thành mà mệt, con làm gì trước?",
+   "viec_ve_nha": "Con nhắc lại ba việc: nổi, thở, quay về.",
+   "hay_nham": "Cố bơi tiếp khi đã mệt. Sửa: lật ngửa nghỉ trước, rồi đi về chậm.",
+   "xong_khi": "Con đi ra 5 m và tự quay về bám thành.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 2,
+   "ten": "Co người nổi và nhặt đồ",
+   "muc_tieu": "Con ôm gối nổi 3 giây và lặn nhặt một vật ở chỗ nông.",
+   "khoi_dong": "Trên bờ: ngồi xổm ôm gối, thở ra chậm.",
+   "bai_moi": [
+    "Ôm gối thì người bập bềnh, lưng nổi lên trước.",
+    "Nhặt đồ: nhìn vật, thở ra, xuống, lấy rồi lên ngay.",
+    "Đồ chỉ thả ở chỗ con đứng được."
+   ],
+   "luyen": {
+    "ten": "Rùa nổi và kho báu (tập ở lớp)",
+    "lam": [
+     "Ôm gối nổi 3 giây, thầy đứng sát.",
+     "Duỗi người, đứng dậy.",
+     "Lặn nhặt vòng nhựa, mỗi lần một cái, nghỉ thở giữa hai lần."
+    ]
+   },
+   "xem_lai": "Lúc ôm gối, phần nào nổi trước?",
+   "viec_ve_nha": "Con ngồi ôm gối, đếm chậm đến 3 cùng bố mẹ.",
+   "hay_nham": "Ham nhặt nhiều đồ một hơi. Sửa: mỗi hơi chỉ một đồ.",
+   "xong_khi": "Con nổi co người 3 giây và nhặt được vật.",
+   "the_co": []
+  },
+  {
+   "so": 19,
+   "chang": 2,
+   "ten": "Giúp người từ trên bờ, mặc áo phao",
+   "muc_tieu": "Con nói đúng 4 điều an toàn và ném vật nổi trúng vùng đích trên cạn.",
+   "khoi_dong": "Trên bờ: ném quả bóng nhẹ vào chậu cách vài bước.",
+   "bai_moi": [
+    "Bơi chỗ cho phép, luôn đi cùng người lớn.",
+    "Ngã xuống nước: nổi ngửa, thở, bình tĩnh gọi.",
+    "Thấy người gặp nạn: hô to, gọi 115, bảo họ nổi ngửa, ném vật nổi.",
+    "Không xuống nước, không đứng sát mép, không đưa tay kéo."
+   ],
+   "luyen": {
+    "ten": "Ném cho bạn (tập trên sân khô)",
+    "lam": [
+     "Đặt đích cách con vài bước, xa mọi mép nước.",
+     "Ném can nhựa rỗng có nắp hoặc phao, 5 lần, vừa ném vừa hô.",
+     "Từ 11 tuổi: nằm sấp trên sàn, chìa sào cho người lớn đóng vai, người lớn không giật.",
+     "Dưới nước: mặc áo phao đúng cỡ, thử nổi, thầy đứng sát."
+    ]
+   },
+   "xem_lai": "Vì sao con không nhảy xuống, dù con bơi được?",
+   "viec_ve_nha": "Con cùng bố mẹ tìm vật nổi có thể ném ở nhà.",
+   "hay_nham": "Chạy ra sát mép để ném cho trúng. Sửa: đứng lùi lại, gọi người lớn trước.",
+   "xong_khi": "Con nói đủ 4 điều và ném tới gần đích 3 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 20,
+   "chang": 2,
+   "ten": "Đi 10 m ngửa, rồi sấp",
+   "muc_tieu": "Con đạp thành lướt và bơi 10 m ở mỗi tư thế.",
+   "khoi_dong": "Trên bờ: quay tay tròn, đá chân tại chỗ.",
+   "bai_moi": [
+    "Bắt đầu bằng lướt, rồi đạp chân, rồi thêm tay.",
+    "Ngửa thì thở tự do; sấp thì thở ra dưới nước.",
+    "Cần thở: lật ngửa, lấy hơi, đi tiếp."
+   ],
+   "luyen": {
+    "ten": "Nối dài quãng",
+    "lam": [
+     "Đi ngửa 6 m, rồi 10 m.",
+     "Đi sấp 6 m, rồi 10 m, được lật ngửa để thở.",
+     "Nghỉ bám thành giữa hai lượt."
+    ]
+   },
+   "xem_lai": "Từ 6 m lên 10 m, con làm gì khác?",
+   "viec_ve_nha": "Con tập quay tay sấp, ngửa trước gương, mỗi kiểu 10 vòng.",
+   "hay_nham": "Đập tay chân thật nhanh nên hết sức. Sửa: đạp đều, lướt dài, thở chậm.",
+   "xong_khi": "Con đi được 10 m mỗi tư thế, không phao, thầy đi sát.",
+   "the_co": []
+  },
+  {
+   "so": 21,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con bơi 10 m, tự nổi, quay về thành và nói đúng cách gọi giúp.",
+   "khoi_dong": "Con tự nhắc luật bể và 4 điều an toàn.",
+   "bai_moi": [
+    "Con bơi được vẫn phải có người lớn trông.",
+    "Đi sông, hồ, biển, đi thuyền thì mặc áo phao.",
+    "Cấp sau là bơi xa hơn; thầy quyết khi nào lên lớp."
+   ],
+   "luyen": {
+    "ten": "Bài tổng hợp, thầy đứng sát",
+    "lam": [
+     "Xuống nước an toàn, đạp thành lướt rồi bơi 10 m.",
+     "Nổi ngửa 10 giây, thở bình thường.",
+     "Quay về bám thành, lên bờ.",
+     "Thầy hỏi tình huống: \"Em bé rơi xuống ao, con làm gì?\""
+    ]
+   },
+   "xem_lai": "So với buổi 1, con làm được thêm gì?",
+   "viec_ve_nha": "Cả nhà cùng nhắc chỗ được bơi và chỗ cấm bơi gần nhà.",
+   "hay_nham": "Nghĩ rằng đã biết bơi thì được ra ao hồ. Sửa: nhắc 10 m ở bể chưa đủ cho nước tự nhiên.",
+   "xong_khi": "Con bơi 10 m, nổi 10 giây, quay về thành và nói: hô to, gọi người lớn, ném vật nổi, không nhảy.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Learn to Swim Stage 1 Award, Swim England",
+   "vai_tro": "chinh",
+   "link": "https://www.swimming.org/learntoswim/learn-to-swim-stage-1-award/",
+   "lay_gi": "Thứ tự chặng 1: vào ra, di chuyển, nước lên mặt, nổi, lướt, luật bể."
+  },
+  {
+   "ten": "Learn to Swim Stage 2 Award, Swim England",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.swimming.org/learntoswim/learn-to-swim-stage-2-award/",
+   "lay_gi": "Phần đầu chặng 2 (cùng khung khóa chính): thở, nổi, đạp 5 m, lật người."
+  },
+  {
+   "ten": "Learn to Swim Stage 3 Award, Swim England",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.swimming.org/learntoswim/learn-to-swim-stage-3-award/",
+   "lay_gi": "Phần sau chặng 2: lặn, xoay quay về, 10 m, thông điệp an toàn."
+  },
+  {
+   "ten": "Lesson 8: Reach or Throw, Don't Go, American Red Cross",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.redcross.org/content/dam/redcross/training-services/whale-tales/pdfs/Lesson_8_LessonPlan_Final.pdf",
+   "lay_gi": "Gọi giúp, ở trên cạn, đưa vật hoặc ném vật nổi."
+  },
+  {
+   "ten": "Water Safety, American Red Cross",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html",
+   "lay_gi": "Nổi, xoay, quay lại, lên bờ; trông trẻ; áo phao."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Cách nhận ra lớp dạy bơi tốt, Swim England",
+   "link": "https://www.swimming.org/learntoswim/how-to-spot-good-swimming-lessons/"
+  },
+  {
+   "ten": "Swim Lessons, HealthyChildren (Viện Nhi khoa Hoa Kỳ)",
+   "link": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx"
+  },
+  {
+   "ten": "Cứu đuối an toàn, Tổng đài 111",
+   "link": "https://tongdai111.vn/uploads/files/C%E1%BB%A9u%20%C4%91u%E1%BB%91i%20an%20to%C3%A0n.pdf"
+  },
+  {
+   "ten": "5 bước cấp cứu trẻ đuối nước, Báo Nhân Dân",
+   "link": "https://nhandan.vn/post-756153.html"
+  },
+  {
+   "ten": "9,000-year-old rock art of people swimming, Live Science",
+   "link": "https://www.livescience.com/archaeology/9000-year-old-rock-art-of-people-swimming-in-whats-now-the-arid-sahara"
+  }
+ ],
+ "ai_soan": "Bài tập, cách tách buổi, khoảng cách và số giây phụ, việc về nhà, lỗi hay gặp, phần theo tuổi, bài ném vật nổi, áo phao và các buổi kiểm tra.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Người lớn luôn nhìn con. Con nhỏ hoặc chưa biết bơi thì trong tầm tay người lớn hoặc thầy. Cất điện thoại.",
+   "Chỉ bơi ở bể có cứu hộ. Không tập ở ao, hồ, sông, kênh, biển.",
+   "Không có bài tập nước nào con làm một mình, kể cả trong bồn tắm hay chậu nước.",
+   "Phao tay, phao vòng không thay người trông. Anh chị, bạn bè cũng không thay người lớn.",
+   "Không xuống nước khi sốt, viêm tai giữa, quá đói, quá no. Con có hen, động kinh, bệnh tim thì hỏi bác sĩ trước.",
+   "Nhảy xuống, lặn chỉ làm khi thầy cho, ở chỗ bể cho phép. Không nhảy cắm đầu, không thi nín thở, không dìm nhau, không chạy quanh bể.",
+   "Thấy người gặp nạn: con hô to, gọi người lớn, gọi 115, đứng xa mép nước. Không nhảy xuống cứu, không đưa tay kéo."
+  ],
+  "dung_khi": [
+   "Con sặc ho nhiều, khó thở, tím môi, lơ mơ: đưa lên bờ, gọi 115 ngay.",
+   "Con không thở: hô người giúp và gọi 115. Người lớn đã học sơ cứu thì thổi ngạt và ép tim ngay.",
+   "Con từng bị chìm hoặc sặc nặng: đưa đi khám, dù con đã tỉnh.",
+   "Con rét run, môi tái, chuột rút, đau tai hoặc quá mệt: lên bờ, lau khô, ủ ấm, nghỉ.",
+   "Con sợ, khóc, bám chặt: dừng bài đó, không đẩy hay ép con xuống."
+  ],
+  "ghi_chu": "Con học kỹ thuật ở bể có huấn luyện viên và người cứu hộ. Bố mẹ dùng giáo án để biết con đang học gì, không tự dạy thay thầy."
+ },
+ "kiem_nguon": "Khóa chính (trang gốc swimming.org) liệt kê việc con làm được sau Stage 1, 2, 3, không chia theo buổi. Giáo án xếp Stage 1 vào chặng 1, Stage 2 và 3 vào chặng 2. Trang khác của Swim England nói một buổi khoảng 30 phút. Số buổi, số tuần là AI ước tính; chưa có huấn luyện viên bơi duyệt. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

@@ -1,0 +1,452 @@
+{
+ "ma": "GA-HD02-13-mac-dinh-1",
+ "bien_the": "HD02-13:mac_dinh",
+ "ten": "Thử một việc mới mỗi tuần, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi tuần con chọn một việc nhỏ chưa từng làm, thử cùng bố mẹ ở gần, rồi kể lại. Việc có thể là món ăn, trò chơi, đường đi hay món khéo tay.",
+  "lich_su": "Đây là một nếp nhà, không phải môn có lịch sử riêng. Các bài dựa trên ý \"tư duy phát triển\": khả năng có thể tiến bộ nhờ tập và học.",
+  "vi_sao": "Con được tập làm điều chưa quen ở mức nhỏ, có người lớn bên cạnh. Con cũng tập nói về chuyện chưa giỏi ngay.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một tờ giấy làm bảng \"việc mới của tuần\", bút, đồ có sẵn trong nhà.",
+    "choi_voi": "Con làm, người lớn ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–9": 3,
+    "10–18": 4
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–9": 4,
+    "10–18": 6
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–9": 9,
+    "10–18": 14
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "6–9": 4,
+    "10–18": 6
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 9,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Bố mẹ đưa 2 việc cho con chọn, ghi bảng bằng hình."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Con tự đề xuất việc, tự ghi bảng, làm thêm ngoài buổi nếu muốn."
+  }
+ ],
+ "qua_som": "Con tự nghĩ ra việc mới từ sớm thì vào thẳng Chặng 3. Con còn ngại thì lặp Chặng 1 với việc nhỏ hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Dám thử một chút",
+   "giai_doan": "HD02-13:mac_dinh#1",
+   "muc_tieu": "Con chọn và thử được 3 việc mới nhỏ, nói được một câu về mỗi việc.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Thẻ bốc thăm: cả nhà viết vài việc mới nhỏ, con bốc một thẻ. Con được trả lại thẻ nếu chưa muốn.",
+   "xong_khi": "Bảng việc mới có ít nhất 3 dòng và con tự kể được 1 việc."
+  },
+  {
+   "so": 2,
+   "ten": "Khi lần đầu chưa được",
+   "giai_doan": "HD02-13:mac_dinh#2",
+   "muc_tieu": "Con thử lại một việc sau lần đầu chưa được và gọi tên cảm giác của mình.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Diễn vai: một thú bông nói \"tớ chịu thôi\", con bày cho nó một cách thử tiếp.",
+   "xong_khi": "Ít nhất 2 lần con làm tiếp hoặc đổi cách sau khi chưa được."
+  },
+  {
+   "so": 3,
+   "ten": "Tự nghĩ ra việc mới",
+   "giai_doan": "HD02-13:mac_dinh#3",
+   "muc_tieu": "Con tự đề xuất việc mới, chuẩn bị, làm và kể điều học được.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Đổi vai: con ra một thử thách nhỏ, an toàn cho bố mẹ. Bố mẹ cũng được từ chối.",
+   "xong_khi": "Con tự đề xuất ít nhất 2 việc mới và kể được điều học được, cả khi không thích."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Lập bảng và món ăn mới",
+   "muc_tieu": "Con biết luật của trò này và thử một món chưa ăn.",
+   "khoi_dong": "Mỗi người kể một thứ đang lớn lên: cây, tóc, đôi tay khéo hơn.",
+   "bai_moi": [
+    "Tập nhiều thì làm khá hơn, giống cơ tay tập thì khỏe.",
+    "Luật: con chọn việc, con được nói \"chưa muốn\".",
+    "Bố mẹ khen việc dám thử, không khen thích hay giỏi."
+   ],
+   "luyen": {
+    "ten": "Thử một miếng",
+    "lam": [
+     "Bố mẹ hỏi dị ứng, rồi đưa 2 món lạ cho con chọn.",
+     "Con nhìn, ngửi, đoán vị trước khi nếm.",
+     "Con nếm một miếng nhỏ hoặc chỉ ngửi. Không phải ăn hết.",
+     "Ghi lên bảng: việc gì, đoán thế nào, thật ra thế nào."
+    ]
+   },
+   "xem_lai": "Có gì khác với con đoán?",
+   "viec_ve_nha": "Vẽ hoặc dán một hình vào bảng việc mới.",
+   "hay_nham": "Bố mẹ dỗ con ăn thêm. Sửa: một miếng là đủ, con dừng thì dừng.",
+   "xong_khi": "Bảng có việc đầu tiên do con chọn.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Trò chơi chưa biết luật",
+   "muc_tieu": "Con thử một trò mới dù lần đầu còn lúng túng.",
+   "khoi_dong": "Chơi một lượt trò con đã quen để thấy mình chơi giỏi nhờ đã chơi nhiều.",
+   "bai_moi": [
+    "Thêm chữ \"chưa\": \"con chưa biết chơi\" thay cho \"con không biết\".",
+    "Lần đầu lúng túng là bình thường, với cả bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Lượt đầu, lượt ba",
+    "lam": [
+     "Con chọn 1 trò cả nhà chưa ai hoặc ít ai chơi.",
+     "Đọc luật ngắn, chơi thử một lượt không tính thắng thua.",
+     "Chơi thêm 2 lượt, dừng lại hỏi điều gì đã dễ hơn."
+    ]
+   },
+   "xem_lai": "Lượt thứ ba con biết thêm gì so với lượt đầu?",
+   "viec_ve_nha": "Dạy trò đó cho một người trong nhà.",
+   "hay_nham": "Bố mẹ chơi để thắng nên con nản. Sửa: nói to chỗ mình cũng chưa hiểu, chơi chậm lại.",
+   "xong_khi": "Con chơi đủ 3 lượt hoặc tự nói muốn dừng và vì sao.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đường đi mới",
+   "muc_tieu": "Con tìm một đường hoặc một góc mới cùng bố mẹ.",
+   "khoi_dong": "Con tả đường hay đi: rẽ đâu, thấy gì.",
+   "bai_moi": [
+    "Cái mới có thể nhỏ: rẽ ngõ khác, ghé góc sân khác.",
+    "Trước khi đi, nói ra một điều tò mò và một điều hơi ngại."
+   ],
+   "luyen": {
+    "ten": "Người dẫn đường",
+    "lam": [
+     "Con chọn 1 trong 2 lối an toàn bố mẹ đã biết.",
+     "Đi cùng bố mẹ, con tìm 3 thứ chưa từng để ý.",
+     "Về nhà vẽ lại đường và đánh dấu 3 thứ đó."
+    ]
+   },
+   "xem_lai": "Lúc nào con thấy hay nhất, lúc nào hơi ngại?",
+   "viec_ve_nha": "Kể cho một người nghe 1 thứ mới đã thấy.",
+   "hay_nham": "Con muốn rẽ tiếp vào chỗ lạ một mình. Sửa: hẹn trước lối đi và luôn đi cạnh người lớn.",
+   "xong_khi": "Con kể được 3 thứ mới trên đường.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra: kể lại ba việc mới",
+   "muc_tieu": "Con nhìn bảng và kể về những việc đã thử.",
+   "khoi_dong": "Con đọc to hoặc chỉ vào từng dòng trên bảng.",
+   "bai_moi": [
+    "Việc không thích vẫn đáng ghi: con đã biết thêm về mình.",
+    "Nhìn lại là so con hôm nay với con tuần đầu, không so với ai."
+   ],
+   "luyen": {
+    "ten": "Triển lãm nhỏ",
+    "lam": [
+     "Con xếp 3 việc: thử lại, chưa chắc, không thử nữa.",
+     "Con chọn 1 việc và kể: đoán gì, thật ra gì.",
+     "Bố mẹ ghi lại con có hỏi thêm hay tự làm tiếp không."
+    ]
+   },
+   "xem_lai": "Việc nào con muốn thử lần nữa?",
+   "viec_ve_nha": "Dán một ngôi sao cạnh việc con muốn thử lại.",
+   "hay_nham": "Bố mẹ chỉ khen việc con thích. Sửa: cảm ơn con vì đã kể cả việc không thích.",
+   "xong_khi": "Con xếp được 3 việc và kể được ít nhất 1.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Món khéo tay mới",
+   "muc_tieu": "Con làm một món thủ công chưa từng làm và thử lại một lần.",
+   "khoi_dong": "Mỗi người kể một lần học việc khó, như đi xe đạp.",
+   "bai_moi": [
+    "Nói \"con chưa làm được\" thì còn cửa tập tiếp.",
+    "Chưa được lần đầu là thông tin để đổi cách, không phải lỗi."
+   ],
+   "luyen": {
+    "ten": "Làm hai lần",
+    "lam": [
+     "Con chọn: gấp giấy kiểu mới, thắt nút mới hoặc xếp hình khó hơn.",
+     "Làm lần 1, giữ lại sản phẩm.",
+     "Đổi một điều rồi làm lần 2.",
+     "Đặt hai cái cạnh nhau, chỉ ra chỗ khác."
+    ]
+   },
+   "xem_lai": "Lần hai con đã đổi điều gì?",
+   "viec_ve_nha": "Khoe cả hai bản cho người nhà, không bỏ bản đầu.",
+   "hay_nham": "Bố mẹ làm hộ đoạn khó. Sửa: chỉ gợi ý một câu, để tay con làm.",
+   "xong_khi": "Con làm lần 2 có đổi một điều.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đổi câu nói nản thành câu thử tiếp",
+   "muc_tieu": "Con tự đổi được 2 câu nản thành câu thử tiếp.",
+   "khoi_dong": "Chơi đoán: bố mẹ làm mặt nản, con đoán người đó đang nghĩ gì.",
+   "bai_moi": [
+    "Câu đóng: \"Con dốt cái này\". Câu mở: \"Con chưa tìm ra cách\".",
+    "Có lúc cần nghỉ hoặc nhờ giúp, đó cũng là cách thử tiếp."
+   ],
+   "luyen": {
+    "ten": "Hai cái loa",
+    "lam": [
+     "Bố mẹ nói một câu nản về việc của chính bố mẹ.",
+     "Con đáp lại bằng một câu mở.",
+     "Đổi vai. Sau đó thử một việc nhỏ chưa làm, ví dụ ném bóng tay không thuận."
+    ]
+   },
+   "xem_lai": "Câu nào con thấy dùng được thật?",
+   "viec_ve_nha": "Dán một câu mở con thích cạnh bảng.",
+   "hay_nham": "Bắt con đổi câu ngay khi đang bực. Sửa: đợi con bình tĩnh, bố mẹ nói mẫu cho mình trước.",
+   "xong_khi": "Con đổi được 2 câu và thử việc nhỏ một lần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Cảm giác trước và sau khi thử",
+   "muc_tieu": "Con nói hoặc chỉ được cảm giác trước và sau một việc mới.",
+   "khoi_dong": "Vẽ 4 khuôn mặt: háo hức, ngại, sợ, vui.",
+   "bai_moi": [
+    "Ngại và tò mò có thể cùng có một lúc.",
+    "Con được chọn bước nhỏ hơn khi thấy ngại nhiều."
+   ],
+   "luyen": {
+    "ten": "Bậc thang nhỏ",
+    "lam": [
+     "Con chọn một việc hơi ngại, ví dụ tự hỏi giá ở cửa hàng quen.",
+     "Chia 3 bậc: xem bố mẹ làm, làm cùng, tự làm khi có bố mẹ bên.",
+     "Con chọn bậc muốn thử và chỉ khuôn mặt trước, sau."
+    ]
+   },
+   "xem_lai": "Khuôn mặt của con đổi thế nào?",
+   "viec_ve_nha": "Ghi hoặc vẽ khuôn mặt trước và sau vào bảng.",
+   "hay_nham": "Đẩy con lên bậc cao hơn con chọn. Sửa: dừng ở bậc con chọn, tuần khác tính tiếp.",
+   "xong_khi": "Con làm một bậc và chỉ được cảm giác.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra: thử lại việc còn dở",
+   "muc_tieu": "Con chọn một việc chưa được và làm tiếp.",
+   "khoi_dong": "Xem lại bảng, tìm những việc còn dở hoặc chưa ưng.",
+   "bai_moi": [
+    "Thử lại có thể bằng cách khác, chậm hơn hoặc có người giúp.",
+    "Bố mẹ quan sát: con bắt đầu lại, đổi cách hay hỏi thêm."
+   ],
+   "luyen": {
+    "ten": "Lần thử thứ hai",
+    "lam": [
+     "Con chọn 1 việc còn dở trong chặng này.",
+     "Con nói một điều sẽ làm khác.",
+     "Con làm, bố mẹ chỉ ngồi cạnh và ghi điều thấy được."
+    ]
+   },
+   "xem_lai": "So với lần trước, con thấy khác gì?",
+   "viec_ve_nha": "Kể cho người nhà một chỗ con đã đổi cách.",
+   "hay_nham": "Đòi phải thành công mới tính. Sửa: có làm lại và đổi một điều là đạt việc hôm nay.",
+   "xong_khi": "Con làm lại một việc và nói được điều đã đổi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Xin góp ý cho lần hai",
+   "muc_tieu": "Con làm một việc mới rồi hỏi một người một điều góp ý.",
+   "khoi_dong": "Chơi khen cụ thể: mỗi người nói một việc người kia đã thử.",
+   "bai_moi": [
+    "Góp ý là gợi ý để thử, con được chọn dùng hay không.",
+    "Hỏi cụ thể dễ hơn: \"Con nên đổi chỗ nào?\""
+   ],
+   "luyen": {
+    "ten": "Hỏi một câu",
+    "lam": [
+     "Con chọn việc mới, ví dụ vẽ bằng chất liệu chưa dùng.",
+     "Làm xong, hỏi một người thân một câu cụ thể.",
+     "Chọn dùng hoặc không dùng góp ý, rồi làm thêm một lượt ngắn."
+    ]
+   },
+   "xem_lai": "Góp ý nào giúp được, vì sao?",
+   "viec_ve_nha": "Cảm ơn người đã góp ý.",
+   "hay_nham": "Người góp ý chê cả người. Sửa: chỉ nói về việc và một chỗ có thể đổi.",
+   "xong_khi": "Con hỏi một câu và quyết định có dùng góp ý không.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Chuyện người không bỏ cuộc",
+   "muc_tieu": "Con tìm một người từng gặp khó và rút một ý để thử.",
+   "khoi_dong": "Đoán xem ông bà, bố mẹ hồi nhỏ ngại việc gì.",
+   "bai_moi": [
+    "Người giỏi việc gì cũng có lúc mới bắt đầu.",
+    "Không phải cứ cố là được, có khi cần đổi cách hoặc đổi mục tiêu."
+   ],
+   "luyen": {
+    "ten": "Phỏng vấn trong nhà",
+    "lam": [
+     "Con hỏi một người thân hoặc đọc một truyện về người vượt khó.",
+     "Con hỏi: lúc đầu khó gì, đã làm gì.",
+     "Con chọn một cách của người đó để thử với việc của mình."
+    ]
+   },
+   "xem_lai": "Con muốn mượn cách nào của họ?",
+   "viec_ve_nha": "Vẽ một tấm hình nhỏ về người đó.",
+   "hay_nham": "Biến truyện thành bài so sánh con với người ta. Sửa: chỉ hỏi con thích ý nào.",
+   "xong_khi": "Con kể được khó khăn và một cách người đó đã làm.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Dự án việc mới của con",
+   "muc_tieu": "Con tự chọn một việc, viết kế hoạch 3 bước và làm bước đầu.",
+   "khoi_dong": "Nói nhanh 5 việc con tò mò, không xét việc nào hay dở.",
+   "bai_moi": [
+    "Kế hoạch gồm: làm gì, cần gì, nhờ ai.",
+    "Việc dùng lửa, dao, ra đường hay lên mạng phải hỏi bố mẹ trước."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch ba bước",
+    "lam": [
+     "Con chọn 1 trong 5 việc.",
+     "Viết hoặc vẽ 3 bước và đồ cần có.",
+     "Từ 10 tuổi: thêm điều có thể trục trặc và cách tính.",
+     "Làm bước 1."
+    ]
+   },
+   "xem_lai": "Bước nào con chưa chắc?",
+   "viec_ve_nha": "Chuẩn bị đồ cho bước tiếp theo.",
+   "hay_nham": "Chọn việc quá lớn nên bỏ dở. Sửa: cắt thành việc làm xong trong một buổi.",
+   "xong_khi": "Có kế hoạch 3 bước do con viết hoặc vẽ và bước 1 đã làm.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra: trình bày việc mới của con",
+   "muc_tieu": "Con hoàn thành hoặc dừng dự án và kể điều học được.",
+   "khoi_dong": "Con xem lại bảng từ tuần đầu.",
+   "bai_moi": [
+    "Dừng một việc sau khi đã thử cũng là một quyết định.",
+    "Điều học được có thể là \"con không thích vì...\"."
+   ],
+   "luyen": {
+    "ten": "Kể với cả nhà",
+    "lam": [
+     "Con làm nốt hoặc quyết định dừng dự án.",
+     "Con kể: đã đoán gì, khó gì, biết thêm gì.",
+     "Con đề xuất việc mới cho tuần sau nếu muốn.",
+     "Bố mẹ kể một thay đổi đã thấy ở con từ tuần đầu."
+    ]
+   },
+   "xem_lai": "Điều gì dễ hơn con từng nghĩ?",
+   "viec_ve_nha": "Chọn có chơi tiếp đợt mới hay nghỉ một thời gian.",
+   "hay_nham": "Bố mẹ chấm hay dở. Sửa: chỉ tả điều nhìn thấy, để con tự nói cảm nhận.",
+   "xong_khi": "Con kể được ít nhất 1 điều học được và tự đề xuất một việc.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "The Growth Mindset, cấp tiểu học, Resilience, Inc.",
+   "vai_tro": "chinh",
+   "link": "https://mylearningtools.org/wp-content/uploads/2019/09/1-Growth_Mindset_Elem_v5.3.pdf",
+   "lay_gi": "Thứ tự: khả năng tập được, chữ \"chưa\", đổi câu nản, cảm xúc, người vượt khó."
+  },
+  {
+   "ten": "Growth Mindset Lesson Plans, Generation Schools Network",
+   "vai_tro": "doi_chieu",
+   "link": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/69857/Growth_Mindset_Lesson_Plans.pdf",
+   "lay_gi": "Nhận góp ý, nhìn lại lần chưa được, dự án làm lại."
+  },
+  {
+   "ten": "Try, Try, Try, KidsHealth và Michael Phelps Foundation",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.kidshealth.org/classroom/cc/ihmp/L7_TryTryTry.pdf",
+   "lay_gi": "Bàn về thử việc mới và nhìn lại việc thử đã giúp gì."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Try New Things, bài 1 đơn vị Courage lớp 5, Random Acts of Kindness Foundation",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_5_Courage_Lesson_1_Try_New_Things_Courage_Dance_Party.pdf"
+  }
+ ],
+ "ai_soan": "Toàn bộ việc mới cụ thể trong từng buổi, bảng việc mới, bậc thang nhỏ, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Hỏi dị ứng thức ăn trước khi nếm món lạ.",
+   "Đường mới, chỗ mới thì đi cùng người lớn.",
+   "Không lấy \"thử thách\" trên mạng làm việc mới.",
+   "Việc có lửa, dao, nước, leo cao hoặc đi xe phải có người lớn đứng cạnh, đội mũ bảo hiểm khi đi xe.",
+   "Không ép, không cược, không đem việc con từ chối ra trêu."
+  ],
+  "dung_khi": [
+   "Con khóc, sợ nhiều hoặc nói muốn dừng.",
+   "Ăn món lạ bị ngứa, nổi mẩn, nôn: ngừng ăn và hỏi bác sĩ. Sưng môi, khó thở: gọi 115 ngay.",
+   "Con sợ hãi kéo dài, né nhiều việc, mất ngủ hoặc bỏ ăn: dừng và đưa con gặp bác sĩ hoặc chuyên gia tâm lý."
+  ],
+  "ghi_chu": "Con luôn được nói không. Việc mới phải nhỏ, an toàn và có bố mẹ đồng ý trước."
+ },
+ "kiem_nguon": "Chưa tìm được khóa chia bài riêng về thử việc mới mỗi tuần. Khóa chính có 5 bài tư duy phát triển cho tiểu học, 10–40 phút, không phủ đến 18 tuổi; đã ghép thêm việc thử thật mỗi tuần thành 12 buổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

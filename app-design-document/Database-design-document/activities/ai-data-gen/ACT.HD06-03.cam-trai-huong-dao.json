@@ -1,0 +1,435 @@
+{
+ "ma": "GA-HD06-03-mac-dinh-1",
+ "bien_the": "HD06-03:mac_dinh",
+ "ten": "Cắm trại và kỹ năng hướng đạo, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Cả nhà học chuẩn bị, dựng lều, buộc dây, tìm đường, nấu ăn và dọn sạch khi ra ngoài trời. Có ba chuyến đi, từ trại nửa ngày đến một đêm.",
+  "lich_su": "Năm 1907, Robert Baden-Powell tổ chức trại thử với 20 cậu bé trên đảo Brownsea (Anh). Phong trào Hướng đạo thường tính từ trại này.",
+  "vi_sao": "Con tập tự lo đồ của mình, làm việc cùng nhóm và để ý trời đất quanh mình trước khi hành động.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Lều, dây, đèn pin, còi, la bàn, bản đồ giấy, túi ngủ hoặc chăn mỏng, nước, đồ sơ cứu. Mượn hoặc thuê được thì chưa cần mua.",
+    "choi_voi": "Cả nhà hoặc nhóm quen, có người lớn từng đi cắm trại."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 5,
+    "11–14": 8,
+    "15–18": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 10,
+    "11–14": 12,
+    "15–18": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 25,
+    "11–14": 32,
+    "15–18": 32
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "8–10": 5,
+    "11–14": 8,
+    "15–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi 1, 3, 4, 6, 7, 9 ngắn, ở nhà. Buổi 2, 5, 8 dài, đi thật từ nửa ngày; phút trong bảng không tính cho ba buổi này."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi 1, 3, 4, 6, 7, 9 ngắn, ở nhà. Buổi 2, 5, 8 dài, đi thật. Con cùng lên kế hoạch và dựng lều."
+  },
+  {
+   "tu": 15,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Buổi 1, 3, 4, 6, 7, 9 ngắn, ở nhà. Buổi 2, 5, 8 dài, đi thật. Con dẫn một nhóm, người lớn vẫn giám sát."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì đi lại một chuyến ngắn, tập đúng việc còn thiếu.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chuẩn bị và trại nửa ngày",
+   "giai_doan": "HD06-03:mac_dinh#1",
+   "muc_tieu": "Con soạn ba lô theo danh sách, nhớ ranh giới, tín hiệu còi và cùng dựng lều.",
+   "buoi": [
+    1,
+    3
+   ],
+   "buoi_choi": "Không bắt buộc. Nếu con thích, cho con dựng lều bằng chăn trong nhà hoặc chơi tìm đồ theo dấu.",
+   "xong_khi": "Con đi hết một buổi trại nửa ngày, ở trong ranh giới và chạy về khi nghe 3 tiếng còi."
+  },
+  {
+   "so": 2,
+   "ten": "Dây, la bàn, bếp và trại một ngày",
+   "giai_doan": "HD06-03:mac_dinh#2",
+   "muc_tieu": "Con buộc 2 nút, biết hướng trên la bàn, phụ nấu một món và giữ sạch chỗ ở.",
+   "buoi": [
+    4,
+    6
+   ],
+   "buoi_choi": "Không bắt buộc. Buộc nút vào chân ghế, hoặc giấu \"kho báu\" rồi tìm theo hướng la bàn.",
+   "xong_khi": "Con buộc được 2 nút, đi theo 5 dấu đi đường và mang hết rác về."
+  },
+  {
+   "so": 3,
+   "ten": "Thời tiết, sơ cứu nhỏ và đêm trại",
+   "giai_doan": "HD06-03:mac_dinh#3",
+   "muc_tieu": "Con đọc được dự báo cùng bố mẹ, biết khi nào hoãn và qua một đêm trại an toàn.",
+   "buoi": [
+    7,
+    9
+   ],
+   "buoi_choi": "Không bắt buộc. Tối mất đèn giả: tìm đồ bằng đèn pin, hoặc ngắm sao ngoài ban công.",
+   "xong_khi": "Con nói được 3 lý do phải dừng chuyến đi và làm xong phần việc được giao ở trại."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Lên kế hoạch chuyến đầu",
+   "muc_tieu": "Con chọn được nơi đi, viết danh sách đồ và nói được 3 quy tắc an toàn.",
+   "khoi_dong": "Bố mẹ kể một lần đi chơi ngoài trời. Con đoán hôm đó cần mang gì.",
+   "bai_moi": [
+    "Chọn chỗ gần, quen: sân nhà, công viên hoặc khu cắm trại có người quản lý, được phép dựng lều.",
+    "Hỏi người từng đi cắm trại: họ hay quên món gì, gặp rắc rối gì.",
+    "Nhìn bản đồ khu đó: tìm cổng, nhà vệ sinh, chỗ có nước, đường ra.",
+    "Quy tắc trại: ở trong ranh giới, đi đâu cũng báo, nghe 3 tiếng còi thì chạy về."
+   ],
+   "luyen": {
+    "ten": "Danh sách ba lô",
+    "lam": [
+     "Con viết hoặc vẽ danh sách: nước, mũ, áo mưa, đèn pin, còi, đồ ăn.",
+     "Con tự bỏ từng món vào ba lô và đánh dấu.",
+     "Từ 11 tuổi: đọc dự báo thời tiết và thêm đồ theo đó.",
+     "Từ 15 tuổi: viết kế hoạch một trang gồm giờ đi, đường đi, người liên lạc, lý do hoãn."
+    ]
+   },
+   "xem_lai": "Nếu trời mưa thì mình cần thêm gì, hay hoãn?",
+   "viec_ve_nha": "Cất ba lô một chỗ, hẹn ngày đi thật và ghi lên lịch.",
+   "hay_nham": "Bố mẹ soạn hộ cho nhanh. Sửa: để con tự bỏ đồ, bố mẹ chỉ hỏi \"còn thiếu gì\".",
+   "xong_khi": "Ba lô đủ món theo danh sách và con nói được 3 quy tắc.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đi thật: trại nửa ngày",
+   "muc_tieu": "Con cùng dựng và tháo lều, nhớ ranh giới, đáp lại tiếng còi.",
+   "khoi_dong": "Đến nơi, đi một vòng cùng nhau. Chỉ rõ chỗ được chơi và chỗ không được tới.",
+   "bai_moi": [
+    "Đây là buổi dài, khoảng 4 giờ, đi ngày cuối tuần trời đẹp.",
+    "Chỗ dựng lều: đất phẳng, khô, không dưới cành khô, xa mép nước.",
+    "Trải lều ra trước, đếm cọc và thanh, rồi mới dựng.",
+    "Rác và thức ăn thừa cho vào túi buộc kín."
+   ],
+   "luyen": {
+    "ten": "Dựng trại",
+    "lam": [
+     "Trước khi hạ trại, thổi thử 3 tiếng còi để mọi người chạy về.",
+     "Con chọn chỗ, nói vì sao chọn, người lớn kiểm lại.",
+     "Cả nhà dựng lều. Người lớn lùi lại, chỉ giúp khi kẹt hoặc nguy hiểm.",
+     "Trước khi về, con tháo lều và đi nhặt sạch chỗ đã ngồi."
+    ]
+   },
+   "xem_lai": "Khi dựng lều, việc nào cần hai người cùng làm?",
+   "viec_ve_nha": "Phơi lều, đếm lại đồ và cất vào túi.",
+   "hay_nham": "Con mải chơi, đi khuất tầm nhìn. Sửa: nhắc ranh giới bằng mốc dễ thấy và thổi còi tập lại.",
+   "xong_khi": "Lều đứng được, con về đúng chỗ khi nghe còi, bãi không còn rác.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nhìn lại chuyến đầu",
+   "muc_tieu": "Con kể lại chuyến đi và làm lại được các việc an toàn cơ bản.",
+   "khoi_dong": "Xem đồ đã mang: món nào dùng, món nào thừa, món nào thiếu.",
+   "bai_moi": [
+    "Nếu lạc: đứng yên một chỗ, thổi 3 tiếng còi, chờ người lớn tới.",
+    "Ghi một điều sẽ làm khác ở chuyến sau."
+   ],
+   "luyen": {
+    "ten": "Kiểm tra chặng 1",
+    "lam": [
+     "Con soạn lại ba lô theo danh sách, không cần nhắc.",
+     "Bố mẹ hỏi: lạc thì làm gì, nghe 3 tiếng còi thì làm gì. Con làm thử trong nhà.",
+     "Từ 11 tuổi: con chỉ ra chỗ nên và không nên dựng lều trên hình vẽ bãi trại.",
+     "Từ 15 tuổi: con nói kế hoạch khi mưa to hoặc có người lạc."
+    ]
+   },
+   "xem_lai": "Con thích nhất và ngại nhất phần nào của chuyến đi?",
+   "viec_ve_nha": "Dán danh sách ba lô lên tủ cho lần sau.",
+   "hay_nham": "Chỉ khen hoặc chê chung chung. Sửa: nói đúng một việc con đã làm được, có ngày giờ cụ thể.",
+   "xong_khi": "Con tự soạn đủ đồ và trả lời đúng 2 câu về lạc và còi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 4,
+   "chang": 2,
+   "ten": "Nút dây, la bàn và thực đơn",
+   "muc_tieu": "Con buộc được nút dẹt, nút thuyền chài và tìm được hướng bắc.",
+   "khoi_dong": "Mỗi người thử buộc một nút bất kỳ, kéo xem nút nào tuột.",
+   "bai_moi": [
+    "Nút dẹt nối hai đầu dây: phải đè trái, rồi trái đè phải.",
+    "Nút thuyền chài buộc dây vào cọc: quấn hai vòng quanh cọc, luồn đầu dây dưới vòng sau rồi siết.",
+    "La bàn: đặt nằm ngang, xa đồ kim loại, chờ kim đứng yên, kim chỉ về hướng bắc.",
+    "Lửa cần chất đốt, hơi nóng và không khí. Buổi này chỉ nói, không đốt."
+   ],
+   "luyen": {
+    "ten": "Dây và hướng",
+    "lam": [
+     "Con buộc mỗi nút 5 lần, lần cuối không nhìn mẫu.",
+     "Đứng giữa nhà, chỉ hướng bắc rồi đi 5 bước về hướng đông.",
+     "Cả nhà chọn một món nấu một nồi hoặc gói giấy bạc, viết đồ cần mua.",
+     "Từ 15 tuổi: con lập thực đơn cả ngày, tính lượng nước cần mang."
+    ]
+   },
+   "xem_lai": "Nút nào dùng để buộc dây vào cọc?",
+   "viec_ve_nha": "Buộc lại 2 nút trước khi đi ngủ, chọn ngày đi thật.",
+   "hay_nham": "Nút dẹt bị lệch thành nút dễ tuột. Sửa: đọc thành tiếng \"phải đè trái, trái đè phải\" khi buộc.",
+   "xong_khi": "Kéo mạnh 2 nút không tuột và con chỉ đúng hướng bắc.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đi thật: trại một ngày",
+   "muc_tieu": "Con phụ nấu một món, đi theo dấu và để bãi sạch như lúc đến.",
+   "khoi_dong": "Dựng lều như lần trước, thử còi, đi vòng ranh giới.",
+   "bai_moi": [
+    "Đây là buổi dài, khoảng 6–8 giờ, ở khu cho phép nấu ăn.",
+    "5 dấu đi đường xếp bằng que hoặc sỏi: đi thẳng, rẽ trái, rẽ phải, cấm đi, đã về trại.",
+    "Bảy điều giữ thiên nhiên: chuẩn bị trước, đi và dựng trại trên nền bền, bỏ rác đúng chỗ.",
+    "Tiếp theo: để nguyên đồ tự nhiên, hạn chế lửa trại, tôn trọng con vật, nghĩ tới người xung quanh."
+   ],
+   "luyen": {
+    "ten": "Bếp và đường mòn",
+    "lam": [
+     "Người lớn nhóm bếp ngoài trời, xa lều. Con rửa tay, sơ chế và bày món.",
+     "Từ 11 tuổi: con nấu cạnh người lớn, người lớn vẫn trông lửa suốt.",
+     "Người lớn xếp đường dấu ngắn trong ranh giới. Con đi theo, đi cùng một người lớn.",
+     "Dọn dấu, dập tắt bếp hẳn, mang hết rác về."
+    ]
+   },
+   "xem_lai": "Việc nào hôm nay giúp chỗ này không bị bẩn hay hỏng?",
+   "viec_ve_nha": "Rửa đồ nấu, phơi lều, ghi món nào nên đổi.",
+   "hay_nham": "Để thức ăn mở, kiến và chuột kéo tới. Sửa: ăn xong đậy kín ngay, rác buộc túi.",
+   "xong_khi": "Con làm xong phần bếp của mình, đi đúng đường dấu và bãi sạch.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhìn lại và kiểm tra dây, dấu, rác",
+   "muc_tieu": "Con tự làm lại nút, dấu đường và nói cách giữ bếp an toàn.",
+   "khoi_dong": "Xem vài ảnh đồ vật, bãi trại của nhà mình và nhắc lại chuyện vui.",
+   "bai_moi": [
+    "Bếp than, bếp ga trong lều sinh khí độc, dù trời lạnh hay mưa.",
+    "Muốn ấm khi ngủ thì mặc thêm áo, đắp thêm chăn."
+   ],
+   "luyen": {
+    "ten": "Kiểm tra chặng 2",
+    "lam": [
+     "Con buộc nút dẹt và nút thuyền chài, mỗi nút 2 lần.",
+     "Con xếp 5 dấu đi đường và đọc tên từng dấu.",
+     "Từ 11 tuổi: con nói 2 chỗ không được đặt bếp và cách cất rác, thức ăn.",
+     "Từ 15 tuổi: con làm mẫu cho em hoặc người nhà cách dập bếp, có người lớn xem."
+    ]
+   },
+   "xem_lai": "Trời mưa lạnh, có người muốn mang bếp than vào lều, con nói gì?",
+   "viec_ve_nha": "Dạy một người trong nhà một nút dây.",
+   "hay_nham": "Nghĩ mở hé cửa lều là đốt bếp được. Sửa: bếp luôn ở ngoài, xa cửa lều, không có ngoại lệ.",
+   "xong_khi": "Đủ 2 nút, 5 dấu và con trả lời \"không đốt trong lều\".",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 3,
+   "ten": "Dự báo xấu, lạc và vết thương nhỏ",
+   "muc_tieu": "Con nói được khi nào hoãn, làm gì khi có sấm và rửa vết xước.",
+   "khoi_dong": "Cùng xem dự báo tuần này, đoán ngày nào đi được.",
+   "bai_moi": [
+    "Báo mưa lớn, dông, bão hoặc lũ thì hoãn, không cố đi.",
+    "Nghe sấm là vào nhà kiên cố hoặc ô tô. Không đứng dưới cây đơn độc, trên đỉnh đồi, gần nước.",
+    "Suối dâng, nước đục, có tiếng ầm từ thượng nguồn: chạy lên cao ngay, bỏ đồ lại.",
+    "Vết xước: rửa nước sạch, dán băng. Côn trùng đốt mà sưng mặt, khó thở thì gọi 115."
+   ],
+   "luyen": {
+    "ten": "Tình huống giả",
+    "lam": [
+     "Bố mẹ nêu tình huống: có sấm, thiếu một cọc lều, ai đó bị xước.",
+     "Con nói việc làm đầu tiên rồi làm thử.",
+     "Từ 11 tuổi: con xem túi sơ cứu, gọi tên từng món và công dụng.",
+     "Từ 15 tuổi: con viết phương án xấu gồm chỗ trú, đường ra, số 115, 114, 112."
+    ]
+   },
+   "xem_lai": "Dấu hiệu nào làm con muốn về ngay?",
+   "viec_ve_nha": "Thử đèn pin, thay pin, soạn quần áo ngủ.",
+   "hay_nham": "Nghĩ lều che được sét. Sửa: nói rõ lều chỉ che mưa nắng nhẹ, có sấm phải vào nơi kiên cố.",
+   "xong_khi": "Con trả lời đúng cả 3 tình huống.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 3,
+   "ten": "Đi thật: một đêm ở trại",
+   "muc_tieu": "Con nhận một việc, làm đến xong và giữ quy tắc cả khi trời tối.",
+   "khoi_dong": "Họp nhanh khi đến nơi: chia việc, nhắc ranh giới, chọn chỗ tập hợp.",
+   "bai_moi": [
+    "Đây là buổi dài, 2 ngày 1 đêm, ở khu có người quản lý, có sóng điện thoại.",
+    "Đi lúc tối phải có đèn pin và đi hai người, có người lớn.",
+    "Trước khi ngủ: bếp tắt hẳn, thức ăn cất kín, đèn pin để cạnh gối.",
+    "Con chưa sẵn sàng ngủ lại thì về buổi tối, vẫn tính là xong."
+   ],
+   "luyen": {
+    "ten": "Việc của trại",
+    "lam": [
+     "Con dựng lều cùng nhóm, tự trải chỗ ngủ.",
+     "Buổi tối đi dạo đoạn ngắn đã đi ban ngày, ngắm trời, kể chuyện.",
+     "Từ 15 tuổi: con dẫn nhóm 4–6 người dựng lều và nấu một bữa, người lớn đứng cạnh.",
+     "Sáng dậy tháo trại, đi một hàng nhặt sạch bãi."
+    ]
+   },
+   "xem_lai": "Lúc nào trong đêm con thấy yên tâm, lúc nào hơi lo?",
+   "viec_ve_nha": "Ngủ bù, hôm sau phơi lều và túi ngủ.",
+   "hay_nham": "Thức quá khuya rồi mệt, dễ cáu và vấp ngã. Sửa: hẹn giờ đi ngủ trước khi đi.",
+   "xong_khi": "Con làm xong việc được giao, không ra khỏi ranh giới, trại được dọn sạch.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con đánh dấu những việc đã làm được qua ba chuyến đi.",
+   "khoi_dong": "Trải bản đồ hoặc vẽ lại ba nơi đã đến, mỗi người kể một chuyện.",
+   "bai_moi": [
+    "So với lần đầu: con tự làm thêm được gì, còn cần ai giúp.",
+    "Chọn một việc muốn tập tiếp cho chuyến sau."
+   ],
+   "luyen": {
+    "ten": "Bảng việc theo tuổi",
+    "lam": [
+     "8–10 tuổi: luôn trong tầm nhìn, biết 5 dấu, buộc 2 nút, soạn ba lô, giữ sạch chỗ ở.",
+     "11–14 tuổi: báo trước khi rời nhóm, không đốt gì trong lều, dựng tháo lều cùng nhóm, chọn chỗ an toàn, cất rác.",
+     "15–18 tuổi: có phương án xấu hoặc lạc, dùng bếp an toàn, nấu một bữa, dẫn nhóm dựng lều, đọc dự báo.",
+     "Bố mẹ chỉ đánh dấu việc đã thấy con làm thật. Việc an toàn chưa đạt thì tập lại trước."
+    ]
+   },
+   "xem_lai": "Con muốn chuyến sau đi đâu và làm việc gì?",
+   "viec_ve_nha": "Viết hoặc vẽ một trang sổ trại, cất cùng danh sách đồ.",
+   "hay_nham": "Đánh dấu cho đủ dù chưa thấy. Sửa: để trống và hẹn tập ở chuyến sau.",
+   "xong_khi": "Con đạt các việc an toàn của tuổi mình và ít nhất 2 việc khác.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Junior Camper badge, lịch mẫu 4 buổi, Girl Scouts",
+   "vai_tro": "chinh",
+   "link": "https://gogold.girlscouts.org/content/dam/girlscouts-shared/documents/blueprint/JuniorCamper.pdf",
+   "lay_gi": "Thứ tự chủ đề, 60 phút mỗi buổi chuẩn bị."
+  },
+  {
+   "ten": "Junior Camper Badge Worksheet, Girl Scouts",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.gs-top.org/content/dam/girlscouts-gs-top/documents/one-off-documents/2020/girl-experience/Junior%20Camper%20Badge%20Worksheet.pdf",
+   "lay_gi": "Năm bước của huy hiệu: kế hoạch, kỹ năng mới, nấu ăn, giữ thiên nhiên, buổi tối."
+  },
+  {
+   "ten": "Outdoor Curriculum, Wisconsin 4-H",
+   "vai_tro": "doi_chieu",
+   "link": "https://4h.extension.wisc.edu/4h-resources/hiking-curriculum-series/",
+   "lay_gi": "Ba cấp từ đi trong ngày đến đi nhiều ngày, sơ cứu cơ bản."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Bảy nguyên tắc Leave No Trace",
+   "link": "https://lnt.org/?p=56557"
+  },
+  {
+   "ten": "An toàn sét ngoài trời, cơ quan khí tượng Mỹ",
+   "link": "https://www.weather.gov/safety/lightning-outdoors"
+  },
+  {
+   "ten": "An toàn cắm trại: sét, lũ quét, cơ quan khí tượng Mỹ",
+   "link": "https://www.weather.gov/media/rnk/outdoors/Camping%20Safety%20Tips.pdf"
+  },
+  {
+   "ten": "Khí CO, CDC",
+   "link": "https://www.cdc.gov/carbon-monoxide/about/"
+  },
+  {
+   "ten": "Bếp và đèn sưởi khi cắm trại, CPSC",
+   "link": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment"
+  },
+  {
+   "ten": "Trại Brownsea 1907, Hướng đạo Anh",
+   "link": "https://scouts.org.uk/about-us/our-history/our-online-exhibitions/the-early-days-of-scouting/brownsea-island-trialling-scouting"
+  }
+ ],
+ "ai_soan": "Ba chuyến đi, buổi nhìn lại, cách chia theo tuổi, nút dây, dấu đường, la bàn, tiêu chí kiểm tra, quy tắc an toàn áp dụng ở Việt Nam, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Khí CO không màu, không mùi, có thể làm người đang ngủ chết. Bếp than, bếp ga chỉ dùng ngoài trời thoáng, xa cửa lều.",
+   "Lửa chỉ đốt ở nơi cho phép, do người lớn nhóm và trông. Để sẵn nước cạnh bếp, dập tắt hẳn trước khi đi ngủ.",
+   "Không dựng lều sát suối, trong khe hẹp, dưới cành khô, dưới cây đứng một mình hay chân dốc dễ sạt.",
+   "Có sấm là vào nhà kiên cố hoặc ô tô. Lều không che được sét.",
+   "Trời mưa hoặc nước đổi màu, dâng lên: lên chỗ cao ngay, không lội qua.",
+   "Xuống nước chỉ khi có người lớn biết bơi đứng cạnh và nơi đó cho phép. Nước uống phải là nước sạch mang theo hoặc đun sôi.",
+   "Con đeo còi, luôn ở trong ranh giới đã thống nhất, đi đâu cũng báo người lớn.",
+   "Xa trạm y tế: ghi sẵn địa chỉ bệnh viện gần nhất. Mang thuốc riêng của con, hỏi dị ứng trước."
+  ],
+  "dung_khi": [
+   "Có sấm, mưa lớn, gió mạnh hoặc nghe tin lũ. Chỉ quay lại sau tiếng sấm cuối cùng 30 phút.",
+   "Ai đó đau đầu, chóng mặt, buồn nôn, lơ mơ khi ở gần bếp hoặc trong lều: ra chỗ thoáng ngay, gọi 115.",
+   "Bỏng nặng, rắn cắn, đập đầu, nghi gãy xương, khó thở, bất tỉnh: gọi 115.",
+   "Không thấy con: thổi còi, chia người tìm quanh chỗ cuối cùng thấy con, gọi 112 sớm.",
+   "Cháy lan: đưa mọi người ra xa, gọi 114."
+  ],
+  "ghi_chu": "Không đốt than, không dùng bếp hay đèn đốt nhiên liệu trong lều, trong xe. Người lớn khảo sát chỗ, xem dự báo và quyết định đi hay hoãn."
+ },
+ "kiem_nguon": "Khóa chính là lịch mẫu 4 buổi 60 phút (lên kế hoạch, dây và la bàn và lửa, nấu ăn và giữ thiên nhiên, đi bộ và hoạt động đêm) cho lứa 9–11 tuổi; trang không ghi tuổi, tên đơn vị. Bài soạn tách thành 9 buổi chuẩn bị, đi thật, nhìn lại. Chưa tìm được khóa chia buổi phủ đủ 8–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

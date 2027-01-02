@@ -1,0 +1,483 @@
+{
+ "ma": "GA-HD01-17-mac-dinh-1",
+ "bien_the": "HD01-17:mac_dinh",
+ "ten": "Giờ thư giãn và thở chậm, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Vài phút mỗi tối con ngồi hoặc nằm yên, thở chậm và để ý điều đang diễn ra. Con có thêm một cách để dịu lại khi lo, bực hoặc khó ngủ.",
+  "lich_su": "Các bài tập thở và chú ý đã được đưa vào trường học. Một chương trình là MindUP, do nghệ sĩ Goldie Hawn cùng quỹ của mình lập năm 2003.",
+  "vi_sao": "Thở chậm là cách thư giãn đơn giản, làm được ở bất cứ đâu. Nghiên cứu ở trường học còn chưa thống nhất, nên đừng coi đây là cách chữa bệnh.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Không cần gì. Thêm được thú bông nhỏ, chong chóng, một cái chuông hoặc thìa gõ ly.",
+    "choi_voi": "Con cùng bố mẹ vài tối đầu, sau đó con tự làm."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 1,
+    "8–12": 2,
+    "13–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 2,
+    "8–12": 3,
+    "13–18": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–7": 3,
+    "8–12": 3,
+    "13–18": 3
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "5–7": 1,
+    "8–12": 2,
+    "13–18": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 7,
+   "phut_it_nhat": 3,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 4,
+   "ghi_chu": "Dùng hình ảnh ngửi hoa, thổi nến. Bố mẹ làm cùng."
+  },
+  {
+   "tu": 8,
+   "den": 12,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Con đếm nhịp thầm, dần tự chọn lúc dùng."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Con tự tập, bố mẹ chỉ rủ, không kiểm soát."
+  }
+ ],
+ "qua_som": "Con làm được buổi kiểm tra sớm thì sang chặng sau. Chưa được thì lặp lại buổi con thích, không vội.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen với hơi thở",
+   "giai_doan": "HD01-17:mac_dinh#1",
+   "muc_tieu": "Con thở chậm được 3 hơi khi bố mẹ rủ.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Những tối còn lại thở 3 hơi \"thổi nến\" trước khi tắt đèn. Con nhỏ thổi bong bóng hoặc chong chóng.",
+   "xong_khi": "Con làm đủ 3 hơi chậm khi được nhắc, trong ít nhất 3 tối."
+  },
+  {
+   "so": 2,
+   "ten": "Để ý bằng giác quan và cơ thể",
+   "giai_doan": "HD01-17:mac_dinh#2",
+   "muc_tieu": "Con đưa sự chú ý vào một âm thanh, một đồ vật hoặc một phần người.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Những tối khác thở 3–5 hơi, rồi chơi lại một trò giác quan con thích.",
+   "xong_khi": "Con theo được một bài để ý khoảng 2 phút và kể 2 điều mình nhận ra."
+  },
+  {
+   "so": 3,
+   "ten": "Dùng khi cần",
+   "giai_doan": "HD01-17:mac_dinh#3",
+   "muc_tieu": "Con chọn được một cách dịu lại cho lúc lo, bực hoặc khó ngủ.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Thở như thường lệ. Có chuyện thật thì nhẹ nhàng rủ con dùng cách đã chọn.",
+   "xong_khi": "Con có 2 cách riêng và có ít nhất 1 lần dùng ngoài giờ tập."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Góc yên và lời hẹn",
+   "muc_tieu": "Con chọn được một chỗ yên và biết khi nào bắt đầu, khi nào xong.",
+   "khoi_dong": "Cùng đi quanh nhà, để con chọn chỗ ngồi hoặc nằm dễ chịu nhất.",
+   "bai_moi": [
+    "Giờ này để người nghỉ, không ai chấm đúng sai.",
+    "Hẹn hai tín hiệu: một tiếng gõ để bắt đầu, một tiếng gõ để kết thúc.",
+    "Ai không muốn nói thì được im lặng."
+   ],
+   "luyen": {
+    "ten": "Dựng góc yên",
+    "lam": [
+     "Con đặt một chiếc gối hoặc thú bông vào góc đã chọn.",
+     "Gõ một tiếng, cả hai ngồi yên đến khi hết nghe tiếng ngân.",
+     "Thở ra dài một hơi như thổi nến, làm 3 lần."
+    ]
+   },
+   "xem_lai": "Chỗ này có gì làm con dễ chịu?",
+   "viec_ve_nha": "Tối mai gõ chuông và ngồi lại góc ấy 1 phút.",
+   "hay_nham": "Bố mẹ vừa làm vừa xem điện thoại. Sửa: để điện thoại ở phòng khác trước khi gõ chuông.",
+   "xong_khi": "Con tự về góc yên khi được rủ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chuông báo động trong đầu",
+   "muc_tieu": "Con chỉ được 1–2 chỗ trên người thay đổi khi lo hoặc bực.",
+   "khoi_dong": "Gõ chuông, thở ra dài 2 hơi.",
+   "bai_moi": [
+    "Não có phần giống chuông báo động, kêu khi ta sợ hoặc giận.",
+    "Có phần giúp ta dừng lại và nghĩ, gọi đơn giản là \"người lái\".",
+    "Thở chậm là một cách để người lái có thời gian làm việc."
+   ],
+   "luyen": {
+    "ten": "Bản đồ người con",
+    "lam": [
+     "Vẽ nhanh hình một người lên giấy.",
+     "Bố mẹ kể trước: lúc vội, vai bố mẹ cứng lại.",
+     "Con tô chỗ hay khó chịu của mình, không cần kể chuyện gì."
+    ]
+   },
+   "xem_lai": "Chuông của con hay kêu ở đâu trên người?",
+   "viec_ve_nha": "Để ý một lần trong ngày vai hay bụng mình đang căng hay mềm.",
+   "hay_nham": "Bảo con \"có gì mà sợ\". Sửa: nói \"ừ, chỗ đó đang căng\", rồi thở cùng con.",
+   "xong_khi": "Con chỉ được ít nhất một chỗ trên hình.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Thú bông đi thang máy",
+   "muc_tieu": "Con thở bụng nhẹ 5 hơi, thấy thú bông lên xuống.",
+   "khoi_dong": "Giả vờ ngửi một bông hoa rồi thổi một ngọn nến, làm 3 lần.",
+   "bai_moi": [
+    "Nằm ngửa, đặt thú bông lên bụng.",
+    "Hít vào nhẹ bằng mũi, thú đi lên. Thở ra bằng miệng, thú đi xuống.",
+    "Từ 8 tuổi: đếm thầm 3–4 khi hít, 4–6 khi thở ra, thấy thoải mái thì giữ."
+   ],
+   "luyen": {
+    "ten": "Năm chuyến thang máy",
+    "lam": [
+     "Bố mẹ nằm cạnh, làm mẫu 1 hơi thật chậm.",
+     "Con làm 3 hơi, thở thường một lúc.",
+     "Con làm thêm 2 hơi, mắt mở hay nhắm đều được."
+    ]
+   },
+   "xem_lai": "Thú bông đi êm hay giật?",
+   "viec_ve_nha": "Dạy lại trò thang máy cho một người trong nhà.",
+   "hay_nham": "Con rướn vai, hít thật mạnh. Sửa: nhắc hít nhỏ thôi, đặt tay lên bụng để cảm nhận.",
+   "xong_khi": "Thú bông lên xuống ở ít nhất 3 hơi.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự dẫn một lượt thở ngắn trong góc yên.",
+   "khoi_dong": "Con chọn tư thế và là người gõ chuông.",
+   "bai_moi": [
+    "Hôm nay con làm người dẫn, bố mẹ làm theo.",
+    "Bố mẹ chỉ quan sát và nhớ lại lúc đầu con làm thế nào.",
+    "Khi mệt hoặc bực, chỉ cần một hơi thở ra dài cũng được."
+   ],
+   "luyen": {
+    "ten": "Con làm hướng dẫn viên",
+    "lam": [
+     "Con gõ chuông bắt đầu.",
+     "Con hướng dẫn bố mẹ thở 3 hơi theo cách con thích.",
+     "Con nói một từ về cảm giác lúc này, hoặc giơ ngón tay thay lời."
+    ]
+   },
+   "xem_lai": "Con thích thổi nến hay thang máy hơn?",
+   "viec_ve_nha": "Chọn cách thích nhất, làm trước khi ngủ.",
+   "hay_nham": "Bố mẹ sửa con liên tục khi con đang dẫn. Sửa: để con làm xong, chỉ nói một điều mình thích.",
+   "xong_khi": "Con dẫn đủ 3 hơi mà không cần làm mẫu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Tai nghe xa, mắt nhìn kỹ",
+   "muc_tieu": "Con kể được 3 âm thanh và 3 chi tiết trên một đồ vật.",
+   "khoi_dong": "Thở 3 hơi theo tiếng chuông.",
+   "bai_moi": [
+    "Để ý là nghe, nhìn điều đang có, chưa cần khen chê.",
+    "Tâm trí chạy đi là bình thường, chỉ cần quay lại.",
+    "Con lớn thử 30 giây chỉ nghe, rồi tăng lên 1 phút."
+   ],
+   "luyen": {
+    "ten": "Thám tử im lặng",
+    "lam": [
+     "Nhắm hoặc cúi mắt, đếm trên ngón tay các âm thanh nghe được.",
+     "Chọn một chiếc lá hoặc cái thìa, nhìn trong 30 giây.",
+     "Úp đồ lại và kể 3 chi tiết."
+    ]
+   },
+   "xem_lai": "Âm thanh nào trước giờ con không để ý?",
+   "viec_ve_nha": "Trên đường đi học, nghe thử xem có mấy loại tiếng.",
+   "hay_nham": "Biến thành đố vui hơn thua. Sửa: không tính đúng sai, mỗi người kể điều mình thấy.",
+   "xong_khi": "Con kể đủ 3 âm thanh và 3 chi tiết.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Miếng ăn chậm và túi bí mật",
+   "muc_tieu": "Con tả được một món bằng mùi, vị và một vật bằng tay.",
+   "khoi_dong": "Hỏi dị ứng, rửa tay, chọn món quen như miếng cam. Làm trước giờ đánh răng.",
+   "bai_moi": [
+    "Ngửi trước, nếm sau, nhai chậm rồi mới nuốt.",
+    "Sờ vật mà không nhìn: cứng, mềm, ram ráp, mát.",
+    "Không muốn ăn hay sờ thì được bỏ qua."
+   ],
+   "luyen": {
+    "ten": "Hai trò cho mũi và tay",
+    "lam": [
+     "Người lớn đưa một miếng nhỏ, con ngồi thẳng mà ăn, không nằm.",
+     "Con tả mùi và vị bằng lời của mình.",
+     "Cho 2 đồ to, không sắc vào túi vải, con sờ và đoán."
+    ]
+   },
+   "xem_lai": "Khi ăn chậm, con thấy gì khác?",
+   "viec_ve_nha": "Trong bữa cơm, ăn chậm miếng đầu tiên.",
+   "hay_nham": "Ép con nếm món con sợ. Sửa: chọn món con đã thích, hoặc chỉ ngửi.",
+   "xong_khi": "Con nói được ít nhất 2 từ tả cho món hoặc vật.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đi chậm, vươn chậm",
+   "muc_tieu": "Con vừa cử động chậm vừa để ý bàn chân hoặc cánh tay.",
+   "khoi_dong": "Lắc tay, lắc chân 20 giây rồi đứng yên.",
+   "bai_moi": [
+    "Khi người bứt rứt, cử động chậm có thể dễ hơn ngồi yên.",
+    "Hít vào thì nâng tay, thở ra thì hạ tay.",
+    "Đi chậm, để ý gót rồi đến mũi chân chạm sàn."
+   ],
+   "luyen": {
+    "ten": "Cây và rùa",
+    "lam": [
+     "Dọn lối đi trống, đi chân trần hoặc dép không trơn.",
+     "Đi 5 bước rùa rồi quay lại.",
+     "Đứng làm cây, nâng và hạ tay theo 4 hơi thở."
+    ]
+   },
+   "xem_lai": "Con thấy dễ hơn khi nằm hay khi cử động?",
+   "viec_ve_nha": "Đi 5 bước thật chậm từ bàn học đến giường.",
+   "hay_nham": "Đùa chạy nhảy ngay sát giờ ngủ. Sửa: giữ tiếng nói nhỏ, cử động chậm, đèn dịu.",
+   "xong_khi": "Con đi đủ 5 bước chậm và làm 4 nhịp tay.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: đi một vòng cơ thể",
+   "muc_tieu": "Con nhận ra một chỗ căng và một chỗ mềm trên người.",
+   "khoi_dong": "Gồng chặt hai bàn tay 2 giây rồi buông, thở đều.",
+   "bai_moi": [
+    "Quét cơ thể là để ý lần lượt từ chân lên đầu.",
+    "Chỗ nào căng thì thở ra và thả lỏng, không cần ép.",
+    "Không thấy gì cũng là một câu trả lời được."
+   ],
+   "luyen": {
+    "ten": "Đèn pin tưởng tượng",
+    "lam": [
+     "Con nằm, bố mẹ đọc chậm: chân, bụng, tay, vai, mặt.",
+     "Dừng vài giây ở mỗi chỗ.",
+     "Con chỉ một chỗ căng, một chỗ mềm."
+    ]
+   },
+   "xem_lai": "Giờ chỗ căng có khác lúc đầu không?",
+   "viec_ve_nha": "Trước khi ngủ, thả lỏng vai và hàm một lần.",
+   "hay_nham": "Đọc quá nhanh hoặc quá dài với con nhỏ. Sửa: còn 3 chỗ: chân, bụng, mặt.",
+   "xong_khi": "Con theo hết bài và chỉ được chỗ căng, chỗ mềm.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Đặt tên cho thời tiết trong lòng",
+   "muc_tieu": "Con chọn được một từ hoặc hình thời tiết cho cảm giác của mình.",
+   "khoi_dong": "Thở 3 hơi, đặt tay lên bụng.",
+   "bai_moi": [
+    "Cảm xúc đến rồi đi như thời tiết, cảm xúc nào cũng được phép có.",
+    "Gọi tên giúp người khác hiểu mình: nắng, nhiều mây, mưa, dông.",
+    "Con lớn dùng từ rõ hơn: lo, tức, tủi, chán, hồi hộp."
+   ],
+   "luyen": {
+    "ten": "Bản tin thời tiết",
+    "lam": [
+     "Bố mẹ nói trước thời tiết của mình, thật ngắn.",
+     "Con chọn hoặc vẽ thời tiết của con, được quyền bỏ qua.",
+     "Cùng thở 3 hơi, không cố đổi thời tiết."
+    ]
+   },
+   "xem_lai": "Khi trời dông, con muốn người nhà làm gì?",
+   "viec_ve_nha": "Một lần trong ngày tự hỏi: trong mình đang thời tiết gì?",
+   "hay_nham": "Hỏi dồn vì sao con buồn. Sửa: nói \"bố mẹ nghe đây, muốn kể lúc nào cũng được\".",
+   "xong_khi": "Con chọn được một từ, một hình hoặc ra hiệu muốn giữ riêng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Cất một khoảnh khắc dễ chịu",
+   "muc_tieu": "Con nhớ lại một lúc dễ chịu và tả 3 chi tiết của nó.",
+   "khoi_dong": "Vươn vai, thở ra dài 3 lần.",
+   "bai_moi": [
+    "Nhớ lại chuyện vui thật chậm để giữ cảm giác ấy lâu hơn.",
+    "Nghĩ một điều mình biết ơn hôm nay, nhỏ cũng được.",
+    "Chuyện buồn vẫn là thật, không cần gạt đi để vui."
+   ],
+   "luyen": {
+    "ten": "Tấm ảnh trong đầu",
+    "lam": [
+     "Chọn một lúc vui, ví dụ ăn kem với ông hay đá cầu giờ ra chơi.",
+     "Thở chậm và nhớ: thấy gì, nghe gì, người thấy sao.",
+     "Vẽ hoặc nói một điều muốn cảm ơn."
+    ]
+   },
+   "xem_lai": "Con muốn đặt tên tấm ảnh đó là gì?",
+   "viec_ve_nha": "Làm một việc tử tế nhỏ, ví dụ rót nước cho người nhà.",
+   "hay_nham": "Bắt con phải nghĩ ra chuyện vui. Sửa: hôm không có thì chỉ thở, để hôm khác.",
+   "xong_khi": "Con tả được 3 chi tiết hoặc chọn nghỉ lượt.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Trước giờ kiểm tra, lúc khó ngủ",
+   "muc_tieu": "Con lập được kế hoạch 3 bước cho một lúc khó.",
+   "khoi_dong": "Xem lại hình người ở buổi 2, thêm chỗ mới nếu có.",
+   "bai_moi": [
+    "Ba bước: nhận ra dấu hiệu, chọn một cách, nhờ giúp nếu chưa đỡ.",
+    "Ở lớp có thể thở ra dài mà không ai biết.",
+    "Khó ngủ thì nằm thoải mái, quét cơ thể, không ép mình phải ngủ."
+   ],
+   "luyen": {
+    "ten": "Thẻ của con",
+    "lam": [
+     "Con chọn một lúc hay gặp, như trước giờ phát bài.",
+     "Viết hoặc vẽ 3 bước lên một tấm thẻ.",
+     "Tập thử một lượt khi đang bình tĩnh, ngồi như ở lớp."
+    ]
+   },
+   "xem_lai": "Con muốn nhờ ai khi thở chưa đủ?",
+   "viec_ve_nha": "Để thẻ ở hộp bút hoặc đầu giường.",
+   "hay_nham": "Đợi con đang khóc to mới bắt tập. Sửa: lúc đó chỉ ở bên, thở chậm cạnh con.",
+   "xong_khi": "Thẻ có đủ 3 bước, gồm tên một người giúp.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối: bộ cách của con",
+   "muc_tieu": "Con chọn 2 cách ưa thích và tự làm một lượt 2–3 phút.",
+   "khoi_dong": "Con kể tên các trò đã học, nhớ được bao nhiêu cũng được.",
+   "bai_moi": [
+    "Mỗi người hợp một cách khác nhau, đổi cách cũng được.",
+    "Nhìn lại bằng việc làm: con nhắc mình, con rủ người khác, con xin nghỉ.",
+    "Không chấm cảm xúc, chỉ so với chính con hồi buổi 1."
+   ],
+   "luyen": {
+    "ten": "Buổi do con dẫn",
+    "lam": [
+     "Con gõ chuông và tự làm 2 cách đã chọn.",
+     "Bố mẹ làm theo, không nhắc.",
+     "Bố mẹ kể một lần đã thấy con tự dịu lại, nếu có."
+    ]
+   },
+   "xem_lai": "Cách nào con muốn giữ cho mỗi tối?",
+   "viec_ve_nha": "Hẹn giờ thở quen thuộc cho tuần tới.",
+   "hay_nham": "Mong con từ nay không còn bực. Sửa: đích là có cách để dùng, bực vẫn là bình thường.",
+   "xong_khi": "Con tự làm đủ 2 cách trong khoảng 2–3 phút.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "MindUP Curriculum Grades 3–5, Scope and Sequence",
+   "vai_tro": "chinh",
+   "link": "https://cdn.mindup.org/app/uploads/2023/08/3-5-Scope-_-Sequence_Updated.pdf",
+   "lay_gi": "Thứ tự: cộng đồng an toàn, bộ não, chú ý và thở, giác quan, vận động, cảm xúc, nhớ điều vui, biết ơn, tử tế."
+  },
+  {
+   "ten": "MindUP Core Practice, sổ tay cho phụ huynh",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.bchd.org/docs/ys/mindup/MindUP_parent_workbook-Core_Practice.pdf",
+   "lay_gi": "Nghỉ thở ngắn, ít nhất 3 hơi; hình hoa và nến, vật đặt trên bụng."
+  },
+  {
+   "ten": "Smiling Mind Primary Classroom Program, bản đồ bài học",
+   "vai_tro": "doi_chieu",
+   "link": "https://static1.squarespace.com/static/5a2f40a41f318d38ccf0c819/t/63f81413d02ba161ccca9b04/1677202451619/1671500092-map-of-primary-classroom-curriculum-lessons-and-learning-intentions.pdf",
+   "lay_gi": "Quét cơ thể, chú ý qua vận động, nhận ra cảm xúc."
+  },
+  {
+   "ten": "Paws b, Mindfulness in Schools Project (7–11 tuổi)",
+   "vai_tro": "doi_chieu",
+   "link": "https://mindfulnessinschools.org/teach-paws-b/paws-b-curriculum/",
+   "lay_gi": "Khoảng 12 bài, đi từ bộ não, chú ý đến khó khăn và niềm vui."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Breathing exercises for relaxation, Raising Children Network",
+   "link": "https://raisingchildren.net.au/articles/breathing_for_relaxation.html"
+  },
+  {
+   "ten": "About us, MindUP",
+   "link": "https://mindup.org/about-us"
+  }
+ ],
+ "ai_soan": "Trò chơi, lời dẫn, nhịp đếm, các buổi kiểm tra, số phút, số buổi và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Con được mở mắt, đổi tư thế hoặc xin dừng bất cứ lúc nào.",
+   "Không dùng giờ thở làm hình phạt. Không ép con nhắm mắt hay kể cảm xúc.",
+   "Không tập khi đang ở dưới nước, đang tắm bồn, đang đi xe đạp hay trèo cao.",
+   "Không tạo chuyện cho con lo hoặc bực để thử bài."
+  ],
+  "dung_khi": [
+   "Con chóng mặt, tê tay, khó chịu: bỏ đếm, thở bình thường, ngồi dậy từ từ.",
+   "Con khó thở thật, thở rít, tím môi: gọi 115 ngay.",
+   "Nhắm mắt hay nằm yên làm con sợ hoặc nhớ chuyện đáng sợ: dừng, mở mắt, ở bên con.",
+   "Con lo, buồn kéo dài, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: ở bên con, đưa con gặp bác sĩ ngay."
+  ],
+  "ghi_chu": "Thở nhẹ và thoải mái, không nín thở, không thở dồn dập. Đây là cách thư giãn, không thay việc khám và điều trị."
+ },
+ "kiem_nguon": "Khóa chính (lớp 3–5) liệt kê 17 bài theo thứ tự, không ghi số phút, số tuần hay cách làm từng bài. Giáo án chọn và gộp thành 12 buổi theo thứ tự mở đầu, giác quan, cảm xúc; dùng cho 5–18 tuổi là mở rộng. Không dùng bước giữ hơi của nguồn Úc. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,425 @@
+{
+ "ma": "GA-HD05-10-mac-dinh-1",
+ "bien_the": "HD05-10:mac_dinh",
+ "ten": "Ba điều tốt hôm nay, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Trước khi ngủ, cả nhà kể vài điều tốt trong ngày và nghe nhau. Chuyện buồn vẫn được kể, không ai phải cố vui.",
+  "lich_su": "Bài tập \"ba điều tốt\" được nhóm nhà tâm lý Martin Seligman nghiên cứu và công bố năm 2005.",
+  "vi_sao": "Nhớ lại điều tốt giúp con để ý những việc nhỏ dễ bị quên. Đây cũng là vài phút bố mẹ nghe con mà không vội.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Không cần gì. Thêm được sổ nhỏ, bút màu, một cái hũ và giấy cắt nhỏ.",
+    "choi_voi": "Con cùng bố mẹ, ông bà hoặc người trông con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 1,
+    "8–12": 1,
+    "13–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 1,
+    "8–12": 2,
+    "13–18": 2
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–7": 2,
+    "8–12": 4,
+    "13–18": 5
+   }
+  },
+  {
+   "phan": "Xem lại, chúc ngủ ngon",
+   "phut": {
+    "5–7": 1,
+    "8–12": 1,
+    "13–18": 1
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 5,
+   "phut_it_nhat": 3,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Nói hoặc vẽ. Một điều cũng đủ lúc đầu."
+  },
+  {
+   "tu": 8,
+   "den": 12,
+   "phut": 8,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Con nói hoặc viết, thêm phần vì sao."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 4,
+   "ghi_chu": "Được viết riêng, chỉ kể điều con muốn."
+  }
+ ],
+ "qua_som": "Cả nhà đã quen thì sang chặng sau. Con chưa muốn nói thì cứ để bố mẹ kể, con nghe.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Kể và nghe",
+   "giai_doan": "HD05-10:mac_dinh#1",
+   "muc_tieu": "Con kể được ít nhất một điều tốt và nghe hết lượt của người khác.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Những tối khác lặp lại lượt kể ngắn. Ai mệt thì kể một điều hoặc qua lượt.",
+   "xong_khi": "Có ít nhất 4 tối con tham gia, bằng lời, hình vẽ hoặc ngồi nghe."
+  },
+  {
+   "so": 2,
+   "ten": "Vì sao điều tốt xảy ra",
+   "giai_doan": "HD05-10:mac_dinh#2",
+   "muc_tieu": "Con nói được lý do của một điều tốt, có phần của mình hoặc của người khác.",
+   "buoi": [
+    5,
+    7
+   ],
+   "buoi_choi": "Những tối khác kể như cũ, hôm nào con hứng thì hỏi thêm một câu \"vì sao\".",
+   "xong_khi": "Con nói được \"vì...\" cho một điều tốt trong ít nhất 3 tối."
+  },
+  {
+   "so": 3,
+   "ten": "Ngày khó và lời cảm ơn",
+   "giai_doan": "HD05-10:mac_dinh#3",
+   "muc_tieu": "Con kể được chuyện buồn khi muốn và nói lời cảm ơn theo cách của mình.",
+   "buoi": [
+    8,
+    10
+   ],
+   "buoi_choi": "Hỏi cả hai: \"Có gì khó không? Có gì dễ chịu không?\" Con chọn trả lời câu nào trước.",
+   "xong_khi": "Con chọn được cách giữ nếp này và có ít nhất 2 tối tự bắt đầu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Bố mẹ kể trước",
+   "muc_tieu": "Con biết \"điều tốt\" có thể rất nhỏ và kể thử một điều.",
+   "khoi_dong": "Bố mẹ nói: \"Nhà mình thử dành vài phút kể chuyện trong ngày nhé.\"",
+   "bai_moi": [
+    "Bố mẹ làm mẫu một điều nhỏ, thật: \"Sáng nay trời mát, bố mẹ đi làm thấy dễ chịu.\"",
+    "Điều tốt có thể là món ngon, một câu chào, một việc làm xong.",
+    "Nói rõ: không có câu trả lời đúng, được qua lượt."
+   ],
+   "luyen": {
+    "ten": "Lượt đầu tiên",
+    "lam": [
+     "Bố mẹ kể một điều.",
+     "Hỏi: \"Hôm nay con có điều gì vui không?\"",
+     "Chờ khoảng 10 giây, rồi nói \"cảm ơn con đã kể\" hoặc \"mai mình thử lại\"."
+    ]
+   },
+   "xem_lai": "Con muốn kể lúc nào: đánh răng xong hay đã nằm giường?",
+   "viec_ve_nha": "Con chọn chỗ ngồi cho tối mai.",
+   "hay_nham": "Chê điều con kể là \"có gì đâu mà vui\". Sửa: nhận điều đó, hỏi thêm một chi tiết nếu con thích.",
+   "xong_khi": "Con kể một điều hoặc ngồi nghe hết lượt.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Ba ngón tay",
+   "muc_tieu": "Con kể được đến ba điều tốt, đếm trên ngón tay.",
+   "khoi_dong": "Cùng nhớ lại ngày hôm nay theo thứ tự: sáng, trưa, chiều.",
+   "bai_moi": [
+    "Mỗi ngón tay là một điều.",
+    "Tìm theo ba buổi trong ngày thì dễ nhớ hơn.",
+    "Con 5–7 tuổi được vẽ thay vì nói."
+   ],
+   "luyen": {
+    "ten": "Sáng, trưa, chiều",
+    "lam": [
+     "Bố mẹ nói: \"Mỗi buổi mình tìm một điều.\"",
+     "Bố mẹ kể điều buổi sáng, con kể điều buổi sáng.",
+     "Làm tiếp với trưa và chiều, thiếu một buổi cũng được."
+    ]
+   },
+   "xem_lai": "Buổi nào trong ngày khó nhớ nhất?",
+   "viec_ve_nha": "Ngày mai để ý một điều để tối kể.",
+   "hay_nham": "Bắt đủ ba điều mới cho đi ngủ. Sửa: một hoặc hai điều vẫn là đủ.",
+   "xong_khi": "Con kể hoặc vẽ được ít nhất một điều mà không cần gợi nhiều.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nghe trọn lượt",
+   "muc_tieu": "Con nghe bố mẹ kể xong rồi mới nói.",
+   "khoi_dong": "Chọn một \"vật được nói\", ví dụ cái gối nhỏ.",
+   "bai_moi": [
+    "Ai cầm vật thì nói, người kia nhìn và nghe.",
+    "Nghe xong nhắc lại một ý: \"Bố mẹ nghe là con thích giờ đá cầu.\"",
+    "Không sửa câu, không chen lời khuyên."
+   ],
+   "luyen": {
+    "ten": "Chuyền gối",
+    "lam": [
+     "Bố mẹ cầm gối, kể hai điều của mình.",
+     "Chuyền gối cho con.",
+     "Bố mẹ nhắc lại một ý của con, hỏi: \"Đúng không con?\"",
+     "Từ 8 tuổi: con cũng nhắc lại một ý của bố mẹ."
+    ]
+   },
+   "xem_lai": "Con thấy thế nào khi được nghe hết?",
+   "viec_ve_nha": "Ở bữa cơm, đợi một người nói xong rồi mới nói.",
+   "hay_nham": "Nhân lúc con kể để dạy bài học. Sửa: chỉ nói \"bố mẹ hiểu rồi\", chuyện cần dạy để lúc khác.",
+   "xong_khi": "Con đợi được hết một lượt của bố mẹ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: con mở lượt",
+   "muc_tieu": "Con là người mời cả nhà kể và giữ thứ tự lượt.",
+   "khoi_dong": "Con đặt gối hoặc hũ giấy ra chỗ quen.",
+   "bai_moi": [
+    "Hôm nay con làm chủ trò, chọn ai nói trước.",
+    "Giấy bỏ hũ giữ lại điều tốt: viết, vẽ hoặc nhờ bố mẹ viết.",
+    "Bố mẹ nhìn lại: so với tối đầu, con tham gia thế nào."
+   ],
+   "luyen": {
+    "ten": "Chủ trò tí hon",
+    "lam": [
+     "Con mời từng người kể.",
+     "Mỗi người bỏ một mẩu giấy vào hũ nếu muốn.",
+     "Bố mẹ nói một điều mình thích ở cách con dẫn."
+    ]
+   },
+   "xem_lai": "Con thích nói, vẽ hay viết?",
+   "viec_ve_nha": "Dán nhãn hoặc trang trí hũ.",
+   "hay_nham": "Chấm xem ai kể hay. Sửa: chỉ cảm ơn từng người.",
+   "xong_khi": "Con mời đủ mọi người ít nhất một lượt.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Thêm chữ \"vì\"",
+   "muc_tieu": "Con nối một điều tốt với một lý do.",
+   "khoi_dong": "Mỗi người kể một điều tốt thật ngắn.",
+   "bai_moi": [
+    "Điều tốt thường có lý do đứng sau.",
+    "Bố mẹ làm mẫu: \"Cơm ngon vì bà đi chợ sớm chọn rau.\"",
+    "Hỏi nhẹ: \"Theo con vì sao có chuyện đó?\""
+   ],
+   "luyen": {
+    "ten": "Câu có chữ vì",
+    "lam": [
+     "Bố mẹ nói một câu \"vui vì...\".",
+     "Con chọn một điều của mình và thêm \"vì\".",
+     "Con chưa nghĩ ra thì bố mẹ nói \"không sao\" và đi tiếp."
+    ]
+   },
+   "xem_lai": "Có điều tốt nào tự nhiên đến không?",
+   "viec_ve_nha": "Thử đoán lý do của một việc vui ngày mai.",
+   "hay_nham": "Hỏi \"vì sao\" liên tục như hỏi cung. Sửa: mỗi tối chỉ hỏi sâu một điều.",
+   "xong_khi": "Con nói được một lý do theo cách của con.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Con đã góp phần gì",
+   "muc_tieu": "Con nhận ra một việc mình làm đã giúp điều tốt xảy ra.",
+   "khoi_dong": "Con giơ tay làm dấu một việc mình làm được hôm nay.",
+   "bai_moi": [
+    "Việc con làm có thể nhỏ: rủ bạn chơi, cất cặp, thử lại bài khó.",
+    "Khen đúng việc: \"Con chờ em xong mới lấy đồ chơi.\"",
+    "Không phải điều tốt nào cũng do mình, may mắn cũng được."
+   ],
+   "luyen": {
+    "ten": "Dấu chân của con",
+    "lam": [
+     "Chọn một điều tốt của con.",
+     "Hỏi: \"Con đã làm gì để nó xảy ra?\"",
+     "Con vẽ bàn chân nhỏ, ghi việc đó bên trong."
+    ]
+   },
+   "xem_lai": "Việc nào con muốn làm lại ngày mai?",
+   "viec_ve_nha": "Làm lại việc đó một lần nếu có dịp.",
+   "hay_nham": "Biến thành đếm thành tích. Sửa: cố gắng chưa thành cũng đáng kể.",
+   "xong_khi": "Con nêu được một việc của mình hoặc nói \"cái này do may\".",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: ai đã giúp",
+   "muc_tieu": "Con trả lời được cho một điều tốt: chuyện gì, vì sao, ai giúp.",
+   "khoi_dong": "Bốc một mẩu giấy cũ trong hũ, cùng nhớ lại.",
+   "bai_moi": [
+    "Nhiều điều tốt có bàn tay người khác: cô bán hàng, bạn, ông bà.",
+    "Ba câu để nhìn lại: chuyện gì vui, vì sao, con góp phần thế nào.",
+    "Bố mẹ so với chính con hồi đầu, không so với anh chị em."
+   ],
+   "luyen": {
+    "ten": "Ba câu hỏi",
+    "lam": [
+     "Con chọn một điều tốt.",
+     "Bố mẹ hỏi chậm từng câu.",
+     "Con kể thêm một người đã giúp, nếu có.",
+     "Bố mẹ ghi lại lời con, không sửa."
+    ]
+   },
+   "xem_lai": "Con nhớ đến ai nhiều nhất trong tuần?",
+   "viec_ve_nha": "Chào hoặc cười với người con vừa nhắc.",
+   "hay_nham": "Gợi sẵn câu trả lời cho con. Sửa: hỏi xong thì im lặng chờ.",
+   "xong_khi": "Con kể được chuyện gì và thêm một trong hai: vì sao hoặc ai giúp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 8,
+   "chang": 3,
+   "ten": "Hôm nay khó thì nói khó",
+   "muc_tieu": "Con biết chuyện buồn được kể trước, không cần giấu.",
+   "khoi_dong": "Mỗi người chọn một hình thời tiết cho ngày của mình.",
+   "bai_moi": [
+    "Buồn và vui có thể cùng nằm trong một ngày.",
+    "Nghe chuyện buồn trước: \"Nghe vậy chắc con bực lắm.\"",
+    "Hỏi con cần gì: nghe thôi, một cái ôm hay cùng nghĩ cách."
+   ],
+   "luyen": {
+    "ten": "Hai túi",
+    "lam": [
+     "Bố mẹ kể một chuyện khó vừa phải của mình và một điều dễ chịu.",
+     "Con kể chuyện khó nếu muốn, bố mẹ chỉ nghe.",
+     "Hỏi: \"Con muốn thêm một điều tốt không, hay thôi?\""
+    ]
+   },
+   "xem_lai": "Khi buồn, con muốn bố mẹ làm gì?",
+   "viec_ve_nha": "Con chọn một dấu hiệu để báo \"con muốn nói riêng\".",
+   "hay_nham": "Nói \"thôi nghĩ chuyện vui đi\". Sửa: ở lại với chuyện của con, điều tốt để sau hoặc bỏ qua.",
+   "xong_khi": "Con được nghe hết, dù kể hay chọn im lặng.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Một lời cảm ơn",
+   "muc_tieu": "Con chọn một người và bày tỏ cảm ơn bằng lời, hình hoặc việc làm.",
+   "khoi_dong": "Xem lại vài mẩu giấy trong hũ, tìm tên người hay xuất hiện.",
+   "bai_moi": [
+    "Cảm ơn rõ việc: \"Con cảm ơn ông đã đón con.\"",
+    "Có thể vẽ, viết thiếp, rót nước thay lời.",
+    "Ngại thì gửi riêng, không cần nói trước đông người."
+   ],
+   "luyen": {
+    "ten": "Tấm thiếp nhỏ",
+    "lam": [
+     "Con chọn người muốn cảm ơn.",
+     "Con làm thiếp hoặc tập một câu với bố mẹ.",
+     "Con tự quyết đưa lúc nào."
+    ]
+   },
+   "xem_lai": "Con đoán người đó sẽ thấy sao?",
+   "viec_ve_nha": "Đưa thiếp hoặc nói câu cảm ơn khi con sẵn sàng.",
+   "hay_nham": "Đứng giục \"cảm ơn đi con\". Sửa: bố mẹ tự cảm ơn người khác cho con thấy.",
+   "xong_khi": "Thiếp hoặc câu nói đã sẵn, đưa hay chưa do con.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Kiểm tra cuối: nhìn lại hũ",
+   "muc_tieu": "Con nhìn lại các điều đã kể và chọn cách làm tiếp.",
+   "khoi_dong": "Đổ hũ ra, con chọn 3 mẩu muốn đọc hoặc nghe.",
+   "bai_moi": [
+    "Nhìn lại cho thấy nhà mình hay vui vì những gì.",
+    "Nếp có thể đổi: mỗi tối, vài tối một tuần, hoặc lúc đi xe.",
+    "Bố mẹ kể một thay đổi mình thấy ở con và ở chính mình."
+   ],
+   "luyen": {
+    "ten": "Chọn nếp của nhà",
+    "lam": [
+     "Đọc 3 mẩu, ai nhớ gì thì kể thêm.",
+     "Con chọn nói, vẽ hay viết từ nay.",
+     "Cả nhà chọn giờ và người mở lượt."
+    ]
+   },
+   "xem_lai": "Điều gì làm con muốn giữ giờ này, hoặc muốn đổi?",
+   "viec_ve_nha": "Thử nếp mới ba tối rồi hỏi lại nhau.",
+   "hay_nham": "Giữ y nguyên dù con đã chán. Sửa: đổi câu hỏi, đổi giờ hoặc nghỉ một tuần.",
+   "xong_khi": "Cả nhà nêu được cách làm tiếp mà con đồng ý.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Three Good Things for Students, Greater Good in Education",
+   "vai_tro": "chinh",
+   "link": "https://ggie.berkeley.edu/practice/three-good-things-for-students",
+   "lay_gi": "Thứ tự: nhớ ba điều tốt, nói phần mình góp, chia sẻ, nhìn lại sau một tuần."
+  },
+  {
+   "ten": "Three Good Things, Greater Good in Action",
+   "vai_tro": "doi_chieu",
+   "link": "https://ggia.berkeley.edu/practice/three-good-things",
+   "lay_gi": "Khoảng 10 phút mỗi ngày, ít nhất một tuần, nghĩ về lý do."
+  },
+  {
+   "ten": "Three gratitude lessons for K–8, Greater Good",
+   "vai_tro": "doi_chieu",
+   "link": "https://greatergood.berkeley.edu/article/item/three_gratitude_lessons_for_k_8_classrooms",
+   "lay_gi": "Trẻ nhỏ vẽ, nhớ đến người đã giúp, lời cảm ơn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Bản in Three Good Things, có ghi nghiên cứu Seligman và cộng sự 2005",
+   "link": "https://ggia.berkeley.edu/practice/practice_as_pdf/three-good-things"
+  }
+ ],
+ "ai_soan": "Lời bố mẹ nói, trò chơi, hũ giấy, phần chuyện buồn, lời cảm ơn, buổi kiểm tra, số phút và số buổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Con được nói \"con xin qua lượt\".",
+   "Không đem chuyện con kể ra để mắng, trêu hoặc kể cho người khác.",
+   "Chuyện riêng thì nghe riêng, không hỏi trước mặt cả nhà.",
+   "Cất điện thoại trong lúc trò chuyện."
+  ],
+  "dung_khi": [
+   "Con khóc hoặc khó chịu vì bị hỏi: ngừng hỏi, ngồi bên con.",
+   "Buổi nói chuyện thành ra giảng giải hay cãi nhau: xin lỗi phần mình, hẹn tối khác.",
+   "Con buồn lâu, sợ, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: ở bên con, đưa con gặp bác sĩ ngay.",
+   "Con kể bị ai làm hại hoặc dọa: nói con không có lỗi, giữ con an toàn và gọi 111."
+  ],
+  "ghi_chu": "Không ép con kể và không ép con phải vui. Con kể chuyện buồn thì nghe trước, đừng kéo ngay sang điều tốt."
+ },
+ "kiem_nguon": "Khóa chính là bài một tuần cho học sinh, mỗi ngày 10–15 phút, lặp lại cùng một cách: ba điều tốt và phần mình góp. Giáo án chia thành 10 buổi, thêm bước nghe và phần ngày khó. Chưa tìm được khóa chia buổi cho gia đình. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

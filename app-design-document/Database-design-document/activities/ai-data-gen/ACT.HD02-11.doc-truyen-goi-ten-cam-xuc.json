@@ -1,0 +1,543 @@
+{
+ "ma": "GA-HD02-11-doc-cung-1",
+ "bien_the": "HD02-11:doc_cung",
+ "ten": "Đọc truyện và gọi tên cảm xúc, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Bố mẹ đọc truyện cùng con, dừng lại hỏi nhân vật đang thấy gì. Rồi hai bên nói về lý do, cách dịu lại và chuyện của chính con.",
+  "lich_su": "Đọc truyện rồi trò chuyện về cảm xúc đã được nhóm nghiên cứu ở Đại học Milano-Bicocca (Ý) thử với trẻ mẫu giáo, công bố năm 2011.",
+  "vi_sao": "Ở vài nghiên cứu nhỏ với trẻ mẫu giáo, trò chuyện sau khi nghe truyện giúp trẻ hiểu cảm xúc tốt hơn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sách tranh hoặc truyện có nhân vật vui, buồn, giận, sợ (nhà có sẵn hoặc mượn thư viện), giấy, bút màu.",
+    "choi_voi": "Bố hoặc mẹ đọc cùng con. Nhà hai con thì con lớn đọc, con nhỏ đoán cảm xúc."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–4": 2,
+    "5–6": 2,
+    "7–9": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–4": 2,
+    "5–6": 3,
+    "7–9": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–4": 6,
+    "5–6": 8,
+    "7–9": 10
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "3–4": 2,
+    "5–6": 2,
+    "7–9": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 4,
+   "phut": 12,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bốn cảm xúc vui, buồn, giận, sợ. Chỉ tranh hay làm mặt cũng được."
+  },
+  {
+   "tu": 5,
+   "den": 6,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thêm vài từ mới: hào hứng, bực, thất vọng, bình tĩnh."
+  },
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 20,
+   "phut_it_nhat": 12,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Truyện dài hơn, nói về cảm xúc lẫn lộn và điều nhân vật giấu trong lòng."
+  }
+ ],
+ "qua_som": "Con làm được việc trong buổi kiểm tra từ sớm thì sang chặng sau. Chưa được thì đọc thêm một tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Gọi tên cảm xúc",
+   "giai_doan": "HD02-11:doc_cung#1",
+   "muc_tieu": "Con gọi tên vui, buồn, giận, sợ của nhân vật.",
+   "buoi": [
+    1,
+    8
+   ],
+   "buoi_choi": "Soi gương làm mặt cảm xúc, người kia đoán. Hoặc vẽ bốn khuôn mặt.",
+   "xong_khi": "Con gọi tên đúng ít nhất 3 trong 4 cảm xúc khi xem tranh."
+  },
+  {
+   "so": 2,
+   "ten": "Nói lý do và làm gì tiếp",
+   "giai_doan": "HD02-11:doc_cung#2",
+   "muc_tieu": "Con nói vì sao nhân vật thấy vậy và nối với chuyện của mình.",
+   "buoi": [
+    9,
+    16
+   ],
+   "buoi_choi": "Diễn lại một đoạn truyện bằng thú bông, đổi vai cho nhau.",
+   "xong_khi": "Con nêu được lý do của cảm xúc và kể một lần mình thấy giống nhân vật."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Vui và buồn",
+   "muc_tieu": "Con nhận ra mặt vui, mặt buồn của nhân vật.",
+   "khoi_dong": "Bố mẹ kể một điều làm mình vui hôm nay.",
+   "bai_moi": [
+    "Nhìn miệng, mắt, dáng người trong tranh.",
+    "Nói thành câu: \"Bạn ấy đang buồn.\""
+   ],
+   "luyen": {
+    "ten": "Đọc và chỉ mặt",
+    "lam": [
+     "Đọc một truyện ngắn.",
+     "Dừng ở 2 chỗ, hỏi: \"Bạn ấy đang thấy thế nào?\"",
+     "Con chưa biết thì bố mẹ nói tên cảm xúc và làm mặt."
+    ]
+   },
+   "xem_lai": "Hôm nay có bạn nào vui, bạn nào buồn?",
+   "viec_ve_nha": "Khi thấy con vui, nói: \"Con đang vui nhỉ.\"",
+   "hay_nham": "Hỏi dồn dập như dò bài. Sửa: đọc thong thả, cả buổi chỉ dừng vài chỗ.",
+   "xong_khi": "Con chỉ hoặc nói đúng ít nhất 1 mặt vui và 1 mặt buồn.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Giận",
+   "muc_tieu": "Con nhận ra cơn giận và dấu hiệu trên cơ thể.",
+   "khoi_dong": "Cùng làm mặt vui rồi mặt buồn.",
+   "bai_moi": [
+    "Giận có thể làm mặt nóng, tay nắm chặt, giọng to.",
+    "Giận thì được, làm đau người khác thì không."
+   ],
+   "luyen": {
+    "ten": "Giận ở đâu",
+    "lam": [
+     "Đọc truyện có một nhân vật tức giận.",
+     "Hỏi: \"Người bạn ấy trông thế nào khi giận?\"",
+     "Vẽ hình người, con tô chỗ thấy nóng hoặc căng khi giận."
+    ]
+   },
+   "xem_lai": "Khi giận, trong người con thấy gì?",
+   "viec_ve_nha": "Bố mẹ nói một lần mình thấy bực và mình đã làm gì.",
+   "hay_nham": "Mượn nhân vật để trách con. Sửa: nói về nhân vật, không nhắc lỗi cũ của con.",
+   "xong_khi": "Con nêu hoặc chỉ được 1 dấu hiệu của cơn giận.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Sợ",
+   "muc_tieu": "Con nói được nhân vật sợ và biết có thể tìm người lớn.",
+   "khoi_dong": "Đoán cảm xúc qua giọng bố mẹ nói câu \"Ôi trời\".",
+   "bai_moi": [
+    "Sợ giúp mình chú ý nguy hiểm, ai cũng có lúc sợ.",
+    "Sợ thì nói với người lớn mình tin."
+   ],
+   "luyen": {
+    "ten": "Tìm người giúp",
+    "lam": [
+     "Đọc truyện nhân vật sợ bóng tối, sợ lạc hoặc sợ ngày đầu đi học.",
+     "Hỏi: \"Ai có thể giúp bạn ấy?\"",
+     "Con kể tên 1–2 người lớn con tin."
+    ]
+   },
+   "xem_lai": "Khi sợ, con tìm ai?",
+   "viec_ve_nha": "Cùng nhắc lại tên người con chọn.",
+   "hay_nham": "Bảo \"có gì đâu mà sợ\". Sửa: nói \"Con sợ à, bố mẹ ở đây.\"",
+   "xong_khi": "Con nêu được ít nhất 1 người lớn để tìm.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Đọc mặt và dáng trong tranh",
+   "muc_tieu": "Con đoán cảm xúc trước khi nghe chữ.",
+   "khoi_dong": "Chơi đoán mặt: mỗi người làm một cảm xúc.",
+   "bai_moi": [
+    "Che phần chữ, chỉ nhìn tranh.",
+    "Xem cả vai, tay, chân, không chỉ khuôn mặt."
+   ],
+   "luyen": {
+    "ten": "Thám tử nét mặt",
+    "lam": [
+     "Lật trang, che chữ, con đoán.",
+     "Hỏi: \"Con thấy gì mà nghĩ vậy?\"",
+     "Đọc chữ, cùng xem đoán khác chỗ nào."
+    ]
+   },
+   "xem_lai": "Dấu hiệu nào dễ thấy nhất?",
+   "viec_ve_nha": "Xem một ảnh cũ của gia đình, đoán mọi người lúc đó thấy gì.",
+   "hay_nham": "Bắt con đoán đúng. Sửa: mỗi người có thể thấy khác, hỏi con vì sao nghĩ vậy.",
+   "xong_khi": "Con chỉ được 1 chi tiết trong tranh làm căn cứ.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Hơi bực và rất giận",
+   "muc_tieu": "Con phân biệt cảm xúc nhẹ và mạnh.",
+   "khoi_dong": "Nói \"vui\" bằng giọng nhỏ rồi giọng to.",
+   "bai_moi": [
+    "Cùng một cảm xúc có mức ít, vừa, nhiều.",
+    "Vẽ thang 3 bậc trên giấy."
+   ],
+   "luyen": {
+    "ten": "Thang cảm xúc",
+    "lam": [
+     "Đọc truyện có cơn giận hoặc nỗi buồn lớn dần.",
+     "Ở 3 chỗ, con đặt ngón tay lên bậc.",
+     "Từ 7 tuổi: tìm từ cho mỗi bậc, ví dụ khó chịu, bực, tức."
+    ]
+   },
+   "xem_lai": "Nhân vật lên bậc cao nhất lúc nào?",
+   "viec_ve_nha": "Dán thang lên tủ, bố mẹ tự chỉ bậc của mình.",
+   "hay_nham": "Nghĩ mức cao là hư. Sửa: nói mức nào cũng được nhận ra, khác nhau ở cách làm.",
+   "xong_khi": "Con đặt được 2 tình huống vào 2 bậc khác nhau.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Từ cảm xúc mới",
+   "muc_tieu": "Con dùng thêm một từ ngoài vui, buồn, giận, sợ.",
+   "khoi_dong": "Con kể tên các cảm xúc đã biết.",
+   "bai_moi": [
+    "Chọn 1–2 từ: hào hứng, bất ngờ, thất vọng, ngại, tự hào, bình tĩnh.",
+    "Giải thích bằng việc gần đời, ví dụ mong về quê là hào hứng."
+   ],
+   "luyen": {
+    "ten": "Săn từ mới",
+    "lam": [
+     "Đọc truyện và dừng ở chỗ hợp với từ mới.",
+     "Hỏi: \"Lúc này gọi là gì nhỉ?\"",
+     "Con đặt một câu với từ đó. Trẻ 3–4 tuổi chỉ cần làm mặt."
+    ]
+   },
+   "xem_lai": "Từ nào con thấy khó nhất?",
+   "viec_ve_nha": "Dùng từ mới một lần trong bữa cơm.",
+   "hay_nham": "Đưa quá nhiều từ. Sửa: mỗi buổi 1–2 từ.",
+   "xong_khi": "Con nói lại hoặc diễn đúng 1 từ mới.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Con cũng từng thấy vậy",
+   "muc_tieu": "Con nối một cảm xúc trong truyện với mình.",
+   "khoi_dong": "Bố mẹ kể một lần hồi nhỏ thấy ngại hoặc sợ.",
+   "bai_moi": [
+    "Câu hỏi: \"Con đã bao giờ thấy vậy chưa?\"",
+    "Con được trả lời \"chưa\" hoặc \"con không muốn kể\"."
+   ],
+   "luyen": {
+    "ten": "Chuyện của nhà mình",
+    "lam": [
+     "Đọc truyện con đã thích.",
+     "Bố mẹ kể trước một chuyện của mình.",
+     "Mời con kể hoặc vẽ, nghe hết rồi nhắc lại bằng tên cảm xúc."
+    ]
+   },
+   "xem_lai": "Giờ nhớ lại, con thấy gì?",
+   "viec_ve_nha": "Buổi tối mỗi người nói một cảm xúc trong ngày.",
+   "hay_nham": "Khuyên ngay khi con đang kể. Sửa: nghe xong, nói \"À, lúc đó con thấy buồn.\"",
+   "xong_khi": "Con lắng nghe hoặc kể một chút, không bị ép.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Bố mẹ xem con dùng được những từ cảm xúc nào.",
+   "khoi_dong": "Con chọn truyện thích nhất.",
+   "bai_moi": [
+    "Kể 6 tình huống ngắn gần đời, ví dụ làm vỡ đồ chơi.",
+    "Ghi lại các từ cảm xúc con dùng, không đúng sai."
+   ],
+   "luyen": {
+    "ten": "Bạn ấy thấy gì",
+    "lam": [
+     "Đọc từng tình huống, hỏi \"Bạn ấy thấy thế nào?\"",
+     "Nhận mọi câu trả lời, hỏi thêm khi con muốn.",
+     "Ghi từ và ngày vào sổ để so ở cuối."
+    ]
+   },
+   "xem_lai": "Con thích từ cảm xúc nào?",
+   "viec_ve_nha": "Cất trang sổ cùng hình con vẽ.",
+   "hay_nham": "Đọc kết quả như điểm thi. Sửa: chỉ nói với con từ mới con đã dùng được.",
+   "xong_khi": "Con dùng được ít nhất 3 từ cảm xúc khác nhau, bằng lời hoặc nét mặt.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Vì sao bạn ấy thấy vậy",
+   "muc_tieu": "Con nói một lý do cho một cảm xúc.",
+   "khoi_dong": "Bố mẹ làm mặt vui, con đoán vì sao.",
+   "bai_moi": [
+    "Cảm xúc thường có chuyện gì đó xảy ra trước.",
+    "Câu mẫu: \"Bạn ấy buồn vì...\""
+   ],
+   "luyen": {
+    "ten": "Chuyện gì xảy ra trước",
+    "lam": [
+     "Đọc đến chỗ nhân vật đổi cảm xúc.",
+     "Hỏi: \"Chuyện gì làm bạn ấy như thế?\"",
+     "Lật lại trang trước cùng tìm."
+    ]
+   },
+   "xem_lai": "Điều gì làm nhân vật vui trở lại?",
+   "viec_ve_nha": "Kể một việc làm bố mẹ vui và lý do.",
+   "hay_nham": "Hỏi \"vì sao con hư thế\". Sửa: chỉ hỏi vì sao về truyện hoặc chuyện con tự kể.",
+   "xong_khi": "Con nói được 1 lý do. Trẻ 3–4 tuổi chỉ đúng tranh.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Dịu lại thế nào",
+   "muc_tieu": "Con biết 2 cách làm người mình dịu.",
+   "khoi_dong": "Cùng giả ngửi hoa, thổi nến 3 lần.",
+   "bai_moi": [
+    "Cách dịu: thở chậm, ôm gối, uống nước, ra chỗ yên, tìm người lớn.",
+    "Dịu lại không phải là giấu cảm xúc."
+   ],
+   "luyen": {
+    "ten": "Giúp nhân vật",
+    "lam": [
+     "Đọc truyện có cơn giận hoặc nỗi lo.",
+     "Dừng lại, con chọn một cách cho nhân vật.",
+     "Cùng làm thử cách đó khi đang bình thường."
+    ]
+   },
+   "xem_lai": "Con thích cách nào?",
+   "viec_ve_nha": "Vẽ 2 cách dịu, dán ở góc con hay ngồi.",
+   "hay_nham": "Bắt con tập thở đúng lúc đang bùng nổ. Sửa: tập lúc vui, lúc giận thì bố mẹ ở cạnh.",
+   "xong_khi": "Con làm thử được ít nhất 1 cách.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Mỗi người một ý",
+   "muc_tieu": "Con thấy hai nhân vật có thể cảm thấy khác nhau.",
+   "khoi_dong": "Mỗi người nói một món mình thích và không thích.",
+   "bai_moi": [
+    "Cùng một chuyện, người vui người không.",
+    "Hỏi: \"Bạn kia đang nghĩ gì?\""
+   ],
+   "luyen": {
+    "ten": "Đổi chỗ",
+    "lam": [
+     "Đọc truyện có hai bạn bất đồng.",
+     "Con đóng một vai, bố mẹ đóng vai kia.",
+     "Đổi vai rồi nói mỗi bạn muốn gì."
+    ]
+   },
+   "xem_lai": "Hai bạn khác nhau ở điều gì?",
+   "viec_ve_nha": "Đoán cảm xúc của một người trong nhà rồi hỏi lại họ.",
+   "hay_nham": "Chốt ai đúng ai sai ngay. Sửa: hỏi xem mỗi bạn thấy gì trước.",
+   "xong_khi": "Con nói được cảm xúc của cả hai nhân vật.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Cảm xúc lẫn lộn và cảm xúc giấu đi",
+   "muc_tieu": "Con biết có thể thấy hai điều cùng lúc.",
+   "khoi_dong": "Bố mẹ kể một lần vừa vui vừa lo.",
+   "bai_moi": [
+    "Có lúc vừa vui vừa sợ, ví dụ lên lớp mới.",
+    "Có khi mặt cười mà trong lòng không vui (hợp từ 5 tuổi)."
+   ],
+   "luyen": {
+    "ten": "Hai trái tim giấy",
+    "lam": [
+     "Đọc truyện chia tay, chuyển nhà hoặc thi đấu.",
+     "Con viết hoặc vẽ hai cảm xúc lên hai mảnh giấy.",
+     "Từ 7 tuổi: tìm chỗ nhân vật không nói ra điều mình thấy."
+    ]
+   },
+   "xem_lai": "Con từng thấy hai điều cùng lúc chưa?",
+   "viec_ve_nha": "Nói một câu có \"vừa... vừa...\".",
+   "hay_nham": "Bắt con chọn một cảm xúc. Sửa: nhận cả hai.",
+   "xong_khi": "Con nhắc được 2 cảm xúc của một nhân vật, hoặc làm 2 nét mặt.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Làm gì cho bạn",
+   "muc_tieu": "Con nghĩ được một việc an ủi người khác.",
+   "khoi_dong": "Chơi đoán: \"Mặt này cần gì?\"",
+   "bai_moi": [
+    "An ủi có thể là ngồi cạnh, hỏi han, đưa đồ, gọi người lớn.",
+    "Hỏi bạn trước khi ôm hay chạm vào bạn."
+   ],
+   "luyen": {
+    "ten": "Một việc tử tế",
+    "lam": [
+     "Đọc truyện có nhân vật bị bỏ ra ngoài.",
+     "Con nghĩ 2 việc một bạn khác có thể làm.",
+     "Diễn thử một việc bằng thú bông."
+    ]
+   },
+   "xem_lai": "Khi buồn, con muốn người khác làm gì?",
+   "viec_ve_nha": "Con chọn làm một việc nhỏ cho người trong nhà.",
+   "hay_nham": "Bắt con xin lỗi hoặc ôm ngay. Sửa: gợi ý cách, để con chọn.",
+   "xong_khi": "Con nêu hoặc diễn được 1 việc giúp.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Việc đúng, việc sai và cảm xúc",
+   "muc_tieu": "Con nói được một việc làm ảnh hưởng người khác ra sao.",
+   "khoi_dong": "Cùng nhắc một việc tốt ai đó làm cho nhà mình.",
+   "bai_moi": [
+    "Sau một việc làm, người kia thấy gì?",
+    "Làm sai thì có thể sửa: nói, làm lại, giúp."
+   ],
+   "luyen": {
+    "ten": "Đoạn kết khác",
+    "lam": [
+     "Đọc truyện nhân vật làm bạn buồn.",
+     "Hỏi: \"Bạn kia thấy sao? Có thể sửa thế nào?\"",
+     "Con vẽ hoặc kể một đoạn kết khác."
+    ]
+   },
+   "xem_lai": "Con thích đoạn kết nào?",
+   "viec_ve_nha": "Bố mẹ xin lỗi khi mình nóng, để con thấy cách sửa.",
+   "hay_nham": "Biến thành bài giảng dài. Sửa: hỏi một câu rồi nghe con.",
+   "xong_khi": "Con nói được cảm xúc của người bị ảnh hưởng.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 2,
+   "ten": "Con là người kể",
+   "muc_tieu": "Con tự kể một truyện có cảm xúc và lý do.",
+   "khoi_dong": "Con chọn thú bông làm nhân vật.",
+   "bai_moi": [
+    "Truyện có ba phần: chuyện xảy ra, cảm thấy gì, làm gì tiếp.",
+    "Bố mẹ chỉ hỏi gợi, không kể hộ."
+   ],
+   "luyen": {
+    "ten": "Sách của con",
+    "lam": [
+     "Con vẽ 3 ô hình.",
+     "Con kể, bố mẹ viết lại lời con.",
+     "Đọc lại cho con nghe."
+    ]
+   },
+   "xem_lai": "Nhân vật của con cần gì?",
+   "viec_ve_nha": "Kể cho một người thân nếu con muốn.",
+   "hay_nham": "Sửa truyện cho \"hay hơn\". Sửa: giữ nguyên lời con.",
+   "xong_khi": "Truyện của con có ít nhất 1 cảm xúc và 1 lý do.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 2,
+   "ten": "Nhìn lại cuối cấp",
+   "muc_tieu": "Bố mẹ so cách con nói về cảm xúc với lúc đầu.",
+   "khoi_dong": "Xem lại hình vẽ và trang sổ cũ.",
+   "bai_moi": [
+    "Kể lại 6 tình huống đã dùng ở buổi 8.",
+    "Hỏi thêm: vì sao, và làm gì bây giờ."
+   ],
+   "luyen": {
+    "ten": "Lần hai cùng tình huống",
+    "lam": [
+     "Con trả lời, bố mẹ ghi từ và lý do con nói.",
+     "Đặt hai trang cạnh nhau, cùng xem điều mới.",
+     "Mời con kể một lần mình thấy giống nhân vật, nếu muốn."
+    ]
+   },
+   "xem_lai": "Con muốn đọc truyện về điều gì nữa?",
+   "viec_ve_nha": "Giữ thói quen mỗi tối một câu hỏi cảm xúc.",
+   "hay_nham": "So con với anh chị hoặc bạn. Sửa: chỉ so với chính con lúc đầu.",
+   "xong_khi": "Bố mẹ kể được ít nhất 1 điều mới ở con, ví dụ thêm từ hay thêm lý do.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Đọc truyện và trò chuyện, Grazzani, Frontiers in Psychology 2024",
+   "vai_tro": "chinh",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11333321/",
+   "lay_gi": "Đọc truyện rồi trò chuyện. Thứ tự mục tiêu: gọi tên, điều chỉnh, góc nhìn người khác, quan hệ, đúng sai."
+  },
+  {
+   "ten": "Grazzani và Ornaghi, Journal of Child Language 2011",
+   "vai_tro": "doi_chieu",
+   "link": "https://boa.unimib.it/bitstream/10281/17769/1/JCL%20Grazzani-Ornaghi%202011.pdf",
+   "lay_gi": "Truyện tranh rồi trò chuyện 12–15 phút, trẻ 3–5 tuổi, khoảng 2 tháng."
+  },
+  {
+   "ten": "Feelings Lesson, Children's Wisconsin",
+   "vai_tro": "doi_chieu",
+   "link": "https://edge.sitecorecloud.io/childrensho3e59-cw60b4-prod2126-77fc/media/elearning/feelings-k/documents/Feelings-Lesson-Educator-Guide.pdf",
+   "lay_gi": "Không cảm xúc nào xấu, tên các cảm xúc, tìm người lớn tin cậy."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "The Way I Feel, HeartMind Online",
+   "link": "https://heartmindonline.org/node/18"
+  }
+ ],
+ "ai_soan": "Nội dung từng buổi, loại truyện, phần cho trẻ 7–9 tuổi, buổi nhìn lại, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Nghe trước. Không cười, không mắng, không kể lại chuyện của con cho người khác nghe khi con chưa đồng ý.",
+   "Chọn truyện hợp tuổi, bố mẹ xem trước. Tránh truyện làm con sợ, nhất là trước giờ ngủ.",
+   "Gia đình vừa có chuyện buồn lớn thì chỉ đọc truyện khi con muốn.",
+   "Phân biệt: giận thì được, đánh hay ném đồ thì không."
+  ],
+  "dung_khi": [
+   "Con khóc nhiều, sợ hoặc bảo không muốn nghe: gấp sách, ở bên con.",
+   "Con buồn lâu, sợ hãi, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: dừng hoạt động, ở bên con và đưa con gặp bác sĩ hoặc người có chuyên môn ngay.",
+   "Con kể bị ai làm đau hoặc đe dọa: bình tĩnh nghe, tin con, gọi 111."
+  ],
+  "ghi_chu": "Không có cảm xúc nào là xấu. Con không muốn kể thì thôi, không ép, không chấm điểm, không đoán bệnh."
+ },
+ "kiem_nguon": "Khóa chính là nghiên cứu 8 buổi, mỗi buổi 45 phút theo nhóm, trẻ khoảng 3–6 tuổi, không ghi thứ tự từng buổi. Giáo án theo thứ tự các mục tiêu, tách thành 16 buổi ngắn ở nhà. Chưa có khóa chia buổi cho 7–9 tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

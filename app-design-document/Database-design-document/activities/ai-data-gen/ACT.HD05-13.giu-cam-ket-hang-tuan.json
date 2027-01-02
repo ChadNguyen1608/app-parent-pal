@@ -1,0 +1,389 @@
+{
+ "ma": "GA-HD05-13-mac-dinh-1",
+ "bien_the": "HD05-13:mac_dinh",
+ "ten": "Thực hành giữ cam kết hằng tuần, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Đầu tuần con tự hứa một việc nhỏ, đánh dấu từng ngày và cuối tuần kể thật đã làm tới đâu. Bố mẹ cũng hứa và giữ.",
+  "lich_su": "Hứa và giữ lời là điều người ta dạy trẻ từ lâu, trong nhà cũng như ở trường.",
+  "vi_sao": "Con tập chỉ hứa điều làm được, tự nhắc mình và nói thật khi lỡ.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Bảng nhỏ hoặc sổ, bút, vài giấy dán.",
+    "choi_voi": "Con tự làm, cả nhà xem lại cuối tuần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–11": 2,
+    "12–18": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–11": 2,
+    "12–18": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–11": 4,
+    "12–18": 6
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "8–11": 2,
+    "12–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 11,
+   "phut": 10,
+   "phut_it_nhat": 8,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Một lời hứa mỗi tuần, vẽ hoặc viết. Ngày thường chỉ đánh dấu 2 phút."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 5,
+   "ghi_chu": "Tăng dần tới 3 việc, có cả lời hứa với người ngoài nhà."
+  }
+ ],
+ "qua_som": "Con giữ lời đều hai tuần liền thì cho con chọn lời hứa khó hơn một chút.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Hứa nhỏ và nói thật",
+   "giai_doan": "HD05-13:mac_dinh#1",
+   "muc_tieu": "Con tự chọn một lời hứa rõ, đánh dấu và kể thật kết quả.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Mỗi tối con nhìn bảng, đánh dấu đã làm hay chưa trong 2 phút.",
+   "xong_khi": "Con đánh dấu ít nhất 4 ngày mỗi tuần trong 2 tuần, kể cả ngày chưa làm."
+  },
+  {
+   "so": 2,
+   "ten": "Giữ lời qua lúc chán và quên",
+   "giai_doan": "HD05-13:mac_dinh#2",
+   "muc_tieu": "Con có cách tự nhắc, biết báo trước và đặt lời hứa dẫn tới một mục tiêu.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Mỗi tối con đánh dấu bảng; hôm khó thì làm phần nhỏ nhất đã hẹn.",
+   "xong_khi": "Con giữ hoặc báo trước được phần lớn lời hứa trong 4 tuần, đếm trên bảng."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Lời hứa là gì",
+   "muc_tieu": "Con nói được lời hứa rõ khác lời hứa mơ hồ ra sao.",
+   "khoi_dong": "Bố mẹ kể một lần có người giữ lời với mình.",
+   "bai_moi": [
+    "Hứa là nói mình sẽ làm và người khác trông vào đó.",
+    "Lời hứa rõ có việc gì và khi nào làm."
+   ],
+   "luyen": {
+    "ten": "Rõ hay mơ hồ",
+    "lam": [
+     "Bố mẹ đọc 4 câu hứa.",
+     "Con chỉ câu nào biết được đã làm hay chưa.",
+     "Con sửa một câu mơ hồ cho rõ."
+    ]
+   },
+   "xem_lai": "Khi ai đó quên hứa với con, con thấy sao?",
+   "viec_ve_nha": "Để ý một lời hứa được giữ trong nhà.",
+   "hay_nham": "Nhân đó nhắc lỗi cũ của con. Sửa: chỉ dùng ví dụ giả hoặc chuyện của bố mẹ.",
+   "xong_khi": "Con sửa được một câu thành rõ việc, rõ lúc.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Lời hứa tử tế đầu tiên",
+   "muc_tieu": "Con chọn một việc nhỏ giúp người khác và ghi lên bảng.",
+   "khoi_dong": "Con kể một việc tử tế ai đó làm cho mình.",
+   "bai_moi": [
+    "Giữ lời là một cách quan tâm người khác.",
+    "Hứa việc nhỏ mà mình làm được, nghĩ trước rồi mới hứa."
+   ],
+   "luyen": {
+    "ten": "Bảng của hai người",
+    "lam": [
+     "Bố mẹ viết lời hứa của mình trước.",
+     "Con chọn một việc, ví dụ tưới cây mỗi tối.",
+     "Kẻ 7 ô cho mỗi người.",
+     "Con nói lúc nào sẽ làm."
+    ]
+   },
+   "xem_lai": "Ai được vui khi con làm việc này?",
+   "viec_ve_nha": "Làm ngày đầu và đánh dấu.",
+   "hay_nham": "Con hứa việc quá lớn để làm vui bố mẹ. Sửa: hỏi \"hôm bận nhất con có làm nổi không?\".",
+   "xong_khi": "Bảng có một lời hứa của con và một của bố mẹ.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nói thật khi chưa làm",
+   "muc_tieu": "Con kể được ngày chưa làm mà không giấu.",
+   "khoi_dong": "Bố mẹ kể một ngày mình quên lời hứa tuần này.",
+   "bai_moi": [
+    "Ô trống trung thực có ích hơn ô đánh dấu cho đẹp.",
+    "Nói thật giúp người khác còn tin mình."
+   ],
+   "luyen": {
+    "ten": "Ba màu",
+    "lam": [
+     "Chọn ba ký hiệu: đã làm, làm một phần, chưa làm.",
+     "Con tô lại các ngày đã qua.",
+     "Bố mẹ đáp: \"cảm ơn con đã nói thật\".",
+     "Từ 12 tuổi: nói thêm một áp lực khiến con muốn nói khác đi."
+    ]
+   },
+   "xem_lai": "Điều gì làm con khó nói \"con chưa làm\"?",
+   "viec_ve_nha": "Đánh dấu mỗi tối bằng ba ký hiệu.",
+   "hay_nham": "Mắng khi thấy ô trống. Sửa: hỏi \"lần sau con nhắc mình bằng cách nào?\".",
+   "xong_khi": "Bảng ghi đúng cả ngày làm và ngày lỡ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Làm gì khi đã lỡ lời",
+   "muc_tieu": "Con chọn được một việc để sửa khi lời hứa không giữ được.",
+   "khoi_dong": "Đọc lại bảng tuần, mỗi người nói một ngày làm tốt.",
+   "bai_moi": [
+    "Lỡ thì báo cho người đang đợi.",
+    "Có thể hẹn lại giờ khác hoặc làm bù phần vừa sức."
+   ],
+   "luyen": {
+    "ten": "Tình huống quên",
+    "lam": [
+     "Đóng vai: hứa dọn bàn học trước khi đi chơi nhưng quên.",
+     "Con thử một câu báo thật và một lời hẹn lại.",
+     "Đổi vai, bố mẹ là người quên."
+    ]
+   },
+   "xem_lai": "Nếu bạn là người đợi, con muốn nghe gì?",
+   "viec_ve_nha": "Khi lỡ, báo một người rồi hẹn lại.",
+   "hay_nham": "Chỉ nói \"xin lỗi\" rồi thôi. Sửa: thêm một việc cụ thể sẽ làm và lúc làm.",
+   "xong_khi": "Con nói được câu báo thật kèm giờ hẹn mới.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự dẫn buổi xem lại bảng cuối tuần.",
+   "khoi_dong": "Con đặt bảng tuần đầu cạnh bảng tuần này.",
+   "bai_moi": [
+    "Nhìn lại là xem cách làm, không xếp loại ai.",
+    "So con với chính con lúc đầu."
+   ],
+   "luyen": {
+    "ten": "Họp lời hứa",
+    "lam": [
+     "Con đếm số ngày đã đánh dấu.",
+     "Con kể một ngày lỡ và lý do.",
+     "Bố mẹ kể về lời hứa của mình.",
+     "Con chọn lời hứa tuần tới."
+    ]
+   },
+   "xem_lai": "Điều gì dễ hơn so với tuần đầu?",
+   "viec_ve_nha": "Viết lời hứa mới lên bảng.",
+   "hay_nham": "Bố mẹ quên kể phần của mình. Sửa: bố mẹ báo cáo trước.",
+   "xong_khi": "Con tự đếm, tự kể và chọn lời hứa mới mà không cần nhắc từng bước.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nghĩ cách tự nhắc",
+   "muc_tieu": "Con chọn một cách nhắc và dùng thử ngay.",
+   "khoi_dong": "Con chỉ ngày hay quên nhất trên bảng.",
+   "bai_moi": [
+    "Gắn lời hứa sau một việc quen, ví dụ sau khi đánh răng.",
+    "Để đồ cần dùng ở chỗ dễ thấy."
+   ],
+   "luyen": {
+    "ten": "Cái nhắc của con",
+    "lam": [
+     "Con nghĩ 3 cách nhắc.",
+     "Chọn một cách và dựng nó lên.",
+     "Diễn lại từ lúc thấy nhắc đến lúc làm."
+    ]
+   },
+   "xem_lai": "Không có bố mẹ nhắc thì cái gì nhắc con?",
+   "viec_ve_nha": "Dùng cách đó cả tuần.",
+   "hay_nham": "Lấy bố mẹ làm cái nhắc. Sửa: chọn vật, giờ hoặc việc quen.",
+   "xong_khi": "Cái nhắc đã đặt ở chỗ dùng và con diễn thử một lần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Hôm chán thì sao",
+   "muc_tieu": "Con viết được kế hoạch cho một hôm không muốn làm.",
+   "khoi_dong": "Mỗi người kể một việc mình hay ngại.",
+   "bai_moi": [
+    "Chán là chuyện thường, lời hứa vẫn có người đợi.",
+    "Hẹn trước phần nhỏ nhất cho hôm khó."
+   ],
+   "luyen": {
+    "ten": "Nếu... thì",
+    "lam": [
+     "Con đoán lúc dễ bỏ nhất.",
+     "Con viết một câu: \"Nếu..., thì con sẽ...\".",
+     "Làm thử phần nhỏ nhất trong 2 phút."
+    ]
+   },
+   "xem_lai": "Phần nhỏ nhất của con là gì?",
+   "viec_ve_nha": "Dùng câu đó khi gặp hôm ngại.",
+   "hay_nham": "Phần nhỏ nhất vẫn quá dài. Sửa: rút còn việc làm được trong 2 phút.",
+   "xong_khi": "Có một câu nếu... thì dán cạnh bảng.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Báo trước khi không làm được",
+   "muc_tieu": "Con biết báo sớm và thỏa thuận lại thay vì lặng im.",
+   "khoi_dong": "Đoán xem người đợi mà không được báo sẽ thấy gì.",
+   "bai_moi": [
+    "Biết trước là không kịp thì báo ngay, đừng đợi tới hạn.",
+    "Nói lý do ngắn và đề nghị cách khác."
+   ],
+   "luyen": {
+    "ten": "Ba tình huống",
+    "lam": [
+     "Hứa trả sách cho bạn nhưng để quên ở nhà bà.",
+     "Hứa giúp nấu cơm nhưng có bài kiểm tra.",
+     "Con tự nghĩ tình huống thứ ba và nói lời báo trước."
+    ]
+   },
+   "xem_lai": "Khi nào nên xin đổi, khi nào nên cố làm?",
+   "viec_ve_nha": "Nếu có lời hứa khó kịp, báo trước một lần.",
+   "hay_nham": "Xin đổi mỗi khi ngại. Sửa: chỉ đổi khi có lý do thật, và hẹn giờ mới.",
+   "xong_khi": "Con nói được lời báo trước có lý do và giờ mới.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Lời hứa dẫn tới mục tiêu",
+   "muc_tieu": "Con đặt một mục tiêu nhỏ và các lời hứa tuần để tới đó.",
+   "khoi_dong": "Con nói một điều muốn làm được sau một tháng.",
+   "bai_moi": [
+    "Mục tiêu nên rõ, đếm được và có ngày xong.",
+    "Mỗi tuần một lời hứa đưa con gần mục tiêu hơn."
+   ],
+   "luyen": {
+    "ten": "Từ mục tiêu tới việc tuần này",
+    "lam": [
+     "Con viết mục tiêu một câu.",
+     "Con chọn việc cho tuần này, từ 12 tuổi tối đa 3 việc.",
+     "Con nói ai cần biết lời hứa đó."
+    ]
+   },
+   "xem_lai": "Việc tuần này giúp mục tiêu thế nào?",
+   "viec_ve_nha": "Làm việc đầu tiên.",
+   "hay_nham": "Hứa quá nhiều việc cùng lúc. Sửa: bỏ bớt còn số con chắc làm được.",
+   "xong_khi": "Mục tiêu có ngày xong và tuần này có việc rõ ràng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con kể chuyện mình đã giữ lời ra sao qua các tuần.",
+   "khoi_dong": "Con xếp các bảng theo thứ tự tuần.",
+   "bai_moi": [
+    "Giữ lời gồm cả báo thật và sửa khi lỡ.",
+    "Chọn điều sẽ tiếp tục sau khóa này."
+   ],
+   "luyen": {
+    "ten": "Câu chuyện bảng của con",
+    "lam": [
+     "Con đếm lời hứa đã giữ trên số đã hẹn trong 4 tuần gần nhất.",
+     "Con chỉ một lần báo thật hoặc hẹn lại.",
+     "Bố mẹ kể một điều đã thấy con làm.",
+     "Con viết lời hứa cho tuần tiếp."
+    ]
+   },
+   "xem_lai": "Con muốn người khác tin con ở việc gì?",
+   "viec_ve_nha": "Giữ bảng thêm nếu con muốn.",
+   "hay_nham": "Biến số đếm thành điểm thưởng phạt. Sửa: chỉ cùng xem và ghi nhận sự thật thà.",
+   "xong_khi": "Con tự đếm được và kể một lần đã sửa lời hứa.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Integrity Unit lớp 4, Random Acts of Kindness",
+   "vai_tro": "chinh",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_4_Integrity_Unit_Introduction.pdf",
+   "lay_gi": "Thứ tự: tử tế, trung thực, kiên trì, mục tiêu."
+  },
+  {
+   "ten": "Trustworthiness lesson, Character Counts",
+   "vai_tro": "doi_chieu",
+   "link": "https://charactercounts.org/coalition_activities/k-5-lesson-plan-trustworthiness",
+   "lay_gi": "Chọn một lời hứa, đánh dấu từng ngày trong tuần."
+  },
+  {
+   "ten": "Keeping Promises, Ray Center, Drake University",
+   "vai_tro": "doi_chieu",
+   "link": "https://raycenter.drake.edu/wp-content/uploads/2023/04/Exercising-Your-Character-Trustworthiness-Keeping-Promises.pdf",
+   "lay_gi": "Tình huống quên lời hứa; cân nhắc trước khi hứa."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Integrity Unit lớp 6, Random Acts of Kindness",
+   "link": "https://www.randomactsofkindness.org/lesson-plans/Grade_6_Integrity_Unit_Introduction.pdf"
+  }
+ ],
+ "ai_soan": "Bài tập, đóng vai, ba ký hiệu, cách tự nhắc, câu nếu... thì, buổi kiểm tra, số buổi và số phút.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bố mẹ hứa một việc và giữ trước.",
+   "Không ép con hứa, không bắt xin lỗi trước mặt mọi người.",
+   "Không gài bẫy để thử con có nói thật không.",
+   "Không hứa giữ bí mật làm ai đó gặp nguy hiểm hoặc làm con sợ; khi đó con kể bố mẹ."
+  ],
+  "dung_khi": [
+   "Con khóc, sợ bảng hoặc giấu bảng: cất bảng, trò chuyện nhẹ, tuần sau làm lại nhỏ hơn.",
+   "Con buồn lâu, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: dừng, ở bên con và đưa gặp bác sĩ ngay.",
+   "Con kể bí mật đáng lo về người khác đối xử với con: nghe, tin con và gọi 111."
+  ],
+  "ghi_chu": "Không phạt, không chế khi con quên hay nói là chưa làm. Lời hứa do con chọn, nhỏ và an toàn."
+ },
+ "kiem_nguon": "Khóa chính có 4 bài cho lớp 4 (tử tế, trung thực, kiên trì, mục tiêu), không ghi số phút; chỉ bài cuối chạm tới cam kết. Giữ thứ tự đó, mở thành 10 buổi; đánh dấu lời hứa từng ngày lấy từ nguồn đối chiếu. Chưa có khóa riêng về giữ cam kết cho 8–18. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

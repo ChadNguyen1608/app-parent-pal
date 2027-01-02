@@ -1,0 +1,595 @@
+{
+ "ma": "GA-HD05-02-mac-dinh-1",
+ "bien_the": "HD05-02:mac_dinh",
+ "ten": "Bếp núc và dinh dưỡng, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con học dùng dao, sơ chế, đong đo và nấu vài món Việt đơn giản. Việc khó tăng dần theo tuổi, luôn có người lớn.",
+  "lich_su": "Con người nấu ăn từ rất lâu. Ở một di chỉ tại Israel, người ta thấy dấu vết cá được làm chín khoảng 780.000 năm trước.",
+  "vi_sao": "Con tập làm một việc thật từ đầu đến cuối: rửa, cắt, nấu, dọn. Vừa làm vừa nói về các nhóm thức ăn trong mâm.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Dao nhựa hoặc dao nhỏ đầu tròn cho con nhỏ, thớt, khăn ướt kê thớt, tạp dề, cốc và thìa đong, nguyên liệu có sẵn.",
+    "choi_voi": "Hai người: con và một người lớn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 5,
+    "10–12": 5,
+    "13–18": 7
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 7,
+    "10–12": 10,
+    "13–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 14,
+    "10–12": 22,
+    "13–18": 33
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "7–9": 4,
+    "10–12": 8,
+    "13–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Cắt đồ mềm, làm món nguội. Phần lửa người lớn làm, con xem và đọc các bước."
+  },
+  {
+   "tu": 10,
+   "den": 12,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Dùng bếp khi người lớn đứng cạnh. Tập nấu cơm và món một bước."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 40,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Nấu món có nhiều bước, cuối đợt làm bữa cơm 2 món."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Tuổi chưa đủ dùng bếp thì vẫn để người lớn đứng bếp.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Bếp an toàn và con dao",
+   "giai_doan": "HD05-02:mac_dinh#1",
+   "muc_tieu": "Con chỉ được chỗ nguy hiểm trong bếp, rửa tay, cắt được 3 kiểu đúng cách giữ tay.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Con làm phụ bếp cho bữa nhà: nhặt rau, bóc vỏ, bày đũa bát.",
+   "xong_khi": "Con làm một đĩa rau quả, giữ tay đúng và dọn sạch, người lớn nhắc không quá 2 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Công thức, đong đo và món nguội",
+   "giai_doan": "HD05-02:mac_dinh#2",
+   "muc_tieu": "Con đọc công thức, thay được một nguyên liệu, tách đồ sống và đồ chín.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Trò đi chợ tại nhà: con xếp đồ trong tủ theo nhóm bột đường, đạm, rau quả, dầu mỡ.",
+   "xong_khi": "Con làm một món nguội theo công thức 4 bước, đong đúng, không cần đọc hộ."
+  },
+  {
+   "so": 3,
+   "ten": "Bếp nóng và bữa cơm",
+   "giai_doan": "HD05-02:mac_dinh#3",
+   "muc_tieu": "Con nói được quy tắc lửa, nấu được món đúng tuổi và góp vào bữa cơm.",
+   "buoi": [
+    11,
+    16
+   ],
+   "buoi_choi": "Con lên thực đơn một bữa bằng hình vẽ, hoặc đi chợ cùng bố mẹ và chọn rau.",
+   "xong_khi": "Con làm được phần của mình trong bữa cơm 2 món, theo đúng giới hạn tuổi."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Làm quen căn bếp",
+   "muc_tieu": "Con chỉ được 3 chỗ nguy hiểm và rửa tay đúng.",
+   "khoi_dong": "Cùng con đi một vòng bếp, gọi tên từng đồ dùng.",
+   "bai_moi": [
+    "Ba chỗ cần coi chừng: chỗ nóng, chỗ sắc, chỗ có điện.",
+    "Rửa tay bằng xà phòng, chà cả kẽ tay và móng.",
+    "Tóc buộc gọn, tay áo xắn lên, sàn khô rồi mới làm."
+   ],
+   "luyen": {
+    "ten": "Săn chỗ nguy hiểm",
+    "lam": [
+     "Con dán 3 mảnh giấy vào chỗ nóng, sắc, có điện.",
+     "Con rửa tay, vừa rửa vừa đếm đến 20.",
+     "Con rửa một rổ quả và lau khô."
+    ]
+   },
+   "xem_lai": "Chỗ nào trong bếp con phải gọi người lớn?",
+   "viec_ve_nha": "Rửa tay đúng cách trước một bữa ăn.",
+   "hay_nham": "Rửa lướt qua rồi lau vào quần áo. Sửa: dùng xà phòng, lau bằng khăn sạch.",
+   "xong_khi": "Con chỉ đúng 3 chỗ nguy hiểm và rửa tay đủ các bước.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Cầm dao và giữ tay",
+   "muc_tieu": "Con cắt đồ mềm với tay giữ đúng cách.",
+   "khoi_dong": "Tập hai dáng tay không dao: tay làm cầu và tay khum như móng mèo.",
+   "bai_moi": [
+    "Tay làm cầu: ngón cái một bên, các ngón bên kia, dao đi qua giữa.",
+    "Tay móng mèo: đầu ngón cụp vào, đốt ngón tựa má dao.",
+    "Đặt mặt phẳng của đồ ăn xuống thớt để không lăn."
+   ],
+   "luyen": {
+    "ten": "Cắt chuối và dưa chuột",
+    "lam": [
+     "Kê khăn ướt dưới thớt cho khỏi trượt.",
+     "Người lớn làm mẫu thật chậm.",
+     "Con cắt một quả chuối thành khoanh.",
+     "Từ 10 tuổi: bổ đôi dưa chuột bằng tay làm cầu, rồi thái lát."
+    ]
+   },
+   "xem_lai": "Đầu ngón tay con nằm ở đâu khi dao xuống?",
+   "viec_ve_nha": "Cắt một thứ quả mềm khi người lớn ngồi cạnh.",
+   "hay_nham": "Duỗi thẳng ngón tay giữ thức ăn. Sửa: dừng dao, cụp đầu ngón vào rồi cắt tiếp.",
+   "xong_khi": "Con cắt 10 lát liền mà đầu ngón luôn cụp.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Từ trong bếp và thái thanh",
+   "muc_tieu": "Con hiểu 5 từ nấu ăn và thái được thanh.",
+   "khoi_dong": "Bố mẹ làm động tác, con đoán: rửa, gọt, thái, trộn, vớt.",
+   "bai_moi": [
+    "Thái khoanh, thái lát, thái thanh, băm khác nhau ở hình và cỡ.",
+    "Miếng đều nhau thì dễ ăn và chín đều.",
+    "Gọt vỏ bằng nạo, đẩy ra phía xa người."
+   ],
+   "luyen": {
+    "ten": "Thanh rau chấm",
+    "lam": [
+     "Nạo vỏ một củ cà rốt hoặc dưa chuột.",
+     "Cắt khúc dài bằng ngón tay.",
+     "Bổ khúc thành lát, rồi thành thanh. Cà rốt cứng thì từ 10 tuổi mới cắt."
+    ]
+   },
+   "xem_lai": "Thái lát và thái thanh khác nhau thế nào?",
+   "viec_ve_nha": "Kể tên 5 việc người lớn làm khi nấu bữa tối.",
+   "hay_nham": "Nạo kéo về phía tay mình. Sửa: tì đầu củ lên thớt, nạo hướng xuống.",
+   "xong_khi": "Con làm được 10 thanh gần bằng nhau.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Nhặt rau, thái nhỏ và các bữa trong ngày",
+   "muc_tieu": "Con nhặt sạch một mớ rau và thái nhỏ hành lá.",
+   "khoi_dong": "Con kể hôm nay đã ăn mấy bữa, mỗi bữa có gì.",
+   "bai_moi": [
+    "Trong ngày có bữa chính và bữa phụ, cách nhau vài giờ.",
+    "Nhặt bỏ lá úa, gốc già, rửa qua vài lần nước.",
+    "Thái nhỏ: chụm rau thành bó, giữ tay móng mèo."
+   ],
+   "luyen": {
+    "ten": "Mớ rau cho bữa tối",
+    "lam": [
+     "Nhặt rau muống hoặc rau ngót.",
+     "Rửa trong chậu đến khi nước hết cặn, để ráo.",
+     "Thái nhỏ vài cọng hành lá. Dưới 10 tuổi dùng kéo bếp đầu tròn."
+    ]
+   },
+   "xem_lai": "Vì sao rau phải rửa nhiều lần?",
+   "viec_ve_nha": "Nhặt rau giúp một bữa trong tuần.",
+   "hay_nham": "Để cả bó rau chưa tách gốc vào chậu. Sửa: cắt gốc, tách rời từng cọng rồi mới rửa.",
+   "xong_khi": "Rổ rau không còn lá úa, đất cát.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự làm một đĩa rau quả từ rửa đến dọn.",
+   "khoi_dong": "Con nhắc lại 3 chỗ nguy hiểm và 2 dáng tay.",
+   "bai_moi": [
+    "Nghĩ thứ tự trước: rửa tay, rửa đồ, cắt, bày, dọn.",
+    "Đĩa có vài màu nhìn rõ từng loại."
+   ],
+   "luyen": {
+    "ten": "Đĩa nhiều màu",
+    "lam": [
+     "Con chọn 3 loại quả hoặc rau ăn sống đã hỏi người lớn.",
+     "Con rửa, cắt theo kiểu đã học.",
+     "Con bày đĩa, mời cả nhà.",
+     "Con rửa dao thớt, lau bàn. Dao sắc người lớn rửa và cất."
+    ]
+   },
+   "xem_lai": "Bước nào con làm chắc tay nhất?",
+   "viec_ve_nha": "Chọn một món nguội con muốn làm tiếp.",
+   "hay_nham": "Cắt trước khi rửa. Sửa: rửa sạch cả quả rồi mới đặt lên thớt.",
+   "xong_khi": "Đĩa hoàn thành, tay giữ đúng, bàn bếp sạch.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đọc công thức và thay nguyên liệu",
+   "muc_tieu": "Con đề xuất được một thứ thay thế hợp lý trong món.",
+   "khoi_dong": "Nhìn mâm cơm gần nhất, gọi tên nhóm của từng món.",
+   "bai_moi": [
+    "Công thức gồm hai phần: cần gì và làm thế nào.",
+    "Đọc hết một lượt rồi mới làm.",
+    "Thiếu một thứ thì thay bằng thứ cùng loại: chanh thay quất, đậu phụ thay trứng."
+   ],
+   "luyen": {
+    "ten": "Sữa chua dầm hoa quả",
+    "lam": [
+     "Con đọc công thức bố mẹ viết trên giấy.",
+     "Trong nhà thiếu một loại quả, con chọn quả thay.",
+     "Con cắt, trộn và nếm."
+    ]
+   },
+   "xem_lai": "Đổi nguyên liệu thì vị khác thế nào?",
+   "viec_ve_nha": "Xem tủ bếp, tìm một cặp thứ có thể thay nhau.",
+   "hay_nham": "Vừa đọc vừa làm nên sót bước. Sửa: đánh số các bước, làm xong bước nào gạch bước đó.",
+   "xong_khi": "Con nói được thứ thay và lý do chọn.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đong và pha nước chấm",
+   "muc_tieu": "Con đong đúng bằng thìa và cốc để pha nước chấm.",
+   "khoi_dong": "Đoán một bát đựng được mấy thìa nước, rồi đong thử.",
+   "bai_moi": [
+    "Thìa đong gạt ngang miệng. Cốc đong đặt phẳng, nhìn ngang vạch.",
+    "Nước chấm chua ngọt thử: 1 phần mắm, 1 phần đường, 1 phần chanh, 4 phần nước.",
+    "Nêm từng ít một, nếm bằng thìa sạch."
+   ],
+   "luyen": {
+    "ten": "Bát nước chấm",
+    "lam": [
+     "Hòa đường với nước cho tan.",
+     "Thêm mắm, vắt chanh, khuấy đều.",
+     "Con nếm, nói cần thêm gì rồi chỉnh từng nửa thìa.",
+     "Từ 13 tuổi: tính lượng khi pha gấp đôi."
+    ]
+   },
+   "xem_lai": "Pha cho gấp đôi người ăn thì mỗi thứ mấy thìa?",
+   "viec_ve_nha": "Đong nước giúp người lớn một lần.",
+   "hay_nham": "Đổ mắm thẳng từ chai vào bát. Sửa: đong ra thìa ở ngoài bát rồi mới đổ.",
+   "xong_khi": "Con pha đúng số thìa trong công thức.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Một loại rau, nhiều cách sơ chế",
+   "muc_tieu": "Con làm ra 3 kết cấu khác nhau từ dưa chuột.",
+   "khoi_dong": "Bịt mắt, nếm một miếng rau quả quen và đoán. Con được từ chối.",
+   "bai_moi": [
+    "Cách cắt và sơ chế làm món giòn, mềm hay ngấm vị khác đi.",
+    "Đập dập, thái lát mỏng, bóp chút muối cho ra nước."
+   ],
+   "luyen": {
+    "ten": "Nộm dưa chuột",
+    "lam": [
+     "Chia dưa thành 3 phần: thái thanh, thái lát mỏng, đập dập.",
+     "Bóp phần lát với một chút muối, chờ 5 phút, chắt nước.",
+     "Trộn với nước chấm đã biết pha.",
+     "Cả nhà nếm, con ghi phần nào được chọn."
+    ]
+   },
+   "xem_lai": "Miếng nào giòn nhất, miếng nào ngấm nhất?",
+   "viec_ve_nha": "Hỏi ông bà, bố mẹ một món rau làm theo hai cách.",
+   "hay_nham": "Cho nhiều muối một lần. Sửa: cho một nhúm, nếm rồi mới thêm.",
+   "xong_khi": "Con bày được 3 phần và tả được chỗ khác nhau.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đồ sống, đồ chín và tủ lạnh",
+   "muc_tieu": "Con xếp đúng chỗ đồ sống và đồ ăn ngay.",
+   "khoi_dong": "Rắc chút bột lên tay, chạm vài chỗ, xem bột dính đi đâu.",
+   "bai_moi": [
+    "Thịt, cá sống có vi khuẩn. Nấu chín kỹ mới diệt được.",
+    "Thớt thịt sống tách riêng với thớt rau quả ăn ngay.",
+    "Trong tủ lạnh, thịt sống để hộp kín ở ngăn dưới cùng."
+   ],
+   "luyen": {
+    "ten": "Xếp đúng chỗ",
+    "lam": [
+     "Con xếp tranh hoặc hộp đồ vào hai bên: sống và ăn ngay.",
+     "Con chọn thớt, dao cho từng bên.",
+     "Từ 10 tuổi: nhìn người lớn thái thịt, nhắc rửa tay, thớt, dao sau đó."
+    ]
+   },
+   "xem_lai": "Vì sao không dùng chung thớt cho thịt sống và dưa ăn sống?",
+   "viec_ve_nha": "Kiểm tủ lạnh cùng người lớn, chỉ chỗ để thịt sống.",
+   "hay_nham": "Rửa thịt sống dưới vòi cho sạch. Sửa: không rửa, nấu chín kỹ và lau sạch chỗ thịt chạm.",
+   "xong_khi": "Con xếp đúng ít nhất 8 trên 10 món.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con làm một món nguội theo công thức mà không cần đọc hộ.",
+   "khoi_dong": "Con đọc công thức một lượt, bày đủ đồ ra bàn.",
+   "bai_moi": [
+    "Chọn món: nộm rau củ hoặc hoa quả trộn sữa chua.",
+    "Món có thêm một thứ đạm thì dùng đồ đã chín sẵn: đậu, trứng luộc, thịt luộc."
+   ],
+   "luyen": {
+    "ten": "Món của con",
+    "lam": [
+     "Con rửa tay, sơ chế theo công thức.",
+     "Con đong gia vị, trộn, nếm, chỉnh.",
+     "Con bày món và nói trong đó có nhóm thức ăn nào.",
+     "Con dọn, cất phần thừa vào hộp đậy kín trong tủ lạnh."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn đổi gì trong công thức?",
+   "viec_ve_nha": "Chép công thức đã sửa vào sổ.",
+   "hay_nham": "Nếm xong nhúng lại thìa vào bát. Sửa: mỗi lần nếm lấy thìa sạch.",
+   "xong_khi": "Món ăn được, đồ sống chín tách riêng, góc bếp sạch.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Quy tắc lửa và nồi cơm",
+   "muc_tieu": "Con vo gạo, đong nước và cắm được nồi cơm điện.",
+   "khoi_dong": "Đóng vai: dầu bốc khói, nước sôi trào, con làm gì.",
+   "bai_moi": [
+    "Hơi nước nồi cơm làm bỏng. Mở nắp nghiêng ra xa mặt.",
+    "Tay khô mới cắm, rút điện.",
+    "Chảo bốc lửa: không đổ nước. Con nhỏ gọi người lớn và ra xa.",
+    "Từ 13 tuổi: với tới an toàn thì tắt bếp, đậy vung. Không được thì ra ngoài, gọi 114."
+   ],
+   "luyen": {
+    "ten": "Nồi cơm đầu tiên",
+    "lam": [
+     "Đong gạo bằng cốc, vo, đổ nước theo vạch trong nồi.",
+     "Lau khô đáy lòng nồi trước khi đặt vào.",
+     "Cắm điện và bật. Dưới 10 tuổi: người lớn cắm."
+    ]
+   },
+   "xem_lai": "Khi nào thì con không được tự xử lý mà phải ra ngoài?",
+   "viec_ve_nha": "Nấu thêm một nồi cơm trong tuần, có người lớn xem.",
+   "hay_nham": "Để lòng nồi còn ướt đặt vào. Sửa: lau khô đáy và thành ngoài.",
+   "xong_khi": "Cơm chín và con nói đúng việc làm khi có lửa.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Luộc rau",
+   "muc_tieu": "Con biết các bước luộc rau và canh chín.",
+   "khoi_dong": "Nhặt và rửa rau cho bữa này.",
+   "bai_moi": [
+    "Nồi đặt bếp trong, cán quay vào trong.",
+    "Nước sôi mới thả rau, thả nhẹ sát mặt nước.",
+    "Vớt bằng đũa dài hoặc vợt, không bê cả nồi nước sôi."
+   ],
+   "luyen": {
+    "ten": "Đĩa rau luộc",
+    "lam": [
+     "Dưới 10 tuổi: chuẩn bị rau, đứng xa bếp, đếm giờ cho người lớn.",
+     "Từ 10 tuổi: thả rau, đảo, vớt khi người lớn đứng cạnh.",
+     "Người lớn đổ nước luộc.",
+     "Con tắt bếp, nhìn lại xem lửa đã tắt."
+    ]
+   },
+   "xem_lai": "Rau chín tới thì màu và độ mềm thế nào?",
+   "viec_ve_nha": "Kiểm bếp đã tắt sau một bữa nấu.",
+   "hay_nham": "Thả rau từ trên cao làm nước bắn. Sửa: hạ rổ thấp, thả từng nắm.",
+   "xong_khi": "Rau chín, không ai bị bắn nước, bếp đã tắt.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Trứng rán hành",
+   "muc_tieu": "Con đập, đánh trứng và biết cách rán.",
+   "khoi_dong": "Thái hành lá đã học ở chặng 1.",
+   "bai_moi": [
+    "Đập trứng vào bát nhỏ, nhặt vỏ, rồi rửa tay.",
+    "Chảo khô mới cho dầu, lửa vừa.",
+    "Đổ trứng sát mặt chảo. Trứng chín hẳn mới ăn."
+   ],
+   "luyen": {
+    "ten": "Đĩa trứng",
+    "lam": [
+     "Con đập 2 quả, đánh với hành và chút mắm.",
+     "Dưới 10 tuổi: người lớn rán, con bày đĩa.",
+     "Từ 10 tuổi: con đổ trứng, lật khi người lớn đứng cạnh.",
+     "Tắt bếp, để chảo nguội ở bếp trong."
+    ]
+   },
+   "xem_lai": "Vì sao đổ trứng sát chảo?",
+   "viec_ve_nha": "Đập trứng giúp một bữa, rửa tay ngay sau đó.",
+   "hay_nham": "Để lửa to nên cháy ngoài, sống trong. Sửa: hạ lửa vừa và chờ mặt trên se lại.",
+   "xong_khi": "Trứng chín hẳn, bát không lẫn vỏ.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Canh cà chua trứng",
+   "muc_tieu": "Con làm được món canh theo đúng thứ tự cho vào nồi.",
+   "khoi_dong": "Con đoán thứ nào cho vào nồi trước, vì sao.",
+   "bai_moi": [
+    "Thứ lâu chín cho trước, hành cho sau cùng.",
+    "Mở vung nghiêng ra xa để hơi nóng thoát phía bên kia.",
+    "Nếm canh: múc ra thìa, thổi nguội rồi mới nếm."
+   ],
+   "luyen": {
+    "ten": "Nồi canh",
+    "lam": [
+     "Con bổ cà chua bằng tay làm cầu. Dưới 10 tuổi dùng dao an toàn.",
+     "Đánh trứng.",
+     "Xào sơ cà chua, đổ nước, chờ sôi, rót trứng, thêm hành. Dưới 10 tuổi phần này người lớn làm.",
+     "Nêm nhạt trước, thiếu mới thêm."
+    ]
+   },
+   "xem_lai": "Nếu đảo ngay khi vừa rót trứng thì canh ra sao?",
+   "viec_ve_nha": "Bàn với bố mẹ một món canh khác muốn học.",
+   "hay_nham": "Cúi mặt sát nồi để nhìn. Sửa: đứng thẳng, nhìn từ một bên.",
+   "xong_khi": "Canh chín, vị vừa, làm đúng thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Món mặn: đậu phụ sốt thịt băm",
+   "muc_tieu": "Con làm được một món mặn và dọn sạch chỗ thịt sống.",
+   "khoi_dong": "Con chọn thớt, dao cho thịt và cho cà chua.",
+   "bai_moi": [
+    "Thịt băm phải chín hẳn, không còn màu hồng.",
+    "Đậu có nước, thả vào dầu nóng sẽ bắn. Thấm khô trước.",
+    "Bát đĩa đựng thịt sống không dùng lại cho món chín."
+   ],
+   "luyen": {
+    "ten": "Món của bữa",
+    "lam": [
+     "Con cắt đậu, cà chua. Thái hành trước khi chạm thịt.",
+     "Dưới 10 tuổi: không chạm thịt sống, người lớn xào.",
+     "Từ 10 tuổi: đảo thịt và đậu khi người lớn đứng cạnh.",
+     "Rửa tay, dao, thớt, lau bàn bằng nước rửa."
+    ]
+   },
+   "xem_lai": "Sau khi chạm thịt sống, con phải rửa những gì?",
+   "viec_ve_nha": "Giúp người lớn chuẩn bị một món mặn.",
+   "hay_nham": "Cầm lọ gia vị bằng tay vừa chạm thịt. Sửa: đong gia vị ra bát trước.",
+   "xong_khi": "Món chín hẳn, mọi chỗ thịt sống chạm đã được rửa.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: bữa cơm của con",
+   "muc_tieu": "Con lên thực đơn và cùng làm bữa cơm có cơm, rau và món mặn.",
+   "khoi_dong": "Con viết hoặc vẽ thực đơn, hỏi cả nhà ai dị ứng gì.",
+   "bai_moi": [
+    "Làm việc lâu trước: cắm cơm, sơ chế, rồi mới nấu.",
+    "Đồ ăn thừa đậy kín, cất tủ lạnh trong vòng 2 giờ."
+   ],
+   "luyen": {
+    "ten": "Bữa cơm",
+    "lam": [
+     "7–9 tuổi: rửa tay, nhặt rửa rau, làm một món nguội, bày mâm.",
+     "10–12 tuổi: nấu cơm và một món đơn giản, để riêng đồ sống chín, tắt bếp và kiểm lại.",
+     "13–14 tuổi: nấu 2 món, cất đồ thừa đúng cách.",
+     "Từ 15 tuổi: lên thực đơn 3 ngày, đi chợ theo danh sách, nấu một bữa cho cả nhà."
+    ]
+   },
+   "xem_lai": "Con tự làm được gì mà đầu đợt chưa làm được?",
+   "viec_ve_nha": "Nhận một việc bếp cố định mỗi tuần.",
+   "hay_nham": "Bắt đầu mọi món cùng lúc rồi rối. Sửa: viết thứ tự 4–5 việc lên giấy và làm lần lượt.",
+   "xong_khi": "Bữa ăn lên mâm, dao bếp được dùng đúng giới hạn tuổi, bếp sạch.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Master Chefs, Healthy Youth, Oregon State University",
+   "vai_tro": "chinh",
+   "link": "https://lpi.oregonstate.edu/healthyyouth/master-chefs-lessons",
+   "lay_gi": "Thứ tự: an toàn và dao, từ nấu ăn và cách thái, thay nguyên liệu, sơ chế rau quả, ôn."
+  },
+  {
+   "ten": "4-H Cooking 101, University of Illinois Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://extension.illinois.edu/sites/default/files/4h_cooking_101_book.pdf",
+   "lay_gi": "An toàn thực phẩm, chống bỏng, chống đứt tay, đong đo, cách nấu."
+  },
+  {
+   "ten": "KS2 cooking scheme of work, St Nicholas School",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.st-nicholas.croydon.sch.uk/wp-content/uploads/2023/01/KS2-cooking-scheme-of-work-2022.pdf",
+   "lay_gi": "Việc nguội trước, việc gần bếp có người lớn làm hoặc kèm."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Sơ cứu bỏng, NHS",
+   "link": "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+  },
+  {
+   "ten": "Chảo bốc lửa, London Fire Brigade",
+   "link": "https://www.london-fire.gov.uk/safety/the-home/cooking/pan-fires"
+  },
+  {
+   "ten": "Chuẩn bị thực phẩm, Food Standards Scotland",
+   "link": "https://foodstandards.gov.scot/consumers/food-safety/at-home/washing-and-preparing-food-1"
+  },
+  {
+   "ten": "Dấu vết nấu cá 780.000 năm trước, Tel Aviv University",
+   "link": "https://english.tau.ac.il/node/3247"
+  }
+ ],
+ "ai_soan": "Món Việt, tỉ lệ nước chấm, việc theo từng tuổi, các buổi kiểm tra, số phút, số tuần và toàn bộ chặng 3.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Hỏi dị ứng thức ăn trước khi chọn món. Nhà có em nhỏ thì cắt nhỏ, để hạt và miếng tròn xa em.",
+   "Rửa tay bằng xà phòng trước khi làm và sau khi chạm thịt, cá, trứng sống.",
+   "Thịt, cá sống dùng thớt và dao riêng, hoặc rửa thật kỹ trước khi dùng tiếp. Không rửa thịt sống dưới vòi vì nước bắn bẩn.",
+   "Dao đặt giữa thớt khi không dùng. Dao rơi thì lùi ra, không chụp.",
+   "Cán nồi, cán chảo quay vào trong. Lau ngay nước đổ trên sàn.",
+   "Theo tuổi: 7–9 tuổi làm việc nguội, người lớn đứng bếp. 10–12 tuổi dùng bếp khi người lớn đứng cạnh. Từ 13 tuổi dùng bếp khi người lớn ở nhà."
+  ],
+  "dung_khi": [
+   "Bỏng: xả nước mát chảy lên chỗ bỏng 20 phút, không bôi kem, dầu hay mỡ. Bỏng rộng, sâu, ở mặt hoặc bộ phận sinh dục thì gọi 115.",
+   "Đứt tay: ép chặt bằng gạc sạch. Vết sâu hoặc không cầm máu thì đi khám ngay.",
+   "Chảo, nồi bốc lửa: con gọi người lớn và ra xa, không đổ nước, không bê nồi. Lửa không tắt được thì mọi người ra ngoài, gọi 114.",
+   "Ngửi thấy mùi ga: không bật bếp, không bật công tắc, mở cửa, báo người lớn.",
+   "Con mệt, đùa nghịch hoặc vội: cất dao, tắt bếp, làm tiếp hôm khác."
+  ],
+  "ghi_chu": "Dao, lửa và nước sôi luôn có người lớn. Con dưới 10 tuổi không tự bật bếp, không cầm nồi nóng."
+ },
+ "kiem_nguon": "Khóa chính chỉ có 5 bài ngắn cho lớp 6–8, không có tên bài, không dạy nấu trên lửa. Bốn bài đầu tách thành các buổi của chặng 1 và 2. Bài ôn và phần bếp nóng ghép từ sách 4-H, đã mở lại ngày 02/01/2027. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

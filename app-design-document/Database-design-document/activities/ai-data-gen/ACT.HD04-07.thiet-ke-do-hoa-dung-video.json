@@ -1,0 +1,637 @@
+{
+ "ma": "GA-HD04-07-mac-dinh-1",
+ "bien_the": "HD04-07:mac_dinh",
+ "ten": "Thiết kế đồ họa 2D/3D và dựng video, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con vẽ hình 2D bằng các khối, quay và cắt một đoạn phim ngắn, rồi dựng một mô hình 3D trên máy.",
+  "lich_su": "Năm 1963, Ivan Sutherland làm xong Sketchpad ở Mỹ. Đây là chương trình cho người dùng vẽ hình thẳng lên màn hình bằng bút.",
+  "vi_sao": "Con tập biến ý trong đầu thành sản phẩm cho người khác xem, rồi sửa theo góp ý.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút để phác thảo, thước, vài đồ vật trong nhà để quan sát.",
+    "choi_voi": "Một mình, bố mẹ xem bản nháp."
+   },
+   {
+    "kieu": "Online (Google Drawings hoặc Canva, CapCut, Tinkercad)",
+    "can": "Máy tính hoặc máy tính bảng, điện thoại để quay. Dùng tài khoản của bố mẹ, theo tuổi tối thiểu của từng dịch vụ.",
+    "choi_voi": "Một mình, bố mẹ ở gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "10–12": 5,
+    "13–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "10–12": 10,
+    "13–18": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "10–12": 24,
+    "13–18": 35
+   }
+  },
+  {
+   "phan": "Xem lại, lưu bài",
+   "phut": {
+    "10–12": 6,
+    "13–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 10,
+   "den": 12,
+   "phut": 45,
+   "phut_it_nhat": 35,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ ngồi gần, dùng tài khoản bố mẹ. Việc dài thì chia hai lần."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm thêm phần \"Từ 13 tuổi\". Bố mẹ xem bản nháp cuối buổi."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì làm thêm một sản phẩm cùng loại trước khi đi tiếp.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Vẽ hình 2D",
+   "giai_doan": "HD04-07:mac_dinh#1",
+   "muc_tieu": "Con tự làm một áp phích từ các khối, có lớp và căn hàng.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Vẽ tự do, làm thiệp chúc mừng người nhà, đố nhau đoán hình ghép khối.",
+   "xong_khi": "Áp phích có ít nhất 5 khối, người xem nói đúng thông điệp sau 5 giây."
+  },
+  {
+   "so": 2,
+   "ten": "Quay và dựng phim ngắn",
+   "giai_doan": "HD04-07:mac_dinh#2",
+   "muc_tieu": "Con làm một phim 30–120 giây theo bảng phân cảnh của mình.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Quay cảnh thiên nhiên, làm phim ảnh tĩnh từ đồ chơi, xem lại phim gia đình.",
+   "xong_khi": "Phim có mở, thân, kết và người xem kể lại đúng."
+  },
+  {
+   "so": 3,
+   "ten": "Dựng mô hình 3D",
+   "giai_doan": "HD04-07:mac_dinh#3",
+   "muc_tieu": "Con dựng một mô hình có công dụng theo bản vẽ có số đo.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Dựng tự do trên máy, hoặc ghép mô hình bằng hộp giấy cũ.",
+   "xong_khi": "Mô hình liền khối, đúng bản vẽ ít nhất 3 phần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Công cụ vẽ cơ bản",
+   "muc_tieu": "Con vẽ được đường thẳng, hình tròn, hình chữ nhật và đổi màu chúng.",
+   "khoi_dong": "Bố mẹ và con tìm 5 hình cơ bản trên đồ vật trong phòng.",
+   "bai_moi": [
+    "Hình vẽ kiểu véc-tơ là hình ghép từ đường và khối, phóng to không bị vỡ.",
+    "Mỗi khối chọn được, kéo đi, đổi màu, xóa.",
+    "Nút hoàn tác đưa bài về bước trước, nên cứ thử."
+   ],
+   "luyen": {
+    "ten": "Làm quen bảng công cụ",
+    "lam": [
+     "Tạo một trang trắng, lưu tên không có tên thật.",
+     "Vẽ 3 hình, mỗi hình một màu nền và một màu viền.",
+     "Vẽ một đường thẳng rồi hoàn tác."
+    ]
+   },
+   "xem_lai": "Công cụ nào con thấy dễ nhất?",
+   "viec_ve_nha": "Phác 3 hình ghép lên giấy.",
+   "hay_nham": "Vẽ bằng nét tự do cho mọi thứ nên hình méo. Sửa: dùng khối có sẵn trước.",
+   "xong_khi": "Con tự vẽ được 3 hình và đổi màu mà không cần hỏi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Ghép khối thành một hình",
+   "muc_tieu": "Con ghép ít nhất 5 khối thành một đồ vật người khác nhận ra.",
+   "khoi_dong": "Bố mẹ vẽ một hình đơn giản trên giấy, con đoán nó gồm những khối nào.",
+   "bai_moi": [
+    "Đồ vật phức tạp tách được thành khối đơn giản.",
+    "Giữ một phím hoặc kéo góc để khối không méo.",
+    "Dùng ít màu thì hình dễ nhìn."
+   ],
+   "luyen": {
+    "ten": "Vẽ con vật hoặc ngôi nhà",
+    "lam": [
+     "Phác trên giấy, khoanh từng khối.",
+     "Dựng lại trên máy bằng ít nhất 5 khối.",
+     "Đưa bố mẹ đoán, sửa chỗ khó hiểu."
+    ]
+   },
+   "xem_lai": "Người xem đoán ra nhanh không?",
+   "viec_ve_nha": "Tìm một biển báo, vẽ lại bằng khối trên giấy.",
+   "hay_nham": "Khối chồng lộn xộn. Sửa: làm từng bộ phận, xong rồi mới ghép.",
+   "xong_khi": "Bố mẹ nói đúng tên hình mà không được gợi ý.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Làm hình cho gọn và rõ",
+   "muc_tieu": "Con căn hàng, chỉnh cỡ và phối màu để một hình dễ đọc.",
+   "khoi_dong": "Xem hai nhãn đồ trong bếp, nói nhãn nào đọc dễ hơn.",
+   "bai_moi": [
+    "Phóng to để sửa chỗ hở, thu nhỏ để xem tổng thể.",
+    "Căn thẳng hàng và chừa khoảng trống.",
+    "Chữ đậm trên nền nhạt dễ đọc."
+   ],
+   "luyen": {
+    "ten": "Sửa một hình cũ",
+    "lam": [
+     "Nhân đôi hình ở buổi trước để giữ bản gốc.",
+     "Căn hàng, thống nhất nét viền, chọn tối đa 3 màu.",
+     "Đặt hai bản cạnh nhau, chọn bản rõ hơn."
+    ]
+   },
+   "xem_lai": "Sửa gì làm hình khác nhiều nhất?",
+   "viec_ve_nha": "Chỉ cho người nhà hai bản trước và sau.",
+   "hay_nham": "Nhồi quá nhiều chi tiết. Sửa: xóa thứ không giúp người xem hiểu.",
+   "xong_khi": "Bản mới có các khối thẳng hàng và tối đa 3 màu.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Lớp trên lớp dưới",
+   "muc_tieu": "Con sắp được thứ tự trước sau của các khối và nhóm chúng lại.",
+   "khoi_dong": "Chồng ba tờ giấy màu, đổi tờ nằm trên và nhìn xem gì bị che.",
+   "bai_moi": [
+    "Khối vẽ sau thường nằm đè khối vẽ trước.",
+    "Đưa lên trên hoặc xuống dưới để đổi lớp.",
+    "Nhóm các khối để kéo cả cụm một lần."
+   ],
+   "luyen": {
+    "ten": "Bức cảnh ba lớp",
+    "lam": [
+     "Làm nền, rồi vật ở giữa, rồi vật ở trước.",
+     "Nhóm từng vật thành một cụm.",
+     "Di chuyển một cụm và kiểm tra không rơi mảnh nào.",
+     "Từ 13 tuổi: thêm bóng đổ bằng một lớp mờ."
+    ]
+   },
+   "xem_lai": "Nếu đưa nền lên trên cùng thì sao?",
+   "viec_ve_nha": "Vẽ trên giấy một cảnh có trước và sau.",
+   "hay_nham": "Quên nhóm nên kéo là hình vỡ. Sửa: xong bộ phận nào nhóm ngay bộ phận đó.",
+   "xong_khi": "Cảnh có ba lớp và mỗi vật kéo đi còn nguyên.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nhân bản, xoay, lật",
+   "muc_tieu": "Con dùng nhân bản, xoay, lật để làm hoa văn và hình đối xứng.",
+   "khoi_dong": "Gấp đôi tờ giấy, xé nửa hình, mở ra xem đối xứng.",
+   "bai_moi": [
+    "Nhân bản giúp các phần giống hệt nhau.",
+    "Xoay quanh tâm tạo hoa văn tròn.",
+    "Lật ngang giúp hai bên cân nhau."
+   ],
+   "luyen": {
+    "ten": "Bông hoa hoặc biểu tượng riêng",
+    "lam": [
+     "Vẽ một cánh hoa.",
+     "Nhân bản và xoay thành ít nhất 6 cánh.",
+     "Làm thêm một hình đối xứng bằng cách lật."
+    ]
+   },
+   "xem_lai": "Chỗ nào làm tay sẽ lâu hơn máy?",
+   "viec_ve_nha": "Tìm hoa văn đối xứng trên gạch, vải trong nhà.",
+   "hay_nham": "Xoay bằng mắt nên lệch. Sửa: xem số góc, mỗi cánh cách đều nhau.",
+   "xong_khi": "Hoa văn đều và con nói được đã nhân bản mấy lần.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Tờ áp phích của con",
+   "muc_tieu": "Con tự làm một áp phích có thông điệp rõ, sửa sau một góp ý.",
+   "khoi_dong": "Con nhắc lại ba việc: ghép khối, xếp lớp, căn hàng.",
+   "bai_moi": [
+    "Nghĩ trước người xem là ai và cần hiểu gì đầu tiên.",
+    "Một tiêu đề to, một hình chính, ít chữ."
+   ],
+   "luyen": {
+    "ten": "Áp phích cho nhà mình",
+    "lam": [
+     "Phác trên giấy áp phích nhắc một việc trong nhà.",
+     "Làm trên máy.",
+     "Bố mẹ nhìn 5 giây rồi nói mình hiểu gì.",
+     "Sửa một chỗ theo góp ý. Từ 13 tuổi: ghi nguồn mọi hình mượn."
+    ]
+   },
+   "xem_lai": "Bố mẹ hiểu đúng ý con chưa?",
+   "viec_ve_nha": "In hoặc mở áp phích cho cả nhà xem.",
+   "hay_nham": "Chữ nhỏ và dài. Sửa: giữ tiêu đề dưới 8 chữ.",
+   "xong_khi": "Người xem nói đúng thông điệp sau 5 giây.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Phim được làm thế nào",
+   "muc_tieu": "Con kể được ba bước làm phim ngắn: chuẩn bị, quay, dựng.",
+   "khoi_dong": "Xem một đoạn quảng cáo, đếm số lần đổi cảnh.",
+   "bai_moi": [
+    "Phim là hình chuyển động kèm âm thanh.",
+    "Mỗi cảnh trả lời một câu: ai, ở đâu, làm gì.",
+    "Xin phép người sẽ lên hình trước khi quay."
+   ],
+   "luyen": {
+    "ten": "Soi một đoạn phim ngắn",
+    "lam": [
+     "Bố mẹ chọn đoạn phim dưới 1 phút phù hợp tuổi.",
+     "Con ghi từng cảnh bằng một nét vẽ.",
+     "Nói cảnh nào kể được nhiều nhất."
+    ]
+   },
+   "xem_lai": "Bỏ một cảnh thì còn hiểu không?",
+   "viec_ve_nha": "Chọn đề tài phim 30–60 giây, ví dụ pha trà, chăm cây.",
+   "hay_nham": "Chọn đề tài quá lớn. Sửa: chọn một việc làm xong trong 5 phút.",
+   "xong_khi": "Con có đề tài và kể được ba bước làm.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Cầm máy và góc quay",
+   "muc_tieu": "Con quay được cảnh rộng, cảnh vừa, cận cảnh không rung nhiều.",
+   "khoi_dong": "Đưa hai tay làm khung hình, ngắm một đồ vật từ xa rồi gần.",
+   "bai_moi": [
+    "Cầm ngang máy, tì khuỷu tay vào người hoặc bàn.",
+    "Cảnh rộng cho biết nơi chốn, cận cảnh cho thấy chi tiết.",
+    "Đếm thầm 3 giây trước và sau mỗi cảnh."
+   ],
+   "luyen": {
+    "ten": "Ba cỡ cảnh của một đồ vật",
+    "lam": [
+     "Quay cảnh rộng, vừa, cận, mỗi cảnh 5 giây.",
+     "Xem lại, chọn cảnh rung nhất và quay lại.",
+     "Từ 13 tuổi: thử thêm một góc từ dưới lên và một góc từ trên xuống."
+    ]
+   },
+   "xem_lai": "Cỡ cảnh nào nói được nhiều nhất?",
+   "viec_ve_nha": "Quay 3 cảnh về một việc người nhà đồng ý cho quay.",
+   "hay_nham": "Vừa đi vừa quay, đưa máy liên tục. Sửa: đứng yên, để vật chuyển động.",
+   "xong_khi": "Ba cảnh khác cỡ, hình đứng yên đủ để nhìn rõ.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bảng phân cảnh",
+   "muc_tieu": "Con vẽ được bảng 4–6 khung cho phim của mình.",
+   "khoi_dong": "Bố mẹ kể một việc buổi sáng, con vẽ nhanh thành 3 khung.",
+   "bai_moi": [
+    "Bảng phân cảnh là dãy khung vẽ trước những gì sẽ quay.",
+    "Mỗi khung ghi cỡ cảnh, lời nói và số giây.",
+    "Có mở đầu, diễn biến, kết."
+   ],
+   "luyen": {
+    "ten": "Phim của con trên giấy",
+    "lam": [
+     "Vẽ 4–6 khung bằng hình que.",
+     "Ghi số giây, cộng lại dưới 60 giây.",
+     "Kể cho bố mẹ nghe theo bảng.",
+     "Từ 13 tuổi: viết thêm lời dẫn cho từng khung."
+    ]
+   },
+   "xem_lai": "Bố mẹ có hiểu câu chuyện không?",
+   "viec_ve_nha": "Gom đồ cần cho buổi quay.",
+   "hay_nham": "Vẽ đẹp mất nhiều giờ. Sửa: hình que là đủ, quan trọng là thứ tự.",
+   "xong_khi": "Đủ 4 khung trở lên, có mở và kết.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Quay theo bảng",
+   "muc_tieu": "Con quay đủ các cảnh trong bảng, mỗi cảnh ít nhất một lần dùng được.",
+   "khoi_dong": "Quay thử 5 giây, nghe lại xem tiếng rõ không.",
+   "bai_moi": [
+    "Quay gần người nói, tắt quạt, tivi khi thu tiếng.",
+    "Đứng quay sao cho đèn hoặc cửa sổ ở phía trước vật.",
+    "Đánh dấu cảnh đã quay trên bảng."
+   ],
+   "luyen": {
+    "ten": "Buổi quay ở nhà",
+    "lam": [
+     "Xin phép người lên hình.",
+     "Quay lần lượt từng khung, mỗi cảnh 2 lần nếu cần.",
+     "Xem lại, khoanh cảnh sẽ dùng."
+    ]
+   },
+   "xem_lai": "Cảnh nào khó quay hơn con nghĩ?",
+   "viec_ve_nha": "Đặt tên các đoạn quay cho dễ tìm.",
+   "hay_nham": "Ngược sáng làm mặt và vật tối đen. Sửa: đổi chỗ đứng để lưng mình về phía cửa sổ.",
+   "xong_khi": "Mọi khung trong bảng đều có đoạn quay nghe và nhìn rõ.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Cắt và nối cảnh",
+   "muc_tieu": "Con đưa đoạn quay vào máy, cắt thừa và xếp đúng thứ tự.",
+   "khoi_dong": "Sắp 5 tờ tranh vẽ theo thứ tự để thành một câu chuyện.",
+   "bai_moi": [
+    "Cắt bỏ đầu và đuôi chờ đợi.",
+    "Kéo các đoạn theo thứ tự bảng phân cảnh.",
+    "Chuyển cảnh đơn giản, ít hiệu ứng."
+   ],
+   "luyen": {
+    "ten": "Bản dựng thô",
+    "lam": [
+     "Nhập các đoạn đã chọn vào phần mềm dựng.",
+     "Cắt từng đoạn còn vài giây.",
+     "Nối lại và xem từ đầu đến cuối.",
+     "Đoạn nào hỏng thì quay lại một cảnh."
+    ]
+   },
+   "xem_lai": "Chỗ nào xem thấy chán?",
+   "viec_ve_nha": "Nghĩ một tên phim và một dòng kết.",
+   "hay_nham": "Giữ mọi đoạn vì tiếc. Sửa: mỗi đoạn phải giúp người xem hiểu thêm điều gì.",
+   "xong_khi": "Có bản dựng dưới 90 giây, đúng thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Phim ngắn hoàn chỉnh",
+   "muc_tieu": "Con hoàn thiện phim có tên, chữ, lời hoặc tiếng, sửa sau góp ý.",
+   "khoi_dong": "Con đọc lại bảng phân cảnh, so với bản dựng thô.",
+   "bai_moi": [
+    "Thêm tên đầu phim, dòng cảm ơn và nguồn nhạc ở cuối.",
+    "Nhạc nhỏ hơn lời nói."
+   ],
+   "luyen": {
+    "ten": "Buổi chiếu ở nhà",
+    "lam": [
+     "Thêm tên phim và chữ cần thiết.",
+     "Chiếu cho cả nhà, hỏi người xem hiểu gì.",
+     "Sửa một chỗ rồi lưu bản cuối, không đăng mạng. Từ 13 tuổi: nói rõ phim làm cho ai xem."
+    ]
+   },
+   "xem_lai": "Con sẽ làm khác gì ở phim sau?",
+   "viec_ve_nha": "Cất phim vào thư mục của gia đình.",
+   "hay_nham": "Nhạc to át lời. Sửa: giảm nhạc rồi nghe lại bằng loa nhỏ.",
+   "xong_khi": "Phim 30–120 giây, người xem kể lại đúng nội dung.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Không gian ba chiều",
+   "muc_tieu": "Con xoay góc nhìn, đặt và di chuyển được khối trên mặt phẳng làm việc.",
+   "khoi_dong": "Cầm một cái hộp, nhìn từ trên, trước, bên và vẽ ba hình đó.",
+   "bai_moi": [
+    "Vật 3D có rộng, sâu, cao.",
+    "Xoay góc nhìn khác với xoay vật.",
+    "Phải nhìn ít nhất hai phía mới biết hai khối chạm nhau chưa."
+   ],
+   "luyen": {
+    "ten": "Bày khối trên bàn ảo",
+    "lam": [
+     "Kéo 3 khối khác loại ra.",
+     "Đặt chúng sát nhau, kiểm tra từ trên và từ bên.",
+     "Tập đưa góc nhìn về như cũ."
+    ]
+   },
+   "xem_lai": "Nhìn từ trên thấy chạm, nhìn ngang thì sao?",
+   "viec_ve_nha": "Tìm 3 đồ vật trong nhà giống khối hộp, trụ, cầu.",
+   "hay_nham": "Tưởng đã ghép vì chỉ nhìn một phía. Sửa: xoay góc nhìn trước khi làm tiếp.",
+   "xong_khi": "Ba khối đặt sát nhau, nhìn hai phía đều đúng.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Đổi cỡ, nâng hạ, đổi màu",
+   "muc_tieu": "Con đổi kích thước theo số đo và nâng khối lên đúng độ cao.",
+   "khoi_dong": "Bố mẹ đọc số đo, con ước bằng hai ngón tay rồi kiểm bằng thước.",
+   "bai_moi": [
+    "Kéo nút cạnh để đổi rộng, sâu, cao.",
+    "Mũi tên nâng làm khối rời mặt đất.",
+    "Gõ số đo chính xác hơn kéo bằng mắt."
+   ],
+   "luyen": {
+    "ten": "Cái bàn nhỏ",
+    "lam": [
+     "Làm mặt bàn dẹt.",
+     "Làm 4 chân bằng nhau.",
+     "Nâng mặt bàn đặt đúng lên chân.",
+     "Đổi màu, kiểm tra từ bên."
+    ]
+   },
+   "xem_lai": "Bốn chân có cao bằng nhau không?",
+   "viec_ve_nha": "Đo một cái ghế thật, ghi ba số.",
+   "hay_nham": "Mặt bàn lơ lửng. Sửa: nhìn ngang, đặt độ nâng đúng bằng chiều cao chân.",
+   "xong_khi": "Bàn có 4 chân bằng nhau, không hở.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Bảng tên: xoay, nhân bản, nhóm",
+   "muc_tieu": "Con làm một bảng tên bằng biệt danh, các phần dính thành một khối.",
+   "khoi_dong": "Xoay một quyển sách theo ba cách, nói đang xoay quanh đâu.",
+   "bai_moi": [
+    "Xoay khối theo góc để đứng hoặc nằm.",
+    "Nhân bản để có phần giống nhau.",
+    "Nhóm biến nhiều khối thành một vật."
+   ],
+   "luyen": {
+    "ten": "Bảng tên của con",
+    "lam": [
+     "Làm đế chữ nhật.",
+     "Đặt chữ biệt danh, không dùng tên thật đầy đủ.",
+     "Nhân bản một họa tiết ở hai đầu.",
+     "Nhóm lại và kéo thử."
+    ]
+   },
+   "xem_lai": "Kéo thử có rơi mảnh nào không?",
+   "viec_ve_nha": "Nghĩ một vật nhỏ có ích cho bàn học.",
+   "hay_nham": "Chữ chìm hoặc bay trên đế. Sửa: nhìn ngang, cho chữ chạm đế.",
+   "xong_khi": "Nhóm xong, kéo một lần cả bảng tên đi theo.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Khoét lỗ: hộp đựng bút",
+   "muc_tieu": "Con dùng khối rỗng để khoét lỗ trong khối đặc.",
+   "khoi_dong": "Đo đường kính một cây bút bằng thước.",
+   "bai_moi": [
+    "Khối đặt chế độ lỗ sẽ khoét vào khối đặc khi nhóm.",
+    "Lỗ rộng hơn vật đựng một chút.",
+    "Chừa đáy để đồ không lọt."
+   ],
+   "luyen": {
+    "ten": "Hộp đựng đồ bàn học",
+    "lam": [
+     "Làm thân hộp.",
+     "Đặt 2–3 khối lỗ, chừa đáy.",
+     "Nhóm, xoay xem từ trên và dưới.",
+     "Từ 13 tuổi: ghi số đo từng ngăn theo đồ thật."
+    ]
+   },
+   "xem_lai": "Bút của con có vừa lỗ không?",
+   "viec_ve_nha": "Kiểm số đo thêm một món đồ sẽ đựng.",
+   "hay_nham": "Lỗ thủng cả đáy. Sửa: nâng khối lỗ lên cách đáy một chút trước khi nhóm.",
+   "xong_khi": "Hộp có ít nhất 2 ngăn còn đáy.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Lập kế hoạch một mô hình",
+   "muc_tieu": "Con phác và ghi số đo một công trình nhỏ trước khi dựng.",
+   "khoi_dong": "Xem một mô hình mẫu hoặc đồ chơi, đoán nó gồm những khối gì.",
+   "bai_moi": [
+    "Chọn vật có công dụng: nhà cho chim, giá để điện thoại, góc học tập.",
+    "Vẽ nhìn trước và nhìn trên.",
+    "Chia thành 3–4 phần để làm lần lượt."
+   ],
+   "luyen": {
+    "ten": "Bản vẽ trước khi dựng",
+    "lam": [
+     "Nói vật dùng để làm gì, cho ai.",
+     "Vẽ hai phía, ghi số đo.",
+     "Ghi khối sẽ dùng cho từng phần.",
+     "Bố mẹ hỏi một câu khó, con chỉnh bản vẽ."
+    ]
+   },
+   "xem_lai": "Phần nào con thấy khó nhất?",
+   "viec_ve_nha": "Sửa bản vẽ cho sạch và cất lại.",
+   "hay_nham": "Mở máy dựng ngay rồi bí. Sửa: có bản vẽ mới mở máy.",
+   "xong_khi": "Bản vẽ đủ hai phía, có số đo và danh sách phần.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Mô hình 3D của con",
+   "muc_tieu": "Con dựng mô hình theo bản vẽ, nói được chỗ cần sửa và sửa.",
+   "khoi_dong": "Con đọc lại bản vẽ, chọn phần làm trước.",
+   "bai_moi": [
+    "So mô hình với bản vẽ từng phần.",
+    "Góp ý bằng câu hỏi: dùng thử thì vướng ở đâu."
+   ],
+   "luyen": {
+    "ten": "Dựng, khoe, sửa",
+    "lam": [
+     "Dựng từng phần theo bản vẽ, nhóm lại.",
+     "Xoay cho bố mẹ xem mọi phía và giải thích công dụng.",
+     "Nhận một góp ý và sửa. Từ 13 tuổi: ghi lại đã đổi gì so với bản vẽ, vì sao."
+    ]
+   },
+   "xem_lai": "Sản phẩm nào trong ba chặng con muốn làm tiếp?",
+   "viec_ve_nha": "Chọn một sản phẩm để trưng bày ở nhà.",
+   "hay_nham": "Mải trang trí mà quên công dụng. Sửa: làm phần dùng được trước.",
+   "xong_khi": "Mô hình liền khối, đúng công dụng đã nói, có một chỗ sửa.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Teach Computing: Creating media (vẽ véc-tơ, video, mô hình 3D), Raspberry Pi Foundation",
+   "vai_tro": "chinh",
+   "link": "https://www.raspberrypi.org/curriculum/key-stage-2",
+   "lay_gi": "Ba phần, mỗi phần 6 bài, và thứ tự chủ đề trong từng phần."
+  },
+  {
+   "ten": "Đơn vị bài 3D Modelling, Teach Computing",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.raspberrypi.org/curriculum/key-stage-2/creating-media-3d-modelling",
+   "lay_gi": "Thứ tự 6 bài dựng hình 3D."
+  },
+  {
+   "ten": "Video production, Oak National Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.thenational.academy/teachers/curriculum/computing-primary/units/video-production",
+   "lay_gi": "Thứ tự làm phim: quay, bảng phân cảnh, dựng, nhìn lại."
+  },
+  {
+   "ten": "Multimedia Design lớp 8, Wallenpaupack",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.wallenpaupack.org/Curriculum/Revisions/22-25%20Revisions%20BCIT/22-25%20Revisions%20MS%20BCIT/MS_Multimedia%20Design_2024.pdf",
+   "lay_gi": "Học đồ họa trước rồi tới dựng video."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Điều khoản Tinkercad, Autodesk",
+   "link": "https://www.autodesk.com/company/legal-notices-trademarks/terms-of-service-autodesk360-web-services/terms-of-service-for-tinkercad"
+  },
+  {
+   "ten": "Canva, eSafety Commissioner (Úc)",
+   "link": "https://esafety.gov.au/key-topics/esafety-guide/canva"
+  },
+  {
+   "ten": "CapCut, eSafety Commissioner (Úc)",
+   "link": "https://esafety.gov.au/key-topics/esafety-guide/capcut"
+  },
+  {
+   "ten": "Sketchpad, IEEE Spectrum",
+   "link": "https://spectrum.ieee.org/sketchpad"
+  }
+ ],
+ "ai_soan": "Thứ tự ghép ba phần, bài tập, số đo, số cảnh, số giây, việc về nhà, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không đưa tên thật, trường, địa chỉ, ảnh mặt con vào tài khoản hay sản phẩm đăng ra ngoài.",
+   "Xin phép trước khi quay, chụp người khác. Người ta không đồng ý thì không quay.",
+   "Chỉ dùng hình, nhạc con tự làm hoặc được phép dùng, và ghi nguồn.",
+   "Cứ 20–30 phút thì đứng dậy, nhìn xa, duỗi tay. Thời gian này tính vào giờ màn hình trong ngày.",
+   "Không tự tải phần mềm lạ, không bấm mua gói trả tiền."
+  ],
+  "dung_khi": [
+   "Con mỏi mắt, nhức đầu, đau cổ tay: nghỉ, để buổi sau làm tiếp.",
+   "Con cáu vì làm hỏng, đòi làm mãi không chịu nghỉ: lưu bài, tắt máy.",
+   "Có người lạ nhắn, bình luận, hoặc hiện nội dung không hợp: đóng lại và gọi bố mẹ."
+  ],
+  "ghi_chu": "Canva và CapCut yêu cầu từ 13 tuổi. Con dưới 13 tuổi dùng Tinkercad phải được bố mẹ đồng ý. Không đăng sản phẩm lên mạng khi bố mẹ chưa xem."
+ },
+ "kiem_nguon": "Khóa chính gồm ba phần, mỗi phần 6 bài cho 9–11 tuổi, không ghi số phút. Chưa tìm được khóa chia buổi phủ đủ 10–18 tuổi, phần cho tuổi lớn là AI soạn thêm. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

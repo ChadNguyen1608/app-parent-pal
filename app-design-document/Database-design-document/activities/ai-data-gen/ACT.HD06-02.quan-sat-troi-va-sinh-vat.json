@@ -1,0 +1,500 @@
+{
+ "ma": "GA-HD06-02-mac-dinh-1",
+ "bien_the": "HD06-02:mac_dinh",
+ "ten": "Quan sát trời, thời tiết, sinh vật, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con nhìn kỹ mây, mưa, cây, con vật nhỏ, trăng và sao quanh nhà. Con ghi hoặc vẽ vào một cuốn sổ, kèm ngày giờ và câu hỏi của mình.",
+  "lich_su": "Năm 1803, Luke Howard người Anh công bố cách gọi tên mây. Nhiều tên đó nay vẫn dùng.",
+  "vi_sao": "Con tập nhìn lâu, hỏi, tự tìm câu trả lời và nhận ra điều lặp lại qua nhiều ngày.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Sổ, bút chì, bút màu, đèn pin. Có thể thêm kính lúp, ống nhòm.",
+    "choi_voi": "Con và một người lớn."
+   },
+   {
+    "kieu": "Online (tra sau khi xem)",
+    "can": "Điện thoại của bố mẹ để tra câu hỏi, xem dự báo thời tiết.",
+    "choi_voi": "Bố mẹ cầm máy, cùng con đọc."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 3,
+    "8–10": 5,
+    "11–14": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 4,
+    "8–10": 5,
+    "11–14": 7
+   }
+  },
+  {
+   "phan": "Quan sát và ghi",
+   "phut": {
+    "5–7": 9,
+    "8–10": 14,
+    "11–14": 20
+   }
+  },
+  {
+   "phan": "Nói lại",
+   "phut": {
+    "5–7": 4,
+    "8–10": 6,
+    "11–14": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 10,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Khoảng 2–3 buổi mỗi tháng. Vẽ và kể, bố mẹ ghi chữ giúp."
+  },
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 10,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Khoảng 2–3 buổi mỗi tháng. Tự ghi ngày giờ, đếm, đo."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 9,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Khoảng 2–3 buổi mỗi tháng. Lập bảng, làm phần \"Từ 11 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được dấu hiệu của chặng sớm thì sang chặng sau. Chưa được thì xem lại cùng một chỗ thêm vài lần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Mở sổ, xem thời tiết và mây",
+   "giai_doan": "HD06-02:mac_dinh#1",
+   "muc_tieu": "Con ghi được một trang quan sát có ngày, chỗ xem, hình vẽ và một câu hỏi.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Lúc đi đường, cả nhà có thể cùng ngó trời một phút.",
+   "xong_khi": "Sổ có ít nhất 3 trang ghi, mỗi trang có ngày và hình vẽ."
+  },
+  {
+   "so": 2,
+   "ten": "Con vật nhỏ, hoa và cây",
+   "giai_doan": "HD06-02:mac_dinh#2",
+   "muc_tieu": "Con quan sát sinh vật mà không làm chúng bị thương, và ghi được điều chúng đang làm.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Con có thể ghé thăm cái cây đã chọn khi đi ngang.",
+   "xong_khi": "Con vẽ được 3 sinh vật, ghi việc chúng làm, không bắt nhốt con nào."
+  },
+  {
+   "so": 3,
+   "ten": "Chim, bóng nắng, trăng và sao",
+   "giai_doan": "HD06-02:mac_dinh#3",
+   "muc_tieu": "Con ghi được sự thay đổi theo giờ, theo ngày và nói một điều lặp lại.",
+   "buoi": [
+    9,
+    13
+   ],
+   "buoi_choi": "Không có buổi chơi riêng. Tối đẹp trời, cả nhà có thể ra xem trăng vài phút.",
+   "xong_khi": "Con có ít nhất 5 hình trăng ghi ngày và nói được trăng đổi thế nào."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Một ô đất, mấy sự sống",
+   "muc_tieu": "Con đếm được các loài, cây hay con, trong một ô nhỏ.",
+   "khoi_dong": "Đứng yên, nhắm mắt 30 giây rồi kể những gì nghe thấy.",
+   "bai_moi": [
+    "Nói theo ba câu: con thấy, con thắc mắc, nó làm con nhớ tới.",
+    "Chưa biết tên thì đặt tên tạm theo hình dáng."
+   ],
+   "luyen": {
+    "ten": "Ô một sải tay",
+    "lam": [
+     "Chọn một ô đất hoặc một chậu cây lớn.",
+     "Nhìn 3 phút, đếm xem có mấy loại lá và con vật.",
+     "Vẽ 2 thứ, ghi ngày và chỗ xem."
+    ]
+   },
+   "xem_lai": "Thứ nào con suýt bỏ sót?",
+   "viec_ve_nha": "Chỉ cho người nhà ô con đã xem.",
+   "hay_nham": "Chỉ ghi \"cây\", \"con bọ\". Sửa: hỏi thêm màu gì, mấy chân, lá hình gì.",
+   "xong_khi": "Trang đầu có ngày, chỗ xem, 2 hình vẽ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Hôm nay trời thế nào",
+   "muc_tieu": "Con tả thời tiết bằng bốn điều: nắng, mây, gió, mưa.",
+   "khoi_dong": "Không nhìn ra ngoài, con đoán trời đang thế nào rồi kiểm lại.",
+   "bai_moi": [
+    "Gió xem qua lá, cờ, quần áo phơi: đứng im, lay nhẹ, lay mạnh.",
+    "Mưa có nhỏ, vừa, to; nghe tiếng và nhìn vũng nước."
+   ],
+   "luyen": {
+    "ten": "Phiếu trời",
+    "lam": [
+     "Đứng ở hiên hoặc cửa sổ, nhìn 5 phút.",
+     "Ghi bốn ô: nắng, mây, gió, mưa bằng hình hoặc chữ.",
+     "Đoán chiều nay ra sao. Từ 11 tuổi: ghi thêm nhiệt độ theo dự báo để so."
+    ]
+   },
+   "xem_lai": "Con dựa vào đâu để đoán buổi chiều?",
+   "viec_ve_nha": "Chiều xem lại trời, đánh dấu đoán đúng hay chưa.",
+   "hay_nham": "Ghi theo dự báo mà không nhìn trời. Sửa: ghi điều tự thấy trước, mở dự báo sau.",
+   "xong_khi": "Có đủ bốn ô và một lời đoán.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Ba kiểu mây",
+   "muc_tieu": "Con phân biệt mây thành đụn, mây thành lớp và mây sợi mỏng.",
+   "khoi_dong": "Nằm hoặc ngồi trong bóng râm, mỗi người nói một đám mây giống gì.",
+   "bai_moi": [
+    "Mây đụn như bông, mây lớp như tấm chăn xám, mây sợi mỏng và cao.",
+    "Mây đụn lớn dần, đáy sẫm thì có thể sắp mưa rào.",
+    "Nhìn mây ở phía không có mặt trời."
+   ],
+   "luyen": {
+    "ten": "Vẽ trời hai lần",
+    "lam": [
+     "Chọn một khoảng trời, vẽ mây lúc này.",
+     "Chờ 5–10 phút, vẽ lại đúng khoảng đó.",
+     "Ghi kiểu mây và hướng mây trôi."
+    ]
+   },
+   "xem_lai": "Hai hình khác nhau chỗ nào?",
+   "viec_ve_nha": "Xem mây một lần nữa trong tuần và vẽ.",
+   "hay_nham": "Ngước sát phía mặt trời. Sửa: quay lưng về phía nắng rồi mới nhìn lên.",
+   "xong_khi": "Con chỉ đúng ít nhất 2 kiểu mây.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự làm một trang quan sát trời mà không cần nhắc các mục.",
+   "khoi_dong": "Lật sổ, con kể một trang con nhớ nhất.",
+   "bai_moi": [
+    "Câu hỏi hay là câu có thể tìm thêm bằng cách nhìn hoặc tra.",
+    "Người lớn chưa trả lời ngay, cùng ghi câu hỏi lại."
+   ],
+   "luyen": {
+    "ten": "Trang tự làm",
+    "lam": [
+     "Con tự ghi ngày, giờ, chỗ xem.",
+     "Vẽ trời, ghi gió và kiểu mây.",
+     "Viết hoặc đọc cho bố mẹ một câu hỏi."
+    ]
+   },
+   "xem_lai": "Câu hỏi này mình sẽ tìm bằng cách nào?",
+   "viec_ve_nha": "Cùng tra một câu hỏi, ghi câu trả lời cạnh câu hỏi.",
+   "hay_nham": "Vẽ theo trí nhớ về bầu trời xanh. Sửa: vừa nhìn lên vừa vẽ từng phần.",
+   "xong_khi": "Trang đủ ngày, hình, mây, gió và một câu hỏi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đường đi của kiến",
+   "muc_tieu": "Con theo dõi một đàn kiến hoặc một con vật nhỏ trong 5 phút.",
+   "khoi_dong": "Bắt chước cách đi của 2 con vật, người nhà đoán.",
+   "bai_moi": [
+    "Đứng cách một bước, không chắn đường, không đổ nước.",
+    "Ghi việc con vật làm: tha gì, đi đâu, gặp nhau thì sao."
+   ],
+   "luyen": {
+    "ten": "Thám tử kiến",
+    "lam": [
+     "Tìm đường kiến, mối, ốc sên hoặc cuốn chiếu.",
+     "Nhìn 5 phút, vẽ đường đi.",
+     "Đánh dấu chỗ chúng dừng. Từ 11 tuổi: đếm số con qua một điểm trong 1 phút, đếm 3 lần."
+    ]
+   },
+   "xem_lai": "Con nghĩ chúng đi đâu, vì sao?",
+   "viec_ve_nha": "Xem lại chỗ đó vào giờ khác.",
+   "hay_nham": "Dùng que chặn đường để thử. Sửa: chỉ nhìn, để con vật làm việc của nó.",
+   "xong_khi": "Có hình đường đi và một điều chúng làm.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Ai đến thăm hoa",
+   "muc_tieu": "Con đếm được các con vật ghé một khóm hoa.",
+   "khoi_dong": "Đoán trước: trong 5 phút có mấy vị khách đến hoa.",
+   "bai_moi": [
+    "Bướm, ong, ruồi, chim nhỏ có thể mang phấn từ hoa này sang hoa khác.",
+    "Đứng xa hơn một sải tay, không xua ong."
+   ],
+   "luyen": {
+    "ten": "Đếm khách",
+    "lam": [
+     "Chọn một khóm hoa đang nở.",
+     "Ngồi yên 5 phút, mỗi lượt ghé thì gạch một vạch.",
+     "Vẽ một vị khách, ghi màu và cách đậu."
+    ]
+   },
+   "xem_lai": "Số đoán và số đếm chênh bao nhiêu?",
+   "viec_ve_nha": "Để ý một khóm hoa khác trên đường đi học.",
+   "hay_nham": "Đứng sát làm ong bướm bay mất. Sửa: lùi lại, ngồi xuống, đợi.",
+   "xong_khi": "Có bảng vạch đếm và một hình vẽ.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Soi một bông hoa, một chiếc lá",
+   "muc_tieu": "Con vẽ được chi tiết mà nhìn lướt không thấy.",
+   "khoi_dong": "Nhắm mắt sờ một chiếc lá lành đã rụng, tả mặt lá.",
+   "bai_moi": [
+    "Nhìn toàn thể trước, soi từng phần sau.",
+    "Dùng cả ba \"ngôn ngữ\": hình, chữ, số."
+   ],
+   "luyen": {
+    "ten": "Phóng to",
+    "lam": [
+     "Chọn một lá hoặc hoa đã rụng.",
+     "Soi kính lúp trong bóng râm, vẽ to bằng bàn tay.",
+     "Đếm cánh hoặc gân, đo chiều dài."
+    ]
+   },
+   "xem_lai": "Chi tiết nào làm con bất ngờ?",
+   "viec_ve_nha": "Nhặt thêm một chiếc lá rụng để so.",
+   "hay_nham": "Vẽ lá theo hình quen trong đầu. Sửa: mắt nhìn lá nhiều hơn nhìn giấy.",
+   "xong_khi": "Hình vẽ có ít nhất 3 chi tiết và 1 số đo.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: cái cây của con",
+   "muc_tieu": "Con chọn một cái cây để theo dõi lâu và ghi trang đầu tiên.",
+   "khoi_dong": "Đi một vòng, chạm mắt 3 cái cây rồi chọn một.",
+   "bai_moi": [
+    "Cây đổi theo mùa: lá non, lá già, hoa, quả, sâu.",
+    "Xem cùng một chỗ thì mới so được."
+   ],
+   "luyen": {
+    "ten": "Lý lịch cây",
+    "lam": [
+     "Đặt tên cho cây, ghi chỗ đứng.",
+     "Vẽ cả cây và một chiếc lá.",
+     "Ghi 3 điều đang thấy và 1 điều đoán tháng sau."
+    ]
+   },
+   "xem_lai": "Từ buổi đầu đến nay con vẽ khác đi thế nào?",
+   "viec_ve_nha": "Hẹn ngày thăm lại cây, ghi vào lịch.",
+   "hay_nham": "Chọn cây quá xa nên không thăm lại được. Sửa: chọn cây nhìn thấy hằng tuần.",
+   "xong_khi": "Trang cây đủ tên, hình, 3 điều thấy và lời đoán.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Nghe và nhìn chim",
+   "muc_tieu": "Con phân biệt được 2 loài chim quanh nhà bằng tiếng hoặc dáng.",
+   "khoi_dong": "Đứng yên 1 phút, xòe một ngón tay cho mỗi tiếng chim khác nhau.",
+   "bai_moi": [
+    "Xem cỡ chim, màu, đuôi, cách bay, chỗ đậu.",
+    "Sáng sớm thường dễ gặp chim hơn giữa trưa."
+   ],
+   "luyen": {
+    "ten": "Góc ngắm chim",
+    "lam": [
+     "Ngồi một chỗ 5–10 phút, nói nhỏ.",
+     "Vẽ dáng 2 con chim, ghi việc chúng làm.",
+     "Từ 11 tuổi: tra tên, ghi cả dấu hiệu dùng để nhận ra."
+    ]
+   },
+   "xem_lai": "Hai con khác nhau rõ nhất ở đâu?",
+   "viec_ve_nha": "Nghe tiếng chim lúc thức dậy một lần.",
+   "hay_nham": "Đuổi theo để nhìn gần. Sửa: ngồi yên, để chim tự lại.",
+   "xong_khi": "Con nói được dấu hiệu phân biệt 2 loài.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Bóng nắng đổi theo giờ",
+   "muc_tieu": "Con đo bóng một cây cọc ba lần và thấy bóng đổi.",
+   "khoi_dong": "Giẫm bóng nhau vài phút trên sân an toàn.",
+   "bai_moi": [
+    "Mình xem mặt trời qua cái bóng, không nhìn lên mặt trời.",
+    "Mặt trời trông như di chuyển vì Trái Đất quay."
+   ],
+   "luyen": {
+    "ten": "Cọc và bóng",
+    "lam": [
+     "Dựng một chai nước đầy ở chỗ nắng.",
+     "Đánh dấu đầu bóng bằng phấn hoặc sỏi, đo.",
+     "Đo lại sau 10–15 phút, rồi một lần nữa trong ngày."
+    ]
+   },
+   "xem_lai": "Bóng dài ra hay ngắn đi, quay về phía nào?",
+   "viec_ve_nha": "Bắt đầu sổ trăng: tối nào thấy trăng thì vẽ, ghi ngày dương và ngày âm.",
+   "hay_nham": "Ngước lên kiểm tra mặt trời ở đâu. Sửa: nhìn hướng cái bóng là biết.",
+   "xong_khi": "Có 3 số đo bóng kèm giờ.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Bầu trời buổi tối",
+   "muc_tieu": "Con tìm được trăng hoặc một nhóm sao dễ thấy.",
+   "khoi_dong": "Tắt bớt đèn, ngồi 10 phút cho mắt quen tối.",
+   "bai_moi": [
+    "Buổi tối tháng 12 đến tháng 3, tìm ba sao thẳng hàng của chòm Lạp Hộ.",
+    "Buổi tối tháng 5 đến tháng 8, tìm chòm Bọ Cạp cong đuôi ở phía nam.",
+    "Mùa mưa nhiều mây thì xem trăng, hoặc ghi \"không thấy\"."
+   ],
+   "luyen": {
+    "ten": "Bản đồ góc trời",
+    "lam": [
+     "Đứng ở sân, ban công cùng người lớn, xác định hướng đông.",
+     "Vẽ mái nhà, cây làm mốc, chấm sao sáng và trăng.",
+     "Từ 11 tuổi: tìm thêm sao Bắc Đẩu vào mùa xuân hoặc một hành tinh sáng."
+    ]
+   },
+   "xem_lai": "Điểm sáng nào nhấp nháy, điểm nào sáng đều?",
+   "viec_ve_nha": "Vẽ tiếp sổ trăng.",
+   "hay_nham": "Mở điện thoại sáng liên tục nên không thấy sao. Sửa: tra trước, ra ngoài thì cất máy.",
+   "xong_khi": "Hình có mốc, giờ xem và trăng hoặc sao đúng vị trí.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Đọc sổ trăng",
+   "muc_tieu": "Con xếp các hình trăng theo ngày và đoán hình tiếp theo.",
+   "khoi_dong": "Dùng đèn pin và quả bóng, xem phần sáng đổi khi đổi góc.",
+   "bai_moi": [
+    "Trăng không tự phát sáng, nó được mặt trời chiếu.",
+    "Một vòng trăng khoảng một tháng, khớp với tháng âm lịch."
+   ],
+   "luyen": {
+    "ten": "Xếp và đoán",
+    "lam": [
+     "Cắt hoặc chép hình trăng, xếp theo ngày âm.",
+     "Để trống ngày không thấy, đoán và vẽ bằng bút màu khác.",
+     "Đoán trăng ba ngày nữa, hẹn xem lại."
+    ]
+   },
+   "xem_lai": "Gần rằm trăng thế nào, gần mùng một ra sao?",
+   "viec_ve_nha": "Kiểm lời đoán khi đủ ba ngày.",
+   "hay_nham": "Nghĩ mây che làm trăng khuyết. Sửa: xem lại đêm quang mây, hình khuyết vẫn thế.",
+   "xong_khi": "Có dãy hình theo ngày và một lời đoán.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: triển lãm sổ",
+   "muc_tieu": "Con chọn 3 trang, kể điều thấy, câu hỏi và điều lặp lại.",
+   "khoi_dong": "Thăm lại cái cây của con, so với trang cũ.",
+   "bai_moi": [
+    "Điều lặp lại là điều gặp nhiều lần theo cùng một kiểu.",
+    "Đoán khác thực tế cũng đáng kể lại."
+   ],
+   "luyen": {
+    "ten": "Kể cho cả nhà",
+    "lam": [
+     "Con đánh dấu 3 trang muốn kể.",
+     "Nêu một câu hỏi đã tìm được đáp án và nguồn đã tra.",
+     "Nói một điều lặp lại. Từ 11 tuổi: vẽ bảng số đếm, kể 5 loài hoặc 3 nhóm sao đã nhận ra."
+    ]
+   },
+   "xem_lai": "Mùa tới con muốn theo dõi gì?",
+   "viec_ve_nha": "Ghi một câu hỏi mới ở trang cuối.",
+   "hay_nham": "Người lớn sửa hình và chữ trong sổ. Sửa: để nguyên, chỉ hỏi con muốn thêm gì.",
+   "xong_khi": "Con kể đủ 3 trang, 1 đáp án và 1 điều lặp lại.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Nature Journal Activities, Outdoor School, Oregon State University",
+   "vai_tro": "chinh",
+   "link": "https://outdoorschool.oregonstate.edu/educator-resources/curriculum-and-programming/classroom-resources/nature-journaling",
+   "lay_gi": "Thứ tự: đa dạng sinh vật, thời tiết, mây, đất, côn trùng, thụ phấn, hoa, cây, chim."
+  },
+  {
+   "ten": "Look at the Moon, NASA JPL",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.jpl.nasa.gov/edu/resources/project/look-at-the-moon-journaling-project/",
+   "lay_gi": "Vẽ trăng hằng ngày một tháng, đoán ngày không thấy."
+  },
+  {
+   "ten": "Nature Journaling, U.S. Fish and Wildlife Service",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.fws.gov/sites/default/files/documents/PreK%206th%20All%20Seasons%20Nature%20Journaling.pdf",
+   "lay_gi": "Ghi bằng hình, chữ, số; người lớn đi kèm; có sét thì vào nhà."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Quy tắc nhìn mặt trời an toàn, NASA",
+   "link": "https://science.nasa.gov/eclipses/safety/"
+  },
+  {
+   "ten": "Luke Howard và tên các loại mây, Linda Hall Library",
+   "link": "https://www.lindahall.org/about/news/scientist-of-the-day/luke-howard"
+  }
+ ],
+ "ai_soan": "Phần sao theo mùa ở Việt Nam, bóng nắng, sổ trăng theo âm lịch, các bước trong buổi, buổi kiểm tra, số phút, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không hướng ống nhòm, kính lúp, máy ảnh về phía mặt trời. Kính lúp gom nắng còn gây bỏng, cháy.",
+   "Nhìn, không bắt, không chọc. Tránh rắn, ong, sâu róm, chó mèo lạ, xác vật chết.",
+   "Không sờ, không nếm nấm, quả, lá lạ.",
+   "Mặc áo quần dài, đi giày khi vào bụi cỏ; chống muỗi lúc chiều tối.",
+   "Không ra mép ao, sông. Có giông, sấm sét thì vào nhà.",
+   "Nắng gắt thì ở bóng râm, đội mũ, mang nước.",
+   "Xem xong rửa tay."
+  ],
+  "dung_khi": [
+   "Nghe sấm, thấy chớp, gió mạnh hoặc mưa to.",
+   "Con bị ong đốt mà sưng mặt, khó thở, choáng: gọi 115 ngay.",
+   "Bị rắn cắn: giữ con nằm yên, gọi 115, không rạch, không hút.",
+   "Bị chó mèo cắn, cào: rửa xà phòng dưới vòi nước 15 phút rồi đi khám để được xét tiêm phòng dại.",
+   "Con lỡ nhìn mặt trời rồi thấy nhòe, đau mắt: đi khám mắt."
+  ],
+  "ghi_chu": "Không bao giờ để con nhìn thẳng mặt trời, dù đeo kính râm hay qua ống nhòm. Buổi tối và chỗ nhiều cây phải có người lớn đi cùng."
+ },
+ "kiem_nguon": "Khóa chính liệt kê chủ đề theo thứ tự, không ghi tuổi, ít ghi số phút, không có thiên văn. Giáo án lấy thứ tự thời tiết, mây, con vật nhỏ, hoa, cây, chim, rồi thêm phần trời đêm từ khóa đối chiếu. Chưa tìm được khóa chia buổi phủ đủ 5–14 tuổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

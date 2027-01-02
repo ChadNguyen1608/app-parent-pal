@@ -1,0 +1,471 @@
+{
+ "ma": "GA-HD05-04-mac-dinh-1",
+ "bien_the": "HD05-04:mac_dinh",
+ "ten": "Đi chợ, siêu thị theo ngân sách, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con cùng bố mẹ lên danh sách, mua trong số tiền đã định, so giá và đọc nhãn. Cuối đợt con mua đủ đồ cho một bữa nhà mình.",
+  "lich_su": "Ở Mỹ có chương trình Cooking Matters dạy các gia đình lên kế hoạch và mua thực phẩm theo ngân sách, kể cả ngay trong cửa hàng.",
+  "vi_sao": "Con dùng phép tính vào việc thật và tập chọn khi tiền có hạn. Con cũng góp được một việc cho bữa cơm nhà.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, túi vải, tiền mặt đúng số đã định, vài gói đồ có nhãn trong bếp.",
+    "choi_voi": "Bố mẹ đi cùng và quan sát."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 5,
+    "10–12": 5,
+    "13–15": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 5,
+    "10–12": 8,
+    "13–15": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 15,
+    "10–12": 20,
+    "13–15": 22
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "7–9": 5,
+    "10–12": 7,
+    "13–15": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Mua 2–4 món, số tiền tròn, bố mẹ đứng ngay cạnh."
+  },
+  {
+   "tu": 10,
+   "den": 12,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự cộng ước tính, đọc hạn dùng và khối lượng."
+  },
+  {
+   "tu": 13,
+   "den": 15,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Lo trọn một bữa, làm thêm phần \"Từ 13 tuổi\"."
+  }
+ ],
+ "qua_som": "Con làm được việc của chặng sớm thì sang chặng sau. Chưa được thì đi thêm vài lần với danh sách ngắn hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Danh sách và số tiền",
+   "giai_doan": "HD05-04:mac_dinh#1",
+   "muc_tieu": "Con lên danh sách, ước tính tiền và mua đúng 3 món.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Chơi cửa hàng ở nhà bằng đồ trong bếp và thẻ giá tự viết.",
+   "xong_khi": "Con mua đúng 3 món trong danh sách, trả tiền và đếm lại tiền thừa đúng."
+  },
+  {
+   "so": 2,
+   "ten": "Đọc nhãn và so giá",
+   "giai_doan": "HD05-04:mac_dinh#2",
+   "muc_tieu": "Con xem hạn dùng, khối lượng, thành phần và so được giá hai gói.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Lấy 3 gói đồ trong bếp, đua tìm hạn dùng và khối lượng.",
+   "xong_khi": "Con tìm đúng hạn dùng, khối lượng trên 3 gói và chọn đúng gói rẻ hơn theo cùng lượng."
+  },
+  {
+   "so": 3,
+   "ten": "Mua cho một bữa nhà mình",
+   "giai_doan": "HD05-04:mac_dinh#3",
+   "muc_tieu": "Con lên kế hoạch, mua đủ đồ cho một bữa trong ngân sách.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Cùng bố mẹ nấu hoặc bày một món từ đồ con đã mua.",
+   "xong_khi": "Con mua đủ đồ cho một bữa, không vượt số tiền, và kể được một chỗ sẽ làm khác."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Nhà mình đang thiếu gì",
+   "muc_tieu": "Con viết hoặc vẽ được danh sách mua từ việc kiểm bếp.",
+   "khoi_dong": "Con đoán trong tủ lạnh có gì rồi mở ra kiểm.",
+   "bai_moi": [
+    "Xem đồ còn ở nhà trước khi ghi món mới.",
+    "Danh sách ghi tên món và số lượng, ví dụ 5 quả trứng.",
+    "Xếp danh sách theo nhóm: rau quả, đồ tươi, đồ khô."
+   ],
+   "luyen": {
+    "ten": "Danh sách cho ngày mai",
+    "lam": [
+     "Bố mẹ nói bữa ngày mai định nấu gì.",
+     "Con kiểm xem nhà còn món nào.",
+     "Con ghi hoặc vẽ những món còn thiếu, xếp theo nhóm."
+    ]
+   },
+   "xem_lai": "Món nào suýt mua thừa vì nhà vẫn còn?",
+   "viec_ve_nha": "Khi nhà hết một món, con ghi ngay vào giấy dán trên tủ.",
+   "hay_nham": "Ghi món con thích trước món cần. Sửa: ghi đủ món cho bữa ăn rồi mới bàn món thêm.",
+   "xong_khi": "Danh sách có ít nhất 3 món nhà thật sự thiếu.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Số tiền mang đi",
+   "muc_tieu": "Con ước tính tổng tiền và biết có đủ hay không.",
+   "khoi_dong": "Bố mẹ nói tên 3 món, con đoán giá từng món.",
+   "bai_moi": [
+    "Ngân sách là số tiền nhiều nhất được chi cho lần mua này.",
+    "Làm tròn giá lên để cộng nhanh và không bị thiếu.",
+    "Để lại một ít phòng khi giá cao hơn đoán."
+   ],
+   "luyen": {
+    "ten": "Cộng trước khi đi",
+    "lam": [
+     "Ví dụ có 50.000 đồng: rau 15.000, trứng 18.000, đậu phụ 10.000.",
+     "Con cộng được 43.000 đồng, còn lại 7.000 đồng.",
+     "Con làm lại với danh sách thật, dùng giá bố mẹ cho biết."
+    ]
+   },
+   "xem_lai": "Nếu thiếu tiền, con bỏ món nào trước?",
+   "viec_ve_nha": "Xem một hóa đơn cũ, tìm món đắt nhất.",
+   "hay_nham": "Làm tròn xuống nên tưởng đủ tiền. Sửa: 18.000 thì tính là 20.000.",
+   "xong_khi": "Con nói đúng là đủ hay thiếu tiền cho danh sách.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đi mua: hỏi giá, trả tiền",
+   "muc_tieu": "Con tự hỏi giá, trả tiền và nhận tiền thừa.",
+   "khoi_dong": "Ở cửa, con chỉ điểm hẹn và nói lạc thì làm gì.",
+   "bai_moi": [
+    "Chào, hỏi giá rõ ràng, nghe xong rồi mới lấy.",
+    "Ở chợ nhìn số trên cân, ở siêu thị nhìn giá trên kệ hoặc trên gói.",
+    "Đếm tiền thừa trước khi rời quầy."
+   ],
+   "luyen": {
+    "ten": "Lượt mua đầu",
+    "lam": [
+     "Con chọn 2 món trong danh sách, bố mẹ đứng cạnh.",
+     "Con hỏi giá và đưa tiền.",
+     "Con đếm tiền thừa, gạch món đã mua."
+    ]
+   },
+   "xem_lai": "Giá thật cao hơn hay thấp hơn con đoán?",
+   "viec_ve_nha": "Giúp cất đồ vào đúng chỗ.",
+   "hay_nham": "Bố mẹ trả lời hộ khi con ngập ngừng. Sửa: đếm thầm đến 10 rồi mới gợi ý một câu.",
+   "xong_khi": "Con mua được 2 món mà bố mẹ không nói hộ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự đi trọn một lượt mua 3 món trong số tiền được giao.",
+   "khoi_dong": "Con đọc lại danh sách và số tiền.",
+   "bai_moi": [
+    "Lấy món đã ghi trước, món ngoài danh sách thì hỏi.",
+    "Giữ tiền trong túi kín, không cầm xòe trên tay."
+   ],
+   "luyen": {
+    "ten": "Mua 3 món",
+    "lam": [
+     "Con tự tìm từng món, bố mẹ đi phía sau.",
+     "Con trả tiền, đếm tiền thừa.",
+     "Về nhà, con so hóa đơn hoặc số đã trả với số ước tính."
+    ]
+   },
+   "xem_lai": "Đoạn nào con thấy khó nhất?",
+   "viec_ve_nha": "Ghi số đã chi vào sổ hoặc tờ giấy.",
+   "hay_nham": "Quên món vì không nhìn danh sách. Sửa: gạch ngay sau khi bỏ vào giỏ.",
+   "xong_khi": "Đủ 3 món, không quá số tiền, tiền thừa khớp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Hạn dùng và bao bì",
+   "muc_tieu": "Con tìm được hạn dùng và nhận ra gói không nên mua.",
+   "khoi_dong": "Con đoán món nào trong bếp để được lâu nhất.",
+   "bai_moi": [
+    "Ngày sản xuất là ngày làm ra, hạn sử dụng là ngày phải dùng trước.",
+    "Gói rách, hộp phồng, lon móp sâu, đồ có mùi lạ thì không mua.",
+    "Đồ lạnh lấy sau cùng và mang về sớm."
+   ],
+   "luyen": {
+    "ten": "Thám tử hạn dùng",
+    "lam": [
+     "Con tìm hạn dùng trên 5 món ở nhà.",
+     "Xếp món theo thứ tự cần dùng trước.",
+     "Từ 10 tuổi: đi mua, chọn một món và đọc hạn dùng cho bố mẹ."
+    ]
+   },
+   "xem_lai": "Món nào cần dùng ngay tuần này?",
+   "viec_ve_nha": "Đưa món sắp hết hạn ra phía trước tủ.",
+   "hay_nham": "Đọc nhầm ngày sản xuất thành hạn dùng. Sửa: tìm chữ đứng trước ngày.",
+   "xong_khi": "Con đọc đúng hạn dùng của cả 5 món.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Khối lượng, thành phần, dị ứng",
+   "muc_tieu": "Con đọc được gói nặng bao nhiêu và trong đó có gì.",
+   "khoi_dong": "Cầm hai gói, con đoán gói nào nặng hơn rồi kiểm trên nhãn.",
+   "bai_moi": [
+    "Khối lượng ghi bằng gam, ki-lô-gam, mi-li-lít hoặc lít.",
+    "Danh sách thành phần thường xếp chất có nhiều nhất lên đầu.",
+    "Nhà có người dị ứng thì tìm tên chất đó trong thành phần."
+   ],
+   "luyen": {
+    "ten": "Đọc hai nhãn",
+    "lam": [
+     "Con đọc khối lượng của hai gói cùng loại.",
+     "Con đọc 3 thành phần đầu tiên của mỗi gói.",
+     "Từ 13 tuổi: tìm dòng cảnh báo dị ứng và nói gói đó hợp với ai trong nhà."
+    ]
+   },
+   "xem_lai": "Gói to có chắc là nhiều hơn không?",
+   "viec_ve_nha": "Tìm một món có thành phần đầu tiên làm con bất ngờ.",
+   "hay_nham": "Tin hình vẽ mặt trước gói. Sửa: lật ra sau đọc thành phần.",
+   "xong_khi": "Con đọc đúng khối lượng và 3 thành phần đầu.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Gói nào rẻ hơn",
+   "muc_tieu": "Con so giá hai gói theo cùng một lượng.",
+   "khoi_dong": "Bố mẹ hỏi: 1 kg bằng mấy lần 500 g?",
+   "bai_moi": [
+    "Giá thấp hơn chưa chắc rẻ hơn, phải so trên cùng lượng.",
+    "Gói 200 g giá 12.000 đồng thì 100 g là 6.000 đồng.",
+    "Gói 500 g giá 25.000 đồng thì 100 g là 5.000 đồng, rẻ hơn."
+   ],
+   "luyen": {
+    "ten": "So hai gói",
+    "lam": [
+     "Con 7–9 tuổi so 2 gói 100 g giá 8.000 với 1 gói 200 g giá 14.000, thấy gói lớn đỡ 2.000 đồng.",
+     "Từ 10 tuổi: hộp 200 ml giá 7.000 đồng, tính 1 lít là 35.000 đồng.",
+     "Ở cửa hàng, con so một cặp món thật."
+    ]
+   },
+   "xem_lai": "Khi nào mua gói lớn lại phí tiền?",
+   "viec_ve_nha": "Hỏi giá một loại rau ở hai hàng.",
+   "hay_nham": "Mua gói lớn rồi để hỏng. Sửa: hỏi nhà mình dùng hết trước hạn không.",
+   "xong_khi": "Con chọn đúng và giải thích được vì sao.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con chọn hàng bằng cách đọc nhãn và so giá.",
+   "khoi_dong": "Con kể 3 thứ cần nhìn trên một gói hàng.",
+   "bai_moi": [
+    "Thứ tự xem: bao bì, hạn dùng, khối lượng, giá.",
+    "Không chắc thì hỏi người bán hoặc bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Ba món có điều kiện",
+    "lam": [
+     "Bố mẹ giao 3 món, trong đó 1 món phải so hai loại.",
+     "Con đọc hạn dùng và khối lượng từng món.",
+     "Con chọn, trả tiền và nói lý do chọn."
+    ]
+   },
+   "xem_lai": "Con đã bỏ lại món nào và vì sao?",
+   "viec_ve_nha": "Dạy lại một người trong nhà cách tìm hạn dùng.",
+   "hay_nham": "Chọn theo màu gói hay quà tặng kèm. Sửa: quay lại 4 điều cần xem.",
+   "xong_khi": "Cả 3 món còn hạn, bao bì lành, và con so giá đúng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Quảng cáo và khuyến mãi",
+   "muc_tieu": "Con nói được một lời mời mua có thật sự lợi không.",
+   "khoi_dong": "Con kể một biển giảm giá đã thấy.",
+   "bai_moi": [
+    "Khuyến mãi chỉ lợi khi đó là món nhà đang cần.",
+    "Đồ ở ngang tầm mắt và cạnh quầy tính tiền dễ làm mình lấy thêm.",
+    "Lấy món này thì số tiền cho món khác ít đi."
+   ],
+   "luyen": {
+    "ten": "Có nên lấy không",
+    "lam": [
+     "Tình huống: mua 2 tặng 1, mỗi gói 10.000, nhà chỉ cần 1 gói.",
+     "Con nói trả 20.000 hay 10.000 và còn dư bao nhiêu để mua món khác.",
+     "Từ 13 tuổi: xem một quảng cáo, chỉ ra điều quảng cáo không nói."
+    ]
+   },
+   "xem_lai": "Giảm giá món không cần thì mình tiết kiệm hay tốn thêm?",
+   "viec_ve_nha": "Chụp trong đầu một biển khuyến mãi, tối kể lại.",
+   "hay_nham": "Thấy chữ \"tặng\" là lấy. Sửa: hỏi \"không tặng thì mình có mua không\".",
+   "xong_khi": "Con trả lời đúng tình huống và nêu lý do.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Lên bữa và ngân sách",
+   "muc_tieu": "Con chọn món cho một bữa và lập danh sách vừa số tiền.",
+   "khoi_dong": "Mỗi người kể một món muốn ăn trong tuần.",
+   "bai_moi": [
+    "Bữa ăn nhà mình thường có cơm, món mặn, rau hoặc canh.",
+    "Dùng đồ đã có trước để đỡ tốn.",
+    "Số tiền của bữa do bố mẹ định và nói trước."
+   ],
+   "luyen": {
+    "ten": "Kế hoạch một bữa",
+    "lam": [
+     "Con chọn 1 món mặn và 1 món rau cùng bố mẹ.",
+     "Con ghi món cần mua và giá đoán.",
+     "Từ 13 tuổi: lập thêm phương án rẻ hơn khi giá tăng."
+    ]
+   },
+   "xem_lai": "Món nào đổi được nếu hết tiền?",
+   "viec_ve_nha": "Hỏi người trong nhà có ai không ăn được món nào.",
+   "hay_nham": "Chọn bữa quá nhiều món. Sửa: giữ 2 món đơn giản.",
+   "xong_khi": "Danh sách đủ cho 2 món và tổng giá đoán không quá ngân sách.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Hết hàng, đắt quá, mua nhầm",
+   "muc_tieu": "Con đổi được món và nói chuyện lịch sự với người bán.",
+   "khoi_dong": "Bố mẹ hỏi: đến nơi hết rau muống thì sao?",
+   "bai_moi": [
+    "Đổi sang món cùng nhóm, ví dụ rau này thay rau khác.",
+    "Giá cao hơn đoán thì tính lại trước khi lấy.",
+    "Mua nhầm thì hỏi xin đổi, giữ hóa đơn; người bán có quyền từ chối."
+   ],
+   "luyen": {
+    "ten": "Đóng vai",
+    "lam": [
+     "Bố mẹ làm người bán, báo hết một món.",
+     "Con chọn món thay và tính lại tiền.",
+     "Con tập câu: \"Cô cho con đổi gói này được không ạ?\""
+    ]
+   },
+   "xem_lai": "Nếu không được đổi, con xử lý món đó thế nào?",
+   "viec_ve_nha": "Nghĩ một món thay cho mỗi món trong danh sách bữa.",
+   "hay_nham": "Lấy đại món đắt hơn. Sửa: cộng lại tổng trước khi quyết.",
+   "xong_khi": "Con đổi món mà tổng tiền vẫn trong ngân sách.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con tự lo phần mua cho một bữa, bố mẹ chỉ đi cùng.",
+   "khoi_dong": "Con trình bày danh sách, số tiền và món thay thế.",
+   "bai_moi": [
+    "Con làm chủ lượt mua, cần thì tự hỏi bố mẹ.",
+    "Về nhà so tiền đã chi với kế hoạch."
+   ],
+   "luyen": {
+    "ten": "Bữa của con",
+    "lam": [
+     "Con chọn hàng, đọc nhãn, so giá khi có hai loại.",
+     "Con trả tiền và đếm lại.",
+     "Về nhà, con ghi số chi, số còn lại và một điều muốn đổi."
+    ]
+   },
+   "xem_lai": "So với lần đầu, con tự làm thêm được việc gì?",
+   "viec_ve_nha": "Cùng nấu hoặc dọn món đã mua, dao và bếp do người lớn lo.",
+   "hay_nham": "Bố mẹ chê món con chọn. Sửa: khen việc con làm được, góp ý một điều cho lần sau.",
+   "xong_khi": "Đủ đồ cho 2 món, không quá số tiền, tiền thừa khớp.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Cooking Matters, 6 bài học",
+   "vai_tro": "chinh",
+   "link": "https://cookingmatters.org/wp-content/uploads/2023/08/CM_Lessons1-6_Digital_FINAL.pdf",
+   "lay_gi": "Thứ tự: lên kế hoạch và danh sách, rồi mua theo ngân sách, đơn giá, nhãn."
+  },
+  {
+   "ten": "Money Smart lớp 6–8 bài 4, FDIC, bản Community Bank đăng lại",
+   "vai_tro": "doi_chieu",
+   "link": "https://communitybank.net/wp-content/uploads/2025/02/FDIC_Gr6-8_EducatorANDStudentGuide_Lesson-_4_Combined_Final_62016.pdf",
+   "lay_gi": "Quảng cáo, giá trị món hàng, được món này mất món kia, bài 45 phút."
+  },
+  {
+   "ten": "4-H Consumer Education, University of Tennessee Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://4h.tennessee.edu/wp-content/uploads/sites/47/2020/04/Consumer-W131A.pdf",
+   "lay_gi": "So giá theo đơn vị, cần và muốn, ngân sách cho trẻ và thiếu niên."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Cooking Matters at the Store, USDA SNAP-Ed",
+   "link": "https://snaped.fns.usda.gov/library/intervention/cooking-matters-at-the-store"
+  }
+ ],
+ "ai_soan": "Thứ tự 12 buổi, mọi bài tập, ví dụ giá bằng đồng Việt Nam, phần chợ, an toàn đi chợ, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Trước khi vào, hẹn một điểm gặp. Con thuộc số điện thoại bố mẹ hoặc mang thẻ ghi số.",
+   "Lạc thì đứng yên, nhờ nhân viên hoặc bảo vệ gọi. Không đi theo người lạ ra ngoài.",
+   "Ở chợ và bãi xe, đi sát bố mẹ, để ý xe máy. Đi chậm chỗ sàn ướt.",
+   "Không leo kệ, không đứng trong xe đẩy, không cầm dao hay chạm bếp nóng ở quầy.",
+   "Nhà có người dị ứng thì đọc thành phần trước khi mua. Không nếm thử khi chưa hỏi bố mẹ.",
+   "Rửa tay sau khi đi chợ, nhất là khi đã chạm đồ sống."
+  ],
+  "dung_khi": [
+   "Con mệt, đói, cáu hoặc đòi mua bằng được: ra về, làm tiếp hôm khác.",
+   "Nơi mua quá đông, chen lấn hoặc bố mẹ không theo sát được con.",
+   "Ăn thử xong bị sưng môi, khó thở, nôn hoặc nổi mẩn khắp người: gọi 115."
+  ],
+  "ghi_chu": "Con luôn ở trong tầm mắt bố mẹ. Chọn lúc chợ, siêu thị vắng và con đã ăn no."
+ },
+ "kiem_nguon": "Chưa tìm được khóa chia buổi cho trẻ 7–15 tuổi. Khóa chính Cooking Matters dành cho người lớn lo bữa ăn gia đình, chỉ lấy bài 4 (lên kế hoạch, danh sách) và bài 5 (mua theo ngân sách, đơn giá, nhãn), mỗi bài 30–60 phút. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

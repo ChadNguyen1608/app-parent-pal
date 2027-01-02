@@ -1,0 +1,552 @@
+{
+ "ma": "GA-HD05-20-mac-dinh-1",
+ "bien_the": "HD05-20:mac_dinh",
+ "ten": "Cơ thể của con, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Bố mẹ và con chơi đóng vai ngắn bằng thú bông. Con tập nói \"không\", rời đi và kể với người con tin.",
+  "lich_su": "NSPCC, tổ chức bảo vệ trẻ em ở Anh, soạn bộ quy tắc \"đồ lót\" (PANTS) để bố mẹ nói chuyện với con nhẹ nhàng, không nhắc đến tình dục.",
+  "vi_sao": "Con có sẵn lời để nói và biết tìm ai khi thấy khó chịu. Việc tập không thay cho sự để mắt và bảo vệ của người lớn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Hai con thú bông hoặc rối tay, giấy, bút màu, hình người mặc đồ bơi tự vẽ.",
+    "choi_voi": "Bố mẹ với con, ở chỗ riêng, yên tĩnh."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 2,
+    "7–9": 2,
+    "10–12": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 3,
+    "7–9": 4,
+    "10–12": 5
+   }
+  },
+  {
+   "phan": "Đóng vai",
+   "phut": {
+    "4–6": 3,
+    "7–9": 6,
+    "10–12": 5
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "4–6": 2,
+    "7–9": 3,
+    "10–12": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 10,
+   "phut_it_nhat": 7,
+   "tuan_moi_chang": 7,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Dùng thú bông. Lặp lại câu ngắn."
+  },
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Thêm câu hỏi \"nếu... thì con làm gì?\"."
+  },
+  {
+   "tu": 10,
+   "den": 12,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Nói chuyện thẳng, thêm bạn bè ép và trên mạng."
+  }
+ ],
+ "qua_som": "Con qua buổi nhìn lại thì sang chặng sau. Học hết rồi vẫn nhắc lại mỗi năm và khi đổi lớp, đổi nơi ở.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Cơ thể của con",
+   "giai_doan": "HD05-20:mac_dinh#1",
+   "muc_tieu": "Con chỉ được vùng riêng tư trên hình, và biết cơ thể là của con.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Không bắt buộc. Đọc lại hình đã vẽ, hoặc mặc quần áo cho thú bông và nói chỗ nào là riêng tư.",
+   "xong_khi": "Con chỉ đúng vùng đồ bơi trên hình và nói được: \"Cơ thể của con\"."
+  },
+  {
+   "so": 2,
+   "ten": "Nói không và rời đi",
+   "giai_doan": "HD05-20:mac_dinh#2",
+   "muc_tieu": "Con nói to \"Không!\", rời đi và tìm người lớn; biết không phải lỗi của con.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Không bắt buộc. Chơi \"giọng to, giọng nhỏ\" và đi tìm \"người giúp\" trong nhà.",
+   "xong_khi": "Con nói không, bước đi và gọi người lớn trong 3 cảnh đóng vai."
+  },
+  {
+   "so": 3,
+   "ten": "Bí mật và người giúp",
+   "giai_doan": "HD05-20:mac_dinh#3",
+   "muc_tieu": "Con phân biệt bí mật vui với bí mật phải kể, và có danh sách người tin cậy.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Không bắt buộc. Xem lại bàn tay người tin cậy, gọi thử cho một người trong đó nếu bố mẹ đã hẹn trước.",
+   "xong_khi": "Con nêu 3 người tin cậy và nói sẽ kể bí mật làm con khó chịu."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Vùng đồ bơi là riêng tư",
+   "muc_tieu": "Con chỉ đúng vùng riêng tư trên hình vẽ.",
+   "khoi_dong": "Cùng hát hoặc gọi tên tay, chân, tai, mũi.",
+   "bai_moi": [
+    "Bố mẹ nói: \"Chỗ đồ bơi che là riêng của con\".",
+    "Dùng tên đúng như dương vật, âm hộ, mông, ngực, giọng bình thường.",
+    "Không ai được đòi xem hay chạm, và cũng không bắt con xem, chạm người khác."
+   ],
+   "luyen": {
+    "ten": "Mặc đồ bơi cho hình vẽ",
+    "lam": [
+     "Con tô đồ bơi lên hình người.",
+     "Bố mẹ chỉ từng chỗ trên hình, con nói \"riêng\" hay \"không riêng\"."
+    ]
+   },
+   "xem_lai": "Chỗ nào trên hình là riêng tư?",
+   "viec_ve_nha": "Khi thay đồ, con đóng cửa hoặc kéo rèm.",
+   "hay_nham": "Bố mẹ dùng tên lóng rồi cười. Sửa: gọi đúng tên, bình thản.",
+   "xong_khi": "Con tô đúng vùng riêng tư và nói \"của con\".",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Khi nào người lớn được giúp",
+   "muc_tieu": "Con kể được 2 trường hợp người lớn cần giúp vệ sinh hoặc khám.",
+   "khoi_dong": "Con kể lúc nào con bị đau và ai giúp.",
+   "bai_moi": [
+    "Bố mẹ hoặc người được bố mẹ nhờ có thể giúp tắm, vệ sinh khi con cần.",
+    "Bác sĩ khám chỗ riêng thì có bố mẹ ở đó và giải thích trước.",
+    "Con được hỏi \"để làm gì\" và được nói mình khó chịu."
+   ],
+   "luyen": {
+    "ten": "Phòng khám thú bông",
+    "lam": [
+     "Thú bông đi khám, con làm mẹ đứng cạnh.",
+     "Bác sĩ thú bông xin phép trước khi khám bụng.",
+     "Con tập câu: \"Cho con hỏi để làm gì?\"."
+    ]
+   },
+   "xem_lai": "Đi khám thì ai đứng cạnh con?",
+   "viec_ve_nha": "Con tự làm thêm một việc vệ sinh của mình.",
+   "hay_nham": "Dạy \"không ai được chạm bao giờ\". Sửa: nói rõ trường hợp chăm sóc, khám bệnh.",
+   "xong_khi": "Con kể được 2 trường hợp và nói có bố mẹ biết.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hỏi trước, chờ đồng ý",
+   "muc_tieu": "Con hỏi trước khi ôm người khác và chấp nhận câu \"không\".",
+   "khoi_dong": "Chơi \"đập tay\": con hỏi trước, bố mẹ đồng ý mới đập.",
+   "bai_moi": [
+    "Muốn ôm, nắm tay ai thì hỏi trước.",
+    "Người ta nói \"không\" thì dừng, không giận.",
+    "Muốn đi đâu, nhận quà gì thì hỏi bố mẹ trước."
+   ],
+   "luyen": {
+    "ten": "Hai chú gấu",
+    "lam": [
+     "Gấu A xin ôm, gấu B nói \"không\", gấu A đổi sang vẫy tay.",
+     "Đổi vai.",
+     "Từ 10 tuổi: thêm cảnh chụp ảnh bạn phải hỏi trước."
+    ]
+   },
+   "xem_lai": "Bạn nói không thì con làm gì?",
+   "viec_ve_nha": "Con hỏi trước khi mượn đồ của người nhà.",
+   "hay_nham": "Bố mẹ cù, ôm dù con bảo dừng. Sửa: dừng ngay để con thấy lời mình có giá trị.",
+   "xong_khi": "Con hỏi trước và dừng khi nghe \"không\" trong 2 cảnh.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Chạm an toàn và không an toàn",
+   "muc_tieu": "Con phân biệt chạm được phép với chạm phải kể bố mẹ.",
+   "khoi_dong": "Con kể 2 kiểu chạm con thích, như xoa lưng.",
+   "bai_moi": [
+    "Chạm an toàn giúp con khỏe, vui và không cần giấu.",
+    "Chạm vùng riêng tư ngoài chăm sóc, khám bệnh là không được.",
+    "Đau, sợ, bị dặn giấu thì không an toàn.",
+    "Có khi không đau vẫn là sai; cứ theo quy tắc và kể."
+   ],
+   "luyen": {
+    "ten": "Giơ thẻ xanh, thẻ đỏ",
+    "lam": [
+     "Bố mẹ đọc cảnh ngắn: cô đỡ con đứng dậy; bạn đánh; ai đó đòi xem quần lót.",
+     "Con giơ thẻ xanh hoặc đỏ.",
+     "Thẻ đỏ thì con nói: \"Con sẽ kể\"."
+    ]
+   },
+   "xem_lai": "Chưa chắc là xanh hay đỏ thì sao?",
+   "viec_ve_nha": "Con chọn màu cho hai cái thẻ và cất chỗ dễ lấy.",
+   "hay_nham": "Chỉ dựa vào \"thấy khó chịu\". Sửa: thêm quy tắc vùng riêng tư và không giấu.",
+   "xong_khi": "Con chọn đúng 4 trong 5 cảnh.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con dạy lại cho thú bông những gì đã học.",
+   "khoi_dong": "Con chọn thú bông làm học trò.",
+   "bai_moi": [
+    "Cơ thể là của con.",
+    "Con kể thì bố mẹ nghe, không mắng."
+   ],
+   "luyen": {
+    "ten": "Con làm thầy cô",
+    "lam": [
+     "Con chỉ vùng riêng tư trên hình cho thú bông.",
+     "Con dạy câu hỏi trước khi ôm.",
+     "Bố mẹ hỏi một cảnh xanh, một cảnh đỏ."
+    ]
+   },
+   "xem_lai": "Điều nào con muốn nhắc bạn gấu nhất?",
+   "viec_ve_nha": "Bố mẹ ghi lại điều con tự nhớ, so với buổi đầu.",
+   "hay_nham": "Bố mẹ sửa từng chữ của con. Sửa: đúng ý là được, khen việc con kể.",
+   "xong_khi": "Con chỉ đúng vùng riêng tư và trả lời đúng cả hai cảnh.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Từ chối cái ôm, cái hôn",
+   "muc_tieu": "Con nói được một cách từ chối và chọn cách chào khác.",
+   "khoi_dong": "Thử 3 cách chào: vẫy tay, cúi đầu, đập tay.",
+   "bai_moi": [
+    "Con được từ chối, kể cả với người nhà.",
+    "Con vẫn lễ phép bằng cách chào khác.",
+    "Bố mẹ đứng về phía con trước mặt người lớn."
+   ],
+   "luyen": {
+    "ten": "Bác gấu đến chơi",
+    "lam": [
+     "Gấu bác xin hôn, con nói: \"Con không thích, con vẫy tay nhé\".",
+     "Bố mẹ đóng mình, nói đỡ cho con.",
+     "Đổi sang cảnh bạn đòi cầm tay."
+    ]
+   },
+   "xem_lai": "Con thích chào ai bằng cách nào?",
+   "viec_ve_nha": "Báo với ông bà rằng nhà mình cho con chọn cách chào.",
+   "hay_nham": "Ép con ôm cho người lớn vui. Sửa: gợi ý vẫy tay, không giải thích dài.",
+   "xong_khi": "Con nói lời từ chối rõ và chào cách khác.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đi khỏi và hô to",
+   "muc_tieu": "Con nói \"Không!\", bước nhanh tới người lớn.",
+   "khoi_dong": "Đứng thẳng, nói \"Không\" ba mức giọng.",
+   "bai_moi": [
+    "Ba việc: nói không, rời đi, kể.",
+    "Hô to để người khác nghe.",
+    "Nơi tìm giúp: chỗ đông, quầy hàng, cô giáo, người con tin."
+   ],
+   "luyen": {
+    "ten": "Chạy tới bến an toàn",
+    "lam": [
+     "Đặt một chiếc gối làm \"bến có người lớn\".",
+     "Rối nói: \"Đừng kể ai nhé\", con hô \"Không!\" và tới bến.",
+     "Ở bến, con nói: \"Con cần giúp\"."
+    ]
+   },
+   "xem_lai": "Ở chợ thì con chạy tới đâu?",
+   "viec_ve_nha": "Đi đường, con chỉ một nơi có thể nhờ giúp.",
+   "hay_nham": "Nói nhỏ rồi đứng yên. Sửa: tập giọng to và bước chân đi cùng lúc.",
+   "xong_khi": "Con làm đủ nói, đi, kể trong một cảnh.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Có người rủ đi",
+   "muc_tieu": "Con trả lời \"Con phải hỏi bố mẹ đã\" và không đi.",
+   "khoi_dong": "Chơi \"đèn đỏ, đèn xanh\" trong phòng.",
+   "bai_moi": [
+    "Người lạ hay người quen rủ đi, con đều hỏi bố mẹ trước.",
+    "Quà, bánh, xem con vật cũng phải hỏi.",
+    "Người lớn cần giúp thì nhờ người lớn khác, không nhờ riêng con."
+   ],
+   "luyen": {
+    "ten": "Gấu rủ đi xem mèo",
+    "lam": [
+     "Rối cáo rủ đi, con nói câu đã tập và về bến.",
+     "Đổi thành rối \"cô hàng xóm\" rủ lên xe.",
+     "Từ 10 tuổi: cả nhà đặt một mật hiệu đón con và chọn đường về."
+    ]
+   },
+   "xem_lai": "Ai được đón con khi bố mẹ bận?",
+   "viec_ve_nha": "Bố mẹ và con viết tên người được đón.",
+   "hay_nham": "Chỉ dặn về người lạ. Sửa: nhắc cả người quen cũng phải hỏi trước.",
+   "xong_khi": "Con nói đúng câu và không đi trong cả 2 cảnh.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Lỡ không nói được cũng không sao",
+   "muc_tieu": "Con nhắc được: lúc nào kể cũng được, không phải lỗi của con.",
+   "khoi_dong": "Kể một lần bố mẹ sợ quá không nói nên lời.",
+   "bai_moi": [
+    "Sợ thì có người đứng im, không nói được. Chuyện đó bình thường.",
+    "Dù con đã đồng ý, nhận quà hay chưa kể, vẫn không phải lỗi của con.",
+    "Kể muộn vẫn được giúp."
+   ],
+   "luyen": {
+    "ten": "Gấu kể muộn",
+    "lam": [
+     "Gấu nói: \"Hôm qua tớ sợ nên không nói gì\".",
+     "Con trả lời gấu một câu dỗ.",
+     "Bố mẹ đóng người nghe: \"Cảm ơn gấu đã kể\"."
+    ]
+   },
+   "xem_lai": "Con muốn bố mẹ nói gì khi con kể chuyện khó?",
+   "viec_ve_nha": "Bố mẹ nói với con một lần: \"Chuyện gì bố mẹ cũng nghe\".",
+   "hay_nham": "Hỏi \"sao con không la lên?\". Sửa: nói \"con kể là giỏi, để bố mẹ lo\".",
+   "xong_khi": "Con nói được rằng kể muộn cũng được giúp.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Nhìn lại chặng 2",
+   "muc_tieu": "Con xử lý ba cảnh khác nhau mà không cần nhắc.",
+   "khoi_dong": "Con nhắc ba việc: không, đi, kể.",
+   "bai_moi": [
+    "Mỗi cảnh có thể dùng lời khác nhau.",
+    "Tôn trọng khi người khác nói không."
+   ],
+   "luyen": {
+    "ten": "Ba cảnh của rối",
+    "lam": [
+     "Cảnh ôm không muốn.",
+     "Cảnh được rủ đi.",
+     "Cảnh bạn ép chơi trò con không thích."
+    ]
+   },
+   "xem_lai": "Cảnh nào con thấy khó nói nhất?",
+   "viec_ve_nha": "Bố mẹ ghi cảnh khó để tuần sau chơi lại.",
+   "hay_nham": "Dựng cảnh đáng sợ cho \"giống thật\". Sửa: giữ cảnh nhẹ, ngắn, bằng rối.",
+   "xong_khi": "Con làm đúng nói, đi, kể trong 3 cảnh.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Bí mật vui, bí mật phải kể",
+   "muc_tieu": "Con xếp đúng hai loại bí mật.",
+   "khoi_dong": "Thì thầm một bất ngờ vui, như quà sinh nhật.",
+   "bai_moi": [
+    "Bí mật vui thì sớm muộn được nói ra và làm người ta mừng.",
+    "Bí mật làm con lo, sợ, buồn thì phải kể.",
+    "Không ai được bắt con giữ kín chuyện đụng chạm cơ thể.",
+    "Ai dọa \"kể là bị mắng\" thì càng phải kể."
+   ],
+   "luyen": {
+    "ten": "Hai chiếc hộp",
+    "lam": [
+     "Vẽ hộp quà và hộp chuông.",
+     "Đọc từng bí mật ngắn, con chỉ vào hộp.",
+     "Với hộp chuông, con đóng vai đi kể."
+    ]
+   },
+   "xem_lai": "Người dặn giữ kín là người thân thì sao?",
+   "viec_ve_nha": "Nhà mình thử đổi từ \"bí mật\" thành \"bất ngờ\" cho quà.",
+   "hay_nham": "Bố mẹ dặn con giấu người kia chuyện nhỏ. Sửa: bỏ thói quen đó.",
+   "xong_khi": "Con xếp đúng 3 trong 3 cảnh.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Người con tin và số cần nhớ",
+   "muc_tieu": "Con chọn được 3 đến 5 người tin cậy.",
+   "khoi_dong": "Con đếm ngón tay, mỗi ngón một việc người lớn giúp.",
+   "bai_moi": [
+    "Người tin cậy là người nghe con và giữ con an toàn.",
+    "Nên có người ở nhà và người ở trường.",
+    "111 là tổng đài bảo vệ trẻ em, gọi khi cần giúp."
+   ],
+   "luyen": {
+    "ten": "Bàn tay người giúp",
+    "lam": [
+     "Con vẽ bàn tay, ghi tên mỗi người một ngón.",
+     "Con tập mở lời: \"Con có chuyện muốn nói\".",
+     "Từ 7 tuổi: đọc thuộc số bố mẹ; không bấm gọi 111 để chơi."
+    ]
+   },
+   "xem_lai": "Ở trường con sẽ tìm ai?",
+   "viec_ve_nha": "Dán bàn tay ở chỗ riêng của con.",
+   "hay_nham": "Bố mẹ tự chọn hết tên. Sửa: để con chọn, bố mẹ hỏi vì sao.",
+   "xong_khi": "Con nêu 3 người và nói được một câu mở lời.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Kể đến khi có người giúp",
+   "muc_tieu": "Con tập kể lại với người thứ hai khi người đầu chưa nghe.",
+   "khoi_dong": "Chơi \"điện thoại hỏng\": nói mà người kia không nghe, thử lại.",
+   "bai_moi": [
+    "Người lớn bận hay chưa hiểu thì con tìm người khác.",
+    "Nói đơn giản: ai, ở đâu, chuyện gì, không cần đủ mọi thứ.",
+    "Vẽ hoặc viết cũng được."
+   ],
+   "luyen": {
+    "ten": "Gấu đi tìm người nghe",
+    "lam": [
+     "Rối đầu tiên nói \"đang bận\".",
+     "Con dắt gấu sang người thứ hai trên bàn tay.",
+     "Gấu nói: \"Tớ cần giúp thật\"."
+    ]
+   },
+   "xem_lai": "Người đầu không nghe thì con đi đâu?",
+   "viec_ve_nha": "Bố mẹ hẹn một ám hiệu nghĩa là \"con cần nói riêng\".",
+   "hay_nham": "Nghĩ rằng kể một lần là đủ. Sửa: kể tới khi thấy có người làm gì đó.",
+   "xong_khi": "Con tự chuyển sang người thứ hai và nói lại.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Ảnh và người quen trên mạng",
+   "muc_tieu": "Con không gửi ảnh và kể khi có ai xin ảnh hoặc dặn giữ kín.",
+   "khoi_dong": "Con kể app hay trò có chat mà con biết.",
+   "bai_moi": [
+    "Không chụp, không gửi ảnh vùng riêng tư, dù ai xin.",
+    "Người tặng quà, khen nhiều, đòi nói chuyện riêng là điều cần kể.",
+    "Không hẹn gặp người quen trên mạng khi bố mẹ chưa biết.",
+    "Lỡ gửi rồi vẫn không phải lỗi của con, kể ngay để được giúp."
+   ],
+   "luyen": {
+    "ten": "Tin nhắn trên giấy",
+    "lam": [
+     "Bố mẹ viết 3 tin giả: xin ảnh, rủ giữ kín, bạn hỏi bài.",
+     "Con chọn tin phải kể.",
+     "Với bé 4–6 tuổi: rối xin chụp ảnh lúc thay đồ, con nói không và kể."
+    ]
+   },
+   "xem_lai": "Vì sao người ta dặn giữ kín lại đáng ngờ?",
+   "viec_ve_nha": "Cùng xem ai nhắn được cho con trên máy nhà.",
+   "hay_nham": "Dọa cắt mạng nếu con kể. Sửa: hứa không phạt vì con đã kể.",
+   "xong_khi": "Con chọn đúng tin phải kể và nói sẽ kể ai.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Nhìn lại cả cấp",
+   "muc_tieu": "Con nói lại 5 quy tắc bằng lời của mình.",
+   "khoi_dong": "Con lấy hình vẽ, hai thẻ và bàn tay đã làm.",
+   "bai_moi": [
+    "Năm ý: chỗ riêng tư, cơ thể của con, không là không, bí mật xấu phải kể, luôn có người giúp.",
+    "Bảo vệ con là việc của người lớn, không phải lỗi của con khi có chuyện."
+   ],
+   "luyen": {
+    "ten": "Buổi triển lãm nhỏ",
+    "lam": [
+     "Con giới thiệu từng hình cho bố mẹ.",
+     "Bố mẹ hỏi 3 câu \"nếu... thì con làm gì?\".",
+     "Cùng hẹn ngày ôn lại năm sau."
+    ]
+   },
+   "xem_lai": "Con muốn bố mẹ làm gì để con dễ kể?",
+   "viec_ve_nha": "Bố mẹ dành ít phút mỗi tối nghe con.",
+   "hay_nham": "Coi học xong là con tự lo được. Sửa: người lớn vẫn để mắt và hỏi han.",
+   "xong_khi": "Con nói được 5 ý, trả lời 3 cảnh và nêu 3 người tin cậy.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Talk PANTS, tài liệu bài học, NSPCC",
+   "vai_tro": "chinh",
+   "link": "https://learning.nspcc.org.uk/research-resources/schools/pants-teaching",
+   "lay_gi": "Chia theo tuổi, ngôn ngữ phù hợp, không nhắc tình dục."
+  },
+  {
+   "ten": "The Underwear Rule (PANTS), NSPCC",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.nspcc.org.uk/keeping-children-safe/support-for-parents/pants-underwear-rule/",
+   "lay_gi": "Năm quy tắc và thứ tự."
+  },
+  {
+   "ten": "Child Protection Unit, mẫu giáo lớn, Second Step",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.fallcreek.k12.wi.us/faculty/jonstrand/secondstep/k-scope-sequence-cpu.pdf",
+   "lay_gi": "Thứ tự 6 bài: giữ an toàn, hỏi trước, đụng chạm, quy tắc, tập, ôn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "What to do if a child reveals abuse, NSPCC",
+   "link": "https://www.nspcc.org.uk/keeping-children-safe/reporting-abuse/what-to-do-child-reveals-abuse/"
+  },
+  {
+   "ten": "Tổng đài 111 và số 115, tờ rơi của Tổng đài 111",
+   "link": "https://tongdai111.vn/uploads/files/C%E1%BB%A9u%20%C4%91u%E1%BB%91i%20an%20to%C3%A0n.pdf"
+  }
+ ],
+ "ai_soan": "Cảnh đóng vai, trò chơi, câu thoại, cách tách buổi, phần trên mạng, số phút, số tuần, các buổi nhìn lại.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Giọng nhẹ, ngắn. Không dọa, không kể chi tiết chuyện xâm hại.",
+   "Không ai đóng vai người làm hại. Không chạm vào con khi tập. Không nhờ người lạ \"thử\" con.",
+   "Con không muốn nói hay chơi thì dừng, hẹn lúc khác. Không ép.",
+   "Nếu con kể chuyện thật: bình tĩnh nghe, nói con kể là đúng, bố mẹ tin và không phải lỗi của con.",
+   "Không tra hỏi, không hỏi dồn, không tỏ ra sốc. Ghi lại lời con càng sớm càng tốt, gọi 111.",
+   "Không tự đối mặt người bị nghi. Tách con khỏi người đó."
+  ],
+  "dung_khi": [
+   "Con kể một chuyện có thật: dừng buổi tập, nghe con, gọi 111 để được hướng dẫn.",
+   "Con đang bị đe dọa ngay lúc này: đưa con tới chỗ an toàn, gọi 113. Con bị thương thì gọi 115.",
+   "Con sợ, khóc, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: ở bên con, đưa gặp bác sĩ hoặc người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Không bao giờ là lỗi của con, và bảo vệ con là việc của người lớn. Nếu bố mẹ lo con bị hại, gọi 111, tổng đài bảo vệ trẻ em."
+ },
+ "kiem_nguon": "Khóa chính có gói bài theo tuổi 3–11; trang mở được chỉ nêu tài liệu, không cho xem từng bài hay số phút. Giáo án theo 5 ý của quy tắc PANTS, xen thứ tự 6 bài mẫu giáo của Second Step (hỏi trước, đụng chạm, tập xử lý, ôn). Tuổi 12 là mượn từ nhóm 9–11. Chưa có người chuyên môn bảo vệ trẻ duyệt. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

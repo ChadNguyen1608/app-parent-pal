@@ -1,0 +1,465 @@
+{
+ "ma": "GA-HD05-11-mac-dinh-1",
+ "bien_the": "HD05-11:mac_dinh",
+ "ten": "Giờ chơi đặc biệt do con dẫn, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Mỗi lần 10–15 phút, một người lớn chơi riêng với một con. Con chọn trò và dẫn, bố mẹ đi theo và chú ý trọn vẹn.",
+  "lich_su": "Cách chơi theo con được dùng trong PCIT, một chương trình trị liệu cho bố mẹ và con do Sheila Eyberg xây từ những năm 1970.",
+  "vi_sao": "Con được chú ý mà không phải làm gì để giành lấy. Bố mẹ tập nhìn, nghe và khen đúng việc con làm.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "3–4 đồ chơi mở có sẵn: khối xếp, giấy và bút màu, thú bông, đồ nấu ăn, đất nặn.",
+    "choi_voi": "Một người lớn và một con."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–6": 1,
+    "7–10": 1
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–6": 1,
+    "7–10": 2
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–6": 7,
+    "7–10": 10
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "3–6": 1,
+    "7–10": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 6,
+   "phut": 10,
+   "phut_it_nhat": 5,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Trò đóng vai, xếp hình, vẽ. Báo trước khi hết giờ bằng lời đơn giản."
+  },
+  {
+   "tu": 7,
+   "den": 10,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 3,
+   "ghi_chu": "Có thể là đá cầu, lắp ghép, vẽ truyện. Hẹn giờ trước với con."
+  }
+ ],
+ "qua_som": "Bố mẹ làm được buổi kiểm tra sớm thì sang chặng sau. Vẫn khó thì lặp lại thêm một tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Mở giờ chơi của con",
+   "giai_doan": "HD05-11:mac_dinh#1",
+   "muc_tieu": "Con chọn trò và dẫn, bố mẹ đi theo được cả buổi.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Chơi thêm 3 lần trong tuần. Con chọn trò, bố mẹ dùng việc vừa tập, không thêm gì khó.",
+   "xong_khi": "Có ít nhất 8 giờ chơi, bố mẹ không cầm điện thoại và con được chọn trò."
+  },
+  {
+   "so": 2,
+   "ten": "Lời nói giữ con ở vai dẫn",
+   "giai_doan": "HD05-11:mac_dinh#2",
+   "muc_tieu": "Con chơi lâu hơn với bố mẹ mà ít bị hỏi, bị chỉ bảo.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Chơi 3 lần, mỗi lần bố mẹ chọn một việc để để ý: hào hứng, nhắc lại lời hoặc bớt hỏi.",
+   "xong_khi": "Trong 5 phút đầu, bố mẹ hỏi và ra lệnh không quá 3 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Con nói nhu cầu và tự lên kế hoạch",
+   "giai_doan": "HD05-11:mac_dinh#3",
+   "muc_tieu": "Con nói muốn chơi gì, giao vai và biết giờ chơi sắp hết.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Chơi 3 lần. Đổi chỗ chơi một lần nếu con muốn: sân, ban công, góc bếp không dao lửa.",
+   "xong_khi": "Con tự đề nghị trò và vai trong ít nhất 3 buổi."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Hẹn giờ riêng với con",
+   "muc_tieu": "Con biết có một giờ riêng, con chọn trò, lúc nào bắt đầu.",
+   "khoi_dong": "Bố mẹ nói: \"Đây là giờ của con. Con chọn chơi gì, bố mẹ chơi theo.\"",
+   "bai_moi": [
+    "Bố mẹ chọn giờ cả hai không đói, không mệt, không vội.",
+    "Bố mẹ bày sẵn 3–4 món, tắt tivi, cất điện thoại trước mặt con.",
+    "Anh chị em nhờ người khác trông, rồi đến lượt riêng của từng con."
+   ],
+   "luyen": {
+    "ten": "Giờ chơi đầu tiên",
+    "lam": [
+     "Con đặt tên cho giờ chơi.",
+     "Con chọn trò, được đổi trò giữa chừng.",
+     "Bố mẹ ngồi ngang tầm mắt, chơi theo, làm ít hơn nói ít hơn."
+    ]
+   },
+   "xem_lai": "Bố mẹ hỏi một câu khi đã xong: \"Lần sau con muốn có thêm món gì?\"",
+   "viec_ve_nha": "Con vẽ hoặc dán dấu giờ chơi lên lịch nhà.",
+   "hay_nham": "Bố mẹ gợi ý trò \"bổ ích\" hơn. Sửa: trò an toàn nào con chọn cũng được.",
+   "xong_khi": "Con tự chọn trò và bố mẹ không đổi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Khen đúng việc con làm",
+   "muc_tieu": "Con nghe được ít nhất 3 lời khen nói rõ việc gì.",
+   "khoi_dong": "Con lấy hộp đồ chơi ra, bố mẹ nói: \"Con nhớ chỗ cất, giỏi ghê.\"",
+   "bai_moi": [
+    "Khen việc, không khen chung chung \"ngoan\".",
+    "Nói ngay lúc thấy: \"Con đặt khối to ở dưới nên tháp đứng được.\"",
+    "Khen cả cố gắng: \"Đổ rồi mà con vẫn xếp lại.\""
+   ],
+   "luyen": {
+    "ten": "Ba viên sỏi",
+    "lam": [
+     "Bố mẹ để 3 viên sỏi hoặc 3 hạt to vào túi áo phải, xa tầm em nhỏ.",
+     "Chơi theo con.",
+     "Mỗi lời khen rõ việc, chuyển một viên sang túi trái."
+    ]
+   },
+   "xem_lai": "Con cười hoặc làm tiếp sau lời khen nào?",
+   "viec_ve_nha": "Trong bữa cơm, bố mẹ khen con một việc cụ thể.",
+   "hay_nham": "Khen kèm chê: \"Đẹp đấy, mà tô lem quá.\" Sửa: dừng ở nửa đầu câu.",
+   "xong_khi": "Đủ 3 viên đã sang túi bên kia.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Làm theo con",
+   "muc_tieu": "Con thấy bố mẹ chơi giống mình và vẫn giữ quyền dẫn.",
+   "khoi_dong": "Bố mẹ hỏi: \"Hôm nay bố mẹ làm gì cho con?\"",
+   "bai_moi": [
+    "Con xếp khối, bố mẹ cũng xếp khối bên cạnh.",
+    "Không làm đẹp hơn hay nhanh hơn con.",
+    "Con giao vai gì thì nhận vai đó, miễn là an toàn."
+   ],
+   "luyen": {
+    "ten": "Cái bóng của con",
+    "lam": [
+     "Bố mẹ quan sát 30 giây trước khi chạm đồ chơi.",
+     "Lấy đồ giống con và làm theo.",
+     "Khi con đổi trò, bố mẹ đổi theo, không giữ trò cũ."
+    ]
+   },
+   "xem_lai": "Con có nhìn sang xem bố mẹ làm không?",
+   "viec_ve_nha": "Làm theo một điệu bộ của con trong lúc dọn cơm hay đi bộ.",
+   "hay_nham": "Giành phần khó để làm hộ. Sửa: đợi con nhờ, rồi chỉ giúp đúng phần con nhờ.",
+   "xong_khi": "Con vẫn là người quyết định bước tiếp theo.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: tường thuật trận chơi",
+   "muc_tieu": "Con được nghe bố mẹ tả việc mình đang làm, không kèm câu hỏi.",
+   "khoi_dong": "Con chọn trò như mọi lần.",
+   "bai_moi": [
+    "Tả như bình luận bóng đá, nói chậm: \"Con đang cho gấu đi ngủ.\"",
+    "Tả việc thấy được, không đoán và không dạy.",
+    "Xen khoảng lặng, không cần nói liên tục."
+   ],
+   "luyen": {
+    "ten": "Bình luận viên",
+    "lam": [
+     "Chơi theo con, tả ít nhất 5 câu.",
+     "Giữ một lời khen rõ việc.",
+     "Sau buổi, bố mẹ tự trả lời: con được chọn trò không, điện thoại ở đâu, con cười lúc nào."
+    ]
+   },
+   "xem_lai": "Bố mẹ thấy khó giữ nhất việc nào?",
+   "viec_ve_nha": "Ghi một dòng điều mới biết về con.",
+   "hay_nham": "Tả thành ra nhận xét: \"Con xếp sai rồi.\" Sửa: chỉ nói con đang làm gì.",
+   "xong_khi": "Bố mẹ nói đủ 5 câu tả và trả lời được 3 câu nhìn lại.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Vui thật cùng con",
+   "muc_tieu": "Con thấy bố mẹ thích chơi qua nét mặt và giọng nói.",
+   "khoi_dong": "Bố mẹ nói một điều mình mong ở giờ chơi, ví dụ được xem con vẽ.",
+   "bai_moi": [
+    "Nhìn con, gật đầu, cười khi thấy vui thật.",
+    "Nói rõ: \"Bố mẹ thích ngồi đây với con.\"",
+    "Con đang chăm chú thì vui khẽ, đừng làm con giật mình."
+   ],
+   "luyen": {
+    "ten": "Vặn to vặn nhỏ",
+    "lam": [
+     "Chơi theo con.",
+     "Khi con hào hứng, bố mẹ hào hứng theo.",
+     "Khi con trầm lại, bố mẹ nói nhỏ và chậm."
+    ]
+   },
+   "xem_lai": "Lúc nào con kéo bố mẹ vào trò?",
+   "viec_ve_nha": "Đón con bằng một câu vui được gặp con.",
+   "hay_nham": "Reo to liên tục, thành diễn. Sửa: chỉ nói khi thấy thật.",
+   "xong_khi": "Bố mẹ nói được một câu vui thật trong buổi.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhắc lại lời con",
+   "muc_tieu": "Con nói một câu và nghe bố mẹ nói lại ý đó.",
+   "khoi_dong": "Chào \"người chỉ huy\" và chờ lệnh đầu tiên của con.",
+   "bai_moi": [
+    "Con nói: \"Xe này hỏng rồi.\" Bố mẹ: \"À, xe hỏng rồi.\"",
+    "Nói cả cảm giác nhẹ nhàng: \"Đổ tháp, con tiếc nhỉ.\"",
+    "Đoán sai thì để con sửa."
+   ],
+   "luyen": {
+    "ten": "Tiếng vọng ấm",
+    "lam": [
+     "Đợi con nói.",
+     "Nhắc lại ý bằng giọng kể, không lên giọng hỏi.",
+     "Làm 3 lần trong buổi, từ 7 tuổi thì nói gọn để khỏi bị coi là nhại."
+    ]
+   },
+   "xem_lai": "Con có kể thêm sau khi được nghe lại không?",
+   "viec_ve_nha": "Khi con than một chuyện, nhắc lại ý trước khi khuyên.",
+   "hay_nham": "Nhại y giọng con. Sửa: dùng giọng của mình, đổi vài chữ.",
+   "xong_khi": "Có 3 lần nhắc lại đúng ý con.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Bớt hỏi, bớt chỉ, không chê",
+   "muc_tieu": "Con được dẫn trò 5 phút mà bố mẹ gần như không hỏi, không ra lệnh.",
+   "khoi_dong": "Bố mẹ nói: \"Con là người chỉ huy, bố mẹ nghe.\"",
+   "bai_moi": [
+    "Đổi \"Màu gì đây?\" thành \"Con đang tô màu đỏ.\"",
+    "Đổi \"Để nó ở đây\" thành chờ xem con đặt đâu.",
+    "Tránh \"đừng\", \"sai rồi\"; việc nguy hiểm thì vẫn chặn ngay."
+   ],
+   "luyen": {
+    "ten": "Năm phút giữ lời",
+    "lam": [
+     "Đặt đồng hồ bếp 5 phút.",
+     "Bố mẹ dùng câu tả, câu khen, câu nhắc lại.",
+     "Lỡ hỏi thì đổi thành câu kể, rồi chơi tiếp."
+    ]
+   },
+   "xem_lai": "Câu hỏi nào bố mẹ hay buột miệng nhất?",
+   "viec_ve_nha": "Viết câu ấy ra và một câu thay thế.",
+   "hay_nham": "Im bặt vì sợ nói sai. Sửa: quay về tả việc con làm.",
+   "xong_khi": "Không quá 3 câu hỏi hay lệnh trong 5 phút.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: lờ chuyện nhỏ, chặn chuyện nguy",
+   "muc_tieu": "Con có một giờ chơi đủ khen, tả, làm theo và giới hạn rõ.",
+   "khoi_dong": "Bố mẹ nói một quy tắc: \"Mình không đánh, không ném.\"",
+   "bai_moi": [
+    "Con mè nheo hay làm trò nhỏ: quay đi một chút, không mắng.",
+    "Con làm lại điều hay thì chú ý và khen ngay.",
+    "Đánh, ném, phá đồ: giữ tay hoặc cất đồ, nói ngắn \"Hôm nay mình dừng, mai chơi tiếp.\""
+   ],
+   "luyen": {
+    "ten": "Giờ chơi đủ vị",
+    "lam": [
+     "Chơi đủ thời gian, con dẫn.",
+     "Bố mẹ tự đếm sau buổi: mấy lời khen, mấy câu hỏi.",
+     "So với chính mình hồi buổi 2."
+    ]
+   },
+   "xem_lai": "Việc nào giờ bố mẹ làm dễ hơn trước?",
+   "viec_ve_nha": "Kể cho người lớn còn lại một cách đã có ích.",
+   "hay_nham": "Lờ cả khi con đau hay khóc vì sợ. Sửa: chỉ lờ chuyện nhỏ vô hại, con cần thì ôm và nghe.",
+   "xong_khi": "Khen ít nhất 3 lần và hỏi, ra lệnh không quá 3 lần trong 5 phút đầu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Kết thúc êm",
+   "muc_tieu": "Con được báo trước và cùng cất đồ khi hết giờ.",
+   "khoi_dong": "Con chọn tiếng báo hết giờ: chuông, bài đếm hay đồng hồ cát.",
+   "bai_moi": [
+    "Báo trước: \"Còn 2 phút nữa mình cất nhé.\"",
+    "Con tiếc thì nhận: \"Con muốn chơi nữa, bố mẹ hiểu.\"",
+    "Giữ đúng giờ và nói rõ lần chơi tới."
+   ],
+   "luyen": {
+    "ten": "Chuyến xe cuối",
+    "lam": [
+     "Chơi theo con như thường lệ.",
+     "Báo trước 2 phút, rồi 1 phút.",
+     "Rủ con cất, bố mẹ cất cùng và không ép khi con còn buồn."
+    ]
+   },
+   "xem_lai": "Cách báo nào làm con đỡ hụt hẫng?",
+   "viec_ve_nha": "Dán ngày chơi tới lên lịch.",
+   "hay_nham": "Kéo dài mãi vì con khóc. Sửa: ôm, nói giờ hẹn tới, chuyển sang việc quen.",
+   "xong_khi": "Giờ chơi kết thúc đúng tín hiệu đã hẹn.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Con phân vai",
+   "muc_tieu": "Con nói được bố mẹ làm vai gì và làm thế nào.",
+   "khoi_dong": "Bố mẹ hỏi một lần: \"Hôm nay bố mẹ là ai?\"",
+   "bai_moi": [
+    "Con được đặt luật của trò, miễn không ai đau.",
+    "Bố mẹ làm đúng vai, thua cũng được.",
+    "Con nói \"không phải thế\" thì bố mẹ sửa theo."
+   ],
+   "luyen": {
+    "ten": "Đạo diễn nhí",
+    "lam": [
+     "Con giao vai và tả việc của vai.",
+     "Bố mẹ diễn theo.",
+     "Khi chưa rõ, nói nhỏ: \"Bố mẹ chờ con chỉ.\""
+    ]
+   },
+   "xem_lai": "Con thích cho bố mẹ vai nào?",
+   "viec_ve_nha": "Cho con chọn một việc nhỏ trong tối, như thứ tự đánh răng và thay đồ.",
+   "hay_nham": "Lái câu chuyện thành bài học. Sửa: để chuyện đi theo ý con.",
+   "xong_khi": "Con đưa ra ít nhất 2 chỉ dẫn cho vai của bố mẹ.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Vẽ kế hoạch chơi",
+   "muc_tieu": "Con vẽ hoặc kể kế hoạch hai bước rồi chơi theo cách của mình.",
+   "khoi_dong": "Lấy giấy và bút màu.",
+   "bai_moi": [
+    "Con vẽ: chơi gì trước, chơi gì sau.",
+    "Con 3–6 tuổi có thể xếp hai món theo thứ tự thay cho vẽ.",
+    "Đổi ý giữa chừng vẫn được."
+   ],
+   "luyen": {
+    "ten": "Bản đồ trò chơi",
+    "lam": [
+     "Con vẽ hoặc xếp kế hoạch.",
+     "Con đọc kế hoạch cho bố mẹ.",
+     "Chơi, con tự đánh dấu bước đã xong nếu muốn."
+    ]
+   },
+   "xem_lai": "Con đổi kế hoạch ở đâu?",
+   "viec_ve_nha": "Con vẽ một ý cho giờ chơi sau.",
+   "hay_nham": "Bắt con làm đúng bản vẽ. Sửa: kế hoạch là của con, con được đổi.",
+   "xong_khi": "Có hai bước được vẽ, xếp hoặc nói ra.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối: giờ chơi của nhà mình",
+   "muc_tieu": "Con mời bố mẹ vào giờ chơi và cùng chọn lịch làm tiếp.",
+   "khoi_dong": "Con gõ chuông và nói luật của giờ chơi.",
+   "bai_moi": [
+    "Nhìn lại ảnh vẽ, dấu trên lịch, không chụp đăng mạng.",
+    "Hỏi con điều thích nhất, được qua lượt.",
+    "Giữ giờ chơi khi nhà bận: 5 phút vẫn hơn hẹn rồi bỏ."
+   ],
+   "luyen": {
+    "ten": "Tự chạy cả buổi",
+    "lam": [
+     "Con dẫn toàn bộ giờ chơi.",
+     "Bố mẹ dùng các cách đã tập, không cần nhắc bài.",
+     "Sau đó cùng chọn 3 ngày trong tuần tới."
+    ]
+   },
+   "xem_lai": "Con muốn giữ điều gì ở giờ chơi này?",
+   "viec_ve_nha": "Bố mẹ trả lời riêng: con được chọn không, mình có cất điện thoại không, con kể chuyện lúc nào.",
+   "hay_nham": "Nghĩ xong 12 buổi là thôi. Sửa: giữ giờ chơi đều, dù ngắn.",
+   "xong_khi": "Lịch tuần tới có ít nhất 3 giờ chơi và con biết ngày đầu tiên.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Child-led play, CDC",
+   "vai_tro": "chinh",
+   "link": "https://www.cdc.gov/parenting-toddlers/communication/child-led-play.html",
+   "lay_gi": "Thứ tự: giờ đều, khen cụ thể, làm theo, tả, hào hứng, nhắc lại lời, bớt hỏi, lờ lỗi nhỏ."
+  },
+  {
+   "ten": "Child-Directed Play, Seattle Children's",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.seattlechildrens.org/health-safety/parenting/child-directed-play/",
+   "lay_gi": "Đến 10 tuổi, 10–15 phút vài lần một tuần, báo trước khi hết giờ, dừng khi chơi nguy hiểm."
+  },
+  {
+   "ten": "Child Parent Relationship Therapy, mô tả chương trình",
+   "vai_tro": "doi_chieu",
+   "link": "https://preventionservices.acf.hhs.gov/programs/453/show",
+   "lay_gi": "Bố mẹ học kỹ năng trước rồi mới chơi tại nhà, 2–10 tuổi."
+  },
+  {
+   "ten": "Special Play Time, Center for Play Therapy",
+   "vai_tro": "doi_chieu",
+   "link": "https://cpt.unt.edu/sites/cpt.unt.edu/files/parentresource1_specialplaytimeinstructions_togowithvideo.pdf",
+   "lay_gi": "Cùng giờ, cùng chỗ, chơi riêng một con, không dạy (theo bản đọc trước đó)."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "History of PCIT, Đại học Florida",
+   "link": "https://users.phhp.ufl.edu/eyberg/History%20of%20PCIT%20Funderburk%20Eyberg.pdf"
+  }
+ ],
+ "ai_soan": "Trò tập, lời nói mẫu, các con số đếm, cách kết thúc, phần phân vai và kế hoạch, số buổi và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Người lớn ở ngay cạnh, điện thoại để phòng khác.",
+   "Dọn đồ sắc, đồ dễ vỡ, dây dài và đồ nhỏ dễ nuốt. Nhà có em bé càng phải kỹ.",
+   "Đất nặn, màu vẽ dùng loại dành cho trẻ em, không cho vào miệng.",
+   "Cơ thể của ai người đó giữ: chơi vật, cù thì ai nói dừng là dừng."
+  ],
+  "dung_khi": [
+   "Con hoặc bố mẹ bị đau, hoặc trò chơi trở nên nguy hiểm.",
+   "Bố mẹ đang bực quá, không giữ được giọng nhẹ: hẹn lại giờ khác.",
+   "Lúc chơi con kể hay diễn cảnh bị làm hại: nghe bình tĩnh, không dồn hỏi, gọi 111.",
+   "Con sợ hãi, buồn kéo dài, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: đưa con gặp bác sĩ ngay."
+  ],
+  "ghi_chu": "Không bao giờ cắt giờ chơi này để phạt con. Chơi thành đánh, ném hay phá đồ thì dừng nhẹ nhàng, hôm sau chơi lại."
+ },
+ "kiem_nguon": "Khóa chính của CDC cho 2–4 tuổi, chơi hằng ngày từ 5 phút, không chia buổi. Giáo án theo thứ tự kỹ năng của trang này và mở rộng đến 10 tuổi theo Seattle Children's. Chương trình CPRT chơi 30 phút mỗi tuần, ở đây chọn ngắn hơn và dày hơn. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

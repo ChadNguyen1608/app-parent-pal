@@ -1,0 +1,571 @@
+{
+ "ma": "GA-HD03-07-mac-dinh-1",
+ "bien_the": "HD03-07:mac_dinh",
+ "ten": "Sáng tác truyện, thơ và truyện tranh, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tự nghĩ nhân vật và chuyện, rồi vẽ thành truyện tranh, viết thành truyện hoặc bài thơ ngắn. Cuối đợt con có một tập nhỏ của riêng mình.",
+  "lich_su": "Rodolphe Töpffer, người Thụy Sĩ, làm các truyện bằng tranh từ năm 1827. Ông thường được gọi là người khai sinh truyện tranh, dù giới nghiên cứu còn bàn cãi.",
+  "vi_sao": "Con tập đặt ý thành lời và hình, sắp chuyện có đầu có cuối, và sửa dần sản phẩm của mình.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, sổ, bút chì, bút màu, thước để chia khung, ghim hoặc chỉ để đóng tập.",
+    "choi_voi": "Một mình. Người nhà nghe hoặc đọc khi con muốn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–10": 5,
+    "11–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–10": 7,
+    "11–18": 8
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–10": 14,
+    "11–18": 22
+   }
+  },
+  {
+   "phan": "Xem lại, cất đồ",
+   "phut": {
+    "7–10": 4,
+    "11–18": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 10,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Truyện 4–6 khung hoặc vài câu. Được kể miệng, người lớn chép giúp."
+  },
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Nhân vật có mong muốn và trở ngại, có lời thoại, truyện dài 2–4 trang."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra thì sang chặng sau. Đang mải làm dở thì cho thêm một buổi, không ép chuyển.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đọc và vẽ truyện tranh đầu tiên",
+   "giai_doan": "HD03-07:mac_dinh#1",
+   "muc_tieu": "Con hiểu khung tranh, bong bóng lời và vẽ được một dải truyện ngắn.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đọc một truyện tranh con thích, hoặc vẽ nguệch ngoạc thành mặt nhân vật.",
+   "xong_khi": "Con vẽ được dải 3–4 khung mà người nhà đọc đúng thứ tự và hiểu chuyện."
+  },
+  {
+   "so": 2,
+   "ten": "Nhân vật, lời thoại và thế giới",
+   "giai_doan": "HD03-07:mac_dinh#2",
+   "muc_tieu": "Con tạo một nhân vật, một nơi chốn và viết kịch bản ngắn.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Rút thẻ một nhân vật, một nơi, một rắc rối rồi kể miệng một chuyện.",
+   "xong_khi": "Con có hồ sơ nhân vật, hình nơi chốn và kịch bản ít nhất 6 khung."
+  },
+  {
+   "so": 3,
+   "ten": "Làm tập truyện tranh",
+   "giai_doan": "HD03-07:mac_dinh#3",
+   "muc_tieu": "Con hoàn thành một truyện tranh có bìa và đã sửa một lần.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Vẽ bìa tưởng tượng cho một cuốn sách không có thật.",
+   "xong_khi": "Có một tập truyện tranh đủ bìa, đủ khung, được một người đọc."
+  },
+  {
+   "so": 4,
+   "ten": "Truyện chữ và bài thơ",
+   "giai_doan": "HD03-07:mac_dinh#4",
+   "muc_tieu": "Con viết một truyện chữ đã sửa và một bài thơ ngắn.",
+   "buoi": [
+    13,
+    16
+   ],
+   "buoi_choi": "Nối chuyện: mỗi người thêm một câu, đổi kết thúc một truyện quen.",
+   "xong_khi": "Con có một truyện chữ đã sửa một lần và một bài thơ của mình."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Khám phá truyện tranh",
+   "muc_tieu": "Con chỉ được khung, bong bóng lời và thứ tự đọc.",
+   "khoi_dong": "Mỗi người kể tên một nhân vật truyện mình nhớ.",
+   "bai_moi": [
+    "Khung tranh là một khoảnh khắc.",
+    "Đọc từ trái sang phải, từ trên xuống.",
+    "Bong bóng lời khác ô chữ kể chuyện."
+   ],
+   "luyen": {
+    "ten": "Săn đồ trong truyện",
+    "lam": [
+     "Mở một cuốn truyện tranh hợp tuổi.",
+     "Chỉ 3 khung, 3 bong bóng, 1 ô kể chuyện.",
+     "Vẽ lại một khung con thích theo kiểu của mình."
+    ]
+   },
+   "xem_lai": "Vì sao con chọn khung đó?",
+   "viec_ve_nha": "Tìm thêm một kiểu bong bóng khác.",
+   "hay_nham": "Bắt con vẽ giống hệt sách. Sửa: giữ ý của khung, nét vẽ của con.",
+   "xong_khi": "Con chỉ đúng khung, bong bóng và thứ tự đọc một trang.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đọc kỹ một trang",
+   "muc_tieu": "Con nói được hình cho biết điều gì mà chữ không nói.",
+   "khoi_dong": "Làm mặt vui, giận, sợ cho nhau đoán.",
+   "bai_moi": [
+    "Nét mặt và dáng người cho biết cảm xúc.",
+    "Khung gần làm rõ mặt, khung xa cho biết nơi chốn.",
+    "Chữ to hay nét run cho biết cách nói."
+   ],
+   "luyen": {
+    "ten": "Che chữ đoán chuyện",
+    "lam": [
+     "Che phần chữ của một trang.",
+     "Con đoán chuyện gì xảy ra từ hình.",
+     "Mở chữ ra và so."
+    ]
+   },
+   "xem_lai": "Hình nào giúp con đoán đúng nhất?",
+   "viec_ve_nha": "Vẽ một khung chỉ có hình mà hiểu được.",
+   "hay_nham": "Đọc lướt chữ, bỏ qua hình. Sửa: hỏi \"nhân vật đang thấy sao, con nhìn đâu mà biết\".",
+   "xong_khi": "Con nêu được 2 điều chỉ nhờ nhìn hình.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Người que biết diễn",
+   "muc_tieu": "Con vẽ người que thể hiện được 4 hành động, cảm xúc.",
+   "khoi_dong": "Diễn một dáng đứng, người kia đứng y theo.",
+   "bai_moi": [
+    "Người que đủ để kể chuyện, không cần vẽ đẹp.",
+    "Thân nghiêng cho thấy chạy, vai chùng cho thấy buồn.",
+    "Vài vạch quanh người cho thấy chuyển động."
+   ],
+   "luyen": {
+    "ten": "Bốn dáng",
+    "lam": [
+     "Vẽ người que chạy, ngã, mừng, giận.",
+     "Đưa cho người nhà đoán.",
+     "Sửa một hình bị đoán sai."
+    ]
+   },
+   "xem_lai": "Con đổi nét nào để người ta đoán đúng?",
+   "viec_ve_nha": "Vẽ thêm một dáng của người trong nhà.",
+   "hay_nham": "Gạch xóa mãi một hình. Sửa: vẽ hình mới bên cạnh, mỗi hình 1 phút.",
+   "xong_khi": "Người nhà đoán đúng ít nhất 3 trong 4 dáng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Thử thách dải truyện",
+   "muc_tieu": "Con vẽ một dải 3–4 khung có bắt đầu và kết thúc.",
+   "khoi_dong": "Vẽ một hình bất kỳ trong 30 giây, làm 3 lần.",
+   "bai_moi": [
+    "Khung đầu cho biết ai, ở đâu.",
+    "Khung giữa có một việc xảy ra.",
+    "Khung cuối cho biết chuyện ra sao."
+   ],
+   "luyen": {
+    "ten": "Dải truyện đầu tay",
+    "lam": [
+     "Chia giấy thành 3 khung, từ 11 tuổi thành 4 khung.",
+     "Vẽ phác bằng người que và thêm lời.",
+     "Đưa người nhà đọc, không giải thích trước."
+    ]
+   },
+   "xem_lai": "Chỗ nào người đọc hỏi lại?",
+   "viec_ve_nha": "Tô màu dải truyện nếu con thích.",
+   "hay_nham": "Nhồi quá nhiều chữ vào khung. Sửa: mỗi bong bóng một ý ngắn.",
+   "xong_khi": "Người đọc kể lại đúng chuyện mà không cần con giải thích.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nhân vật của con",
+   "muc_tieu": "Con vẽ nhân vật và ghi điều nó muốn, điều nó sợ.",
+   "khoi_dong": "Vẽ một đồ vật trong nhà có mắt và miệng.",
+   "bai_moi": [
+    "Nhân vật cần một nét dễ nhận ra.",
+    "Nhân vật muốn điều gì đó nên chuyện mới có việc làm.",
+    "Điều nó sợ làm chuyện hấp dẫn."
+   ],
+   "luyen": {
+    "ten": "Hồ sơ nhân vật",
+    "lam": [
+     "Vẽ nhân vật nhìn thẳng và nhìn nghiêng.",
+     "Ghi tên, điều muốn, điều sợ.",
+     "Vẽ nhân vật lúc vui và lúc lo."
+    ]
+   },
+   "xem_lai": "Nếu gặp nhân vật này, con sẽ hỏi gì?",
+   "viec_ve_nha": "Nghĩ một người bạn hoặc đối thủ cho nhân vật.",
+   "hay_nham": "Nhân vật giỏi mọi thứ. Sửa: cho nó một điểm yếu.",
+   "xong_khi": "Hồ sơ có hình, điều muốn và điều sợ.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Bong bóng và tiếng động",
+   "muc_tieu": "Con viết được đoạn thoại 4 câu giữa hai nhân vật.",
+   "khoi_dong": "Nói một câu \"Đi thôi\" theo kiểu vội, buồn, thì thầm.",
+   "bai_moi": [
+    "Bong bóng tròn là nói, bong bóng mây là nghĩ, viền nhọn là hét.",
+    "Người nói trước đặt bên trái hoặc phía trên.",
+    "Từ tượng thanh như \"cốp\", \"rào\" thêm tiếng cho tranh."
+   ],
+   "luyen": {
+    "ten": "Hai người nói chuyện",
+    "lam": [
+     "Vẽ 2 khung có hai nhân vật.",
+     "Viết 4 câu thoại ngắn.",
+     "Thêm một tiếng động vào đúng chỗ."
+    ]
+   },
+   "xem_lai": "Câu nào cho biết tính nhân vật rõ nhất?",
+   "viec_ve_nha": "Nghe người nhà nói và ghi một câu hay.",
+   "hay_nham": "Viết chữ trước rồi không đủ chỗ. Sửa: viết chữ xong mới kẻ viền bong bóng.",
+   "xong_khi": "Người đọc biết ai nói câu nào và theo đúng thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Thế giới của truyện",
+   "muc_tieu": "Con vẽ nơi chuyện xảy ra với ít nhất 3 chi tiết.",
+   "khoi_dong": "Nhắm mắt tả một nơi quen để người kia đoán.",
+   "bai_moi": [
+    "Nơi chốn có thể là ngõ nhà, lớp học hoặc một hành tinh lạ.",
+    "Chi tiết nhỏ làm nơi đó có thật: cái chợ, mùi cơm, tiếng xe.",
+    "Nơi chốn có thể sinh ra rắc rối, ví dụ mưa ngập đường."
+   ],
+   "luyen": {
+    "ten": "Bản đồ truyện",
+    "lam": [
+     "Vẽ sơ đồ nơi nhân vật sống.",
+     "Đánh dấu 3 chỗ đáng nhớ.",
+     "Chọn một chỗ vẽ thành khung toàn cảnh."
+    ]
+   },
+   "xem_lai": "Rắc rối nào có thể xảy ra ở đó?",
+   "viec_ve_nha": "Quan sát một góc phố hay góc nhà, vẽ nhanh.",
+   "hay_nham": "Khung nào cũng nền trắng. Sửa: vẽ nền kỹ ở khung đầu, khung sau chỉ gợi một nét.",
+   "xong_khi": "Khung toàn cảnh có ít nhất 3 chi tiết.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra kịch bản",
+   "muc_tieu": "Con viết kịch bản cho truyện tranh sẽ làm.",
+   "khoi_dong": "Rút một thẻ rắc rối, nói 3 cách nhân vật có thể xử lý.",
+   "bai_moi": [
+    "Kịch bản ghi từng khung: thấy gì, ai nói gì.",
+    "Chuyện có mở, rắc rối, thử gỡ và kết.",
+    "Từ 11 tuổi: nhân vật phải gặp trở ngại trên đường tới điều nó muốn."
+   ],
+   "luyen": {
+    "ten": "Viết từng khung",
+    "lam": [
+     "Ghi số khung: 6 khung, từ 11 tuổi 8–12 khung.",
+     "Mỗi khung một dòng hình, một dòng lời.",
+     "Đọc cho một người nghe."
+    ]
+   },
+   "xem_lai": "Khung nào có thể bỏ mà chuyện vẫn hiểu?",
+   "viec_ve_nha": "Sửa một khung theo ý con.",
+   "hay_nham": "Chuyện mở mãi không có rắc rối. Sửa: cho rắc rối xuất hiện trước khung thứ ba.",
+   "xong_khi": "Kịch bản đủ số khung, có rắc rối và kết.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Phác trang",
+   "muc_tieu": "Con phác toàn bộ truyện bằng bút chì theo kịch bản.",
+   "khoi_dong": "Vẽ một nhân vật trong 1 phút, rồi trong 20 giây.",
+   "bai_moi": [
+    "Phác nhạt để dễ sửa.",
+    "Việc quan trọng được khung to hơn.",
+    "Chừa chỗ cho chữ trước khi vẽ hình."
+   ],
+   "luyen": {
+    "ten": "Dàn trang",
+    "lam": [
+     "Kẻ khung cho 1–2 trang.",
+     "Phác hình và chỗ đặt bong bóng.",
+     "Lật xem cả truyện có theo được không."
+    ]
+   },
+   "xem_lai": "Khung nào con cho to nhất, vì sao?",
+   "viec_ve_nha": "Phác nốt một khung còn trống.",
+   "hay_nham": "Tô màu ngay khung đầu rồi hết giờ. Sửa: phác hết mọi khung trước.",
+   "xong_khi": "Mọi khung đều có hình phác.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đi nét và thêm chữ",
+   "muc_tieu": "Con đi nét và ghi lời rõ để người khác đọc được.",
+   "khoi_dong": "Vẽ 5 đường nét đậm, nhạt, run, thẳng, cong.",
+   "bai_moi": [
+    "Đi nét những gì muốn người đọc thấy.",
+    "Chữ đủ to và cách viền bong bóng một chút.",
+    "Màu dùng ít cũng được, ví dụ một màu cho cảm xúc mạnh."
+   ],
+   "luyen": {
+    "ten": "Hoàn thiện khung",
+    "lam": [
+     "Đi nét từng khung.",
+     "Ghi lời và tiếng động.",
+     "Tô màu phần con chọn."
+    ]
+   },
+   "xem_lai": "Khung nào con ưng nhất?",
+   "viec_ve_nha": "Tô hoặc đi nét thêm một khung.",
+   "hay_nham": "Muốn làm lại từ đầu vì một nét lem. Sửa: dán mảnh giấy đè lên và vẽ lại riêng ô đó.",
+   "xong_khi": "Các khung đã đi nét, chữ đọc được.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Làm bìa",
+   "muc_tieu": "Con làm bìa có tên truyện, tên tác giả và một hình gợi tò mò.",
+   "khoi_dong": "Nhìn 3 bìa sách ở nhà, nói bìa nào khiến muốn mở.",
+   "bai_moi": [
+    "Tên truyện đặt nơi dễ thấy.",
+    "Hình bìa gợi chuyện mà không lộ kết.",
+    "Bút danh cũng được dùng thay tên thật."
+   ],
+   "luyen": {
+    "ten": "Hai bản bìa",
+    "lam": [
+     "Phác 2 kiểu bìa nhỏ.",
+     "Chọn một kiểu và làm bản lớn.",
+     "Xong khung còn dở nếu còn giờ."
+    ]
+   },
+   "xem_lai": "Bìa hứa với người đọc điều gì?",
+   "viec_ve_nha": "Nghĩ lời giới thiệu 1–2 câu cho bìa sau.",
+   "hay_nham": "Bố mẹ viết hộ tên truyện cho đẹp. Sửa: để chữ của con.",
+   "xong_khi": "Bìa có tên truyện, tên tác giả và hình.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Sửa và ra mắt truyện",
+   "muc_tieu": "Con sửa truyện rồi mời người nhà đọc.",
+   "khoi_dong": "Con đọc to truyện của mình một lần.",
+   "bai_moi": [
+    "Soát theo thứ tự: chuyện có hiểu không, lời có đúng người, rồi mới đến chính tả.",
+    "Chỉ sửa chỗ làm người đọc khó hiểu.",
+    "Con chọn ai được đọc."
+   ],
+   "luyen": {
+    "ten": "Buổi ra mắt",
+    "lam": [
+     "Con đánh dấu 2 chỗ muốn sửa và sửa.",
+     "Đóng tập.",
+     "Mỗi người đọc nói một chỗ thích và hỏi một câu."
+    ]
+   },
+   "xem_lai": "Con muốn truyện sau khác gì?",
+   "viec_ve_nha": "Ghi ngày lên tập truyện và cất vào hộp.",
+   "hay_nham": "Chữa hết lỗi bằng bút đỏ. Sửa: ghi vào giấy rời, con quyết sửa chỗ nào.",
+   "xong_khi": "Người đọc kể lại được rắc rối và cách kết của truyện.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 4,
+   "ten": "Chuyện từ ba thẻ",
+   "muc_tieu": "Con viết nháp truyện chữ từ một nhân vật, một nơi, một rắc rối.",
+   "khoi_dong": "Mỗi người nói một từ, ghép 3 từ thành một câu vui.",
+   "bai_moi": [
+    "Truyện chữ phải tả bằng lời điều tranh vẽ được.",
+    "Ý cứ viết ra trước, sửa sau.",
+    "Độ dài: 5–7 câu với 7–8 tuổi, một trang từ 9 tuổi."
+   ],
+   "luyen": {
+    "ten": "Bản nháp",
+    "lam": [
+     "Rút ba thẻ hoặc tự chọn.",
+     "Kể miệng một lần.",
+     "Viết nháp, trẻ nhỏ đọc cho người lớn chép."
+    ]
+   },
+   "xem_lai": "Đoạn nào con viết trôi nhất?",
+   "viec_ve_nha": "Nghĩ một kết thúc khác.",
+   "hay_nham": "Ngừng lại để hỏi từng chữ viết thế nào. Sửa: viết theo âm, gạch chân để xem sau.",
+   "xong_khi": "Có bản nháp đủ mở, rắc rối và kết.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 4,
+   "ten": "Đứng vào chỗ nhân vật",
+   "muc_tieu": "Con sửa truyện cho rõ nhân vật nghĩ và nói gì.",
+   "khoi_dong": "Đóng vai nhân vật, trả lời 3 câu người nhà hỏi.",
+   "bai_moi": [
+    "Tả việc làm và cảm giác thay cho chỉ nói \"bạn ấy buồn\".",
+    "Lời thoại đặt sau dấu gạch đầu dòng, mỗi người một dòng.",
+    "Từ 15 tuổi: giữ một người kể từ đầu đến cuối."
+   ],
+   "luyen": {
+    "ten": "Thêm vào bản nháp",
+    "lam": [
+     "Thêm 2 câu thoại.",
+     "Thêm một chi tiết nghe, ngửi hoặc chạm.",
+     "Đọc lại và bỏ một câu thừa."
+    ]
+   },
+   "xem_lai": "Nhân vật kia nhìn chuyện này ra sao?",
+   "viec_ve_nha": "Đọc truyện cho một người nếu con muốn.",
+   "hay_nham": "Sửa thành viết lại cả truyện. Sửa: chỉ làm 3 việc ở trên.",
+   "xong_khi": "Bản mới có lời thoại và một chi tiết giác quan.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Bài thơ nhỏ",
+   "muc_tieu": "Con viết bài thơ 4–8 dòng về một điều gần mình.",
+   "khoi_dong": "Vỗ tay theo nhịp câu nói tên từng người trong nhà.",
+   "bai_moi": [
+    "Thơ không bắt buộc có vần.",
+    "Mỗi dòng có thể giữ một hình ảnh.",
+    "Lặp một cụm từ tạo nhịp."
+   ],
+   "luyen": {
+    "ten": "Năm giác quan",
+    "lam": [
+     "Chọn một thứ, ví dụ cơn mưa.",
+     "Ghi con thấy, nghe, chạm được gì.",
+     "Xếp thành 4–8 dòng và đọc to."
+    ]
+   },
+   "xem_lai": "Dòng nào khiến con thấy rõ nhất?",
+   "viec_ve_nha": "Thêm một dòng khi gặp ý mới.",
+   "hay_nham": "Ép vần đến mất nghĩa. Sửa: giữ chữ đúng ý, bỏ vần.",
+   "xong_khi": "Có bài thơ 4–8 dòng do con đặt tên.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Nhìn lại tập sáng tác",
+   "muc_tieu": "Con hoàn chỉnh truyện chữ và nói được mình đã tiến ở đâu.",
+   "khoi_dong": "Lật lại dải truyện ở buổi 4.",
+   "bai_moi": [
+    "Xem truyện theo: ý tưởng, bố cục, giọng kể, chọn từ, câu, chính tả.",
+    "Chính tả xem sau cùng.",
+    "So với chính con, không cho điểm."
+   ],
+   "luyen": {
+    "ten": "Bản cuối",
+    "lam": [
+     "Sửa bản truyện chữ một lần cuối.",
+     "Con chọn đọc truyện hoặc thơ cho cả nhà.",
+     "Người nghe nói 2 điều mới so với lúc đầu."
+    ]
+   },
+   "xem_lai": "Con muốn sáng tác gì tiếp?",
+   "viec_ve_nha": "Gom truyện tranh, truyện chữ, thơ vào một bìa.",
+   "hay_nham": "Nói \"giỏi lắm\" chung chung. Sửa: nói rõ chỗ thích, ví dụ \"đoạn hai bạn cãi nhau nghe rất thật\".",
+   "xong_khi": "Truyện đã sửa có mở, diễn biến, kết và nằm trong tập.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Comics Rule, National Literacy Trust (Anh)",
+   "vai_tro": "chinh",
+   "link": "https://literacytrust.org.uk/resources/comics-rule/",
+   "lay_gi": "Thứ tự: khám phá, phân tích, người que, dải truyện, nhân vật, bong bóng lời, thế giới, kịch bản, làm truyện."
+  },
+  {
+   "ten": "Comics Rule, giáo án ngày 4, National Literacy Trust",
+   "vai_tro": "doi_chieu",
+   "link": "https://cdn.literacytrust.org.uk/media/documents/Summer_Writing_Chalenge_-_Comics_Rule_Lesson_Plan_Day_4.pdf",
+   "lay_gi": "Phác rồi hoàn thiện, làm bìa, tự sửa, chia sẻ."
+  },
+  {
+   "ten": "Storytelling Through Comics, Pop Culture Classroom",
+   "vai_tro": "doi_chieu",
+   "link": "https://popcultureclassroom.org/wp-content/uploads/woocommerce_uploads/2018/01/STC_workbook_2015.pdf",
+   "lay_gi": "Mỗi bài 50 phút cho 10–14 tuổi: xung đột, nhân vật, kịch bản, dàn trang."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Rodolphe Töpffer, Lambiek Comiclopedia",
+   "link": "https://www.lambiek.net/artists/t/topffer.htm"
+  }
+ ],
+ "ai_soan": "Bài tập và câu chữ từng buổi, cách chia 12 buổi truyện tranh theo các chủ đề, cả chặng 4 về truyện chữ và thơ, số phút, số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Khen một chỗ cụ thể trước, chỉ góp khi con hỏi hoặc đồng ý.",
+   "Nghỉ mắt và duỗi tay sau khoảng 20 phút vẽ, viết.",
+   "Kéo, ghim, dao rọc giấy: người lớn ngồi cạnh; trẻ nhỏ để người lớn đóng tập.",
+   "Không đưa truyện lên mạng, không ghi tên trường, địa chỉ vào truyện đem chia sẻ.",
+   "Truyện có đánh nhau, quái vật, buồn bã thường chỉ là truyện. Hỏi về nhân vật, đừng vội lo."
+  ],
+  "dung_khi": [
+   "Con cáu, xé giấy, nói mình dở: cất đồ, nghỉ, lần sau làm phần dễ hơn.",
+   "Con viết hoặc vẽ lặp lại chuyện bị hại, muốn chết hay tự làm đau: ngồi riêng hỏi nhẹ, đưa đi gặp bác sĩ hoặc người có chuyên môn ngay."
+  ],
+  "ghi_chu": "Đây là truyện của con. Đừng bắt lỗi chính tả lúc con đang nghĩ ý, và đừng đọc khi con chưa muốn đưa."
+ },
+ "kiem_nguon": "Khóa chính có 12 buổi cho khoảng 7–11 tuổi, trang giới thiệu nêu 9 chủ đề, không ghi số phút. Ba buổi làm truyện cuối lấy theo giáo án ngày 4 của cùng đơn vị. Chưa có khóa chia buổi cho thơ và cho tuổi 12–18 về truyện tranh. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,454 @@
+{
+ "ma": "GA-HD06-11-mac-dinh-1",
+ "bien_the": "HD06-11:mac_dinh",
+ "ten": "Làm người dẫn trò cho em nhỏ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con dẫn em nhỏ chơi hoặc dạy em một việc con đã làm giỏi. Con tập nói ngắn, làm mẫu chậm, khen đúng việc và đổi trò cho vừa em.",
+  "lich_su": "Đầu thế kỷ 19 ở Anh, Joseph Lancaster và Andrew Bell dùng cách cho trò lớn hơn dạy lại từng nhóm khoảng mười em nhỏ.",
+  "vi_sao": "Muốn chỉ cho em, con phải nói rõ từng bước, biết chờ và nhìn xem em đang cần gì.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đồ chơi có sẵn: bóng mềm, dây, phấn, giấy màu, khăn.",
+    "choi_voi": "Em trong nhà hoặc em hàng xóm được bố mẹ em đồng ý, luôn có người lớn gần đó."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Chuẩn bị",
+   "phut": {
+    "10–13": 5,
+    "14–18": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "10–13": 7,
+    "14–18": 10
+   }
+  },
+  {
+   "phan": "Dẫn em",
+   "phut": {
+    "10–13": 12,
+    "14–18": 20
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "10–13": 6,
+    "14–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Dẫn 1 em, trò quen, bố mẹ ngồi cạnh. Em chơi khoảng 10–15 phút."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Tự chuẩn bị trước, dẫn được 2–3 em nếu người lớn ở đó."
+  }
+ ],
+ "qua_som": "Con làm được các việc ở buổi nhìn lại cuối chặng thì sang chặng sau. Chưa được thì lặp lại trò quen thêm một tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Người dẫn nói và làm mẫu",
+   "giai_doan": "HD06-11:mac_dinh#1",
+   "muc_tieu": "Con dẫn được một trò quen bằng lời ngắn, làm mẫu chậm và khen đúng việc.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Con chơi lại với em một trò đã dẫn, người lớn ngồi gần.",
+   "xong_khi": "Con dẫn một trò 5 phút và khen em ít nhất 2 lần đúng việc."
+  },
+  {
+   "so": 2,
+   "ten": "Đổi trò cho vừa em",
+   "giai_doan": "HD06-11:mac_dinh#2",
+   "muc_tieu": "Con đổi chỗ chơi hoặc luật để em chơi được và vẫn thấy vui.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Em chọn trò đã chơi, con thử một mức dễ hơn hoặc khó hơn.",
+   "xong_khi": "Con đổi được ít nhất 2 thứ trong một trò khi thấy em khó hoặc chán."
+  },
+  {
+   "so": 3,
+   "ten": "Dẫn cả buổi",
+   "giai_doan": "HD06-11:mac_dinh#3",
+   "muc_tieu": "Con lập kế hoạch và dẫn một buổi nhỏ, ai cũng được tham gia.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Chơi tự do cùng em, con không cần dạy gì.",
+   "xong_khi": "Con dẫn trọn một buổi theo tờ kế hoạch của mình, người lớn không phải nhắc quá 2 lần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Người dẫn tốt làm gì",
+   "muc_tieu": "Con nêu được 3 điều một người dẫn tốt làm.",
+   "khoi_dong": "Con kể về một người từng dạy mình mà mình thích học cùng.",
+   "bai_moi": [
+    "Người dẫn tốt chuẩn bị trước, nói rõ, để ý từng người.",
+    "Dẫn không phải là ra lệnh hay thắng em.",
+    "Người lớn vẫn trông em, con có thể gọi bất cứ lúc nào."
+   ],
+   "luyen": {
+    "ten": "Tập với bố mẹ",
+    "lam": [
+     "Con cùng bố mẹ ghi 3 điều người dẫn tốt làm lên giấy.",
+     "Bố mẹ đóng vai em, con rủ chơi một trò.",
+     "Con dẫn em thật chơi một trò em đã biết trong vài phút."
+    ]
+   },
+   "xem_lai": "Con làm được điều nào trong 3 điều?",
+   "viec_ve_nha": "Quan sát em chơi 5 phút, nói với bố mẹ em thích gì.",
+   "hay_nham": "Giành phần chơi của em. Sửa: con đưa đồ cho em, đứng bên cạnh.",
+   "xong_khi": "Con nói được 3 điều và em tham gia trò chơi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Một trò năm phút",
+   "muc_tieu": "Con tự chọn trò và dẫn đủ ba phần: mở đầu, chơi, kết thúc.",
+   "khoi_dong": "Con chọn 1 trong 3 trò, giải thích vì sao hợp tuổi em.",
+   "bai_moi": [
+    "Mở đầu bằng cách gọi tên em và nói sắp chơi gì.",
+    "Kết thúc rõ ràng: báo trước còn một lượt, rồi cùng cất đồ."
+   ],
+   "luyen": {
+    "ten": "Dẫn đủ ba phần",
+    "lam": [
+     "Con chuẩn bị đồ và chỗ chơi, bố mẹ kiểm an toàn.",
+     "Con dẫn trò 5 phút.",
+     "Con cùng em cất đồ."
+    ]
+   },
+   "xem_lai": "Phần nào em theo tốt nhất?",
+   "viec_ve_nha": "Chơi lại trò đó một lần trong tuần.",
+   "hay_nham": "Dừng đột ngột khiến em khóc. Sửa: báo trước \"còn một lượt nữa\".",
+   "xong_khi": "Trò có đủ mở đầu, chơi, kết thúc.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Nói ngắn, làm mẫu chậm",
+   "muc_tieu": "Con giải thích một trò bằng tối đa 3 câu ngắn kèm làm mẫu.",
+   "khoi_dong": "Bố mẹ con đổi vai, bố mẹ giải thích thật dài để con thấy khó.",
+   "bai_moi": [
+    "Ngồi ngang tầm mắt em, gọi tên em trước khi nói.",
+    "Mỗi câu một việc, làm mẫu chậm ngay khi nói.",
+    "Nhờ em làm thử để biết em đã hiểu chưa."
+   ],
+   "luyen": {
+    "ten": "Ba câu",
+    "lam": [
+     "Con viết hoặc nói nháp 3 câu giải thích.",
+     "Con làm mẫu chậm cho em xem 2 lần.",
+     "Em làm thử, con chơi cùng."
+    ]
+   },
+   "xem_lai": "Câu nào em chưa hiểu? Nói lại thế nào?",
+   "viec_ve_nha": "Tập giải thích một trò cho bố mẹ bằng 3 câu.",
+   "hay_nham": "Nói to hơn khi em không hiểu. Sửa: đổi từ dễ hơn và làm lại bằng tay.",
+   "xong_khi": "Em làm thử được một lượt sau lời giải thích.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1: khen và chờ",
+   "muc_tieu": "Con khen đúng việc và chờ khi em làm sai.",
+   "khoi_dong": "Con đổi câu \"giỏi quá\" thành câu nói rõ em làm được gì.",
+   "bai_moi": [
+    "Khen việc thấy được: \"Em ném trúng rổ rồi\", \"Em chờ đến lượt rồi\".",
+    "Em làm sai thì đếm thầm đến 5 rồi mới giúp."
+   ],
+   "luyen": {
+    "ten": "Buổi dẫn có người xem",
+    "lam": [
+     "Con dẫn một trò 5 phút, bố mẹ chỉ quan sát.",
+     "Con khen ít nhất 2 lần đúng việc.",
+     "Sau buổi, bố mẹ kể 2 điều con làm được so với buổi 1."
+    ]
+   },
+   "xem_lai": "Lúc em làm sai, con đã làm gì?",
+   "viec_ve_nha": "Nói một lời khen đúng việc với một người trong nhà.",
+   "hay_nham": "Làm hộ em cho nhanh. Sửa: hỏi \"em muốn anh chị chỉ lại không\".",
+   "xong_khi": "Có 2 lời khen đúng việc và con không giành làm hộ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Đổi chỗ chơi",
+   "muc_tieu": "Con đổi khoảng cách hoặc độ rộng sân để trò dễ hơn hay khó hơn.",
+   "khoi_dong": "Con và bố mẹ ném khăn vào rổ từ 1 mét rồi 3 mét.",
+   "bai_moi": [
+    "Muốn dễ hơn thì đứng gần, làm đích to hơn.",
+    "Muốn khó hơn thì lùi xa một bước.",
+    "Vạch mép sân bằng phấn hoặc dép để em biết chỗ dừng."
+   ],
+   "luyen": {
+    "ten": "Ba vạch",
+    "lam": [
+     "Con vạch 3 mức: gần, vừa, xa.",
+     "Em chọn vạch và ném 5 lần.",
+     "Con mời em lùi một vạch khi em trúng 3 lần."
+    ]
+   },
+   "xem_lai": "Em vui nhất ở vạch nào?",
+   "viec_ve_nha": "Nghĩ một trò khác có thể đổi khoảng cách.",
+   "hay_nham": "Để vạch quá xa cho \"ra trò\". Sửa: bắt đầu ở mức em làm được ngay.",
+   "xong_khi": "Con đổi khoảng cách theo em ít nhất một lần.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Chỗ chơi an toàn cho nhiều tuổi",
+   "muc_tieu": "Con tự soát chỗ chơi và chỉ ra 3 mối nguy trước khi dẫn.",
+   "khoi_dong": "Đi một vòng chỗ chơi, thi tìm đồ có thể làm vấp.",
+   "bai_moi": [
+    "Soát dưới chân, xung quanh, trên đầu.",
+    "Em càng nhỏ càng cần chỗ trống và đồ to, mềm.",
+    "Giao hẹn một hiệu lệnh \"đứng yên\"."
+   ],
+   "luyen": {
+    "ten": "Soát rồi chơi",
+    "lam": [
+     "Con chỉ 3 mối nguy, cùng bố mẹ dọn.",
+     "Con tập hiệu lệnh \"đứng yên\" với em 3 lần.",
+     "Con dẫn một trò đi, chạy chậm trong chỗ vừa dọn."
+    ]
+   },
+   "xem_lai": "Còn chỗ nào con chưa nghĩ tới?",
+   "viec_ve_nha": "Chỉ cho bố mẹ một chỗ trong nhà em hay vấp.",
+   "hay_nham": "Chơi đuổi bắt trên sàn trơn. Sửa: đổi sang đi như rùa hoặc chuyển chỗ khác.",
+   "xong_khi": "Con soát chỗ trước khi em vào và em dừng theo hiệu lệnh.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đổi luật cho vừa sức",
+   "muc_tieu": "Con bớt hoặc thêm một luật khi thấy em rối hay chán.",
+   "khoi_dong": "Đoán mặt: bố mẹ làm mặt chán, mệt, sợ, con gọi tên.",
+   "bai_moi": [
+    "Em rối thì bớt một luật.",
+    "Em chán thì thêm một việc nhỏ, ví dụ vỗ tay trước khi ném.",
+    "Báo em biết luật mới và làm mẫu lại."
+   ],
+   "luyen": {
+    "ten": "Một trò hai mức",
+    "lam": [
+     "Con nghĩ mức dễ và mức khó của một trò.",
+     "Con bắt đầu ở mức dễ, nhìn mặt em.",
+     "Con đổi mức và hỏi em thích mức nào."
+    ]
+   },
+   "xem_lai": "Dấu hiệu nào cho con biết cần đổi?",
+   "viec_ve_nha": "Ghi 3 dấu hiệu em chán hoặc mệt.",
+   "hay_nham": "Đổi luật liên tục làm em rối. Sửa: mỗi lần chỉ đổi một thứ.",
+   "xong_khi": "Con đổi một luật đúng lúc và em làm theo được.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Nhìn lại chặng 2: hai trò liền nhau",
+   "muc_tieu": "Con dẫn 2 trò liền nhau và tự chỉnh khi cần.",
+   "khoi_dong": "Con nói trước kế hoạch: trò nào, ở đâu, khi nào gọi bố mẹ.",
+   "bai_moi": [
+    "Trò vận động trước, trò ngồi yên sau để em dịu lại.",
+    "Chuyển trò bằng một câu ngắn và một việc, như \"cùng cất bóng\"."
+   ],
+   "luyen": {
+    "ten": "Buổi nhỏ",
+    "lam": [
+     "Con chuẩn bị đồ cho cả hai trò.",
+     "Con dẫn, bố mẹ quan sát và không nhắc trừ khi nguy hiểm.",
+     "Bố mẹ kể con đã đổi gì cho vừa em."
+    ]
+   },
+   "xem_lai": "Trò nào cần sửa cho lần sau?",
+   "viec_ve_nha": "Hỏi em thích trò nào hơn.",
+   "hay_nham": "Quên đồ phải chạy đi tìm, bỏ em chờ. Sửa: bày đủ đồ trước khi gọi em.",
+   "xong_khi": "Hai trò diễn ra liền nhau và con đổi ít nhất 2 thứ khi cần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Ai cũng được chơi",
+   "muc_tieu": "Con chia lượt để mỗi người chơi đều được tham gia.",
+   "khoi_dong": "Con kể một lần mình bị đứng ngoài và thấy thế nào, nếu muốn.",
+   "bai_moi": [
+    "Chia lượt theo vòng, đổi vai người ném, người nhặt.",
+    "Em nhút nhát được đứng xem trước, mời nhẹ, không ép.",
+    "Không chọn đội kiểu để một em bị chọn cuối."
+   ],
+   "luyen": {
+    "ten": "Trò theo vòng",
+    "lam": [
+     "Con chọn trò cho ít nhất 2 người, có thể kéo bố mẹ vào chơi.",
+     "Con xếp thứ tự lượt bằng đếm số hoặc bốc giấy.",
+     "Con giao cho mỗi người một việc."
+    ]
+   },
+   "xem_lai": "Có ai phải chờ quá lâu không?",
+   "viec_ve_nha": "Nghĩ một việc cho người không muốn chạy nhảy.",
+   "hay_nham": "Chỉ chơi với em nhanh nhẹn. Sửa: đếm lượt của từng người.",
+   "xong_khi": "Mỗi người có ít nhất 3 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Dạy em một việc con giỏi",
+   "muc_tieu": "Con chia một việc thành 3 bước và dạy từng bước.",
+   "khoi_dong": "Con chọn việc đã giỏi, như gấp thuyền giấy hay buộc dây giày.",
+   "bai_moi": [
+    "Làm mẫu, rồi làm cùng, rồi để em tự làm.",
+    "Góp ý một chỗ mỗi lần: điều đã được, rồi điều thử khác.",
+    "Em mệt thì dừng ở bước đã làm được."
+   ],
+   "luyen": {
+    "ten": "Ba bước",
+    "lam": [
+     "Con viết hoặc vẽ 3 bước.",
+     "Con dạy theo làm mẫu, làm cùng, em tự làm.",
+     "Con nói một câu góp ý không chê."
+    ]
+   },
+   "xem_lai": "Bước nào khó dạy nhất? Vì sao?",
+   "viec_ve_nha": "Cho em làm lại bước đã được một lần.",
+   "hay_nham": "Nói \"sai rồi\" rồi cầm tay sửa. Sửa: nói \"thử gấp góc này vào giữa\" và đợi em.",
+   "xong_khi": "Em tự làm được ít nhất một bước.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Đổi đồ dùng và lập kế hoạch",
+   "muc_tieu": "Con đổi một đồ dùng cho hợp em và viết kế hoạch một buổi.",
+   "khoi_dong": "Thử ném bóng giấy, khăn cuộn và bóng mềm xem cái nào dễ bắt.",
+   "bai_moi": [
+    "Đồ to, mềm, chậm thì dễ hơn cho em nhỏ.",
+    "Kế hoạch gồm: mở đầu, 2–3 trò, kết thúc, đồ cần, lúc gọi người lớn."
+   ],
+   "luyen": {
+    "ten": "Tờ kế hoạch",
+    "lam": [
+     "Con chọn đồ dùng cho từng trò.",
+     "Con viết hoặc vẽ kế hoạch một trang.",
+     "Con tập dẫn nhanh với bố mẹ và sửa một chỗ."
+    ]
+   },
+   "xem_lai": "Nếu em không thích trò đầu thì con làm gì?",
+   "viec_ve_nha": "Chuẩn bị sẵn đồ vào một túi.",
+   "hay_nham": "Xếp quá nhiều trò. Sửa: giữ 2–3 trò em biết ít nhất một.",
+   "xong_khi": "Có tờ kế hoạch đủ mục và túi đồ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Nhìn lại chặng 3: buổi của con",
+   "muc_tieu": "Con dẫn trọn buổi theo kế hoạch và tự nhìn lại.",
+   "khoi_dong": "Con đọc kế hoạch và nhắc khi nào phải gọi người lớn.",
+   "bai_moi": [
+    "Trong buổi, nhìn xem em mệt, sợ hay chưa hiểu để đổi.",
+    "Sau buổi, tự hỏi: gì ổn, vì sao, lần sau đổi gì."
+   ],
+   "luyen": {
+    "ten": "Dẫn thật",
+    "lam": [
+     "Con dẫn cả buổi, người lớn ở gần.",
+     "Con cất đồ cùng em và chào kết thúc.",
+     "Con và bố mẹ cùng kể điều khác so với buổi 1, không cho điểm."
+    ]
+   },
+   "xem_lai": "Dạy người khác khó nhất ở chỗ nào?",
+   "viec_ve_nha": "Vẽ hoặc viết một điều muốn thử lần sau.",
+   "hay_nham": "Cố làm hết kế hoạch khi em đã mệt. Sửa: bỏ trò giữa, chuyển sang phần kết.",
+   "xong_khi": "Buổi có mở đầu, trò chơi, kết thúc và con nêu được 1 điều sẽ đổi.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Leadership, Year 6, Oak National Academy",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/curriculum/physical-education-primary/units/outdoor-adventurous-activities-leadership",
+   "lay_gi": "Thứ tự: người dẫn tốt, giao tiếp, đổi chỗ chơi, đổi việc làm, tổ chức người chơi, đổi đồ dùng."
+  },
+  {
+   "ten": "Growing Leaders, Sport New Zealand",
+   "vai_tro": "doi_chieu",
+   "link": "https://sportnz.org.nz/media/2200/growing-leaders-1-7-physical-activity-in-playground-1.pdf",
+   "lay_gi": "Buổi dẫn khoảng 30 phút, chuẩn bị giờ, dẫn nhóm nhỏ, tự nhìn lại."
+  },
+  {
+   "ten": "Young Leaders Module A, Scouts (Anh)",
+   "vai_tro": "doi_chieu",
+   "link": "https://cms.scouts.org.uk/media/12110/esyl-preparing-to-lead-delivery-book-sept-2020.pdf",
+   "lay_gi": "Người dẫn nhỏ tuổi không ở một mình với trẻ, lo ngại thì báo người lớn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Monitorial system, EBSCO Research Starters",
+   "link": "https://www.ebsco.com/research-starters/education/monitorial-system-education"
+  }
+ ],
+ "ai_soan": "Các trò và bài tập cụ thể, việc dẫn em nhỏ trong nhà, buổi nhìn lại, chia tuổi, số phút, số tuần và phần an toàn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không để con ở một mình trông em, dù chỉ một lúc.",
+   "Con không tắm, thay đồ, đưa đi vệ sinh, cho uống thuốc thay người lớn.",
+   "Với em dưới 3 tuổi, cất đồ nhỏ, bóng bay, dây dài. Người lớn ngồi sát.",
+   "Dọn chỗ chơi: tránh đường xe, ao hồ, cầu thang, bếp, ổ điện.",
+   "Không đánh, dọa hay ép em. Em muốn dừng thì dừng."
+  ],
+  "dung_khi": [
+   "Em ngã đau, đập đầu, khó thở, bất tỉnh hay hóc: gọi người lớn ngay, gọi 115.",
+   "Em khóc, sợ hoặc hai đứa giằng co: tách ra, người lớn tiếp quản.",
+   "Con cáu, mệt hoặc không muốn làm nữa: cho con nghỉ, không ép."
+  ],
+  "ghi_chu": "Người lớn vẫn là người trông em và chịu trách nhiệm. Con chỉ dẫn trò, người lớn ở chỗ nhìn và nghe thấy được."
+ },
+ "kiem_nguon": "Khóa chính của Oak có 6 bài cho lớp 6 ở Anh (10–11 tuổi), dạy dẫn trò cho bạn cùng lớp, trang không ghi số phút. Mỗi bài tách thành 2 buổi và chuyển sang dẫn em nhỏ. Đã mở ngày 02/01/2027. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

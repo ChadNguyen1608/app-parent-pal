@@ -1,0 +1,472 @@
+{
+ "ma": "GA-HD04-05-mac-dinh-1",
+ "bien_the": "HD04-05:mac_dinh",
+ "ten": "Lập trình không máy tính, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con viết hoặc nói các bước để một người đóng vai robot làm theo. Chơi bằng giấy, thẻ mũi tên và ô vuông trên sàn.",
+  "lich_su": "Giáo sư Tim Bell ở Đại học Canterbury (New Zealand) phát triển CS Unplugged, bộ trò chơi học khoa học máy tính không cần máy.",
+  "vi_sao": "Con tập nói rõ từng bước, đoán trước kết quả và tìm chỗ sai mà không cần màn hình.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy, bút, thẻ mũi tên tự vẽ, băng dính giấy dán ô trên sàn, vài đồ chơi nhỏ làm đích.",
+    "choi_voi": "Bố mẹ, anh chị em, 2–4 người."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–6": 4,
+    "7–8": 5,
+    "9–10": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–6": 4,
+    "7–8": 5,
+    "9–10": 6
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–6": 9,
+    "7–8": 11,
+    "9–10": 14
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "5–6": 3,
+    "7–8": 4,
+    "9–10": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 6,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Lưới 3 x 3, dùng hình mũi tên, không cần biết đọc."
+  },
+  {
+   "tu": 7,
+   "den": 8,
+   "phut": 25,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Lưới 4 x 4, con tự vẽ thẻ, dùng \"lặp lại\"."
+  },
+  {
+   "tu": 9,
+   "den": 10,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Lưới 5 x 5, con viết lệnh để người khác làm theo."
+  }
+ ],
+ "qua_som": "Con làm đúng buổi kiểm tra ngay thì sang chặng sau. Chưa được thì chơi lại với lưới nhỏ hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Ra lệnh theo thứ tự",
+   "giai_doan": "HD04-05:mac_dinh#1",
+   "muc_tieu": "Con đưa được \"robot\" tới đích bằng chuỗi lệnh đúng thứ tự.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Giấu một món đồ, con ra lệnh cho bố mẹ đi tìm.",
+   "xong_khi": "Con xếp đúng ít nhất 4 thẻ lệnh và tìm ra 1 bước sai."
+  },
+  {
+   "so": 2,
+   "ten": "Tô ô, sửa lỗi và lặp lại",
+   "giai_doan": "HD04-05:mac_dinh#2",
+   "muc_tieu": "Con viết lệnh bằng ký hiệu, sửa được lỗi và dùng lệnh lặp.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Nghĩ điệu nhảy có đoạn lặp và ghi lại bằng hình.",
+   "xong_khi": "Con viết được lệnh có \"lặp lại 3 lần\" và chạy đúng."
+  },
+  {
+   "so": 3,
+   "ten": "Sự kiện, điều kiện và việc lớn",
+   "giai_doan": "HD04-05:mac_dinh#3",
+   "muc_tieu": "Con dùng \"khi…\" và \"nếu… thì…\" rồi tự thiết kế một trò chơi lệnh.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Chơi lại trò con tự nghĩ, đổi luật cho khó hơn.",
+   "xong_khi": "Con làm một trò có 2 luật \"nếu… thì…\" để người nhà chơi được."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Bản đồ mũi tên",
+   "muc_tieu": "Con đưa một đồ chơi qua ô giấy bằng mũi tên.",
+   "khoi_dong": "Bố mẹ chỉ hướng, con bước theo: lên, xuống, trái, phải.",
+   "bai_moi": [
+    "Mỗi mũi tên là một lệnh, đi đúng một ô.",
+    "Lệnh làm từ trái sang phải, từng cái một.",
+    "Nghĩ cả đường trước, rồi mới cho đi."
+   ],
+   "luyen": {
+    "ten": "Đường tới kẹo giấy",
+    "lam": [
+     "Vẽ lưới, đặt đồ chơi ở một góc, đích ở góc khác.",
+     "Con xếp thẻ mũi tên thành hàng.",
+     "Bố mẹ di đồ chơi đúng theo thẻ. Từ 7 tuổi thêm một ô chướng ngại."
+    ]
+   },
+   "xem_lai": "Nếu đổi chỗ hai thẻ thì đồ chơi tới đâu?",
+   "viec_ve_nha": "Vẽ một đường mới cho bố mẹ thử.",
+   "hay_nham": "Đẩy đồ chơi trước khi xếp xong thẻ. Sửa: xếp hết hàng thẻ rồi mới bắt đầu đi.",
+   "xong_khi": "Đồ chơi tới đích đúng theo hàng thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bố mẹ là robot",
+   "muc_tieu": "Con điều khiển người thật bằng 3 loại lệnh: tiến, quay trái, quay phải.",
+   "khoi_dong": "Trò \"làm đúng như nói\": vỗ tay 2 lần, dậm chân 1 lần.",
+   "bai_moi": [
+    "Robot chỉ làm đúng điều được nói, không đoán thêm.",
+    "Quay là đổi hướng mặt, chưa bước đi.",
+    "Trái, phải tính theo phía của robot."
+   ],
+   "luyen": {
+    "ten": "Robot trên sàn",
+    "lam": [
+     "Dán lưới trên sàn, đặt một đích.",
+     "Con nói từng lệnh, bố mẹ làm thật đúng từng chữ.",
+     "Đổi vai: con làm robot. Bé 5–6 tuổi dán giấy màu ở tay trái để nhớ."
+    ]
+   },
+   "xem_lai": "Câu nào robot không hiểu, nói lại thế nào cho rõ?",
+   "viec_ve_nha": "Ra 5 lệnh cho một người trong nhà làm theo.",
+   "hay_nham": "Nói \"đi ra kia\". Sửa: đổi thành số bước và hướng quay.",
+   "xong_khi": "Robot tới đích chỉ bằng ba loại lệnh.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Thuật toán của việc hằng ngày",
+   "muc_tieu": "Con xếp đúng thứ tự các bước của một việc quen thuộc.",
+   "khoi_dong": "Bố mẹ kể sai thứ tự chuyện đi ngủ, con bắt lỗi.",
+   "bai_moi": [
+    "Thuật toán là danh sách bước để làm xong một việc.",
+    "Có bước phải đứng trước: lấy kem rồi mới đánh răng."
+   ],
+   "luyen": {
+    "ten": "Thẻ việc buổi sáng",
+    "lam": [
+     "Con vẽ mỗi việc một thẻ: dậy, đánh răng, thay đồ, ăn sáng.",
+     "Xếp thẻ, bố mẹ diễn lại đúng theo thứ tự đó.",
+     "Từ 7 tuổi: viết 8 bước để trồng một hạt đậu hoặc rót cốc nước."
+    ]
+   },
+   "xem_lai": "Bước nào đổi chỗ được, bước nào không?",
+   "viec_ve_nha": "Dán thẻ buổi sáng lên tường và làm theo.",
+   "hay_nham": "Bỏ bước vì tưởng ai cũng biết. Sửa: để bố mẹ làm đúng từng thẻ, con thấy thiếu gì thì thêm.",
+   "xong_khi": "Người khác làm theo thẻ mà không cần hỏi thêm.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự ra lệnh, làm theo lệnh và bắt được một lỗi.",
+   "khoi_dong": "Con chọn vai trước và nhắc luật của robot.",
+   "bai_moi": [
+    "Dò lỗi: đọc từng lệnh, dùng ngón tay đi theo.",
+    "Sửa đúng lệnh sai, giữ các lệnh còn lại."
+   ],
+   "luyen": {
+    "ten": "Bốn nhiệm vụ nhỏ",
+    "lam": [
+     "Xếp đúng 4 thẻ việc buổi sáng.",
+     "Ra lệnh từng bước cho bố mẹ tới đích. Con làm đúng 5 lệnh bố mẹ đọc.",
+     "Bố mẹ cố ý đặt sai một thẻ, con tìm và sửa.",
+     "Từ 7 tuổi: viết 8–10 bước cho một việc. Từ 9 tuổi: đưa cho người khác làm theo."
+    ]
+   },
+   "xem_lai": "Con tìm ra bước sai bằng cách nào?",
+   "viec_ve_nha": "Kể cho một người nghe thuật toán là gì.",
+   "hay_nham": "Xóa cả hàng lệnh khi sai. Sửa: chỉ thay đúng thẻ sai rồi chạy lại từ đầu.",
+   "xong_khi": "Con làm được cả 3 việc đầu, bố mẹ chỉ nhắc nhiều nhất 1 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Lập trình trên giấy kẻ ô",
+   "muc_tieu": "Con viết ký hiệu để người khác tô ra đúng hình.",
+   "khoi_dong": "Vẽ theo lời: bố mẹ tả một hình đơn giản, con vẽ.",
+   "bai_moi": [
+    "Quy ước chung: mũi tên để sang ô, dấu X để tô ô.",
+    "Bắt đầu luôn ở ô góc trên bên trái.",
+    "Hai người phải hiểu ký hiệu giống nhau."
+   ],
+   "luyen": {
+    "ten": "Hình bí mật",
+    "lam": [
+     "Con vẽ hình trên lưới 3 x 3 hoặc 4 x 4, giấu đi.",
+     "Viết ký hiệu, đưa bố mẹ tô.",
+     "So hai hình. Từ 9 tuổi dùng lưới 5 x 5."
+    ]
+   },
+   "xem_lai": "Hai hình khác nhau ở ô nào, do lệnh nào?",
+   "viec_ve_nha": "Làm một hình bí mật tặng người nhà.",
+   "hay_nham": "Quên mũi tên chuyển ô nên tô chồng. Sửa: đọc lệnh và đặt ngón tay theo từng ký hiệu.",
+   "xong_khi": "Bố mẹ tô ra đúng hình gốc.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Tiếp sức viết lệnh và bắt lỗi",
+   "muc_tieu": "Con đọc lệnh của người khác, tìm và sửa chỗ hỏng.",
+   "khoi_dong": "Xem lại một hình ở buổi trước, đọc to ký hiệu.",
+   "bai_moi": [
+    "Lỗi trong chương trình là chuyện bình thường.",
+    "Mỗi lượt được thêm một ký hiệu hoặc xóa một ký hiệu sai."
+   ],
+   "luyen": {
+    "ten": "Tiếp sức",
+    "lam": [
+     "Bố mẹ đưa một hình mẫu.",
+     "Hai người thay nhau chạy tới bàn, mỗi lượt viết một ký hiệu.",
+     "Xong thì chạy thử, tìm lỗi đầu tiên, sửa.",
+     "Đi bộ nhanh, không chạy nếu nhà chật."
+    ]
+   },
+   "xem_lai": "Đọc lại lệnh người trước giúp gì?",
+   "viec_ve_nha": "Tìm một \"lỗi\" trong việc hằng ngày, ví dụ quên mang bình nước.",
+   "hay_nham": "Viết tiếp mà không đọc phần đã có. Sửa: chỉ tay đọc lại từ đầu rồi mới thêm.",
+   "xong_khi": "Con sửa được một lỗi và hình ra đúng.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Vòng lặp",
+   "muc_tieu": "Con rút các lệnh giống nhau thành \"lặp lại\".",
+   "khoi_dong": "Nhảy theo: vỗ, vỗ, xoay, làm 3 lần.",
+   "bai_moi": [
+    "Lặp lại giúp viết ngắn hơn cho cùng một việc.",
+    "Ghi rõ lặp mấy lần và lặp những lệnh nào.",
+    "Dùng ngoặc hoặc khung để gom các lệnh được lặp."
+   ],
+   "luyen": {
+    "ten": "Rút gọn",
+    "lam": [
+     "Viết điệu nhảy dài bằng hình.",
+     "Khoanh đoạn giống nhau, ghi số lần.",
+     "Từ 9 tuổi: so hai cách viết, đếm xem cách nào ít thẻ hơn."
+    ]
+   },
+   "xem_lai": "Đoạn nào lặp được, đoạn nào không?",
+   "viec_ve_nha": "Tìm một việc lặp trong ngày, ví dụ chải răng.",
+   "hay_nham": "Gom cả lệnh chỉ làm một lần vào khung lặp. Sửa: diễn thử từng lượt xem có thừa động tác.",
+   "xong_khi": "Điệu nhảy viết gọn mà diễn vẫn giống bản dài.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con viết chương trình có lặp, chạy thử và sửa tới khi đúng.",
+   "khoi_dong": "Con giải thích ký hiệu của mình cho bố mẹ.",
+   "bai_moi": [
+    "Đoán kết quả trước khi chạy.",
+    "Chạy sai thì sửa một chỗ rồi chạy lại."
+   ],
+   "luyen": {
+    "ten": "Đường cầu thang trên sàn",
+    "lam": [
+     "Đặt đích chéo góc, đường đi giống bậc thang.",
+     "Con viết lệnh, nói trước robot sẽ dừng ở đâu.",
+     "Bé 5–6 tuổi chỉ cần lặp một lệnh \"tiến\". Từ 7 tuổi lặp cả cụm lệnh.",
+     "Chạy thử và sửa tới khi tới đích."
+    ]
+   },
+   "xem_lai": "Điều con đoán có đúng không?",
+   "viec_ve_nha": "Vẽ một hoa văn lặp cho khăn hoặc thiệp.",
+   "hay_nham": "Đếm sai số lần lặp. Sửa: xòe ngón tay, mỗi lượt gập một ngón.",
+   "xong_khi": "Robot tới đích bằng chương trình có lặp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Nút bấm thần kỳ",
+   "muc_tieu": "Con gắn hành động vào một việc xảy ra.",
+   "khoi_dong": "Bố mẹ vỗ tay thì con đứng, gõ bàn thì con ngồi.",
+   "bai_moi": [
+    "Sự kiện là tín hiệu làm một việc bắt đầu.",
+    "Không biết trước lúc nào sự kiện xảy ra."
+   ],
+   "luyen": {
+    "ten": "Điều khiển từ xa bằng giấy",
+    "lam": [
+     "Vẽ bảng có 3 nút màu.",
+     "Con ghi mỗi nút làm gì.",
+     "Người kia bấm bất kỳ, \"robot\" làm theo.",
+     "Từ 7 tuổi: một nút làm hai việc lặp lại."
+    ]
+   },
+   "xem_lai": "Đồ nào ở nhà chỉ chạy khi được bấm?",
+   "viec_ve_nha": "Kể 3 sự kiện trong ngày, ví dụ chuông báo thức.",
+   "hay_nham": "Làm hành động khi chưa ai bấm. Sửa: đứng yên chờ, thấy tín hiệu mới làm.",
+   "xong_khi": "Con làm đúng 8 lần bấm liên tiếp theo bảng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Nếu thì, không thì",
+   "muc_tieu": "Con chơi theo luật có hai nhánh.",
+   "khoi_dong": "Trò \"nếu trời mưa thì che đầu, không thì đội mũ\".",
+   "bai_moi": [
+    "Điều kiện là câu hỏi trả lời được đúng hay sai.",
+    "Đúng thì làm việc này, sai thì làm việc kia."
+   ],
+   "luyen": {
+    "ten": "Thẻ may rủi",
+    "lam": [
+     "Làm 10 thẻ hai màu đỏ, xanh.",
+     "Luật: nếu thẻ đỏ thì con được 1 điểm, không thì bố mẹ được.",
+     "Lật từng thẻ, làm đúng luật.",
+     "Từ 9 tuổi: ghi số lên thẻ, thêm nhánh \"không thì nếu số lớn hơn 5\"."
+    ]
+   },
+   "xem_lai": "Đổi luật thì ai được nhiều điểm hơn?",
+   "viec_ve_nha": "Nói 2 câu \"nếu… thì…\" về việc ở nhà.",
+   "hay_nham": "Làm cả hai nhánh. Sửa: hỏi câu điều kiện trước, rồi chỉ chọn một.",
+   "xong_khi": "Con áp đúng luật cho cả 10 thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chia việc lớn thành việc nhỏ",
+   "muc_tieu": "Con tách một nhiệm vụ thành 3 phần và lên kế hoạch trò chơi.",
+   "khoi_dong": "Dọn bàn học gồm những việc nhỏ nào? Kể ra.",
+   "bai_moi": [
+    "Việc lớn dễ làm hơn khi chia thành phần.",
+    "Làm và thử từng phần rồi mới ghép."
+   ],
+   "luyen": {
+    "ten": "Thiết kế trò giải cứu",
+    "lam": [
+     "Con chọn câu chuyện, ví dụ đưa thú bông về nhà.",
+     "Chia 3 phần: đi tới, nhặt đồ, quay về.",
+     "Viết lệnh và thử từng phần.",
+     "Thêm một luật \"nếu gặp ghế thì rẽ\"."
+    ]
+   },
+   "xem_lai": "Phần nào hay hỏng nhất?",
+   "viec_ve_nha": "Chuẩn bị thẻ và đồ cho buổi cuối.",
+   "hay_nham": "Viết một hàng lệnh rất dài rồi mới thử. Sửa: xong mỗi phần thì chạy ngay.",
+   "xong_khi": "Ba phần đều chạy được riêng.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: trò chơi của con",
+   "muc_tieu": "Con ghép lại thành trò chơi, người khác chơi được theo bản viết.",
+   "khoi_dong": "Đọc lại luật và ký hiệu.",
+   "bai_moi": [
+    "Chương trình tốt thì người khác đọc và làm theo được.",
+    "Nghe người chơi nói chỗ khó hiểu rồi sửa."
+   ],
+   "luyen": {
+    "ten": "Mời cả nhà chơi",
+    "lam": [
+     "Ghép 3 phần thành một hàng lệnh.",
+     "Bé 5–6 tuổi: ra lệnh 5 bước, sửa 1 lỗi.",
+     "Từ 7 tuổi: dùng \"lặp lại\" và \"nếu… thì…\".",
+     "Từ 9 tuổi: đưa bản viết cho người khác làm, so 2 cách và chọn cách ngắn hơn."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, giờ con ra lệnh khác thế nào?",
+   "viec_ve_nha": "Dạy trò này cho một người bạn hoặc người thân.",
+   "hay_nham": "Nhắc miệng thay cho bản viết. Sửa: im lặng xem, chỗ nào người chơi kẹt thì viết thêm.",
+   "xong_khi": "Người chơi tới đích theo bản viết của con.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "CS Fundamentals, bài không máy tính, Code.org",
+   "vai_tro": "chinh",
+   "link": "https://code.org/curriculum/docs/k-5/complete.pdf",
+   "lay_gi": "Thứ tự: bản đồ, di chuyển, thuật toán, giấy ô, tiếp sức, lặp, sự kiện, điều kiện. Thời lượng mỗi bài."
+  },
+  {
+   "ten": "Unplugged CS, San Francisco Unified School District",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.sfusd.edu/es/node/16700",
+   "lay_gi": "Chuỗi động tác bằng ký hiệu, chia việc thành phần, bài 30–35 phút."
+  },
+  {
+   "ten": "Kidbots, CS Unplugged",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.csunplugged.org/en/topics/kidbots/unit-plan/",
+   "lay_gi": "Trò điều khiển \"robot người\" theo nhóm tuổi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Tim Bell, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Tim_Bell_(computer_scientist)"
+  }
+ ],
+ "ai_soan": "Trò chơi cụ thể, lưới, mức theo tuổi, buổi chia việc, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Lưới ô dán trên sàn phẳng, xa cầu thang, góc bàn, bếp.",
+   "Đi chân trần hoặc dép không trơn, không đi tất trên sàn gạch.",
+   "Robot không làm lệnh nguy hiểm như trèo, nhảy khỏi ghế, chạy.",
+   "Kéo dùng loại đầu tròn.",
+   "Đây là trò chơi. Không biến thành bài tập, không hối con."
+  ],
+  "dung_khi": [
+   "Con trượt ngã đau, đập đầu: dừng, xem kỹ. Bất tỉnh, nôn, khó thở thì gọi 115.",
+   "Con cáu vì lệnh sai nhiều lần: bớt ô, đổi vai cho con làm robot.",
+   "Anh chị em cãi nhau về lượt: nghỉ, thống nhất lượt rồi chơi tiếp."
+  ],
+  "ghi_chu": "Trò này đi lại trên sàn. Dọn lối, và nếu \"robot\" nhắm mắt thì bố mẹ đi sát bên."
+ },
+ "kiem_nguon": "Khóa chính có bài không máy tính, ghi 15–30 phút; cấp đầu cho 4–6 tuổi, bài cấp hai không đọc thấy tuổi. Ghép hai cấp đầu thành 12 buổi, bỏ bài không hợp chủ đề. Mới đọc được một phần file. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}
