@@ -1,0 +1,453 @@
+{
+ "ma": "GA-HD01-24-mac-dinh-1",
+ "bien_the": "HD01-24:mac_dinh",
+ "ten": "Bước nhanh và phản xạ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Những trò ngắn để con chạy, dừng, bước ngang, nhảy và bắt bóng theo hiệu lệnh.",
+  "lich_su": "Đây là nhóm trò tập vận động cơ bản, không phải một môn thể thao có lịch sử riêng.",
+  "vi_sao": "Con tập giữ thăng bằng, đổi hướng và phản ứng với tín hiệu, chỉ cần khoảng sàn nhỏ trong nhà.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Băng dính hoặc phấn, 4 tờ giấy màu, một quả bóng mềm có nảy, vài chiếc khăn cuộn.",
+    "choi_voi": "Bố mẹ làm người ra hiệu; anh chị em, bạn chơi cùng."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–8": 3,
+    "9–15": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–8": 3,
+    "9–15": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–8": 5,
+    "9–15": 6
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "6–8": 1,
+    "9–15": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 12,
+   "phut_it_nhat": 8,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Hiệu lệnh chậm, ít màu. Được nghỉ bất cứ lúc nào."
+  },
+  {
+   "tu": 9,
+   "den": 15,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thêm luật đổi ngược, con tự bấm giờ."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau, không cần đợi đủ tuần. Chưa qua thì ở lại thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đứng vững, chạy và dừng",
+   "giai_doan": "HD01-24:mac_dinh#1",
+   "muc_tieu": "Con đứng một chân, chạy rồi dừng và di chuyển ngang, lùi mà không ngã.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đèn xanh, đèn đỏ: bố mẹ hô, con chạy hoặc đứng yên.",
+   "xong_khi": "Con đứng mỗi chân 10 giây và dừng đúng hiệu lệnh 4 trên 5 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Nhảy và bắt",
+   "giai_doan": "HD01-24:mac_dinh#2",
+   "muc_tieu": "Con nhảy xa, nhảy lò cò tiếp đất êm và bắt được bóng nảy.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Nhảy đảo: đặt giấy màu làm đảo, nhảy từ đảo này sang đảo kia.",
+   "xong_khi": "Con lò cò mỗi chân 5 cái và bắt được bóng nảy 7 trên 10 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Nghe, nhìn và phản ứng",
+   "giai_doan": "HD01-24:mac_dinh#3",
+   "muc_tieu": "Con nghe hoặc nhìn tín hiệu rồi bước, ném, bắt đúng.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Bắt đuôi khăn hoặc đuổi bắt trong khoảng trống an toàn.",
+   "xong_khi": "Con chạm đúng màu 8 trên 10 lần và hoàn thành đường vượt chướng ngại không ngã."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Giữ thăng bằng một chân",
+   "muc_tieu": "Con đứng một chân ở vài tư thế mà không đặt chân kia xuống.",
+   "khoi_dong": "Xoay cổ chân, gối, hông. Đi nhón chân rồi đi bằng gót.",
+   "bai_moi": [
+    "Mắt nhìn một điểm phía trước.",
+    "Chùng nhẹ gối chân trụ, dang tay."
+   ],
+   "luyen": {
+    "ten": "Tượng đứng",
+    "lam": [
+     "Đứng như con cò, giữ 10 giây mỗi chân.",
+     "Đứng như máy bay: ngả người tới trước, dang tay.",
+     "Chuyền một quả bóng cho bố mẹ khi đang đứng một chân, 5 lần mỗi bên."
+    ]
+   },
+   "xem_lai": "Nhìn vào đâu thì con đỡ lắc?",
+   "viec_ve_nha": "Đứng một chân lúc chờ cơm, mỗi bên 10 giây.",
+   "hay_nham": "Nhìn xuống chân nên chao đảo. Sửa: dán một chấm tròn ngang tầm mắt để con nhìn.",
+   "xong_khi": "Con đứng mỗi chân được 8 giây.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đi, chạy chậm, chạy nhanh",
+   "muc_tieu": "Con đổi tốc độ theo tiếng gọi và đánh tay ngược chân.",
+   "khoi_dong": "Bước tại chỗ, nâng gối, đánh tay.",
+   "bai_moi": [
+    "Tay gập, đánh ra trước sau.",
+    "Chạy nhanh thì người hơi ngả tới, đặt chân gọn dưới người."
+   ],
+   "luyen": {
+    "ten": "Số một, hai, ba",
+    "lam": [
+     "Số một là đi, số hai chạy chậm tại chỗ, số ba chạy nhanh tại chỗ.",
+     "Bố mẹ gọi số bất kỳ trong 1 phút, làm 3 lượt.",
+     "Có sân dài 10 bước thì chạy nhanh đi, đi bộ về, 4 lần."
+    ]
+   },
+   "xem_lai": "Tay con làm gì khi chạy nhanh?",
+   "viec_ve_nha": "Chạy nhanh tại chỗ 10 giây, nghỉ 20 giây, 3 lần.",
+   "hay_nham": "Tay đánh ngang trước ngực. Sửa: tưởng tượng kéo dây từ hông lên má.",
+   "xong_khi": "Con làm đúng số gọi ít nhất 8 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bước ngang, lùi và phi ngựa",
+   "muc_tieu": "Con di chuyển ngang và lùi mà hai chân không vấp nhau.",
+   "khoi_dong": "Nhảy chân sáo hoặc bước giậm quanh phòng.",
+   "bai_moi": [
+    "Bước ngang: chân trước đi, chân sau theo, không bắt chéo.",
+    "Đi lùi bằng nửa trước bàn chân, bước ngắn."
+   ],
+   "luyen": {
+    "ten": "Làm theo người dẫn",
+    "lam": [
+     "Hai vạch cách nhau 5 bước, bước ngang qua lại 4 lượt.",
+     "Đi lùi và phi ngựa, mỗi kiểu 2 lượt.",
+     "Bố mẹ đổi kiểu bất chợt, con đổi theo."
+    ]
+   },
+   "xem_lai": "Kiểu nào con dễ vấp nhất?",
+   "viec_ve_nha": "Bước ngang qua lại 20 giây, 3 lần.",
+   "hay_nham": "Đứng thẳng gối nên loạng choạng. Sửa: nhắc con ngồi thấp xuống một chút.",
+   "xong_khi": "Con bước ngang 4 lượt không vấp lần nào.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Đo thăng bằng, dừng theo hiệu lệnh và chạy con thoi lần đầu.",
+   "khoi_dong": "Con tự chọn ba động tác đã học.",
+   "bai_moi": [
+    "Chạy con thoi: đi và về 4 lượt giữa hai vạch cách 10 m, chạm vạch mỗi đầu.",
+    "Không có chỗ 10 m thì để ra công viên mới đo."
+   ],
+   "luyen": {
+    "ten": "Ba phép thử",
+    "lam": [
+     "Đứng một chân, đếm giây mỗi bên.",
+     "Đèn xanh đèn đỏ, đếm số lần dừng đúng trong 5 lần.",
+     "Bấm giờ chạy con thoi trên sân không trơn."
+    ]
+   },
+   "xem_lai": "Con thấy phần nào vui nhất?",
+   "viec_ve_nha": "Ghi ba kết quả lên tờ giấy dán tường.",
+   "hay_nham": "Cố chạy nhanh trên sàn trơn. Sửa: đổi chỗ đo, đi giày bám.",
+   "xong_khi": "Con đứng mỗi chân 10 giây và dừng đúng 4 trên 5 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nhảy xa bằng hai chân",
+   "muc_tieu": "Con nhảy tới trước và đứng vững khi tiếp đất.",
+   "khoi_dong": "Chạy chậm tại chỗ, rồi nhún gối 10 cái.",
+   "bai_moi": [
+    "Chuẩn bị: gối chùng, hai tay ra sau.",
+    "Bật: vung tay tới trước, duỗi chân.",
+    "Đáp: hai chân cùng lúc, gối chùng."
+   ],
+   "luyen": {
+    "ten": "Qua suối",
+    "lam": [
+     "Dán hai vạch cách nhau một bàn chân người lớn.",
+     "Nhảy qua 5 lần, đáp êm.",
+     "Nới vạch rộng dần khi con đáp vững."
+    ]
+   },
+   "xem_lai": "Vung tay giúp gì cho con?",
+   "viec_ve_nha": "Nhảy qua khăn cuộn 5 lần.",
+   "hay_nham": "Đáp một chân trước. Sửa: nhảy gần hơn và đáp \"cùng lúc, êm\".",
+   "xong_khi": "Con đáp vững ít nhất 4 trên 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhảy lò cò",
+   "muc_tieu": "Con lò cò tại chỗ và tiến tới trên từng chân.",
+   "khoi_dong": "Đứng một chân xoay cổ chân kia, đổi bên.",
+   "bai_moi": [
+    "Chân kia co nhẹ, đung đưa để lấy đà.",
+    "Đáp bằng nửa trước bàn chân, gối mềm."
+   ],
+   "luyen": {
+    "ten": "Mê cung ô vuông",
+    "lam": [
+     "Dán 6 ô vuông nối nhau.",
+     "Nhảy chụm hai chân qua từng ô.",
+     "Lò cò qua các ô, đổi chân ở lượt sau. Nghỉ sau mỗi lượt."
+    ]
+   },
+   "xem_lai": "Chân nào lò cò khỏe hơn?",
+   "viec_ve_nha": "Lò cò mỗi chân 5 cái.",
+   "hay_nham": "Đáp cả bàn chân nghe \"bịch\". Sửa: bảo con nhảy sao cho không ai nghe tiếng.",
+   "xong_khi": "Con lò cò liền 5 cái ở mỗi chân.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Bắt bóng nảy",
+   "muc_tieu": "Con bước tới chỗ bóng và bắt bằng hai tay.",
+   "khoi_dong": "Lăn bóng qua lại, con dừng bằng tay.",
+   "bai_moi": [
+    "Mắt theo bóng, người đứng sau đường bóng.",
+    "Hai tay đưa ra đón, ôm bóng về."
+   ],
+   "luyen": {
+    "ten": "Thả và bắt",
+    "lam": [
+     "Bố mẹ thả bóng ngang vai, con bắt sau một lần nảy, 10 lần.",
+     "Thả lệch trái, phải để con bước sang.",
+     "Bắt bóng tung nhẹ: trên rốn ngón cái chụm, dưới rốn ngón út chụm."
+    ]
+   },
+   "xem_lai": "Con phải nhìn gì để bước đúng hướng?",
+   "viec_ve_nha": "Tự thả bóng rồi bắt 20 lần.",
+   "hay_nham": "Né mặt khi bóng tới. Sửa: dùng bóng mềm to, thả thấp và gần.",
+   "xong_khi": "Con bắt được ít nhất 6 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Đo nhảy ngang, lò cò và bắt bóng.",
+   "khoi_dong": "Chạy tại chỗ, nhảy nhẹ hai chân.",
+   "bai_moi": [
+    "Nhảy ngang: chụm chân nhảy sang hai bên qua khăn cuộn trong 15 giây.",
+    "Làm 2 lượt, nghỉ ở giữa, cộng số lần."
+   ],
+   "luyen": {
+    "ten": "Đo và ghi",
+    "lam": [
+     "Đếm số lần nhảy ngang.",
+     "Đếm số cái lò cò liền mỗi chân.",
+     "Thả bóng 10 lần, đếm số lần bắt."
+    ]
+   },
+   "xem_lai": "So với tuần đầu, chân con thế nào?",
+   "viec_ve_nha": "Khoe kết quả với một người trong nhà.",
+   "hay_nham": "Đo khi con đã mệt. Sửa: nghỉ cho thở đều rồi mới đo phép tiếp.",
+   "xong_khi": "Con lò cò đủ 5 cái mỗi chân và bắt được 7 trên 10 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Nghe màu, chạm màu",
+   "muc_tieu": "Con bước nhanh tới đúng màu rồi trở về giữa.",
+   "khoi_dong": "Đi quanh 4 tờ giấy, gọi tên màu.",
+   "bai_moi": [
+    "Đứng giữa, gối chùng, trọng tâm ở nửa trước bàn chân.",
+    "Bước ngắn, chạm bằng chân rồi lùi về."
+   ],
+   "luyen": {
+    "ten": "Bốn màu",
+    "lam": [
+     "Dán 4 màu quanh con, cách vài bước ngắn.",
+     "Bố mẹ gọi từng màu, 10 lần một lượt.",
+     "Từ 9 tuổi: gọi hai màu liền, hoặc giơ giấy thay cho gọi."
+    ]
+   },
+   "xem_lai": "Con nghe xong rồi mới bước, hay đoán trước?",
+   "viec_ve_nha": "Đổi vai: con gọi màu cho bố mẹ 10 lần.",
+   "hay_nham": "Lao đi trước khi nghe hết. Sửa: đổi nhịp gọi, lúc nhanh lúc chậm.",
+   "xong_khi": "Con chạm đúng ít nhất 7 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Ném vào đích rồi bắt",
+   "muc_tieu": "Con ném dưới tay, ném qua vai trúng đích và bắt bóng bật lại.",
+   "khoi_dong": "Xoay vai, khuỷu tay, cổ tay.",
+   "bai_moi": [
+    "Ném dưới tay: bước chân ngược với tay ném.",
+    "Ném qua vai: xoay người nghiêng, vung hết tay theo đích."
+   ],
+   "luyen": {
+    "ten": "Tường và xô",
+    "lam": [
+     "Ném dưới tay vào xô cách 2 bước, 10 quả.",
+     "Ném vào ô trên tường rồi bắt, 30 giây.",
+     "Từ 9 tuổi: ném tay này, bắt tay kia."
+    ]
+   },
+   "xem_lai": "Cách ném nào trúng đích hơn?",
+   "viec_ve_nha": "Ném bắt vào tường 20 lần.",
+   "hay_nham": "Bước cùng chân với tay ném. Sửa: đặt một tờ giấy chỗ chân cần bước.",
+   "xong_khi": "Con ném trúng xô ít nhất 5 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Đường vượt chướng ngại",
+   "muc_tieu": "Con nối chạy, bước ngang, nhảy và bắt thành một đường.",
+   "khoi_dong": "Đèn xanh, đèn đỏ, thêm \"đèn vàng\" là đi lùi.",
+   "bai_moi": [
+    "Vạch điểm đầu, điểm cuối rõ ràng.",
+    "Làm đúng hết các trạm rồi mới tính giờ."
+   ],
+   "luyen": {
+    "ten": "Con tự bày đường",
+    "lam": [
+     "Con chọn 4 trạm: nhảy khăn, bước ngang, lò cò, bắt bóng.",
+     "Đi thử một lượt chậm.",
+     "Làm 3 lượt có bấm giờ, nghỉ giữa các lượt."
+    ]
+   },
+   "xem_lai": "Trạm nào làm con chậm lại?",
+   "viec_ve_nha": "Vẽ lại đường vượt ra giấy.",
+   "hay_nham": "Bỏ bước để nhanh hơn. Sửa: trạm làm sai thì làm lại trạm đó.",
+   "xong_khi": "Con làm đúng cả 4 trạm trong một lượt.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "So kết quả phản ứng và di chuyển với những lần đã đo.",
+   "khoi_dong": "Con làm người dẫn cho cả nhà.",
+   "bai_moi": [
+    "Đo lại chạy con thoi 4 lượt, 10 m.",
+    "Đo ném bắt vào tường 30 giây, 2 lượt."
+   ],
+   "luyen": {
+    "ten": "Ngày đo lại",
+    "lam": [
+     "Bấm giờ chạy con thoi.",
+     "Đếm số lần bắt ở 2 lượt ném tường.",
+     "Gọi màu 10 lần, đếm số lần đúng."
+    ]
+   },
+   "xem_lai": "Con muốn chơi lại trò nào nhất?",
+   "viec_ve_nha": "Chọn hai trò để chơi tiếp mỗi tuần.",
+   "hay_nham": "Đo khác sân với lần đầu rồi so. Sửa: dùng đúng chỗ, đúng giày như buổi 4.",
+   "xong_khi": "Con chạm đúng màu 8 trên 10 lần và đi hết đường vượt không ngã.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Physical Literacy at School, Unit 1, 8–12 tuổi, Active for Life",
+   "vai_tro": "chinh",
+   "link": "https://activeforlife.com/content/uploads/2019/02/AFL_module_school_8-12_10_weeks_Unit-1-2.1.pdf",
+   "lay_gi": "Thứ tự 10 buổi, cách dạy từng kỹ năng, nghỉ khi lò cò, ôn cuối khóa."
+  },
+  {
+   "ten": "Physical Literacy at School, Unit 1, 5–8 tuổi, Active for Life",
+   "vai_tro": "doi_chieu",
+   "link": "https://activeforlife.com/content/uploads/2019/02/AFL_module_school_5-8_10_weeks_Unit-1-2.0.pdf",
+   "lay_gi": "Cách làm cho trẻ nhỏ: đứng một chân 10 giây, nhảy, bắt bóng, tăng dần độ khó."
+  },
+  {
+   "ten": "ABC: Agility, Balance and Coordination, Đại học Calgary",
+   "vai_tro": "doi_chieu",
+   "link": "https://kinesiology.ucalgary.ca/sites/default/files/teams/14/agility-balnace-coordination-unit-plan.pdf",
+   "lay_gi": "Buổi 30 phút, trò phản ứng, bấm giờ và học trò tự bày đường vượt."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Phòng chấn thương do tập quá sức, HealthyChildren",
+   "link": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx"
+  },
+  {
+   "ten": "Bệnh do nóng khi vận động, HealthyChildren",
+   "link": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Exercise-Related-Heat-Illness.aspx"
+  }
+ ],
+ "ai_soan": "Trò chạm màu, đường vượt, số đo, mức đạt, ba buổi kiểm tra, thời gian ở nhà và phần cho 13–15 tuổi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đi giày đế bám hoặc chân trần, không đi tất trên sàn trơn.",
+   "Sàn khô, xa cạnh bàn, cầu thang, cửa kính. Giấy màu phải dán chặt.",
+   "Con 6–8 tuổi tập thì bố mẹ ở cạnh.",
+   "Đang sốt hoặc chấn thương thì không tập. Con có bệnh tim hoặc hen thì hỏi bác sĩ trước.",
+   "Nghỉ giữa các trò và cho con uống nước.",
+   "Tiếp đất êm, gối chùng. Không nhảy từ trên cao xuống."
+  ],
+  "dung_khi": [
+   "Con trẹo cổ chân, đau gối hoặc đi khập khiễng: dừng. Sưng hoặc không đứng được thì đi khám ngay.",
+   "Con đau ngực, khó thở, chóng mặt: ngồi nghỉ ngay. Vài phút không đỡ thì gọi 115; đỡ rồi vẫn đi khám.",
+   "Con ngất, khó thở nặng, đập đầu mạnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Dọn sàn thật trống và tập khi con còn tỉnh táo. Làm đúng trước, nhanh sau."
+ },
+ "kiem_nguon": "Khóa chính có 10 buổi, khoảng 23–35 phút mỗi buổi cho nhóm 8–12 tuổi; bản 5–8 tuổi dùng đối chiếu. Đây là khóa vận động cơ bản, không riêng tốc độ và phản xạ. Giáo án giữ thứ tự thăng bằng, chạy, di chuyển, nhảy, lò cò, bắt, ném; bỏ buổi tư thế trên sàn. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

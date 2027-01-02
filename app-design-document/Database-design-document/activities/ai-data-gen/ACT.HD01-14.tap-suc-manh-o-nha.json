@@ -1,0 +1,588 @@
+{
+ "ma": "GA-HD01-14-co-the-1",
+ "bien_the": "HD01-14:co_the",
+ "ten": "Tập sức mạnh bằng sức nặng cơ thể, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tập cho cơ khỏe hơn bằng chính sức nặng của mình: ngồi xuống đứng lên, nhảy, chống đẩy, giữ người. Không cần tạ, không cần phòng tập.",
+  "lich_su": "Tên tiếng Anh của lối tập này ghép từ hai chữ Hy Lạp nghĩa là \"đẹp\" và \"sức mạnh\". Người Hy Lạp cổ đã tập theo lối này.",
+  "vi_sao": "Các bác sĩ nhi khoa Mỹ cho rằng trẻ khoảng 7–8 tuổi giữ thăng bằng tốt có thể tập sức mạnh đúng cách, có người trông. Con khỏe lên và học cách tự theo dõi việc mình làm.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Thảm hoặc chiếu không trượt, bóng mềm hoặc bóng bay, băng dính, một mảng tường trống, đồng hồ bấm giây, cuốn sổ.",
+    "choi_voi": "Bố mẹ tập cùng, anh chị em đếm cho nhau."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–10": 5,
+    "11–18": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–10": 4,
+    "11–18": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–10": 8,
+    "11–18": 12
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "7–10": 3,
+    "11–18": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 10,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm số lần thấp trong bài, vừa làm vừa chơi. Con 5–6 tuổi chỉ chơi đi kiểu con thú, không theo giáo án này."
+  },
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm số lần cao hơn. Muốn tập tạ thì đến lớp có huấn luyện viên."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm và không đau thì sang chặng sau. Chưa qua thì ở lại thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm đúng từng động tác",
+   "giai_doan": "HD01-14:co_the#1",
+   "muc_tieu": "Con làm đúng 5 động tác gốc: ngồi xổm, nhảy đáp êm, quay người nhảy, giữ tấm ván, thả bóng rồi bắt.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Đi kiểu gấu, cua, ếch từ đầu phòng tới cuối phòng; con chọn con thú tiếp theo.",
+   "xong_khi": "Con làm 2 lượt, mỗi bài 7 lần đúng, giữ tấm ván 10 giây, không đau khớp hôm sau."
+  },
+  {
+   "so": 2,
+   "ten": "Thêm số lần, thêm thử thách",
+   "giai_doan": "HD01-14:co_the#2",
+   "muc_tieu": "Con làm mỗi bài 8–9 lần, giữ tấm ván 15–20 giây, làm bài thăng bằng kèm đẩy tay.",
+   "buoi": [
+    6,
+    11
+   ],
+   "buoi_choi": "Dán 4–6 ô trên sàn, bật hai chân theo thứ tự bố mẹ đọc; nghỉ sau mỗi lượt.",
+   "xong_khi": "Con làm 2 lượt, mỗi bài 9 lần đúng, giữ tấm ván 20 giây."
+  },
+  {
+   "so": 3,
+   "ten": "Vững vàng và tự tập",
+   "giai_doan": "HD01-14:co_the#3",
+   "muc_tieu": "Con làm mỗi bài 10 lần, giữ tấm ván 30 giây và tự dẫn được một buổi tập.",
+   "buoi": [
+    12,
+    17
+   ],
+   "buoi_choi": "Rút thẻ cả nhà: mỗi chất bài là một động tác, số trên lá là số lần, lá lớn thì làm một nửa.",
+   "xong_khi": "Con tự dẫn một buổi đủ khởi động, 2 vòng, thả lỏng; mỗi bài 10 lần đúng."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Ngồi xổm và đứng một chân",
+   "muc_tieu": "Con ngồi xổm đúng 7 lần và đứng một chân 10 giây.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân.",
+   "bai_moi": [
+    "Ngồi xổm ôm trước ngực một quả bóng mềm hoặc gối nhỏ.",
+    "Chân rộng bằng vai, đẩy mông ra sau như ngồi ghế.",
+    "Gót chân dính sàn, gối đi theo hướng mũi chân."
+   ],
+   "luyen": {
+    "ten": "Ghế tưởng tượng",
+    "lam": [
+     "Đặt ghế chắc sau lưng. Con hạ mông chạm nhẹ mặt ghế rồi đứng lên, 7 lần.",
+     "Đứng một chân 10 giây, đổi chân.",
+     "Nghỉ 1 phút rồi làm thêm một lượt."
+    ]
+   },
+   "xem_lai": "Gót con có nhấc khỏi sàn không?",
+   "viec_ve_nha": "Ngồi xổm chậm 5 lần trước gương.",
+   "hay_nham": "Gối chụm vào trong. Sửa: nhắc con đẩy gối ra, theo mũi chân.",
+   "xong_khi": "7 lần liền gót không nhấc.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nhảy lên và đáp êm",
+   "muc_tieu": "Con bật nhảy rồi đáp không gây tiếng động lớn.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Thêm 5 lần ngồi xổm.",
+   "bai_moi": [
+    "Nhảy từ tư thế ngồi xổm nông, vung tay lên.",
+    "Đáp bằng nửa trước bàn chân rồi hạ gót, gối chùng.",
+    "Đáp xong đứng yên 2 giây mới nhảy tiếp."
+   ],
+   "luyen": {
+    "ten": "Đáp như mèo",
+    "lam": [
+     "Con đứng trên vạch băng dính, nhảy 5 cái, mỗi cái đứng yên 2 giây.",
+     "Bố mẹ nhắm mắt nghe, đáp càng khẽ càng được.",
+     "Xen một lượt ngồi xổm 7 lần và đứng một chân."
+    ]
+   },
+   "xem_lai": "Cái nhảy nào con đáp khẽ nhất? Con đã làm gì?",
+   "viec_ve_nha": "Nhảy 5 cái đáp khẽ trên thảm.",
+   "hay_nham": "Đáp thẳng chân, nghe thịch. Sửa: nhắc con \"gối mềm\", đáp xong như đang ngồi một chút.",
+   "xong_khi": "5 cái liền đáp êm và đứng vững.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Giữ tấm ván và đẩy tường",
+   "muc_tieu": "Con giữ tấm ván 10 giây lưng thẳng và đẩy tường 7 lần.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Thêm 3 cái nhảy đáp êm.",
+   "bai_moi": [
+    "Tấm ván: chống khuỷu tay và mũi chân, người thẳng như miếng gỗ. Khó quá thì chống gối.",
+    "Đẩy tường: hai tay ngang vai, hạ ngực gần tường rồi đẩy ra.",
+    "Siết bụng và mông trong cả hai bài."
+   ],
+   "luyen": {
+    "ten": "Cây cầu không võng",
+    "lam": [
+     "Giữ tấm ván 10 giây, nghỉ, làm 2 lần.",
+     "Đẩy tường 7 lần, bố mẹ nhìn từ bên hông.",
+     "Đặt bóng nhỏ trên lưng lúc giữ ván cho vui, đừng để rơi."
+    ]
+   },
+   "xem_lai": "Con thấy mỏi ở đâu?",
+   "viec_ve_nha": "Đẩy tường 7 lần.",
+   "hay_nham": "Lưng võng, mông xệ. Sửa: chống gối xuống cho nhẹ hơn rồi siết bụng.",
+   "xong_khi": "10 giây lưng thẳng và 7 cái đẩy tường đúng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Quay người nhảy và bắt bóng rơi",
+   "muc_tieu": "Con nhảy quay một phần tư vòng và bắt được bóng bay trước khi chạm sàn.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Thêm tấm ván 10 giây.",
+   "bai_moi": [
+    "Nhảy lên, quay sang phải một góc vuông, đáp vững. Lần sau quay trái.",
+    "Thả bóng bay ngang vai, ngồi xổm xuống bắt trước khi bóng chạm sàn.",
+    "Vẫn đáp êm và gối theo mũi chân."
+   ],
+   "luyen": {
+    "ten": "Bốn hướng và quả bóng",
+    "lam": [
+     "Dán 4 dấu quanh con. Bố mẹ gọi hướng, con nhảy quay, 7 cái.",
+     "Thả và bắt bóng 7 lần.",
+     "Nghỉ 1 phút, làm thêm một lượt cả hai bài."
+    ]
+   },
+   "xem_lai": "Quay bên nào con khó đứng vững hơn?",
+   "viec_ve_nha": "Chơi thả bóng bay, bắt 7 lần.",
+   "hay_nham": "Đáp lệch, phải bước thêm. Sửa: quay ít hơn, nhìn một điểm trên tường khi đáp.",
+   "xong_khi": "Đáp vững 5 trong 7 lần và bắt được 5 trong 7 bóng.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra: năm động tác gốc",
+   "muc_tieu": "Biết con đã làm đúng 5 động tác chưa và ghi số đầu tiên vào sổ.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Thêm 5 lần ngồi xổm.",
+   "bai_moi": [
+    "Không dạy động tác mới, chỉ ôn lại cách đúng.",
+    "Đo bật xa: đứng sau vạch, bật hai chân, đo tới gót gần nhất, lấy lần tốt trong 2 lần.",
+    "Số hôm nay chỉ để so với chính con sau này."
+   ],
+   "luyen": {
+    "ten": "Sổ của con",
+    "lam": [
+     "Làm ngồi xổm, nhảy đáp êm, quay người nhảy, bắt bóng, mỗi bài 7 lần.",
+     "Giữ tấm ván, bấm giây tới khi lưng bắt đầu võng, dừng ở 30 giây.",
+     "Đo bật xa 2 lần.",
+     "Con tự ghi số vào sổ."
+    ]
+   },
+   "xem_lai": "Động tác nào con thấy chắc nhất?",
+   "viec_ve_nha": "Kể cho người thân một động tác con làm đúng.",
+   "hay_nham": "Cố làm nhanh để khoe. Sửa: đếm chậm, chỉ tính lần đúng tư thế.",
+   "xong_khi": "Đúng cả 5 bài, mỗi bài 7 lần hoặc ván 10 giây, đã ghi sổ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đứng một chân, đẩy tay lên cao",
+   "muc_tieu": "Con đứng một chân và đẩy bóng qua đầu 8 lần mỗi bên.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Ngồi xổm 8 lần.",
+   "bai_moi": [
+    "Đứng một chân, đẩy bóng mềm từ ngực lên qua đầu rồi hạ.",
+    "Ngồi xổm và nhảy tăng lên 8 lần.",
+    "Tấm ván 15 giây."
+   ],
+   "luyen": {
+    "ten": "Cột đèn",
+    "lam": [
+     "Đứng chân trái đẩy bóng 8 lần, đổi chân.",
+     "Ngồi xổm 8 lần, nhảy đáp êm 8 lần.",
+     "Tấm ván 15 giây. Nghỉ 1 phút, làm thêm lượt nữa."
+    ]
+   },
+   "xem_lai": "Chân nào đứng khó hơn?",
+   "viec_ve_nha": "Đứng một chân 15 giây lúc đánh răng.",
+   "hay_nham": "Người nghiêng hẳn để giữ thăng bằng. Sửa: nhìn một điểm trước mặt, đẩy chậm hơn.",
+   "xong_khi": "8 lần mỗi chân, chân kia không chạm sàn quá 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chạm gối và bổ chéo",
+   "muc_tieu": "Con vừa bắt bóng vừa chạm gối đúng bên và đưa bóng chéo người không xoay gối.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Quay người nhảy 4 cái.",
+   "bai_moi": [
+    "Tung bóng nhẹ, chạm tay vào gối phải rồi bắt. Lần sau gối trái.",
+    "Bổ chéo: hai tay cầm bóng trên vai phải, đưa xuống cạnh gối trái.",
+    "Gối vẫn hướng về trước, bụng siết."
+   ],
+   "luyen": {
+    "ten": "Phải rồi trái",
+    "lam": [
+     "Tung, chạm gối, bắt: 8 lần, đổi bên xen kẽ.",
+     "Bổ chéo 8 lần mỗi bên.",
+     "Bật xổm 8 lần và quay người nhảy 8 lần."
+    ]
+   },
+   "xem_lai": "Bài nào làm con phải nghĩ nhiều nhất?",
+   "viec_ve_nha": "Tung bóng chạm gối 10 lần.",
+   "hay_nham": "Vặn cả đầu gối theo bóng. Sửa: giữ hai bàn chân đứng yên, chỉ thân trên xoay.",
+   "xong_khi": "Bổ chéo 8 lần mỗi bên mà gối không đổ vào trong.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Nâng hông và chống đẩy bàn",
+   "muc_tieu": "Con nâng hông 9 lần và chống đẩy mép bàn 8 lần đúng.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Đẩy tường 8 lần.",
+   "bai_moi": [
+    "Nâng hông: nằm ngửa gập gối, đẩy hông lên cho vai, hông, gối thẳng hàng.",
+    "Chống mép bàn nặng kê sát tường, thấp hơn tường nên khó hơn một bậc.",
+    "Chưa làm được 8 lần thì quay lại tường."
+   ],
+   "luyen": {
+    "ten": "Đường hầm cho xe",
+    "lam": [
+     "Nâng hông 9 lần, em nhỏ hoặc đồ chơi \"chui\" qua.",
+     "Chống đẩy bàn 8 lần, người lớn giữ bàn.",
+     "Tấm ván 15 giây, thả bóng bắt 9 lần."
+    ]
+   },
+   "xem_lai": "Khi nâng hông con thấy cơ nào làm việc?",
+   "viec_ve_nha": "Nâng hông 9 lần trên giường hoặc thảm.",
+   "hay_nham": "Ưỡn lưng quá cao khi nâng hông. Sửa: nâng tới khi người thẳng thì dừng, siết mông.",
+   "xong_khi": "9 lần nâng hông và 8 lần chống đẩy, lưng không võng.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bước chùng và chạm vai",
+   "muc_tieu": "Con bước chùng 8 lần mỗi chân và chạm vai trong tư thế chống tay.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Nâng hông 8 lần.",
+   "bai_moi": [
+    "Bước dài về trước, hạ gối sau gần sàn, đứng thẳng lên.",
+    "Chống tay thẳng (quỳ gối cũng được), lần lượt chạm tay vào vai bên kia.",
+    "Hông giữ yên, không lắc."
+   ],
+   "luyen": {
+    "ten": "Đi qua suối",
+    "lam": [
+     "Dán 8 vạch, con bước chùng qua từng vạch, rồi quay lại.",
+     "Chạm vai 8 lần.",
+     "Bật xổm 9 lần, tấm ván 20 giây."
+    ]
+   },
+   "xem_lai": "Hông con lắc nhiều không? Làm sao cho bớt?",
+   "viec_ve_nha": "Bước chùng 6 lần mỗi chân.",
+   "hay_nham": "Gối trước chúi vào trong. Sửa: bước hai chân cách nhau rộng bằng hông.",
+   "xong_khi": "8 bước mỗi chân không mất thăng bằng quá 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Vòng sáu bài đầu tiên",
+   "muc_tieu": "Con tự nhớ thứ tự 6 bài và làm hết 2 vòng.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Bước chùng 4 bước mỗi chân.",
+   "bai_moi": [
+    "Nối các bài: ngồi xổm, chống đẩy, nâng hông, nhảy đáp êm, đứng một chân, tấm ván.",
+    "Viết mỗi bài một thẻ giấy, con xếp thứ tự chân, tay, lưng bụng.",
+    "Nghỉ giữa các bài đủ để thở lại bình thường."
+   ],
+   "luyen": {
+    "ten": "Con làm người chỉ huy",
+    "lam": [
+     "Con xếp 6 thẻ thành một vòng.",
+     "Làm vòng 1, mỗi bài 9 lần, ván 20 giây.",
+     "Con đọc thẻ cho bố mẹ làm vòng 2 cùng."
+    ]
+   },
+   "xem_lai": "Vì sao con không xếp hai bài chân liền nhau?",
+   "viec_ve_nha": "Vẽ hình nhỏ lên mỗi thẻ.",
+   "hay_nham": "Vòng sau làm ẩu dần. Sửa: giảm còn 7 lần nhưng giữ đúng tư thế.",
+   "xong_khi": "Xong 2 vòng, vòng sau vẫn đúng tư thế.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Kiểm tra: gập bụng và vòng bài",
+   "muc_tieu": "Đếm số lần ngồi dậy trong 30 giây và xem con làm đủ 9 lần mỗi bài.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Tấm ván 10 giây.",
+   "bai_moi": [
+    "Ngồi dậy 30 giây: nằm ngửa, gối gập vuông, bố mẹ giữ bàn chân.",
+    "Không kéo cổ. Con đau lưng thì bỏ bài này.",
+    "Ghi số vào sổ để lần sau so."
+   ],
+   "luyen": {
+    "ten": "Đếm và ghi",
+    "lam": [
+     "Đếm số lần ngồi dậy trong 30 giây.",
+     "Làm một vòng 6 bài, mỗi bài 9 lần, ván 20 giây.",
+     "Con tự nhận xét bài nào đúng, bài nào cần sửa."
+    ]
+   },
+   "xem_lai": "So với hồi đầu, bài nào con thấy dễ hơn?",
+   "viec_ve_nha": "Chọn một bài muốn làm tốt hơn và viết vào sổ.",
+   "hay_nham": "Giật người lấy đà để được nhiều lần. Sửa: hai tay khoanh trước ngực, lên chậm.",
+   "xong_khi": "Đủ 9 lần mỗi bài, ván 20 giây, số ngồi dậy đã ghi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Đẩy bóng ra ngực trên một chân",
+   "muc_tieu": "Con đứng một chân đẩy bóng thẳng ra trước 10 lần mỗi bên.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Ngồi xổm 10 lần.",
+   "bai_moi": [
+    "Đứng một chân, đẩy bóng từ ngực thẳng ra trước rồi thu về.",
+    "Tay càng xa người càng khó giữ thăng bằng.",
+    "Ngồi xổm, nhảy tăng lên 10 lần; ván 25 giây."
+   ],
+   "luyen": {
+    "ten": "Con hạc chuyền bóng",
+    "lam": [
+     "Bố mẹ đứng cách 1 mét, chuyền qua lại 10 lần, con đứng một chân.",
+     "Đổi chân.",
+     "Ngồi xổm 10, nhảy đáp êm 10, ván 25 giây, làm 2 lượt."
+    ]
+   },
+   "xem_lai": "Đẩy xa thì người con làm gì để không đổ?",
+   "viec_ve_nha": "Đứng một chân nhắm mắt 5 giây, cạnh tường.",
+   "hay_nham": "Gối chân trụ duỗi cứng. Sửa: chùng gối một chút cho dễ giữ.",
+   "xong_khi": "10 lần mỗi chân, chuyền bóng không rơi quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Ngồi dậy bắt bóng",
+   "muc_tieu": "Con từ nằm ngửa ngồi dậy bắt bóng 10 lần không kéo cổ.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Nâng hông 10 lần.",
+   "bai_moi": [
+    "Nằm ngửa gập gối, bố mẹ tung nhẹ bóng, con ngồi dậy bắt rồi trả.",
+    "Thở ra lúc ngồi dậy.",
+    "Đau lưng thì thay bằng nâng hông."
+   ],
+   "luyen": {
+    "ten": "Bóng đánh thức",
+    "lam": [
+     "Bóng đánh thức 10 lần.",
+     "Nằm sấp nâng tay phải và chân trái thật thấp, giữ 3 giây, đổi bên, 5 lần mỗi bên.",
+     "Bật xổm 10, quay người nhảy 10."
+    ]
+   },
+   "xem_lai": "Con thở lúc nào trong mỗi lần ngồi dậy?",
+   "viec_ve_nha": "Nằm sấp nâng tay chân chéo 5 lần mỗi bên.",
+   "hay_nham": "Bóng tung quá cao làm con ngửa cổ. Sửa: tung ngang ngực, con nhìn bóng.",
+   "xong_khi": "10 lần ngồi dậy bắt bóng, cằm không chúi vào ngực.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Chạm gối, xoay người, bắt bóng",
+   "muc_tieu": "Con tung bóng, chạm gối, quay một góc vuông rồi bắt được.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Chạm vai 8 lần.",
+   "bai_moi": [
+    "Tung bóng, chạm gối, quay người, bắt. Tập chậm từng phần trước.",
+    "Bóng bay rơi chậm nên dễ hơn bóng thường.",
+    "Chống đẩy lên bậc: làm đủ 12 lần ở bàn thì thử quỳ gối trên sàn."
+   ],
+   "luyen": {
+    "ten": "Ba việc một quả bóng",
+    "lam": [
+     "Tập từng phần: tung và chạm gối, rồi thêm quay.",
+     "Làm liền 10 lần, đổi hướng quay.",
+     "Chống đẩy ở bậc của con 10 lần, ván 25 giây."
+    ]
+   },
+   "xem_lai": "Con đã tách động tác ra thế nào để làm được?",
+   "viec_ve_nha": "Tự nghĩ một kiểu tung bắt mới.",
+   "hay_nham": "Vội quay khi bóng mới rời tay. Sửa: tung cao hơn một chút để đủ thời gian.",
+   "xong_khi": "Làm được 6 trong 10 lần, đáp không trượt.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Ngồi dậy đứng lên rồi bắt",
+   "muc_tieu": "Con từ nằm đứng dậy và bắt bóng, vẫn giữ gối đúng hướng.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Bước chùng 5 bước mỗi chân.",
+   "bai_moi": [
+    "Nằm ngửa ôm bóng, chống tay đứng dậy, tung bóng lên và bắt.",
+    "Đứng dậy theo thứ tự: nghiêng, quỳ, bước một chân lên, đứng.",
+    "Làm trên thảm, không vội."
+   ],
+   "luyen": {
+    "ten": "Dậy nào",
+    "lam": [
+     "Đứng dậy rồi bắt bóng 8 lần.",
+     "Bước chùng 10 lần mỗi chân.",
+     "Giữ tấm ván 30 giây, làm 2 lần."
+    ]
+   },
+   "xem_lai": "Chân nào con bước lên trước? Thử chân kia xem sao.",
+   "viec_ve_nha": "Đứng dậy từ sàn 5 lần, đổi chân.",
+   "hay_nham": "Bật dậy bằng cách chống một gối đổ vào trong. Sửa: quỳ hẳn rồi mới bước, gối thẳng mũi chân.",
+   "xong_khi": "8 lần đứng dậy gọn và ván 30 giây.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Con tự dẫn buổi tập",
+   "muc_tieu": "Con tự chọn bài, đếm và sửa tư thế cho mình.",
+   "khoi_dong": "Con chọn 3 động tác khởi động và làm mẫu cho bố mẹ.",
+   "bai_moi": [
+    "Mỗi buổi cần bài chân, bài tay, bài lưng bụng và một bài thăng bằng.",
+    "Đúng 10 lần dễ quá thì làm chậm: hạ xuống trong 3 giây, chưa thêm vật nặng.",
+    "Hôm nào mệt thì bớt một vòng."
+   ],
+   "luyen": {
+    "ten": "Thầy giáo nhỏ",
+    "lam": [
+     "Con xếp 6 thẻ thành một vòng.",
+     "Con dẫn 2 vòng, đếm to, ghi sổ.",
+     "Bố mẹ cố ý làm sai một lần để con phát hiện và sửa."
+    ]
+   },
+   "xem_lai": "Con sẽ tập tiếp vào hai ngày nào trong tuần?",
+   "viec_ve_nha": "Dán lịch hai buổi tuần sau lên tủ.",
+   "hay_nham": "Chọn toàn bài mình thích. Sửa: đếm đủ bốn loại bài rồi mới bắt đầu.",
+   "xong_khi": "Con dẫn trọn buổi, bố mẹ chỉ nhắc không quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Kiểm tra: nhìn lại 3 chặng",
+   "muc_tieu": "So bật xa, chống đẩy và tấm ván của con với lần đầu.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhảy dây không dây, xoay vai, hông, gối, cổ chân. Nhảy đáp êm 5 cái.",
+   "bai_moi": [
+    "Đo bật xa đúng cách như buổi kiểm tra đầu.",
+    "Từ 8 tuổi: đếm chống đẩy đúng, thân thẳng, khuỷu gập khoảng góc vuông; sai hai lần thì dừng.",
+    "Con 7 tuổi đếm đẩy tường hoặc bàn."
+   ],
+   "luyen": {
+    "ten": "Con hôm nay và con hôm đầu",
+    "lam": [
+     "Đo bật xa 2 lần.",
+     "Đếm chống đẩy.",
+     "Giữ tấm ván, dừng khi võng hoặc đủ 30 giây.",
+     "Mở sổ, con tự nói điều đã thay đổi."
+    ]
+   },
+   "xem_lai": "Con muốn giữ bài nào cho thời gian tới?",
+   "viec_ve_nha": "Viết 1 mục tiêu cho 4 tuần sau.",
+   "hay_nham": "Buồn vì số chưa tăng. Sửa: chỉ ra tư thế đã gọn hơn, số lần đổi chậm là bình thường.",
+   "xong_khi": "Có đủ 3 số mới trong sổ và con nêu được một điều mình làm tốt hơn.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Faigenbaum và cộng sự 2014, chương trình 8 tuần trong giờ thể dục",
+   "vai_tro": "chinh",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3975769",
+   "lay_gi": "Thứ tự bài qua tuần 1–2, 3–5, 6–8; số lần tăng 7 lên 10; tấm ván 10 lên 30 giây; 2 lượt, 2 buổi mỗi tuần."
+  },
+  {
+   "ten": "Strength Training, Viện Hàn lâm Nhi khoa Mỹ",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx",
+   "lay_gi": "Tuổi bắt đầu, 20–30 phút, khởi động, giám sát, điều cần hỏi bác sĩ."
+  },
+  {
+   "ten": "Sổ tập sức mạnh, Bệnh viện Nhi St. Louis",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.stlouischildrens.org/sites/legacy/files/2020-05/383626_SLC%20YAC%20Strength%20Training%20Exercise%20Program%20Booklet_WEB.pdf",
+   "lay_gi": "Bài tay không cho lưng, hông, tay; nghỉ một ngày giữa hai buổi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Calisthenics, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Calisthenics"
+  }
+ ],
+ "ai_soan": "Trò chơi, cách giải thích động tác, thời gian theo tuổi, các buổi kiểm tra và mức đạt. Nâng hông, chống đẩy theo bậc, bước chùng, chạm vai, nằm sấp nâng tay chân do AI ghép thêm.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Con đang chấn thương, hoặc bác sĩ dặn hạn chế vận động thì không tập.",
+   "Con có bệnh tim, huyết áp cao, động kinh, từng hóa trị hay bệnh mạn tính thì hỏi bác sĩ trước.",
+   "Sàn khô, phẳng, không trơn; dọn đồ sắc, đồ cứng quanh chỗ tập.",
+   "Con thở đều khi gắng sức, không nín thở.",
+   "Hai buổi tập cách nhau ít nhất một ngày.",
+   "Không thi xem ai làm nặng hơn, nhiều hơn. Không cho con uống thuốc hay thực phẩm bổ sung để tăng cơ.",
+   "Bóng bay vỡ có thể làm em nhỏ hóc. Nhặt hết mảnh ngay."
+  ],
+  "dung_khi": [
+   "Con đau khớp, đau lưng hoặc đau nhói: dừng bài đó. Đau kéo dài thì đi khám.",
+   "Con chóng mặt, đau ngực, tim đập lạ hoặc thở dốc bất thường: dừng hẳn và đi khám.",
+   "Con bất tỉnh, khó thở, đập đầu hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Đúng tư thế trước, thêm số lần sau. Người lớn đứng gần và nhìn con tập, nhất là những buổi đầu."
+ },
+ "kiem_nguon": "Khóa chính là chương trình nghiên cứu 8 tuần, 2 buổi mỗi tuần, khoảng 15 phút, cho trẻ khoảng 7 tuổi; bài viết không mô tả từng buổi, khởi động hay cách làm chi tiết. Giáo án chia thành 17 buổi, thêm khởi động, thả lỏng và dùng cho tuổi lớn hơn là suy ra, chưa được kiểm trực tiếp. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

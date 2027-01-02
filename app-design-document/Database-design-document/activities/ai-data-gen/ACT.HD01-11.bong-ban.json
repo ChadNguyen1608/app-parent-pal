@@ -1,0 +1,552 @@
+{
+ "ma": "GA-HD01-11-choi-1",
+ "bien_the": "HD01-11:choi",
+ "ten": "Bóng bàn, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Hai hoặc bốn người dùng vợt nhỏ đánh quả bóng nhẹ qua lưới trên bàn. Ván thường đến 11 điểm.",
+  "lich_su": "Bóng bàn bắt đầu từ những năm 1880 ở Anh, là trò chơi trong nhà sau bữa tối. Người chơi khi đó xếp sách làm lưới.",
+  "vi_sao": "Con tập nhìn bóng, chỉnh lực tay và góc vợt trong một chỗ nhỏ. Hai bên không va chạm người.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Vợt vừa tay, vài quả bóng, bàn có lưới; chưa có thì bàn ăn chắc, xếp sách làm lưới.",
+    "choi_voi": "Bố mẹ, anh chị em, bạn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 10,
+    "10–18": 15
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 8,
+    "10–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 20,
+    "10–18": 28
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "7–9": 7,
+    "10–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Xen nghỉ ngắn; bàn cao quá ngực con thì tập tâng và đánh tường."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đúng độ dài một buổi của khóa học."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì tập lại 1–2 tuần với bài tâng và đánh tường.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đỡ bóng qua lưới",
+   "giai_doan": "HD01-11:choi#1",
+   "muc_tieu": "Con cầm vợt đúng và cùng người chơi giữ được bóng qua lại 10 lần.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Lăn hoặc đánh bóng trúng cốc giấy xếp trên bàn, đếm số cốc đổ.",
+   "xong_khi": "Con và người chơi giữ bóng qua lại 10 lần liên tiếp ở buổi 6."
+  },
+  {
+   "so": 2,
+   "ten": "Chơi một ván",
+   "giai_doan": "HD01-11:choi#2",
+   "muc_tieu": "Con giao bóng đúng luật, tự đếm điểm và chơi trọn ván 11 điểm.",
+   "buoi": [
+    7,
+    11
+   ],
+   "buoi_choi": "Vua bàn: thắng điểm thì được đứng lại, thua thì đổi người.",
+   "xong_khi": "Con tự đếm điểm và chơi hết một ván 11 điểm."
+  },
+  {
+   "so": 3,
+   "ten": "Có cú đánh riêng",
+   "giai_doan": "HD01-11:choi#3",
+   "muc_tieu": "Con chọn thuận tay, trái tay và chỗ đặt bóng có chủ ý, chơi được đánh đôi.",
+   "buoi": [
+    12,
+    16
+   ],
+   "buoi_choi": "Đánh đơn hoặc đôi; trước mỗi ván con nói một điều muốn thử.",
+   "xong_khi": "Con nói được mình định đánh vào đâu và làm đúng 5 trên 10 lần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Cầm vợt và làm quen bóng",
+   "muc_tieu": "Con cầm vợt kiểu bắt tay và tâng được bóng.",
+   "khoi_dong": "Xoay cổ tay, khuỷu, vai. Trò đi lấy bóng về rổ trong 1 phút.",
+   "bai_moi": [
+    "Cầm kiểu bắt tay: ba ngón ôm cán, ngón trỏ và ngón cái nằm hai mặt vợt.",
+    "Đứng sẵn: hai chân rộng bằng vai, gối chùng, người hơi cúi."
+   ],
+   "luyen": {
+    "ten": "Tâng và lăn bóng",
+    "lam": [
+     "Đặt bóng trên mặt vợt, đi quanh bàn mà không rơi.",
+     "Tâng bóng, đếm số lần, làm 5 lượt.",
+     "Hai người lăn bóng qua bàn cho nhau bằng vợt."
+    ]
+   },
+   "xem_lai": "Ngón trỏ của con nằm ở đâu?",
+   "viec_ve_nha": "Tâng bóng 5 phút, ghi số nhiều nhất.",
+   "hay_nham": "Nắm chặt cả bàn tay quanh cán. Sửa: đặt lại ngón trỏ lên mặt vợt, thả lỏng.",
+   "xong_khi": "Con tâng được 5 lần liền mà vẫn cầm đúng.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bóng nảy và cú giao đầu tiên",
+   "muc_tieu": "Con đẩy được bóng nảy qua lưới sang phía bên kia.",
+   "khoi_dong": "Tâng bóng xen kẽ hai mặt vợt, 2 phút. Đuổi bắt nhẹ quanh phòng trống.",
+   "bai_moi": [
+    "Đợi bóng nảy lên rồi mới đánh.",
+    "Giao tập: để bóng nảy bên mình, rồi qua lưới sang bên kia."
+   ],
+   "luyen": {
+    "ten": "Nảy vào ô",
+    "lam": [
+     "Con thả bóng cho nảy trên bàn, đẩy nhẹ qua lưới, 10 quả.",
+     "Con giao tập, bố mẹ bắt bằng tay, 10 quả.",
+     "Dán một tờ giấy bên kia, đếm số quả trúng nửa bàn có giấy."
+    ]
+   },
+   "xem_lai": "Bóng phải chạm bàn bên nào trước khi giao?",
+   "viec_ve_nha": "Thả bóng xuống sàn và đỡ lên bằng vợt, 20 lần.",
+   "hay_nham": "Vung mạnh nên bóng bay khỏi bàn. Sửa: đẩy ngắn, đích là giữa nửa bàn kia.",
+   "xong_khi": "Con đưa bóng qua lưới vào bàn 5 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Cú thuận tay",
+   "muc_tieu": "Con đánh được quả thuận tay đẩy bóng đi lên và ra trước.",
+   "khoi_dong": "Lật vợt: tâng một lần mặt này, một lần mặt kia. Đứng một chân 10 giây mỗi bên.",
+   "bai_moi": [
+    "Bắt đầu vợt ngang hông bên tay cầm, mặt vợt hơi úp.",
+    "Vung từ dưới lên, ra trước, dừng gần ngang đầu.",
+    "Xoay hông nhẹ theo tay."
+   ],
+   "luyen": {
+    "ten": "Thuận tay vào tường",
+    "lam": [
+     "Vung không bóng 15 lần trước gương.",
+     "Con thả bóng xuống sàn, đánh vào tường rồi bắt lại, 15 lần.",
+     "Trên bàn, bố mẹ đưa bóng chậm vào bên thuận, 2 lượt, mỗi lượt 10 quả."
+    ]
+   },
+   "xem_lai": "Tay con dừng ở đâu sau khi đánh?",
+   "viec_ve_nha": "Vung thuận tay không bóng 30 lần.",
+   "hay_nham": "Chỉ hất bằng cổ tay. Sửa: giữ cổ tay yên, vung từ khuỷu.",
+   "xong_khi": "Con đánh vào bàn 5 trên 10 quả thuận tay.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Cú trái tay",
+   "muc_tieu": "Con đánh được quả trái tay ngay trước bụng.",
+   "khoi_dong": "Bước ngang chạm hai mép bàn, 20 giây, làm 3 lượt.",
+   "bai_moi": [
+    "Vợt ở trước bụng, mặt sau quay về phía lưới.",
+    "Đẩy từ khuỷu, ra trước và hơi lên.",
+    "Đánh xong đưa vợt về trước người."
+   ],
+   "luyen": {
+    "ten": "Trái tay đều nhịp",
+    "lam": [
+     "Vung không bóng 15 lần.",
+     "Bố mẹ đưa bóng chậm vào giữa bàn, con đánh trái tay, 2 lượt 10 quả.",
+     "Bố mẹ đưa một thuận, một trái, con đổi mặt vợt theo."
+    ]
+   },
+   "xem_lai": "Bên nào con thấy dễ hơn?",
+   "viec_ve_nha": "Đánh trái tay vào tường rồi bắt, 15 lần.",
+   "hay_nham": "Đứng lệch hẳn sang bên để né trái tay. Sửa: đứng giữa, vợt trước bụng.",
+   "xong_khi": "Con đánh vào bàn 5 trên 10 quả trái tay.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Bước tới bóng rồi về chỗ",
+   "muc_tieu": "Con bước chân tới bóng và quay về giữa sau mỗi cú.",
+   "khoi_dong": "Đi nhặt bóng vào rổ bằng bước ngang. Tâng 20 lần.",
+   "bai_moi": [
+    "Bóng lệch thì bước ngang, không với tay.",
+    "Đánh xong về chỗ đứng sẵn."
+   ],
+   "luyen": {
+    "ten": "Vào rổ",
+    "lam": [
+     "Đặt một cái rổ bên bàn kia, con đánh vào rổ từ bóng bố mẹ đưa, 20 quả.",
+     "Bố mẹ đưa bóng sang trái, sang phải, con bước theo.",
+     "Giữ bóng qua lại, đếm to số lần, 5 lượt."
+    ]
+   },
+   "xem_lai": "Sau khi đánh con làm gì?",
+   "viec_ve_nha": "Bước ngang qua lại 3 lượt, mỗi lượt 20 giây.",
+   "hay_nham": "Đứng yên, thẳng chân. Sửa: bố mẹ hô “về” sau mỗi cú trong vài lượt đầu.",
+   "xong_khi": "Con giữ bóng qua lại được 6 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Biết con đã giữ được bóng qua lưới chưa.",
+   "khoi_dong": "Con tự dẫn bài xoay khớp và tâng bóng.",
+   "bai_moi": [
+    "Ôn: con chỉ cách cầm và thế đứng sẵn.",
+    "Nhắc: đánh vừa lực, cùng nhau giữ bóng."
+   ],
+   "luyen": {
+    "ten": "Ba việc kiểm tra",
+    "lam": [
+     "Tâng bóng 3 lượt, ghi lượt nhiều nhất.",
+     "Giữ bóng qua lại với bố mẹ, thử tối đa 5 lượt.",
+     "Đứng cách tường 1 m, ném bóng tennis vào ô 1 m, tay kia bắt, 2 lượt 30 giây. Ghi số lần."
+    ]
+   },
+   "xem_lai": "Lượt dài nhất có gì khác?",
+   "viec_ve_nha": "Ghi ba con số vào sổ.",
+   "hay_nham": "Đánh mạnh để thắng. Sửa: nhắc hôm nay hai người cùng đội.",
+   "xong_khi": "Có một lượt qua lại 10 lần liên tiếp. Chưa đạt thì tập lại buổi 3, 4.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đánh vào nơi mình chọn",
+   "muc_tieu": "Con đưa được bóng vào bên trái hoặc bên phải bàn theo ý mình.",
+   "khoi_dong": "Ném bóng tennis qua lại trên bàn, nảy một lần, 20 lần.",
+   "bai_moi": [
+    "Mũi vợt và mặt vợt quay về đâu thì bóng đi về đó.",
+    "Nói đích trước khi đánh."
+   ],
+   "luyen": {
+    "ten": "Kho báu bốn góc",
+    "lam": [
+     "Đặt 4 tờ giấy ở 4 vùng của nửa bàn bên kia.",
+     "Bố mẹ đưa bóng, con đọc tên vùng rồi đánh, 20 quả.",
+     "Trúng tờ nào lấy tờ đó, lấy đủ 4 là xong lượt."
+    ]
+   },
+   "xem_lai": "Vùng nào khó nhất?",
+   "viec_ve_nha": "Đánh vào một ô dán trên tường, 20 lần.",
+   "hay_nham": "Chỉ đổi cổ tay vào phút cuối. Sửa: xoay cả vai và chân về phía đích sớm.",
+   "xong_khi": "Con trúng đúng nửa bàn đã nói 6 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Giao bóng đúng luật",
+   "muc_tieu": "Con tung và giao bóng đúng cách thi đấu.",
+   "khoi_dong": "Tung bóng thẳng lên cao hơn đầu vợt rồi bắt bằng lòng tay mở, 20 lần.",
+   "bai_moi": [
+    "Bóng nằm trên lòng bàn tay mở, ở sau mép cuối bàn và cao hơn mặt bàn.",
+    "Tung thẳng lên ít nhất 16 cm, đánh khi bóng rơi xuống.",
+    "Bóng chạm bàn mình trước, rồi mới sang bàn kia."
+   ],
+   "luyen": {
+    "ten": "Giao mười quả",
+    "lam": [
+     "Chỉ tập tung, 10 lần, bố mẹ xem có thẳng không.",
+     "Giao 2 lượt 10 quả, đếm số quả đúng.",
+     "Bố mẹ đỡ, hai người chơi tiếp cho tới khi bóng hỏng."
+    ]
+   },
+   "xem_lai": "Giao bóng hỏng vì những lỗi nào?",
+   "viec_ve_nha": "Tập tung bóng đúng 20 lần.",
+   "hay_nham": "Đánh luôn bóng trên tay, không tung. Sửa: đếm “tung, chờ, đánh”.",
+   "xong_khi": "Con giao đúng 5 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Giữ bóng sau khi giao",
+   "muc_tieu": "Con nối được giao bóng với ít nhất 3 cú đánh sau đó.",
+   "khoi_dong": "Cá mập: đi vòng quanh bàn, bố mẹ hô thì đứng vào chỗ sẵn.",
+   "bai_moi": [
+    "Giao xong đứng lại thế sẵn ngay.",
+    "Quả đỡ giao bóng đánh nhẹ, vào giữa bàn."
+   ],
+   "luyen": {
+    "ten": "Đổ chai",
+    "lam": [
+     "Xếp 5 chai nhựa rỗng cuối bàn bên kia.",
+     "Con giao hoặc đánh để làm đổ, đếm số quả dùng hết.",
+     "Chơi 10 điểm tập: mỗi điểm bắt đầu bằng giao bóng."
+    ]
+   },
+   "xem_lai": "Sau khi giao, con đứng ở đâu?",
+   "viec_ve_nha": "Vẽ bàn ra giấy, đánh dấu hai chỗ muốn giao tới.",
+   "hay_nham": "Giao xong đứng nhìn bóng. Sửa: giao xong là đưa vợt về trước bụng.",
+   "xong_khi": "Có 5 điểm con đánh được từ 3 cú trở lên.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Đếm điểm một ván",
+   "muc_tieu": "Con đọc được điểm và biết lúc nào đổi giao bóng.",
+   "khoi_dong": "Giữ bóng qua lại, thi vượt số lần của buổi trước.",
+   "bai_moi": [
+    "Thắng một pha bóng được 1 điểm.",
+    "Mỗi người giao 2 quả rồi đổi.",
+    "Ai tới 11 trước thì thắng; hòa 10 thì phải hơn 2 điểm, giao đổi từng quả."
+   ],
+   "luyen": {
+    "ten": "Ván có bảng điểm",
+    "lam": [
+     "Dùng nắp chai làm điểm, mỗi điểm đẩy một nắp.",
+     "Con đọc điểm của người giao trước.",
+     "Chơi 2 ván, bố mẹ chỉ nhắc khi con hỏi."
+    ]
+   },
+   "xem_lai": "Khi hòa 10 đều thì làm gì?",
+   "viec_ve_nha": "Giải thích luật đếm điểm cho một người trong nhà.",
+   "hay_nham": "Quên đổi giao bóng. Sửa: cộng hai điểm số, cứ chẵn 2, 4, 6 thì đổi.",
+   "xong_khi": "Con đọc đúng điểm suốt một ván, sai không quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con tự chơi trọn một ván có giao bóng đúng.",
+   "khoi_dong": "Con tự chọn bài khởi động 5 phút rồi đánh nhẹ.",
+   "bai_moi": [
+    "Ôn ba ý của luật giao bóng.",
+    "Nhắc: tranh cãi một điểm thì đánh lại quả đó."
+   ],
+   "luyen": {
+    "ten": "Giao và chơi ván",
+    "lam": [
+     "Giao 10 quả, đếm số quả đúng.",
+     "Chơi một ván 11 điểm, con làm người đọc điểm.",
+     "Bắt tay nhau sau ván."
+    ]
+   },
+   "xem_lai": "Luật nào con còn phải nhớ lại?",
+   "viec_ve_nha": "Ghi số quả giao đúng vào sổ.",
+   "hay_nham": "Bỏ dở khi bị dẫn điểm. Sửa: đặt đích chơi hết ván, khen khi con đánh tiếp.",
+   "xong_khi": "Con giao đúng 7 trên 10 quả và tự đếm điểm hết một ván.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Ô đích nhỏ hơn",
+   "muc_tieu": "Con đánh trúng ô đích bằng cả hai cú.",
+   "khoi_dong": "Lập nhóm nhanh: hô số nào thì tâng đủ số đó, 3 phút.",
+   "bai_moi": [
+    "Ô đích thu còn cỡ một tờ giấy.",
+    "Muốn bóng thấp thì úp vợt thêm một chút và đánh về phía trước."
+   ],
+   "luyen": {
+    "ten": "Trúng ô",
+    "lam": [
+     "Đặt tờ giấy ở góc trái, đánh thuận tay 20 quả.",
+     "Chuyển sang góc phải, đánh trái tay 20 quả.",
+     "So số trúng của hai bên."
+    ]
+   },
+   "xem_lai": "Con đã đổi gì khi bóng bay quá dài?",
+   "viec_ve_nha": "Tâng bóng thấp ngang ngực rồi cao hơn đầu, xen kẽ 20 lần.",
+   "hay_nham": "Đánh mạnh khi đích nhỏ. Sửa: đúng chỗ trước, nhanh sau.",
+   "xong_khi": "Con trúng giấy 3 trên 20 quả ở mỗi bên.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Kéo đối phương sang hai bên",
+   "muc_tieu": "Con đặt bóng vào chỗ trống khi đang đánh qua lại.",
+   "khoi_dong": "Đi quanh bàn: đánh một quả rồi chạy sang đầu kia, đông người thì rất vui.",
+   "bai_moi": [
+    "Nhìn người kia đứng lệch bên nào rồi đánh sang bên còn lại.",
+    "Đổi nhanh chậm để người kia khó đoán."
+   ],
+   "luyen": {
+    "ten": "Tìm chỗ trống",
+    "lam": [
+     "Đánh theo mẫu: trái, phải, trái, phải, đếm số lần.",
+     "Chơi ván: điểm thắng vào chỗ trống được tính 2 điểm.",
+     "Sau ván, con kể một pha mình đã tính trước."
+    ]
+   },
+   "xem_lai": "Lúc nào nên đánh chậm?",
+   "viec_ve_nha": "Xem lại sơ đồ bàn, vẽ hai đường bóng muốn dùng.",
+   "hay_nham": "Luôn đánh về chỗ người kia đứng. Sửa: nói “trống bên trái” hoặc “trống bên phải” trước khi đánh.",
+   "xong_khi": "Con đổi được hướng bóng 4 lần trong một lượt qua lại.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Đánh đôi",
+   "muc_tieu": "Con đánh đôi đúng luật cùng một người.",
+   "khoi_dong": "Lật vợt 2 phút, rồi hai người tập bước vào và bước ra khỏi chỗ đánh.",
+   "bai_moi": [
+    "Giao bóng đôi đi từ ô bên phải mình sang ô bên phải người kia.",
+    "Hai người cùng đội thay nhau đánh, mỗi người một quả.",
+    "Đánh xong bước sang bên, tránh đường cho bạn."
+   ],
+   "luyen": {
+    "ten": "Bước vào, bước ra",
+    "lam": [
+     "Không bóng: tập thay nhau tiến lên, lùi ra, 10 vòng.",
+     "Đánh chậm, đếm số lần qua lại của cả bốn người.",
+     "Chơi một ván đôi. Thiếu người thì bố mẹ một đội, con với anh chị em một đội."
+    ]
+   },
+   "xem_lai": "Đồng đội cần con làm gì sau khi con đánh?",
+   "viec_ve_nha": "Vẽ đường di chuyển của hai người ra giấy.",
+   "hay_nham": "Đánh hai quả liền. Sửa: đánh xong lùi ra ngay, để bạn vào.",
+   "xong_khi": "Đội con qua lại được 6 lần mà đúng lượt.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Chọn một cú tủ",
+   "muc_tieu": "Con chọn một cú mình chắc nhất và dùng nó trong ván.",
+   "khoi_dong": "Đánh đôi nhẹ nhàng 5 phút.",
+   "bai_moi": [
+    "Cú tủ là cú con đánh vào bàn nhiều nhất.",
+    "Đưa bóng về cú tủ bằng cách bước sớm."
+   ],
+   "luyen": {
+    "ten": "Giải đấu nhỏ trong nhà",
+    "lam": [
+     "Đếm 10 quả mỗi loại cú để tìm cú chắc nhất.",
+     "Chơi 2 ván, con thử dùng cú đó khi có thể.",
+     "Con khen một pha hay của người kia."
+    ]
+   },
+   "xem_lai": "Cú nào là của con? Vì sao con chọn?",
+   "viec_ve_nha": "Tập cú đó không bóng 30 lần.",
+   "hay_nham": "Cố dùng cú tủ cả khi bóng không hợp. Sửa: chỉ dùng khi đã đứng đúng chỗ.",
+   "xong_khi": "Con dùng cú đã chọn ít nhất 3 lần trong một ván.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Nhìn lại con đã làm được gì sau cấp đầu.",
+   "khoi_dong": "Con dẫn khởi động cho cả nhà.",
+   "bai_moi": [
+    "Ôn luật giao bóng đơn và đôi.",
+    "Nhắc: so với số cũ của chính mình."
+   ],
+   "luyen": {
+    "ten": "Trả bóng và đấu",
+    "lam": [
+     "Bố mẹ đưa 30 quả, xen kẽ hai bên, đếm quả con trả vào bàn.",
+     "Con nói đích trước 10 quả, đếm số quả đúng đích.",
+     "Chơi một ván đơn và một ván đôi."
+    ]
+   },
+   "xem_lai": "Việc nào giờ con làm được mà buổi 1 chưa làm được?",
+   "viec_ve_nha": "Chọn một điều muốn tập tiếp và ghi lại.",
+   "hay_nham": "Chỉ nhớ quả hỏng. Sửa: đọc lại các con số của buổi 6 và 11.",
+   "xong_khi": "Con đúng đích 5 trên 10 quả và chơi hết cả hai ván.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Giáo án bóng bàn 7 buổi, Ủy ban Thể thao Úc",
+   "vai_tro": "chinh",
+   "link": "https://www.sportaus.gov.au/__data/assets/pdf_file/0015/1116402/3236_SPORT_AUS_Table_Tennis_Lesson_Plan_FA.pdf",
+   "lay_gi": "Thứ tự 7 chủ đề, 60 phút, một số kiểu trò chơi, an toàn."
+  },
+  {
+   "ten": "Tài liệu hướng dẫn viên, Liên đoàn Bóng bàn Mỹ",
+   "vai_tro": "doi_chieu",
+   "link": "https://archive.teamusa.com/usa-table-tennis/membership/-/media/usatt%20instructors_guide.pdf",
+   "lay_gi": "7 buổi mẫu lớp 5–6 cũng đi từ cầm vợt, tâng bóng, thuận tay, giao bóng, rồi trái tay."
+  },
+  {
+   "ten": "Playing for Life: Table Tennis, Úc",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.clearinghouseforsport.gov.au/__data/assets/pdf_file/0008/864395/Playing_for_life_Table_Tennis_manual_v2.0_-_26_2_14.pdf",
+   "lay_gi": "Thứ tự 7 buổi, đơn trước đôi, khoảng trống 2 m."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lịch sử bóng bàn, Bảo tàng Trò chơi Mỹ",
+   "link": "https://www.museumofplay.org/?p=8224"
+  },
+  {
+   "ten": "Luật giao bóng, cỡ bàn, cách tính điểm",
+   "link": "https://en.wikipedia.org/wiki/Table_tennis"
+  }
+ ],
+ "ai_soan": "Lời hướng dẫn, trò tập, mức đạt, ba buổi kiểm tra, các buổi củng cố và thời gian cho trẻ 7–9 tuổi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Sàn khô, không dây điện, không đồ dễ vỡ quanh bàn.",
+   "Không tì, ngồi hay leo lên bàn. Coi chừng góc bàn.",
+   "Kiểm tra bàn, lưới, vợt trước khi chơi; không ném hay đập vợt.",
+   "Bóng rơi thì hô “dừng” rồi mới cúi nhặt, để không giẫm và không bị vợt trúng.",
+   "Khởi động cổ tay và vai. Người lớn ở gần khi con dưới 10 tuổi."
+  ],
+  "dung_khi": [
+   "Con đau cổ tay, khuỷu hoặc vai. Đau không hết thì đi khám.",
+   "Con đau, sưng, đi khập khiễng hoặc mệt lả. Không bảo con cố chịu.",
+   "Con bất tỉnh, khó thở, đập đầu mạnh hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Chừa khoảng trống ít nhất 2 m ở mỗi đầu bàn nếu được. Bàn gấp phải khóa chân chắc và do người lớn gấp, dựng."
+ },
+ "kiem_nguon": "Khóa chính có 7 bài, 60 phút, cho lớp 3–4, mỗi tuần một bài. Giáo án tách 7 bài thành các cặp buổi học và củng cố, thêm kiểm tra; chưa có khóa riêng cho 12–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

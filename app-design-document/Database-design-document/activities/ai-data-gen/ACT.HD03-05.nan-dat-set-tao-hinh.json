@@ -1,0 +1,554 @@
+{
+ "ma": "GA-HD03-05-mac-dinh-1",
+ "bien_the": "HD03-05:mac_dinh",
+ "ten": "Nặn đất và tạo hình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con dùng đất nặn hoặc đất tự khô để vê, cắt, khắc, nối, cuộn thành con vật, cái bát, ngôi nhà.",
+  "lich_su": "Con người làm đồ gốm từ rất lâu. Mảnh gốm cổ khoảng 20.000 năm đã được tìm thấy trong một hang ở miền nam Trung Quốc.",
+  "vi_sao": "Con tập dùng ngón tay khéo hơn và nhìn một vật từ nhiều phía. Nặn hỏng thì vo lại làm mới, nên dễ thử mà ít sợ sai.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Đất nặn hoặc đất tự khô ghi rõ không độc, tấm lót, khăn ẩm, que kem, nắp chai, chai nhựa làm cán, dao nhựa.",
+    "choi_voi": "Một mình có người lớn ở gần, cùng bố mẹ, anh chị em."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Bày đồ, khởi động",
+   "phut": {
+    "3–5": 5,
+    "6–8": 7,
+    "9–12": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–5": 5,
+    "6–8": 8,
+    "9–12": 10
+   }
+  },
+  {
+   "phan": "Con nặn",
+   "phut": {
+    "3–5": 14,
+    "6–8": 22,
+    "9–12": 32
+   }
+  },
+  {
+   "phan": "Kể, cất, dọn",
+   "phut": {
+    "3–5": 6,
+    "6–8": 8,
+    "9–12": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chơi là chính, mỗi bài làm được một phần cũng tốt. Bỏ đầu nhọn, không đưa vật dễ nuốt."
+  },
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm đủ bài; bố mẹ chỉ làm mẫu một lần."
+  },
+  {
+   "tu": 9,
+   "den": 12,
+   "phut": 60,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thêm bản vẽ trước khi nặn, làm bát và bình thành đều."
+  }
+ ],
+ "qua_som": "Con làm được việc của buổi kiểm tra thì sang chặng sau. Chưa được thì cho chơi tự do một buổi rồi làm lại kỹ thuật còn vướng.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tay và dụng cụ",
+   "giai_doan": "HD03-05:mac_dinh#1",
+   "muc_tieu": "Con bóp, lăn, vê được và dùng ít nhất 3 dụng cụ.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Nặn tự do theo ý con, không đặt yêu cầu.",
+   "xong_khi": "Con nặn 3 thứ, dùng 2 dụng cụ và kể được từng thứ."
+  },
+  {
+   "so": 2,
+   "ten": "Cắt, khắc, nối",
+   "giai_doan": "HD03-05:mac_dinh#2",
+   "muc_tieu": "Con cắt gọn, khắc hoa văn và nối hai mảnh không rơi.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Mỗi người một cục đất, cùng làm một sở thú.",
+   "xong_khi": "Một món có đường cắt, hoa văn và 2 chỗ nối chắc."
+  },
+  {
+   "so": 3,
+   "ten": "Đồ vật rỗng và tác phẩm riêng",
+   "giai_doan": "HD03-05:mac_dinh#3",
+   "muc_tieu": "Con làm được hũ, bát và một món tự nghĩ.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Chơi bán hàng với bát, đĩa đất đã khô.",
+   "xong_khi": "Con làm xong món đã vẽ và nói được vì sao chọn nó."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Bóp, lăn, kéo, véo",
+   "muc_tieu": "Con biến một cục đất bằng bốn động tác của tay.",
+   "khoi_dong": "Xòe nắm bàn tay 10 lần, xoa hai tay cho ấm.",
+   "bai_moi": [
+    "Đất ấm thì mềm: nắm trong tay một lúc trước khi nặn.",
+    "Bóp, lăn, kéo, véo cho bốn hình khác nhau.",
+    "Làm sai thì vo lại, làm mới."
+   ],
+   "luyen": {
+    "ten": "Bốn động tác",
+    "lam": [
+     "Con làm mỗi động tác 3 lần trên một cục đất nhỏ.",
+     "Bố mẹ nói tên động tác, con làm theo, 6 lượt.",
+     "Con chọn một hình vừa ra và đặt tên cho nó."
+    ]
+   },
+   "xem_lai": "Động tác nào con thích nhất?",
+   "viec_ve_nha": "Giúp rửa rau hoặc vắt khăn, nói xem tay đang làm động tác gì.",
+   "hay_nham": "Cục đất quá to so với tay. Sửa: chia cục vừa nằm gọn trong lòng bàn tay con.",
+   "xong_khi": "Con làm đủ bốn động tác khi được gọi tên.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Viên tròn, sợi dài",
+   "muc_tieu": "Con vê được viên tròn và lăn được sợi dài đều.",
+   "khoi_dong": "Nhắc lại bốn động tác, mỗi cái 1 lần.",
+   "bai_moi": [
+    "Vê tròn: xoay hai lòng bàn tay thành vòng.",
+    "Lăn sợi: đặt đất trên bàn, lăn từ giữa ra, ngón tay xòe.",
+    "Từ viên và sợi ghép được hình phẳng hoặc hình đứng được."
+   ],
+   "luyen": {
+    "ten": "Con sâu và đàn trứng",
+    "lam": [
+     "Con vê 5 viên từ to đến nhỏ.",
+     "Lăn một sợi dài bằng bàn tay người lớn.",
+     "Ghép thành con sâu, con rắn hoặc hình con tự nghĩ."
+    ]
+   },
+   "xem_lai": "Lăn thế nào thì sợi không bị dẹt?",
+   "viec_ve_nha": "Xếp 5 viên theo thứ tự to nhỏ, chỉ viên to nhất.",
+   "hay_nham": "Ấn quá mạnh làm sợi dẹt. Sửa: lăn nhẹ bằng cả lòng bàn tay.",
+   "xong_khi": "Con làm được 5 viên tròn và một sợi không đứt.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Làm quen dụng cụ",
+   "muc_tieu": "Con dùng được cán lăn, que và nắp chai để tạo hình.",
+   "khoi_dong": "Vê 3 viên tròn.",
+   "bai_moi": [
+    "Cán lăn làm đất mỏng đều; chai nhựa tròn cũng được.",
+    "Que kem để rạch, nắp chai để cắt tròn, đáy cốc để in.",
+    "Dụng cụ chỉ dùng trên đất, dùng xong đặt lại khay."
+   ],
+   "luyen": {
+    "ten": "Ba trạm",
+    "lam": [
+     "Trạm 1: cán một miếng đất dày bằng ngón út.",
+     "Trạm 2: in 5 hình bằng nắp chai, thìa, lá cây.",
+     "Trạm 3: cắt một hình tròn và một hình vuông."
+    ]
+   },
+   "xem_lai": "Dụng cụ nào cho dấu đẹp theo ý con?",
+   "viec_ve_nha": "Tìm trong nhà 2 thứ an toàn có thể in dấu, hỏi bố mẹ trước.",
+   "hay_nham": "Cán dính đất, rách miếng. Sửa: lót giấy nến hoặc túi ni lông, lật đất sau vài lần cán.",
+   "xong_khi": "Con dùng đúng ít nhất 3 dụng cụ mà không cần cầm tay chỉ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Miếng đất có dấu in",
+   "muc_tieu": "Con làm được một miếng trang trí có hoa văn lặp lại.",
+   "khoi_dong": "Cán một miếng đất nhỏ.",
+   "bai_moi": [
+    "Hoa văn lặp lại: cùng một dấu, cách đều nhau.",
+    "Ấn thẳng xuống rồi nhấc thẳng lên.",
+    "Dấu nông thôi, không để thủng."
+   ],
+   "luyen": {
+    "ten": "Huy hiệu của con",
+    "lam": [
+     "Cắt một miếng tròn to bằng lòng bàn tay.",
+     "In một vòng dấu quanh mép.",
+     "Thêm hình ở giữa tùy ý, đục một lỗ nhỏ nếu muốn xâu dây treo."
+    ]
+   },
+   "xem_lai": "Con đã lặp dấu nào?",
+   "viec_ve_nha": "Đặt huy hiệu chỗ khô thoáng, mỗi ngày nhìn xem nó đổi ra sao.",
+   "hay_nham": "Dấu chồng lên nhau. Sửa: đếm một ngón tay giữa hai dấu.",
+   "xong_khi": "Miếng đất có ít nhất 5 dấu giống nhau cách đều.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra: bốn động tác và dụng cụ",
+   "muc_tieu": "Biết con đã tự nặn và dùng dụng cụ được chưa.",
+   "khoi_dong": "Con tự trải tấm lót, tự chia đất.",
+   "bai_moi": [
+    "Bố mẹ chỉ nhìn và hỏi, không nặn giúp.",
+    "Con được vo lại bao nhiêu lần cũng được."
+   ],
+   "luyen": {
+    "ten": "Khu vườn nhỏ",
+    "lam": [
+     "Nặn 3 thứ trong vườn, có viên tròn và sợi dài.",
+     "Dùng ít nhất 2 dụng cụ.",
+     "Con kể mỗi thứ là gì."
+    ]
+   },
+   "xem_lai": "Thứ nào làm khó nhất, con đã làm gì?",
+   "viec_ve_nha": "Chụp ảnh khu vườn, ghi ngày và một câu con kể.",
+   "hay_nham": "Bố mẹ sửa hộ cho giống. Sửa: chỉ hỏi “con muốn chỗ này thế nào”.",
+   "xong_khi": "Con nặn đủ 3 thứ, dùng 2 dụng cụ và nói được mỗi thứ là gì.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đường cắt gọn",
+   "muc_tieu": "Con rạch được đường thẳng và đường tròn không rách đất.",
+   "khoi_dong": "Cán một miếng đất dày bằng ngón út.",
+   "bai_moi": [
+    "Dùng dao nhựa hoặc que đầu tù; kéo một đường một lần.",
+    "Tay giữ đất nằm phía sau đường cắt.",
+    "Đầu nhọn chỉ dùng khi người lớn ngồi cạnh; trẻ dưới 6 tuổi không dùng."
+   ],
+   "luyen": {
+    "ten": "Cắt theo đường",
+    "lam": [
+     "Vạch nhẹ một đường thẳng rồi cắt theo, 3 lần.",
+     "Vạch quanh miệng cốc rồi cắt hình tròn.",
+     "Cắt một hình tùy ý có góc."
+    ]
+   },
+   "xem_lai": "Cắt đường thẳng hay đường tròn khó hơn?",
+   "viec_ve_nha": "Dùng dao nhựa cắt một quả chuối chín, bố mẹ ngồi cạnh.",
+   "hay_nham": "Kéo đi kéo lại làm mép nham nhở. Sửa: ấn một lần rồi đưa đều một mạch.",
+   "xong_khi": "Con cắt được một hình tròn và một đường thẳng mép gọn.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Khắc hoa văn",
+   "muc_tieu": "Con khắc được đường sóng, zigzag và vòng tròn.",
+   "khoi_dong": "Vẽ trên không ba loại đường.",
+   "bai_moi": [
+    "Khắc là vạch nông trên mặt đất, không cắt đứt.",
+    "Đường sóng lượn mềm, zigzag có góc nhọn.",
+    "Vẽ thử trên giấy trước khi khắc."
+   ],
+   "luyen": {
+    "ten": "Viên gạch hoa",
+    "lam": [
+     "Cắt một miếng vuông.",
+     "Khắc 3 hàng: sóng, zigzag, vòng tròn.",
+     "Con đổi một hàng thành kiểu tự nghĩ."
+    ]
+   },
+   "xem_lai": "Đường nào con muốn dùng lại?",
+   "viec_ve_nha": "Tìm một hoa văn trên gạch, vải trong nhà và vẽ lại.",
+   "hay_nham": "Khắc sâu làm gãy miếng. Sửa: cầm que như cầm bút, tì nhẹ.",
+   "xong_khi": "Miếng đất có 3 kiểu đường phân biệt được, không bị đứt.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Nối hai mảnh",
+   "muc_tieu": "Con nối hai mảnh đất mà nhấc lên không rơi.",
+   "khoi_dong": "Vê 2 viên tròn to nhỏ.",
+   "bai_moi": [
+    "Khía vài rãnh ở cả hai chỗ sắp dán.",
+    "Đất sét ướt thì bôi đất loãng (đất pha nước); đất nặn dầu thì không cần.",
+    "Ép hai mảnh rồi miết đất che kín khe."
+   ],
+   "luyen": {
+    "ten": "Con vật hai phần",
+    "lam": [
+     "Nặn thân và đầu riêng.",
+     "Khía, bôi, ép và miết kín chỗ nối.",
+     "Nhấc con vật lên nhẹ, lắc thử."
+    ]
+   },
+   "xem_lai": "Chỗ nối của con còn thấy khe không?",
+   "viec_ve_nha": "Chỉ cho người nhà ba bước nối.",
+   "hay_nham": "Chỉ đặt chồng lên mà không miết. Sửa: miết từ mảnh này sang mảnh kia quanh cả vòng.",
+   "xong_khi": "Con nối được 2 chỗ, lắc nhẹ không rơi.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Làm mịn và thêm chi tiết",
+   "muc_tieu": "Con làm mịn được mặt đất và gắn thêm mảnh nhỏ.",
+   "khoi_dong": "Nối lại hai viên đất, 1 lần.",
+   "bai_moi": [
+    "Đất khô nhanh thì thấm chút nước vào ngón tay rồi vuốt.",
+    "Vuốt theo một chiều.",
+    "Chi tiết nhỏ như tai, đuôi cũng phải khía và miết."
+   ],
+   "luyen": {
+    "ten": "Mặc áo cho con vật",
+    "lam": [
+     "Vuốt mịn con vật buổi trước hoặc nặn con mới.",
+     "Gắn thêm 3 chi tiết.",
+     "Đặt lên giá khô, xa em bé."
+    ]
+   },
+   "xem_lai": "Chi tiết nào dễ rơi nhất?",
+   "viec_ve_nha": "Sờ 3 đồ vật, nói cái nào nhẵn, cái nào ráp.",
+   "hay_nham": "Nhúng quá nhiều nước làm đất nhão. Sửa: chỉ chạm đầu ngón vào nước.",
+   "xong_khi": "Mặt con vật ít vết nứt, ba chi tiết đều dính.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra: cắt, khắc, nối",
+   "muc_tieu": "Biết con đã dùng được ba kỹ thuật trong một món.",
+   "khoi_dong": "Con tự nhắc ba bước nối.",
+   "bai_moi": [
+    "Con chọn làm cái gì trước khi nhận đất.",
+    "Bố mẹ xem nhưng không làm giúp."
+   ],
+   "luyen": {
+    "ten": "Ngôi nhà nhỏ",
+    "lam": [
+     "Cắt tường và mái.",
+     "Khắc cửa, ngói.",
+     "Nối các phần và làm mịn."
+    ]
+   },
+   "xem_lai": "Nếu làm lại, con đổi chỗ nào?",
+   "viec_ve_nha": "Khi khô, nhấc thử xem chỗ nối nào hở, kể cho bố mẹ.",
+   "hay_nham": "Nhà đổ vì tường mỏng. Sửa: tường dày bằng ngón tay, đế rộng.",
+   "xong_khi": "Món có đường cắt, hoa văn khắc và ít nhất 2 chỗ nối không rời.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Cuộn thành bình",
+   "muc_tieu": "Con xếp chồng các sợi đất thành một cái hũ nhỏ.",
+   "khoi_dong": "Lăn 2 sợi dài đều.",
+   "bai_moi": [
+    "Làm đáy là một miếng tròn dẹt.",
+    "Xếp từng vòng sợi lên mép, miết mặt trong cho dính.",
+    "Hai người có thể chia việc: một lăn, một cuộn, rồi đổi."
+   ],
+   "luyen": {
+    "ten": "Hũ đựng kẹp giấy",
+    "lam": [
+     "Cắt đáy tròn bằng miệng cốc.",
+     "Cuộn ít nhất 4 vòng.",
+     "Miết kín mặt trong."
+    ]
+   },
+   "xem_lai": "Vì sao phải miết các vòng vào nhau?",
+   "viec_ve_nha": "Xếp vòng bằng một sợi dây hoặc khăn để nhớ cách cuộn.",
+   "hay_nham": "Vòng sau lệch ra ngoài, hũ loe. Sửa: đặt sợi đúng ngay trên vòng dưới.",
+   "xong_khi": "Hũ đứng vững, cao ít nhất 4 vòng, không hở.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Bình cuộn có trang trí",
+   "muc_tieu": "Con làm cao hơn và chọn kiểu dáng.",
+   "khoi_dong": "Lăn 3 sợi dày bằng nhau.",
+   "bai_moi": [
+    "Thu vào: đặt vòng lùi vào trong một chút.",
+    "Loe ra: đặt vòng nhích ra ngoài một chút.",
+    "Có thể giữ vân cuộn bên ngoài làm trang trí."
+   ],
+   "luyen": {
+    "ten": "Dáng của con",
+    "lam": [
+     "Vẽ nhanh dáng bình muốn làm.",
+     "Cuộn 6 vòng theo hình vẽ.",
+     "Thêm quai hoặc hoa văn khắc."
+    ]
+   },
+   "xem_lai": "Bình thật có giống hình vẽ không?",
+   "viec_ve_nha": "Ngắm 2 cái cốc, bát trong nhà, nói chỗ nào loe, chỗ nào thu.",
+   "hay_nham": "Sợi to nhỏ không đều nên bình nghiêng. Sửa: đặt sợi cạnh nhau so trước khi cuộn.",
+   "xong_khi": "Bình cao 6 vòng, dáng gần hình con vẽ.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Bát nặn bằng ngón tay",
+   "muc_tieu": "Con nặn được cái bát thành đều từ một viên đất.",
+   "khoi_dong": "Vê một viên tròn nhẵn.",
+   "bai_moi": [
+    "Ấn ngón cái vào giữa, không ấn thủng đáy.",
+    "Kẹp thành đất giữa ngón cái và các ngón, vừa kẹp vừa xoay.",
+    "Thành dày đều khoảng nửa ngón tay."
+   ],
+   "luyen": {
+    "ten": "Chiếc bát đầu tiên",
+    "lam": [
+     "Ấn lỗ giữa viên đất.",
+     "Kẹp và xoay 2–3 vòng.",
+     "Miết mịn trong ngoài, gõ nhẹ đáy cho phẳng."
+    ]
+   },
+   "xem_lai": "Chỗ nào của thành bát dày nhất?",
+   "viec_ve_nha": "Đặt bát đựng vài hạt cúc to hoặc lá khô, chỉ với trẻ hết tuổi cho đồ vào miệng.",
+   "hay_nham": "Kẹp một chỗ quá lâu làm thủng. Sửa: xoay bát sau mỗi lần kẹp.",
+   "xong_khi": "Bát đứng vững, không thủng, miệng không rách.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Phác thảo món cuối",
+   "muc_tieu": "Con nghĩ trước món muốn làm và chọn kỹ thuật.",
+   "khoi_dong": "Kể tên các kỹ thuật đã học.",
+   "bai_moi": [
+    "Vẽ món nhìn từ trước và từ trên.",
+    "Ghi phần nào cuộn, phần nào nặn, phần nào nối.",
+    "Món to vừa hai bàn tay là đủ."
+   ],
+   "luyen": {
+    "ten": "Bản vẽ và mẫu thử",
+    "lam": [
+     "Con vẽ hoặc nói ý, bố mẹ ghi lại.",
+     "Nặn thử phần khó nhất thật nhỏ.",
+     "Sửa bản vẽ nếu phần thử bị đổ."
+    ]
+   },
+   "xem_lai": "Phần nào con lo nhất?",
+   "viec_ve_nha": "Quan sát vật thật muốn nặn từ hai phía.",
+   "hay_nham": "Ý quá lớn rồi nản. Sửa: bớt còn một con vật hoặc một đồ vật.",
+   "xong_khi": "Con có bản vẽ hoặc lời tả và nói được 2 kỹ thuật sẽ dùng.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: tác phẩm của con",
+   "muc_tieu": "Con làm một món dùng nhiều kỹ thuật và kể về nó.",
+   "khoi_dong": "Xem lại bản vẽ và ảnh các món cũ.",
+   "bai_moi": [
+    "Làm theo bản vẽ, đổi ý cũng được nếu nói được vì sao.",
+    "Xem năm điều: đúng hình, đúng tỷ lệ, nối chắc, mặt mịn, có chi tiết nhỏ."
+   ],
+   "luyen": {
+    "ten": "Triển lãm ở nhà",
+    "lam": [
+     "Con làm món đã chọn.",
+     "Cùng xem năm điều, khen cách làm trước.",
+     "Con giới thiệu món cho cả nhà."
+    ]
+   },
+   "xem_lai": "Con tự hào nhất điều gì ở món này?",
+   "viec_ve_nha": "Chọn chỗ bày, viết hoặc đọc tên tác phẩm.",
+   "hay_nham": "Chê xấu đẹp. Sửa: chỉ nói điều nhìn thấy, như “chỗ nối này chắc”.",
+   "xong_khi": "Trẻ 3–5 tuổi nói được mình nặn gì. Từ 6 tuổi, món đạt ít nhất 3 trong 5 điều.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Art KS1 Clay, Cycle B, Trường St Francis (Anh)",
+   "vai_tro": "chinh",
+   "link": "https://st-francis.leics.sch.uk/wp-content/uploads/sites/12/2023/11/MTP-Art-KS1-Autumn-Clay.pdf",
+   "lay_gi": "Thứ tự 6 tuần: nặn tự do, dụng cụ, cắt và khắc, nối và làm mịn, cuộn bình, bài tổng hợp."
+  },
+  {
+   "ten": "Nặn bát bằng ngón tay, Trường TSBVI (Mỹ)",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.tsbvi.edu/wp-content/uploads/assets/documents/irl/tsbvi-irl-clay-pinch-pot-lesson-plan.pdf",
+   "lay_gi": "Bài bát nặn cho mẫu giáo tới lớp 5, 45 phút; không ấn thủng thành."
+  },
+  {
+   "ten": "Make a clay picture, Oak National Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.thenational.academy/teachers/programmes/art-primary-ks1/units/my-world-art-and-nature/lessons/make-a-clay-picture",
+   "lay_gi": "Nặn bằng tay rồi tạo hoa văn; phủ khăn ẩm nếu làm nhiều buổi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "An toàn thủ công mỹ thuật, Alberta Health Services",
+   "link": "https://www.albertahealthservices.ca/assets/wf/eph/wf-eh-arts-crafts-safety.pdf"
+  },
+  {
+   "ten": "Cầm, dọn và cất đất sét, Sở giáo dục Halton",
+   "link": "https://www.hdsb.ca/media/myweyd1k/clayhandlingcleaningstorage.pdf"
+  },
+  {
+   "ten": "Đồ gốm cổ nhất, Đại học Boston",
+   "link": "https://www.bu.edu/articles/2012/a-prehistoric-pottery-barn/"
+  }
+ ],
+ "ai_soan": "Việc chia 6 tuần thành các buổi, buổi trang trí bình, buổi phác thảo, trò luyện tập, mức đạt, thời gian và nhóm tuổi 3–5, 9–12 do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Người lớn ở gần. Không ăn uống khi đang nặn.",
+   "Không chà nhám đất khô. Lau bàn, sàn bằng khăn ướt, không quét khô, không dùng máy hút bụi thường.",
+   "Bột nặn tự làm: dùng bột bắp hoặc bột đã xử lý chín sẵn; không dùng bột mì sống, kể cả tự rang ở nhà.",
+   "Không cho trẻ dùng men gốm. Keo, màu chọn loại gốc nước. Lớp gốm có nung thì người lớn làm phần nung.",
+   "Em bé dưới 3 tuổi không với tới mảnh đất nhỏ và dụng cụ nhỏ.",
+   "Xong thì rửa tay, kẽ móng bằng xà phòng."
+  ],
+  "dung_khi": [
+   "Con ho, khò khè khi chơi: dừng, rời chỗ có bụi. Khó thở thì gọi 115.",
+   "Tay con đỏ, ngứa: rửa sạch, ngừng dùng loại đất đó.",
+   "Con sặc, khó thở vì nuốt đất hay mảnh nhỏ: gọi 115 ngay."
+  ],
+  "ghi_chu": "Đất không phải đồ ăn. Trẻ còn hay cho đồ vào miệng thì người lớn ngồi sát. Không dùng đất sét dạng bột khô."
+ },
+ "kiem_nguon": "Khóa chính là kế hoạch 6 tuần cho lớp 1–2 ở Anh, không ghi số phút hay an toàn. Mỗi tuần được chia thành 2–3 buổi, thêm bài bát nặn bằng ngón tay từ nguồn đối chiếu, thành 15 buổi. Khóa dùng đất nặn dầu ở tuần 1; chưa có khóa riêng cho trẻ 3–5 và 9–12. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

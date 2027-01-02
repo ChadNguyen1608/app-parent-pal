@@ -1,0 +1,544 @@
+{
+ "ma": "GA-HD01-20-mac-dinh-1",
+ "bien_the": "HD01-20:mac_dinh",
+ "ten": "Parkour, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Parkour là chạy, bật, giữ thăng bằng và vượt vật cản cho gọn, có kiểm soát. Con học ở lớp, bắt đầu rất thấp.",
+  "lich_su": "Parkour hình thành ở Pháp cuối thập niên 1980. David Belle là một trong những người khởi xướng.",
+  "vi_sao": "Con tập nhìn đường trước khi làm, đáp đất êm, giữ thăng bằng và biết dừng khi chưa chắc.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giày đế cao su bám tốt, quần áo gọn không dây lòng thòng. Dụng cụ và đệm do lớp có.",
+    "choi_voi": "Huấn luyện viên và bạn cùng lớp; ở nhà có bố mẹ nhìn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "11–18": 15
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "11–18": 15
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "11–18": 22
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "11–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 8,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Buổi học là buổi ở lớp; buổi chơi chỉ ôn việc thấp ở nhà. Lớp học hai buổi mỗi tuần thì đi nhanh hơn."
+  }
+ ],
+ "qua_som": "Độ cao và khoảng cách tăng theo thầy. Con đạt sớm thì làm êm và chính xác hơn, không tự tăng cao.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đáp đất, lăn, thăng bằng",
+   "giai_doan": "HD01-20:mac_dinh#1",
+   "muc_tieu": "Con đáp êm, lăn vai trên đệm và đi được thanh thấp.",
+   "buoi": [
+    1,
+    8
+   ],
+   "buoi_choi": "Trò dừng hình trên vạch sàn: bố mẹ hô, con bò hoặc bật nhẹ rồi đứng yên.",
+   "xong_khi": "Thầy xác nhận con đạt ít nhất 3 trong 4 việc ở buổi 8."
+  },
+  {
+   "so": 2,
+   "ten": "Bật chính xác, vượt rào, nối đường",
+   "giai_doan": "HD01-20:mac_dinh#2",
+   "muc_tieu": "Con bật vào đích, vượt rào thấp và nối 5 động tác.",
+   "buoi": [
+    9,
+    16
+   ],
+   "buoi_choi": "Vẽ đường trên sàn bằng băng giấy: con bò, đi vạch, bật vào ô.",
+   "xong_khi": "Thầy xác nhận ít nhất 4 trong 5 động tác của chuỗi."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Parkour là gì, luật lớp, đi bốn chi",
+   "muc_tieu": "Con nói được luật an toàn và bò tiến, lùi trên sàn.",
+   "khoi_dong": "Đi nhanh, chạy nhẹ, xoay cổ tay, vai, hông, gối, cổ chân.",
+   "bai_moi": [
+    "Parkour là vượt đường đi có vật cản cho gọn và có kiểm soát.",
+    "Chỉ tập ở lớp hoặc chỗ thầy cho phép, không mái nhà, lan can.",
+    "Bò bốn chi là đi bằng hai tay và hai chân, gối không chạm đất."
+   ],
+   "luyen": {
+    "ten": "Trò bò theo hiệu lệnh",
+    "lam": [
+     "Thầy hô đi, dừng, đổi hướng.",
+     "Bò tiến 5 mét, nghỉ.",
+     "Bò lùi 5 mét."
+    ]
+   },
+   "xem_lai": "Chỗ nào con không được tập?",
+   "viec_ve_nha": "Bò tiến và lùi 2 lượt trên sàn trống.",
+   "hay_nham": "Duỗi cứng khuỷu, dồn hết lên cổ tay. Sửa: khuỷu mềm, xòe ngón, bước ngắn.",
+   "xong_khi": "Con nói được 2 luật và bò 5 mét không chạm gối.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đáp đất êm",
+   "muc_tieu": "Con bật tại chỗ và đáp xuống không có tiếng dậm.",
+   "khoi_dong": "Bò ôn 2 lượt, ngồi xổm 8 lần, xoay cổ chân.",
+   "bai_moi": [
+    "Đáp bằng nửa trước bàn chân.",
+    "Gối gập theo hướng mũi chân.",
+    "Tay đưa ra trước để giữ thăng bằng."
+   ],
+   "luyen": {
+    "ten": "Bật và đứng hình",
+    "lam": [
+     "Bật nhẹ tại chỗ, đáp rồi đứng yên 2 giây, 8 lần.",
+     "Bật tới trước một bàn chân, 8 lần.",
+     "Thầy nghe tiếng chân để sửa."
+    ]
+   },
+   "xem_lai": "Đáp êm khác đáp mạnh thế nào?",
+   "viec_ve_nha": "8 lần bật tại chỗ trên sàn phẳng.",
+   "hay_nham": "Đáp thẳng chân. Sửa: gập gối sớm, bật thấp hơn.",
+   "xong_khi": "Con đáp êm, đứng vững 6 trong 8 lần.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đỡ người khi mất đà",
+   "muc_tieu": "Con biết hạ người và đỡ bằng tay đúng cách trên đệm.",
+   "khoi_dong": "Xoay cổ tay kỹ, bò 2 lượt, bật đáp 5 lần.",
+   "bai_moi": [
+    "Khi sắp ngã, hạ thấp người, không chống tay duỗi cứng.",
+    "Hai tay chạm đệm, khuỷu gập để giảm lực.",
+    "Bắt đầu từ tư thế quỳ, chỉ trên đệm có thầy."
+   ],
+   "luyen": {
+    "ten": "Ngã thấp trên đệm",
+    "lam": [
+     "Từ quỳ, ngả ra trước và đỡ, 5 lần.",
+     "Từ ngồi xổm, làm lại 5 lần.",
+     "Thầy quyết khi nào tăng độ khó."
+    ]
+   },
+   "xem_lai": "Tay con làm gì để giảm lực?",
+   "viec_ve_nha": "Chống đẩy vào tường 8 lần. Không tập ngã ở nhà.",
+   "hay_nham": "Chống khuỷu thẳng. Sửa: tập lại từ tư thế quỳ, gập khuỷu mềm.",
+   "xong_khi": "Con làm đúng 4 trong 5 lần từ tư thế quỳ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Lăn vai trên đệm",
+   "muc_tieu": "Con lăn chéo qua vai, không lăn qua đầu.",
+   "khoi_dong": "Xoay vai, hông; ôn đỡ người.",
+   "bai_moi": [
+    "Đường lăn đi chéo từ vai xuống hông bên kia.",
+    "Đầu nghiêng sang bên, không chạm đệm.",
+    "Bắt đầu từ quỳ, có thầy đỡ."
+   ],
+   "luyen": {
+    "ten": "Lăn từng nấc",
+    "lam": [
+     "Xem thầy làm chậm.",
+     "Lăn từ tư thế quỳ, 4 lần.",
+     "Khi thầy cho phép, lăn từ ngồi xổm."
+    ]
+   },
+   "xem_lai": "Bộ phận nào chạm đệm đầu tiên?",
+   "viec_ve_nha": "Không lăn ở nhà. Con kể lại đường lăn cho bố mẹ.",
+   "hay_nham": "Lăn thẳng qua cổ. Sửa: dừng, thầy đỡ, tập lại chéo vai.",
+   "xong_khi": "Con lăn chéo đúng 3 trong 4 lần, không đau cổ.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nối bò, bật và lăn",
+   "muc_tieu": "Con nối được ba việc thành một đường ngắn trên đệm.",
+   "khoi_dong": "Chạy nhẹ, bò đổi hướng, bật đáp 5 lần.",
+   "bai_moi": [
+    "Bò ngang thêm vào bò tiến, lùi.",
+    "Nối: bò, đứng dậy, bật, đáp.",
+    "Thêm lăn ở cuối nếu thầy cho."
+   ],
+   "luyen": {
+    "ten": "Đường ba trạm",
+    "lam": [
+     "Trạm 1: bò ngang 4 mét.",
+     "Trạm 2: bật vào ô trên sàn.",
+     "Trạm 3: lăn vai trên đệm.",
+     "Đi 4 lượt, chờ bạn xong mới vào."
+    ]
+   },
+   "xem_lai": "Trạm nào con phải chậm lại?",
+   "viec_ve_nha": "Bò ngang mỗi bên 2 lượt.",
+   "hay_nham": "Vội sang trạm sau khi chưa đứng vững. Sửa: đứng hình 1 giây giữa các trạm.",
+   "xong_khi": "Con đi hết đường 3 lượt liền.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Giữ thăng bằng trên vạch và thanh thấp",
+   "muc_tieu": "Con đi tiến trên thanh thấp mà ít bước xuống.",
+   "khoi_dong": "Đứng một chân mỗi bên 10 giây, xoay cổ chân.",
+   "bai_moi": [
+    "Mắt nhìn điểm ở cuối thanh.",
+    "Gối hơi chùng, hai tay dang ra.",
+    "Bước xuống an toàn khi mất thăng bằng, không cố níu."
+   ],
+   "luyen": {
+    "ten": "Đi thanh",
+    "lam": [
+     "Đi trên vạch sàn 3 lượt.",
+     "Đi trên thanh thấp sát đất 4 lượt.",
+     "Thử xoay người giữa thanh khi đã vững."
+    ]
+   },
+   "xem_lai": "Con nhìn đâu thì vững nhất?",
+   "viec_ve_nha": "Đi trên đường kẻ dài 3 mét, 3 lượt.",
+   "hay_nham": "Nhìn xuống chân. Sửa: đặt một vật ở cuối đường để nhìn.",
+   "xong_khi": "Con đi hết thanh 3 trong 4 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Đi lùi, bò trên thanh",
+   "muc_tieu": "Con đi lùi và bò được trên thanh thấp.",
+   "khoi_dong": "Ôn đi thanh tiến 2 lượt, bò 2 lượt.",
+   "bai_moi": [
+    "Đi lùi: mũi chân dò trước rồi mới dồn người.",
+    "Bò trên thanh: tay và chân đổi chéo nhau.",
+    "Thanh vẫn thấp sát đất."
+   ],
+   "luyen": {
+    "ten": "Hai kiểu qua thanh",
+    "lam": [
+     "Đi lùi 4 lượt, đếm số bước.",
+     "Bò bốn chi dọc thanh 3 lượt.",
+     "Đi tiến rồi lùi không xuống thanh."
+    ]
+   },
+   "xem_lai": "Đi lùi khó ở chỗ nào?",
+   "viec_ve_nha": "Đi lùi trên vạch sàn 3 lượt.",
+   "hay_nham": "Ngoái đầu nhìn sau làm xoay người. Sửa: nhìn đầu thanh phía trước, dò bằng chân.",
+   "xong_khi": "Con đi lùi được 5 bước liền.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con làm được đáp êm, lăn vai và đi thanh.",
+   "khoi_dong": "Con tự làm khởi động, thầy xem.",
+   "bai_moi": [
+    "Không học mới.",
+    "Thầy xác nhận từng việc đúng hay chưa.",
+    "Việc chưa được thì ghi lại để tập tiếp."
+   ],
+   "luyen": {
+    "ten": "Bốn việc",
+    "lam": [
+     "Bật tới trước, đáp êm 5 lần.",
+     "Lăn vai 3 lần trên đệm.",
+     "Đi tiến hết thanh thấp.",
+     "Bò 5 mét tiến và lùi."
+    ]
+   },
+   "xem_lai": "Con còn sợ việc nào?",
+   "viec_ve_nha": "Kể một việc làm được và một việc muốn tập thêm.",
+   "hay_nham": "Cố làm vì sợ bạn cười. Sửa: nói với con dừng khi chưa chắc là đúng.",
+   "xong_khi": "Con đạt ít nhất 3 trong 4 việc, thầy xác nhận.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bật vào đích",
+   "muc_tieu": "Con bật hai chân vào đúng vạch, đứng yên được.",
+   "khoi_dong": "Chạy nhẹ, bật đáp 8 lần.",
+   "bai_moi": [
+    "Nhìn đích, hạ người, vung tay rồi bật.",
+    "Đáp bằng nửa trước bàn chân vào đích.",
+    "Bắt đầu ngắn, tăng dần từng gang."
+   ],
+   "luyen": {
+    "ten": "Đích trên sàn",
+    "lam": [
+     "Dán vạch cách một bàn chân dài, bật 5 lần.",
+     "Tăng thêm một gang, 5 lần.",
+     "Chỉ tăng khi đáp yên 4 trong 5 lần."
+    ]
+   },
+   "xem_lai": "Con vung tay khi nào?",
+   "viec_ve_nha": "Bật vào vạch sàn 10 lần, khoảng cách dễ.",
+   "hay_nham": "Bật xa quá sức. Sửa: lùi một gang, làm êm trước.",
+   "xong_khi": "Con đáp đúng vạch, đứng yên 4 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Bước dài qua khoảng",
+   "muc_tieu": "Con nhảy từ một chân sang chân kia qua khoảng ngắn.",
+   "khoi_dong": "Bước dài tại chỗ, ôn bật vào đích.",
+   "bai_moi": [
+    "Đạp một chân, đáp bằng chân kia.",
+    "Mắt nhìn chỗ đáp, không nhìn khoảng trống.",
+    "Đáp xong chùng gối, đi tiếp nhẹ."
+   ],
+   "luyen": {
+    "ten": "Bước qua ô",
+    "lam": [
+     "Hai vạch sàn cách một bước, qua 6 lần.",
+     "Đổi chân đạp, 6 lần.",
+     "Ở lớp, bước giữa hai bục rất thấp có đệm."
+    ]
+   },
+   "xem_lai": "Chân nào con đạp tốt hơn?",
+   "viec_ve_nha": "Bước dài qua hai vạch, mỗi chân 5 lần.",
+   "hay_nham": "Đáp dồn gót. Sửa: rút ngắn khoảng, đáp nửa trước bàn chân.",
+   "xong_khi": "Con qua khoảng 5 trong 6 lần mỗi chân.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Từ bục thấp xuống",
+   "muc_tieu": "Con nhảy xuống từ bục thấp, đáp êm rồi lăn khi thầy cho.",
+   "khoi_dong": "Xoay gối, cổ chân; bật đáp 5 lần.",
+   "bai_moi": [
+    "Bục cao ngang gối, có đệm.",
+    "Bước ra, không phóng cao lên.",
+    "Đáp hai chân; lăn vai nếu đà còn."
+   ],
+   "luyen": {
+    "ten": "Xuống bục",
+    "lam": [
+     "Ngồi xổm trên sàn, tập dáng đáp 5 lần.",
+     "Từ bục thấp xuống, đứng hình, 5 lần.",
+     "Thêm lăn vai trên đệm khi thầy cho."
+    ]
+   },
+   "xem_lai": "Xuống cao hơn thì chân con phải làm gì thêm?",
+   "viec_ve_nha": "Không nhảy từ ghế, giường ở nhà. Chỉ bật đáp trên sàn 8 lần.",
+   "hay_nham": "Phóng lên rồi mới xuống. Sửa: bước ra khỏi mép thật thấp.",
+   "xong_khi": "Con đáp êm 4 trong 5 lần từ bục ngang gối.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Bước qua rào thấp",
+   "muc_tieu": "Con vượt rào thấp bằng tay tì và chân bước.",
+   "khoi_dong": "Khởi động cổ tay, vai; bò 2 lượt.",
+   "bai_moi": [
+    "Đây là kiểu vượt cơ bản: một tay tì, chân đối diện đặt lên vật.",
+    "Chân còn lại luồn qua rồi bước xuống.",
+    "Rào chắc, ngang hông hoặc thấp hơn."
+   ],
+   "luyen": {
+    "ten": "Vượt chậm",
+    "lam": [
+     "Xem thầy làm từng nhịp.",
+     "Đi chậm qua rào 4 lần mỗi bên.",
+     "Đi liền mạch khi thầy cho."
+    ]
+   },
+   "xem_lai": "Tay con tì ở đâu?",
+   "viec_ve_nha": "Không tập trên bàn ghế ở nhà. Chống đẩy tường 10 lần.",
+   "hay_nham": "Nhảy ào qua. Sửa: đếm tay, chân, qua, xuống.",
+   "xong_khi": "Con vượt đúng 3 trong 4 lần mỗi bên.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Vượt rào giữ chân qua một bên",
+   "muc_tieu": "Con học thêm một kiểu vượt an toàn có hai điểm tỳ.",
+   "khoi_dong": "Ôn bước qua rào 4 lần.",
+   "bai_moi": [
+    "Một tay và một chân đỡ người khi qua.",
+    "Hai chân đi cùng một bên, không vướng rào.",
+    "Chọn kiểu vượt theo chiều cao rào."
+   ],
+   "luyen": {
+    "ten": "So hai kiểu",
+    "lam": [
+     "Tập nhịp mới chậm 4 lần mỗi bên.",
+     "Thầy hô kiểu, con chọn làm.",
+     "Chạy nhẹ vào rào khi thầy cho."
+    ]
+   },
+   "xem_lai": "Kiểu nào con thấy chắc hơn?",
+   "viec_ve_nha": "Đi bốn chi ngang 3 lượt.",
+   "hay_nham": "Chạy đà quá nhanh. Sửa: đi bộ vào rào trước.",
+   "xong_khi": "Con làm đúng cả hai kiểu khi thầy hô.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Đạp tường đổi hướng",
+   "muc_tieu": "Con đạp một bước vào mặt đứng thấp để đổi hướng.",
+   "khoi_dong": "Chạy đổi hướng, bật đáp 6 lần.",
+   "bai_moi": [
+    "Đạp bằng nửa trước bàn chân, thấp ngang gối.",
+    "Đạp xong đáp hai chân xa tường.",
+    "Chỉ làm ở tường hoặc bục của lớp."
+   ],
+   "luyen": {
+    "ten": "Đạp thấp",
+    "lam": [
+     "Đi bộ tới, đặt chân lên mặt bục và đẩy ra, 4 lần.",
+     "Chạy nhẹ, đạp một bước, đáp, 4 lần.",
+     "Đổi chân."
+    ]
+   },
+   "xem_lai": "Sau khi đạp, con đáp ở đâu?",
+   "viec_ve_nha": "Đứng một chân, bật nhẹ sang bên, mỗi chân 5 lần.",
+   "hay_nham": "Đạp quá cao làm ngã ngửa. Sửa: đánh dấu điểm đạp thấp bằng băng dính.",
+   "xong_khi": "Con đạp và đáp vững 3 trong 4 lần.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 2,
+   "ten": "Nối đường của riêng con",
+   "muc_tieu": "Con ghép ít nhất bốn động tác thành một đường chậm.",
+   "khoi_dong": "Con tự chọn bài khởi động, thầy xem.",
+   "bai_moi": [
+    "Nhìn hết đường trước khi đi.",
+    "Chọn động tác đã vững, độ cao thấp.",
+    "Đi chậm mà liền quan trọng hơn nhanh."
+   ],
+   "luyen": {
+    "ten": "Vẽ rồi đi",
+    "lam": [
+     "Con vẽ hoặc kể đường đi.",
+     "Đi bộ thử từng đoạn.",
+     "Đi liền 3 lượt, mỗi lần chỉ một người."
+    ]
+   },
+   "xem_lai": "Đoạn nào con sẽ đổi, vì sao?",
+   "viec_ve_nha": "Vẽ một đường mới gồm bốn việc, đưa thầy xem.",
+   "hay_nham": "Chọn động tác chưa vững cho đẹp. Sửa: đổi sang việc đã làm được.",
+   "xong_khi": "Con đi hết đường 2 lượt không dừng.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con làm chuỗi 5 động tác cơ bản được thầy xác nhận.",
+   "khoi_dong": "Con khởi động đủ, thầy xem.",
+   "bai_moi": [
+    "Không học mới.",
+    "Năm việc: đáp êm, bật vào ô, vượt rào thấp, đi thăng bằng, lăn vai.",
+    "Đo thêm bật xa tại chỗ, ghi số của chính con."
+   ],
+   "luyen": {
+    "ten": "Chuỗi cuối cấp",
+    "lam": [
+     "Đi riêng từng việc một lần.",
+     "Nối cả năm việc.",
+     "Bật xa tại chỗ 2 lần, ghi lần xa hơn."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, con dám làm thêm gì?",
+   "viec_ve_nha": "Con khoe bố mẹ bật xa và đáp êm trên sàn.",
+   "hay_nham": "Vội để nối nhanh. Sửa: thầy chỉ xem đúng và an toàn, không bấm giờ.",
+   "xong_khi": "Thầy xác nhận ít nhất 4 trong 5 động tác.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Perform Parkour, đơn vị thể dục MYP, Tanner Nickel",
+   "vai_tro": "chinh",
+   "link": "https://www.tannernickelpe.com/perform-parkour",
+   "lay_gi": "Thứ tự chủ đề 12 bài"
+  },
+  {
+   "ten": "Level system, Parkour Tualatin",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.pktualatin.com/level",
+   "lay_gi": "Kỹ năng cấp 1, từ 8 tuổi, đạt khi làm được hết"
+  },
+  {
+   "ten": "Using Parkour to Step Up Your Elementary School Curriculum",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.researchgate.net/publication/373292045_Using_Parkour_to_Step_Up_Your_Elementary_School_Curriculum",
+   "lay_gi": "Dạy theo trạm, từ thấp lên cao"
+  },
+  {
+   "ten": "Parkour coaching standards, Parkour UK",
+   "vai_tro": "doi_chieu",
+   "link": "https://parkour.uk/files/parkour-coaching-standards-170626105953.pdf",
+   "lay_gi": "Yêu cầu huấn luyện viên và lớp"
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Join in, Parkour UK",
+   "link": "https://parkour.uk/joinin/"
+  },
+  {
+   "ten": "Parkour, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Parkour"
+  }
+ ],
+ "ai_soan": "AI chia 16 buổi theo thứ tự chủ đề của khóa và kỹ năng cấp 1 của lớp đối chiếu. Số phút, khởi động, bài luyện, bài ở nhà, lỗi và tiêu chí do AI soạn; bỏ lộn trước, lộn sau.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Không tự tập trên mái nhà, lan can, tường cao, cầu thang, kể cả để quay video.",
+   "Ở nhà chỉ bò, đi vạch sàn, bật tại chỗ trên mặt phẳng không trơn.",
+   "Thấp cho vững rồi mới lên cao; huấn luyện viên quyết khi nào tăng.",
+   "Đang chấn thương hoặc bác sĩ dặn hạn chế vận động thì không tập.",
+   "Nói với huấn luyện viên chỗ con từng chấn thương. Con được quyền từ chối một động tác."
+  ],
+  "dung_khi": [
+   "Đau cổ chân, gối, cổ tay: dừng, báo thầy; sưng hoặc không chịu được lực thì đi khám.",
+   "Đập đầu, đau cổ hoặc lưng sau cú ngã: nằm yên, không xốc dậy, gọi 115.",
+   "Bất tỉnh, khó thở hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Buổi chính học ở lớp có huấn luyện viên và đệm. Lăn, ngã, nhảy từ bục, vượt rào, đạp tường chỉ tập ở lớp."
+ },
+ "kiem_nguon": "Khóa chính là đơn vị học 12 bài của một giáo viên thể dục, không ghi số phút, tuổi; có bài đi phòng tập và làm video. Đã giữ thứ tự lăn, thăng bằng, đáp đất, vượt, ôn và ghép thành 16 buổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

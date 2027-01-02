@@ -1,0 +1,550 @@
+{
+ "ma": "GA-HD01-13-mac-dinh-1",
+ "bien_the": "HD01-13:mac_dinh",
+ "ten": "Patin hàng bánh, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con đi và lướt trên giày có bánh xe xếp một hàng. Con học đứng, ngã an toàn, đứng dậy, đẩy chân, dừng và rẽ. Giáo án này không dạy ván trượt.",
+  "lich_su": "Giày trượt có bánh xếp một hàng đã được cấp bằng sáng chế từ đầu thế kỷ 19. Kiểu patin ngày nay trở nên phổ biến từ khoảng thập niên 1990.",
+  "vi_sao": "Con tập giữ thăng bằng khi đang di chuyển, biết nhìn đường và tự dừng. Con cũng tập đứng dậy sau khi ngã.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giày patin hàng bánh vừa chân, ôm cổ chân, có phanh ở gót. Mũ bảo hiểm, bảo hộ cổ tay, khuỷu, gối. Vài cọc mềm, phấn.",
+    "choi_voi": "Người hướng dẫn, bố mẹ, bạn cùng tập."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Mặc đồ, khởi động",
+   "phut": {
+    "6–8": 8,
+    "9–15": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–8": 7,
+    "9–15": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–8": 11,
+    "9–15": 15
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "6–8": 4,
+    "9–15": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Nghỉ ngắn nhiều lần. Một bài chưa được thì học lại buổi sau."
+  },
+  {
+   "tu": 9,
+   "den": 15,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Lướt quãng dài hơn, thêm luồn cọc."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau. Chưa dừng được thì không sang chặng sau, ở lại tập thêm.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đứng, ngã, đứng dậy, bước đi",
+   "giai_doan": "HD01-13:mac_dinh#1",
+   "muc_tieu": "Con ngã đúng cách, tự đứng dậy và bước đều được một đoạn ngắn.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Đi giày trên thảm cỏ hoặc chiếu: chơi làm chim cánh cụt đi tới chỗ bố mẹ.",
+   "xong_khi": "Con tự đứng dậy 3 lần liền và bước được 5 mét không ngã."
+  },
+  {
+   "so": 2,
+   "ten": "Đẩy chân và dừng",
+   "giai_doan": "HD01-13:mac_dinh#2",
+   "muc_tieu": "Con đẩy chân để đi, lướt một chân ngắn và dừng bằng phanh gót.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Đèn xanh đèn đỏ ở tốc độ chậm: nghe \"đỏ\" thì dừng.",
+   "xong_khi": "Con đang đi chậm dừng được trong khoảng 3 mét, 4 trong 5 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Sải dài, rẽ và luồn cọc",
+   "giai_doan": "HD01-13:mac_dinh#3",
+   "muc_tieu": "Con trượt bằng những sải đều, rẽ được hai phía và luồn qua cọc.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Trò tìm kho báu: trượt tới từng cọc, nhặt một món rồi dừng.",
+   "xong_khi": "Con luồn 5 cọc, lướt một chân mỗi bên và dừng được ở cuối đường."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Đồ bảo hộ và tư thế sẵn sàng",
+   "muc_tieu": "Con tự đội mũ, đeo bảo hộ và đứng đúng tư thế trên thảm.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Giày ôm chân, gót không nhấc trong giày.",
+    "Tư thế sẵn sàng: gối chùng, người hơi đổ về trước, hai tay đưa ra trước.",
+    "Hai gót gần nhau, hai mũi mở thành chữ V."
+   ],
+   "luyen": {
+    "ten": "Bức tượng trên thảm",
+    "lam": [
+     "Con đeo bảo hộ, bố mẹ kiểm từng quai.",
+     "Ngồi trên ghế xỏ giày, rồi đứng lên trên cỏ hoặc chiếu, có người đỡ.",
+     "Giữ tư thế sẵn sàng 10 giây, 5 lần.",
+     "Nhấc từng chân một chút tại chỗ."
+    ]
+   },
+   "xem_lai": "Gối chùng và gối thẳng, kiểu nào vững hơn?",
+   "viec_ve_nha": "Đứng tư thế sẵn sàng 30 giây không giày.",
+   "hay_nham": "Đứng thẳng chân, ngả ra sau. Sửa: nhắc \"mũi, gối, tay đều hướng về trước\".",
+   "xong_khi": "Tự đeo đúng bảo hộ, đứng 10 giây trên thảm.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Ngã đúng và đứng dậy",
+   "muc_tieu": "Con ngã xuống gối trước và tự đứng dậy từ thảm.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Ngồi xổm 10 lần.",
+   "bai_moi": [
+    "Thấy sắp đổ thì hạ thấp người.",
+    "Quỳ gối bảo hộ xuống trước, rồi khuỷu và cổ tay. Đổ về sau thì gập cằm vào ngực.",
+    "Đứng dậy: chống tay gối, đặt một bàn giày lên, đặt tiếp chân kia, đẩy người lên."
+   ],
+   "luyen": {
+    "ten": "Rơi như lá",
+    "lam": [
+     "Không giày: tập quỳ xuống rồi đứng dậy 5 lần.",
+     "Mang giày trên thảm: hạ thấp, quỳ gối, chống tay, 5 lần.",
+     "Đứng dậy 5 lần, đổi chân đặt trước. Khó thì vịn ghế dài chắc."
+    ]
+   },
+   "xem_lai": "Khi ngã, cái gì chạm đất trước?",
+   "viec_ve_nha": "Tập đứng dậy từ sàn đúng thứ tự 5 lần.",
+   "hay_nham": "Chống tay ra sau khi ngã. Sửa: tập lại cú quỳ về trước, tay đưa ra trước.",
+   "xong_khi": "Ngã trên gối và đứng dậy đúng 3 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Dậm chân tại chỗ rồi đi",
+   "muc_tieu": "Con dậm chân trên sân phẳng và đi tới vài bước.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Dang tay ngang hông như cánh máy bay.",
+    "Nhấc và đặt cả bàn giày, không lăn gót tới mũi.",
+    "Dậm tại chỗ trước, rồi mới nhích tới."
+   ],
+   "luyen": {
+    "ten": "Đoàn quân nhỏ",
+    "lam": [
+     "Dậm tại chỗ trên thảm 20 cái.",
+     "Ra sân phẳng, dậm tại chỗ 20 cái.",
+     "Dậm tiến tới chỗ bố mẹ cách 3 mét, 4 lượt."
+    ]
+   },
+   "xem_lai": "Trên sân khác trên thảm thế nào?",
+   "viec_ve_nha": "Dậm chân không giày, đếm 20 cái.",
+   "hay_nham": "Bước dài như đi bộ nên trượt chân. Sửa: bước ngắn, đặt giày xuống ngay dưới hông.",
+   "xong_khi": "Đi 3 mét, ngã không quá 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Bước đi và lướt ngắn",
+   "muc_tieu": "Con dậm vài bước rồi để hai giày tự lướt.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Ôn 2 lần ngã đứng dậy.",
+   "bai_moi": [
+    "Dậm nhanh hơn một chút thì giày sẽ lăn.",
+    "Hai chân song song, gối chùng, giữ yên để lướt.",
+    "Mắt nhìn trước, không nhìn giày."
+   ],
+   "luyen": {
+    "ten": "Máy bay hạ cánh",
+    "lam": [
+     "Dậm 5 bước rồi lướt, đếm 1.",
+     "Lặp lại 5 lượt, mỗi lần đếm thêm.",
+     "Đặt hai cọc làm cổng, lướt qua cổng."
+    ]
+   },
+   "xem_lai": "Con lướt được tới mấy?",
+   "viec_ve_nha": "Đứng một chân 10 giây mỗi bên.",
+   "hay_nham": "Ngả ra sau khi giày bắt đầu lăn. Sửa: đặt tay lên đầu gối để người đổ về trước.",
+   "xong_khi": "Lướt hai chân đếm đến 3 ở 3 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra: đứng, ngã, đi",
+   "muc_tieu": "Xem con tự đứng dậy và đi được chưa.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Không dạy việc mới.",
+    "Quan sát tư thế sẵn sàng, cú quỳ, cách đứng dậy.",
+    "Con chưa muốn thử việc nào thì tập lại, không ép."
+   ],
+   "luyen": {
+    "ten": "Đường đi đầu tiên",
+    "lam": [
+     "Tự đeo bảo hộ, người lớn kiểm lại.",
+     "Ngã đúng và đứng dậy 3 lần.",
+     "Đi 5 mét.",
+     "Lướt hai chân, đo quãng bằng bước chân bố mẹ, ghi sổ."
+    ]
+   },
+   "xem_lai": "Việc nào con thấy tự tin nhất?",
+   "viec_ve_nha": "Kể cho người nhà cách ngã đúng.",
+   "hay_nham": "Vội đi nhanh để khoe. Sửa: cho đi chậm, tính việc đúng cách.",
+   "xong_khi": "Đứng dậy 3 lần liền, đi 5 mét không ngã, đã ghi quãng lướt.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Tìm phanh gót",
+   "muc_tieu": "Con đứng yên mà đưa được chân phanh ra trước và chạm phanh xuống đất.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Dậm bước 2 lượt, lướt ngắn 3 lần.",
+   "bai_moi": [
+    "Phanh là miếng cao su sau gót một chiếc giày.",
+    "Đẩy chân có phanh lên trước, dồn người lên chân kia.",
+    "Nhấc mũi để phanh chạm đất, hông hạ thấp, tay đưa trước."
+   ],
+   "luyen": {
+    "ten": "Cái kéo phanh",
+    "lam": [
+     "Vịn tường, đưa chân phanh ra trước và chạm đất 10 lần.",
+     "Bỏ tay, làm 5 lần tại chỗ.",
+     "Kéo phanh nhẹ trên đất khi bố mẹ dắt rất chậm."
+    ]
+   },
+   "xem_lai": "Người con dồn vào chân nào khi phanh?",
+   "viec_ve_nha": "Tập thế phanh không giày 10 lần.",
+   "hay_nham": "Ngồi ngả ra sau. Sửa: đưa vai và tay về trước, gối chân trụ chùng.",
+   "xong_khi": "Chạm phanh đúng thế 5 lần liền khi đứng yên.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Dừng khi đang đi chậm",
+   "muc_tieu": "Con đang lăn chậm thì dừng được bằng phanh.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Lướt hai chân song song trước.",
+    "Đưa chân phanh lên, chạm đất nhẹ rồi ấn dần.",
+    "Dự phòng: lăn chậm vào bãi cỏ, bước đi trên cỏ."
+   ],
+   "luyen": {
+    "ten": "Vạch dừng",
+    "lam": [
+     "Lướt chậm 3 mét rồi phanh, 5 lần.",
+     "Vẽ vạch, con bắt đầu phanh ở vạch.",
+     "Thử dừng vào cỏ 3 lần.",
+     "Đo quãng dừng bằng bước chân."
+    ]
+   },
+   "xem_lai": "Đi nhanh hơn thì quãng dừng thế nào?",
+   "viec_ve_nha": "Vẽ lại thế phanh bằng hình người que.",
+   "hay_nham": "Đạp phanh giật một cái. Sửa: chạm nhẹ trước rồi ấn từ từ.",
+   "xong_khi": "Dừng được trong 3 mét ở 3 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Đứng chữ V và mở khép chân",
+   "muc_tieu": "Con đẩy hai chân ra rồi kéo vào mà hai giày vẫn chạm đất.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Gót gần, mũi mở chữ V.",
+    "Chùng gối, đẩy hai chân ra rộng bằng vai.",
+    "Xoay mũi vào và kéo chân lại, tạo hình quả trám."
+   ],
+   "luyen": {
+    "ten": "Vẽ quả trám",
+    "lam": [
+     "Đứng giữ tường hoặc lan can, mở khép 5 lần.",
+     "Buông tay, mở khép đi tới 5 quả trám.",
+     "Vẽ phấn 3 quả trám trên sân và đi theo."
+    ]
+   },
+   "xem_lai": "Chân nào đẩy mạnh hơn? Con có bị đi vòng không?",
+   "viec_ve_nha": "Tập đứng chữ V rồi chùng gối 10 lần, không giày.",
+   "hay_nham": "Mở chân quá rộng rồi không kéo lại được. Sửa: mở vừa bằng vai, gối chùng hơn.",
+   "xong_khi": "Làm 5 quả trám liền không ngã.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đẩy một chân kiểu xe đẩy",
+   "muc_tieu": "Con đẩy bằng một chân và lướt trên chân kia một chút.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Ôn dừng 3 lần.",
+   "bai_moi": [
+    "Chân trụ hướng thẳng, gối chùng.",
+    "Chân kia đẩy ra sau sang bên, không đẩy bằng mũi.",
+    "Đẩy xong đặt chân về cạnh chân trụ."
+   ],
+   "luyen": {
+    "ten": "Xe đẩy một chân",
+    "lam": [
+     "Đẩy chân phải 5 lần, đổi trái 5 lần.",
+     "Giữ chân đẩy trên không lâu dần, đếm số.",
+     "Đi vòng tròn rộng, đổi chiều sau 2 vòng."
+    ]
+   },
+   "xem_lai": "Bên nào con đứng một chân lâu hơn?",
+   "viec_ve_nha": "Đứng một chân 15 giây mỗi bên.",
+   "hay_nham": "Nghiêng người sang chân đẩy. Sửa: đặt mũi, gối, cằm thẳng hàng trên chân trụ.",
+   "xong_khi": "Lướt một chân đếm đến 2 mỗi bên.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra: dừng chủ động",
+   "muc_tieu": "Xem con lướt hai chân và tự dừng được chưa.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Mở khép chân 5 lần.",
+   "bai_moi": [
+    "Dừng chủ động: con tự phanh khi nghe hiệu lệnh.",
+    "Đi chậm, sân trống, không dốc.",
+    "Ghi số lần dừng được vào sổ."
+   ],
+   "luyen": {
+    "ten": "Năm lần đèn đỏ",
+    "lam": [
+     "Con lướt, bố mẹ hô \"đỏ\" ở 5 chỗ khác nhau.",
+     "Đếm số lần dừng trong 3 mét.",
+     "Lướt một chân mỗi bên, đo quãng.",
+     "Ghi sổ."
+    ]
+   },
+   "xem_lai": "Trước khi phanh con đã làm gì?",
+   "viec_ve_nha": "Nhắc lại 2 cách dừng con biết.",
+   "hay_nham": "Bám vào bố mẹ để dừng. Sửa: đứng tránh sang bên, chỉ đỡ khi con sắp đổ.",
+   "xong_khi": "Dừng đúng 4 trong 5 lần và đã ghi quãng một chân.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Sải chân luân phiên",
+   "muc_tieu": "Con đẩy trái, đẩy phải nối nhau thành đường trượt.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Xuất phát từ chữ V.",
+    "Đẩy một chân, lướt chân kia, thu về rồi đổi bên.",
+    "Người thấp, tay vung nhẹ, mắt nhìn xa."
+   ],
+   "luyen": {
+    "ten": "Con đường dài",
+    "lam": [
+     "Dậm 3 bước lấy đà rồi sải 4 sải.",
+     "Đi 5 lượt sân, cuối lượt phanh.",
+     "Lần cuối đếm số sải, cố dùng ít sải hơn."
+    ]
+   },
+   "xem_lai": "Sải dài thì cần gối thế nào?",
+   "viec_ve_nha": "Bước tập sải trên sàn không giày, 10 lần mỗi bên.",
+   "hay_nham": "Đẩy thẳng ra sau bằng mũi. Sửa: đẩy chéo ra bên, cả hàng bánh bám đất.",
+   "xong_khi": "Sải 6 lần liền rồi tự dừng.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Rẽ chữ A",
+   "muc_tieu": "Con rẽ trái, rẽ phải theo vòng rộng.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Sải 2 lượt sân.",
+   "bai_moi": [
+    "Hai chân mở rộng hơn vai, đầu gối chùng.",
+    "Muốn rẽ trái thì dồn người lên chân phải, mắt và vai nhìn sang trái.",
+    "Đi chậm, vòng rộng trước."
+   ],
+   "luyen": {
+    "ten": "Số tám lớn",
+    "lam": [
+     "Đặt 2 cọc cách nhau 5 mét.",
+     "Trượt vòng quanh một cọc mỗi chiều 3 lần.",
+     "Nối thành hình số tám, cuối đường phanh."
+    ]
+   },
+   "xem_lai": "Rẽ bên nào con thấy khó hơn?",
+   "viec_ve_nha": "Đứng chân rộng, chuyển người sang trái phải 10 lần.",
+   "hay_nham": "Vặn người nhưng chân không dồn. Sửa: nói con \"ấn chân ngoài\" khi vào vòng.",
+   "xong_khi": "Đi trọn 2 vòng số tám không đặt tay xuống đất.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Lướt một chân dài hơn",
+   "muc_tieu": "Con lướt một chân được quãng dài hơn lần kiểm tra trước.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút.",
+   "bai_moi": [
+    "Lấy đà 3–4 sải.",
+    "Dồn cả người lên một chân, nhấc chân kia sát phía sau.",
+    "Tay dang nhẹ, gối chân trụ chùng."
+   ],
+   "luyen": {
+    "ten": "Con hạc lướt",
+    "lam": [
+     "Lướt một chân mỗi bên 5 lượt.",
+     "Đánh dấu chỗ chạm chân bằng phấn.",
+     "Đích gần: 2 mét, rồi 3 mét, rồi 4,5 mét."
+    ]
+   },
+   "xem_lai": "Chân trụ của con chùng nhiều hay ít?",
+   "viec_ve_nha": "Đứng một chân nhắm mắt 5 giây, cạnh tường.",
+   "hay_nham": "Nhấc chân kia quá cao ra trước. Sửa: chỉ nhấc thấp, để gần mắt cá chân trụ.",
+   "xong_khi": "Mỗi chân lướt được ít nhất 2 mét.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Luồn cọc",
+   "muc_tieu": "Con trượt qua 5 cọc theo đường lượn.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Số tám 2 vòng.",
+   "bai_moi": [
+    "Đặt 5 cọc mềm cách nhau khoảng 2 mét.",
+    "Nhìn cọc tiếp theo, không nhìn cọc đang qua.",
+    "Giữ hai chân trên đất, chuyển người qua lại."
+   ],
+   "luyen": {
+    "ten": "Rắn lượn",
+    "lam": [
+     "Đi bộ trên giày qua cọc 1 lần.",
+     "Lướt chậm qua cọc 5 lượt.",
+     "Đặt thêm một vạch dừng sau cọc cuối.",
+     "9–15 tuổi thu cọc gần lại còn 1,5 mét."
+    ]
+   },
+   "xem_lai": "Con đổi hướng nhờ chân, vai hay mắt?",
+   "viec_ve_nha": "Tự vẽ sơ đồ đường cọc.",
+   "hay_nham": "Lấy đà quá nhanh. Sửa: chỉ đẩy 2 sải trước cọc đầu.",
+   "xong_khi": "Qua 5 cọc, chạm không quá 1 cọc.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Kiểm tra: đường trượt tổng hợp",
+   "muc_tieu": "Xem con nối được lướt, một chân, luồn cọc và dừng.",
+   "khoi_dong": "Xem giày và phanh, đội mũ, đeo bảo hộ. Xoay cổ tay, cổ chân, gối; chạy tại chỗ 1 phút. Sải 2 lượt sân.",
+   "bai_moi": [
+    "Đường đi: sải, lướt một chân, luồn 5 cọc, dừng ở vạch.",
+    "Đếm số việc làm được, không tính giờ.",
+    "Bắt chéo chân và trượt lùi để học ở cấp sau, với người hướng dẫn."
+   ],
+   "luyen": {
+    "ten": "Một vòng của con",
+    "lam": [
+     "Đi thử chậm 1 lần.",
+     "Đi chính thức 2 lần.",
+     "Đo quãng lướt một chân mỗi bên.",
+     "Con tự đánh dấu việc làm được vào sổ."
+    ]
+   },
+   "xem_lai": "So với ngày đầu, con làm được thêm việc gì?",
+   "viec_ve_nha": "Chọn một kỹ năng muốn học tiếp.",
+   "hay_nham": "Bỏ phanh vì mải luồn cọc. Sửa: nhắc đích cuối là dừng, chưa dừng là chưa xong.",
+   "xong_khi": "Đi trọn đường 2 lần, dừng ở vạch, đã ghi sổ.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Dạy kỹ năng trượt bánh xe, Special Olympics",
+   "vai_tro": "chinh",
+   "link": "https://media.specialolympics.org/soi/files/sports/Roller_Skating/Teaching_Rollerskating_Skills.pdf",
+   "lay_gi": "Thứ tự ngã và đứng dậy, dậm bước, dừng, mở khép chân, đẩy một chân, sải bước; cách tập từng kỹ năng."
+  },
+  {
+   "ten": "Hướng dẫn huấn luyện trượt bánh xe, Special Olympics",
+   "vai_tro": "doi_chieu",
+   "link": "https://media.specialolympics.org/soi/files/sports/Roller_Skating/Rollerskating_Coaching_Guide.pdf",
+   "lay_gi": "Mùa tập 8 tuần, khởi động ngoài giày, kiểm giày trước buổi tập."
+  },
+  {
+   "ten": "Chương trình chứng chỉ patin, kỹ năng cấp 1",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.inlinecertificationprogram.org/icp-level-1",
+   "lay_gi": "Kỹ năng riêng của giày hàng bánh: phanh gót, rẽ chữ A, sải, luồn cọc, dừng vào cỏ."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "An toàn patin, Viện Hàn lâm Nhi khoa Mỹ",
+   "link": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/In-Line-Skates-Safety.aspx"
+  },
+  {
+   "ten": "Phòng chấn thương khi trượt patin, Hội Phẫu thuật Chỉnh hình Mỹ",
+   "link": "https://www.orthoinfo.org/staying-healthy/fitness--exercise/inline-skating-injury-prevention"
+  },
+  {
+   "ten": "Lịch sử giày trượt một hàng bánh, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/History_of_inline_skates"
+  }
+ ],
+ "ai_soan": "Cách diễn giải cho giày hàng bánh và phanh gót, trò chơi, quãng đường, thời gian, ba buổi kiểm tra, rẽ chữ A, sải chân và luồn cọc theo tên kỹ năng ở khóa đối chiếu.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Con đang chấn thương cổ tay hoặc gối thì không tập.",
+   "Đội mũ và đeo bảo hộ trước, xỏ giày sau. Đã trượt giỏi vẫn phải đeo đủ.",
+   "Trước mỗi buổi, xem bánh xe, khóa giày, ốc và phanh có chắc không.",
+   "Sân phẳng, khô, không dốc, không xe cộ. Tránh sỏi, dầu, ổ gà, bậc thềm.",
+   "Không đeo tai nghe, không bám vào xe, không trượt dưới lòng đường.",
+   "Người lớn theo sát con 6–10 tuổi. Buổi đầu đứng trong tầm tay.",
+   "Trời nóng thì tập lúc mát và uống nước thường xuyên."
+  ],
+  "dung_khi": [
+   "Con đau cổ tay hoặc gối, sưng, không cử động được: giữ yên chỗ đau và đi khám.",
+   "Con đập đầu, dù nói không sao: dừng hẳn, đi khám, chỉ trượt lại khi bác sĩ cho phép.",
+   "Con bất tỉnh, khó thở, nôn, lơ mơ hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Nên tìm người hướng dẫn hoặc lớp cơ bản, nhất là khi bố mẹ không biết trượt. Đủ mũ bảo hiểm, bảo hộ cổ tay, khuỷu, gối trước khi đứng lên."
+ },
+ "kiem_nguon": "Khóa chính là tài liệu huấn luyện trượt bánh xe của Special Olympics, viết chủ yếu cho giày hai hàng bánh, mùa tập 8 tuần, không chia theo buổi. Chưa mở được khóa patin hàng bánh nào cho trẻ có bài theo từng buổi. Giáo án giữ thứ tự 6 kỹ năng gốc, đổi phanh mũi thành phanh gót và chia thành 15 buổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

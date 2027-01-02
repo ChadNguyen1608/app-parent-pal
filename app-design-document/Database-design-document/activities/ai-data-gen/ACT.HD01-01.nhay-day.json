@@ -1,0 +1,644 @@
+{
+ "ma": "GA-HD01-01-mac-dinh-1",
+ "bien_the": "HD01-01:mac_dinh",
+ "ten": "Nhảy dây, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con quay dây và bật qua dây theo nhịp, mỗi lần một hiệp ngắn rồi nghỉ. Cấp này đi từ nhảy qua dây nằm dưới đất tới nhảy được một phút.",
+  "lich_su": "Trò nhảy qua dây có từ rất lâu, ở Trung Quốc có hình khắc trên đá từ thời Hán. Đến thế kỷ 19, trò này phổ biến với trẻ em ở châu Âu và Mỹ.",
+  "vi_sao": "Con tập cho tay và chân làm cùng một nhịp. Nhảy theo hiệp cũng là một cách vận động mạnh, cần ít chỗ.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Dây nhảy vừa người, giày thể thao đế êm. Vài buổi đầu cần thêm một sợi dây dài 3–5 m.",
+    "choi_voi": "Một mình, bố mẹ đếm cùng, hoặc bạn mỗi người một dây."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 3,
+    "8–11": 4,
+    "12–18": 4
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 4,
+    "8–11": 5,
+    "12–18": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–7": 6,
+    "8–11": 8,
+    "12–18": 9
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "5–7": 2,
+    "8–11": 3,
+    "12–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chơi là chính, hiệp 20–30 giây. Làm theo dòng dành cho con 5–7 tuổi trong mỗi buổi."
+  },
+  {
+   "tu": 8,
+   "den": 11,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Hiệp 30 giây tới 1 phút, nghỉ bằng thời gian nhảy."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con đã nhảy thạo thì làm bài kiểm tra buổi 6 rồi sang chặng 2."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau luôn. Chưa qua thì ở lại thêm 1–2 tuần, không sao cả.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen với dây",
+   "giai_doan": "HD01-01:mac_dinh#1",
+   "muc_tieu": "Con bật êm trên hai chân và quay được dây qua đầu rồi bật qua.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Vẽ hoặc xếp đường đi bằng dây, cả nhà thay nhau đi và nhảy qua theo hiệu lệnh.",
+   "xong_khi": "Con quay dây qua đầu và bật qua được 5 lần, được dừng giữa mỗi lần."
+  },
+  {
+   "so": 2,
+   "ten": "Nhảy liền được",
+   "giai_doan": "HD01-01:mac_dinh#2",
+   "muc_tieu": "Con nhảy nhiều cái liền, đếm được, và biết hai nhịp bật.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Cả nhà thay nhau: một người nhảy, một người đếm to. Bật bài nhạc con thích.",
+   "xong_khi": "Con từ 8 tuổi nhảy 10 cái liền không vấp; con 5–7 tuổi nhảy 5 cái liền."
+  },
+  {
+   "so": 3,
+   "ten": "Đổi kiểu và nhảy theo hiệp",
+   "giai_doan": "HD01-01:mac_dinh#3",
+   "muc_tieu": "Con nhảy thêm vài kiểu và giữ được một hiệp dài hơn.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Con tự nghĩ một bài nhảy ngắn theo nhạc và biểu diễn cho cả nhà.",
+   "xong_khi": "Con từ 8 tuổi nhảy 20 cái liền; con 5–7 tuổi nhảy 10 cái liền."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Con đường dây",
+   "muc_tieu": "Con nhảy qua dây nằm dưới đất và tiếp đất êm.",
+   "khoi_dong": "Xoay cổ chân, đầu gối, cổ tay. Đi nhón gót, rồi đi bằng gót.",
+   "bai_moi": [
+    "Tiếp đất bằng nửa trước bàn chân, gối hơi chùng, không nghe tiếng “bịch”.",
+    "Nhảy chụm hai chân qua dây: tiến, lùi, rồi sang ngang.",
+    "Con 5–7 tuổi: đi thăng bằng trên dây trước, rồi mới nhảy."
+   ],
+   "luyen": {
+    "ten": "Đi đường dây",
+    "lam": [
+     "Rải dây thành đường cong dưới sàn.",
+     "Con đi trên dây hết đường mà cố không bước ra ngoài.",
+     "Đi lần hai, gặp dấu (một chiếc tất) thì nhảy chụm chân qua dây. Làm 3 lượt."
+    ]
+   },
+   "xem_lai": "Nhảy kiểu nào thì chân ít kêu nhất?",
+   "viec_ve_nha": "Nhảy qua dây sang ngang 10 lần, tiếp đất êm.",
+   "hay_nham": "Tiếp đất cả bàn chân, chân cứng. Sửa: cho con tập nhún gối như sắp ngồi rồi đứng lên.",
+   "xong_khi": "Con nhảy qua dây 10 lần liền mà tiếp đất êm.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nhảy qua sông",
+   "muc_tieu": "Con bật xa hơn bằng hai chân và đứng được một chân sau khi nhảy.",
+   "khoi_dong": "Chơi “đứng hình”: đi tự do, nghe hô thì đứng một chân 3 giây.",
+   "bai_moi": [
+    "Đặt hai dây song song làm “bờ sông”, cách nhau khoảng một bàn chân.",
+    "Vung tay khi bật để đi xa hơn, đáp xuống bằng hai chân.",
+    "Lò cò một chân qua chỗ sông hẹp."
+   ],
+   "luyen": {
+    "ten": "Sông rộng dần",
+    "lam": [
+     "Con bật hai chân qua sông 5 lần.",
+     "Qua đủ thì bố mẹ nới bờ thêm một bàn chân. Dừng ở mức con còn đáp vững.",
+     "Thu sông hẹp lại, lò cò qua 3 lần mỗi chân."
+    ]
+   },
+   "xem_lai": "Tay con làm gì thì con nhảy xa hơn?",
+   "viec_ve_nha": "Đứng một chân lúc đánh răng, đổi chân giữa chừng.",
+   "hay_nham": "Nới sông quá rộng làm con ngã. Sửa: lùi lại mức trước, khen con đáp vững.",
+   "xong_khi": "Con lò cò tại chỗ được 5 cái mỗi chân.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Dây rắn và dây sóng",
+   "muc_tieu": "Con nhảy qua dây đang động mà không giẫm vào dây.",
+   "khoi_dong": "Chạy chậm tại chỗ, rồi bật nhẹ 10 cái không dây.",
+   "bai_moi": [
+    "Bố mẹ lắc dây sát đất thành “con rắn”, con chờ nhịp rồi nhảy qua.",
+    "Lắc dây lên xuống thành “sóng” thấp, cao ngang mắt cá.",
+    "Mắt nhìn dây, không nhìn chân."
+   ],
+   "luyen": {
+    "ten": "Bắt rắn",
+    "lam": [
+     "Bố mẹ lắc chậm, con nhảy qua 5 lần.",
+     "Lắc nhanh hơn một chút, con nhảy qua 5 lần nữa.",
+     "Hai đầu dây dài quay chậm (một đầu buộc ghế nặng), con chạy qua bên dưới 3 lần."
+    ]
+   },
+   "xem_lai": "Con nhảy lúc dây ở đâu thì không bị chạm?",
+   "viec_ve_nha": "Bật tại chỗ không dây 20 cái theo tiếng vỗ tay đều.",
+   "hay_nham": "Nhảy quá sớm. Sửa: bố mẹ hô “nhảy” vài lượt đầu, rồi bỏ dần.",
+   "xong_khi": "Con qua dây rắn 5 lần liền không chạm.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Đo dây và quay một bên",
+   "muc_tieu": "Con quay dây bằng cổ tay và bật đúng lúc dây chạm đất.",
+   "khoi_dong": "Xoay cổ tay, vai. Vẽ vòng tròn nhỏ bằng hai cổ tay 10 lần mỗi chiều.",
+   "bai_moi": [
+    "Đo dây cùng con: đứng giữa dây, tay cầm ngang nách. Dây dài thì thắt nút cho ngắn.",
+    "Cầm hai tay cầm trong một tay, quay dây bên cạnh người.",
+    "Nghe tiếng dây chạm đất thì bật một cái."
+   ],
+   "luyen": {
+    "ten": "Nhịp dây bên hông",
+    "lam": [
+     "Quay tay phải, bật theo tiếng dây trong 20 giây.",
+     "Đổi tay trái, 20 giây.",
+     "Nghỉ rồi làm thêm 3 vòng."
+    ]
+   },
+   "xem_lai": "Con quay bằng cổ tay hay cả cánh tay?",
+   "viec_ve_nha": "Quay dây một bên và bật, 2 lần 20 giây.",
+   "hay_nham": "Vung cả cánh tay. Sửa: kẹp nhẹ khuỷu tay vào sườn.",
+   "xong_khi": "Con bật khớp tiếng dây 10 cái liền.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Quay qua đầu rồi bước qua",
+   "muc_tieu": "Con đưa dây từ sau qua đầu ra trước chân và bước qua.",
+   "khoi_dong": "Bật theo nhịp dây bên hông, mỗi tay 20 giây.",
+   "bai_moi": [
+    "Bắt đầu với dây ở sau gót chân, hai tay ngang hông.",
+    "Quay dây qua đầu, để dây dừng trước mũi chân rồi bước qua.",
+    "Khi đã quen: thay bước bằng bật chụm hai chân."
+   ],
+   "luyen": {
+    "ten": "Quay, dừng, bật",
+    "lam": [
+     "Quay và bước qua 5 lần.",
+     "Quay và bật chụm qua 5 lần, mỗi lần được dừng.",
+     "Con 5–7 tuổi: làm bước 1 là đủ, thích thì thử bật."
+    ]
+   },
+   "xem_lai": "Khi nào thì dây vướng vào đầu hoặc chân?",
+   "viec_ve_nha": "Quay, dừng, bật 10 lần.",
+   "hay_nham": "Giơ tay cao quá đầu để quay. Sửa: giữ tay ngang hông, xoay cổ tay rộng hơn lúc đầu.",
+   "xong_khi": "Con quay qua đầu và bước qua 5 lần không vướng.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con cho bố mẹ xem ba việc: bật êm, qua dây động, quay rồi bật.",
+   "khoi_dong": "Con tự chọn hai động tác khởi động và dẫn bố mẹ làm theo.",
+   "bai_moi": [
+    "Không học động tác mới. Làm một vòng ba trạm và ghi số lần.",
+    "Trạm 1 nhảy ngang qua dây, trạm 2 qua dây rắn, trạm 3 quay rồi bật."
+   ],
+   "luyen": {
+    "ten": "Vòng ba trạm",
+    "lam": [
+     "Trạm 1: nhảy ngang 10 cái, bố mẹ nghe xem có êm không.",
+     "Trạm 2: qua dây rắn 5 lần.",
+     "Trạm 3: quay rồi bật, đếm số lần đúng trong 5 lần thử. Làm 2 vòng."
+    ]
+   },
+   "xem_lai": "Việc nào con thấy dễ hơn buổi đầu?",
+   "viec_ve_nha": "Chọn một trạm con còn khó, tập 3 phút.",
+   "hay_nham": "Bố mẹ sửa liên tục lúc kiểm tra. Sửa: chỉ đếm và ghi, sửa ở buổi sau.",
+   "xong_khi": "Con đạt cả ba trạm; trạm 3 đúng 5 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Bật đôi đầu tiên",
+   "muc_tieu": "Con quay một vòng dây và bật hai nhịp: một nhịp lớn qua dây, một nhịp nhỏ chờ dây.",
+   "khoi_dong": "Quay dây một bên và bật đôi theo tiếng dây, mỗi tay 30 giây.",
+   "bai_moi": [
+    "Bật đôi là nhịp dễ nhất: “qua dây, nhún, qua dây, nhún”.",
+    "Tập nhịp không dây trước, miệng đếm theo.",
+    "Rồi cầm dây, nối 2 vòng liền nhau."
+   ],
+   "luyen": {
+    "ten": "Nối hai cái",
+    "lam": [
+     "Bật đôi không dây 20 cái.",
+     "Có dây: làm 2 cái liền, dừng, chỉnh dây. Lặp 5 lần.",
+     "Thử 3 cái liền."
+    ]
+   },
+   "xem_lai": "Con đếm thành tiếng thì dễ hay khó hơn?",
+   "viec_ve_nha": "Tập nối hai cái liền, 3 phút.",
+   "hay_nham": "Dừng tay sau mỗi cái. Sửa: nhắc tay quay tiếp kể cả khi chân đang nhún.",
+   "xong_khi": "Con nhảy 2 cái liền được ba lần.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Giữ nhịp tới năm cái",
+   "muc_tieu": "Con nhảy bật đôi 5 cái liền.",
+   "khoi_dong": "Nhảy ngang qua dây dưới đất 20 cái, rồi xoay cổ chân.",
+   "bai_moi": [
+    "Chỉ bật cao vừa đủ để dây lọt qua.",
+    "Mắt nhìn thẳng phía trước, lưng thẳng.",
+    "Vấp thì cười rồi bắt đầu lại, không tính là thua."
+   ],
+   "luyen": {
+    "ten": "Leo thang số",
+    "lam": [
+     "Nhảy 2 cái liền, được thì lên 3.",
+     "Lên từng bậc tới 5. Trượt hai lần thì xuống một bậc.",
+     "Nghỉ 30 giây rồi leo lại từ 2."
+    ]
+   },
+   "xem_lai": "Con lên tới bậc mấy?",
+   "viec_ve_nha": "Leo thang số một lần, ghi bậc cao nhất.",
+   "hay_nham": "Bật quá cao nên nhanh mệt. Sửa: đặt mục tiêu chân chỉ cách đất bằng một ngón tay.",
+   "xong_khi": "Con nhảy 5 cái liền ít nhất một lần.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đếm và nhảy mười cái",
+   "muc_tieu": "Con vừa nhảy vừa tự đếm.",
+   "khoi_dong": "Bật không dây theo nhạc 1 phút.",
+   "bai_moi": [
+    "Tự đếm to giúp con giữ nhịp đều.",
+    "Nhảy theo hiệp: 30 giây nhảy, 30 giây nghỉ.",
+    "Con 5–7 tuổi: hiệp 20 giây, đích là 5 cái liền."
+   ],
+   "luyen": {
+    "ten": "Bốn hiệp đếm",
+    "lam": [
+     "Làm 4 hiệp, con tự đếm số cái liền dài nhất mỗi hiệp.",
+     "Bố mẹ ghi lại bốn số.",
+     "Hiệp cuối đổi người đếm."
+    ]
+   },
+   "xem_lai": "Hiệp nào con nhảy liền được nhiều nhất?",
+   "viec_ve_nha": "Hai hiệp 30 giây.",
+   "hay_nham": "Nín thở khi đếm. Sửa: đếm chậm, thở ra theo tiếng đếm.",
+   "xong_khi": "Con tự đếm được tới 10 cái, hoặc tới 5 với con nhỏ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Bật đơn",
+   "muc_tieu": "Con bật đúng một lần cho mỗi vòng dây.",
+   "khoi_dong": "Bật đôi có dây, 2 hiệp 30 giây.",
+   "bai_moi": [
+    "Bật đơn bỏ nhịp nhún phụ, nên dây quay nhanh hơn.",
+    "Tập chuyển: 4 cái bật đôi, rồi 2 cái bật đơn.",
+    "Con 5–7 tuổi chưa nối được thì giữ bật đôi, không ép."
+   ],
+   "luyen": {
+    "ten": "Đổi nhịp",
+    "lam": [
+     "Bật đơn không dây theo nhịp vỗ tay nhanh hơn.",
+     "Có dây: làm 3 cái bật đơn liền, lặp 5 lần.",
+     "Ghép 4 bật đôi với 3 bật đơn."
+    ]
+   },
+   "xem_lai": "Bật đơn khác bật đôi chỗ nào?",
+   "viec_ve_nha": "Tập ghép hai nhịp, 5 phút.",
+   "hay_nham": "Quay cả vai khi muốn quay nhanh. Sửa: giữ khuỷu sát sườn, chỉ xoay cổ tay.",
+   "xong_khi": "Con bật đơn 5 cái liền; con nhỏ bật đôi 5 cái liền.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Chạy bước và lò cò trong dây",
+   "muc_tieu": "Con đổi chân khi dây đang quay.",
+   "khoi_dong": "Chạy nâng gối nhẹ tại chỗ 1 phút, lò cò mỗi chân 5 cái.",
+   "bai_moi": [
+    "Chạy bước: mỗi vòng dây bước qua bằng một chân, đổi chân đều.",
+    "Lò cò: nhảy qua dây bằng một chân, mỗi bên ít lần thôi.",
+    "Con 5–7 tuổi: đi bước qua dây chậm, chưa cần chạy."
+   ],
+   "luyen": {
+    "ten": "Ba kiểu chân",
+    "lam": [
+     "Chạy bước 5 cái.",
+     "Lò cò chân phải 3 cái, rồi chân trái 3 cái.",
+     "Ghép: chạy bước rồi về chụm chân."
+    ]
+   },
+   "xem_lai": "Chân nào lò cò dễ hơn?",
+   "viec_ve_nha": "Chạy bước qua dây 3 lượt.",
+   "hay_nham": "Lò cò một chân quá lâu. Sửa: không quá 5 cái mỗi chân một lượt, rồi đổi.",
+   "xong_khi": "Con chạy bước 5 cái liền, hoặc bước qua 5 cái chậm với con nhỏ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Đếm số cái liền dài nhất và số cái trong một phút.",
+   "khoi_dong": "Bật không dây 1 phút, xoay cổ chân và cổ tay, nhảy thử vài cái.",
+   "bai_moi": [
+    "Một phút nhảy dây: vấp thì nhảy tiếp, cộng tất cả số lần qua dây.",
+    "Được dùng kiểu bật nào con thấy thoải mái.",
+    "Con 5 tuổi: bỏ phần một phút, chỉ đếm số cái liền."
+   ],
+   "luyen": {
+    "ten": "Hai phép đếm",
+    "lam": [
+     "Thử 3 lượt, lấy số cái liền dài nhất.",
+     "Nghỉ 2 phút.",
+     "Nhảy 1 phút, bố mẹ đếm tổng rồi ghi kèm ngày."
+    ]
+   },
+   "xem_lai": "Con muốn số nào tăng lên ở chặng sau?",
+   "viec_ve_nha": "Treo tờ giấy ghi số ở chỗ con thấy.",
+   "hay_nham": "Đem số của con so với bạn hay anh chị. Sửa: chỉ so với số của chính con hôm trước.",
+   "xong_khi": "Con có 10 cái liền (con 5–7 tuổi 5 cái) và đã ghi số một phút.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Quay ngược",
+   "muc_tieu": "Con quay dây từ trước ra sau và bật qua.",
+   "khoi_dong": "Vẽ vòng cổ tay ngược chiều 20 lần, rồi nhảy xuôi 1 phút.",
+   "bai_moi": [
+    "Bắt đầu với dây ở trước mũi chân.",
+    "Đưa dây lên cao qua đầu ra sau, bật khi nghe dây tới gót.",
+    "Tập quay ngược một bên tay trước khi cầm hai tay."
+   ],
+   "luyen": {
+    "ten": "Lùi dây",
+    "lam": [
+     "Quay ngược một bên và bật theo tiếng, 30 giây.",
+     "Quay ngược hai tay, dừng sau mỗi cái, 5 lần.",
+     "Nối 2 cái, rồi 3 cái."
+    ]
+   },
+   "xem_lai": "Quay ngược khó ở chỗ nào?",
+   "viec_ve_nha": "Quay ngược 10 lần.",
+   "hay_nham": "Ngửa người ra sau để nhìn dây. Sửa: nhìn thẳng, nghe tiếng dây.",
+   "xong_khi": "Con quay ngược và bật qua được 1 cái; con từ 8 tuổi nối 3 cái.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Dạng chân rồi chụm",
+   "muc_tieu": "Con đổi giữa dạng chân và chụm chân theo nhịp dây.",
+   "khoi_dong": "Bật dạng, chụm không dây 20 cái, đếm “ra, vào”.",
+   "bai_moi": [
+    "Dây qua lần một thì đáp hai chân rộng bằng vai, lần hai đáp chụm.",
+    "Chỉ dạng vừa phải để dây không vướng.",
+    "Con 5–7 tuổi tập trên dây nằm dưới đất trước."
+   ],
+   "luyen": {
+    "ten": "Ra vào",
+    "lam": [
+     "Tập không dây theo tiếng đếm, 30 giây.",
+     "Có dây: 2 cái chụm, rồi 1 lần ra vào.",
+     "Tăng tới 3 lần ra vào liền."
+    ]
+   },
+   "xem_lai": "Con đếm gì trong đầu khi đổi chân?",
+   "viec_ve_nha": "Tập “ra, vào” không dây 2 lượt 20 cái.",
+   "hay_nham": "Dạng quá rộng, đáp cứng. Sửa: vạch hai vệt rộng bằng vai làm mốc.",
+   "xong_khi": "Con làm 3 lần ra vào liền (con nhỏ: trên dây dưới đất).",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Nhảy dây dài",
+   "muc_tieu": "Con chạy vào dây dài đang quay, nhảy rồi chạy ra.",
+   "khoi_dong": "Chạy qua lại 2 phút, bật tại chỗ 10 cái.",
+   "bai_moi": [
+    "Hai người quay dây dài. Chỉ có một người thì buộc đầu kia vào chân bàn nặng.",
+    "Lúc đầu con đứng sẵn giữa dây rồi mới quay.",
+    "Quen rồi thì chạy vào ngay sau khi dây chạm đất."
+   ],
+   "luyen": {
+    "ten": "Vào, nhảy, ra",
+    "lam": [
+     "Đứng giữa dây, nhảy 5 cái.",
+     "Tập chạy xuyên qua lúc dây quay, chưa nhảy.",
+     "Chạy vào, nhảy 1 cái, chạy ra. Làm 5 lần."
+    ]
+   },
+   "xem_lai": "Con chạy vào lúc nào thì không bị dây chạm?",
+   "viec_ve_nha": "Không có dây dài thì ôn nhảy dây đơn 3 phút.",
+   "hay_nham": "Quay dây quá nhanh cho con. Sửa: quay chậm, đều, vòng rộng.",
+   "xong_khi": "Con nhảy 5 cái trong dây dài; con từ 8 tuổi vào, nhảy, ra được 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Ghép hai kiểu",
+   "muc_tieu": "Con đổi kiểu mà không dừng dây.",
+   "khoi_dong": "Ôn từng kiểu 15 giây: bật đôi, bật đơn, chạy bước.",
+   "bai_moi": [
+    "Chọn hai kiểu con làm chắc.",
+    "Nhảy 8 cái kiểu một, 8 cái kiểu hai.",
+    "Nghe nhạc đều nhịp giúp đổi đúng lúc."
+   ],
+   "luyen": {
+    "ten": "Bài tám cái",
+    "lam": [
+     "Tập chỗ chuyển kiểu: 2 cái kiểu một, 2 cái kiểu hai.",
+     "Tăng lên 4 và 4, rồi 8 và 8.",
+     "Làm cả bài 3 lần."
+    ]
+   },
+   "xem_lai": "Con chọn hai kiểu nào, vì sao?",
+   "viec_ve_nha": "Tập bài của con 5 phút.",
+   "hay_nham": "Chọn kiểu mới còn yếu để ghép. Sửa: ghép kiểu đã chắc, kiểu mới tập riêng.",
+   "xong_khi": "Con đổi kiểu được ít nhất một lần mà dây không dừng.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Hiệp một phút",
+   "muc_tieu": "Con nhảy theo hiệp dài hơn mà vẫn giữ nhịp.",
+   "khoi_dong": "Bật không dây 1 phút, giãn bắp chân nhẹ.",
+   "bai_moi": [
+    "Con từ 8 tuổi: nhảy 1 phút, nghỉ 1 phút.",
+    "Con 5–7 tuổi: nhảy 30 giây, nghỉ 30 giây.",
+    "Vừa nhảy vẫn nói được câu ngắn là nhịp vừa sức."
+   ],
+   "luyen": {
+    "ten": "Bốn hiệp",
+    "lam": [
+     "Hiệp 1 bật đôi, hiệp 2 bật đơn.",
+     "Hiệp 3 chạy bước, hiệp 4 tự chọn.",
+     "Nghỉ đủ giữa các hiệp, uống nước."
+    ]
+   },
+   "xem_lai": "Hiệp nào con mệt nhất?",
+   "viec_ve_nha": "Hai hiệp theo tuổi của con.",
+   "hay_nham": "Nhảy quá nhanh ngay đầu hiệp. Sửa: bắt đầu chậm, để dành sức.",
+   "xong_khi": "Con đi hết 4 hiệp, vấp được nhảy tiếp.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con cho xem các kiểu đã học và đo lại một phút.",
+   "khoi_dong": "Con tự dẫn khởi động 3–4 phút.",
+   "bai_moi": [
+    "Đo một phút y như buổi 12: cùng chỗ, cùng dây.",
+    "Xem lại từng kiểu: quay ngược, ra vào, dây dài hoặc bài ghép.",
+    "Đọc lại số ghi ở buổi 12 sau khi đo xong."
+   ],
+   "luyen": {
+    "ten": "Ngày trình diễn",
+    "lam": [
+     "Đếm số cái liền dài nhất trong 3 lượt.",
+     "Nhảy 1 phút, ghi tổng.",
+     "Con chọn hai kiểu để biểu diễn."
+    ]
+   },
+   "xem_lai": "Giờ con làm được gì mà buổi đầu chưa làm được?",
+   "viec_ve_nha": "Chọn một kiểu con muốn học tiếp.",
+   "hay_nham": "Chỉ nhìn số lần. Sửa: khen cả việc con kiên trì tập và kiểu mới con làm được.",
+   "xong_khi": "Con đạt mức của chặng 3 và có hai số để so của chính mình.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Ready, Steady, Jump (mẫu giáo lớn), skip-hop",
+   "vai_tro": "chinh",
+   "link": "https://skip-hop.co.uk/scheme-of-work/early-years/",
+   "lay_gi": "Thứ tự buổi 1–6: dây dưới đất, dây động, rồi dây của con."
+  },
+  {
+   "ten": "Skipping Foundations (lớp 1–2), skip-hop",
+   "vai_tro": "doi_chieu",
+   "link": "https://skip-hop.co.uk/scheme-of-work/key-stage-1/",
+   "lay_gi": "Thứ tự buổi 7–18: bật đôi, bật đơn, chạy bước, quay ngược, dạng chân, dây dài; mức 10 và 20 cái."
+  },
+  {
+   "ten": "Cách dạy trẻ nhảy dây, skip-hop",
+   "vai_tro": "doi_chieu",
+   "link": "https://skip-hop.co.uk/how-to-teach-a-child-to-skip/",
+   "lay_gi": "Buổi ngắn 5–10 phút, dừng khi còn vui."
+  },
+  {
+   "ten": "Jump Rope Module, OpenPhysEd",
+   "vai_tro": "doi_chieu",
+   "link": "https://openphysed.org/wp-content/uploads/2024/09/MS-24-00-JumpRope-FullModulePacket.pdf",
+   "lay_gi": "Cách đo dây, đứng xa nhau, ý cho con tự ghép bài ở lớp lớn."
+  },
+  {
+   "ten": "Skipping, Alberta Education",
+   "vai_tro": "doi_chieu",
+   "link": "https://education.alberta.ca/media/3402228/physicaleducationonline/TeacherResources/toolbox/d_k_3/k3_25.pdf",
+   "lay_gi": "Tập nhảy không dây trước, tiếp đất bằng mũi chân, không nhảy cao."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lịch sử dây nhảy, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Skipping_rope"
+  },
+  {
+   "ten": "Phòng chấn thương do tập quá sức, HealthyChildren",
+   "link": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx"
+  },
+  {
+   "ten": "Bệnh do nóng khi vận động, HealthyChildren",
+   "link": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Exercise-Related-Heat-Illness.aspx"
+  }
+ ],
+ "ai_soan": "Cách chia 18 buổi và phút cho từng nhóm tuổi do AI soạn. Trò chơi, mức đạt, cách dạy ở nhà, chỗ dành cho con 5–7 tuổi cũng vậy.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chỗ phẳng, khô, trống quanh người và trên đầu. Tránh nền gồ ghề.",
+   "Đo dây: con đứng giữa dây, kéo hai tay cầm lên, tay cầm tới ngang nách.",
+   "Con 5–7 tuổi thì bố mẹ ở cạnh suốt buổi. Buộc tóc và dây giày.",
+   "Mỗi tuần tăng số lần nhảy không quá khoảng 10–20% so với tuần trước.",
+   "Bác sĩ từng dặn hạn chế bật nhảy thì hỏi lại bác sĩ trước khi tập.",
+   "Trời oi nóng thì nhảy chỗ mát, uống nước giữa các hiệp.",
+   "Không buộc dây vào cổ, tay hay người. Nhảy xong cất dây."
+  ],
+  "dung_khi": [
+   "Con đau gối, cổ chân, ống chân: dừng. Sang hôm sau vẫn đau thì nghỉ nhảy và đi khám.",
+   "Con đau ngực, khó thở, chóng mặt: dừng ngay, ngồi nghỉ. Vài phút không đỡ thì gọi 115. Đỡ rồi vẫn đi khám trước khi tập lại.",
+   "Con ngất, khó thở nặng, đập đầu mạnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Tăng số lần nhảy từ từ, đi giày êm. Con đang đau gối, cổ chân hoặc ống chân thì không nhảy."
+ },
+ "kiem_nguon": "Khóa chính chỉ công khai tên và tóm tắt bài: mỗi bậc 6 bài, 20–45 phút trên lớp. Giáo án ghép hai bậc đầu thành 12 bài rồi thêm 6 buổi. Chưa có khóa chia buổi riêng cho trẻ 12–18 tuổi mới bắt đầu. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

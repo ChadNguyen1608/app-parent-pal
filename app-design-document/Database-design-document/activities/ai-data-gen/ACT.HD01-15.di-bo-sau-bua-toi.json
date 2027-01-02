@@ -1,0 +1,483 @@
+{
+ "ma": "GA-HD01-15-dao-1",
+ "bien_the": "HD01-15:dao",
+ "ten": "Đi bộ cả nhà sau bữa tối, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Sau bữa tối, cả nhà đi thong thả quanh khu và trò chuyện. Mỗi tuần có một chủ đề nhỏ để cùng làm khi đi.",
+  "lich_su": "Đi dạo sau bữa tối là nếp quen ở nhiều nơi. Người Ý có tên riêng cho buổi dạo này, gọi là “passeggiata”.",
+  "vi_sao": "Cả nhà được vận động nhẹ và có một khoảng thời gian nói chuyện không màn hình. Đi bộ không tốn tiền.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giày hoặc dép quai hậu đi êm, áo sáng màu, đèn pin nhỏ khi trời tối.",
+    "choi_voi": "Cả nhà. Con nhỏ hay con lớn đều có phần việc riêng."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–5": 3,
+    "6–11": 3,
+    "12–18": 3
+   }
+  },
+  {
+   "phan": "Nói chủ đề",
+   "phut": {
+    "3–5": 2,
+    "6–11": 3,
+    "12–18": 3
+   }
+  },
+  {
+   "phan": "Đi và làm việc",
+   "phut": {
+    "3–5": 12,
+    "6–11": 15,
+    "12–18": 20
+   }
+  },
+  {
+   "phan": "Về chậm, xem lại",
+   "phut": {
+    "3–5": 3,
+    "6–11": 4,
+    "12–18": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 20,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Quãng ngắn, được nghỉ. Mỗi tuần một chủ đề, hai tối còn lại đi lại chủ đề đó."
+  },
+  {
+   "tu": 6,
+   "den": 11,
+   "phut": 25,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con chọn đường và nhận một việc trong mỗi buổi."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Con dẫn đường, chọn chuyện muốn nói. Im lặng đi cạnh nhau cũng được."
+  }
+ ],
+ "qua_som": "Cả nhà đã quen đi tối thì làm buổi 4 luôn, đạt thì sang chặng 2.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Quen đường, quen giờ",
+   "giai_doan": "HD01-15:dao#1",
+   "muc_tieu": "Cả nhà đi vào một giờ cố định và con biết các quy ước an toàn.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Hai tối còn lại đi đúng đường đã chọn, làm lại việc của tuần.",
+   "xong_khi": "Cả nhà đi được 3 tối mỗi tuần và con tự dừng trước ngõ ít nhất 3 lần trong một buổi."
+  },
+  {
+   "so": 2,
+   "ten": "Đi và để ý",
+   "giai_doan": "HD01-15:dao#2",
+   "muc_tieu": "Con tự nhận một việc khi đi và kể lại được.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Hai tối còn lại để con chọn làm lại việc của tuần hoặc chỉ đi và kể chuyện.",
+   "xong_khi": "Con dẫn được cả nhà về nhà, và kể hoặc hỏi một chuyện ở ít nhất 2 trong 3 tối."
+  },
+  {
+   "so": 3,
+   "ten": "Đi xa hơn, có đoạn nhanh",
+   "giai_doan": "HD01-15:dao#3",
+   "muc_tieu": "Cả nhà đi lâu hơn, thêm vài đoạn đi nhanh, và con tự thiết kế một buổi.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Hai tối còn lại đi thoải mái, ai thích thì thêm đoạn đi nhanh.",
+   "xong_khi": "Cả nhà đi 3 tối mỗi tuần trong 3 tuần liền và con tự dẫn một buổi do mình nghĩ ra."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Chủ đề: đường của nhà mình",
+   "muc_tieu": "Chọn một vòng đi an toàn và một giờ đi cố định.",
+   "khoi_dong": "Báo trước 5 phút. Đi giày, xoay cổ chân, đi chậm tại chỗ.",
+   "bai_moi": [
+    "Bố mẹ đưa hai đường an toàn, con chọn một.",
+    "Con nhỏ: nắm tay, biết chữ “dừng” là đứng lại ngay.",
+    "Con lớn: đoán vòng này đi hết mấy phút."
+   ],
+   "luyen": {
+    "ten": "Đi thử một vòng",
+    "lam": [
+     "Đi thong thả theo đường đã chọn.",
+     "Chỉ cho nhau chỗ tối, chỗ xe hay ra.",
+     "Về nhà, bấm xem mất mấy phút."
+    ]
+   },
+   "xem_lai": "Con thích đoạn nào nhất?",
+   "viec_ve_nha": "Đánh một dấu lên tờ lịch treo tường.",
+   "hay_nham": "Chọn vòng quá xa ngay hôm đầu. Sửa: đi ngắn, còn muốn đi là vừa.",
+   "xong_khi": "Cả nhà đi hết một vòng và thống nhất được giờ đi.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chủ đề: dừng, nhìn, qua đường",
+   "muc_tieu": "Con tập dừng ở mép đường và nói mình thấy gì.",
+   "khoi_dong": "Đi chậm, chơi “đèn xanh đèn đỏ” trên vỉa hè vắng.",
+   "bai_moi": [
+    "Dừng ở mép, không đứng sát lòng đường. Nhìn trái, phải, rồi trái lần nữa.",
+    "Con nhỏ: là người hô “dừng” khi tới ngõ, vẫn nắm tay để qua.",
+    "Con lớn: nói khi nào thấy an toàn, bố mẹ quyết cuối cùng."
+   ],
+   "luyen": {
+    "ten": "Người gác ngõ",
+    "lam": [
+     "Tới mỗi ngõ, con dừng cả nhà lại.",
+     "Con nói xe đang tới từ phía nào.",
+     "Bố mẹ đồng ý thì cả nhà cùng qua."
+    ]
+   },
+   "xem_lai": "Chỗ nào khó nhìn thấy xe nhất?",
+   "viec_ve_nha": "Chơi lại “dừng, nhìn” ở cửa nhà một lần.",
+   "hay_nham": "Chạy khi qua đường. Sửa: nhắc trước “đi, không chạy” và nắm tay con nhỏ.",
+   "xong_khi": "Con dừng và nhìn ở 3 ngõ liền mà ít cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Chủ đề: đi tìm màu và hình",
+   "muc_tieu": "Con quan sát xung quanh khi đi.",
+   "khoi_dong": "Đi nhón gót 10 bước, đi bước dài 10 bước.",
+   "bai_moi": [
+    "Mỗi tối chọn một màu hoặc một hình để tìm.",
+    "Con nhỏ: tìm 3 thứ màu đỏ, chỉ tay, không chạm.",
+    "Con lớn: tìm chữ cái đầu tên mình trên biển hiệu, hoặc tìm 5 hình tam giác."
+   ],
+   "luyen": {
+    "ten": "Săn đồ vật",
+    "lam": [
+     "Nói màu hoặc hình cần tìm.",
+     "Đi và đếm cùng nhau.",
+     "Muốn chỉ lâu thì đứng hẳn vào phía trong rồi xem."
+    ]
+   },
+   "xem_lai": "Con thấy thứ gì mà ngày thường không để ý?",
+   "viec_ve_nha": "Vẽ một thứ đã thấy.",
+   "hay_nham": "Mải tìm mà bước xuống lòng đường. Sửa: đứng lại rồi mới nhìn lâu.",
+   "xong_khi": "Con tìm đủ số đã hẹn và vẫn đi phía trong.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Xem lại nếp tuần đầu",
+   "muc_tieu": "Đếm số tối đã đi và xem con nhớ quy ước nào.",
+   "khoi_dong": "Con tự nhắc cả nhà đi giày và dẫn khởi động.",
+   "bai_moi": [
+    "Đếm dấu trên lịch.",
+    "Con kể hoặc chỉ lại các quy ước an toàn.",
+    "Muốn đo thì thử đi nhanh 6 phút trên đoạn phẳng 20 m, ghi số mét để sau so."
+   ],
+   "luyen": {
+    "ten": "Con làm người nhắc",
+    "lam": [
+     "Con đi vòng quen và nhắc cả nhà chỗ phải dừng.",
+     "Mỗi người nói một điều thích và một điều muốn đổi.",
+     "Cùng chọn giờ hoặc đường cho chặng sau."
+    ]
+   },
+   "xem_lai": "Điều gì làm nhà mình hay quên đi?",
+   "viec_ve_nha": "Chọn một mốc nhắc, ví dụ dọn bát xong là đi.",
+   "hay_nham": "Trách người bỏ buổi. Sửa: rủ lại tối sau, không phạt.",
+   "xong_khi": "Lịch có ít nhất 3 tối một tuần và con nói được 3 quy ước.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Chủ đề: lắng nghe",
+   "muc_tieu": "Con nhận ra các âm thanh quanh khu.",
+   "khoi_dong": "Khởi động chậm 3 phút: đi nhẹ, xoay vai, xoay cổ chân.",
+   "bai_moi": [
+    "Có một đoạn cả nhà đi im, chỉ nghe.",
+    "Con nhỏ: đoán 3 tiếng, ví dụ chó sủa, xe, người rao.",
+    "Con lớn: tả tiếng ở xa nhất và nói nó từ hướng nào."
+   ],
+   "luyen": {
+    "ten": "Một phút im lặng",
+    "lam": [
+     "Chọn đoạn vắng xe.",
+     "Đi im 1 phút rồi lần lượt kể.",
+     "Đi tiếp và làm lại một lần nữa."
+    ]
+   },
+   "xem_lai": "Tiếng nào con thích, tiếng nào làm con khó chịu?",
+   "viec_ve_nha": "Trước khi ngủ, nghe 1 phút tiếng trong nhà.",
+   "hay_nham": "Bắt con im quá lâu. Sửa: con nhỏ chỉ cần 20–30 giây.",
+   "xong_khi": "Con kể được ít nhất 3 âm thanh đã nghe.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Chủ đề: cây và bầu trời",
+   "muc_tieu": "Con so sánh được hai điều nhìn thấy trong thiên nhiên.",
+   "khoi_dong": "Đi chậm, vươn tay lên cao 5 lần, hít thở sâu.",
+   "bai_moi": [
+    "Chọn một cái cây làm “cây của nhà”.",
+    "Con nhỏ: xem lá to hay nhỏ, trăng tròn hay khuyết.",
+    "Con lớn: ghi hình dáng trăng và đoán tuần sau khác thế nào."
+   ],
+   "luyen": {
+    "ten": "Thăm cây",
+    "lam": [
+     "Đi tới cây đã chọn.",
+     "Nhìn, không bẻ cành, không hái lá.",
+     "Nói một điều giống và một điều khác so với cây bên cạnh."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn xem lại điều gì?",
+   "viec_ve_nha": "Vẽ cây của nhà và ghi ngày.",
+   "hay_nham": "Đứng dưới cây to lúc mưa dông. Sửa: có sấm chớp thì về ngay.",
+   "xong_khi": "Con nói được một điểm giống, một điểm khác giữa hai cây.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Chủ đề: con làm hướng dẫn viên",
+   "muc_tieu": "Con nhớ đường và dẫn cả nhà đi rồi về.",
+   "khoi_dong": "Con hô khởi động, cả nhà làm theo.",
+   "bai_moi": [
+    "Nhận ra mốc: cổng, biển hiệu, cột đèn.",
+    "Con nhỏ: chọn rẽ trái hay phải ở ngã rẽ an toàn bố mẹ cho phép.",
+    "Con lớn: vẽ sơ đồ trước khi đi, dẫn đúng sơ đồ."
+   ],
+   "luyen": {
+    "ten": "Dẫn đoàn",
+    "lam": [
+     "Con đi trước một bước, người lớn đi ngay bên cạnh.",
+     "Tới mỗi mốc, con gọi tên mốc.",
+     "Lượt về con tự chọn lối quen."
+    ]
+   },
+   "xem_lai": "Mốc nào giúp con nhớ đường?",
+   "viec_ve_nha": "Vẽ lại sơ đồ và dán lên tủ.",
+   "hay_nham": "Con đi vượt xa người lớn. Sửa: hẹn luôn trong tầm tay với.",
+   "xong_khi": "Con dẫn cả nhà về đúng nhà.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Xem lại: chuyện trên đường",
+   "muc_tieu": "Con kể chuyện và nhắc lại điều đã để ý.",
+   "khoi_dong": "Đi chậm 3 phút, mỗi người nói một từ tả ngày hôm nay.",
+   "bai_moi": [
+    "Hỏi câu mở: “Hôm nay có gì vui, có gì khó?”",
+    "Bố mẹ nghe hết, chưa khuyên, chưa trách.",
+    "Con được quyền nói “con chưa muốn kể”."
+   ],
+   "luyen": {
+    "ten": "Vòng kể chuyện",
+    "lam": [
+     "Bố mẹ kể trước một chuyện nhỏ của mình.",
+     "Đến lượt con, nếu con muốn.",
+     "Đi qua cây của nhà và các mốc, để con nói tên."
+    ]
+   },
+   "xem_lai": "Con muốn bố mẹ kể thêm chuyện gì?",
+   "viec_ve_nha": "Con chọn một chủ đề cho tối sau.",
+   "hay_nham": "Biến buổi dạo thành lúc nhắc bài, nhắc lỗi. Sửa: để chuyện học, chuyện phạt lúc khác.",
+   "xong_khi": "Con dẫn được cả nhà về nhà, và kể, hỏi hoặc chịu nghe một chuyện.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Chủ đề: nhanh và chậm",
+   "muc_tieu": "Con phân biệt đi thong thả và đi nhanh.",
+   "khoi_dong": "Đi chậm 3 phút, xoay hông và cổ chân.",
+   "bai_moi": [
+    "Đi nhanh là thở mạnh hơn mà vẫn nói được.",
+    "Con nhỏ: đi như rùa, rồi đi như thỏ, không chạy.",
+    "Con lớn: đếm số bước trong 1 phút ở hai tốc độ."
+   ],
+   "luyen": {
+    "ten": "Đoạn nhanh giữa hai cột đèn",
+    "lam": [
+     "Đi thong thả 5 phút.",
+     "Đi nhanh giữa hai mốc, rồi đi chậm lại.",
+     "Làm 3 lần; con nhỏ 2 đoạn ngắn."
+    ]
+   },
+   "xem_lai": "Đi nhanh thì người con thấy gì?",
+   "viec_ve_nha": "Đi nhón gót và gót chân mỗi kiểu 10 bước.",
+   "hay_nham": "Đi nhanh ở chỗ gồ ghề, tối. Sửa: chỉ đi nhanh đoạn phẳng, sáng.",
+   "xong_khi": "Con làm đủ các đoạn nhanh mà vẫn nói chuyện được.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Chủ đề: người quanh mình",
+   "muc_tieu": "Con biết thêm về khu mình sống.",
+   "khoi_dong": "Đi chậm, mỗi người đoán tối nay sẽ gặp ai.",
+   "bai_moi": [
+    "Nói về công việc của người gặp trên đường: bán hàng, quét rác, bảo vệ.",
+    "Con nhỏ: tập chào người quen khi có bố mẹ bên cạnh.",
+    "Con lớn: nghĩ xem khu mình thiếu gì cho người đi bộ."
+   ],
+   "luyen": {
+    "ten": "Đi vòng xa hơn",
+    "lam": [
+     "Thêm một đoạn so với vòng quen, khoảng 5 phút.",
+     "Kể tên hoặc việc của 3 người gặp.",
+     "Con lớn ghi một chỗ vỉa hè khó đi."
+    ]
+   },
+   "xem_lai": "Ai trong khu giúp nhà mình mỗi ngày?",
+   "viec_ve_nha": "Vẽ hoặc viết một lời cảm ơn một người trong khu.",
+   "hay_nham": "Bình phẩm người khác khi họ nghe được. Sửa: chuyện về người khác nói nhỏ, nói tử tế.",
+   "xong_khi": "Con kể được việc của 3 người.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chủ đề: chuyện ngày bố mẹ còn nhỏ",
+   "muc_tieu": "Cả nhà đi lâu hơn và nghe nhau kể.",
+   "khoi_dong": "Đi chậm 3 phút, vươn vai.",
+   "bai_moi": [
+    "Bố mẹ kể một trò hồi nhỏ, con hỏi lại.",
+    "Con nhỏ: chơi thử một đoạn trò đó ở chỗ an toàn, như bước theo ô gạch.",
+    "Con lớn: kể một điều bố mẹ chưa biết về sở thích của mình."
+   ],
+   "luyen": {
+    "ten": "Đổi chuyện",
+    "lam": [
+     "Đi vòng dài bằng buổi 10.",
+     "Giữa đường đổi người kể.",
+     "Hai đoạn đi nhanh ngắn nếu cả nhà thích."
+    ]
+   },
+   "xem_lai": "Chuyện nào con muốn kể lại cho người khác?",
+   "viec_ve_nha": "Gọi hỏi ông bà một trò ngày xưa.",
+   "hay_nham": "Người lớn kể dài, so con với mình hồi bé. Sửa: kể ngắn, không rút ra bài dạy.",
+   "xong_khi": "Mỗi người đều kể hoặc hỏi ít nhất một lần.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Buổi đi do con thiết kế",
+   "muc_tieu": "Con tự chọn đường, chủ đề và việc cho từng người.",
+   "khoi_dong": "Con dẫn khởi động.",
+   "bai_moi": [
+    "Con viết hoặc vẽ kế hoạch: đi đâu, làm gì, ai làm gì.",
+    "Con nhỏ: chọn một trong hai tranh vẽ việc muốn làm.",
+    "Nếu đã đo ở buổi 4, thử lại đi nhanh 6 phút và so với số cũ của con."
+   ],
+   "luyen": {
+    "ten": "Đêm của con",
+    "lam": [
+     "Bố mẹ duyệt đường có an toàn không.",
+     "Con dẫn buổi theo kế hoạch.",
+     "Về nhà đếm dấu trên lịch của 3 tuần qua."
+    ]
+   },
+   "xem_lai": "Nhà mình muốn giữ nếp này thế nào tiếp?",
+   "viec_ve_nha": "Chọn chủ đề cho tuần sau.",
+   "hay_nham": "Bố mẹ sửa hết ý của con. Sửa: chỉ đổi chỗ không an toàn.",
+   "xong_khi": "Con dẫn trọn buổi và lịch có 3 tối mỗi tuần.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Walking plans: Introduction to walking, NHS Wirral",
+   "vai_tro": "chinh",
+   "link": "https://wchc.nhs.uk/wp-content/uploads/2021/02/Walking-plans-Introduction-to-walking.pdf",
+   "lay_gi": "Đi chậm, ngắn trước; tăng dần; sau vài tuần thêm khởi động và thả lỏng."
+  },
+  {
+   "ten": "6-week beginner walking plan, American Heart Association",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.bu.edu/fitrec/files/2020/03/AHA-walking-plan.pdf",
+   "lay_gi": "Khởi động mỗi lần đi, thêm dần đoạn đi nhanh."
+  },
+  {
+   "ten": "Family walk to school kit, Living Streets",
+   "vai_tro": "doi_chieu",
+   "link": "https://healthyschoolscp.org.uk/wp-content/uploads/2020/04/Family-Walk-to-School-Kit-Living-Streets.pdf",
+   "lay_gi": "Ý chơi khi đi cùng con: đoán đồ vật, đi tìm trong thiên nhiên."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Quy tắc cho người đi bộ, Luật 36/2024/QH15, Thư Viện Pháp Luật",
+   "link": "https://thuvienphapluat.vn/phap-luat/tre-em-duoi-07-tuoi-phai-co-nguoi-lon-dat-khi-di-qua-duong-dung-khong-nguoi-di-bo-phai-tuan-thu-quy-94047-198818.html"
+  },
+  {
+   "ten": "An toàn cho người đi bộ, HealthyChildren",
+   "link": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/pedestrian-safety-tips-for-families.aspx"
+  },
+  {
+   "ten": "Buổi dạo tối passeggiata, National Geographic",
+   "link": "https://www.nationalgeographic.com/travel/article/passeggiata-evening-walks-palermo-italy"
+  }
+ ],
+ "ai_soan": "Toàn bộ 12 chủ đề, việc cho con nhỏ và con lớn, mức đạt và số phút theo tuổi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đi trên vỉa hè, lề đường hoặc lối đi bộ, chỗ đủ sáng.",
+   "Không có những chỗ đó thì đi sát mép đường bên phải theo chiều đi. Đi hàng một, người lớn che phía xe.",
+   "Qua đường ở đèn hoặc vạch. Không có thì dừng, nhìn xe hai phía, giơ tay ra hiệu rồi mới qua.",
+   "Bác sĩ nhi khoa Mỹ cho rằng đa số trẻ chưa sẵn sàng tự qua đường trước khoảng 10 tuổi.",
+   "Không vừa đi vừa xem điện thoại hay đeo tai nghe.",
+   "Tránh tối không khí ô nhiễm nặng. Mưa to, sấm chớp thì ở nhà."
+  ],
+  "dung_khi": [
+   "Con đau chân hoặc mệt nhiều: nghỉ rồi về.",
+   "Con khò khè, khó thở: dừng, dùng thuốc theo lời bác sĩ dặn nếu có. Không đỡ thì gọi 115.",
+   "Con đau ngực, chóng mặt: dừng ngay, ngồi nghỉ. Vài phút không đỡ thì gọi 115. Đỡ rồi vẫn đi khám.",
+   "Con bị xe va, ngã đập đầu, ngất hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Người lớn đi cùng suốt buổi. Con dưới 7 tuổi qua đường phải được người lớn dắt."
+ },
+ "kiem_nguon": "Chưa tìm được chương trình đi bộ theo tuần cho cả gia đình. Khóa chính là kế hoạch 10 tuần cho người lớn mới đi bộ: chỉ lấy ý tăng dần thời gian, sau đó thêm khởi động. Đoạn đi nhanh lấy từ kế hoạch 6 tuần đối chiếu. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

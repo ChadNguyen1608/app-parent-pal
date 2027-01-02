@@ -2,6 +2,7 @@
 import json, pathlib, re, sys
 K = pathlib.Path(__file__).parent
 doc = lambda f: json.load(open(K / f"knowledge.{f}.json", encoding="utf-8"))
+CAM = re.compile(r"giảm cân|béo|thừa cân|hơn các bạn|cùng trang lứa|vượt trội", re.I)
 BT = {b["ma"] for b in doc("bien_the_hoat_dong.v1")}
 GD = {g["ma"]: g for g in doc("giai_doan_bien_the.v1")}
 GA = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((K.parent / "activities" / "ai-data-gen").glob("ACT.*.json"))]
@@ -14,17 +15,24 @@ for g in GA:
     so = [b["so"] for b in g["buoi"]]
     can(so == list(range(1, len(so) + 1)), "số buổi không liên tục")
     can([x for c in g["chang"] for x in range(c["buoi"][0], c["buoi"][1] + 1)] == so, "các chặng không phủ đúng các buổi")
-    can([c["giai_doan"] for c in g["chang"]] == [x for x in GD if x.startswith(g["bien_the"] + "#")], "chặng không khớp giai đoạn trong kho")
+    # Khung chưa duyệt thì giai đoạn trong kho chưa đổi, bộ xếp lịch chưa dùng giáo án này (D-136).
+    DUYET = g["khung_trang_thai"] == "da_duyet"
+    can([c["giai_doan"] for c in g["chang"]] == [f"{g['bien_the']}#{i}" for i in range(1, len(g["chang"]) + 1)], "mã giai đoạn của các chặng không theo thứ tự")
+    can(not DUYET or [c["giai_doan"] for c in g["chang"]] == [x for x in GD if x.startswith(g["bien_the"] + "#")], "chặng không khớp giai đoạn trong kho")
+    if g["bien_the"] != "HD02-03:vua":
+        can(g.get("an_toan") and len(g["an_toan"]["luon_nho"]) >= 2 and g["an_toan"]["dung_khi"], "thiếu phần An toàn")
+        can(all(c.get("xong_khi") for c in g["chang"]), "có chặng thiếu 'Xong chặng khi'")
+    can(not CAM.search(json.dumps({k: v for k, v in g.items() if k not in ("khoa_hoc", "nguon_khac")}, ensure_ascii=False)), "có từ cần tránh")
     for t in g["thoi_gian"]:
         nhom = f"{t['tu']}–{t['den']}"
         can(sum(p["phut"][nhom] for p in g["khung_buoi"]) == t["phut"], f"tổng phút tuổi {nhom} không bằng {t['phut']}")
-        can(all(GD[c["giai_doan"]]["nhip_mac_dinh"] == t["buoi_hoc_tuan"] + t["buoi_choi_tuan"] for c in g["chang"]), "nhịp không khớp kho")
+        can(not DUYET or all(GD[c["giai_doan"]]["nhip_mac_dinh"] == t["buoi_hoc_tuan"] + t["buoi_choi_tuan"] for c in g["chang"]), "nhịp không khớp kho")
     can(sum(k["vai_tro"] == "chinh" for k in g["khoa_hoc"]) == 1 and len(g["khoa_hoc"]) >= 2, "cần 1 khóa chính và ít nhất 1 khóa đối chiếu")
     can(all(k["link"].startswith("http") for k in g["khoa_hoc"] + g["nguon_khac"]), "thiếu link nguồn")
     for c in g["chang"]:
         can(any(b.get("kiem_tra") for b in g["buoi"] if b["chang"] == c["so"]), f"chặng {c['so']} thiếu bài kiểm tra")
     for b in g["buoi"]:
-        can(all(b.get(k) for k in ("ten", "muc_tieu", "khoi_dong", "bai_moi", "luyen", "xem_lai", "cau_do", "hay_nham", "xong_khi")), f"buổi {b['so']} thiếu mục")
+        can(all(b.get(k) for k in ("ten", "muc_tieu", "khoi_dong", "bai_moi", "luyen", "xem_lai", "hay_nham", "xong_khi")) and (b.get("cau_do") or b.get("viec_ve_nha")), f"buổi {b['so']} thiếu mục")
         for t in b["the_co"]:
             h = t["fen"].split("/")
             can(len(h) == 8 and all(sum(int(x) if x.isdigit() else 1 for x in r) == 8 for r in h), f"buổi {b['so']}: thế cờ sai {t['fen']}")

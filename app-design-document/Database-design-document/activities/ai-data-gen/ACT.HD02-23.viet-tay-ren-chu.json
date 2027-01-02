@@ -1,0 +1,798 @@
+{
+ "ma": "GA-HD02-23-mac-dinh-1",
+ "bien_the": "HD02-23:mac_dinh",
+ "ten": "Viết tay và rèn chữ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tập viết chữ thường tiếng Việt bằng tay, theo từng nhóm chữ có nét giống nhau, rồi viết những thứ dùng thật.",
+  "lich_su": "Chữ Quốc ngữ dùng chữ cái La-tinh, do các giáo sĩ phương Tây ghi lại tiếng Việt từ thế kỷ 17. Năm 1651, Alexandre de Rhodes in ở Rome cuốn từ điển Việt, Bồ Đào Nha, La-tinh.",
+  "vi_sao": "Con được luyện tay, mắt và tư thế khi viết. Chữ dễ đọc giúp con dùng chữ viết trong việc học và việc nhà.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Vở ô li, bút chì mềm hoặc bút vừa tay, bàn ghế vừa người, đèn đủ sáng.",
+    "choi_voi": "Tự viết; bố mẹ viết mẫu và xem lại cuối buổi."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–6": 2,
+    "7–7": 2,
+    "8–9": 2
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–6": 3,
+    "7–7": 3,
+    "8–9": 4
+   }
+  },
+  {
+   "phan": "Viết luyện",
+   "phut": {
+    "6–6": 4,
+    "7–7": 5,
+    "8–9": 7
+   }
+  },
+  {
+   "phan": "Xem lại",
+   "phut": {
+    "6–6": 1,
+    "7–7": 2,
+    "8–9": 2
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 6,
+   "phut": 10,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 3,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Viết chữ to, mỗi dòng ít chữ. Bài dài thì chia hai buổi."
+  },
+  {
+   "tu": 7,
+   "den": 7,
+   "phut": 12,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 3,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Số lần viết trong bài có thể giữ nguyên, thiếu giờ thì bỏ bước cuối."
+  },
+  {
+   "tu": 8,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 3,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con đã viết thạo thì lướt nhanh chặng 1–3, dành giờ cho chặng 4."
+  }
+ ],
+ "qua_som": "Con đạt buổi kiểm tra sớm thì sang chặng sau. Chưa đạt thì học lại buổi có chữ còn sai. Đừng kéo dài buổi để bù. Muốn đo bằng bài nghe viết 15 phút thì làm vào một ngày riêng.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tư thế và chữ nét móc",
+   "giai_doan": "HD02-23:mac_dinh#1",
+   "muc_tieu": "Con ngồi đúng, viết được i, u, ư, t, n, m, v, r, p, s đúng độ cao.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Bố mẹ viết lời nhắn ngắn bằng chữ đã học, con đọc và viết trả lời.",
+   "xong_khi": "Con viết đúng ít nhất 15 trong 20 chữ ở buổi kiểm tra."
+  },
+  {
+   "so": 2,
+   "ten": "Chữ nét khuyết",
+   "giai_doan": "HD02-23:mac_dinh#2",
+   "muc_tieu": "Con viết được l, b, h, k, y, g có vòng khuyết rõ, đúng độ cao.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Làm nhãn tên cho đồ dùng, mỗi nhãn một từ có chữ cao.",
+   "xong_khi": "Ít nhất 13 trong 18 chữ đúng độ cao và có vòng rõ."
+  },
+  {
+   "so": 3,
+   "ten": "Chữ nét cong",
+   "giai_doan": "HD02-23:mac_dinh#3",
+   "muc_tieu": "Con viết được o, ô, ơ, c, e, ê, x, a, ă, â, d, đ, q và đặt đúng dấu.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Chơi đi chợ: con viết danh sách 3–5 món rồi đóng vai người mua.",
+   "xong_khi": "Con viết đúng ít nhất 14 trong 18 mục ở buổi kiểm tra."
+  },
+  {
+   "so": 4,
+   "ten": "Nối chữ và viết câu",
+   "giai_doan": "HD02-23:mac_dinh#4",
+   "muc_tieu": "Con nối liền các cặp chữ và viết câu 6–8 tiếng cách đều.",
+   "buoi": [
+    19,
+    24
+   ],
+   "buoi_choi": "Gửi thư trong nhà: mỗi tuần con viết một thư ngắn cho một người.",
+   "xong_khi": "Người khác đọc được bài của con mà gần như không phải hỏi lại."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Ngồi, cầm bút, nét thẳng",
+   "muc_tieu": "Con ngồi đúng, cầm bút ba ngón và kẻ được nét thẳng.",
+   "khoi_dong": "Xòe rồi nắm bàn tay 10 lần, xoay cổ tay mỗi bên 5 vòng.",
+   "bai_moi": [
+    "Lưng thẳng, ngực không tì bàn, chân chạm sàn, mắt cách vở 25–30 cm.",
+    "Cầm bút bằng ba ngón: cái, trỏ, giữa. Tay kia giữ vở.",
+    "Nét thẳng đi từ trên xuống. Nét ngang đi từ trái sang phải."
+   ],
+   "luyen": {
+    "ten": "Hàng rào",
+    "lam": [
+     "Chụp ảnh hoặc cất riêng một trang con viết tự do 3 dòng, ghi ngày.",
+     "Kẻ 10 nét sổ cao 2 ô li, cách nhau đều 1 ô.",
+     "Kẻ 5 nét ngang và 5 nét xiên."
+    ]
+   },
+   "xem_lai": "Con chỉ xem mắt mình cách vở bao xa bằng cách nào?",
+   "viec_ve_nha": "Ngồi vào bàn, tự chỉnh tư thế và cầm bút cho bố mẹ xem.",
+   "hay_nham": "Nắm bút quá chặt, đầu ngón trắng. Sửa: đặt bút xuống, lắc tay, cầm lại nhẹ hơn.",
+   "xong_khi": "Con kẻ được 7 trong 10 nét sổ chạm đúng hai dòng kẻ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nét móc xuôi, móc ngược, hai đầu",
+   "muc_tieu": "Con viết được ba loại nét móc, cao 2 ô li.",
+   "khoi_dong": "Vẽ trên không: 5 nét sổ, 5 đường lượn như sóng.",
+   "bai_moi": [
+    "Nét móc xuôi: móc cong ở phía trên rồi kéo thẳng xuống.",
+    "Nét móc ngược: kéo thẳng xuống rồi hất cong ở phía dưới.",
+    "Nét móc hai đầu: cong ở trên, thẳng giữa, cong ở dưới."
+   ],
+   "luyen": {
+    "ten": "Ba chiếc móc",
+    "lam": [
+     "Bố mẹ viết mẫu chậm mỗi nét một lần, con nhìn.",
+     "Con viết mỗi loại 5 nét, mỗi nét cách nhau 1 ô.",
+     "Con khoanh nét đều nhất ở mỗi hàng."
+    ]
+   },
+   "xem_lai": "Móc nào con thấy khó hơn: móc trên hay móc dưới?",
+   "viec_ve_nha": "Viết mỗi loại nét móc 3 lần.",
+   "hay_nham": "Móc bị nhọn thành góc. Sửa: đi chậm ở khúc cong, nói thầm “lượn tròn”.",
+   "xong_khi": "Mỗi loại có ít nhất 3 trong 5 nét tròn ở đầu móc, không thành góc.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Chữ i, u, ư, t",
+   "muc_tieu": "Con viết được i, u, ư, t đúng độ cao.",
+   "khoi_dong": "Viết 5 nét móc ngược.",
+   "bai_moi": [
+    "Gọi chiều cao chữ a là 1 đơn vị, hỏi thầy cô hoặc xem vở để biết mấy ô li.",
+    "Chữ i, u, ư cao 1 đơn vị. Chữ t cao 1,5 đơn vị.",
+    "Viết xong thân chữ rồi mới đánh chấm, móc râu, gạch ngang."
+   ],
+   "luyen": {
+    "ten": "Anh em nét móc",
+    "lam": [
+     "Con viết i 5 lần, u 5 lần.",
+     "Thêm râu thành ư 5 lần, viết t 5 lần.",
+     "Viết từ “tu” và “tư”, mỗi từ 3 lần."
+    ]
+   },
+   "xem_lai": "Chữ t cao hơn chữ u bao nhiêu?",
+   "viec_ve_nha": "Tìm 5 chữ t trên bao bì ở nhà, chỉ cho bố mẹ.",
+   "hay_nham": "Đánh dấu chấm, gạch ngang khi chưa xong thân chữ. Sửa: đọc “thân trước, mũ sau”.",
+   "xong_khi": "Mỗi chữ có ít nhất 3 trong 5 lần chạm đúng dòng kẻ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Chữ n, m, v, r",
+   "muc_tieu": "Con viết được n, m, v, r và không để chữ bị bẹp.",
+   "khoi_dong": "Viết 3 nét móc xuôi và 3 nét móc hai đầu.",
+   "bai_moi": [
+    "Chữ n ghép nét móc xuôi và nét móc hai đầu.",
+    "Chữ m thêm một nét móc xuôi, hai khoảng bụng rộng bằng nhau.",
+    "Chữ v, r có nét thắt nhỏ. Chữ r cao hơn chữ a một chút (1,25 đơn vị)."
+   ],
+   "luyen": {
+    "ten": "Đếm bụng chữ",
+    "lam": [
+     "Con viết n, m mỗi chữ 5 lần, đếm số “bụng” trước khi viết.",
+     "Viết v, r mỗi chữ 4 lần.",
+     "Viết từ “na”, “me”, “rau” mỗi từ 2 lần."
+    ]
+   },
+   "xem_lai": "Hai bụng chữ m của con đã đều nhau chưa?",
+   "viec_ve_nha": "Viết tên một món trong bếp có chữ m hoặc n.",
+   "hay_nham": "Chữ m có bụng to bụng nhỏ. Sửa: chấm sẵn ba điểm đặt chân chữ cách đều.",
+   "xong_khi": "Con viết 5 chữ m, ít nhất 3 chữ có hai bụng đều.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Chữ p, s và từ ngắn",
+   "muc_tieu": "Con viết được p, s và viết liền một từ 3 chữ.",
+   "khoi_dong": "Viết m, n, u mỗi chữ 3 lần.",
+   "bai_moi": [
+    "Chữ p cao 2 đơn vị, phần thân kéo xuống dưới dòng kẻ.",
+    "Chữ s cao 1,25 đơn vị, có nét thắt ở trên.",
+    "Trong một từ, nét cuối chữ trước nối sang chữ sau."
+   ],
+   "luyen": {
+    "ten": "Nhãn đồ chơi",
+    "lam": [
+     "Con viết p, s mỗi chữ 4 lần.",
+     "Viết “pin”, “sim”, “mứt” mỗi từ 2 lần.",
+     "Viết một nhãn nhỏ cho hộp đồ của con."
+    ]
+   },
+   "xem_lai": "Chữ nào thò xuống dưới dòng kẻ?",
+   "viec_ve_nha": "Dán nhãn vừa viết lên hộp đồ.",
+   "hay_nham": "Nhấc bút sau mỗi chữ. Sửa: viết hết phần thân cả từ rồi mới đánh dấu.",
+   "xong_khi": "Con viết được ít nhất một từ có các chữ nối liền nhau.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra nét móc",
+   "muc_tieu": "Biết con đã chắc nhóm chữ nét móc chưa.",
+   "khoi_dong": "Xòe nắm tay, viết 3 nét sổ.",
+   "bai_moi": [
+    "Ôn nhanh: con tự nói lại tư thế ngồi và cách cầm bút.",
+    "Con xem lại trang viết ở buổi 1."
+   ],
+   "luyen": {
+    "ten": "Mười chữ",
+    "lam": [
+     "Bố mẹ đọc lần lượt: i, u, ư, t, n, m, v, r, p, s.",
+     "Con viết mỗi chữ 2 lần, thêm từ “tin”.",
+     "Cùng đếm chữ đúng độ cao và đủ nét."
+    ]
+   },
+   "xem_lai": "Chữ nào con ưng nhất? Chữ nào còn muốn sửa?",
+   "viec_ve_nha": "Tự chọn một chữ chưa ưng, viết lại 5 lần.",
+   "hay_nham": "Viết vội cho xong. Sửa: nói trước là không tính giờ, chỉ xem nét.",
+   "xong_khi": "Con viết đúng độ cao và đủ nét ít nhất 15 trong 20 chữ. Chưa đủ thì học lại buổi có chữ sai.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Nét khuyết trên và chữ l",
+   "muc_tieu": "Con viết được chữ l cao 2,5 đơn vị, có vòng khuyết.",
+   "khoi_dong": "Vẽ trên không 5 vòng tròn dài từ dưới lên.",
+   "bai_moi": [
+    "Nét khuyết trên: đưa bút xiên lên, vòng ở đỉnh rồi kéo thẳng xuống.",
+    "Hai đường cắt nhau ở ngang tầm đầu chữ a.",
+    "Chữ l kết thúc bằng móc ngược."
+   ],
+   "luyen": {
+    "ten": "Quả bóng bay",
+    "lam": [
+     "Con tô theo nét mờ bố mẹ viết 3 lần.",
+     "Con tự viết l 6 lần.",
+     "Viết “li”, “le” mỗi từ 3 lần."
+    ]
+   },
+   "xem_lai": "Hai đường của chữ l cắt nhau ở đâu?",
+   "viec_ve_nha": "Viết chữ l 5 lần, khoanh chữ thẳng nhất.",
+   "hay_nham": "Thân chữ bị nghiêng ngả. Sửa: kéo xuống dọc theo đường kẻ dọc của vở.",
+   "xong_khi": "Ít nhất 4 trong 6 chữ l có thân thẳng và có vòng.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Chữ b",
+   "muc_tieu": "Con viết được chữ b với nét thắt gọn.",
+   "khoi_dong": "Viết 4 chữ l.",
+   "bai_moi": [
+    "Chữ b bắt đầu giống chữ l.",
+    "Cuối chữ không móc mà thắt một vòng nhỏ.",
+    "Chữ b cao 2,5 đơn vị."
+   ],
+   "luyen": {
+    "ten": "Nơ nhỏ",
+    "lam": [
+     "Đặt chữ l và chữ b cạnh nhau, con chỉ chỗ khác.",
+     "Con viết b 6 lần.",
+     "Viết “ba”, “bé”, “bút” mỗi từ 2 lần."
+    ]
+   },
+   "xem_lai": "Chữ b khác chữ l ở đâu?",
+   "viec_ve_nha": "Viết lời chào ngắn “ba ơi” hoặc tên người thân có chữ b.",
+   "hay_nham": "Nét thắt to như một chữ o. Sửa: chấm một điểm nhỏ làm chỗ thắt.",
+   "xong_khi": "Con viết 6 chữ b, ít nhất 4 chữ thắt nhỏ, gọn.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Chữ h và k",
+   "muc_tieu": "Con viết được h, k cao bằng nhau.",
+   "khoi_dong": "Viết 3 chữ l và 3 nét móc hai đầu.",
+   "bai_moi": [
+    "Chữ h gồm nét khuyết trên rồi nét móc hai đầu.",
+    "Chữ k giống h, thêm vòng thắt nhỏ ở giữa.",
+    "Cả hai cao 2,5 đơn vị."
+   ],
+   "luyen": {
+    "ten": "Đôi bạn cao",
+    "lam": [
+     "Con viết h 5 lần, k 5 lần.",
+     "Viết xen kẽ h, k trên một dòng.",
+     "Viết “hè”, “kê”, “hoa” mỗi từ 2 lần."
+    ]
+   },
+   "xem_lai": "Đỉnh các chữ h, k của con đã ngang nhau chưa?",
+   "viec_ve_nha": "Viết tên một con vật có chữ h hoặc k.",
+   "hay_nham": "Chữ sau thấp dần. Sửa: chấm sẵn đỉnh chữ ở đầu và cuối dòng.",
+   "xong_khi": "Trong một dòng, ít nhất 7 trên 10 chữ cao đúng tới dòng kẻ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Nét khuyết dưới và chữ y",
+   "muc_tieu": "Con viết được y với nét khuyết nằm dưới dòng.",
+   "khoi_dong": "Vẽ trên không 5 vòng kéo xuống.",
+   "bai_moi": [
+    "Nét khuyết dưới: kéo thẳng xuống, vòng sang trái rồi đưa lên.",
+    "Chỗ cắt nằm ngay ở dòng kẻ chính.",
+    "Chữ y cao 2,5 đơn vị tính cả phần dưới dòng."
+   ],
+   "luyen": {
+    "ten": "Rễ cây",
+    "lam": [
+     "Con viết nét khuyết dưới 5 lần.",
+     "Viết y 5 lần.",
+     "Viết “ly”, “y tá” mỗi từ 3 lần."
+    ]
+   },
+   "xem_lai": "Phần nào của chữ y nằm dưới dòng?",
+   "viec_ve_nha": "Viết 2 dòng chữ y và l xen nhau.",
+   "hay_nham": "Vòng dưới chạm vào chữ dòng sau. Sửa: cách một dòng khi mới tập.",
+   "xong_khi": "Ít nhất 3 trong 5 chữ y có chỗ cắt ở đúng dòng kẻ.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Chữ g và câu ba chữ",
+   "muc_tieu": "Con viết được g và một câu ngắn có chữ cao, chữ thấp.",
+   "khoi_dong": "Viết chữ y 3 lần, vòng tròn 5 lần.",
+   "bai_moi": [
+    "Chữ g gồm nét cong kín và nét khuyết dưới.",
+    "Nét khuyết phải sát vào nét cong.",
+    "Giữa hai tiếng chừa khoảng bằng một chữ o."
+   ],
+   "luyen": {
+    "ten": "Câu có đủ tầng",
+    "lam": [
+     "Con viết g 5 lần.",
+     "Viết “ga”, “gỗ” mỗi từ 2 lần.",
+     "Bố mẹ viết mẫu “bé ghé hè”, con viết lại 2 lần."
+    ]
+   },
+   "xem_lai": "Chữ nào trong câu cao nhất, chữ nào thấp nhất?",
+   "viec_ve_nha": "Đọc lại câu vừa viết cho người nhà nghe.",
+   "hay_nham": "Chữ g bị tách thành hai mảnh. Sửa: viết nét cong xong, đặt bút sát mép phải rồi kéo xuống.",
+   "xong_khi": "Con viết được câu ba tiếng, các tiếng tách nhau rõ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra nét khuyết",
+   "muc_tieu": "Biết con đã chắc nhóm chữ nét khuyết chưa.",
+   "khoi_dong": "Viết 3 nét khuyết trên, 3 nét khuyết dưới.",
+   "bai_moi": [
+    "Ôn: kể tên các chữ cao 2,5 đơn vị đã học.",
+    "Con so chữ l hôm nay với chữ l buổi 7."
+   ],
+   "luyen": {
+    "ten": "Sáu chữ cao",
+    "lam": [
+     "Bố mẹ đọc: l, b, h, k, y, g.",
+     "Con viết mỗi chữ 3 lần.",
+     "Viết thêm 2 từ bố mẹ đọc: “khỉ”, “bay”."
+    ]
+   },
+   "xem_lai": "Vòng khuyết nào của con đã đẹp hơn trước?",
+   "viec_ve_nha": "Cất trang này vào cặp hồ sơ, ghi ngày.",
+   "hay_nham": "Vòng khuyết bị bít kín. Sửa: nới nhẹ tay khi lượn vòng.",
+   "xong_khi": "Ít nhất 13 trong 18 chữ đúng độ cao và có vòng rõ.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Nét cong: c và o",
+   "muc_tieu": "Con viết được c, o tròn, đúng chiều.",
+   "khoi_dong": "Vẽ trên không 5 vòng ngược chiều kim đồng hồ.",
+   "bai_moi": [
+    "Chữ o và c bắt đầu dưới đỉnh một chút, đi sang trái trước.",
+    "Chữ o khép kín, chữ c để hở bên phải.",
+    "Cả hai cao 1 đơn vị, hơi dài, không tròn xoe."
+   ],
+   "luyen": {
+    "ten": "Trứng và trăng",
+    "lam": [
+     "Con tô 3 chữ o, 3 chữ c.",
+     "Tự viết mỗi chữ 6 lần.",
+     "Viết “co”, “cọ” mỗi từ 3 lần."
+    ]
+   },
+   "xem_lai": "Con bắt đầu chữ o từ chỗ nào?",
+   "viec_ve_nha": "Tìm 3 đồ vật hình giống chữ o.",
+   "hay_nham": "Viết o theo chiều kim đồng hồ. Sửa: chấm điểm đặt bút và vẽ mũi tên sang trái.",
+   "xong_khi": "Ít nhất 4 trong 6 chữ o khép kín, đi đúng chiều.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Ô, ơ và dấu thanh",
+   "muc_tieu": "Con đặt được mũ, râu và 5 dấu thanh đúng chỗ.",
+   "khoi_dong": "Viết 5 chữ o.",
+   "bai_moi": [
+    "Ô có mũ, ơ có râu nhỏ bên phải.",
+    "Dấu thanh nhỏ, đặt trên hoặc dưới nguyên âm.",
+    "Viết xong chữ rồi mới đặt mũ và dấu."
+   ],
+   "luyen": {
+    "ten": "Đội mũ cho chữ",
+    "lam": [
+     "Con viết ô, ơ mỗi chữ 4 lần.",
+     "Viết “bo”, “bò”, “bó”, “bỏ”, “bõ”, “bọ”.",
+     "Bố mẹ đọc 4 từ: cô, cờ, tổ, nợ; con viết."
+    ]
+   },
+   "xem_lai": "Dấu nào nằm dưới chữ?",
+   "viec_ve_nha": "Viết tên một món ăn có dấu thanh.",
+   "hay_nham": "Dấu to và bay xa khỏi chữ. Sửa: vẽ một ô nhỏ bằng nửa chữ o làm “nhà” cho dấu.",
+   "xong_khi": "Con đặt đúng dấu ít nhất 8 trong 10 tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Chữ e, ê, x",
+   "muc_tieu": "Con viết được e, ê, x không bị dẹt.",
+   "khoi_dong": "Viết 4 chữ c.",
+   "bai_moi": [
+    "Chữ e đi lên một nét xiên cong rồi vòng về như chữ c.",
+    "Chữ ê thêm mũ ở giữa.",
+    "Chữ x gồm hai nét cong quay lưng, chạm nhau ở giữa."
+   ],
+   "luyen": {
+    "ten": "Bụng nhỏ của e",
+    "lam": [
+     "Con viết e, ê mỗi chữ 4 lần.",
+     "Viết x 5 lần.",
+     "Viết “xe”, “bê”, “xếp” mỗi từ 2 lần."
+    ]
+   },
+   "xem_lai": "Hai nửa chữ x của con có chạm nhau không?",
+   "viec_ve_nha": "Viết 3 chữ e nối liền nhau thành một dãy.",
+   "hay_nham": "Chữ e bị bít vòng trong. Sửa: đi nét xiên dài hơn trước khi vòng.",
+   "xong_khi": "Ít nhất 6 trong 8 chữ e, ê còn hở vòng trong.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Chữ a, ă, â",
+   "muc_tieu": "Con viết được a với nét cong và móc dính liền.",
+   "khoi_dong": "Viết 5 chữ o và 5 nét móc ngược.",
+   "bai_moi": [
+    "Chữ a gồm nét cong kín và nét móc ngược sát bên phải.",
+    "Chữ ă có dấu cong ngửa, chữ â có mũ.",
+    "Nét móc cao bằng nét cong."
+   ],
+   "luyen": {
+    "ten": "Ghép hai mảnh",
+    "lam": [
+     "Con viết a 6 lần.",
+     "Viết ă, â mỗi chữ 3 lần.",
+     "Viết “ăn”, “ấm”, “lá” mỗi từ 2 lần."
+    ]
+   },
+   "xem_lai": "Chữ a của con có bị hở ở giữa không?",
+   "viec_ve_nha": "Viết tên một loại quả có chữ a.",
+   "hay_nham": "Chữ a thành chữ o và chữ i đứng rời. Sửa: đặt nét móc chạm vào cạnh phải chữ o.",
+   "xong_khi": "Ít nhất 4 trong 6 chữ a dính liền hai phần.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Chữ d, đ, q",
+   "muc_tieu": "Con viết được d, đ, q cao 2 đơn vị và không lẫn chiều.",
+   "khoi_dong": "Viết 4 chữ a.",
+   "bai_moi": [
+    "Cả ba đều bắt đầu bằng nét cong kín.",
+    "d, đ có nét móc cao lên trên; đ thêm gạch ngang.",
+    "q có nét thẳng kéo xuống dưới."
+   ],
+   "luyen": {
+    "ten": "Lên hay xuống",
+    "lam": [
+     "Bố mẹ đọc “lên” hoặc “xuống”, con viết d hoặc q.",
+     "Con viết d, đ, q mỗi chữ 4 lần.",
+     "Viết “đi”, “dê”, “quê” mỗi từ 2 lần."
+    ]
+   },
+   "xem_lai": "Con nhớ chữ d khác chữ b thế nào?",
+   "viec_ve_nha": "Tìm chữ đ trong một cuốn truyện, chép 2 từ.",
+   "hay_nham": "Lẫn d với b. Sửa: nhắc d bắt đầu bằng chữ c, b bắt đầu bằng nét khuyết.",
+   "xong_khi": "Bố mẹ đọc 10 lần b hoặc d, con viết đúng ít nhất 8.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra nét cong",
+   "muc_tieu": "Biết con đã chắc nhóm chữ nét cong chưa.",
+   "khoi_dong": "Viết 5 vòng tròn nhỏ đều nhau.",
+   "bai_moi": [
+    "Ôn: kể các chữ có nét cong đã học.",
+    "Nhắc lại quy tắc viết thân chữ trước, mũ và dấu sau."
+   ],
+   "luyen": {
+    "ten": "Đọc và viết",
+    "lam": [
+     "Bố mẹ đọc: o, ô, ơ, c, e, ê, x, a, ă, â, d, đ, q.",
+     "Con viết mỗi chữ 1 lần.",
+     "Con viết thêm 5 từ: cá, đỗ, quê, xe, lọ."
+    ]
+   },
+   "xem_lai": "Chữ nào con viết đẹp hơn hai tuần trước?",
+   "viec_ve_nha": "Tự chọn 3 chữ tiến bộ nhất và khoanh lại.",
+   "hay_nham": "Quên mũ, quên dấu. Sửa: con chỉ tay đọc lại từng tiếng sau khi viết.",
+   "xong_khi": "Con viết đúng ít nhất 14 trong 18 mục (13 chữ và 5 từ).",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 19,
+   "chang": 4,
+   "ten": "Nối ch, th, nh, kh",
+   "muc_tieu": "Con nối hai chữ liền nét, không cách quá xa.",
+   "khoi_dong": "Viết c, t, n, k, h mỗi chữ 2 lần.",
+   "bai_moi": [
+    "Nét cuối chữ trước đưa lên gặp đầu chữ h.",
+    "Hai chữ trong một tiếng đứng gần nhau.",
+    "Viết chậm ở chỗ nối, không tô lại."
+   ],
+   "luyen": {
+    "ten": "Bắc cầu",
+    "lam": [
+     "Con viết ch, th, nh, kh mỗi cặp 3 lần.",
+     "Viết “chị”, “thỏ”, “nhà”, “khế”.",
+     "Khoanh chỗ nối mượt nhất."
+    ]
+   },
+   "xem_lai": "Chỗ nối nào còn bị gãy?",
+   "viec_ve_nha": "Viết một lời nhắn 3 tiếng cho người nhà.",
+   "hay_nham": "Viết hai chữ rời rồi vẽ thêm gạch nối. Sửa: tập đưa bút một hơi từ chữ trước sang h.",
+   "xong_khi": "Ít nhất 6 trong 8 chỗ nối liền nét.",
+   "the_co": []
+  },
+  {
+   "so": 20,
+   "chang": 4,
+   "ten": "Nối ph, qu, gi, tr",
+   "muc_tieu": "Con nối được các cặp có chữ kéo xuống dưới và nét thắt.",
+   "khoi_dong": "Viết p, q, g, t, r mỗi chữ 2 lần.",
+   "bai_moi": [
+    "ph: sau nét móc của p, đưa bút lên viết h.",
+    "qu: viết q rồi nối sang u từ phía trên.",
+    "gi, tr: giữ chữ sau đúng chiều cao của nó."
+   ],
+   "luyen": {
+    "ten": "Bốn đôi mới",
+    "lam": [
+     "Con viết mỗi cặp 3 lần.",
+     "Viết “phở”, “quà”, “giỏ”, “tre”.",
+     "Đọc to từng tiếng vừa viết."
+    ]
+   },
+   "xem_lai": "Cặp nào khó nhất với con?",
+   "viec_ve_nha": "Viết danh sách 3 thứ muốn mua, có một cặp đã học.",
+   "hay_nham": "Chữ sau bị kéo thấp theo chữ trước. Sửa: chấm sẵn điểm bắt đầu chữ sau.",
+   "xong_khi": "Ít nhất 3 trong 4 tiếng đúng độ cao và nối liền.",
+   "the_co": []
+  },
+  {
+   "so": 21,
+   "chang": 4,
+   "ten": "Nối ng, ngh, gh",
+   "muc_tieu": "Con viết được tổ hợp 2–3 chữ đều khoảng cách.",
+   "khoi_dong": "Viết n, g, h mỗi chữ 3 lần.",
+   "bai_moi": [
+    "ng, ngh, gh là các chữ đi liền, đọc thành một âm.",
+    "Khoảng cách giữa các chữ trong tổ hợp phải đều.",
+    "Trước i, e, ê viết ngh, gh; còn lại viết ng, g."
+   ],
+   "luyen": {
+    "ten": "Chữ dài ba toa",
+    "lam": [
+     "Con viết ng, ngh, gh mỗi tổ hợp 3 lần.",
+     "Viết “ngủ”, “nghỉ”, “ghế”.",
+     "Bố mẹ đọc “ngà”, “nghé”, con chọn cách viết rồi viết."
+    ]
+   },
+   "xem_lai": "Trước chữ e, con viết ng hay ngh?",
+   "viec_ve_nha": "Viết câu “bé nghỉ ở ghế” một lần.",
+   "hay_nham": "Viết “nge” thay cho “nghe”. Sửa: dán mảnh giấy nhắc “i, e, ê đi với ngh, gh”.",
+   "xong_khi": "Con viết đúng ít nhất 4 trong 5 tiếng bố mẹ đọc.",
+   "the_co": []
+  },
+  {
+   "so": 22,
+   "chang": 4,
+   "ten": "Khoảng cách và cả câu",
+   "muc_tieu": "Con viết câu 6–8 tiếng, các tiếng cách đều.",
+   "khoi_dong": "Viết 3 cặp nối đã học.",
+   "bai_moi": [
+    "Giữa hai tiếng chừa khoảng bằng một chữ o.",
+    "Chữ đầu câu viết hoa theo mẫu thầy cô dạy.",
+    "Cuối câu có dấu chấm, sát chữ cuối."
+   ],
+   "luyen": {
+    "ten": "Chấm vạch giữa hai tiếng",
+    "lam": [
+     "Bố mẹ viết một câu 6 tiếng làm mẫu.",
+     "Con chép, đặt nhẹ một chấm chì giữa hai tiếng.",
+     "Chép lần hai không dùng chấm."
+    ]
+   },
+   "xem_lai": "Lần nào khoảng cách đều hơn?",
+   "viec_ve_nha": "Đọc lại câu, khoanh chỗ hai tiếng sát nhau quá.",
+   "hay_nham": "Các tiếng dính thành một khối. Sửa: đặt đầu ngón út làm khoảng cách trong vài lần đầu.",
+   "xong_khi": "Ở lần chép thứ hai, ít nhất 4 chỗ cách tiếng đều nhau.",
+   "the_co": []
+  },
+  {
+   "so": 23,
+   "chang": 4,
+   "ten": "Viết thiệp, danh sách",
+   "muc_tieu": "Con viết một việc dùng thật, có cả chữ và số.",
+   "khoi_dong": "Viết các chữ số từ 0 đến 9, cao 2 đơn vị.",
+   "bai_moi": [
+    "Thiệp có người nhận, lời chúc, tên con.",
+    "Danh sách viết mỗi món một dòng, có số lượng.",
+    "Viết nháp trước, rồi viết vào giấy đẹp."
+   ],
+   "luyen": {
+    "ten": "Gửi thật đi",
+    "lam": [
+     "Con chọn viết thiệp hoặc danh sách đi chợ.",
+     "Nháp một lần, tự soát lỗi.",
+     "Viết bản chính và đưa cho người nhận."
+    ]
+   },
+   "xem_lai": "Người nhận đọc được hết không?",
+   "viec_ve_nha": "Nhờ người nhận viết trả lời một câu, con đọc.",
+   "hay_nham": "Chữ to dần rồi hết giấy. Sửa: đếm số dòng trước khi viết.",
+   "xong_khi": "Người nhận đọc được cả bản mà không phải hỏi lại chữ nào.",
+   "the_co": []
+  },
+  {
+   "so": 24,
+   "chang": 4,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "So chữ con bây giờ với trang đầu tiên.",
+   "khoi_dong": "Xòe nắm tay, viết 3 chữ tự chọn.",
+   "bai_moi": [
+    "Con tự chỉnh tư thế, bố mẹ không nhắc.",
+    "Nghe viết là nghe đọc từng cụm rồi viết lại."
+   ],
+   "luyen": {
+    "ten": "Nghe viết 5 phút",
+    "lam": [
+     "Bố mẹ đọc chậm một đoạn quen trong sách của con, trong 5 phút.",
+     "Con viết, rồi tự soát lại.",
+     "Đặt trang này cạnh trang buổi 1, cùng tìm 3 chỗ tiến bộ."
+    ]
+   },
+   "xem_lai": "Con thấy chữ mình khác trang đầu ở đâu?",
+   "viec_ve_nha": "Chọn một trang ưng ý treo lên tường.",
+   "hay_nham": "Bố mẹ đọc quá nhanh làm con viết ẩu. Sửa: đợi con viết xong mới đọc cụm tiếp.",
+   "xong_khi": "Con tự ngồi đúng, đọc lại được hầu hết chữ mình viết và chỉ ra 3 chỗ tiến bộ.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Rèn chữ giữ vở, Trường Tiểu học Kỳ Đồng (TP.HCM)",
+   "vai_tro": "chinh",
+   "link": "https://thkydong.hcm.edu.vn/khoi-4/mot-so-bien-phap-ve-xay-dung-phong-trao-ren-chu-giu-vo-cho-hoc-sinh-tieu-hoc/ctmb/58804/101446",
+   "lay_gi": "Bốn nhóm chữ và thứ tự: nét móc, nét khuyết, nét tròn, nối liền."
+  },
+  {
+   "ten": "Sáng kiến rèn chữ tiểu học, sangkienkinhnghiem.org",
+   "vai_tro": "doi_chieu",
+   "link": "https://sangkienkinhnghiem.org/sang-kien-kinh-nghiem-mot-so-giai-phap-nham-nang-cao-chat-luong-viet-chu-cho-hoc-sinh-tieu-hoc-4286/",
+   "lay_gi": "Cũng đi từ nhóm nét móc, nét khuyết đến nét tròn, mỗi tuần một nhóm."
+  },
+  {
+   "ten": "Kế hoạch Tiếng Việt 1 bộ Cánh Diều, VnDoc chép lại",
+   "vai_tro": "doi_chieu",
+   "link": "https://vndoc.com/ke-hoach-giao-duc-mon-tieng-viet-1-sach-canh-dieu-240535",
+   "lay_gi": "Lớp 1 học chữ thường theo âm ở học kỳ 1, tô chữ hoa từ tuần 27."
+  },
+  {
+   "ten": "Chương trình giáo dục phổ thông 2018, bản chép trên Hoatieu",
+   "vai_tro": "doi_chieu",
+   "link": "https://hoatieu.vn/chuong-trinh-giao-duc-pho-thong-tong-the-2018-161470",
+   "lay_gi": "Một tiết tiểu học 35 phút; buổi ở nhà ngắn hơn nhiều."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Dạy viết chữ đẹp ở tiểu học, tạp chí Thiết bị Giáo dục",
+   "link": "https://vjol.info.vn/tctbgd/article/download/105333/88670"
+  },
+  {
+   "ten": "Tư thế và cách cầm bút, cơ quan y tế Ireland (HSE)",
+   "link": "https://www.hse.ie/babies-children/disabilities/handwriting/posture-pencil-grasp/"
+  },
+  {
+   "ten": "Chiều cao các chữ theo mẫu chữ của Bộ, Luật Minh Khuê",
+   "link": "https://luatminhkhue.vn/mau-chu-viet-chuan-cua-bo-giao-duc-va-dao-tao.aspx"
+  },
+  {
+   "ten": "Alexandre de Rhodes, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Alexandre_de_Rhodes"
+  }
+ ],
+ "ai_soan": "Nội dung từng buổi, trò chơi, số lần viết, mức đạt, thời gian theo tuổi, thứ tự chữ trong mỗi nhóm và toàn bộ chặng 4 ngoài danh sách cặp chữ do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Lưng thẳng, ngực không tì bàn, mắt cách vở 25–30 cm.",
+   "Chân chạm sàn hoặc kê hộp; mặt bàn thấp gần ngang khuỷu tay.",
+   "Đèn đủ sáng, không vừa viết vừa xem tivi.",
+   "Con thuận tay trái thì để con viết tay trái, đặt vở nghiêng sao cho góc trên bên trái cao hơn."
+  ],
+  "dung_khi": [
+   "Con đau tay, cổ, vai, mỏi mắt hay nheo mắt: dừng và cho nghỉ.",
+   "Đau lặp lại, nhìn không rõ, hoặc viết khó hẳn dù tập đã lâu: hỏi thầy cô, đưa con đi khám."
+  ],
+  "ghi_chu": "Buổi viết ngắn, dừng đúng giờ. Không bắt chép phạt. Nếu thầy cô dạy mẫu chữ hay cách cầm hơi khác, theo thầy cô."
+ },
+ "kiem_nguon": "Chưa tìm được khóa rèn chữ tiếng Việt có nội dung từng buổi. Khóa chính chỉ cho bốn nhóm chữ và thứ tự nhóm, không ghi số buổi hay số phút; chia 24 buổi, mỗi nhóm khoảng 2 tuần là do AI. Các chữ r, s, e, ê, x được xếp thêm vào nhóm gần nét. Chữ hoa học theo lịch ở lớp. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

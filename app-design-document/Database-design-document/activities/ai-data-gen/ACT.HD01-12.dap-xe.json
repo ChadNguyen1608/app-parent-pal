@@ -1,0 +1,629 @@
+{
+ "ma": "GA-HD01-12-mac-dinh-1",
+ "bien_the": "HD01-12:mac_dinh",
+ "ten": "Đạp xe, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con học làm chủ chiếc xe trong sân trống, rồi đạp đều lâu dần cùng người lớn. Cấp này đi từ đội mũ, kiểm xe tới một chuyến đạp ngắn quanh khu phố.",
+  "lich_su": "Năm 1817, Karl Drais ở Đức giới thiệu chiếc xe hai bánh đẩy bằng chân, chưa có bàn đạp. Xe có bàn đạp xuất hiện rõ từ thập niên 1860.",
+  "vi_sao": "Con tập giữ thăng bằng, quan sát đường và bền sức. Đạp xe cũng là một cách đi lại con dùng được lâu dài.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Xe vừa người, phanh ăn, mũ bảo hiểm vừa đầu, giày kín mũi, bình nước, vài vật làm mốc.",
+    "choi_voi": "Bố mẹ hoặc người lớn đạp cùng hay đứng cạnh, bạn đi hàng một."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–8": 6,
+    "9–11": 8,
+    "12–18": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–8": 7,
+    "9–11": 10,
+    "12–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–8": 12,
+    "9–11": 17,
+    "12–18": 20
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "6–8": 5,
+    "9–11": 5,
+    "12–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chỉ trong sân, công viên vắng. Chưa biết đi thì ở lại buổi 2–3 bao lâu cũng được."
+  },
+  {
+   "tu": 9,
+   "den": 11,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đường nội bộ ít xe khi đã qua chặng 2, luôn có người lớn."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chặng 3 thêm luật đường và chọn lộ trình. Ra đường có xe thì người lớn đi kèm."
+  }
+ ],
+ "qua_som": "Con đã đi xe vững thì làm bài kiểm tra buổi 6 luôn. Đạt thì sang chặng 2.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm chủ chiếc xe trong sân",
+   "giai_doan": "HD01-12:mac_dinh#1",
+   "muc_tieu": "Con tự đội mũ, khởi hành, đạp và dừng trong sân trống.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Đạp tự do trong sân, đi theo vạch phấn và mốc con tự xếp.",
+   "xong_khi": "Con khởi hành, đạp liền 1 phút không cần đỡ và dừng đúng vạch 3 lần trong 3 lần thử."
+  },
+  {
+   "so": 2,
+   "ten": "Đi cùng người khác và ra hiệu",
+   "giai_doan": "HD01-12:mac_dinh#2",
+   "muc_tieu": "Con đi hàng một, ngoái nhìn sau, ra hiệu mà xe vẫn thẳng.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Đi theo người dẫn đầu: bố mẹ đi trước, con bắt chước đường và tốc độ.",
+   "xong_khi": "Con làm được ít nhất 6 trong 8 việc điều khiển xe ở buổi 12."
+  },
+  {
+   "so": 3,
+   "ten": "Đạp lâu hơn và đi ngắm đường",
+   "giai_doan": "HD01-12:mac_dinh#3",
+   "muc_tieu": "Con đạp đều lâu dần và biết dừng quan sát ở chỗ giao nhau.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Cả nhà đạp một chuyến ngắm cảnh ở công viên hoặc đường nội bộ.",
+   "xong_khi": "Con đạp liền được theo mức tuổi (6–8 tuổi 10 phút, từ 9 tuổi 20 phút) và làm đúng các việc đi đường của tuổi mình."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Mũ và chiếc xe",
+   "muc_tieu": "Con tự đội mũ đúng và biết kiểm xe trước khi đi.",
+   "khoi_dong": "Xoay gối, cổ chân, cổ tay. Đi bộ một vòng quanh sân tìm chỗ nguy hiểm.",
+   "bai_moi": [
+    "Mũ: hai ngón trên lông mày, dây hình chữ V dưới tai, hai ngón dưới cằm.",
+    "Kiểm xe bốn việc: lốp căng, phanh ăn, xích chạy, nhấc xe thả nhẹ nghe có gì lỏng.",
+    "Yên vừa: ngồi trên yên, mũi chân hai bên chạm đất."
+   ],
+   "luyen": {
+    "ten": "Làm thợ kiểm xe",
+    "lam": [
+     "Con đội mũ, bố mẹ kiểm lại.",
+     "Bố mẹ cố tình đội lệch mũ, con tìm lỗi.",
+     "Con kiểm xe theo bốn việc và nói to từng việc.",
+     "Dắt xe một vòng, bóp phanh khi nghe hô."
+    ]
+   },
+   "xem_lai": "Trước khi đi, con phải xem những gì?",
+   "viec_ve_nha": "Đội và chỉnh mũ một lần trước gương.",
+   "hay_nham": "Mũ đội ngửa ra sau, hở trán. Sửa: kéo mũ về trước rồi siết dây.",
+   "xong_khi": "Con đội mũ đúng và kiểm xe đủ bốn việc, được nhắc một lần.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Lên, xuống và lướt thăng bằng",
+   "muc_tieu": "Con đẩy chân cho xe lướt và giữ thăng bằng.",
+   "khoi_dong": "Đội mũ, kiểm xe. Dắt xe đi đường vòng.",
+   "bai_moi": [
+    "Bóp phanh khi lên và xuống xe.",
+    "Đẩy hai chân trên đất cho xe trôi, rồi co chân lên.",
+    "Con chưa đi được hai bánh: nhờ người lớn hay thợ tháo bàn đạp để tập lướt."
+   ],
+   "luyen": {
+    "ten": "Lướt xa",
+    "lam": [
+     "Đẩy chân đi hết 10 mét.",
+     "Đẩy ba cái rồi co chân lướt, đếm số giây.",
+     "Lướt qua giữa hai mốc."
+    ]
+   },
+   "xem_lai": "Con nhìn đi đâu khi xe giữ được lâu?",
+   "viec_ve_nha": "Đứng một chân 20 giây mỗi bên.",
+   "hay_nham": "Người lớn giữ ghi đông hộ. Sửa: giữ nhẹ sau yên hoặc vai, để con tự lái.",
+   "xong_khi": "Con lướt co chân được khoảng 3 giây.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Khởi hành từ một bàn đạp",
+   "muc_tieu": "Con đạp xuống từ bàn đạp cao để xe đi ngay.",
+   "khoi_dong": "Lướt chân 3 lượt 10 mét.",
+   "bai_moi": [
+    "Xoay bàn đạp chân thuận lên cao, chếch về trước.",
+    "Bóp phanh, đặt chân lên bàn đạp, nhìn trước.",
+    "Nhả phanh, đạp mạnh xuống rồi đặt chân kia lên."
+   ],
+   "luyen": {
+    "ten": "Xuất phát",
+    "lam": [
+     "Tập tư thế khi xe đứng yên 3 lần.",
+     "Đạp phát đầu rồi để xe trôi.",
+     "Đạp tiếp 5 vòng."
+    ]
+   },
+   "xem_lai": "Để bàn đạp ở đâu thì đi dễ nhất?",
+   "viec_ve_nha": "Tập chỉnh bàn đạp vị trí xuất phát 5 lần, xe đứng yên.",
+   "hay_nham": "Nhìn xuống chân tìm bàn đạp. Sửa: tập đặt chân bằng cảm giác khi xe đứng.",
+   "xong_khi": "Con khởi hành được 3 trong 5 lần mà không ai đỡ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Phanh có kiểm soát",
+   "muc_tieu": "Con dừng êm đúng chỗ.",
+   "khoi_dong": "Khởi hành 3 lần, đạp chậm một vòng.",
+   "bai_moi": [
+    "Bóp hai phanh cùng lúc, tăng lực từ từ.",
+    "Dừng rồi mới đặt chân xuống.",
+    "Bàn đạp ngang nhau khi chuẩn bị dừng."
+   ],
+   "luyen": {
+    "ten": "Dừng đúng vạch",
+    "lam": [
+     "Vẽ một vạch, con đạp chậm và dừng trước vạch.",
+     "Đạp nhanh hơn một chút, dừng lại.",
+     "Bố mẹ giơ tay ở chỗ bất ngờ, con dừng."
+    ]
+   },
+   "xem_lai": "Bóp mạnh đột ngột thì xe ra sao?",
+   "viec_ve_nha": "Đi bộ dắt xe, tập bóp phanh hai tay đều nhau.",
+   "hay_nham": "Dùng chân kéo lê để dừng. Sửa: tập bóp phanh khi dắt xe cho quen tay.",
+   "xong_khi": "Con dừng trước vạch 3 lần liền bằng phanh.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Đi thẳng và lượn vòng",
+   "muc_tieu": "Con lái theo đường mình muốn.",
+   "khoi_dong": "Khởi hành, dừng đúng vạch 3 lần.",
+   "bai_moi": [
+    "Mắt nhìn nơi muốn tới, không nhìn bánh trước.",
+    "Lượn thì đạp chậm lại, bàn đạp phía trong giơ lên."
+   ],
+   "luyen": {
+    "ten": "Đường mốc",
+    "lam": [
+     "Đi thẳng 20 mét giữa hai vệt phấn rộng nửa mét.",
+     "Lượn qua 5 mốc đặt cách xa nhau.",
+     "Đặt mốc gần lại một chút rồi lượn lại."
+    ]
+   },
+   "xem_lai": "Con nhìn đâu khi vào cua?",
+   "viec_ve_nha": "Vẽ sơ đồ đường mốc cho lần sau.",
+   "hay_nham": "Cứng tay, ghi đông giật. Sửa: nhắc con thả lỏng khuỷu tay và nhìn xa.",
+   "xong_khi": "Con đi thẳng 20 mét không chạm vệt, đi qua 5 mốc không bỏ mốc nào.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con cho xem bốn việc: khởi hành, đi 1 phút, đi đúng hướng, dừng.",
+   "khoi_dong": "Con tự đội mũ và kiểm xe, bố mẹ chỉ quan sát.",
+   "bai_moi": [
+    "Bố mẹ chuẩn bị sân có vạch xuất phát, đường mốc và vạch dừng.",
+    "Mỗi việc được thử 3 lần."
+   ],
+   "luyen": {
+    "ten": "Bốn trạm",
+    "lam": [
+     "Khởi hành không ai giúp.",
+     "Đạp liền 1 phút theo đường đã chỉ.",
+     "Dừng trước vạch."
+    ]
+   },
+   "xem_lai": "Việc nào con còn run?",
+   "viec_ve_nha": "Chọn việc còn khó, tập 5 phút có người lớn.",
+   "hay_nham": "Bố mẹ nhắc liên tục. Sửa: im lặng quan sát, trừ khi nguy hiểm.",
+   "xong_khi": "Con đội mũ đúng, đi liền 1 phút và dừng đúng vạch cả 3 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đi hàng một, giữ khoảng cách",
+   "muc_tieu": "Con đi sau người khác mà không bám sát.",
+   "khoi_dong": "Đạp tự do 5 phút, dừng đúng vạch.",
+   "bai_moi": [
+    "Cách người trước hai thân xe.",
+    "Người đi trước hô “dừng” hoặc “chậm” trước khi phanh."
+   ],
+   "luyen": {
+    "ten": "Đoàn xe",
+    "lam": [
+     "Bố mẹ đi đầu, đi chậm đều.",
+     "Dừng bất ngờ có hô trước, con dừng sau.",
+     "Đổi con làm người dẫn."
+    ]
+   },
+   "xem_lai": "Gần quá thì chuyện gì xảy ra?",
+   "viec_ve_nha": "Ước lượng “hai thân xe” ngoài sân bằng bước chân.",
+   "hay_nham": "Nhìn bánh xe trước nên không thấy đường. Sửa: nhìn qua vai người đi trước.",
+   "xong_khi": "Con giữ khoảng cách hết một vòng sân và dẫn đoàn một vòng.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Ngoái nhìn phía sau",
+   "muc_tieu": "Con quay đầu nhìn sau mà xe không lạng.",
+   "khoi_dong": "Đoàn xe 5 phút.",
+   "bai_moi": [
+    "Nhìn qua vai rồi quay về trước ngay.",
+    "Tay giữ ghi đông nhẹ, vai xoay ít."
+   ],
+   "luyen": {
+    "ten": "Đoán số ngón tay",
+    "lam": [
+     "Bố mẹ đứng phía sau giơ ngón tay.",
+     "Con đạp thẳng giữa hai vệt, nghe gọi thì ngoái và đọc số.",
+     "Đổi sang ngoái vai bên kia."
+    ]
+   },
+   "xem_lai": "Vai nào con ngoái dễ hơn?",
+   "viec_ve_nha": "Đứng tại chỗ tập xoay đầu nhìn qua vai mỗi bên 5 lần.",
+   "hay_nham": "Xe lệch theo hướng quay đầu. Sửa: tập khi dắt xe trước, rồi đạp chậm.",
+   "xong_khi": "Con đọc đúng số 3 lần mà không ra ngoài hai vệt.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Buông một tay, ra hiệu dừng",
+   "muc_tieu": "Con đi một tay vài giây.",
+   "khoi_dong": "Nhìn sau 3 lần mỗi vai.",
+   "bai_moi": [
+    "Thử buông tay rồi đặt lại ngay, tăng dần.",
+    "Ra hiệu dừng theo cách cả nhà thống nhất, rồi đặt tay về phanh mới phanh."
+   ],
+   "luyen": {
+    "ten": "Một tay",
+    "lam": [
+     "Buông từng tay 1 giây khi đi thẳng.",
+     "Vỗ nhẹ lên đầu gối rồi cầm lại.",
+     "Giơ tay ra hiệu, cầm lại, dừng."
+    ]
+   },
+   "xem_lai": "Vì sao phải cầm lại đủ hai tay trước khi phanh?",
+   "viec_ve_nha": "Ôn hiệu tay với bố mẹ ở nhà.",
+   "hay_nham": "Buông tay khi đang cua. Sửa: chỉ buông trên đoạn thẳng, trống.",
+   "xong_khi": "Con đi một tay được 3 giây mỗi bên.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Rẽ trái, rẽ phải",
+   "muc_tieu": "Con nhìn, ra hiệu rồi mới rẽ.",
+   "khoi_dong": "Đi một tay 3 lượt mỗi bên.",
+   "bai_moi": [
+    "Thứ tự: ngoái nhìn, giơ tay bên muốn rẽ, cầm lại, rồi rẽ.",
+    "Vẽ ngã tư bằng phấn ngay trong sân."
+   ],
+   "luyen": {
+    "ten": "Ngã tư trong sân",
+    "lam": [
+     "Đi chậm tới ngã tư vẽ phấn.",
+     "Bố mẹ hô hướng, con làm đủ thứ tự rồi rẽ.",
+     "Thêm một người đi ngang: con dừng lại nhường."
+    ]
+   },
+   "xem_lai": "Con làm gì trước khi giơ tay?",
+   "viec_ve_nha": "Đi bộ ngoài đường cùng bố mẹ, chỉ xem xe rẽ ra hiệu thế nào.",
+   "hay_nham": "Vừa giơ tay vừa rẽ. Sửa: giơ sớm, cầm lại rồi mới rẽ.",
+   "xong_khi": "Con làm đúng thứ tự 4 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Tránh vật cản, dừng gấp",
+   "muc_tieu": "Con xử lý được tình huống bất ngờ ở tốc độ chậm.",
+   "khoi_dong": "Ngã tư trong sân 3 lượt.",
+   "bai_moi": [
+    "Dừng gấp: hơi lùi mông, tay duỗi, bóp cả hai phanh đều, không bóp giật.",
+    "Tránh vật: nhìn vào chỗ trống, không nhìn vào vật."
+   ],
+   "luyen": {
+    "ten": "Bất ngờ",
+    "lam": [
+     "Tập tư thế dừng gấp khi xe đứng yên.",
+     "Đạp chậm, nghe hô thì dừng.",
+     "Lượn qua vật mềm đặt trên đường, ví dụ chiếc mũ vải."
+    ]
+   },
+   "xem_lai": "Con nhìn đâu khi tránh?",
+   "viec_ve_nha": "Kể hai chỗ trong khu nhà hay có xe ra bất ngờ.",
+   "hay_nham": "Chỉ bóp phanh trước thật mạnh. Sửa: bóp hai bên cùng lúc, tăng lực dần.",
+   "xong_khi": "Con dừng trong 2–3 mét và tránh vật không chạm.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con làm bài điều khiển xe 8 việc trong sân không xe.",
+   "khoi_dong": "Con tự kiểm xe, đạp tự do 3 phút.",
+   "bai_moi": [
+    "8 việc: khởi hành, dừng, đi 1 phút, đi đúng hướng, dừng gấp, tránh vật, ngoái nhìn sau, lái một tay.",
+    "Đạt việc nào đánh dấu việc đó."
+   ],
+   "luyen": {
+    "ten": "Tám việc",
+    "lam": [
+     "Con làm lần lượt theo thứ tự trên.",
+     "Việc chưa được thì cho thử lại một lần.",
+     "Bố mẹ ghi số việc đạt và ngày."
+    ]
+   },
+   "xem_lai": "Con muốn luyện thêm việc nào?",
+   "viec_ve_nha": "Dán bảng 8 việc lên tường.",
+   "hay_nham": "Ra đường khi còn yếu việc dừng. Sửa: chưa dừng chắc thì ở lại sân.",
+   "xong_khi": "Con đạt ít nhất 6 việc, trong đó có khởi hành và dừng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Trò chơi đi chậm",
+   "muc_tieu": "Con giữ thăng bằng ở tốc độ thật chậm.",
+   "khoi_dong": "Đạp 5 phút tốc độ nói chuyện được.",
+   "bai_moi": [
+    "Đi càng chậm càng cần thăng bằng.",
+    "Đạp nhẹ liên tục, dùng phanh để ghìm."
+   ],
+   "luyen": {
+    "ten": "Về đích sau cùng",
+    "lam": [
+     "Đánh dấu đường 10 mét.",
+     "Ai tới đích muộn hơn mà không chống chân là thắng.",
+     "Thêm trò đi lọt qua cổng hẹp dần bằng hai mốc."
+    ]
+   },
+   "xem_lai": "Làm gì để đi chậm mà không đổ?",
+   "viec_ve_nha": "Đạp chậm 5 phút trong sân.",
+   "hay_nham": "Đi chậm rồi chống chân liên tục. Sửa: nhìn xa, đạp đều, ghìm phanh nhẹ.",
+   "xong_khi": "Con đi 10 mét hết hơn 15 giây, không chống chân.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Chỗ giao nhau và điểm mù",
+   "muc_tieu": "Con biết dừng, nhìn và nhường trước khi đi tiếp.",
+   "khoi_dong": "Ôn dừng và ra hiệu trong sân 5 phút.",
+   "bai_moi": [
+    "Ra khỏi ngõ: dừng hẳn, nhìn trái, phải, rồi trái lần nữa.",
+    "Tránh đứng sát cạnh hay sau xe tải, xe buýt: tài xế có thể không thấy con.",
+    "Đường đông thì xuống xe, dắt bộ sang cùng người lớn."
+   ],
+   "luyen": {
+    "ten": "Đi bộ khảo sát",
+    "lam": [
+     "Dắt xe tới một ngõ gần nhà cùng bố mẹ.",
+     "Con nói to mình nhìn thấy gì rồi mới bảo được đi.",
+     "Về sân, diễn lại với một người đóng xe máy đi bộ."
+    ]
+   },
+   "xem_lai": "Ở ngõ nhà mình, chỗ nào khó thấy xe?",
+   "viec_ve_nha": "Vẽ ngõ nhà và đánh dấu chỗ khuất.",
+   "hay_nham": "Chỉ nhìn một bên rồi đi. Sửa: tập câu “trái, phải, trái” thành tiếng.",
+   "xong_khi": "Con dừng và nhìn đúng ở 3 chỗ giao nhau liền mà không cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Chọn lộ trình",
+   "muc_tieu": "Con cùng bố mẹ chọn một đường đạp an toàn.",
+   "khoi_dong": "Đạp tự do trong sân 5 phút.",
+   "bai_moi": [
+    "Ưu tiên công viên, đường ít xe, mặt phẳng, có chỗ nghỉ.",
+    "Đánh dấu chỗ phải dắt bộ.",
+    "Quy ước tín hiệu: ai đi đầu, khi nào dừng."
+   ],
+   "luyen": {
+    "ten": "Vẽ và đi thử",
+    "lam": [
+     "Con vẽ lộ trình ngắn trên giấy.",
+     "Bố mẹ cùng đi thử bằng xe, đi chậm.",
+     "Sửa lại chỗ thấy chưa ổn."
+    ]
+   },
+   "xem_lai": "Con bỏ đoạn nào, vì sao?",
+   "viec_ve_nha": "Kể lộ trình cho một người trong nhà.",
+   "hay_nham": "Chọn đường gần nhất dù nhiều xe. Sửa: chọn đường vắng dù dài hơn.",
+   "xong_khi": "Có một lộ trình được bố mẹ đồng ý, con chỉ được chỗ cần cẩn thận.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Đạp đều lâu hơn",
+   "muc_tieu": "Con giữ nhịp đạp đều, biết để dành sức.",
+   "khoi_dong": "Xoay gối, cổ chân, đạp rất chậm 3 phút.",
+   "bai_moi": [
+    "Tốc độ còn nói chuyện được là vừa.",
+    "Uống nước khi dừng hẳn, không vừa đi vừa uống."
+   ],
+   "luyen": {
+    "ten": "Vòng đều",
+    "lam": [
+     "Con 6–8 tuổi: hai đoạn 5 phút, nghỉ 2 phút.",
+     "Con 9 tuổi trở lên: hai đoạn 10 phút, nghỉ 3 phút.",
+     "Cuối đoạn con tự nói còn mệt hay không."
+    ]
+   },
+   "xem_lai": "Con đạp nhanh hay chậm ở phút đầu?",
+   "viec_ve_nha": "Giãn đùi và bắp chân 3 phút.",
+   "hay_nham": "Đạp hết sức lúc đầu. Sửa: người lớn đi trước giữ tốc độ.",
+   "xong_khi": "Con đi hết hai đoạn mà vẫn nói chuyện được.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Chuyến đi thật",
+   "muc_tieu": "Con đi trọn lộ trình đã chọn cùng người lớn.",
+   "khoi_dong": "Kiểm xe, mũ, đạp thử phanh.",
+   "bai_moi": [
+    "Con đi trước, người lớn đi sau và hơi phía ngoài.",
+    "Con nói trước mỗi chỗ giao nhau sẽ làm gì."
+   ],
+   "luyen": {
+    "ten": "Đi theo lộ trình",
+    "lam": [
+     "Đi chặng đi, dừng nghỉ giữa đường.",
+     "Đi chặng về.",
+     "Ở nhà kể lại một việc làm tốt và một chỗ cần cẩn thận."
+    ]
+   },
+   "xem_lai": "Chỗ nào trên đường con thấy khó nhất?",
+   "viec_ve_nha": "Lau xe cùng bố mẹ và xem lại lốp.",
+   "hay_nham": "Vui quá nên vượt người dẫn. Sửa: thống nhất trước khi đi, vượt thì dừng chuyến.",
+   "xong_khi": "Con đi trọn chuyến, tự dừng ở các chỗ đã đánh dấu.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Đo số phút đạp liền và xem việc đi đường theo tuổi.",
+   "khoi_dong": "Kiểm xe, mũ, đạp chậm 3 phút.",
+   "bai_moi": [
+    "Đạp liền ở đường phẳng, an toàn, tốc độ nói chuyện được; ghi số phút, dừng ở mức con thấy vừa.",
+    "6–8 tuổi: kiểm xe, đi thẳng, dừng đúng vạch, nhìn sau không lạng.",
+    "9–11 tuổi: dừng nhìn trước khi qua đường, biết 5 biển báo hay gặp, xin đường bằng tay.",
+    "12–18 tuổi: nhường đường đúng ở ngã ba, ngã tư, chọn đường ít xe, tránh điểm mù."
+   ],
+   "luyen": {
+    "ten": "Hai phần",
+    "lam": [
+     "Đạp liền, bố mẹ bấm giờ.",
+     "Nghỉ, uống nước.",
+     "Con làm các việc của tuổi mình."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, con tự làm được gì?",
+   "viec_ve_nha": "Con chọn nơi muốn đạp tới lần sau.",
+   "hay_nham": "Ép con đạp thật lâu để có số đẹp. Sửa: dừng khi con mỏi hoặc đau gối.",
+   "xong_khi": "Con đạt mức của chặng 3 và có số phút đã ghi.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Safe Cycle Lesson Plans 2023, chính quyền ACT (Úc)",
+   "vai_tro": "chinh",
+   "link": "https://www.transport.act.gov.au/__data/assets/pdf_file/0009/1466037/Safe-Cycle-Lesson-Plans_2023.pdf",
+   "lay_gi": "Thứ tự: mũ và kiểm xe, khởi hành và phanh, ra hiệu và nhìn sau, ôn, trò chơi, đi ra ngoài."
+  },
+  {
+   "ten": "Bike Education Lesson Plans, Bicycle Network",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.bicyclenetwork.com.au/wp-content/uploads/2024/04/2018-Bike-Education-Lesson-Plans-v10.pdf",
+   "lay_gi": "Cỡ xe, kiểm xe, dừng gấp, trò đi chậm và lượn mốc."
+  },
+  {
+   "ten": "Bikeability, ba cấp học đạp xe ở Anh",
+   "vai_tro": "doi_chieu",
+   "link": "https://en.wikipedia.org/wiki/Bikeability",
+   "lay_gi": "Học trong chỗ không có xe trước, rồi mới ra đường."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Luật 36/2024/QH15, điều 31 về xe đạp, Thư Viện Pháp Luật",
+   "link": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/tu-van-phap-luat/78406/truong-hop-xe-dap-duoc-cho-02-nguoi-tu-nam-2025"
+  },
+  {
+   "ten": "Chỉnh mũ bảo hiểm xe đạp, NHTSA",
+   "link": "https://www.nhtsa.gov/document/fitting-your-bike-helmet"
+  },
+  {
+   "ten": "Lịch sử xe đạp, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/History_of_the_bicycle"
+  },
+  {
+   "ten": "Phòng chấn thương do tập quá sức, HealthyChildren",
+   "link": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx"
+  }
+ ],
+ "ai_soan": "Bài lướt thăng bằng, cách chia 18 buổi, số phút đạp, mức đạt và việc về nhà do AI soạn. Phần chỗ giao nhau và lộ trình được viết lại cho đường Việt Nam.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Mũ nằm ngang, mép trước cách lông mày 1–2 ngón tay. Dây ôm chữ V dưới tai, quai cằm chỉ luồn được 1–2 ngón.",
+   "Trước mỗi buổi kiểm lốp, hai phanh, xích.",
+   "Luật Việt Nam bắt buộc mũ với người đi xe đạp máy. Giáo án yêu cầu đội mũ với mọi loại xe đạp.",
+   "Ra đường: đi hàng một, đúng phần đường. Từ 18 giờ tới 6 giờ sáng, xe phải có đèn hoặc vật phản quang trước và sau.",
+   "Không đạp lúc tối, mưa, đường trơn. Tránh nắng giữa trưa và ngày không khí ô nhiễm nặng.",
+   "Không đeo tai nghe, không cầm điện thoại, không đua. Mỗi tuần tăng thời gian đạp không quá khoảng 10–20%."
+  ],
+  "dung_khi": [
+   "Con ngã đập đầu: dừng, không đạp tiếp. Nôn, lơ mơ, đau đầu tăng, bất tỉnh: gọi 115.",
+   "Đau gối khi đạp: dừng, xem lại độ cao yên. Đau kéo dài thì đi khám.",
+   "Con đau ngực, khó thở, chóng mặt: dừng ngay, ngồi nghỉ. Vài phút không đỡ thì gọi 115. Đỡ rồi vẫn đi khám trước khi tập lại.",
+   "Con ngất, khó thở nặng, đập đầu mạnh hoặc nghi gãy xương: gọi 115.",
+   "Xe hỏng phanh hoặc đường không còn an toàn: xuống xe, dắt bộ."
+  ],
+  "ghi_chu": "Luôn đội mũ bảo hiểm và cài quai, kể cả trong sân. Con dưới 12 tuổi chỉ đạp ở khu an toàn và có người lớn đi cùng."
+ },
+ "kiem_nguon": "Khóa chính dành cho lớp 5–6 ở Úc, mỗi bài khoảng 45 phút, 2 bài một tuần, chỉ đọc được 6 bài. Giáo án tách và nối thành 18 buổi, bỏ bài đi song song vì luật Việt Nam yêu cầu đi hàng một. Chưa có khóa chia buổi riêng cho 6–8 và 13–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

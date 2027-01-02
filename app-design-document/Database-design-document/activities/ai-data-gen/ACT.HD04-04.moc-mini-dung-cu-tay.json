@@ -1,0 +1,542 @@
+{
+ "ma": "GA-HD04-04-mac-dinh-1",
+ "bien_the": "HD04-04:mac_dinh",
+ "ten": "Mộc mini dùng dụng cụ tay, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con đo, cưa tay, đóng đinh, dán keo và chà nhám gỗ để làm món nhỏ. Không dùng máy chạy điện hay pin.",
+  "lich_su": "Nghề mộc có từ rất lâu. Người Ai Cập cổ đại đã dùng rìu, đục, cưa kéo và biết ghép mộng, tức là khớp đầu gỗ này vào lỗ gỗ kia.",
+  "vi_sao": "Con tập đo, làm theo từng bước, giữ quy tắc an toàn và thấy một món đồ do chính tay mình làm.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Kính bảo hộ, kẹp giữ gỗ, búa nhỏ, cưa tay nhỏ, thước dây, thước vuông, bút chì, đinh, keo dán gỗ, giấy nhám, gỗ mềm sạch.",
+    "choi_voi": "Một người lớn kèm sát."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "9–12": 7,
+    "13–18": 7
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "9–12": 10,
+    "13–18": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "9–12": 20,
+    "13–18": 33
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "9–12": 8,
+    "13–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 9,
+   "den": 12,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Người lớn cầm tay chỉ dẫn lúc mới dùng cưa, búa. Việc dài thì chia hai buổi."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự kiểm dụng cụ, tự lập kế hoạch. Người lớn vẫn ở cạnh."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Nhắc an toàn còn nhiều lần thì ở lại thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Góc làm việc, dụng cụ và gỗ",
+   "giai_doan": "HD04-04:mac_dinh#1",
+   "muc_tieu": "Con bày được góc làm an toàn, gọi tên dụng cụ và nhận ra đặc điểm của gỗ.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Xếp khối gỗ vụn đã chà thành tháp, cầu; đoán khối nào đứng vững.",
+   "xong_khi": "Con tự đeo kính, bày bàn, gọi đúng tên ít nhất 8 dụng cụ."
+  },
+  {
+   "so": 2,
+   "ten": "Đo, đóng và cưa",
+   "giai_doan": "HD04-04:mac_dinh#2",
+   "muc_tieu": "Con đo và đánh dấu đúng, đóng đinh thẳng, cưa theo đường kẻ.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Đoán chiều dài đồ vật trong nhà rồi đo kiểm tra.",
+   "xong_khi": "Con đo lệch không quá 3 mm, đóng 3 đinh thẳng, cưa bám đường kẻ."
+  },
+  {
+   "so": 3,
+   "ten": "Ghép hộp và hoàn thiện",
+   "giai_doan": "HD04-04:mac_dinh#3",
+   "muc_tieu": "Con dán, ghép, chà và sơn để làm một hộp gỗ nhỏ.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Tìm trong nhà đồ gỗ lỏng, cùng người lớn xem nên siết vít hay dán keo.",
+   "xong_khi": "Hộp đứng vững, các góc khít, sờ không xước tay."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Tìm chỗ làm việc",
+   "muc_tieu": "Con chọn và dọn được một góc làm mộc.",
+   "khoi_dong": "Đi quanh nhà, chỉ ra 2 chỗ hợp và 2 chỗ không hợp để làm mộc.",
+   "bai_moi": [
+    "Chỗ làm cần bàn chắc, đủ sáng, thoáng.",
+    "Không có dây điện vướng chân, không có em bé đi qua.",
+    "Mỗi dụng cụ có chỗ để riêng."
+   ],
+   "luyen": {
+    "ten": "Góc mộc của con",
+    "lam": [
+     "Dọn bàn hoặc một khoảng sân phẳng.",
+     "Vẽ bóng dụng cụ lên bìa để biết chỗ cất.",
+     "Làm biển \"Đang làm mộc\" đặt ở lối vào."
+    ]
+   },
+   "xem_lai": "Chỗ này còn gì có thể làm con vấp?",
+   "viec_ve_nha": "Chụp hoặc vẽ góc mộc, dán lên tường.",
+   "hay_nham": "Làm ngay trên giường hoặc ghế mềm. Sửa: chuyển sang mặt cứng, thử lắc xem có vững.",
+   "xong_khi": "Bàn gọn, đủ sáng, mọi thứ có chỗ cất.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Tên và việc của dụng cụ",
+   "muc_tieu": "Con gọi đúng tên và nói được việc của 8 dụng cụ.",
+   "khoi_dong": "Bố mẹ nói một việc, con đoán dụng cụ nào làm được.",
+   "bai_moi": [
+    "Để đo: thước dây, thước vuông, bút chì.",
+    "Để làm: búa, cưa tay, tua vít, kìm, kẹp.",
+    "Đưa dụng cụ cho người khác thì hướng tay cầm về phía họ."
+   ],
+   "luyen": {
+    "ten": "Ghép tên, cất chỗ",
+    "lam": [
+     "Viết thẻ tên, con đặt cạnh từng dụng cụ.",
+     "Tập đưa và nhận dụng cụ 3 lần.",
+     "Cất từng món về đúng bóng đã vẽ. Từ 13 tuổi: kiểm đầu búa, lưỡi cưa có lỏng, gỉ không."
+    ]
+   },
+   "xem_lai": "Kẹp giúp gì cho bàn tay con?",
+   "viec_ve_nha": "Tìm trong nhà một cái vít, một cái đinh và nói chỗ khác nhau.",
+   "hay_nham": "Vung dụng cụ khi nói chuyện. Sửa: đặt xuống bàn rồi mới nói.",
+   "xong_khi": "Con gọi đúng ít nhất 8 trên 10 thẻ.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Thế nào là làm an toàn",
+   "muc_tieu": "Con nói được 5 quy tắc và tự mặc đồ bảo hộ.",
+   "khoi_dong": "Bố mẹ bày một góc có 3 lỗi an toàn, con tìm.",
+   "bai_moi": [
+    "Kính, tóc buộc, tay áo gọn, giày kín mũi.",
+    "Một người cầm dụng cụ, người khác đứng ngoài tầm vung.",
+    "Không làm khi mệt hay đang đùa."
+   ],
+   "luyen": {
+    "ten": "Tờ quy tắc của nhà mình",
+    "lam": [
+     "Con viết hoặc vẽ 5 quy tắc.",
+     "Tập mặc đồ bảo hộ đúng thứ tự.",
+     "Tập kẹp một miếng gỗ vào mép bàn, lắc thử. Siết 3 con ốc lỏng bằng tua vít."
+    ]
+   },
+   "xem_lai": "Quy tắc nào con dễ quên nhất?",
+   "viec_ve_nha": "Đọc tờ quy tắc cho một người trong nhà.",
+   "hay_nham": "Đẩy kính lên trán khi làm. Sửa: chỉnh dây kính cho vừa, chỉ bỏ ra khi đã đặt dụng cụ xuống.",
+   "xong_khi": "Con tự mặc đủ đồ bảo hộ, không cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Làm quen với gỗ",
+   "muc_tieu": "Con chỉ ra thớ gỗ, mắt gỗ và phân biệt gỗ mềm, gỗ cứng.",
+   "khoi_dong": "Nhắm mắt sờ vài miếng gỗ, nói xem nhẵn hay ráp, nặng hay nhẹ.",
+   "bai_moi": [
+    "Thớ gỗ là các đường vân chạy dọc thân cây.",
+    "Mắt gỗ là chỗ cành mọc ra, cứng và dễ làm cong đinh.",
+    "Gỗ mềm như thông dễ cưa, dễ đóng cho người mới."
+   ],
+   "luyen": {
+    "ten": "Xem và thử",
+    "lam": [
+     "Xếp các miếng gỗ theo nặng nhẹ.",
+     "Lấy móng tay ấn thử, miếng nào in dấu.",
+     "Đánh dấu chiều thớ bằng bút chì."
+    ]
+   },
+   "xem_lai": "Con chọn miếng nào để tập, vì sao?",
+   "viec_ve_nha": "Tìm 3 đồ gỗ trong nhà, chỉ chiều thớ.",
+   "hay_nham": "Chọn miếng nứt hoặc nhiều mắt. Sửa: xoay đủ các mặt, loại miếng có vết nứt.",
+   "xong_khi": "Con chỉ đúng thớ và mắt gỗ trên 3 miếng.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự chuẩn bị một buổi làm từ đầu đến khi dọn xong.",
+   "khoi_dong": "Con nhắc 5 quy tắc mà không nhìn tờ ghi.",
+   "bai_moi": [
+    "Trước khi làm: xem bàn, xem dụng cụ, mặc bảo hộ.",
+    "Sau khi làm: đếm dụng cụ, quét mạt gỗ, cất đồ sắc."
+   ],
+   "luyen": {
+    "ten": "Tự chuẩn bị",
+    "lam": [
+     "Con bày bàn, mặc bảo hộ, kẹp một miếng gỗ.",
+     "Giới thiệu 8 dụng cụ.",
+     "Chọn miếng gỗ tốt để cưa sau này, nói lý do.",
+     "Dọn và cất hết."
+    ]
+   },
+   "xem_lai": "Bố mẹ đã phải nhắc con điều gì?",
+   "viec_ve_nha": "Giữ góc mộc gọn đến buổi sau.",
+   "hay_nham": "Làm xong để dụng cụ trên bàn. Sửa: đối chiếu bóng dụng cụ, đủ mới tháo kính.",
+   "xong_khi": "Con làm đủ các bước, bố mẹ nhắc không quá 1 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đo và đánh dấu",
+   "muc_tieu": "Con đo và kẻ được đường cắt vuông góc.",
+   "khoi_dong": "Đoán rồi đo chiều dài bàn tay, quyển sách, mặt ghế.",
+   "bai_moi": [
+    "Đo từ vạch số 0, nhìn thẳng xuống thước.",
+    "Đặt thước vuông áp mép gỗ rồi kẻ.",
+    "Đo hai lần rồi mới cắt."
+   ],
+   "luyen": {
+    "ten": "Kẻ đường cưa",
+    "lam": [
+     "Đánh dấu 3 đoạn 10 cm trên một thanh gỗ.",
+     "Kẻ vuông góc tại mỗi dấu.",
+     "Bố mẹ đo lại. Từ 13 tuổi: ghi danh sách các mảnh cần cắt cho cái hộp."
+    ]
+   },
+   "xem_lai": "Hai lần đo có ra cùng số không?",
+   "viec_ve_nha": "Đo 3 đồ vật và ghi số kèm đơn vị.",
+   "hay_nham": "Đo từ mép thước thay vì từ vạch 0. Sửa: chỉ vạch 0 bằng ngón tay trước khi đo.",
+   "xong_khi": "Cả 3 đoạn lệch không quá 3 mm.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Dùng búa",
+   "muc_tieu": "Con đóng được đinh thẳng vào gỗ mềm.",
+   "khoi_dong": "Tập vung búa gõ vào một dấu chấm trên gỗ, không có đinh.",
+   "bai_moi": [
+    "Giữ đinh bằng kìm, gõ nhẹ cho đinh đứng, rồi bỏ kìm.",
+    "Cầm gần cuối cán, mắt nhìn đầu đinh.",
+    "Nhổ đinh cong bằng đầu kìm hoặc càng búa, có kê miếng gỗ."
+   ],
+   "luyen": {
+    "ten": "Hàng đinh thẳng",
+    "lam": [
+     "Kẹp miếng gỗ dày hơn chiều dài đinh.",
+     "Chấm 5 điểm, đóng từng đinh.",
+     "Đếm số đinh thẳng. Từ 13 tuổi: đóng ghép hai miếng gỗ lại."
+    ]
+   },
+   "xem_lai": "Đinh cong thường do gõ lệch hay gõ mạnh?",
+   "viec_ve_nha": "Vẽ lại cách cầm búa và giữ đinh.",
+   "hay_nham": "Giữ đinh bằng ngón tay khi gõ mạnh. Sửa: dùng kìm giữ đinh.",
+   "xong_khi": "Ít nhất 3 trong 5 đinh đứng thẳng.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Dùng cưa tay",
+   "muc_tieu": "Con cưa rời một đoạn gỗ nhỏ theo đường kẻ.",
+   "khoi_dong": "Tập tư thế: chân vững, kéo đẩy tay không theo đường thẳng.",
+   "bai_moi": [
+    "Kẹp gỗ thật chặt, đường cắt nằm ngoài mép bàn.",
+    "Kéo nhẹ vài đường tạo rãnh, rồi đẩy kéo dài và đều.",
+    "Không ấn mạnh, để răng cưa tự cắt."
+   ],
+   "luyen": {
+    "ten": "Cắt thanh gỗ",
+    "lam": [
+     "Người lớn hoặc người hướng dẫn làm mẫu.",
+     "Con tạo rãnh trên đường kẻ, tay kia để xa lưỡi cưa.",
+     "Cưa rời 2 đoạn, đoạn cuối cắt chậm và có người lớn đỡ đầu gỗ."
+    ]
+   },
+   "xem_lai": "Mặt cắt của con thẳng hay xiên?",
+   "viec_ve_nha": "Đo 2 đoạn vừa cắt và ghi độ lệch.",
+   "hay_nham": "Ấn mạnh làm cưa kẹt. Sửa: nới tay, kéo nhẹ lại từ đầu rãnh.",
+   "xong_khi": "Con cưa rời được 2 đoạn, đường cắt không lệch khỏi vạch quá 5 mm.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Chọn đúng loại đinh",
+   "muc_tieu": "Con phân biệt được đinh theo đầu, độ dài và biết chọn cho mỗi việc.",
+   "khoi_dong": "Phân loại một nhúm đinh trên khay, đếm từng loại.",
+   "bai_moi": [
+    "Đinh đầu to giữ mặt gỗ chắc; đinh đầu nhỏ ít lộ.",
+    "Đinh dài quá sẽ thò ra mặt sau.",
+    "Đóng cách mép một đoạn để gỗ khỏi nứt."
+   ],
+   "luyen": {
+    "ten": "Chọn rồi đóng",
+    "lam": [
+     "Đặt đinh cạnh hai miếng gỗ chồng nhau, chọn đinh không thò ra.",
+     "Đóng mỗi loại một cái.",
+     "Xem mặt sau và mép gỗ. Từ 13 tuổi: so sức giữ của 1 đinh và 2 đinh."
+    ]
+   },
+   "xem_lai": "Loại nào làm gỗ nứt?",
+   "viec_ve_nha": "Làm hộp đựng đinh có ghi nhãn từ vỏ hộp cũ, đặt trên cao.",
+   "hay_nham": "Để đinh rơi trên sàn. Sửa: dùng khay, cuối buổi quét và đếm.",
+   "xong_khi": "Con chọn đúng độ dài đinh cho 3 cặp gỗ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con đo, cưa, đóng để làm một giá kê nhỏ.",
+   "khoi_dong": "Con tự kiểm búa, cưa, kẹp và mặc bảo hộ.",
+   "bai_moi": [
+    "Đọc bản vẽ đơn giản: một mặt trên, hai chân.",
+    "Làm theo thứ tự: đo, kẻ, cưa, đóng, kiểm."
+   ],
+   "luyen": {
+    "ten": "Giá kê",
+    "lam": [
+     "Đo và kẻ 3 mảnh theo bản vẽ.",
+     "Cưa từng mảnh có kẹp.",
+     "Đóng hai chân vào mặt trên, người lớn giữ thẳng.",
+     "Đặt lên bàn, lắc thử."
+    ]
+   },
+   "xem_lai": "Giá có cập kênh không, vì sao?",
+   "viec_ve_nha": "Dùng thước đo hai chân xem chênh bao nhiêu.",
+   "hay_nham": "Hai chân dài ngắn khác nhau. Sửa: đặt hai chân cạnh nhau so trước khi đóng.",
+   "xong_khi": "Giá đứng được, mảnh đo lệch không quá 3 mm, mọi đinh không thò ra.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Dán gỗ bằng keo",
+   "muc_tieu": "Con dán hai miếng gỗ chắc và sạch.",
+   "khoi_dong": "Ghép thử khô hai miếng, xem có khe hở không.",
+   "bai_moi": [
+    "Dùng keo dán gỗ loại gốc nước, bôi một lớp mỏng.",
+    "Ép hai mặt và kẹp lại.",
+    "Chờ khô theo thời gian ghi trên hộp keo."
+   ],
+   "luyen": {
+    "ten": "Dán và kẹp",
+    "lam": [
+     "Lau bụi mặt dán.",
+     "Bôi keo, áp sát, kẹp, lau keo thừa bằng khăn ẩm.",
+     "Dán thêm một cặp khác chiều thớ để buổi sau so."
+    ]
+   },
+   "xem_lai": "Khi keo chưa khô thì nên làm gì?",
+   "viec_ve_nha": "Xem miếng dán đã khô chưa, không cạy thử khi còn ướt.",
+   "hay_nham": "Bôi quá nhiều keo. Sửa: bôi vừa đủ để khi ép chỉ trào ra một viền mỏng.",
+   "xong_khi": "Miếng dán khô không bị tách khi cầm nhấc lên.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Mối ghép đối đầu",
+   "muc_tieu": "Con ghép đầu miếng gỗ này vào cạnh miếng kia thành góc vuông.",
+   "khoi_dong": "Dùng thước vuông tìm 3 góc vuông trong nhà.",
+   "bai_moi": [
+    "Ghép đối đầu là áp thẳng hai miếng, giữ bằng keo và đinh.",
+    "Kiểm góc vuông trước khi đóng.",
+    "Đóng đinh vào giữa bề dày của miếng dưới."
+   ],
+   "luyen": {
+    "ten": "Khung chữ L",
+    "lam": [
+     "Cưa hai miếng bằng bề rộng.",
+     "Bôi keo, kẹp, kiểm góc.",
+     "Đóng 2 đinh, kiểm góc lần nữa. Từ 13 tuổi: làm khung 4 cạnh và đo hai đường chéo."
+    ]
+   },
+   "xem_lai": "Góc bị lệch lúc nào?",
+   "viec_ve_nha": "Vẽ cái hộp của con, ghi số đo 5 mảnh.",
+   "hay_nham": "Đinh chui lệch ra bên hông. Sửa: kẻ đường giữa bề dày, đóng theo đường đó.",
+   "xong_khi": "Góc khít thước vuông và không đinh nào lòi ra.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Chà nhám và cắt đáy hộp",
+   "muc_tieu": "Con chuẩn bị đủ 5 mảnh hộp, mặt và cạnh đã nhẵn.",
+   "khoi_dong": "Sờ một mảnh trước khi chà, nói chỗ nào ráp.",
+   "bai_moi": [
+    "Chà theo chiều thớ.",
+    "Giấy nhám thô trước, mịn sau.",
+    "Quấn giấy quanh một khối gỗ để mặt phẳng đều."
+   ],
+   "luyen": {
+    "ten": "Năm mảnh hộp",
+    "lam": [
+     "Đo, kẻ, cưa 4 thành và 1 đáy.",
+     "Chà từng mảnh, đeo kính và khẩu trang chắn bụi.",
+     "Xếp thử khô thành hộp."
+    ]
+   },
+   "xem_lai": "Mảnh nào cần chà hoặc cắt lại?",
+   "viec_ve_nha": "Đánh số từng mảnh để biết vị trí.",
+   "hay_nham": "Thổi mạt gỗ bằng miệng. Sửa: dùng khăn ẩm hoặc chổi nhỏ.",
+   "xong_khi": "Đủ 5 mảnh, xếp thử khít, sờ không vướng dằm.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Ráp hộp và sơn",
+   "muc_tieu": "Con ráp hộp và sơn một lớp đều.",
+   "khoi_dong": "Con đọc lại thứ tự ráp đã ghi.",
+   "bai_moi": [
+    "Ráp 4 thành trước, đáy sau.",
+    "Sơn gốc nước, ở chỗ thoáng, lót giấy dưới.",
+    "Sơn lớp mỏng theo chiều thớ, chờ khô mới sơn tiếp."
+   ],
+   "luyen": {
+    "ten": "Thành hình cái hộp",
+    "lam": [
+     "Bôi keo, kẹp, đóng đinh 4 góc, kiểm vuông.",
+     "Gắn đáy.",
+     "Khi keo khô thì sơn một lớp; chưa khô thì để hôm sau."
+    ]
+   },
+   "xem_lai": "Vì sao ráp khô thử trước rồi mới bôi keo?",
+   "viec_ve_nha": "Xem sơn đã khô chưa, cất cọ đã rửa.",
+   "hay_nham": "Sơn dày nên chảy giọt. Sửa: gạt bớt sơn ở miệng lọ trước khi quét.",
+   "xong_khi": "Hộp đủ 5 mặt, góc khít, lớp sơn không chảy.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự kiểm hộp theo 5 việc và giới thiệu cách làm.",
+   "khoi_dong": "Con tự bày bàn và mặc bảo hộ, bố mẹ chỉ đếm số lần phải nhắc.",
+   "bai_moi": [
+    "Năm việc xem: an toàn, đo đúng, cắt thẳng, ghép chắc, mặt nhẵn.",
+    "An toàn phải đạt trước, rồi mới xét 4 việc còn lại."
+   ],
+   "luyen": {
+    "ten": "Soát hộp và làm một góc mới",
+    "lam": [
+     "Đo các cạnh, so với bản vẽ.",
+     "Lắc, sờ, sửa chỗ lỏng hoặc ráp.",
+     "Đo, cưa, chà thêm một tấm ngăn cho hộp, có kẹp và người lớn kèm.",
+     "Kể cho cả nhà 3 bước khó nhất."
+    ]
+   },
+   "xem_lai": "Nếu làm cái thứ hai, con đổi điều gì?",
+   "viec_ve_nha": "Chọn chỗ dùng hộp và dọn góc mộc.",
+   "hay_nham": "Chỉ nhìn đẹp hay xấu. Sửa: đi lần lượt từng việc trong 5 việc.",
+   "xong_khi": "Con làm an toàn không cần nhắc và đạt ít nhất 3 trong 4 việc còn lại.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Measuring Up, Woodworking cấp 1, 4-H West Virginia University",
+   "vai_tro": "chinh",
+   "link": "https://extension.wvu.edu/files/d/ec3279e9-6a07-4766-afa4-164cbe035cb6/level-1-measuring-up.pdf",
+   "lay_gi": "Thứ tự 12 hoạt động: chỗ làm, dụng cụ, an toàn, gỗ, đo, búa, cưa, đinh, keo, mối ghép, chà, sơn."
+  },
+  {
+   "ten": "Woodworking Manual, 4-H Purdue Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.extension.purdue.edu/news/county/boone/2020/01/_docs/Woodworking-Manual.pdf",
+   "lay_gi": "Kính bảo hộ, quần áo gọn, giày kín, người lớn kèm, dọn sau khi làm."
+  },
+  {
+   "ten": "Bảng an toàn mộc, 4-H Wisconsin",
+   "vai_tro": "doi_chieu",
+   "link": "https://4h.extension.wisc.edu/files/2021/06/Wisconsin-4-H-Woodworking-Risk-Management-Tip-Sheet.pdf",
+   "lay_gi": "Dụng cụ tay hợp cho người mới: cưa tay, búa, kìm, tua vít, thước."
+  },
+  {
+   "ten": "Woodworking Wonders, Georgia 4-H",
+   "vai_tro": "doi_chieu",
+   "link": "https://georgia4h.org/wp-content/uploads/2018/05/EG_Woodworking_Wonders_11_x_17.pdf",
+   "lay_gi": "Cấp 1 dành cho lớp 2–4."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Woodworking, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Woodworking"
+  }
+ ],
+ "ai_soan": "Bài tập, số đo, giá kê, hộp, tấm ngăn, 3 buổi kiểm tra, quy tắc gỗ và bụi, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đeo kính khi đóng, cưa, chà. Người đứng gần cũng đeo.",
+   "Buộc tóc, xắn tay áo, đi giày kín mũi, tháo vòng và dây đeo.",
+   "Dùng kẹp giữ gỗ. Tay không đặt trước lưỡi cưa hay dưới búa khi đinh đã đứng.",
+   "Không dùng máy khoan, máy cưa. Không sửa ổ điện, dây điện, đồ có điện hay pin.",
+   "Không đùa khi có người đang cầm dụng cụ. Em bé ở ngoài khu làm.",
+   "Chỉ dùng gỗ mới, sạch; không dùng gỗ mục, gỗ còn đinh cũ hay gỗ không rõ đã tẩm gì."
+  ],
+  "dung_khi": [
+   "Đứt sâu, máu không cầm được, dằm gỗ sâu: ép cầm máu và đưa đi khám.",
+   "Dị vật vào mắt: không dụi, không tự lấy, đưa đi khám ngay.",
+   "Bất tỉnh, khó thở, đập đầu hoặc nghi gãy xương: dừng ngay và gọi 115.",
+   "Con mệt, vội hoặc đùa: cất dụng cụ, nghỉ buổi."
+  ],
+  "ghi_chu": "Nên tìm người biết nghề mộc hướng dẫn, nhất là các buổi cưa và đóng đinh. Luôn đeo kính bảo hộ, kẹp chặt gỗ, người lớn ngồi cạnh."
+ },
+ "kiem_nguon": "Khóa chính liệt kê 12 hoạt động đúng thứ tự, không có nội dung chi tiết, số phút hay tuổi; một trang của Georgia 4-H ghi cấp này cho lớp 2–4. Giáo án giữ 12 hoạt động và thêm 3 buổi kiểm tra, mở rộng cho 9–18 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

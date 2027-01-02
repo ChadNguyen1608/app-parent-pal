@@ -1,0 +1,555 @@
+{
+ "ma": "GA-HD01-23-dam-gio-1",
+ "bien_the": "HD01-23:dam_gio",
+ "ten": "Boxing tập một mình, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con tập thủ thế, bước chân, đấm thẳng và đỡ vào không khí. Không đấu với ai, không đấm vào người.",
+  "lich_su": "Quyền Anh có mặt ở Thế vận hội cổ đại từ năm 688 trước Công nguyên. Bộ luật quyền Anh hiện đại công bố năm 1867.",
+  "vi_sao": "Con vận động cả người, tập nhịp chân và phản xạ theo tiếng hô. Đấu boxing thì nhi khoa Canada và Mỹ khuyên trẻ không tham gia.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Không cần mua gì: sàn phẳng, giày đế bám, băng giấy, đồng hồ bấm giờ.",
+    "choi_voi": "Con tập một mình; bố mẹ làm mẫu buổi đầu và hô."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 5,
+    "10–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 5,
+    "10–18": 6
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 7,
+    "10–18": 11
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "7–9": 3,
+    "10–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 20,
+   "phut_it_nhat": 12,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ ở cạnh, gọi đòn bằng số cho vui; tối đa 4 hiệp, mỗi hiệp có thể rút còn 40 giây."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đủ số hiệp ghi trong buổi; con tự bấm giờ được."
+  }
+ ],
+ "qua_som": "Con đạt tiêu chí sớm thì sang buổi sau. Chưa đạt thì tập lại buổi đó, không cần vội.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đứng, bước và đấm thẳng",
+   "giai_doan": "HD01-23:dam_gio#1",
+   "muc_tieu": "Con thủ thế, đi bốn hướng và đấm thẳng hai tay đúng.",
+   "buoi": [
+    1,
+    8
+   ],
+   "buoi_choi": "Trò đèn giao thông: bố mẹ hô xanh thì bước, vàng thì thủ thế, đỏ thì đứng yên.",
+   "xong_khi": "Con bước đúng 10 trong 12 lần hô và đấm đúng 16 trong 20 cú."
+  },
+  {
+   "so": 2,
+   "ten": "Vào ra tầm, nối đòn và đỡ",
+   "giai_doan": "HD01-23:dam_gio#2",
+   "muc_tieu": "Con nối 2–3 cú thẳng, đỡ, né nhẹ và ghép bài riêng.",
+   "buoi": [
+    9,
+    16
+   ],
+   "buoi_choi": "Con làm huấn luyện viên: hô số cho bố mẹ đấm gió, rồi đổi vai, đứng cách xa nhau.",
+   "xong_khi": "Con làm trọn hai hiệp bài đấm gió, tay về cằm sau mỗi chuỗi."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Thủ thế và nắm tay",
+   "muc_tieu": "Con đứng thủ thế và nắm tay đúng.",
+   "khoi_dong": "Bước tại chỗ 2 phút, xoay cổ tay, vai, hông, cổ chân.",
+   "bai_moi": [
+    "Chân rộng bằng vai, một chân trước, gối hơi chùng.",
+    "Nắm tay, ngón cái nằm ngoài, cổ tay thẳng.",
+    "Thủ thế: hai tay đỡ trước cằm, khuỷu sát người."
+   ],
+   "luyen": {
+    "ten": "Đóng băng thủ thế",
+    "lam": [
+     "Con đi tự do trong chỗ tập.",
+     "Bố mẹ hô thủ, con vào thế ngay và đứng yên 5 giây.",
+     "Làm 2 hiệp, mỗi hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Khi thủ thế, mắt con nhìn đâu?",
+   "viec_ve_nha": "Vào thủ thế trước gương 5 lần.",
+   "hay_nham": "Đứng hai chân trên một đường thẳng. Sửa: mở hai chân sang hai bên như đứng trên hai vạch.",
+   "xong_khi": "Con vào thủ thế đúng 5 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bước tiến, lùi, sang ngang",
+   "muc_tieu": "Con di chuyển bốn hướng mà không bắt chéo chân.",
+   "khoi_dong": "Đi nhanh tại chỗ, nhún gối, xoay hông.",
+   "bai_moi": [
+    "Muốn tiến thì chân trước bước trước, chân sau theo.",
+    "Muốn lùi thì chân sau bước trước.",
+    "Sang bên nào thì chân bên đó bước trước."
+   ],
+   "luyen": {
+    "ten": "Bước theo lời hô",
+    "lam": [
+     "Dán bốn mảnh băng giấy thành ô vuông rộng 1 mét.",
+     "Bố mẹ hô tiến, lùi, trái, phải.",
+     "Tập 3 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Hướng nào con hay bước sai chân?",
+   "viec_ve_nha": "Bước đủ bốn hướng, mỗi hướng 5 lần.",
+   "hay_nham": "Hai chân chạm nhau khi bước. Sửa: bước ngắn, giữ khoảng rộng bằng vai.",
+   "xong_khi": "Con bước đúng ít nhất 8 trong 10 lần hô.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đấm tay trước vào đầu",
+   "muc_tieu": "Con đấm thẳng tay trước và thu tay về cằm.",
+   "khoi_dong": "Xoay vai, cổ tay; bước bốn hướng 1 phút.",
+   "bai_moi": [
+    "Đấm thẳng tay trước ngang tầm cằm mình, vào không khí.",
+    "Khuỷu còn hơi cong ở điểm xa nhất.",
+    "Thở ra, thu về ngay."
+   ],
+   "luyen": {
+    "ten": "Đấm đếm nhịp",
+    "lam": [
+     "Đứng thủ thế.",
+     "Bố mẹ đếm, con đấm 10 cái rồi nghỉ.",
+     "Làm 3 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Tay kia của con đang ở đâu?",
+   "viec_ve_nha": "20 cú đấm chậm vào không khí.",
+   "hay_nham": "Duỗi căng hết khuỷu. Sửa: dừng khi tay còn cong nhẹ rồi kéo về.",
+   "xong_khi": "Con đấm 10 cái liền, cái nào tay cũng về cằm.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Đấm tay trước vào thân và đỡ",
+   "muc_tieu": "Con đổi được tầm cao, tầm thấp và biết ba cách che.",
+   "khoi_dong": "Nhảy nhẹ, ngồi xổm 5 lần, đấm chậm 10 cái.",
+   "bai_moi": [
+    "Đấm tầm bụng: chùng gối để hạ người, không cúi gập lưng.",
+    "Đỡ: đưa bàn tay hoặc cánh tay chắn trước mặt.",
+    "Né lùi: ngả nhẹ người ra sau rồi trở lại. Đẩy tay: gạt nhẹ về phía trước để giữ khoảng cách."
+   ],
+   "luyen": {
+    "ten": "Cao, thấp, che",
+    "lam": [
+     "Bố mẹ hô cao, thấp hoặc đỡ.",
+     "Con làm động tác, không ai đấm vào con.",
+     "Làm 3 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Đấm thấp thì chân con làm gì?",
+   "viec_ve_nha": "10 cú cao và 10 cú thấp.",
+   "hay_nham": "Cúi đầu khi đấm thấp. Sửa: lưng thẳng, mắt nhìn trước, gập gối.",
+   "xong_khi": "Con làm đúng ít nhất 8 trong 10 lần hô.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Đấm tay sau",
+   "muc_tieu": "Con đấm thẳng tay sau có xoay hông.",
+   "khoi_dong": "Xoay hông, vai; xoay gót chân sau 10 lần.",
+   "bai_moi": [
+    "Tay sau là tay cùng bên chân sau.",
+    "Xoay gót sau và hông, rồi tay đi thẳng ra.",
+    "Đấm xong xoay về thủ thế."
+   ],
+   "luyen": {
+    "ten": "Xoay rồi đấm",
+    "lam": [
+     "Tập riêng xoay hông, không đấm, 10 lần.",
+     "Thêm tay đấm vào không khí, thật chậm.",
+     "Làm 3 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Con thấy lực bắt đầu từ đâu?",
+   "viec_ve_nha": "15 cú tay sau, làm chậm.",
+   "hay_nham": "Với người ra trước, mất thăng bằng. Sửa: đầu không vượt quá gối trước.",
+   "xong_khi": "Con đấm 10 cái, đứng vững sau mỗi cái.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Tay sau tầm thấp, gạt và che khuỷu",
+   "muc_tieu": "Con đấm tay sau tầm bụng, biết gạt và che sườn.",
+   "khoi_dong": "Ôn xoay hông, đấm tay trước 10 cái.",
+   "bai_moi": [
+    "Chùng gối khi đấm tay sau tầm thấp.",
+    "Gạt: bàn tay đẩy một đòn tưởng tượng sang bên, chỉ vài phân.",
+    "Che khuỷu: ép khuỷu sát sườn, xoay nhẹ thân."
+   ],
+   "luyen": {
+    "ten": "Đỡ rồi đáp",
+    "lam": [
+     "Bố mẹ hô gạt hoặc che.",
+     "Con làm, rồi đấm một cú tay sau vào không khí.",
+     "Làm 4 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Gạt xong tay con về đâu?",
+   "viec_ve_nha": "Gạt và che, mỗi việc 10 lần.",
+   "hay_nham": "Gạt vung quá rộng, hở mặt. Sửa: tay chỉ đi một đoạn ngắn rồi về.",
+   "xong_khi": "Con làm đúng chuỗi đỡ rồi đấm 8 trong 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Tay trước khi tiến và lùi",
+   "muc_tieu": "Con bước vào tầm, đấm, rồi bước ra.",
+   "khoi_dong": "Bước bốn hướng 2 phút, đấm chậm.",
+   "bai_moi": [
+    "Tầm là khoảng cách đủ để tay chạm tới đích.",
+    "Bước trước, chân đứng vững rồi mới đấm.",
+    "Đấm xong lùi một bước."
+   ],
+   "luyen": {
+    "ten": "Đích giả trên tường",
+    "lam": [
+     "Dán một mảnh giấy ngang cằm, đứng cách xa không với tới.",
+     "Con bước vào, đấm dừng cách giấy một gang, rồi lùi.",
+     "Làm 4 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Đứng xa bao nhiêu thì con với tới?",
+   "viec_ve_nha": "10 lần vào, đấm, ra.",
+   "hay_nham": "Đấm khi chân chưa đặt xong. Sửa: đếm một bước, hai đấm.",
+   "xong_khi": "Con làm đúng 8 trong 10 lần, không chạm tường.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con làm được thủ thế, bước chân và đấm thẳng hai tay.",
+   "khoi_dong": "Con tự dẫn khởi động, bố mẹ xem.",
+   "bai_moi": [
+    "Không học mới.",
+    "Con tự làm, bố mẹ chỉ đọc tên việc.",
+    "Đếm số lần đúng, so với chính con buổi đầu."
+   ],
+   "luyen": {
+    "ten": "Ba việc",
+    "lam": [
+     "Đi bốn hướng, 12 lần hô.",
+     "10 cú tay trước và 10 cú tay sau.",
+     "Một hiệp 1 phút tự đấm gió, tay luôn về cằm."
+    ]
+   },
+   "xem_lai": "Việc nào giờ dễ hơn trước?",
+   "viec_ve_nha": "Nghỉ. Con kể một điều muốn tập thêm.",
+   "hay_nham": "Cố làm nhanh để khoe. Sửa: làm đúng trước, nhanh không được tính.",
+   "xong_khi": "Con bước đúng 10 trong 12 lần và đấm đúng 16 trong 20 cú.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Tay sau khi tiến",
+   "muc_tieu": "Con bước vào tầm rồi đấm tay sau mà không đổ người.",
+   "khoi_dong": "Bước bốn hướng, xoay hông.",
+   "bai_moi": [
+    "Bước ngắn vào trước, rồi xoay hông đấm.",
+    "Đầu không lao qua gối trước.",
+    "Thủ thế là tay ở trước cằm."
+   ],
+   "luyen": {
+    "ten": "Vào và đấm tay sau",
+    "lam": [
+     "Đứng ngoài tầm mảnh giấy trên tường.",
+     "Bước vào, đấm tay sau dừng cách giấy một gang.",
+     "Làm 4 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Cú đấm nào khó giữ thăng bằng hơn?",
+   "viec_ve_nha": "10 lần vào rồi đấm tay sau.",
+   "hay_nham": "Bước quá dài. Sửa: bước nửa bàn chân đến một bàn chân.",
+   "xong_khi": "Con làm 10 lần, đứng vững ít nhất 8.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Đấm rồi rút ra",
+   "muc_tieu": "Con đấm tay sau và lùi khỏi tầm có che mặt.",
+   "khoi_dong": "Nhảy nhẹ, ôn gạt và che.",
+   "bai_moi": [
+    "Sau cú tay sau, lùi một bước, tay che cằm.",
+    "Chân sau lùi trước.",
+    "Nhìn thẳng khi lùi, không quay lưng."
+   ],
+   "luyen": {
+    "ten": "Vào, đấm, ra",
+    "lam": [
+     "Dán thêm một vạch sau lưng làm điểm về.",
+     "Vào, đấm tay sau, lùi về vạch.",
+     "Làm 5 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Lúc lùi, tay con ở đâu?",
+   "viec_ve_nha": "10 lần vào, đấm, ra.",
+   "hay_nham": "Buông tay khi lùi. Sửa: nói thầm chữ cằm khi lùi.",
+   "xong_khi": "Con làm 10 lần, tay che cằm ít nhất 8.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Nối hai cú thẳng",
+   "muc_tieu": "Con nối tay trước và tay sau thành một chuỗi.",
+   "khoi_dong": "Đấm từng tay 10 cái, xoay vai.",
+   "bai_moi": [
+    "Số 1 là tay trước, số 2 là tay sau.",
+    "Tay này về thì tay kia đi.",
+    "Thở ra mỗi cú."
+   ],
+   "luyen": {
+    "ten": "Hô số",
+    "lam": [
+     "Bố mẹ hô 1, 2 hoặc 1-2.",
+     "Con đấm đúng số vào không khí.",
+     "Làm 5 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Con thở ra mấy lần trong chuỗi 1-2?",
+   "viec_ve_nha": "Chuỗi 1-2 chậm 15 lần.",
+   "hay_nham": "Hai tay cùng ở ngoài. Sửa: chạm nhẹ cằm rồi mới đấm tay kia.",
+   "xong_khi": "Con làm đúng ít nhất 8 trong 10 chuỗi.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Ba cú thẳng kèm bước",
+   "muc_tieu": "Con nối 1-1-2 và bước theo chuỗi.",
+   "khoi_dong": "Bước bốn hướng, chuỗi 1-2 chậm.",
+   "bai_moi": [
+    "Chuỗi 1-1-2: hai cú tay trước rồi một cú tay sau.",
+    "Thêm một bước tiến trước chuỗi.",
+    "Xong chuỗi thì lùi ra."
+   ],
+   "luyen": {
+    "ten": "Chuỗi theo ô",
+    "lam": [
+     "Đứng ở ô băng giấy.",
+     "Tiến, đấm 1-1-2, lùi.",
+     "Đổi sang bước ngang rồi đấm, làm 6 hiệp."
+    ]
+   },
+   "xem_lai": "Chuỗi nào làm con rối chân?",
+   "viec_ve_nha": "Chuỗi 1-1-2 chậm 10 lần.",
+   "hay_nham": "Đấm nhanh đến mức vung tay. Sửa: giảm một nửa tốc độ, thu tay đủ.",
+   "xong_khi": "Con làm đúng chuỗi kèm bước 8 trong 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Né nhẹ sang bên",
+   "muc_tieu": "Con né đầu và vai sang bên rồi trở về thủ thế.",
+   "khoi_dong": "Xoay thân nhẹ hai bên, chùng gối.",
+   "bai_moi": [
+    "Né là nghiêng nhẹ vai và đầu sang một bên, vài phân.",
+    "Gập gối một chút, mắt vẫn nhìn trước.",
+    "Né xong về giữa rồi mới đấm."
+   ],
+   "luyen": {
+    "ten": "Né theo tiếng hô",
+    "lam": [
+     "Bố mẹ hô né trái, né phải. Không ai vung tay vào con.",
+     "Thêm một cú 1 sau khi né.",
+     "Làm 6 hiệp 1 phút, nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Né xa quá thì chuyện gì xảy ra?",
+   "viec_ve_nha": "Né mỗi bên 10 lần, chậm.",
+   "hay_nham": "Giật cổ để né. Sửa: giữ cổ yên, di chuyển cả thân trên.",
+   "xong_khi": "Con né đúng bên 8 trong 10 lần, không chóng mặt.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Bài đấm gió của con",
+   "muc_tieu": "Con tự ghép một bài đấm gió dùng cả đấm, đỡ và bước.",
+   "khoi_dong": "Con chọn bài khởi động quen thuộc.",
+   "bai_moi": [
+    "Ghép ít nhất ba thứ: bước, đấm, đỡ.",
+    "Con được chọn nhịp và nhạc nếu thích.",
+    "Vẫn thu tay về cằm sau mỗi cú."
+   ],
+   "luyen": {
+    "ten": "Sáng tác một hiệp",
+    "lam": [
+     "Con nghĩ chuỗi của mình và tập thử.",
+     "Làm trọn một hiệp 1 phút.",
+     "Dạy bố mẹ một đoạn, đứng cách xa nhau."
+    ]
+   },
+   "xem_lai": "Con thích đoạn nào nhất trong bài?",
+   "viec_ve_nha": "Tập bài của con một hiệp.",
+   "hay_nham": "Chuỗi quá dài nên quên. Sửa: chia thành hai đoạn ngắn.",
+   "xong_khi": "Con đi hết một hiệp bài riêng mà không dừng quá 5 giây.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 2,
+   "ten": "Tổng ôn trước kiểm tra",
+   "muc_tieu": "Con làm trọn 6 hiệp xen kẽ mà giữ đúng dáng.",
+   "khoi_dong": "Con tự dẫn khởi động 5 phút.",
+   "bai_moi": [
+    "Mỗi hiệp một chủ đề: bước, tay trước, tay sau, đỡ, chuỗi, bài riêng.",
+    "Mệt thì chậm lại, không đấm ẩu.",
+    "Tự sửa một lỗi mỗi hiệp."
+   ],
+   "luyen": {
+    "ten": "Sáu hiệp",
+    "lam": [
+     "Viết sáu chủ đề ra giấy.",
+     "Tập 1 phút, nghỉ 1 phút, đủ 6 hiệp.",
+     "Đánh dấu hiệp con còn sai."
+    ]
+   },
+   "xem_lai": "Hiệp nào con muốn làm lại?",
+   "viec_ve_nha": "Tập lại hiệp đó một lần.",
+   "hay_nham": "Nín thở khi mệt. Sửa: thở ra thành tiếng mỗi cú.",
+   "xong_khi": "Con đủ 6 hiệp, mỗi hiệp sai dáng không quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con trình diễn được các việc của cấp đầu, một mình.",
+   "khoi_dong": "Con tự khởi động.",
+   "bai_moi": [
+    "Không học mới.",
+    "Con làm trước bố mẹ, không có đối thủ.",
+    "Con trả lời một câu về an toàn."
+   ],
+   "luyen": {
+    "ten": "Bài cuối cấp",
+    "lam": [
+     "Vào tầm, đấm từng tay, ra khỏi tầm, 10 lần.",
+     "Gạt, che khuỷu, né theo 10 lần hô.",
+     "Hai hiệp bài đấm gió của con.",
+     "Con nói vì sao không đấm vào người."
+    ]
+   },
+   "xem_lai": "Con muốn học gì tiếp, ở lớp hay ở nhà?",
+   "viec_ve_nha": "Cất băng giấy và mảnh giấy đích cùng bố mẹ.",
+   "hay_nham": "Lấy bố mẹ làm đích. Sửa: dừng ngay, quay về đích giấy.",
+   "xong_khi": "Con đúng 8 trong 10 ở mỗi phần, đủ hai hiệp và nói được luật.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Moves Different, đề cương thử nghiệm boxing không đối kháng của England Boxing và Welsh Boxing, Youth Endowment Fund 2026",
+   "vai_tro": "chinh",
+   "link": "https://youthendowmentfund.org.uk/wp-content/uploads/2025/11/England-and-Welsh-Boxing-Efficacy-Trial-Protocol_January-2026.pdf",
+   "lay_gi": "Thứ tự 8 buổi cấp đầu"
+  },
+  {
+   "ten": "Levels of award, Boxing Awards",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.boxingawards.co.uk/levels-of-award",
+   "lay_gi": "Nội dung cấp đầu, dành từ 5 tuổi, có đấm gió"
+  },
+  {
+   "ten": "Conor Benn destroyer circuit, Youth Sport Trust",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.youthsporttrust.org/media/n5wjbvfu/conor-benn-destroyer-circuit-v2.pdf",
+   "lay_gi": "Cách chia trạm ngắn cho trẻ 4–12 tuổi"
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Boxing not for children and teens, Canadian Paediatric Society",
+   "link": "https://cps.ca/en/media/Boxing-not-for-children-and-teens"
+  },
+  {
+   "ten": "Boxing as a home workout, CUNY",
+   "link": "https://pressbooks.cuny.edu/homefitness/chapter/boxing-as-a-home-workout/"
+  },
+  {
+   "ten": "Boxing, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Boxing"
+  }
+ ],
+ "ai_soan": "AI tách mỗi buổi của cấp đầu thành hai, đổi bài có bạn tập và bao cát thành đấm gió một mình. Khởi động, hiệp tập, trò chơi, việc về nhà, lỗi, tiêu chí và phần né nhẹ cũng do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chỉ đấm vào không khí. Không ai đứng trong tầm tay con.",
+   "Không duỗi căng khuỷu, giữ cổ tay thẳng.",
+   "Chỗ tập dang tay không chạm đồ, không có em nhỏ hay vật nuôi chạy qua.",
+   "Đang sốt hoặc chấn thương thì nghỉ. Con có bệnh tim hoặc hen thì hỏi bác sĩ trước.",
+   "Con đem động tác đánh bạn hay em: ngừng môn này và nói chuyện với con."
+  ],
+  "dung_khi": [
+   "Đau nhói, tê, sưng cổ tay hoặc vai, khuỷu: dừng; không đỡ thì đi khám.",
+   "Đau ngực, khó thở, chóng mặt: dừng, ngồi nghỉ; không đỡ sau vài phút thì gọi 115. Đỡ rồi vẫn đi khám trước khi tập lại.",
+   "Con ngất, khó thở nặng, đập đầu mạnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Con tập một mình, không đối kháng, không đấm vào người. Giáo án chỉ dùng đấm gió, không dùng túi hay găng."
+ },
+ "kiem_nguon": "Khóa chính là đề cương chương trình không đối kháng cho 14–18 tuổi, mỗi buổi 60 phút theo nhóm, có huấn luyện viên. Chỉ lấy cấp đầu 4 tuần, 8 buổi, tách thành 16 buổi; chưa có khóa tập một mình cho trẻ nhỏ. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

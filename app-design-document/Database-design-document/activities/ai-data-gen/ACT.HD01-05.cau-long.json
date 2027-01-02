@@ -1,0 +1,571 @@
+{
+ "ma": "GA-HD01-05-choi-1",
+ "bien_the": "HD01-05:choi",
+ "ten": "Cầu lông, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Người chơi dùng vợt đánh quả cầu qua lại, cố không để cầu rơi bên mình. Đánh một đấu một gọi là đánh đơn, hai đấu hai là đánh đôi.",
+  "lich_su": "Sĩ quan Anh ở Ấn Độ khoảng thập niên 1860 học một trò đánh cầu bản địa, thêm lưới và gọi là Poona. Về Anh, trò này mang tên Badminton, theo tên một dinh thự.",
+  "vi_sao": "Con tập nhìn theo quả cầu, di chuyển tới đón và phối hợp mắt với tay. Hai bên không va chạm người, cả nhà có thể chơi cùng.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Vợt nhẹ vừa tay con, vài quả cầu, bóng bay, giày bám sàn. Dây căng ngang có buộc khăn thay lưới.",
+    "choi_voi": "Bố mẹ, anh chị em, bạn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 8,
+    "10–18": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 10,
+    "10–18": 12
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 20,
+    "10–18": 28
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "7–9": 7,
+    "10–18": 10
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Nghỉ uống nước giữa buổi; dùng bóng bay khi con còn đánh trượt."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đúng độ dài một buổi của khóa học."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì tập lại 1–2 tuần, đứng gần hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Cầm vợt, bước chân và giữ cầu",
+   "giai_doan": "HD01-05:choi#1",
+   "muc_tieu": "Con cầm vợt đúng hai kiểu và cùng người chơi giữ cầu được 10 lần liền.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Cả nhà cùng giữ bóng bay hoặc cầu trên không, đếm tổng số lần của cả đội.",
+   "xong_khi": "Con và người chơi giữ cầu qua lại 10 lần liên tiếp ở buổi 6."
+  },
+  {
+   "so": 2,
+   "ten": "Giao cầu và đánh cầu cao",
+   "giai_doan": "HD01-05:choi#2",
+   "muc_tieu": "Con tự giao cầu, đánh được cầu cao từ dưới lên và chơi hết một ván ngắn.",
+   "buoi": [
+    7,
+    11
+   ],
+   "buoi_choi": "Chơi nửa sân với dây căng, ai giao cũng được, đếm số lần qua lại.",
+   "xong_khi": "Con tự giao cầu vào đúng ô và chơi hết một ván 11 điểm."
+  },
+  {
+   "so": 3,
+   "ten": "Đánh ngang và chơi trận",
+   "giai_doan": "HD01-05:choi#3",
+   "muc_tieu": "Con đánh được cầu bay ngang ở giữa sân và chơi đơn, đôi đúng luật cơ bản.",
+   "buoi": [
+    12,
+    16
+   ],
+   "buoi_choi": "Đánh đôi hoặc đơn thoải mái, thay người sau mỗi ván.",
+   "xong_khi": "Con chơi hết một trận 2 ván, tự đếm điểm và giữ được khoảng cách an toàn."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Hai cách cầm vợt",
+   "muc_tieu": "Con cầm được kiểu thuận tay và trái tay.",
+   "khoi_dong": "Xoay cổ tay, khuỷu, vai, cổ chân. Đập bóng bay bằng bàn tay, không để rơi.",
+   "bai_moi": [
+    "Thuận tay: cầm như bắt tay, ngón cái và ngón trỏ tạo hình chữ V.",
+    "Trái tay (mu bàn tay hướng tới trước): đặt ngón cái lên mặt phẳng rộng của cán.",
+    "Các ngón cầm lỏng, chỉ siết nhẹ lúc chạm."
+   ],
+   "luyen": {
+    "ten": "Đánh bóng bay",
+    "lam": [
+     "Con đánh bóng bay lên bằng kiểu thuận tay, đếm số lần.",
+     "Đổi sang kiểu trái tay, đếm lại.",
+     "Hai người đứng cách 2 bước, đánh bóng bay qua lại."
+    ]
+   },
+   "xem_lai": "Con chỉ cho bố mẹ ngón cái đặt ở đâu khi đánh trái tay?",
+   "viec_ve_nha": "Đập bóng bay bằng vợt 2 phút, mỗi kiểu cầm một nửa.",
+   "hay_nham": "Con nắm chặt như cầm búa. Sửa: thả lỏng ngón, bắt tay với cán vợt lại.",
+   "xong_khi": "Con cầm đúng cả hai kiểu khi bố mẹ gọi tên.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đổi cách cầm và bước đuổi",
+   "muc_tieu": "Con đổi kiểu cầm mà không nhìn tay, biết bước đuổi sang hai bên.",
+   "khoi_dong": "Trò soi gương 3 phút: bố mẹ bước sang bên nào, con bước theo bên đó.",
+   "bai_moi": [
+    "Bước đuổi: chân sau trượt tới sát chân trước, không bắt chéo chân.",
+    "Xoay cán bằng ngón tay để đổi giữa hai kiểu cầm.",
+    "Đánh xong thì bước về chỗ đứng giữa."
+   ],
+   "luyen": {
+    "ten": "Gọi bên nào, cầm bên đó",
+    "lam": [
+     "Bố mẹ hô “trái” hoặc “phải”, con đổi kiểu cầm, làm 20 lần.",
+     "Đặt 2 đôi tất cách nhau 3 m, con bước đuổi chạm qua lại 6 lượt.",
+     "Bố mẹ tung bóng bay sang hai bên, con bước tới và đánh đúng kiểu cầm."
+    ]
+   },
+   "xem_lai": "Khi nào con phải đổi kiểu cầm?",
+   "viec_ve_nha": "Đổi kiểu cầm 20 lần trước gương.",
+   "hay_nham": "Chạy bắt chéo chân nên quay chậm. Sửa: đi chậm từng bước, hai bàn chân không vượt nhau.",
+   "xong_khi": "Con đổi đúng kiểu cầm 8 trên 10 lần bố mẹ hô.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bước chùng và cầu sát lưới",
+   "muc_tieu": "Con bước chùng vững và đẩy nhẹ được quả cầu qua dây thấp.",
+   "khoi_dong": "Đi bước chùng 6 bước, rồi đứng một chân 10 giây mỗi bên.",
+   "bai_moi": [
+    "Bước chùng: sải chân bên tay cầm vợt về trước, gót chạm đất trước.",
+    "Gối gập thẳng theo hướng mũi chân, lưng thẳng.",
+    "Cầu sát lưới: giơ vợt trước mặt, đẩy nhẹ từ dưới, không vung mạnh."
+   ],
+   "luyen": {
+    "ten": "Tung và đẩy",
+    "lam": [
+     "Con tâng quả cầu thật bằng hai kiểu cầm, đếm số lần.",
+     "Căng dây cao ngang bụng con. Bố mẹ đứng cách dây 1 bước, tung cầu thấp.",
+     "Con bước chùng, đẩy cầu qua dây: 10 quả thuận tay, 10 quả trái tay."
+    ]
+   },
+   "xem_lai": "Gối con hướng về đâu khi bước chùng?",
+   "viec_ve_nha": "Tâng cầu, ghi số lần nhiều nhất.",
+   "hay_nham": "Gối đổ vào trong. Sửa: xoay mũi chân ra trước, bước ngắn lại cho vững.",
+   "xong_khi": "Con đẩy qua dây được 5 trên 10 quả mỗi bên.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Bật nhẹ để xuất phát",
+   "muc_tieu": "Con biết bật nhẹ hai chân ngay lúc người kia chạm cầu.",
+   "khoi_dong": "Nhảy chân sáo 1 phút. Dậm chân nhanh tại chỗ 10 giây, làm 3 lượt.",
+   "bai_moi": [
+    "Bật nhẹ: nhún một cái rất thấp, chạm đất bằng hai mũi bàn chân.",
+    "Bật đúng lúc người kia đánh, rồi mới chạy tới cầu.",
+    "Vợt giơ trước ngực, không buông thõng."
+   ],
+   "luyen": {
+    "ten": "Đẩy cầu qua lại ở lưới",
+    "lam": [
+     "Bố mẹ vỗ tay, con bật nhẹ rồi bước chùng, làm 10 lần.",
+     "Hai người đứng cách dây 1 bước, đẩy cầu sát lưới qua lại.",
+     "Đếm số lần liền nhiều nhất, chơi 3 lượt."
+    ]
+   },
+   "xem_lai": "Con bật lúc nào thì tới cầu kịp?",
+   "viec_ve_nha": "Tập bật nhẹ rồi bước chùng, 10 lần mỗi chân.",
+   "hay_nham": "Đứng thẳng chân chờ cầu. Sửa: bố mẹ hô “bật” đúng lúc mình chạm cầu.",
+   "xong_khi": "Con giữ được 5 lần qua lại sát lưới.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Trò chơi chạy và đánh",
+   "muc_tieu": "Con ghép được bước chân với cú đánh hai bên người.",
+   "khoi_dong": "Trò đuổi bắt trong ô 4 m, chỉ được đi bước đuổi.",
+   "bai_moi": [
+    "Cầu bên tay cầm vợt thì đánh thuận tay, bên kia thì trái tay.",
+    "Đánh cao để người kia kịp tới.",
+    "Gọi to “của con” khi có hai người cùng đứng một bên."
+   ],
+   "luyen": {
+    "ten": "Vua lưới",
+    "lam": [
+     "Bố mẹ tung cầu lệch trái hoặc phải 1–2 bước, con bước tới đánh trả.",
+     "Mỗi bên 10 quả, đếm số quả trả tới tay người tung.",
+     "Chơi đánh sát lưới: ai để rơi thì đổi người, đứng giữ “ngôi vua” càng lâu càng tốt."
+    ]
+   },
+   "xem_lai": "Bên nào con đánh dễ hơn? Vì sao?",
+   "viec_ve_nha": "Tâng cầu luân phiên hai mặt vợt 3 lượt.",
+   "hay_nham": "Đánh xong đứng lại chỗ cũ. Sửa: đặt một chiếc tất làm chỗ đứng giữa để con quay về.",
+   "xong_khi": "Con trả được 6 trên 10 quả tung lệch.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Biết con đã giữ được cầu và cầm vợt chắc chưa.",
+   "khoi_dong": "Con tự dẫn bài xoay khớp và bước đuổi.",
+   "bai_moi": [
+    "Ôn: con nói tên hai kiểu cầm và làm mẫu.",
+    "Nhắc: đánh cầu cao, chậm để giữ cầu được lâu."
+   ],
+   "luyen": {
+    "ten": "Ba việc kiểm tra",
+    "lam": [
+     "Tâng cầu 3 lượt, ghi lượt nhiều nhất.",
+     "Giữ cầu qua lại với bố mẹ, đứng cách nhau 3–4 m, thử tối đa 5 lượt.",
+     "Đứng cách tường 1 m, ném bóng tennis vào ô 1 m, tay kia bắt, 2 lượt 30 giây. Ghi số lần bắt để lần sau so."
+    ]
+   },
+   "xem_lai": "Lượt giữ cầu dài nhất, con đã làm gì đúng?",
+   "viec_ve_nha": "Ghi ba con số hôm nay vào sổ.",
+   "hay_nham": "Đập mạnh để mong thắng. Sửa: nhắc hôm nay hai người cùng một đội.",
+   "xong_khi": "Có ít nhất một lượt giữ cầu 10 lần liên tiếp. Chưa đạt thì tập thêm buổi 4, 5.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Giao cầu ngắn trái tay",
+   "muc_tieu": "Con giao cầu thấp qua dây, rơi gần dây phía bên kia.",
+   "khoi_dong": "Chạy tiếp sức mang cầu trên mặt vợt, đi 5 m và quay về, 4 lượt.",
+   "bai_moi": [
+    "Cầm trái tay ngắn, ngón cái đẩy cán.",
+    "Giữ cầu ở thấp hơn eo, trước vợt.",
+    "Đưa vợt ra sau rất ngắn rồi đẩy, không vẩy mạnh."
+   ],
+   "luyen": {
+    "ten": "Giao vào hộp",
+    "lam": [
+     "Đặt một ô 1 m × 1 m sau dây bên kia.",
+     "Con đứng cách dây 2 m, giao 10 quả, đếm số quả vào ô.",
+     "Đổi người, bố mẹ giao và con đỡ bằng cú đẩy sát lưới."
+    ]
+   },
+   "xem_lai": "Vợt đưa ra sau nhiều thì cầu bay thế nào?",
+   "viec_ve_nha": "Giao 15 quả vào một cái rổ hoặc khăn trải.",
+   "hay_nham": "Thả cầu rồi mới vung nên hụt. Sửa: đặt cầu sát mặt vợt, đẩy cầu đi luôn.",
+   "xong_khi": "Con giao 5 trên 10 quả qua dây và vào ô.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Đánh cầu cao trái tay",
+   "muc_tieu": "Con đánh được cầu thấp bên trái thành cầu bay cao về cuối sân.",
+   "khoi_dong": "Đứng một chân chuyền cầu bằng tay qua lại, mỗi chân 1 phút.",
+   "bai_moi": [
+    "Bước chùng tới cầu trước, rồi mới đánh.",
+    "Vợt hạ dưới cầu, ngón cái đẩy, cánh tay mở lên trên.",
+    "Đích: cầu bay qua đầu người bên kia."
+   ],
+   "luyen": {
+    "ten": "Vòng xoay cầu cao",
+    "lam": [
+     "Bố mẹ tung cầu thấp bên trái, con đánh cao, 10 quả.",
+     "Lùi đích: đặt mốc cách dây 3 m, đếm quả rơi sau mốc.",
+     "Nếu đông người, đánh xong thì chạy xuống cuối hàng chờ lượt."
+    ]
+   },
+   "xem_lai": "Cầu bay cao nhờ tay vung hay nhờ mặt vợt ngửa lên?",
+   "viec_ve_nha": "Đánh cầu cao trái tay lên trời rồi bắt, 10 lần.",
+   "hay_nham": "Đứng xa rồi với tay. Sửa: bước chùng cho chân tới gần cầu.",
+   "xong_khi": "Con đánh 5 trên 10 quả rơi sau mốc 3 m.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đánh cầu cao thuận tay và giao cao",
+   "muc_tieu": "Con đánh cầu cao bên thuận tay và giao được quả cầu bổng sâu.",
+   "khoi_dong": "Giữ thăng bằng vợt dựng trên lòng bàn tay, đếm giây, mỗi tay 3 lượt.",
+   "bai_moi": [
+    "Cầu thấp bên thuận: bước chùng, mở lòng bàn tay, đánh từ dưới lên.",
+    "Giao cao: đứng nghiêng, thả cầu trước và hơi lệch bên tay vợt.",
+    "Vung từ sau ra trước, kết thúc vợt cao qua vai."
+   ],
+   "luyen": {
+    "ten": "Đánh gôn bằng cầu",
+    "lam": [
+     "Bố mẹ tung cầu thấp bên thuận, con đánh cao, 10 quả.",
+     "Đặt 3 khăn làm “lỗ gôn” cách 3, 4 và 5 m.",
+     "Con giao cao lần lượt vào từng khăn, đếm số lần giao mới trúng."
+    ]
+   },
+   "xem_lai": "Khăn nào khó nhất? Con đã đổi gì để tới được?",
+   "viec_ve_nha": "Giao cao 15 quả ở chỗ trống.",
+   "hay_nham": "Tung cầu lên cao rồi mới đánh. Sửa: chỉ buông tay cho cầu rơi tự nhiên.",
+   "xong_khi": "Con giao cao rơi xa hơn 3 m ít nhất 5 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Nối cầu ngắn với cầu cao",
+   "muc_tieu": "Con chọn đúng đẩy ngắn hay đánh cao theo chỗ người kia đứng.",
+   "khoi_dong": "Chạy đua xúc xắc: gieo được số mấy thì bước đuổi tới mốc số đó rồi về.",
+   "bai_moi": [
+    "Người kia đứng xa dây thì đẩy ngắn.",
+    "Người kia đứng sát dây thì đánh cao qua đầu.",
+    "Nhìn người kia một cái trước khi đánh."
+   ],
+   "luyen": {
+    "ten": "Một ngắn một cao",
+    "lam": [
+     "Hai người đánh theo thứ tự: giao, cao, sát lưới, cao.",
+     "Đếm số vòng liền không rơi.",
+     "Con được tự chọn ngắn hay cao, bố mẹ đổi chỗ đứng để gợi ý."
+    ]
+   },
+   "xem_lai": "Lúc nào con chọn đúng nhất?",
+   "viec_ve_nha": "Vẽ sân ra giấy, đánh dấu chỗ con muốn cầu rơi.",
+   "hay_nham": "Lúc nào cũng đánh một kiểu. Sửa: bố mẹ hô “xa” hoặc “gần” trong vài lượt đầu.",
+   "xong_khi": "Con làm được 3 vòng giao, cao, sát lưới liền.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: ván đầu tiên",
+   "muc_tieu": "Con tự giao cầu và chơi hết một ván theo luật đơn giản.",
+   "khoi_dong": "Đánh qua lại nhẹ, đứng gần rồi xa dần.",
+   "bai_moi": [
+    "Mỗi lần cầu rơi, một bên được 1 điểm; bên đó giao tiếp.",
+    "Giao từ dưới lên, chéo sang ô bên kia.",
+    "Cầu rơi trên vạch là trong sân."
+   ],
+   "luyen": {
+    "ten": "Ván 11 điểm",
+    "lam": [
+     "Giao 10 quả chéo sân, đếm số quả đúng ô.",
+     "Chơi một ván đến 11 điểm, con tự đọc điểm trước khi giao.",
+     "Nghỉ uống nước, rồi chơi thêm ván nếu con muốn."
+    ]
+   },
+   "xem_lai": "Luật nào con còn quên?",
+   "viec_ve_nha": "Kể lại luật giao cầu cho một người trong nhà.",
+   "hay_nham": "Giao khi người kia chưa sẵn sàng. Sửa: đọc điểm, nhìn người nhận, rồi mới giao.",
+   "xong_khi": "Con giao đúng ô 6 trên 10 quả và chơi hết ván mà tự đọc được điểm.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Cú đánh ngang hai bên",
+   "muc_tieu": "Con đánh được cầu bay thấp, ngang, bên thuận và bên trái.",
+   "khoi_dong": "Ném bóng mềm qua lại, ném thẳng ngang vai, 20 lần.",
+   "bai_moi": [
+    "Đứng sẵn: gối chùng, vợt giơ trước ngực.",
+    "Vung ngắn, nhanh, chạm cầu phía trước người.",
+    "Đổi kiểu cầm thật nhanh giữa hai bên."
+   ],
+   "luyen": {
+    "ten": "Giữ sân mình sạch cầu",
+    "lam": [
+     "Bố mẹ tung cầu ngang vai, con đánh trả, mỗi bên 10 quả.",
+     "Mỗi bên giữ 3 quả cầu, đánh hoặc ném sang bên kia trong 30 giây.",
+     "Hết giờ, bên nào ít cầu trên sân mình hơn thì thắng lượt."
+    ]
+   },
+   "xem_lai": "Chạm cầu trước người hay ngang người thì dễ hơn?",
+   "viec_ve_nha": "Vung ngắn hai bên trước gương, mỗi bên 20 lần.",
+   "hay_nham": "Vung dài nên trễ cầu. Sửa: vợt luôn ở trước mặt, khuỷu không kéo ra sau lưng.",
+   "xong_khi": "Con trả ngang được 6 trên 10 quả mỗi bên.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Nhịp nhanh ở giữa sân",
+   "muc_tieu": "Con giữ được đường cầu ngang qua lại với tốc độ nhanh dần.",
+   "khoi_dong": "Chạy tới mốc, ném cầu vào ô rồi chạy về, 6 lượt.",
+   "bai_moi": [
+    "Sau mỗi cú, đưa vợt về trước ngực ngay.",
+    "Đánh vào phía người bên kia, vừa phải, không đánh vào mặt.",
+    "Tay chậm quá thì lùi một bước."
+   ],
+   "luyen": {
+    "ten": "Đếm cầu trong một phút",
+    "lam": [
+     "Hai người đứng cách nhau 4 m, đánh ngang qua lại.",
+     "Đếm số lần chạm cầu trong 1 phút, làm 3 lượt.",
+     "Lượt sau cố hơn số của lượt trước."
+    ]
+   },
+   "xem_lai": "Lượt nào con đếm được nhiều nhất? Nhờ đâu?",
+   "viec_ve_nha": "Đánh cầu vào tường trống, xa cửa kính, 3 lượt.",
+   "hay_nham": "Vợt thõng xuống sau khi đánh. Sửa: đếm thầm “đánh, thu”.",
+   "xong_khi": "Lượt thứ ba nhiều hơn lượt đầu và có ít nhất 8 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Đánh đơn trên cả sân",
+   "muc_tieu": "Con đẩy người kia di chuyển bằng cầu gần và cầu sâu, đúng luật ô giao.",
+   "khoi_dong": "Bước đuổi chạm 4 góc sân rồi về giữa, 3 vòng.",
+   "bai_moi": [
+    "Người giao có điểm chẵn thì đứng ô phải, điểm lẻ thì đứng ô trái.",
+    "Đánh vào chỗ trống, xa người kia.",
+    "Luật thi đấu từ 2027 tính mỗi ván đến 15 điểm; ở nhà chơi 11 cho vừa sức."
+   ],
+   "luyen": {
+    "ten": "Lên sông xuống sông",
+    "lam": [
+     "Chơi nửa sân, chỉ dùng cầu ngắn và cầu cao, thắng thì lên bậc.",
+     "Chơi cả sân một ván 11 điểm.",
+     "Sau ván, mỗi người nói một chỗ trống mình đã thấy."
+    ]
+   },
+   "xem_lai": "Con đánh vào đâu thì người kia khó tới nhất?",
+   "viec_ve_nha": "Đọc điểm thử: 4 điểm đứng ô nào, 7 điểm đứng ô nào.",
+   "hay_nham": "Đứng mãi một góc sau khi đánh. Sửa: đánh xong bước về giữa.",
+   "xong_khi": "Con đứng đúng ô giao ít nhất 8 trên 10 lần giao.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Đánh đôi mà không va nhau",
+   "muc_tieu": "Con chia sân với đồng đội và không vung vợt về phía nhau.",
+   "khoi_dong": "Hai người cầm chung một sợi dây ngắn, cùng bước sang hai bên.",
+   "bai_moi": [
+    "Khi tấn công: một người trước, một người sau. Khi đỡ: đứng hai bên.",
+    "Gọi to “của con” hoặc “của bạn” trước khi đánh.",
+    "Người đứng trước không quay đầu nhìn ra sau; đeo kính bảo hộ nếu có."
+   ],
+   "luyen": {
+    "ten": "Hô là đổi",
+    "lam": [
+     "Không cầu: bố mẹ hô “công” hoặc “thủ”, hai người đổi chỗ đứng.",
+     "Đánh đôi chậm, ai cũng phải gọi trước khi đánh.",
+     "Chơi một ván 11 điểm."
+    ]
+   },
+   "xem_lai": "Khi nào hai người dễ chạm vợt nhất?",
+   "viec_ve_nha": "Vẽ hai cách đứng đôi ra giấy.",
+   "hay_nham": "Cả hai cùng lao vào một quả. Sửa: quy ước quả ở giữa thuộc về người bên thuận tay.",
+   "xong_khi": "Một ván không có lần nào hai vợt chạm nhau.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con chơi trọn một trận và nhìn lại mình đã đi được bao xa.",
+   "khoi_dong": "Con tự chọn và dẫn bài khởi động.",
+   "bai_moi": [
+    "Ôn cách đứng sẵn sàng và bước về giữa.",
+    "Nhắc luật: đọc điểm, giao chéo, đúng ô."
+   ],
+   "luyen": {
+    "ten": "Trận và số đo",
+    "lam": [
+     "Chạy con thoi: hai vạch cách 10 m, đi về đủ 4 lượt, bấm giờ.",
+     "Giao 10 quả ngắn và 10 quả cao, đếm quả đúng đích.",
+     "Chơi trận 2 ván, mỗi ván 11 điểm. Từ 13 tuổi, thử thêm 20 quả đánh cao vào hai góc cuối sân."
+    ]
+   },
+   "xem_lai": "Việc nào con làm được hôm nay mà buổi 1 chưa làm được?",
+   "viec_ve_nha": "Chọn một cú đánh muốn tập tiếp và ghi vào sổ.",
+   "hay_nham": "Chỉ nhìn thắng thua. Sửa: đọc lại số đo cũ của chính con.",
+   "xong_khi": "Con tự đếm điểm hết trận và giao đúng đích ít nhất 12 trên 20 quả.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Shuttle Time, 22 giáo án, Liên đoàn Cầu lông Thế giới",
+   "vai_tro": "chinh",
+   "link": "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "lay_gi": "Thứ tự bài 1–12, độ dài 60 phút, một số kiểu trò chơi."
+  },
+  {
+   "ten": "Trang giáo án Shuttle Time",
+   "vai_tro": "doi_chieu",
+   "link": "https://shuttletime.bwfbadminton.com/?p=382",
+   "lay_gi": "Xác nhận 22 bài, 10 bài đầu cho người mới, 60 phút và được rút ngắn."
+  },
+  {
+   "ten": "Giáo án tiểu học, Liên đoàn Cầu lông Anh",
+   "vai_tro": "doi_chieu",
+   "link": "https://media.yourschoolgames.com/documents/sport-format-resources/Badminton_Primary_FINAL.pdf",
+   "lay_gi": "Trẻ 5–11 tuổi bắt đầu bằng trò tâng, ném, đánh trúng đích; khoảng cách an toàn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Cẩm nang giáo viên Shuttle Time",
+   "link": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf"
+  },
+  {
+   "ten": "Lịch sử cầu lông, Olympics",
+   "link": "https://olympics.com/en/news/indian-badminton-history-rules-players-sport-game"
+  },
+  {
+   "ten": "Chấn thương mắt khi chơi cầu lông, ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2019/04/190415200238.htm"
+  },
+  {
+   "ten": "Cách tính điểm mới, Liên đoàn Cầu lông Thế giới",
+   "link": "https://bwfbadminton.com/news-single/2026/04/26/key-changes-under-the-3x15-scoring-system"
+  }
+ ],
+ "ai_soan": "Lời hướng dẫn, trò chơi, mức đạt, buổi 11 và 14–16, thời gian cho trẻ 7–9 tuổi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Sân phẳng, khô, trên đầu thoáng, xa dây điện, cửa kính và đường xe.",
+   "Các cặp đứng xa nhau, chú ý người thuận tay trái.",
+   "Nhặt ngay cầu rơi trên sân để khỏi giẫm.",
+   "Dây hoặc lưới tự căng phải buộc chắc, dễ thấy, chân cột không gây vấp.",
+   "Khởi động vai và cổ chân; tăng thời gian đánh từ từ.",
+   "Con đã mổ mắt, có bệnh mắt hoặc chỉ nhìn được một mắt thì hỏi bác sĩ trước khi chơi."
+  ],
+  "dung_khi": [
+   "Con đau vai, khuỷu hoặc cổ tay khi vung vợt. Đau kéo dài thì đi khám.",
+   "Con đau, sưng, đi khập khiễng hoặc mệt lả. Không bảo con cố chịu.",
+   "Cầu hoặc vợt trúng mắt: dừng và đưa con đi khám mắt ngay.",
+   "Con bất tỉnh, khó thở, đập đầu mạnh hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Chừa đủ chỗ để vợt không chạm người. Khi đánh đôi nên đeo kính bảo hộ thể thao và không quay đầu nhìn người đứng sau."
+ },
+ "kiem_nguon": "Khóa chính có 22 bài, 60 phút một bài; cấp đầu gồm 10 bài. Giáo án lấy 10 bài đó, thêm 2 bài đánh giữa sân (bài 11, 12) và buổi luật, đánh đôi, kiểm tra; khóa không ghi số buổi mỗi tuần. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

@@ -1,0 +1,636 @@
+{
+ "ma": "GA-HD03-02-mac-dinh-1",
+ "bien_the": "HD03-02:mac_dinh",
+ "ten": "Gõ nhịp, trống và hát, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Cả nhà hoặc một nhóm vỗ, gõ trống hay đồ vật và hát theo bài quen, tập giữ phách và chơi cùng nhau.",
+  "lich_su": "Nhạc sĩ người Hungary Zoltán Kodály, từ năm 1925, chuyển sang giáo dục âm nhạc, dựa vào hát dân ca. Cách dạy của ông nay được dùng ở nhiều nơi.",
+  "vi_sao": "Con tập nghe, chờ đúng lượt và giữ phần của mình trong nhóm. Chỉ cần tay, chân và giọng là chơi được.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Tay, chân; hộp úp, thìa gỗ; trống, thanh phách, lục lạc nếu có.",
+    "choi_voi": "Bố mẹ, anh chị em, bạn."
+   },
+   {
+    "kieu": "Online (khi cần nhạc nền hoặc máy đếm nhịp)",
+    "can": "Điện thoại mở nhạc hoặc máy đếm nhịp, âm lượng vừa.",
+    "choi_voi": "Cùng bố mẹ, từ 6 tuổi."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–5": 6,
+    "6–8": 6,
+    "9–12": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–5": 6,
+    "6–8": 8,
+    "9–12": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–5": 14,
+    "6–8": 16,
+    "9–12": 21
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "3–5": 4,
+    "6–8": 5,
+    "9–12": 6
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Trò ngắn, đổi liên tục; 2 âm trên người; không đòi hát đúng."
+  },
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 35,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Giữ phách cả bài, thay nhau làm người ra hiệu."
+  },
+  {
+   "tu": 9,
+   "den": 12,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 6,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thử hai mẫu nhịp, vừa hát vừa gõ, tự nghĩ mở đầu."
+  }
+ ],
+ "qua_som": "Con làm được bài kiểm tra sớm thì sang chặng sau. Chưa được thì chơi lại với bài chậm thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Tìm phách và giữ phách",
+   "giai_doan": "HD03-02:mac_dinh#1",
+   "muc_tieu": "Con vỗ, giậm đều theo phách của bài quen và vào đúng lượt. Phách là tiếng đập đều như nhịp tim.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Bật một bài con thích, cả nhà cùng giậm chân và hát, đổi người làm đầu.",
+   "xong_khi": "Con giữ phách đều 16 tiếng liền và vào đúng lượt ít nhất 4 trong 5 lần."
+  },
+  {
+   "so": 2,
+   "ten": "Đổi tốc độ và kể chuyện",
+   "giai_doan": "HD03-02:mac_dinh#2",
+   "muc_tieu": "Con tự chọn tốc độ, theo được lúc nhạc đổi nhanh chậm và dùng nó để kể chuyện.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Chơi nhạc dừng: đi theo tốc độ người giữ trống, trống ngừng thì đứng yên.",
+   "xong_khi": "Con đổi đúng tốc độ theo trống hoặc nhạc ít nhất 4 trong 5 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Mẫu nhịp, gõ trên người và hai phần",
+   "giai_doan": "HD03-02:mac_dinh#3",
+   "muc_tieu": "Con gõ lại mẫu nhịp, giữ một mẫu lặp trong khi người khác hát hoặc gõ phách.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Con làm người ra mẫu, cả nhà vỗ lại.",
+   "xong_khi": "Con giữ một mẫu lặp qua hết một đoạn bài hát trong khi người khác hát."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Tim của bài hát",
+   "muc_tieu": "Con vỗ theo tiếng đập đều của một bài quen.",
+   "khoi_dong": "Lắc vai, vươn người, ngân “a” nhẹ 3 lần.",
+   "bai_moi": [
+    "Phách là tiếng đều như tim đập, đi suốt bài.",
+    "Vỗ tay hoặc vỗ đùi theo phách.",
+    "Làm ấm người và giọng trước khi hát."
+   ],
+   "luyen": {
+    "ten": "Đổi chỗ gõ",
+    "lam": [
+     "Chọn một bài thiếu nhi con đã thuộc.",
+     "Bố mẹ hát và vỗ đùi, con làm theo.",
+     "Đổi sang vỗ tay, rồi giậm chân, mỗi kiểu một lượt bài."
+    ]
+   },
+   "xem_lai": "Khi hát to lên, phách có nhanh hơn không?",
+   "viec_ve_nha": "Đặt tay lên ngực nghe tim, rồi gõ đều như thế 20 tiếng.",
+   "hay_nham": "Con vỗ theo từng chữ trong lời. Sửa: cùng giậm chân đi đều trong lúc hát.",
+   "xong_khi": "Con vỗ đều 8 tiếng liền cùng bố mẹ.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đọc đồng dao theo phách",
+   "muc_tieu": "Con vừa đọc vè vừa gõ phách, không cần nhạc.",
+   "khoi_dong": "Vỗ một mẫu ngắn 3 tiếng cho con vỗ lại, làm 5 lần.",
+   "bai_moi": [
+    "Bài đọc có vần cũng có phách, ví dụ “Chi chi chành chành”.",
+    "Đọc to, rõ, gõ mỗi phách một cái.",
+    "Thìa gỗ hoặc hộp úp làm trống được."
+   ],
+   "luyen": {
+    "ten": "Trống hộp đọc vè",
+    "lam": [
+     "Đọc chậm bài đồng dao, chỉ vỗ tay.",
+     "Đọc lại và gõ lên hộp.",
+     "Con gõ một mình, bố mẹ đọc."
+    ]
+   },
+   "xem_lai": "Bài nào dễ gõ hơn, bài hát hay bài vè?",
+   "viec_ve_nha": "Hỏi ông bà một bài đồng dao và tập đọc 2 câu.",
+   "hay_nham": "Con đọc nhanh dần. Sửa: bố mẹ giậm chân đều làm mốc cho cả hai.",
+   "xong_khi": "Con đọc và gõ hết 4 câu mà không bỏ phách quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Chân đi, tay gõ",
+   "muc_tieu": "Con giữ phách khi vừa đi vừa hát.",
+   "khoi_dong": "Đi tại chỗ chậm, đếm 1, 2, 3, 4 bốn lần.",
+   "bai_moi": [
+    "Phách ở chân thì người cũng đi theo.",
+    "Đếm 4 phách rồi mới bắt đầu hát.",
+    "Dừng cùng lúc khi bài hết."
+   ],
+   "luyen": {
+    "ten": "Đoàn tàu nhạc",
+    "lam": [
+     "Đi thành vòng, giậm theo phách.",
+     "Vừa đi vừa hát một bài quen.",
+     "Thêm vỗ tay ở phách 1 của mỗi 4 phách."
+    ]
+   },
+   "xem_lai": "Lúc nào con dễ bị lệch nhất?",
+   "viec_ve_nha": "Đi từ phòng này sang phòng kia theo một bài hát.",
+   "hay_nham": "Con chạy vượt lên trước. Sửa: nắm tay đi cùng một lượt rồi mới buông.",
+   "xong_khi": "Con đi đúng phách hết một đoạn bài và dừng cùng lúc.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Tới lượt con",
+   "muc_tieu": "Con chờ hiệu lệnh rồi mới hát hoặc gõ phần đáp.",
+   "khoi_dong": "Ngân một nốt ngắn, bố mẹ hát trước, con hát lại, 5 lần.",
+   "bai_moi": [
+    "Có bài một người hỏi, người kia đáp.",
+    "Trong lúc chờ vẫn giữ phách bằng chân.",
+    "Nhìn tay ra hiệu để biết lúc vào."
+   ],
+   "luyen": {
+    "ten": "Hỏi đáp",
+    "lam": [
+     "Bố mẹ hát hoặc nói một câu hỏi ngắn theo phách.",
+     "Con đáp một câu dài bằng thế.",
+     "Đổi vai, mỗi người hỏi 5 câu."
+    ]
+   },
+   "xem_lai": "Con biết tới lượt mình nhờ đâu?",
+   "viec_ve_nha": "Chơi hỏi đáp tên món ăn theo phách.",
+   "hay_nham": "Con cướp lời khi chưa hết câu hỏi. Sửa: con giữ tay trên đùi tới khi được chỉ.",
+   "xong_khi": "Con vào đúng lượt ít nhất 4 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nhanh hay chậm",
+   "muc_tieu": "Con nghe và gọi được nhạc nhanh, chậm hay đều.",
+   "khoi_dong": "Đi như rùa rồi đi như đang vội, mỗi kiểu 20 giây.",
+   "bai_moi": [
+    "Tốc độ là phách dày hay thưa.",
+    "Nhạc chậm thì bước dài, nhạc nhanh thì bước ngắn.",
+    "To nhỏ khác với nhanh chậm."
+   ],
+   "luyen": {
+    "ten": "Rùa và thỏ",
+    "lam": [
+     "Bật lần lượt 4 đoạn nhạc nhanh, chậm xen kẽ.",
+     "Con di chuyển như rùa hoặc thỏ và nói “chậm” hay “nhanh”.",
+     "Bố mẹ hát một bài hai lần, con đoán lần nào nhanh hơn."
+    ]
+   },
+   "xem_lai": "Bài nào làm con muốn đi chậm?",
+   "viec_ve_nha": "Tìm một bài nhanh và một bài chậm ở nhà.",
+   "hay_nham": "Con gõ to hơn khi được bảo gõ nhanh. Sửa: gõ nhanh bằng một ngón tay, thật khẽ.",
+   "xong_khi": "Con gọi đúng nhanh, chậm ít nhất 3 trong 4 đoạn.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra: giữ phách",
+   "muc_tieu": "Xem con giữ phách và vỗ lại nhịp tới đâu, thu âm để so sau.",
+   "khoi_dong": "Cả nhà hát một bài và giậm theo.",
+   "bai_moi": [
+    "Hôm nay không học mới, chỉ chơi và ghi lại.",
+    "Thu âm một bài con đã tập.",
+    "Không chê giọng hát của con."
+   ],
+   "luyen": {
+    "ten": "Ba việc để ghi",
+    "lam": [
+     "Con vỗ phách một bài, bố mẹ đếm số tiếng đều liền nhau.",
+     "Bố mẹ vỗ 5 mẫu ngắn, con vỗ lại, đếm số mẫu đúng.",
+     "Thu âm bài hát có gõ và lưu lại ghi ngày."
+    ]
+   },
+   "xem_lai": "Con thích phần nào trong bản thu?",
+   "viec_ve_nha": "Nghe lại bản thu cùng một người nhà.",
+   "hay_nham": "Bố mẹ bắt làm lại nhiều lần cho đẹp. Sửa: thu tối đa 2 lượt và giữ cả hai.",
+   "xong_khi": "Bố mẹ ghi được số phách đều, số mẫu đúng và có một bản thu.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Con chọn tốc độ",
+   "muc_tieu": "Con đặt tốc độ trước và giữ nó suốt một bài.",
+   "khoi_dong": "Gõ chậm 8 phách, gõ nhanh 8 phách.",
+   "bai_moi": [
+    "Trước khi hát, người dẫn đếm 4 tiếng đúng tốc độ muốn hát.",
+    "Cả nhóm vào theo tốc độ đó.",
+    "Cùng một bài có thể hát chậm hoặc nhanh."
+   ],
+   "luyen": {
+    "ten": "Người cầm trịch",
+    "lam": [
+     "Con đếm 4 tiếng chậm, cả nhà hát.",
+     "Con đếm 4 tiếng nhanh, hát lại.",
+     "Con chọn tốc độ thích và giải thích vì sao."
+    ]
+   },
+   "xem_lai": "Hát nhanh thì bài nghe thế nào?",
+   "viec_ve_nha": "Làm người đếm vào cho một bài ru hoặc bài vui.",
+   "hay_nham": "Con đếm một tốc độ rồi hát tốc độ khác. Sửa: giậm chân từ lúc đếm và không dừng.",
+   "xong_khi": "Con giữ được tốc độ mình đếm hết một đoạn.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Trò chơi tay hai tốc độ",
+   "muc_tieu": "Con chơi vỗ tay đôi ở tốc độ chậm rồi vừa.",
+   "khoi_dong": "Vỗ tay mình, vỗ đùi, xen kẽ 8 lần.",
+   "bai_moi": [
+    "Mẫu đôi: vỗ tay mình rồi chạm tay bạn.",
+    "Học chậm trước, chắc rồi mới nhanh.",
+    "Chạm tay nhẹ, không đập mạnh."
+   ],
+   "luyen": {
+    "ten": "Vỗ tay đôi",
+    "lam": [
+     "Tập mẫu chậm không hát.",
+     "Thêm một bài đồng dao.",
+     "Tăng tốc độ một chút sau mỗi lượt đúng."
+    ]
+   },
+   "xem_lai": "Tốc độ nào hai người còn khớp nhau?",
+   "viec_ve_nha": "Dạy mẫu vỗ tay cho một người trong nhà.",
+   "hay_nham": "Con tăng tốc quá sớm nên rối. Sửa: chỉ nhanh hơn khi đã đúng 2 lượt liền.",
+   "xong_khi": "Con vỗ đôi đúng hết một bài ở tốc độ chậm.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Nghe tốc độ đổi",
+   "muc_tieu": "Con nhận ra lúc nhạc đổi tốc độ và đổi bước theo.",
+   "khoi_dong": "Đi theo trống, trống đổi thì đổi bước, 1 phút.",
+   "bai_moi": [
+    "Tốc độ có thể đổi giữa bài.",
+    "Nghe trước, đổi sau.",
+    "Đổi đột ngột khác với đổi từ từ."
+   ],
+   "luyen": {
+    "ten": "Theo tiếng trống",
+    "lam": [
+     "Bố mẹ gõ hộp, đổi tốc độ sau mỗi 8 phách.",
+     "Con giậm theo và giơ tay khi thấy đổi.",
+     "Con cầm trống, bố mẹ đi theo."
+    ]
+   },
+   "xem_lai": "Con nghe ra chỗ đổi bằng cách nào?",
+   "viec_ve_nha": "Tìm trong một bài hát xem có chỗ chậm lại không.",
+   "hay_nham": "Con giữ tốc độ cũ vì đang mải đi. Sửa: đứng lại nghe 4 phách rồi bước tiếp.",
+   "xong_khi": "Con đổi theo trống đúng ít nhất 4 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Nhanh dần, chậm dần",
+   "muc_tieu": "Con tăng và giảm tốc độ từng chút một.",
+   "khoi_dong": "Xoa tay chậm rồi nhanh dần, rồi chậm lại.",
+   "bai_moi": [
+    "Nhanh dần là mỗi phách gần nhau hơn một chút.",
+    "Chậm dần thường dùng để kết bài.",
+    "Cả nhóm nhìn một người dẫn."
+   ],
+   "luyen": {
+    "ten": "Xe lên dốc xuống dốc",
+    "lam": [
+     "Gõ chậm, nhanh dần trong 16 phách.",
+     "Giữ 8 phách rồi chậm dần tới khi dừng.",
+     "Con làm người dẫn một lượt."
+    ]
+   },
+   "xem_lai": "Làm sao để cả nhà dừng cùng lúc?",
+   "viec_ve_nha": "Hát câu cuối một bài chậm dần.",
+   "hay_nham": "Con nhảy ngay từ chậm sang thật nhanh. Sửa: đếm to để con nghe khoảng cách thu lại dần.",
+   "xong_khi": "Con dẫn được một lượt nhanh dần rồi chậm dần, cả nhà dừng cùng lúc.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Kể chuyện bằng nhịp",
+   "muc_tieu": "Con dùng nhanh, chậm, dừng để kể một chuyện 3 đoạn.",
+   "khoi_dong": "Đoán con vật qua tốc độ gõ của bố mẹ, 5 lần.",
+   "bai_moi": [
+    "Mỗi đoạn chuyện có một tốc độ.",
+    "Im lặng cũng là một phần của chuyện.",
+    "Chuyện ngắn: đi, gặp việc, về nhà."
+   ],
+   "luyen": {
+    "ten": "Chuyến đi của mèo",
+    "lam": [
+     "Con chọn 3 việc trong chuyện và tốc độ cho từng việc.",
+     "Bố mẹ kể, con gõ.",
+     "Đổi vai rồi ghép thêm giọng hát hoặc tiếng kêu."
+    ]
+   },
+   "xem_lai": "Đoạn nào nghe rõ nhất?",
+   "viec_ve_nha": "Vẽ 3 tranh cho chuyện của con.",
+   "hay_nham": "Ba đoạn nghe giống nhau. Sửa: cho đoạn này thật chậm, đoạn kia thật nhanh.",
+   "xong_khi": "Con gõ được 3 đoạn khác tốc độ, người nghe phân biệt được.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra: biểu diễn chuyện nhịp",
+   "muc_tieu": "Con biểu diễn chuyện nhịp và đo lại việc vỗ theo.",
+   "khoi_dong": "Con dẫn phần khởi động giọng và tay.",
+   "bai_moi": [
+    "Đo lại hai việc của buổi 6.",
+    "Con từ 6 tuổi có thể thử gõ theo máy đếm nhịp 120 lần mỗi phút trong 30 giây.",
+    "Chỉ so với chính con."
+   ],
+   "luyen": {
+    "ten": "Sân khấu phòng khách",
+    "lam": [
+     "Con kể chuyện nhịp có 3 tốc độ.",
+     "Vỗ lại 5 mẫu ngắn và đếm số mẫu đúng.",
+     "Thu âm, ghi ngày."
+    ]
+   },
+   "xem_lai": "So với lần trước, con làm được thêm gì?",
+   "viec_ve_nha": "Nghe hai bản thu và nói một điều khác.",
+   "hay_nham": "Bố mẹ nhắc lỗi giữa lúc con diễn. Sửa: đợi diễn xong rồi khen một điều cụ thể.",
+   "xong_khi": "Con đổi đủ 3 tốc độ và bố mẹ ghi được số mẫu đúng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Vỗ lại ba mức",
+   "muc_tieu": "Con vỗ lại mẫu dài dần.",
+   "khoi_dong": "Vỗ phách đều 16 tiếng, vừa phải.",
+   "bai_moi": [
+    "Mức 1: nghe rồi vỗ lại, vừa vỗ vừa đọc theo.",
+    "Mức 2: con ra một mẫu cho bố mẹ vỗ lại.",
+    "Mức 3: con ra liền 4 mẫu."
+   ],
+   "luyen": {
+    "ten": "Tiếng vọng",
+    "lam": [
+     "Bố mẹ vỗ mẫu 4 phách, con vỗ lại ngay.",
+     "Đổi vai.",
+     "Lên mức khi đúng 4 trong 5 mẫu."
+    ]
+   },
+   "xem_lai": "Mẫu nào khó nhớ nhất?",
+   "viec_ve_nha": "Vỗ một mẫu cho người thân đoán lại.",
+   "hay_nham": "Con vỗ khi mẫu chưa hết. Sửa: hai tay đặt trên đùi trong lúc nghe.",
+   "xong_khi": "Con vỗ lại đúng 4 trong 5 mẫu ở mức của mình.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Phách và nhịp của lời",
+   "muc_tieu": "Con phân biệt gõ đều với gõ theo từng tiếng trong lời.",
+   "khoi_dong": "Giậm phách một bài vè quen.",
+   "bai_moi": [
+    "Phách đều mãi.",
+    "Nhịp của lời dài ngắn theo từng tiếng.",
+    "Một người giậm phách, một người vỗ theo tiếng."
+   ],
+   "luyen": {
+    "ten": "Chân một kiểu, tay một kiểu",
+    "lam": [
+     "Nói tên món ăn và vỗ mỗi tiếng một cái.",
+     "Bố mẹ giậm phách, con vỗ theo lời.",
+     "Đổi vai; con lớn tự làm cả chân và tay."
+    ]
+   },
+   "xem_lai": "Vỗ theo lời khác phách ở chỗ nào?",
+   "viec_ve_nha": "Vỗ tên từng người trong nhà.",
+   "hay_nham": "Tay con quay về gõ đều theo chân. Sửa: nói to lời trong lúc vỗ.",
+   "xong_khi": "Con vỗ theo lời đúng hết 4 câu trong khi người khác giữ phách.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Bộ trống trên người",
+   "muc_tieu": "Con gõ được mẫu có 2–4 âm khác nhau trên người.",
+   "khoi_dong": "Xoa tay, vỗ vai, vỗ đùi, giậm chân nhẹ.",
+   "bai_moi": [
+    "Bốn âm: giậm chân, vỗ đùi, vỗ tay, vỗ ngực nhẹ.",
+    "Học mẫu từ dưới lên: giậm, giậm, vỗ.",
+    "Con 3–5 tuổi chỉ cần 2 âm."
+   ],
+   "luyen": {
+    "ten": "Xếp âm thành mẫu",
+    "lam": [
+     "Bố mẹ làm mẫu 2 âm, con làm theo.",
+     "Tăng lên 3–4 âm theo tuổi.",
+     "Con tự xếp một mẫu và đặt tên."
+    ]
+   },
+   "xem_lai": "Âm nào nghe trầm, âm nào nghe sáng?",
+   "viec_ve_nha": "Gõ mẫu của con lên bàn hoặc hộp.",
+   "hay_nham": "Con đập mạnh đến đỏ da. Sửa: chơi trò gõ thì thầm.",
+   "xong_khi": "Con làm đúng mẫu của mình 4 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Mẫu lặp không ngừng",
+   "muc_tieu": "Con giữ một mẫu ngắn lặp lại nhiều lần.",
+   "khoi_dong": "Ôn mẫu của buổi trước 4 lần.",
+   "bai_moi": [
+    "Mẫu lặp là một đoạn ngắn gõ đi gõ lại.",
+    "Nói thầm một câu ngắn để giữ mẫu.",
+    "Bắt đầu và dừng theo hiệu tay."
+   ],
+   "luyen": {
+    "ten": "Máy nhịp của con",
+    "lam": [
+     "Chọn mẫu 4 phách có một chỗ nghỉ.",
+     "Lặp 4 lần, rồi 8 lần.",
+     "Bố mẹ hát trong lúc con lặp mẫu."
+    ]
+   },
+   "xem_lai": "Điều gì làm con bị cuốn theo bài hát?",
+   "viec_ve_nha": "Lặp mẫu theo một bài đang bật.",
+   "hay_nham": "Con bỏ chỗ nghỉ. Sửa: xòe hai tay ra ở chỗ nghỉ.",
+   "xong_khi": "Con lặp mẫu 8 lần liền không đứt.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Hai phần cùng lúc",
+   "muc_tieu": "Con giữ phần mình khi người khác làm phần khác.",
+   "khoi_dong": "Hát một bài quen, con gõ phách.",
+   "bai_moi": [
+    "Nhóm một giữ phách, nhóm hai gõ mẫu lặp.",
+    "Người thứ ba hoặc loa nhỏ giữ bài hát.",
+    "Nghe nhau và giữ tiếng vừa phải."
+   ],
+   "luyen": {
+    "ten": "Ban nhạc nhà mình",
+    "lam": [
+     "Bố mẹ gõ phách, con gõ mẫu lặp.",
+     "Đổi vai.",
+     "Thêm bài hát; con 9 tuổi trở lên thử vừa hát vừa gõ."
+    ]
+   },
+   "xem_lai": "Con làm gì để không bị kéo theo người kia?",
+   "viec_ve_nha": "Chọn bài cho buổi diễn và tập mở đầu.",
+   "hay_nham": "Hai người cùng quay về một mẫu. Sửa: đứng xa nhau một chút và nhìn tay mình.",
+   "xong_khi": "Hai phần giữ được hết một đoạn bài.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra: buổi diễn cả nhà",
+   "muc_tieu": "Con cùng cả nhà diễn một bài có hát, phách và mẫu lặp.",
+   "khoi_dong": "Con dẫn phần khởi động và đếm vào.",
+   "bai_moi": [
+    "Bài đã tập, không thêm mới.",
+    "Con chọn vai: gõ, hát hoặc ra hiệu.",
+    "So bản thu này với bản ở buổi 6."
+   ],
+   "luyen": {
+    "ten": "Diễn và nghe lại",
+    "lam": [
+     "Diễn một lượt có mở đầu và kết thúc.",
+     "Con vỗ lại 5 mẫu, đếm số đúng.",
+     "Thu âm, cùng nghe, mỗi người nói một điều thích."
+    ]
+   },
+   "xem_lai": "Con muốn tập bài nào tiếp?",
+   "viec_ve_nha": "Gửi bản thu cho ông bà nếu con muốn.",
+   "hay_nham": "Ép con hát một mình khi con ngại. Sửa: cho con làm người gõ hoặc ra hiệu.",
+   "xong_khi": "Con giữ phần của mình hết bài và bố mẹ ghi được số mẫu đúng.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Feeling the pulse and changing the tempo, Oak National Academy",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/curriculum/music-primary/units/music-and-movement-feeling-the-pulse-and-changing-the-tempo",
+   "lay_gi": "Thứ tự 6 bài: tìm phách, giữ phách khi hát và chơi, nhanh chậm, chọn tốc độ, đổi tốc độ, kể chuyện."
+  },
+  {
+   "ten": "Charanga Activity Manual",
+   "vai_tro": "doi_chieu",
+   "link": "https://files.schudio.com/hodge-hill-primary-school/files/documents/Charanga_Activity_Manual.pdf",
+   "lay_gi": "Vỗ lại ba mức, gõ trên người, mỗi đợt 6 tuần quanh bài hát."
+  },
+  {
+   "ten": "Body percussion tuần 1, Rooks Nest Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.rooksnestacademy.co.uk/wp-content/uploads/2021/02/Year-4-5-body-percussion-week-1.pdf",
+   "lay_gi": "Phân biệt phách và nhịp, mẫu lặp, chia nhóm."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Bài 1 của khóa chính, Oak National Academy",
+   "link": "https://www.thenational.academy/teachers/programmes/music-primary-ks1/units/music-and-movement-feeling-the-pulse-and-changing-the-tempo/lessons/feeling-the-pulse-in-songs-and-chants"
+  },
+  {
+   "ten": "Di sản phương pháp Kodály, Viện Hàn lâm Khoa học Hungary",
+   "link": "https://mta.hu/english/the-heritage-of-the-kodaly-method-107290"
+  },
+  {
+   "ten": "Bảo vệ thính giác cho con, NIDCD",
+   "link": "https://www.nidcd.nih.gov/health/protect-your-childs-hearing"
+  }
+ ],
+ "ai_soan": "Cách tách 6 bài thành 12 buổi, cả 6 buổi chặng 3, bài đồng dao và trò chơi, số phút, số tuần, mức đạt.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Phải nói rất to mới nghe được nhau là quá ồn: giảm tiếng hoặc ra xa.",
+   "Không gõ, thổi hay hét sát tai người khác.",
+   "Gõ lâu bằng trống lớn thì đeo chụp tai chống ồn cỡ trẻ em.",
+   "Hát giọng thoải mái, không gào.",
+   "Đủ chỗ đứng, không vướng đồ dễ vỡ."
+  ],
+  "dung_khi": [
+   "Con ù tai, đau tai hoặc nghe không rõ: ngừng ngay, nghỉ chỗ yên. Không hết thì đi khám.",
+   "Con đau cổ tay, vai: ngừng gõ.",
+   "Con khàn hoặc đau họng: ngừng hát, uống nước, nghỉ giọng. Khàn kéo dài thì đi khám."
+  ],
+  "ghi_chu": "Gõ và hát vừa phải để giữ tai và giọng. Trẻ nhỏ không cầm hạt rời; lục lạc tự làm phải dán kín nắp."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài cho trẻ 5–6 tuổi, trang công khai ghi tên bài, không ghi số phút; tài liệu đầy đủ chỉ mở ở Anh. Mỗi bài tách 2 buổi, rồi nối chặng 3 theo hai nguồn đối chiếu. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

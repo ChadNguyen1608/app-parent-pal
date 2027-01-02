@@ -14,6 +14,9 @@ Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua,
 - Mỗi chặng có ít nhất một bài kiểm tra.
 - Chỉ lấy thứ tự chủ đề và thời lượng, không chép bài của khóa. Phần AI soạn thêm phải ghi rõ trong `ai_soan`.
 - Có bài tập đúng sai (thế cờ, phép tính) thì kiểm bằng máy trước khi đưa vào.
+- Mỗi giáo án (trừ cờ vua) có mục `An toàn`: một ghi chú chính, `Luôn nhớ`, `Dừng lại khi`. Môn có huấn luyện viên thì ghi phần nào chỉ tập ở lớp.
+- Mỗi chặng có `Xong chặng khi`. Mỗi buổi có `Việc về nhà` (cờ vua dùng `Câu đố về nhà`).
+- Mục Nguồn có `Kiểm nguồn`: khóa chính có gì, thiếu gì, ai đã mở lại. Chưa tìm được khóa chia buổi thì nói thẳng ở đây.
 
 ## Bước 3. Chỉnh thời gian trong kho
 
@@ -21,6 +24,7 @@ Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua,
 - Các nguồn lệch nhau thì ghi khoảng, không chọn đại một số.
 - Sửa giai đoạn trong Excel biến thể – giai đoạn cho khớp, rồi chạy `excel-to-json.py --write`.
 - Con qua bài kiểm tra sớm thì sang chặng sau luôn.
+- **Chờ duyệt (D-136):** giáo án mới để `khung_trang_thai: nhap`. Bộ xếp lịch bỏ qua giáo án nháp, nên lịch chưa đổi. Chủ sản phẩm duyệt thì đổi thành `da_duyet` và sửa giai đoạn trong Excel cho khớp, cùng một PR.
 
 ## Bước 4. Lưu file (D-134, D-135)
 
@@ -51,8 +55,9 @@ Bài test mới: chép một file cùng loại trong `assessment/` (xem cột Lo
 | `tong_quan` | Là gì, lịch sử, vì sao nên chơi, dụng cụ offline và online, chơi với ai |
 | `khung_buoi` | Các phần của một buổi và số phút theo tuổi |
 | `thoi_gian` | Theo tuổi: phút một buổi, phút ít nhất, tuần mỗi chặng, buổi học và buổi chơi mỗi tuần. Thuật toán đọc trường này (QD-93) |
-| `chang` | Các chặng, khớp 1–1 với giai đoạn trong kho |
+| `an_toan` | `ghi_chu`, `luon_nho`, `dung_khi` |
+| `chang` | Các chặng; khi đã duyệt thì khớp 1–1 với giai đoạn trong kho |
 | `buoi` | Nội dung từng buổi. Hiển thị mỗi buổi một tab, sau tab Tổng quan |
-| `khoa_hoc`, `nguon_khac` | Nguồn, kèm lấy gì từ nguồn đó |
+| `khoa_hoc`, `nguon_khac`, `kiem_nguon` | Nguồn, lấy gì từ nguồn đó, đã kiểm tới đâu |
 
 Kiểm: `python3 ai-data-gen/kiem-giao-an.py` (chạy trong CI).

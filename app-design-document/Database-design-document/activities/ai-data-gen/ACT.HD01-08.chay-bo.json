@@ -1,0 +1,558 @@
+{
+ "ma": "GA-HD01-08-mac-dinh-1",
+ "bien_the": "HD01-08:mac_dinh",
+ "ten": "Chạy bộ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con chạy chậm, đều, mệt thì đi bộ rồi chạy tiếp. Cấp này đi từ chạy 1 phút xen đi 1 phút tới chạy liền 5 phút mỗi đoạn.",
+  "lich_su": "Chạy đã có từ lâu, còn chạy chậm để rèn sức được huấn luyện viên Arthur Lydiard ở New Zealand phổ biến vào thập niên 1960.",
+  "vi_sao": "Con tập bền sức, biết nghe hơi thở và tự chỉnh tốc độ. Chạy chỉ cần đôi giày và một chỗ an toàn.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giày vừa chân đế êm, bình nước, đồng hồ bấm giờ, vài vật đánh dấu đường.",
+    "choi_voi": "Bố mẹ chạy cùng, nhóm bạn cùng tốc độ, hoặc con chạy ở chỗ bố mẹ nhìn thấy."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 8,
+    "11–18": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 4,
+    "11–18": 5
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 17,
+    "11–18": 22
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "8–10": 6,
+    "11–18": 8
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 35,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm theo số vòng dành cho con 8–10 tuổi. Được đi bộ bất cứ lúc nào."
+  },
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự nói kế hoạch và tự ghi. Giữa hai buổi chạy nghỉ ít nhất một ngày."
+  }
+ ],
+ "qua_som": "Con thấy buổi chạy nhẹ nhàng hai lần liền thì có thể sang chặng sau sớm, nhưng vẫn giữ mức tăng nhỏ.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chạy xen đi bộ",
+   "giai_doan": "HD01-08:mac_dinh#1",
+   "muc_tieu": "Con chạy xen đi bộ trọn buổi và tự chậm lại khi hụt hơi.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Trò đuổi bắt hoặc “đứng hình” 15–20 phút, chạy ngắn và nghỉ thoải mái.",
+   "xong_khi": "Con chạy hết 12 phút (con 8–10 tuổi: 8 phút), được đi bộ, và nói được mình đã đi bao nhiêu vòng."
+  },
+  {
+   "so": 2,
+   "ten": "Chạy được đoạn dài",
+   "giai_doan": "HD01-08:mac_dinh#2",
+   "muc_tieu": "Con chạy liền 5 phút mỗi đoạn và giữ được tốc độ đều.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Đi công viên, chạy chơi tự do xen đi bộ, để con chọn đường.",
+   "xong_khi": "Con chạy liền 5 phút hai lần trong một buổi và làm lại bài đếm vòng."
+  },
+  {
+   "so": 3,
+   "ten": "Tự chia sức",
+   "giai_doan": "HD01-08:mac_dinh#3",
+   "muc_tieu": "Con tự chọn tốc độ cho quãng đường và nói được vì sao.",
+   "buoi": [
+    13,
+    16
+   ],
+   "buoi_choi": "Con làm người dẫn đường cho cả nhà trong một buổi chạy xen đi bộ.",
+   "xong_khi": "Con chạy xen đi bộ 5 phút và 1 phút đủ 3 lần và đo xong bài 5 phút."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Một phút chạy, một phút đi",
+   "muc_tieu": "Con biết tốc độ vừa sức: đang chạy vẫn nói được một câu.",
+   "khoi_dong": "Đi bộ nhanh 3 phút, xoay hông, gối, cổ chân, rồi đá chân nhẹ.",
+   "bai_moi": [
+    "Chạy chậm hơn con nghĩ. Vừa chạy vừa đọc được một câu là đúng.",
+    "Hụt hơi thì đi bộ, không cần xin phép."
+   ],
+   "luyen": {
+    "ten": "Chạy 1, đi 1",
+    "lam": [
+     "Chạy 1 phút, đi 1 phút.",
+     "Lặp 8 vòng; con từ 11 tuổi lặp 10 vòng.",
+     "Giữa chừng bố mẹ hỏi con một câu để thử hơi."
+    ]
+   },
+   "xem_lai": "Vòng nào con thấy dễ thở nhất?",
+   "viec_ve_nha": "Đi bộ nhanh 10 phút cùng cả nhà.",
+   "hay_nham": "Lao nhanh vòng đầu rồi đuối. Sửa: bố mẹ chạy trước, giữ tốc độ chậm cho con theo.",
+   "xong_khi": "Con đi hết các vòng, vẫn đứng và nói chuyện bình thường.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Lấy số ban đầu",
+   "muc_tieu": "Ghi một con số để sau này con so với chính mình.",
+   "khoi_dong": "Đi bộ nhanh 5 phút, nâng gối và gót chạm mông nhẹ mỗi kiểu 20 mét.",
+   "bai_moi": [
+    "Chia sức: nửa đầu chậm, nửa sau mới nhanh hơn nếu còn hơi.",
+    "Con từ 10 tuổi: đi hết 1,6 km, chạy hoặc đi tùy sức, bấm giờ.",
+    "Con 8–9 tuổi: chạy 5 phút, mệt thì đi, ghi số mét."
+   ],
+   "luyen": {
+    "ten": "Đo tùy sức",
+    "lam": [
+     "Đánh dấu vạch xuất phát và đo chiều dài một vòng.",
+     "Con chạy theo bài đúng tuổi, bố mẹ đếm vòng.",
+     "Đi bộ 5 phút rồi ghi số kèm ngày và thời tiết."
+    ]
+   },
+   "xem_lai": "Con đã đi bộ ở đoạn nào?",
+   "viec_ve_nha": "Kể cho người trong nhà số hôm nay.",
+   "hay_nham": "Coi đây là cuộc đua. Sửa: nói trước đây chỉ là số bắt đầu, đi bộ vẫn tính.",
+   "xong_khi": "Có một số đã ghi và con không kiệt sức.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Chạy dài hơn một chút",
+   "muc_tieu": "Con chạy 2–3 phút liền với dáng thoải mái.",
+   "khoi_dong": "Đi bộ 4 phút, rồi chơi oẳn tù tì đuổi bắt: ai thua chạy tới vạch và quay lại.",
+   "bai_moi": [
+    "Nhìn về trước khoảng vài mét, vai thả lỏng.",
+    "Tay đánh sát thân, bàn tay không nắm chặt."
+   ],
+   "luyen": {
+    "ten": "Bậc 2 và 3 phút",
+    "lam": [
+     "Chạy 2 phút, đi 1 phút.",
+     "Chạy 3 phút, đi 1 phút.",
+     "Làm 2 vòng; con từ 11 tuổi làm 3 vòng."
+    ]
+   },
+   "xem_lai": "Lúc mệt thì vai con thế nào?",
+   "viec_ve_nha": "Đứng trước gương đánh tay như khi chạy 1 phút.",
+   "hay_nham": "Bước quá dài, gót nện xuống. Sửa: bước ngắn hơn, chân đặt gần dưới người.",
+   "xong_khi": "Con chạy trọn đoạn 3 phút ít nhất một lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Chạy theo bộ bài",
+   "muc_tieu": "Con thử nhiều kiểu di chuyển mà vẫn vừa sức.",
+   "khoi_dong": "Đi bộ, chạy lùi chậm nơi trống, bước ngang mỗi kiểu 1 phút.",
+   "bai_moi": [
+    "Mỗi lá bài là một việc: ví dụ cơ chạy một vòng, rô đi nhanh, chuồn chạy chân sáo, bích bước ngang.",
+    "Số trên lá không cần đúng từng mét, chơi cho vui."
+   ],
+   "luyen": {
+    "ten": "Rút bài và chạy",
+    "lam": [
+     "Cùng con đặt luật cho bốn chất bài.",
+     "Rút lá nào làm việc đó, xong rút lá mới.",
+     "Sau mỗi 5 lá nghỉ uống nước."
+    ]
+   },
+   "xem_lai": "Chất nào làm con thở gấp nhất?",
+   "viec_ve_nha": "Con nghĩ thêm một việc cho bộ bài lần sau.",
+   "hay_nham": "Thi xem ai xong trước. Sửa: cả nhà đi cùng tốc độ người chậm nhất.",
+   "xong_khi": "Con chơi liền hết thời gian, chỉ nghỉ khi đổi lá.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Ba tốc độ",
+   "muc_tieu": "Con phân biệt được chạy, chạy rất chậm và đi.",
+   "khoi_dong": "Đi bộ 4 phút, rồi chơi “đóng băng” đuổi bắt 3 phút.",
+   "bai_moi": [
+    "Tốc độ một: chạy vừa. Tốc độ hai: chạy nhẹ như lắc lư. Tốc độ ba: đi.",
+    "Tự đổi số theo hơi thở, đó là cách giữ sức."
+   ],
+   "luyen": {
+    "ten": "Vòng ba số",
+    "lam": [
+     "Chạy 1 phút, chạy nhẹ 1 phút, đi 1 phút.",
+     "Lặp 5 vòng; con từ 11 tuổi lặp 7 vòng.",
+     "Vòng cuối con tự hô đổi tốc độ."
+    ]
+   },
+   "xem_lai": "Con thích tốc độ nào để nghỉ?",
+   "viec_ve_nha": "Đi bộ nhanh, cứ qua mỗi cột đèn thì đổi tốc độ, trong 5 phút.",
+   "hay_nham": "Tốc độ hai vẫn chạy y như tốc độ một. Sửa: bảo con thử vừa chạy vừa hát một câu.",
+   "xong_khi": "Con đổi đúng ba tốc độ mà không cần nhắc ở hai vòng cuối.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: đếm vòng",
+   "muc_tieu": "Đếm số vòng con đi được trong thời gian cố định.",
+   "khoi_dong": "Đi bộ nhanh 5 phút, đá chân nhẹ, chạy thử một vòng chậm.",
+   "bai_moi": [
+    "Đặt vòng có 4 vật đánh dấu, nhớ chỗ đặt để lần sau làm y như cũ.",
+    "Thời gian: 12 phút; con 8–10 tuổi 8 phút. Được đi bộ."
+   ],
+   "luyen": {
+    "ten": "Đếm vòng",
+    "lam": [
+     "Con chạy, bố mẹ đếm vòng và vật đánh dấu gần nhất khi hết giờ.",
+     "Đi chậm 5 phút.",
+     "Ghi số vòng, chiều dài vòng, ngày."
+    ]
+   },
+   "xem_lai": "Con đã giữ sức thế nào?",
+   "viec_ve_nha": "Vẽ sơ đồ đường chạy để lần sau đặt lại.",
+   "hay_nham": "Đặt đường khác đi ở lần sau nên không so được. Sửa: chụp ảnh chỗ đặt vật đánh dấu.",
+   "xong_khi": "Con đi hết thời gian và có số vòng đã ghi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Năm phút liền",
+   "muc_tieu": "Con chạy 5 phút không dừng.",
+   "khoi_dong": "Đi bộ 5 phút, nâng gối, gót chạm mông, xoay hông.",
+   "bai_moi": [
+    "Bắt đầu đoạn 5 phút chậm hơn buổi trước.",
+    "Thở đều bằng cả mũi và miệng."
+   ],
+   "luyen": {
+    "ten": "Năm và một",
+    "lam": [
+     "Chạy 5 phút, đi 1 phút.",
+     "Lặp 3 lần; con từ 11 tuổi lặp 4 lần.",
+     "Đoạn cuối mệt thì đổi thành 3 phút."
+    ]
+   },
+   "xem_lai": "Phút nào trong đoạn là khó nhất?",
+   "viec_ve_nha": "Giãn nhẹ bắp chân và đùi 3 phút.",
+   "hay_nham": "Nhìn đồng hồ liên tục. Sửa: bố mẹ giữ giờ, con nghĩ về cảnh trên đường.",
+   "xong_khi": "Con chạy trọn ít nhất hai đoạn 5 phút.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Đoàn tàu đổi đầu",
+   "muc_tieu": "Con chạy cùng người khác và đổi tốc độ trong chốc lát.",
+   "khoi_dong": "Đi bộ 4 phút, nhảy dây hoặc bật nhẹ tại chỗ 2 phút.",
+   "bai_moi": [
+    "Cả nhà chạy chậm thành một hàng.",
+    "Người cuối tăng tốc nhẹ lên đầu hàng rồi giữ tốc độ chậm."
+   ],
+   "luyen": {
+    "ten": "Đoàn tàu",
+    "lam": [
+     "Chạy đoàn tàu 5 phút, đi 2 phút.",
+     "Làm 2 lượt; con từ 11 tuổi làm 3 lượt.",
+     "Lượt cuối để con làm đầu tàu."
+    ]
+   },
+   "xem_lai": "Làm đầu tàu thì con phải để ý điều gì?",
+   "viec_ve_nha": "Rủ một người trong nhà đi bộ 10 phút.",
+   "hay_nham": "Người lên đầu chạy quá nhanh làm cả hàng đuối. Sửa: chỉ nhanh đủ để vượt qua.",
+   "xong_khi": "Con làm đầu tàu một lượt mà cả hàng vẫn theo được.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đường hình cánh bướm",
+   "muc_tieu": "Con đổi tốc độ theo từng đoạn đường.",
+   "khoi_dong": "Đi hết đường hình cánh bướm một lần để thuộc đường.",
+   "bai_moi": [
+    "Xếp hai vòng tam giác chung một đỉnh ở giữa, như hai cánh bướm.",
+    "Một cánh chạy chậm, một cánh đi, đoạn giữa chạy nhanh hơn."
+   ],
+   "luyen": {
+    "ten": "Bay hai cánh",
+    "lam": [
+     "Chạy theo một chiều đã chọn, 15 phút.",
+     "Con từ 11 tuổi chạy 18–20 phút.",
+     "Nghỉ uống nước giữa chừng."
+    ]
+   },
+   "xem_lai": "Đoạn nhanh con giữ được bao lâu?",
+   "viec_ve_nha": "Con tự vẽ một đường chạy mới.",
+   "hay_nham": "Chạy ngược chiều nhau nên đâm vào nhau. Sửa: vẽ mũi tên, mọi người cùng chiều.",
+   "xong_khi": "Con đi đúng ba tốc độ trên đúng đoạn.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Đi xa không bấm giờ",
+   "muc_tieu": "Con đi được quãng dài hơn mọi buổi trước.",
+   "khoi_dong": "Đi bộ nhanh 5 phút, đá chân, xoay cổ chân.",
+   "bai_moi": [
+    "Quãng hôm nay: 2 km với con 8–10 tuổi, 3,2 km từ 11 tuổi.",
+    "Không bấm giờ. Đi bộ lúc nào cũng được."
+   ],
+   "luyen": {
+    "ten": "Chuyến đi dài",
+    "lam": [
+     "Chọn đường mát, có chỗ nghỉ.",
+     "Chạy chậm, cứ thấy hụt hơi thì đi.",
+     "Đến nửa đường uống nước."
+    ]
+   },
+   "xem_lai": "Con chia quãng đường trong đầu thế nào?",
+   "viec_ve_nha": "Uống nước, đi ngủ đúng giờ tối nay.",
+   "hay_nham": "Cố chạy hết khi đã đau chân. Sửa: đau thì đi bộ hoặc dừng, quãng đường không quan trọng hơn chân.",
+   "xong_khi": "Con về tới đích bằng chạy hoặc đi.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Tiếp sức chuyển bóng",
+   "muc_tieu": "Con chạy nhanh đoạn ngắn rồi nghỉ.",
+   "khoi_dong": "Chạy chậm 4 phút, rồi tăng dần tốc độ trong 3 đoạn 20 mét.",
+   "bai_moi": [
+    "Đoạn ngắn được chạy nhanh hơn, nhưng giữa các lượt phải nghỉ.",
+    "Giữ vật chuyền (bóng nhỏ, cuộn tất) trong tay, không ném."
+   ],
+   "luyen": {
+    "ten": "Năm chặng 50 mét",
+    "lam": [
+     "Hai người đứng cách nhau 50 mét.",
+     "Chạy mang bóng sang, trao tay, người kia chạy về.",
+     "Làm 5 lượt mỗi người, nghỉ khi chờ."
+    ]
+   },
+   "xem_lai": "Lượt nào con chạy thấy nhẹ nhất?",
+   "viec_ve_nha": "Giãn đùi sau và bắp chân 3 phút.",
+   "hay_nham": "Chạy hết tốc khi chưa khởi động. Sửa: luôn làm 3 đoạn tăng dần trước.",
+   "xong_khi": "Con chạy đủ 5 lượt, lượt cuối không chậm đi nhiều.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: đếm vòng lần hai",
+   "muc_tieu": "So số vòng với buổi 6.",
+   "khoi_dong": "Giống buổi 6: đi nhanh 5 phút, chạy thử một vòng.",
+   "bai_moi": [
+    "Đặt đường y như buổi 6, cùng giờ trong ngày nếu được.",
+    "Chỉ so với số của con lần trước."
+   ],
+   "luyen": {
+    "ten": "Đếm vòng lần hai",
+    "lam": [
+     "Chạy 12 phút, con 8–10 tuổi 8 phút.",
+     "Đi chậm 5 phút.",
+     "Ghi số mới cạnh số cũ."
+    ]
+   },
+   "xem_lai": "Lần này con làm gì khác?",
+   "viec_ve_nha": "Dán tờ ghi số lên chỗ con thấy.",
+   "hay_nham": "Buồn vì số không tăng. Sửa: hỏi giấc ngủ, trời nóng không, và khen con đi hết.",
+   "xong_khi": "Con đi hết thời gian và đã chạy liền 5 phút ít nhất một lần trong buổi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Thang nước rút",
+   "muc_tieu": "Con tăng tốc có kiểm soát rồi chậm lại.",
+   "khoi_dong": "Chạy chậm 5 phút, đá chân, 2 đoạn tăng tốc nhẹ.",
+   "bai_moi": [
+    "Chạy nhanh 10 giây, đi 30 giây; rồi 20 giây, đi 40 giây.",
+    "Nhanh nghĩa là mạnh hơn thường, không phải liều mạng."
+   ],
+   "luyen": {
+    "ten": "Leo thang",
+    "lam": [
+     "Nhanh 10, 20, 30 giây, xen đi bộ gấp đôi hoặc hơn.",
+     "Xuống thang 30, 20, 10 giây.",
+     "Con từ 11 tuổi làm thêm một lượt."
+    ]
+   },
+   "xem_lai": "Giữ được tốc độ tới bậc mấy?",
+   "viec_ve_nha": "Đi bộ thư giãn 10 phút vào ngày nghỉ.",
+   "hay_nham": "Dừng phắt sau đoạn nhanh. Sửa: chậm dần rồi mới đi.",
+   "xong_khi": "Con làm hết thang mà không đoạn nào bỏ dở.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Chạy quãng của mình",
+   "muc_tieu": "Con tự lên kế hoạch chia sức cho 1,6 km.",
+   "khoi_dong": "Đi nhanh 5 phút, chạy chậm 2 phút, đá chân.",
+   "bai_moi": [
+    "Trước khi chạy con nói: đoạn nào chạy, đoạn nào đi.",
+    "Con 8–9 tuổi chọn 1 km."
+   ],
+   "luyen": {
+    "ten": "Nói rồi làm",
+    "lam": [
+     "Con nói kế hoạch.",
+     "Chạy theo kế hoạch, bố mẹ bấm giờ.",
+     "Đi chậm, so lại kế hoạch với việc đã làm."
+    ]
+   },
+   "xem_lai": "Kế hoạch sai ở đâu, lần sau đổi gì?",
+   "viec_ve_nha": "Ghi lại một điều muốn đổi.",
+   "hay_nham": "Bố mẹ lập kế hoạch thay con. Sửa: hỏi con và để con quyết tốc độ, miễn an toàn.",
+   "xong_khi": "Con nói được kế hoạch trước và làm theo phần lớn.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Vừa chạy vừa trò chuyện",
+   "muc_tieu": "Con giữ tốc độ nói chuyện được suốt đoạn.",
+   "khoi_dong": "Đi bộ 5 phút, xoay khớp, đá chân.",
+   "bai_moi": [
+    "Mỗi nửa vòng một người kể, người kia nghe.",
+    "Không nói nổi nghĩa là đang quá nhanh."
+   ],
+   "luyen": {
+    "ten": "Hai người một câu chuyện",
+    "lam": [
+     "Chạy cạnh nhau, kể chuyện tuần này.",
+     "Đổi người kể sau mỗi nửa vòng.",
+     "Xen đi bộ khi cần."
+    ]
+   },
+   "xem_lai": "Tốc độ nào con vừa chạy vừa kể được lâu?",
+   "viec_ve_nha": "Nghĩ câu hỏi muốn hỏi bố mẹ lần chạy sau.",
+   "hay_nham": "Người lớn hỏi toàn chuyện học hành, điểm số. Sửa: để con chọn đề tài.",
+   "xong_khi": "Con kể trọn một chuyện trong khi chạy.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con cho thấy mình chạy đều và đo bài 5 phút.",
+   "khoi_dong": "Đi nhanh 5 phút, xoay khớp, chạy thử 1 phút.",
+   "bai_moi": [
+    "Bài 5 phút: đường phẳng có đánh dấu, mệt thì đi, ghi số mét.",
+    "Sau đó chạy xen đi bộ nhẹ để kết thúc."
+   ],
+   "luyen": {
+    "ten": "Đo và chạy nhẹ",
+    "lam": [
+     "Chạy 5 phút, ghi số mét.",
+     "Đi bộ tới khi thở bình thường.",
+     "Chạy 5 phút đi 1 phút 3 lần; con 8–10 tuổi 2 lần."
+    ]
+   },
+   "xem_lai": "So với buổi đầu, con thấy chạy khác thế nào?",
+   "viec_ve_nha": "Con đặt một đích cho 4 tuần tới.",
+   "hay_nham": "Chạy quá sức để có số đẹp. Sửa: nhắc dừng khi đau ngực, khó thở, chóng mặt.",
+   "xong_khi": "Có số mét đã ghi và con đi hết buổi, thở lại bình thường sau vài phút.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Running Club Resource Guide, Healthy Kids Club (UCHealth)",
+   "vai_tro": "chinh",
+   "link": "https://www.uchealth.org/wp-content/uploads/2017/08/COMHEA-HKC-Running-Club-Resouce-Guide.pdf",
+   "lay_gi": "Thứ tự 16 buổi, 45 phút một buổi, bài đếm vòng buổi 6 và 12."
+  },
+  {
+   "ten": "Kế hoạch 5 km cho trẻ 9–12 tuổi, Active for Life",
+   "vai_tro": "doi_chieu",
+   "link": "https://activeforlife.com/content/uploads/english/AfL-5km-kids-fun-run-training-plan.pdf",
+   "lay_gi": "Tăng dần đoạn chạy xen đi bộ, khởi động 5 phút, thả lỏng."
+  },
+  {
+   "ten": "Couch to 5K, NHS",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/",
+   "lay_gi": "Nghỉ một ngày giữa các buổi chạy; người mới chạy từng đoạn 1 phút."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lịch sử chạy bộ, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Jogging"
+  },
+  {
+   "ten": "Phòng chấn thương do tập quá sức, HealthyChildren",
+   "link": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx"
+  },
+  {
+   "ten": "Bệnh do nóng khi vận động, HealthyChildren",
+   "link": "https://healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Exercise-Related-Heat-Illness.aspx"
+  },
+  {
+   "ten": "An toàn cho người đi bộ, HealthyChildren",
+   "link": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/pedestrian-safety-tips-for-families.aspx"
+  }
+ ],
+ "ai_soan": "Số vòng và quãng cho con 8–10 tuổi, mức đạt, cách dạy ở nhà do AI soạn. Bậc nhanh chậm ở buổi 13, các câu hỏi và việc về nhà cũng vậy.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chạy ở sân trường, công viên, đường chạy hoặc đường ít xe. Người lớn ở gần và nhìn thấy con.",
+   "Tránh nắng giữa trưa và ngày không khí ô nhiễm nặng. Mang nước, nghỉ chỗ mát.",
+   "Mỗi tuần tăng quãng hoặc thời gian không quá khoảng 10–20%.",
+   "Con đang sốt thì không chạy. Con có bệnh tim hoặc hen thì hỏi bác sĩ trước.",
+   "Không đeo tai nghe khi chạy gần đường. Trời tối thì mặc đồ sáng màu."
+  ],
+  "dung_khi": [
+   "Chuột rút, đau đầu, buồn nôn, lơ mơ, loạng choạng: dừng, vào chỗ mát, uống nước, báo người lớn.",
+   "Con lơ mơ nặng, co giật hoặc ngất khi trời nóng: gọi 115, làm mát con trong lúc chờ.",
+   "Con đau ngực, khó thở, chóng mặt: dừng ngay, ngồi nghỉ. Vài phút không đỡ thì gọi 115. Đỡ rồi vẫn đi khám trước khi tập lại.",
+   "Đau một chỗ ở gối hoặc ống chân: nghỉ chạy. Đau kéo dài thì đi khám.",
+   "Con ngất, khó thở nặng, đập đầu mạnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Chạy chậm tới mức còn nói được một câu ngắn. Đau ngực, khó thở, chóng mặt thì dừng ngay."
+ },
+ "kiem_nguon": "Khóa chính có 8 tuần, 2 buổi một tuần, 45 phút, cho lớp 3 trở lên (khoảng 8 tuổi), kết thúc bằng giải 5 km. Giáo án giữ thứ tự 16 buổi, bỏ giải đua, đổi buổi tự chọn thành trò cụ thể. Khóa chính viết cho câu lạc bộ ở trường, chưa chia theo tuổi lớn. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

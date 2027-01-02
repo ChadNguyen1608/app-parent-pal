@@ -1,0 +1,480 @@
+{
+ "ma": "GA-HD06-01-mac-dinh-1",
+ "bien_the": "HD06-01:mac_dinh",
+ "ten": "Đi bộ giác quan ngoài trời, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con đi chậm cùng người lớn trong công viên, vườn, lần lượt nhìn, nghe, sờ, ngửi và kể lại.",
+  "lich_su": "Lối học ngoài trời “trường học trong rừng” ở Anh bắt đầu năm 1993, sau một chuyến thăm Đan Mạch của trường Bridgwater.",
+  "vi_sao": "Con được đi bộ ngoài trời, tập chú ý vào từng giác quan và nói ra điều mình nhận thấy.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giày bám, mũ, nước, giấy bút sáp, sợi len; kính lúp nếu có.",
+    "choi_voi": "Bố mẹ; rủ thêm anh chị em hoặc một bạn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "3–5": 8,
+    "6–8": 10,
+    "9–10": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "3–5": 8,
+    "6–8": 10,
+    "9–10": 15
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "3–5": 22,
+    "6–8": 30,
+    "9–10": 37
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "3–5": 7,
+    "6–8": 10,
+    "9–10": 13
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 3,
+   "den": 5,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đi đoạn ngắn, nghỉ nhiều, người lớn trong tầm với."
+  },
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm đủ trò, ghi bằng hình hoặc chữ."
+  },
+  {
+   "tu": 9,
+   "den": 10,
+   "phut": 75,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự dẫn đoạn quen, ghi chép, đặt câu hỏi để tra sau."
+  }
+ ],
+ "qua_som": "Con làm được bài kiểm tra sớm thì sang chặng sau. Con thích chỗ nào thì ở lại thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen đường đi và gậy hành trình",
+   "giai_doan": "HD06-01:mac_dinh#1",
+   "muc_tieu": "Con giữ lời dặn an toàn, đi trong tầm mắt và kể được điều mình thấy, nghe.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Đi dạo tự do ở chỗ quen; con từ 6 tuổi có thể thả diều cùng người lớn ở bãi trống.",
+   "xong_khi": "Con nhắc được 3 lời dặn an toàn và kể 3 điều đã thấy hoặc nghe."
+  },
+  {
+   "so": 2,
+   "ten": "Nghe, sờ và ngắm thật gần",
+   "giai_doan": "HD06-01:mac_dinh#2",
+   "muc_tieu": "Con ngồi yên lắng nghe, sờ và so sánh được các bề mặt, quan sát chi tiết nhỏ.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Quay lại đoạn đường cũ, để con làm người dẫn đường.",
+   "xong_khi": "Con ngồi yên nghe được 1 phút (con 3–5 tuổi nửa phút) và dùng ít nhất 3 từ tả cảm giác khi sờ."
+  },
+  {
+   "so": 3,
+   "ten": "Mùi, dấu vết, bản đồ và ngày tự chọn",
+   "giai_doan": "HD06-01:mac_dinh#3",
+   "muc_tieu": "Con nhận ra mùi, vẽ bản đồ đơn giản và tự chọn, tự dẫn một chuyến đi.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Rủ thêm một bạn đi cùng, con chỉ cho bạn chỗ mình thích.",
+   "xong_khi": "Con dẫn được một đoạn đường quen và kể điều mình nhận ra bằng ít nhất 3 giác quan."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Đoạn đường của mình",
+   "muc_tieu": "Con biết chỗ được đi, thứ không chạm và tín hiệu quay lại.",
+   "khoi_dong": "Đứng ở cổng, hít thở 5 hơi chậm, nhìn quanh một vòng.",
+   "bai_moi": [
+    "Đi trong tầm mắt; nghe hai tiếng vỗ tay thì quay lại.",
+    "Không nếm, không bẻ cây, không chạm con vật lạ.",
+    "Người lớn xem trước, con mới được sờ."
+   ],
+   "luyen": {
+    "ten": "Săn mắt thần tìm chỗ cần tránh",
+    "lam": [
+     "Đi một đoạn ngắn, con chỉ chỗ trơn, dốc, có kiến hoặc rác.",
+     "Đứng xa chỉ tay, không nhặt, không giẫm vào.",
+     "Thử tín hiệu quay lại 3 lần."
+    ]
+   },
+   "xem_lai": "Chỗ nào mình cần tránh nhất?",
+   "viec_ve_nha": "Kể cho người ở nhà 3 lời dặn.",
+   "hay_nham": "Bố mẹ dặn một lượt quá dài. Sửa: dặn 3 ý, đến đâu nhắc lại đến đó.",
+   "xong_khi": "Con quay lại đúng ít nhất 2 trong 3 lần nghe tín hiệu.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Trí nhớ của đôi mắt",
+   "muc_tieu": "Con quan sát kỹ và nhớ lại vài vật đã nhìn.",
+   "khoi_dong": "Đi chậm, tìm 3 màu xanh khác nhau.",
+   "bai_moi": [
+    "Nhìn gần: gân lá, vỏ cây. Nhìn xa: ngọn cây, mây.",
+    "Nhận ra cây bằng hình lá, màu, mùi, không cần biết tên.",
+    "Chỉ nhặt vật đã rụng, và trả lại sau khi chơi."
+   ],
+   "luyen": {
+    "ten": "Khay bí mật",
+    "lam": [
+     "Bố mẹ đặt 5 vật rụng lên khăn, con nhìn 30 giây.",
+     "Che lại, bớt một vật, con đoán vật nào mất.",
+     "Đổi vai, rồi cùng đi tìm nơi vật đó rơi ra."
+    ]
+   },
+   "xem_lai": "Vật nào con nhớ trước tiên?",
+   "viec_ve_nha": "Vẽ một chiếc lá con đã thấy.",
+   "hay_nham": "Con vơ cả nắm đồ dưới đất. Sửa: chỉ lấy từng món sau khi bố mẹ nhìn qua.",
+   "xong_khi": "Con đoán đúng vật bị bớt ít nhất 2 trong 3 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Gậy hành trình",
+   "muc_tieu": "Con gắn lên gậy các dấu kỷ niệm theo thứ tự đường đi.",
+   "khoi_dong": "Nhắm mắt 20 giây, đoán xem gió thổi từ phía nào.",
+   "bai_moi": [
+    "Dùng một que ngắn đã rụng, đầu không sắc.",
+    "Mỗi chỗ dừng buộc một chiếc lá hay một đoạn len màu.",
+    "Thứ tự trên gậy là thứ tự đường đi."
+   ],
+   "luyen": {
+    "ten": "Gậy kể chuyện",
+    "lam": [
+     "Đi qua 4 chỗ dừng, mỗi chỗ chọn một dấu.",
+     "Buộc dấu lên gậy từ tay cầm đi lên.",
+     "Về chỗ nghỉ, con chỉ gậy và kể lại đường đi."
+    ]
+   },
+   "xem_lai": "Chỗ dừng nào con nhớ nhất, vì sao?",
+   "viec_ve_nha": "Kể lại chuyến đi theo gậy cho người thân.",
+   "hay_nham": "Con vung gậy khi chạy. Sửa: gậy cầm xuôi xuống, đi bộ, không chĩa vào người.",
+   "xong_khi": "Con kể đúng thứ tự ít nhất 3 chỗ dừng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra: con vật bé quanh ta",
+   "muc_tieu": "Con quan sát con vật nhỏ mà không bắt, và làm lần đi 5-4-3-2.",
+   "khoi_dong": "Đi chậm, nghe xem có tiếng chim hay côn trùng.",
+   "bai_moi": [
+    "Chỉ nhìn kiến, bướm, ốc; không cầm, không chọc.",
+    "So hai con: con nào nhiều chân, con nào có cánh.",
+    "Hỏi cây giờ khác lần đầu ở điểm nào."
+   ],
+   "luyen": {
+    "ten": "Lần đi 5-4-3-2",
+    "lam": [
+     "Kể 5 thứ thấy, 4 thứ sờ được (bố mẹ xem trước), 3 tiếng nghe, 2 mùi.",
+     "Bỏ phần nếm. Con 3–5 tuổi chỉ cần 2 thứ thấy và 1 tiếng.",
+     "Bố mẹ ghi lại lời con nói để lần sau so."
+    ]
+   },
+   "xem_lai": "Giác quan nào con dùng nhiều nhất?",
+   "viec_ve_nha": "Vẽ con vật nhỏ con đã nhìn thấy.",
+   "hay_nham": "Bố mẹ nhắc sẵn đáp án. Sửa: chờ con 10 giây trước khi gợi ý.",
+   "xong_khi": "Bố mẹ ghi được số điều con tự kể theo từng giác quan.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Chỗ ngồi thần kỳ",
+   "muc_tieu": "Con ngồi yên một chỗ và đếm các tiếng nghe được.",
+   "khoi_dong": "Đi nhẹ chân 20 bước, cố không giẫm lên lá khô.",
+   "bai_moi": [
+    "Chọn một chỗ bóng mát, trải tấm lót.",
+    "Con 3–5 tuổi ngồi nửa phút, con lớn ngồi 2–5 phút.",
+    "Mỗi tiếng mới thì gập một ngón tay."
+   ],
+   "luyen": {
+    "ten": "Bản đồ tiếng động",
+    "lam": [
+     "Con vẽ một chấm ở giữa giấy là chỗ mình ngồi.",
+     "Nghe tiếng ở phía nào thì vẽ dấu ở phía đó.",
+     "Bố mẹ ngồi gần, luôn nhìn thấy con, không nói chuyện."
+    ]
+   },
+   "xem_lai": "Tiếng nào do con người, tiếng nào không?",
+   "viec_ve_nha": "Ngồi nghe 1 phút bên cửa sổ và kể tiếng nghe được.",
+   "hay_nham": "Bắt con ngồi quá lâu nên con ngọ nguậy. Sửa: dừng khi con còn thoải mái, lần sau thêm 30 giây.",
+   "xong_khi": "Con kể được ít nhất 3 tiếng và chỉ đúng hướng một tiếng.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nhà tí hon cho côn trùng",
+   "muc_tieu": "Con dựng một mái che nhỏ bằng cành lá rụng.",
+   "khoi_dong": "Đi tìm 3 que dài bằng bàn tay đã rụng.",
+   "bai_moi": [
+    "Con vật cần chỗ trú, nước, thức ăn và không khí.",
+    "Dựng hai que chống, gác que ngang, phủ lá.",
+    "Không bẻ cành, không nhổ cỏ, theo đúng nội quy công viên."
+   ],
+   "luyen": {
+    "ten": "Mái nhà chịu gió",
+    "lam": [
+     "Xem trước chỗ lấy que, tránh vật sắc và tổ kiến.",
+     "Con dựng nhà to bằng hai bàn tay.",
+     "Quạt nhẹ xem nhà có đổ không, sửa rồi thử lại."
+    ]
+   },
+   "xem_lai": "Con vật nào sẽ thích ngôi nhà này?",
+   "viec_ve_nha": "Kể nhà của mình che được những gì.",
+   "hay_nham": "Con lật đá, gỗ mục để tìm côn trùng. Sửa: chỉ nhìn bên ngoài, vì dưới đó có thể có rết, rắn.",
+   "xong_khi": "Nhà đứng vững sau khi quạt và con nói được một điều con vật cần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Sờ và đoán",
+   "muc_tieu": "Con tả được cảm giác khi sờ bằng từ của mình.",
+   "khoi_dong": "Xoa hai bàn tay cho ấm, sờ thử ống tay áo và tả.",
+   "bai_moi": [
+    "Từ để tả: nhám, trơn, mềm, cứng, mát, ẩm.",
+    "Chỉ sờ vỏ cây, đá sạch, lá rụng mà bố mẹ đã xem.",
+    "Không cho tay lên miệng, sờ xong thì lau tay."
+   ],
+   "luyen": {
+    "ten": "Tìm cặp giống nhau",
+    "lam": [
+     "Con sờ 4 bề mặt và đặt tên cảm giác cho từng cái.",
+     "Con nhắm mắt, bố mẹ giữ tay đưa tới một trong 4 bề mặt.",
+     "Con đoán, mở mắt kiểm tra, đổi vai."
+    ]
+   },
+   "xem_lai": "Bề mặt nào con thích chạm nhất?",
+   "viec_ve_nha": "Tìm ở nhà 2 thứ nhám và 2 thứ trơn.",
+   "hay_nham": "Con nói mãi một từ “cứng”. Sửa: đưa hai vật khác nhau và hỏi khác ở đâu.",
+   "xong_khi": "Con đoán đúng ít nhất 2 trong 4 lần và dùng 3 từ khác nhau.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra: mắt kính phóng to",
+   "muc_tieu": "Con ghi lại chi tiết nhỏ và làm lại lần đi 5-4-3-2.",
+   "khoi_dong": "Nhìn một chiếc lá bằng mắt, đoán xem phóng to sẽ thấy gì.",
+   "bai_moi": [
+    "Dùng kính lúp nếu có; không soi kính vào mặt trời.",
+    "Vẽ đúng cái mình thấy, không cần đẹp.",
+    "So hai chiếc lá, tìm một điểm giống và một điểm khác."
+   ],
+   "luyen": {
+    "ten": "Đi lại lần 5-4-3-2",
+    "lam": [
+     "Soi 2 vật và vẽ 1 vật.",
+     "Làm lại 5-4-3-2, không nếm, ghi số điều con kể.",
+     "Đặt cạnh tờ của buổi 4 cho con xem."
+    ]
+   },
+   "xem_lai": "Hôm nay con thấy gì mà lần trước chưa thấy?",
+   "viec_ve_nha": "Vẽ thêm một chi tiết vào hình từ trí nhớ.",
+   "hay_nham": "Bố mẹ sửa hình vẽ của con. Sửa: hỏi con đang vẽ gì và ghi lời con cạnh hình.",
+   "xong_khi": "Con kể được ít nhất một điểm khác giữa hai vật.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Đi theo mũi",
+   "muc_tieu": "Con nhận ra và so sánh được vài mùi ngoài trời.",
+   "khoi_dong": "Hít vào bằng mũi, thở ra bằng miệng 5 lần.",
+   "bai_moi": [
+    "Mùi có thể từ đất ẩm, hoa, lá rụng, vỏ cây.",
+    "Bố mẹ vò lá an toàn đã biết rõ, con ngửi cách một gang tay.",
+    "Không ngửi nấm, cây lạ hay rác; con dị ứng phấn hoa thì đứng xa hoa."
+   ],
+   "luyen": {
+    "ten": "Hộp mùi",
+    "lam": [
+     "Bỏ 3 thứ đã rụng vào 3 cốc giấy.",
+     "Con ngửi, đặt tên mùi theo ý mình.",
+     "Đổi chỗ cốc, con đoán lại."
+    ]
+   },
+   "xem_lai": "Mùi nào làm con nhớ tới điều gì?",
+   "viec_ve_nha": "Ngửi một mùi trong bếp và đặt tên cho nó.",
+   "hay_nham": "Con hít sát vào mặt lá. Sửa: giữ cốc cách mũi một gang tay, lấy tay quạt mùi vào.",
+   "xong_khi": "Con đoán lại đúng ít nhất 2 trong 3 cốc.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Tranh in từ lá",
+   "muc_tieu": "Con chà bút sáp để hiện gân lá, vỏ cây.",
+   "khoi_dong": "Đi tìm 3 chiếc lá rụng có hình khác nhau.",
+   "bai_moi": [
+    "Đặt lá dưới giấy, mặt gân ngửa lên.",
+    "Chà nghiêng bút sáp đều tay.",
+    "Vỏ cây thì áp giấy lên thân cây rồi chà, không bóc vỏ."
+   ],
+   "luyen": {
+    "ten": "Bộ sưu tập dấu vết",
+    "lam": [
+     "In 2 chiếc lá và 1 mảng vỏ cây.",
+     "Trộn lá, con ghép lá với tranh của nó.",
+     "Ghi ngày và chỗ tìm ở góc giấy."
+    ]
+   },
+   "xem_lai": "Gân lá nào rõ nhất?",
+   "viec_ve_nha": "Dán tranh lên tường và kể cho người thân.",
+   "hay_nham": "Con ấn mạnh làm rách giấy. Sửa: một tay giữ giấy, một tay chà nhẹ.",
+   "xong_khi": "Con ghép đúng ít nhất 2 lá với tranh.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Bản đồ chuyến đi",
+   "muc_tieu": "Con vẽ đường đi có 3 mốc và dẫn theo bản đồ.",
+   "khoi_dong": "Đứng ở điểm đầu, chỉ tay về nơi từng ngồi nghe.",
+   "bai_moi": [
+    "Mốc là vật đứng yên như ghế đá, cây to, cổng.",
+    "Vẽ đường bằng một nét, đánh dấu chỗ mình thích.",
+    "Ở mỗi mốc ghi thêm một tiếng, mùi hoặc bề mặt."
+   ],
+   "luyen": {
+    "ten": "Con dẫn đường",
+    "lam": [
+     "Con vẽ điểm đầu và 3 mốc.",
+     "Con cầm bản đồ đi trước, vẫn trong tầm mắt.",
+     "Đến mốc nào thì đánh dấu mốc đó."
+    ]
+   },
+   "xem_lai": "Mốc nào giúp con tìm đường dễ nhất?",
+   "viec_ve_nha": "Vẽ bản đồ từ cửa nhà đến phòng ngủ.",
+   "hay_nham": "Con chọn mốc di chuyển như con chó, cái xe. Sửa: hỏi mai quay lại thì nó còn đó không.",
+   "xong_khi": "Con đi tới đủ 3 mốc theo bản đồ của mình.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra: ngày con chọn",
+   "muc_tieu": "Con tự chọn việc, dẫn đường và cho thấy mình nhận ra gì.",
+   "khoi_dong": "Con dẫn cả nhà hít thở 5 hơi.",
+   "bai_moi": [
+    "Con chọn 2 trò đã học.",
+    "Con nhắc 3 lời dặn an toàn cho mọi người.",
+    "So lần đi hôm nay với tờ ghi buổi 4."
+   ],
+   "luyen": {
+    "ten": "Chuyến đi của con",
+    "lam": [
+     "Con dẫn đoạn đường quen và chơi 2 trò đã chọn.",
+     "Làm 5-4-3-2, bỏ phần nếm, ghi lại.",
+     "Ngồi bóng mát, con nói một điều thích và một điều muốn làm khác."
+    ]
+   },
+   "xem_lai": "Lần sau con muốn đi đâu?",
+   "viec_ve_nha": "Chọn tranh hoặc hình thích nhất trong cả khóa.",
+   "hay_nham": "Bố mẹ quyết thay khi con chần chừ. Sửa: đưa hai lựa chọn và chờ con.",
+   "xong_khi": "Con dẫn hết đoạn đường và kể được điều từ ít nhất 3 giác quan.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Forest School 6 tuần, Bore Place",
+   "vai_tro": "chinh",
+   "link": "https://www.boreplace.org/_uploads/documents/school-programmes/Forest_School_6_week_sample_programme.pdf",
+   "lay_gi": "Thứ tự: làm quen và nhận mối nguy, gậy hành trình, chỗ trú cho con vật, quan sát kỹ, làm đồ thủ công, ngày tự chọn."
+  },
+  {
+   "ten": "Sensory Safari, Sở Giáo dục Nebraska",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.education.ne.gov/wp-content/uploads/2020/10/Sensory-Safari.pdf",
+   "lay_gi": "Trò nhìn, nghe, sờ, ngửi; một buổi từ 60 phút; chỉ nhặt vật đã rụng."
+  },
+  {
+   "ten": "Sensory Sensation, Forestry England",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.forestryengland.uk/sites/default/files/documents/WyreForest_SensorySensation.pdf",
+   "lay_gi": "Ngồi yên một chỗ để nghe, trẻ nhỏ ngồi ngắn hơn; trò mùi và trò sờ."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lịch sử Forest School, Forest School Association",
+   "link": "https://www.forestschoolassociation.org/wp-content/uploads/2013/04/Forest-School-as-a-Way-of-Learning-in-the-Outdoors-in-the-UK.pdf"
+  },
+  {
+   "ten": "Khuyến cáo thả diều, Báo Nhân Dân",
+   "link": "https://nhandan.vn/post-881619.html"
+  }
+ ],
+ "ai_soan": "Cách tách 6 tuần thành 12 buổi, trò giác quan từng buổi, phần thay cho lửa và dao, số phút, tiêu chí kiểm tra, cách chỉnh theo tuổi.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Chọn chỗ có người quản lý, đường rõ; tránh đường xe, bờ ao hồ không rào.",
+   "Không nếm lá, quả, nấm; không nhặt rác, vật sắc, kim tiêm.",
+   "Không trêu chó, ong, kiến, sâu; không lật đá, gỗ mục.",
+   "Đội mũ, uống nước, mặc áo dài tay, tránh nắng gắt và dông.",
+   "Người lớn giữ một điện thoại để im lặng, chỉ dùng khi khẩn.",
+   "Thả diều: xa đường dây điện, không thả khi có dông, không dùng dây dẫn điện; diều mắc dây điện thì bỏ.",
+   "Đi xong rửa tay, xem chân, cổ con có vết côn trùng không."
+  ],
+  "dung_khi": [
+   "Con chóng mặt, đỏ mặt, mệt lả: vào bóng mát, uống nước. Lơ mơ hoặc ngất thì gọi 115.",
+   "Con bị đốt rồi sưng môi, khó thở, nổi mề đay khắp người: gọi 115 ngay.",
+   "Trẹo chân sưng đau, không đứng được: ngừng đi và đưa đi khám.",
+   "Rắn cắn hoặc điện giật: gọi 115, không chạm tay vào người đang bị điện giật."
+  ],
+  "ghi_chu": "Người lớn luôn nhìn thấy con. Không nếm bất cứ thứ gì, và xem trước khi cho con sờ."
+ },
+ "kiem_nguon": "Khóa chính có 6 tuần cho trẻ khoảng 5–11 tuổi, không ghi số phút và không chuyên về giác quan. Bỏ phần lửa, dao gọt; thay bằng ngửi, in lá và bản đồ; mỗi tuần tách thành 2 buổi. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}
