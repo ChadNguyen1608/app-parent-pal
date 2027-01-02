@@ -18,7 +18,7 @@
   {
    "phan": "Khởi động",
    "phut": {
-    "8–10": 7,
+    "8–10": 5,
     "11–14": 5,
     "15–18": 5
    }
@@ -26,24 +26,24 @@
   {
    "phan": "Bài mới",
    "phut": {
-    "8–10": 10,
-    "11–14": 12,
-    "15–18": 15
+    "8–10": 7,
+    "11–14": 10,
+    "15–18": 12
    }
   },
   {
    "phan": "Luyện tập đóng vai",
    "phut": {
-    "8–10": 20,
-    "11–14": 20,
-    "15–18": 22
+    "8–10": 13,
+    "11–14": 18,
+    "15–18": 20
    }
   },
   {
    "phan": "Xem lại",
    "phut": {
-    "8–10": 8,
-    "11–14": 8,
+    "8–10": 5,
+    "11–14": 7,
     "15–18": 8
    }
   }
@@ -52,35 +52,35 @@
   {
    "tu": 8,
    "den": 10,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 8,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Chỉ nhận ra, gọi giúp và việc đơn giản. Đóng vai nhiều, nói ít."
+  },
+  {
+   "tu": 11,
+   "den": 14,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 8,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 0,
+   "ghi_chu": "Thêm thứ tự xử lý đầy đủ. Từ 12 tuổi nên học lớp ép tim."
+  },
+  {
+   "tu": 15,
+   "den": 18,
    "phut": 45,
    "phut_it_nhat": 30,
    "tuan_moi_chang": 8,
    "buoi_hoc_tuan": 1,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Nói ít, đóng vai nhiều. Có thể chia buổi làm hai lần."
-  },
-  {
-   "tu": 11,
-   "den": 14,
-   "phut": 45,
-   "phut_it_nhat": 30,
-   "tuan_moi_chang": 6,
-   "buoi_hoc_tuan": 1,
-   "buoi_choi_tuan": 0,
-   "ghi_chu": "Làm thêm phần \"Từ 11 tuổi\"."
-  },
-  {
-   "tu": 15,
-   "den": 18,
-   "phut": 50,
-   "phut_it_nhat": 35,
-   "tuan_moi_chang": 6,
-   "buoi_hoc_tuan": 1,
-   "buoi_choi_tuan": 0,
-   "ghi_chu": "Nên đăng ký thêm lớp có chứng nhận, học ép tim."
+   "ghi_chu": "Đăng ký lớp có chứng nhận, học ép tim và xử lý hóc trên hình nộm."
   }
  ],
- "qua_som": "Con làm đúng buổi kiểm tra thì sang chặng sau. Sau cấp này, ôn lại mỗi 3 đến 6 tháng.",
+ "qua_som": "Con làm đúng buổi kiểm tra thì sang chặng sau. Xong cấp này, ôn lại mỗi 3 đến 6 tháng.",
  "chang": [
   {
    "so": 1,
@@ -91,32 +91,44 @@
     1,
     6
    ],
-   "buoi_choi": "Không bắt buộc. Nếu con thích: chơi \"phóng viên 115\", con hỏi và trả lời nơi ở, chuyện gì, ai bị.",
+   "buoi_choi": "Không bắt buộc. Nếu con thích: chơi \"tổng đài\", con hỏi và trả lời ở đâu, chuyện gì, ai bị.",
    "xong_khi": "Con đóng vai gọi 115 nói đủ 3 ý: ở đâu, chuyện gì, ai bị."
   },
   {
    "so": 2,
    "ten": "Vết thương hay gặp",
    "giai_doan": "HD06-04:mac_dinh#2",
-   "muc_tieu": "Con làm mẫu đúng cách xử lý bỏng, chảy máu, chảy máu cam, đập đầu và nghi gãy xương.",
+   "muc_tieu": "Con làm mẫu đúng cách xử lý bỏng, chảy máu, đập đầu, nghi gãy xương và vết cắn.",
    "buoi": [
     7,
-    12
+    13
    ],
-   "buoi_choi": "Không bắt buộc. Nếu con thích: sơ cứu cho thú bông, mỗi lần một loại vết thương vẽ bằng bút.",
+   "buoi_choi": "Không bắt buộc. Nếu con thích: sơ cứu cho thú bông, vết thương vẽ bằng bút.",
    "xong_khi": "Con làm đúng ít nhất 4 trong 5 thẻ tình huống và biết khi nào gọi 115."
   },
   {
    "so": 3,
-   "ten": "Tình huống khẩn",
+   "ten": "Nguy hiểm tính mạng",
    "giai_doan": "HD06-04:mac_dinh#3",
-   "muc_tieu": "Con nhận ra hóc, bất tỉnh, ngừng thở; gọi giúp ngay và làm đúng phần việc hợp tuổi.",
+   "muc_tieu": "Con nhận ra hóc, không đáp, không thở, tai nạn điện và nước; gọi giúp ngay.",
    "buoi": [
-    13,
+    14,
     18
    ],
-   "buoi_choi": "Không bắt buộc. Ôn một cảnh cũ, đổi chỗ sang sân hoặc phòng ngủ.",
+   "buoi_choi": "Không bắt buộc. Ôn một cảnh cũ, đổi sang sân hoặc phòng ngủ.",
    "xong_khi": "Con phân biệt được \"đáp hay không\", \"thở hay không\" và gọi 115 trong 1 phút đóng vai."
+  },
+  {
+   "so": 4,
+   "ten": "Bệnh đột ngột và giúp người",
+   "giai_doan": "HD06-04:mac_dinh#4",
+   "muc_tieu": "Con nhận ra dị ứng nặng, co giật, ngộ độc, đột quỵ, đau tim và gọi giúp.",
+   "buoi": [
+    19,
+    24
+   ],
+   "buoi_choi": "Không bắt buộc. Rút một thẻ cũ, làm trong 2 phút.",
+   "xong_khi": "Con xử lý đúng ít nhất 4 trong 5 cảnh cuối cấp."
   }
  ],
  "buoi": [
@@ -124,26 +136,52 @@
    "so": 1,
    "chang": 1,
    "ten": "Chuyện nào cần gọi giúp",
-   "muc_tieu": "Con xếp đúng ít nhất 5 trong 6 tình huống vào \"gọi ngay\" hoặc \"báo bố mẹ\".",
+   "muc_tieu": "Con xếp đúng ít nhất 5 trong 6 chuyện vào \"gọi ngay\" hoặc \"báo bố mẹ\".",
    "khoi_dong": "Bố mẹ hỏi: \"Lần gần nhất con bị đau, ai đã giúp con?\"",
    "bai_moi": [
-    "Sơ cứu là giúp lúc đầu, trong khi chờ người lớn hoặc y tế.",
+    "Sơ cứu là giúp lúc đầu, trong khi chờ người lớn hoặc nhân viên y tế.",
     "Gọi ngay: không đáp, khó thở, máu chảy nhiều, đập đầu rồi lơ mơ.",
     "Chuyện nhỏ cũng báo bố mẹ."
    ],
    "luyen": {
     "ten": "Hai cái hộp",
     "lam": [
-     "Viết 6 tình huống gần nhà lên giấy.",
-     "Con bỏ từng tờ vào hộp \"Gọi ngay\" hoặc \"Báo bố mẹ\".",
-     "Cùng xem lại tờ nào còn phân vân; phân vân thì gọi người lớn."
+     "Viết 6 chuyện gần nhà lên 6 mảnh giấy.",
+     "Con bỏ từng mảnh vào hộp \"Gọi ngay\" hoặc \"Báo bố mẹ\".",
+     "Cùng xem lại mảnh còn phân vân; phân vân thì gọi người lớn."
     ]
    },
    "xem_lai": "Không chắc nặng hay nhẹ thì con làm gì?",
    "viec_ve_nha": "Con kể tên 3 người lớn gần nhà có thể nhờ.",
-   "hay_nham": "Nghĩ chuyện không chảy máu là nhẹ. Sửa: không đáp hoặc khó thở cũng phải gọi ngay.",
-   "xong_khi": "Con xếp đúng 5 trong 6 tình huống.",
-   "the_co": []
+   "hay_nham": "Nghĩ không chảy máu là nhẹ. Sửa: không đáp hoặc khó thở cũng phải gọi ngay.",
+   "xong_khi": "Con xếp đúng 5 trong 6 chuyện.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, chuỗi tiểu học: mở đầu bằng vì sao cần sơ cứu. Trò hai hộp là AI soạn.",
+    "link": [
+     {
+      "ten": "First Aid Champions, chuỗi tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/media/djanzje0/primary-teacher-sequence_first-aid-champions-1.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Dùng 6 mảnh có hình vẽ, không có hình máu; con chỉ cần chọn hộp."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Con nói thêm lý do và dấu hiệu nào làm chuyện nhẹ thành nặng."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Con tự viết 6 chuyện ở trường, ngoài đường và nói ai cần làm gì."
+    }
+   ]
   },
   {
    "so": 2,
@@ -153,98 +191,210 @@
    "khoi_dong": "Chơi \"đèn đỏ\": bố mẹ hô \"dừng\", con đứng yên và nhìn quanh.",
    "bai_moi": [
     "Dừng, nhìn, nghe rồi mới bước tới.",
-    "Có điện, lửa, khói, xe, nước sâu thì đứng xa và gọi người lớn.",
-    "Không biết chắc người lớn đó là ai thì tìm người con tin cậy."
+    "Có điện, lửa, khói, xe, nước thì đứng xa và gọi người lớn.",
+    "Chỉ giúp khi có người lớn con tin cậy ở cùng hoặc đã được gọi."
    ],
    "luyen": {
     "ten": "Thám tử nguy hiểm",
     "lam": [
-     "Đi một vòng nhà, con chỉ chỗ dễ bỏng, ngã, giật điện.",
-     "Đóng vai: thú bông nằm cạnh dây điện đồ chơi, con làm gì?",
-     "Từ 11 tuổi: thêm cảnh tai nạn xe, nói chỗ mình sẽ đứng."
+     "Đi một vòng bếp và nhà tắm, con chỉ chỗ dễ bỏng, ngã, giật điện.",
+     "Thú bông nằm cạnh dây điện đồ chơi, con nói mình đứng đâu.",
+     "Với mỗi chỗ nguy, con nói một cách làm cho an toàn."
     ]
    },
    "xem_lai": "Vì sao không chạy ngay tới người bị nạn?",
    "viec_ve_nha": "Con cùng bố mẹ cất một thứ dễ gây vấp.",
    "hay_nham": "Vội chạm vào người đang bị điện giật. Sửa: đứng xa, hô người lớn ngắt điện.",
-   "xong_khi": "Con nêu được 3 mối nguy và nói cách tránh.",
-   "the_co": []
+   "xong_khi": "Con nêu được 3 mối nguy và cách tránh.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, phần an toàn tiểu học: giữ mình an toàn, tìm mối nguy trong bếp, đi cùng người lớn tin cậy. Trò đèn đỏ là AI soạn.",
+    "link": [
+     {
+      "ten": "First Aid Champions, phần an toàn tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/primary/safety/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ trong nhà, tìm 3 chỗ nguy; luôn có bố mẹ đi cạnh."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Thêm cảnh tai nạn xe trên tranh, con chọn chỗ đứng và người cần gọi."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Con đánh giá một đoạn đường quen: xe, đèn, chỗ đứng chờ, cách báo hiệu."
+    }
+   ]
   },
   {
    "so": 3,
    "chang": 1,
    "ten": "Gọi người lớn và gọi 115",
    "muc_tieu": "Con đóng vai gọi 115, nói đủ nơi, chuyện và người.",
-   "khoi_dong": "Con đọc địa chỉ nhà và số điện thoại của bố mẹ, chỉ trong nhà.",
+   "khoi_dong": "Con đọc địa chỉ nhà và số điện thoại của bố mẹ.",
    "bai_moi": [
-    "Hô to \"Cứu với!\" và chỉ đích danh người nhờ gọi.",
-    "Nói: tôi ở đâu, có chuyện gì, ai bị, còn tỉnh và thở không.",
-    "Không cúp máy trước, làm theo người trực dặn; bật loa ngoài nếu được."
+    "Hô to và chỉ đích danh người mình nhờ gọi.",
+    "Nói: ở đâu, chuyện gì, ai bị, còn tỉnh và thở không.",
+    "Giữ máy, làm theo người trực dặn; bật loa ngoài nếu được."
    ],
    "luyen": {
-    "ten": "Tổng đài tại nhà (không bấm số thật)",
+    "ten": "Tổng đài tại nhà",
     "lam": [
-     "Bố mẹ đóng người trực, hỏi từng câu.",
+     "Bố mẹ đóng người trực, hỏi từng câu; không bấm số thật.",
      "Con trả lời bằng câu ngắn, rõ.",
-     "Đổi cảnh: ở công viên, con tả mốc gần đó."
+     "Đổi cảnh: ở công viên, con tả một mốc gần đó."
     ]
    },
    "xem_lai": "Câu nào quan trọng nhất để xe tìm tới?",
    "viec_ve_nha": "Dán số 115 và địa chỉ nhà cạnh cửa.",
-   "hay_nham": "Nói dài chuyện đã xảy ra mà quên địa chỉ. Sửa: nói nơi trước.",
+   "hay_nham": "Kể dài chuyện đã xảy ra mà quên địa chỉ. Sửa: nói nơi trước.",
    "xong_khi": "Con nói đủ nơi, chuyện, người mà không cần gợi ý.",
-   "the_co": []
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, gọi cấp cứu tiểu học và bản trung học: đóng vai gọi, nói nơi và chuyện, giữ máy. Số đổi thành 115.",
+    "link": [
+     {
+      "ten": "First Aid Champions, gọi cấp cứu tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/primary/safety/calling-999/"
+     },
+     {
+      "ten": "bản trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/safety-and-wellbeing/calling-999-secondary/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Nhìn tờ địa chỉ được; nói 3 ý: ở đâu, chuyện gì, ai."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Không nhìn giấy, nói xong trong 1 phút, thêm tỉnh và thở."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Người trực hỏi dồn; con vừa trả lời vừa chỉ người khác ra đón xe."
+    }
+   ]
   },
   {
    "so": 4,
    "chang": 1,
-   "ten": "Giữ bình tĩnh và trấn an",
-   "muc_tieu": "Con thở chậm rồi nói được một câu trấn an.",
+   "ten": "Giữ bình tĩnh và chọn giúp",
+   "muc_tieu": "Con thở chậm, nói một câu trấn an rồi làm một việc giúp.",
    "khoi_dong": "Đặt tay lên bụng, thở ra chậm 3 lần.",
    "bai_moi": [
-    "Thở chậm trước giúp nghĩ rõ hơn.",
-    "Nói ngắn, thật: \"Mình ở đây, mình gọi người lớn rồi\".",
-    "Sợ là bình thường; gọi giúp đã là giúp."
+    "Sợ là bình thường; thở chậm giúp nghĩ rõ hơn.",
+    "Nói ngắn, thật: \"Mình ở đây, mình gọi người lớn rồi.\"",
+    "Gọi giúp đã là giúp, dù chưa biết sơ cứu."
    ],
    "luyen": {
     "ten": "Giọng nói bình tĩnh",
     "lam": [
      "Bố mẹ đóng người ngã, kêu đau.",
-     "Con thở một nhịp, rồi trấn an và gọi người lớn.",
+     "Con thở một nhịp, trấn an, rồi gọi người lớn.",
      "Đổi vai để con nghe thử câu nào dễ chịu."
     ]
    },
    "xem_lai": "Khi sợ, người con có dấu hiệu gì?",
    "viec_ve_nha": "Con chọn một câu trấn an của riêng mình.",
    "hay_nham": "Hứa \"không sao đâu\" khi chưa biết. Sửa: nói việc mình đang làm.",
-   "xong_khi": "Con thở chậm, nói câu trấn an rồi gọi người lớn đúng thứ tự.",
-   "the_co": []
+   "xong_khi": "Con thở, trấn an, gọi người lớn đúng thứ tự.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, chuỗi trung học và chuỗi tiểu học: bài chọn giúp, đối phó và giữ bình tĩnh. Câu trấn an là AI soạn.",
+    "link": [
+     {
+      "ten": "First Aid Champions, chuỗi trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/media/p34l52si/secondary-teacher-sequence_first-aid-champions.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Học một câu trấn an thuộc lòng; thở như thổi nến."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Bàn vì sao người đứng xem hay ngại; chọn một việc nhỏ mình làm được."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Đóng cảnh đông người đứng nhìn; con phân việc cho từng người."
+    }
+   ]
   },
   {
    "so": 5,
    "chang": 1,
    "ten": "Người lên cơn hen",
-   "muc_tieu": "Con nhận ra khó thở do hen và biết 3 việc cần làm.",
-   "khoi_dong": "Hít thở bình thường, rồi thở qua ống hút một lần để hiểu cảm giác khó; khó chịu thì thôi.",
+   "muc_tieu": "Con nhận ra khó thở do hen và làm 3 việc.",
+   "khoi_dong": "Con đặt tay lên ngực, cảm nhận một hơi thở thường.",
    "bai_moi": [
-    "Dấu hiệu: khó thở, thở rít, ôm ngực.",
+    "Dấu hiệu: khó thở, thở rít, nói đứt quãng, ôm ngực.",
     "Giúp ngồi thoải mái, nói nhẹ nhàng, không bắt nằm.",
     "Giúp họ dùng ống xịt của chính họ, báo người lớn.",
-    "Không có người lớn hoặc khó nói, môi tím: gọi 115 ngay."
+    "Không đỡ, khó nói hoặc môi tím: gọi 115 ngay."
    ],
    "luyen": {
     "ten": "Đóng vai cơn hen",
     "lam": [
-     "Bố mẹ đóng người khó thở, có ống xịt giả.",
+     "Bố mẹ đóng người khó thở, dùng ống giấy làm ống xịt.",
      "Con giúp ngồi, đưa ống giả, gọi người lớn.",
-     "Từ 11 tuổi: đóng thêm cảnh không đỡ, con gọi 115."
+     "Đóng thêm cảnh không đỡ: gọi 115."
     ]
    },
    "xem_lai": "Vì sao chỉ dùng ống xịt của chính người đó?",
-   "viec_ve_nha": "Hỏi bố mẹ: nhà mình hay lớp mình có ai bị hen không.",
+   "viec_ve_nha": "Hỏi bố mẹ: nhà mình có ai bị hen không, ống xịt để đâu.",
    "hay_nham": "Bắt người khó thở nằm xuống. Sửa: để họ ngồi thẳng.",
-   "xong_khi": "Con làm đúng: ngồi, ống xịt của họ, gọi người lớn.",
-   "the_co": []
+   "xong_khi": "Con làm đúng: cho ngồi, đưa ống của họ, gọi người lớn.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, cơn hen tiểu học và trung học: ngồi, ống xịt của người bệnh. Dấu hiệu nặng là AI soạn.",
+    "link": [
+     {
+      "ten": "First Aid Champions, cơn hen tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/asthma-attack/"
+     },
+     {
+      "ten": "trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/asthma-attack/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ cần nhận ra, đi gọi người lớn, lấy giúp túi có ống xịt."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Con cho người đóng vai ngồi, đưa ống, theo dõi xem có đỡ không."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Con xử lý khi vắng người lớn, vừa giúp vừa gọi 115 bật loa."
+    }
+   ]
   },
   {
    "so": 6,
@@ -254,12 +404,12 @@
    "khoi_dong": "Con nhắc luật tập: không gọi số thật.",
    "bai_moi": [
     "Thứ tự: nhìn quanh, hỏi thăm, gọi người lớn, gọi 115 khi cần.",
-    "Nói với người bị nạn mình đang làm gì."
+    "Nói cho người bị nạn biết mình đang làm gì."
    ],
    "luyen": {
-    "ten": "Cảnh bất ngờ ở phòng khách",
+    "ten": "Cảnh ở phòng khách",
     "lam": [
-     "Bố mẹ dựng cảnh: ghế đổ, người kêu khó thở.",
+     "Bố mẹ dựng cảnh: ghế đổ, một người kêu khó thở.",
      "Con làm trọn: nhìn, trấn an, giúp ngồi, gọi người lớn.",
      "Con đóng vai gọi 115 và trả lời câu hỏi."
     ]
@@ -269,7 +419,28 @@
    "hay_nham": "Chạy đi gọi mà chưa nhìn quanh. Sửa: dừng một nhịp rồi mới bước.",
    "xong_khi": "Con làm đủ thứ tự và nói đủ nơi, chuyện, người.",
    "the_co": [],
-   "kiem_tra": true
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, gom buổi 1 đến 5 và các việc cần đạt trong bài test của kho.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Được gợi ý một lần; đạt khi gọi người lớn và nói đủ 3 ý."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Không gợi ý; kiểm tra an toàn trước, gọi 115 trong 1 phút."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Không gợi ý, có người đứng xem; con nhận biết lúc phải gọi cấp cứu."
+    }
+   ]
   },
   {
    "so": 7,
@@ -278,50 +449,110 @@
    "muc_tieu": "Con nói và làm mẫu đúng cách xả nước cho vết bỏng.",
    "khoi_dong": "Con chỉ trong bếp 3 thứ có thể gây bỏng.",
    "bai_moi": [
-    "Xả vết bỏng dưới vòi nước mát ít nhất 20 phút.",
+    "Đưa vết bỏng dưới vòi nước mát chảy ít nhất 20 phút.",
     "Trong lúc xả, nhờ người đi gọi người lớn.",
-    "Nguội rồi, người lớn che bằng màng bọc thực phẩm hoặc túi sạch.",
-    "Không bôi kem đánh răng, mỡ, nước mắm, không chườm đá."
+    "Không bôi kem đánh răng, dầu mỡ, nước mắm, cồn; không chườm đá.",
+    "Không chọc bọng nước. Bỏng rộng, sâu, ở mặt: gọi 115."
    ],
    "luyen": {
     "ten": "Vết bỏng vẽ bút",
     "lam": [
-     "Vẽ chấm đỏ lên tay thú bông hoặc tay con.",
-     "Con đưa tay tới vòi, mở nước nhẹ, đặt đồng hồ hẹn giờ rồi tắt sớm vì đang tập.",
-     "Con nói: bỏng rộng, sâu, ở mặt hay đáng lo thì gọi 115."
+     "Vẽ chấm đỏ lên tay thú bông.",
+     "Con đưa tới vòi, mở nước nhẹ, đặt hẹn giờ 20 phút rồi tắt sớm vì đang tập.",
+     "Con gọi người lớn và nói chuyện gì xảy ra."
     ]
    },
    "xem_lai": "Xả bao lâu?",
-   "viec_ve_nha": "Con chỉ cho cả nhà chỗ vòi nước gần bếp nhất.",
+   "viec_ve_nha": "Con chỉ cho cả nhà vòi nước gần bếp nhất.",
    "hay_nham": "Xả một chút rồi bôi thứ gì đó. Sửa: xả đủ 20 phút, không bôi.",
-   "xong_khi": "Con nói đúng 20 phút, nước mát, gọi người lớn.",
-   "the_co": []
+   "xong_khi": "Con nói đúng nước mát, 20 phút, gọi người lớn.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, bỏng tiểu học: 20 phút dưới nước chảy. Ghép tài liệu Bệnh viện Nhi Trung ương: không bôi, không chọc bọng.",
+    "link": [
+     {
+      "ten": "First Aid Champions, bỏng tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/burns/"
+     },
+     {
+      "ten": "tài liệu Bệnh viện Nhi Trung ương",
+      "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ xả nước và gọi người lớn, không che hay băng gì lên vết bỏng."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Thêm: nhìn người lớn che gạc sạch sau khi xả; nói khi nào gọi 115."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm bỏng điện và hóa chất: ngắt điện trước; hóa chất thì xả nhiều lần."
+    }
+   ]
   },
   {
    "so": 8,
    "chang": 2,
    "ten": "Vết xước và máu chảy nhiều",
    "muc_tieu": "Con dán băng vết nhỏ và ép giữ vết chảy nhiều.",
-   "khoi_dong": "Con rửa tay đúng cách bằng xà phòng.",
+   "khoi_dong": "Con rửa tay bằng xà phòng.",
    "bai_moi": [
     "Vết nhỏ: rửa nước sạch, thấm khô quanh vết, dán băng.",
-    "Máu nhiều, băng dán không đủ: lấy khăn ép mạnh lên.",
-    "Nhờ gọi người lớn và 115, giữ ép tới khi có người giúp.",
-    "Vật cắm trong vết thương thì để yên, gọi người lớn."
+    "Máu nhiều: lấy khăn hay áo ép mạnh, không nhấc ra xem.",
+    "Nhờ gọi người lớn và 115; ép 5 phút chưa cầm càng phải gọi.",
+    "Vật cắm trong vết thương thì để yên, ép quanh nó."
    ],
    "luyen": {
     "ten": "Băng và ép",
     "lam": [
      "Con dán băng lên chấm vẽ ở tay bố mẹ.",
      "Con đeo găng, ép khăn lên gối, đếm chậm đến 60.",
-     "Đóng vai: máu thấm khăn thì đặt thêm khăn, vẫn ép."
+     "Đóng vai khăn thấm đỏ: đặt thêm khăn, vẫn ép."
     ]
    },
-   "xem_lai": "Khi nào băng dán là không đủ?",
-   "viec_ve_nha": "Con cùng bố mẹ kiểm tra hộp băng dán.",
-   "hay_nham": "Cứ mở khăn ra xem liên tục. Sửa: ép liền tay, chờ người lớn.",
+   "xem_lai": "Khi nào dán băng là không đủ?",
+   "viec_ve_nha": "Con cùng bố mẹ xem hộp băng dán còn gì.",
+   "hay_nham": "Mở khăn ra xem liên tục. Sửa: ép liền tay đến khi có người giúp.",
    "xong_khi": "Con dán gọn một miếng băng và ép liền đủ 60 giây.",
-   "the_co": []
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, chảy máu tiểu học và trung học: ép đến khi có người giúp. Mốc 5 phút theo tài liệu Nhi Trung ương.",
+    "link": [
+     {
+      "ten": "First Aid Champions, chảy máu tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/bleeding/"
+     },
+     {
+      "ten": "trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/bleeding-heavily/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Dán băng vết nhỏ; vết nhiều máu thì ép khăn và gọi người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Ép giữ liền 2 phút trên gối, vừa ép vừa chỉ người gọi 115."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Tập thêm quấn băng quanh vật cắm, xem ngón tay còn hồng không."
+    }
+   ]
   },
   {
    "so": 9,
@@ -330,50 +561,110 @@
    "muc_tieu": "Con ngồi đúng tư thế và bóp mũi đúng chỗ.",
    "khoi_dong": "Con sờ sống mũi, tìm phần mềm phía dưới.",
    "bai_moi": [
-    "Ngồi xuống, đầu hơi cúi về trước, thở bằng miệng.",
-    "Bóp phần mềm của mũi trong 10 phút, chưa cầm thì bóp thêm.",
-    "Không ngửa đầu vì máu chảy xuống họng.",
-    "Chảy nhiều, sau va đập mạnh, hay quá 30 phút: gọi 115."
+    "Ngồi, đầu hơi cúi về trước, thở bằng miệng.",
+    "Bóp phần mềm của mũi 10 phút; chưa cầm thì thêm tối đa 2 lần.",
+    "Không ngửa đầu, vì máu chảy xuống họng.",
+    "Chảy nhiều hoặc quá 30 phút: đi viện hoặc gọi 115."
    ],
    "luyen": {
     "ten": "Bóp mũi đếm giờ",
     "lam": [
-     "Con tự làm tư thế trên ghế, bóp nhẹ.",
+     "Con tự ngồi đúng tư thế, bóp nhẹ.",
      "Con hướng dẫn bố mẹ làm.",
-     "Đặt đồng hồ 10 phút, tập giữ 1 phút cho quen."
+     "Đặt đồng hồ, giữ 1 phút cho quen."
     ]
    },
    "xem_lai": "Vì sao không ngửa đầu?",
    "viec_ve_nha": "Con dạy lại cho một người trong nhà.",
    "hay_nham": "Nhét giấy sâu vào mũi, ngửa cổ. Sửa: cúi nhẹ, bóp phần mềm.",
    "xong_khi": "Con cúi đầu, bóp đúng chỗ và nói được 10 phút.",
-   "the_co": []
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo St John Ambulance, chảy máu cam và tài liệu Nhi Trung ương: cúi đầu, 10 phút, mốc 30 phút. Chuỗi Chữ thập đỏ không có bài này.",
+    "link": [
+     {
+      "ten": "St John Ambulance, chảy máu cam",
+      "link": "https://www.sja.org.uk/first-aid-advice/nosebleed/"
+     },
+     {
+      "ten": "tài liệu Nhi Trung ương",
+      "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Con tự làm cho mình và gọi người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Con giúp người khác, xem giờ và tính đủ 10 phút."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Con quyết định khi nào đi viện và kể lại đã bóp mấy lần."
+    }
+   ]
   },
   {
    "so": 10,
    "chang": 2,
    "ten": "Đập đầu",
    "muc_tieu": "Con nhận ra dấu hiệu nguy hiểm sau khi đập đầu.",
-   "khoi_dong": "Con gõ nhẹ lên mũ bảo hiểm, nói mũ che chỗ nào.",
+   "khoi_dong": "Con đội mũ bảo hiểm, chỉ chỗ mũ che.",
    "bai_moi": [
     "Cho người bị đau nghỉ, không chơi tiếp.",
     "Chườm vật lạnh bọc khăn lên chỗ sưng.",
-    "Luôn báo người lớn. Buồn ngủ, nôn, lú lẫn thì gọi 115.",
-    "Ngã cao hoặc đau cổ thì không xê dịch họ."
+    "Luôn báo người lớn để theo dõi.",
+    "Bất tỉnh, nôn, lú lẫn, chảy nước hay máu từ tai mũi: gọi 115."
    ],
    "luyen": {
-    "ten": "Ba câu hỏi",
+    "ten": "Chườm và hỏi",
     "lam": [
      "Bố mẹ đóng người va đầu vào cạnh bàn.",
-     "Con chườm, hỏi tên, hỏi đang ở đâu.",
+     "Con chườm túi rau lạnh bọc khăn, hỏi tên, hỏi đang ở đâu.",
      "Bố mẹ trả lời lẫn lộn, con gọi người lớn và đóng vai gọi 115."
     ]
    },
    "xem_lai": "Dấu hiệu nào khiến con gọi 115?",
-   "viec_ve_nha": "Con kiểm tra quai mũ bảo hiểm của mình cùng bố mẹ.",
-   "hay_nham": "Thấy người kia cười là cho chơi tiếp. Sửa: vẫn báo người lớn để theo dõi.",
+   "viec_ve_nha": "Con kiểm tra quai mũ bảo hiểm cùng bố mẹ.",
+   "hay_nham": "Thấy người kia cười là cho chơi tiếp. Sửa: vẫn báo người lớn.",
    "xong_khi": "Con nêu được 3 dấu hiệu nguy hiểm.",
-   "the_co": []
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, đập đầu tiểu học và trung học: chườm lạnh, theo dõi. Dấu hiệu tai mũi theo tài liệu Nhi Trung ương.",
+    "link": [
+     {
+      "ten": "First Aid Champions, đập đầu tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/head-injury/"
+     },
+     {
+      "ten": "trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/head-injury/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chườm và đi gọi người lớn; nhớ 2 dấu hiệu: ngủ gọi khó dậy, nôn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Hỏi 3 câu kiểm tra tỉnh táo, ghi giờ bị đập đầu."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm tình huống ngã xe: không tự xê dịch người đau cổ."
+    }
+   ]
   },
   {
    "so": 11,
@@ -382,262 +673,866 @@
    "muc_tieu": "Con giữ yên và đỡ được chỗ đau của người đóng vai.",
    "khoi_dong": "Con chỉ trên người mình cổ tay, khuỷu, đầu gối.",
    "bai_moi": [
-    "Nghi gãy khi ngã hoặc va mạnh, đau nhiều, sưng, méo.",
-    "Giữ yên, đỡ bằng gối hoặc áo gấp.",
+    "Nghi gãy khi ngã, va mạnh rồi đau nhiều, sưng, méo.",
+    "Giữ yên, đỡ bằng gối, áo gấp hay tay mình.",
     "Không nắn, không kéo, báo người lớn.",
-    "Đau cổ, lưng hoặc xương lòi ra: đứng yên bên họ, gọi 115."
+    "Đau cổ, lưng, đùi hoặc xương lòi ra: gọi 115, để yên."
    ],
    "luyen": {
     "ten": "Gối đỡ tay",
     "lam": [
      "Bố mẹ đóng người đau cẳng tay.",
      "Con kê gối, nhờ họ dùng tay lành đỡ thêm.",
-     "Từ 11 tuổi: đóng cảnh đau chân, con không cho đứng dậy."
+     "Đổi cảnh đau chân: con không cho đứng dậy."
     ]
    },
    "xem_lai": "Vì sao không thử cử động xem có gãy không?",
-   "viec_ve_nha": "Con tìm 2 thứ trong nhà dùng để đỡ tay được.",
-   "hay_nham": "Kéo người bị đau đứng dậy. Sửa: để họ ở yên, đỡ chỗ đau.",
+   "viec_ve_nha": "Con tìm 2 thứ trong nhà đỡ tay được.",
+   "hay_nham": "Kéo người đau đứng dậy. Sửa: để họ ở yên, đỡ chỗ đau.",
    "xong_khi": "Con đỡ chỗ đau mà không làm nó xê dịch.",
-   "the_co": []
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, gãy xương tiểu học và trung học: giữ yên, đỡ. Không nắn theo tài liệu Nhi Trung ương.",
+    "link": [
+     {
+      "ten": "First Aid Champions, gãy xương tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/broken-bone/"
+     },
+     {
+      "ten": "trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/broken-bone/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ kê gối, ngồi cạnh, gọi người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Dùng khăn đỡ cẳng tay theo tư thế người đau thấy dễ chịu."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Xem người dạy ở lớp làm nẹp; ở nhà chỉ giữ yên, không tự nẹp chân."
+    }
+   ]
   },
   {
    "so": 12,
+   "chang": 2,
+   "ten": "Chó mèo cắn và ong đốt",
+   "muc_tieu": "Con biết rửa vết cắn và báo người lớn ngay.",
+   "khoi_dong": "Con diễn cách đứng yên khi gặp chó lạ.",
+   "bai_moi": [
+    "Chó mèo cắn, cào: rửa bằng xà phòng dưới vòi nước ít nhất 15 phút.",
+    "Vết nhỏ cũng phải đi khám ngay, vì có thể cần tiêm phòng dại.",
+    "Ong đốt: người lớn gạt ngòi ra, không nặn; chườm lạnh.",
+    "Rắn cắn: nằm yên, không buộc ga-rô, không rạch, không hút; đi viện gấp."
+   ],
+   "luyen": {
+    "ten": "Rửa và kể",
+    "lam": [
+     "Vẽ chấm lên tay con làm vết cào.",
+     "Con rửa xà phòng dưới vòi 1 phút cho quen, và nói \"vết thật phải đủ 15 phút\".",
+     "Con kể: con gì cắn, lúc nào, ở đâu."
+    ]
+   },
+   "xem_lai": "Vì sao vết cắn bé vẫn phải nói?",
+   "viec_ve_nha": "Cùng bố mẹ nhắc quy tắc không trêu chó mèo lạ.",
+   "hay_nham": "Giấu vì sợ bị mắng. Sửa: bố mẹ hứa không mắng khi con kể.",
+   "xong_khi": "Con rửa đúng cách và kể đủ 3 ý.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo tài liệu Bệnh viện Nhi Trung ương: phần vết cắn và côn trùng đốt. Mốc 15 phút theo trang về bệnh dại, Tổ chức Y tế Thế giới. Trò tập là AI soạn.",
+    "link": [
+     {
+      "ten": "tài liệu Bệnh viện Nhi Trung ương",
+      "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf"
+     },
+     {
+      "ten": "trang về bệnh dại, Tổ chức Y tế Thế giới",
+      "link": "https://www.who.int/vietnam/news/fact-sheets/detail/rabies"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Rửa vết cào và kể ngay; không đụng vào tổ ong, con rắn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Thêm dấu hiệu phải đi viện sau ong đốt: nổi mẩn, mệt lả, đốt nhiều nốt."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm rắn cắn: giữ tay chân thấp hơn tim, gọi giúp, không đuổi bắt rắn."
+    }
+   ]
+  },
+  {
+   "so": 13,
    "chang": 2,
    "ten": "Kiểm tra chặng 2",
    "muc_tieu": "Con rút thẻ và làm đúng từng cảnh.",
    "khoi_dong": "Con xếp đồ sơ cứu ra bàn và gọi tên.",
    "bai_moi": [
-    "Một người có thể bị hai thứ; việc đe dọa tính mạng làm trước.",
-    "Sau khi giúp thì kể lại cho người lớn đã làm gì."
+    "Bị hai thứ cùng lúc thì việc nguy hiểm tính mạng làm trước.",
+    "Giúp xong thì kể cho người lớn mình đã làm gì."
    ],
    "luyen": {
-    "ten": "Năm thẻ tình huống",
+    "ten": "Năm thẻ",
     "lam": [
-     "Làm 5 thẻ: bỏng, đứt tay, máu cam, đập đầu, đau tay sau ngã.",
+     "Làm 5 thẻ: bỏng, đứt tay, đập đầu, đau tay sau ngã, chó cào.",
      "Con rút từng thẻ và đóng vai xử lý.",
      "Mỗi thẻ con nói có cần gọi 115 không."
     ]
    },
    "xem_lai": "Thẻ nào con muốn tập lại?",
    "viec_ve_nha": "Con kể cho ông bà cách xử lý bỏng.",
-   "hay_nham": "Nhầm cách của vết này sang vết kia. Sửa: nói tên vết thương trước khi làm.",
+   "hay_nham": "Lấy cách của vết này làm cho vết kia. Sửa: nói tên vết thương trước khi làm.",
    "xong_khi": "Con đúng ít nhất 4 trong 5 thẻ.",
    "the_co": [],
-   "kiem_tra": true
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, gom buổi 7 đến 12 và các việc cần đạt trong bài test của kho.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Thẻ có hình; đạt khi làm bước đầu và gọi người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Làm đủ bước, nói đúng 20 phút và 10 phút."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Rút 2 thẻ cùng lúc, nói việc nào làm trước và vì sao."
+    }
+   ]
   },
   {
-   "so": 13,
+   "so": 14,
    "chang": 3,
    "ten": "Hóc, nghẹn",
-   "muc_tieu": "Con nhận ra hóc và biết khuyến khích ho, vỗ lưng.",
-   "khoi_dong": "Cùng kể những thứ dễ hóc: hạt, thạch, đồ chơi nhỏ.",
+   "muc_tieu": "Con nhận ra hóc và biết khuyến khích ho, gọi giúp.",
+   "khoi_dong": "Cùng kể thứ dễ hóc: hạt, thạch, nhãn, đồ chơi nhỏ.",
    "bai_moi": [
     "Còn ho được thì bảo họ cố ho.",
-    "Không nói, không ho, không thở được: gọi người lớn ngay.",
-    "Cúi người họ về trước, vỗ mạnh giữa hai xương bả vai, tối đa 5 cái.",
-    "Chưa ra thì gọi 115. Ép bụng chỉ học ở lớp; em bé có cách riêng, để người lớn làm."
+    "Không nói, không ho, không thở được: hô người lớn, gọi 115.",
+    "Cúi người về trước, vỗ giữa hai xương bả vai bằng gót bàn tay, tối đa 5 cái.",
+    "Chưa ra thì ép bụng, học ở lớp. Em bé có cách riêng, người lớn làm."
    ],
    "luyen": {
     "ten": "Vỗ lưng vào gối",
     "lam": [
      "Con tập vỗ bằng gót bàn tay lên gối ôm.",
-     "Đóng vai với bố mẹ: chỉ đặt tay đúng chỗ, không vỗ mạnh.",
+     "Đóng vai với bố mẹ: chỉ đặt tay đúng chỗ, không vỗ.",
      "Con hô người lớn và đóng vai gọi 115."
     ]
    },
    "xem_lai": "Người còn ho được thì con làm gì?",
-   "viec_ve_nha": "Con cất một món nhỏ mà em bé có thể cho vào miệng.",
-   "hay_nham": "Thò tay mò vào miệng người đang hóc. Sửa: bảo ho, vỗ lưng, gọi giúp.",
-   "xong_khi": "Con đặt đúng vị trí vỗ và nói được lúc nào gọi.",
-   "the_co": []
-  },
-  {
-   "so": 14,
-   "chang": 3,
-   "ten": "Không đáp nhưng còn thở",
-   "muc_tieu": "Con kiểm tra đáp và thở, rồi đặt người đóng vai nằm nghiêng.",
-   "khoi_dong": "Chơi \"gọi mà không đáp\": gọi tên, vỗ nhẹ vai.",
-   "bai_moi": [
-    "Gọi tên, vỗ nhẹ vai để xem có đáp không.",
-    "Ngửa nhẹ đầu, nhìn ngực, nghe và cảm hơi thở.",
-    "Còn thở: lăn nghiêng, ngửa nhẹ đầu, gọi người lớn và 115 ngay.",
-    "Nghi chấn thương cổ, lưng thì không lăn, trừ khi người trực 115 dặn."
-   ],
-   "luyen": {
-    "ten": "Lăn nghiêng nhẹ nhàng",
-    "lam": [
-     "Bố mẹ nằm thả lỏng, con gọi và vỗ vai.",
-     "Con nhìn, nghe hơi thở rồi lăn bố mẹ nghiêng, bố mẹ tự đỡ một phần.",
-     "Con gọi 115 giả và ở lại nhìn hơi thở."
+   "viec_ve_nha": "Con cất một món nhỏ em bé có thể cho vào miệng.",
+   "hay_nham": "Thò tay móc trong miệng. Sửa: không móc; bảo ho, vỗ lưng, gọi giúp.",
+   "xong_khi": "Con đặt đúng chỗ vỗ và nói được lúc nào gọi.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, hóc và tài liệu Nhi Trung ương: ho, vỗ lưng, không móc. Xen kẽ vỗ và ép theo Hội Tim Mỹ.",
+    "link": [
+     {
+      "ten": "First Aid Champions, hóc",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/choking/"
+     },
+     {
+      "ten": "tài liệu Nhi Trung ương",
+      "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf"
+     }
     ]
    },
-   "xem_lai": "Vì sao đặt nằm nghiêng?",
-   "viec_ve_nha": "Con đứng nhìn ngực một người đang nằm nghỉ, đếm nhịp thở.",
-   "hay_nham": "Bỏ đi sau khi lăn nghiêng. Sửa: ở lại, nhìn thở đến khi có người tới.",
-   "xong_khi": "Con làm đúng thứ tự: gọi, kiểm tra thở, lăn nghiêng, gọi 115.",
-   "the_co": []
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Nhận ra, bảo ho, hô người lớn, vỗ vào gối; không tập ép bụng."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Học thứ tự 5 vỗ lưng rồi 5 ép bụng, xen kẽ; ép chỉ tập ở lớp."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Tập ở lớp trên hình nộm; biết dưới 5 tuổi ép ngực thay ép bụng."
+    }
+   ]
   },
   {
    "so": 15,
    "chang": 3,
+   "ten": "Không đáp nhưng còn thở",
+   "muc_tieu": "Con kiểm tra đáp và thở, rồi giúp người đóng vai nằm nghiêng.",
+   "khoi_dong": "Chơi \"gọi mà không đáp\": gọi tên, vỗ nhẹ vai.",
+   "bai_moi": [
+    "Gọi tên, vỗ vai để xem có đáp không.",
+    "Ngửa nhẹ đầu, nhìn ngực, nghe và cảm hơi thở.",
+    "Còn thở: lăn nghiêng, giữ đầu hơi ngửa, gọi người lớn và 115.",
+    "Nghi đau cổ, lưng thì không lăn, trừ khi người trực dặn."
+   ],
+   "luyen": {
+    "ten": "Lăn nghiêng",
+    "lam": [
+     "Bố mẹ nằm thả lỏng, con gọi và vỗ vai.",
+     "Con nhìn, nghe thở rồi lăn; bố mẹ tự đỡ một phần.",
+     "Con gọi 115 giả và ở lại nhìn hơi thở."
+    ]
+   },
+   "xem_lai": "Vì sao đặt nằm nghiêng?",
+   "viec_ve_nha": "Con nhìn ngực một người đang nằm nghỉ, đếm nhịp thở.",
+   "hay_nham": "Bỏ đi sau khi lăn nghiêng. Sửa: ở lại nhìn thở đến khi có người tới.",
+   "xong_khi": "Con làm đúng thứ tự: gọi hỏi, xem thở, lăn nghiêng, gọi 115.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, còn thở tiểu học và trung học: kiểm tra đáp, thở, lăn nghiêng, gọi.",
+    "link": [
+     {
+      "ten": "First Aid Champions, còn thở tiểu học",
+      "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/unresponsive-and-breathing/"
+     },
+     {
+      "ten": "trung học",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-breathing/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Gọi, vỗ vai, hô người lớn; tập lăn thú bông."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Lăn người lớn đang đóng vai, theo dõi thở cho đến khi có người."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm cảnh một mình và cảnh nghi đau cổ, nói cách làm khác đi."
+    }
+   ]
+  },
+  {
+   "so": 16,
+   "chang": 3,
    "ten": "Không đáp và không thở",
    "muc_tieu": "Con nhận ra không thở và gọi giúp ngay.",
-   "khoi_dong": "Con đếm chậm đến 10, là lúc dành để kiểm tra thở.",
+   "khoi_dong": "Con đếm chậm đến 10, là thời gian xem thở.",
    "bai_moi": [
-    "Kiểm tra thở không quá 10 giây. Thở ngáp, ngắt quãng cũng là không thở.",
-    "Hô to nhờ gọi 115, bật loa ngoài, làm theo người trực.",
-    "Ép tim, thổi ngạt phải học ở lớp trên hình nộm.",
-    "Từ 12 tuổi nên đi học lớp ép tim; chỗ công cộng có thể có máy khử rung."
+    "Xem thở không quá 10 giây. Thở ngáp cũng là không thở.",
+    "Hô người gọi 115 ngay, bật loa ngoài, nghe người trực.",
+    "Ép tim và thổi ngạt phải học ở lớp, trên hình nộm.",
+    "Nơi công cộng có thể có máy khử rung tim; nhờ người đi lấy."
    ],
    "luyen": {
     "ten": "Một mình và hai người",
     "lam": [
-     "Dùng thú bông: con kiểm tra thở, hô to.",
-     "Bố mẹ chạy lại, con chỉ đích danh: \"Mẹ gọi 115\".",
-     "Nếu chỉ có một mình, con gọi 115, bật loa, nghe dặn."
+     "Đặt thú bông: con xem thở, hô to.",
+     "Bố mẹ chạy lại, con chỉ đích danh: \"Mẹ gọi 115.\"",
+     "Nếu một mình, con gọi 115, bật loa, nghe dặn."
     ]
    },
    "xem_lai": "Thở ngáp có tính là đang thở không?",
    "viec_ve_nha": "Cùng bố mẹ tìm một lớp sơ cứu gần nhà.",
    "hay_nham": "Ép thử lên ngực người thật. Sửa: chỉ tập ép ở lớp có hình nộm.",
    "xong_khi": "Con nhận ra \"không thở\" và gọi giúp trong 1 phút đóng vai.",
-   "the_co": []
-  },
-  {
-   "so": 16,
-   "chang": 3,
-   "ten": "Túi sơ cứu của nhà",
-   "muc_tieu": "Con xếp túi sơ cứu và nói công dụng 5 món.",
-   "khoi_dong": "Bịt mắt sờ đoán: băng, gạc, băng cuộn, găng.",
-   "bai_moi": [
-    "Túi để chỗ người lớn biết và dễ lấy.",
-    "Thuốc để riêng, khóa hoặc để cao, chỉ người lớn dùng.",
-    "Món nào hết, rách, quá hạn thì thay."
-   ],
-   "luyen": {
-    "ten": "Xếp và dán nhãn",
-    "lam": [
-     "Bày đồ đang có, gạch món còn thiếu.",
-     "Con xếp vào hộp, dán nhãn công dụng.",
-     "Dán tờ số: 115, bố, mẹ, người gần nhà."
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, không thở và tài liệu Nhi Trung ương: gọi ngay, thở ngáp là không thở.",
+    "link": [
+     {
+      "ten": "First Aid Champions, không thở",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-not-breathing/"
+     },
+     {
+      "ten": "tài liệu Nhi Trung ương",
+      "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf"
+     }
     ]
    },
-   "xem_lai": "Món nào con được tự dùng?",
-   "viec_ve_nha": "Từ 15 tuổi: tự lập danh sách túi cho chuyến đi; bé hơn: đọc lại nhãn.",
-   "hay_nham": "Để thuốc chung với băng dán cho tiện. Sửa: tách thuốc ra.",
-   "xong_khi": "Con nói đúng công dụng 5 món.",
-   "the_co": []
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ nhận ra, hô to, gọi người lớn và 115; người lớn ép tim."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Từ 12 tuổi, học ép tim và dùng máy khử rung ở lớp."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Hoàn thành lớp có chứng nhận, học cả thổi ngạt và dùng máy khử rung."
+    }
+   ]
   },
   {
    "so": 17,
    "chang": 3,
-   "ten": "An ủi và kể lại",
-   "muc_tieu": "Con lắng nghe người bị nạn và kể lại việc đã xảy ra.",
-   "khoi_dong": "Mỗi người kể một lần được ai giúp.",
+   "ten": "Điện giật và đuối nước",
+   "muc_tieu": "Con biết không chạm, không xuống nước, và gọi giúp.",
+   "khoi_dong": "Con chỉ cầu dao của nhà, chỉ nhìn, không động.",
    "bai_moi": [
-    "Ở cạnh, nói khẽ, đừng hỏi dồn.",
-    "Không quay phim, chụp người bị nạn.",
-    "Kể lại: lúc nào, thấy gì, đã làm gì.",
-    "Sau chuyện thật, con buồn hay sợ lâu thì nói với bố mẹ; cần thì gặp bác sĩ."
+    "Người bị điện giật: không chạm vào họ, hô người lớn ngắt điện.",
+    "Người đuối nước: không nhảy xuống, hô to nhờ người biết cứu.",
+    "Đứng trên bờ, đưa gậy hoặc ném phao, vật nổi cho họ.",
+    "Đưa lên rồi mà không thở: cần ép tim kèm thổi ngạt ngay; gọi 115."
    ],
    "luyen": {
-    "ten": "Người kể lại",
+    "ten": "Cứu từ xa",
     "lam": [
-     "Đóng một cảnh ngã ngắn.",
-     "Con an ủi, rồi kể lại cho \"bác sĩ\" là bố mẹ.",
-     "Cùng nói về cảm xúc, con không muốn thì thôi."
+     "Vạch một \"bờ ao\" bằng dây trên sàn.",
+     "Con ném can nhựa rỗng buộc dây về phía thú bông.",
+     "Cảnh điện: con lùi lại, hô \"Ngắt điện!\" và gọi người lớn."
     ]
    },
-   "xem_lai": "Sau khi giúp ai, con muốn được gì?",
-   "viec_ve_nha": "Con nói với người con tin một điều làm con thấy yên.",
-   "hay_nham": "Thêm chi tiết mình đoán. Sửa: chỉ kể điều nhìn thấy, nghe thấy.",
-   "xong_khi": "Con kể đủ 3 ý và nói được một câu an ủi.",
-   "the_co": []
+   "xem_lai": "Vì sao con không nhảy xuống cứu bạn?",
+   "viec_ve_nha": "Cùng bố mẹ tìm chỗ nước hở quanh nhà và cách che.",
+   "hay_nham": "Dốc ngược người đuối nước chạy vòng quanh. Sửa: đặt nằm, xem thở, gọi 115.",
+   "xong_khi": "Con làm cả 2 cảnh mà không chạm, không bước qua \"bờ\".",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo tài liệu Bệnh viện Nhi Trung ương: điện giật, cứu đuối gián tiếp, trẻ không tự xuống cứu. Trò bờ dây và lỗi dốc ngược là AI soạn.",
+    "link": [
+     {
+      "ten": "tài liệu Bệnh viện Nhi Trung ương",
+      "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ hô to, gọi người lớn, đứng xa nước và dây điện."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Thêm ném vật nổi, đưa gậy khi nằm thấp và đứng vững."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm: tắt cầu dao nếu an toàn và biết chắc; học cứu đuối ở lớp."
+    }
+   ]
   },
   {
    "so": 18,
    "chang": 3,
-   "ten": "Kiểm tra cuối cấp",
-   "muc_tieu": "Con xử lý hai cảnh khẩn và chọn đúng việc hợp tuổi.",
-   "khoi_dong": "Con xem lại tờ số điện thoại, nhắc không gọi số thật.",
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con xử lý 3 cảnh khẩn và chọn đúng việc hợp tuổi.",
+   "khoi_dong": "Con xem lại tờ số điện thoại.",
    "bai_moi": [
     "Luôn bắt đầu bằng an toàn của mình.",
-    "Làm được gì thì làm, việc chưa học thì gọi người biết làm.",
+    "Việc chưa học thì gọi người biết làm, và làm theo người trực."
+   ],
+   "luyen": {
+    "ten": "Ba cảnh",
+    "lam": [
+     "Người ngã, không đáp, còn thở.",
+     "Người hóc, không ho được.",
+     "Bạn trượt xuống ao.",
+     "Mỗi cảnh con làm, gọi 115 giả, rồi kể lại."
+    ]
+   },
+   "xem_lai": "Cảnh nào khó nhất?",
+   "viec_ve_nha": "Con vẽ một tranh nhắc \"không xuống nước cứu\".",
+   "hay_nham": "Làm quá phần đã học. Sửa: gọi giúp và làm theo người trực.",
+   "xong_khi": "Con làm đúng cả 3 cảnh, mỗi cảnh gọi giúp trong 1 phút.",
+   "the_co": [],
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, gom buổi 14 đến 17 và bài test trong kho.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Đạt khi không liều, gọi người lớn và nói đủ 3 ý."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Thêm vỗ lưng đúng chỗ, lăn nghiêng đúng, ném vật nổi."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Nói rõ đã học ép tim ở lớp chưa; chưa thì hẹn ngày học."
+    }
+   ]
+  },
+  {
+   "so": 19,
+   "chang": 4,
+   "ten": "Dị ứng nặng",
+   "muc_tieu": "Con nhận ra dị ứng nặng và gọi giúp ngay.",
+   "khoi_dong": "Cả nhà kể món ăn, thuốc, con vật từng làm ai đó dị ứng.",
+   "bai_moi": [
+    "Dấu hiệu: sưng mặt, môi; nổi mẩn; khó thở, khó nói; hoảng hốt.",
+    "Gọi 115 ngay, hô người lớn.",
+    "Người đó có bút tiêm cấp cứu thì giúp họ dùng."
+   ],
+   "luyen": {
+    "ten": "Nhận ra và gọi",
+    "lam": [
+     "Bố mẹ đóng người ăn xong thì khó nói, gãi cổ.",
+     "Con hô to, đóng vai gọi 115, nói đã ăn gì.",
+     "Con chỉ vào đùi, nơi người có bút tiêm dùng nó."
+    ]
+   },
+   "xem_lai": "Dấu hiệu nào làm con gọi ngay?",
+   "viec_ve_nha": "Ghi lên tủ lạnh ai trong nhà dị ứng gì.",
+   "hay_nham": "Chờ xem có tự đỡ không. Sửa: khó thở thì gọi ngay.",
+   "xong_khi": "Con nêu 3 dấu hiệu và gọi giúp.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, dị ứng nặng: dấu hiệu, gọi cấp cứu, bút tiêm. Trò đóng vai là AI soạn.",
+    "link": [
+     {
+      "ten": "First Aid Champions, dị ứng nặng",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/severe-allergic-reaction/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Nhận ra khó thở, sưng mặt và gọi người lớn; không cầm bút tiêm."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Lấy giúp bút tiêm của người bệnh, biết tiêm vào mặt ngoài đùi."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Xem bút tiêm tập ở lớp; ghi giờ dùng để báo nhân viên y tế."
+    }
+   ]
+  },
+  {
+   "so": 20,
+   "chang": 4,
+   "ten": "Co giật",
+   "muc_tieu": "Con biết giữ an toàn cho người co giật và không nhét gì vào miệng.",
+   "khoi_dong": "Con chỉ những vật cứng, nhọn quanh ghế ngồi.",
+   "bai_moi": [
+    "Dời đồ nguy hiểm ra xa, che đỡ đầu họ.",
+    "Không giữ chặt, không cho gì vào miệng, không cho ăn uống.",
+    "Gọi người lớn và 115, xem đồng hồ lúc bắt đầu.",
+    "Hết cơn thì lăn nghiêng, ở bên họ."
+   ],
+   "luyen": {
+    "ten": "Dọn chỗ và xem giờ",
+    "lam": [
+     "Thú bông \"co giật\" trên sàn, bố mẹ lắc nhẹ.",
+     "Con dời đồ, kê áo gấp dưới đầu, nhìn đồng hồ.",
+     "Bố mẹ ngừng lắc, con lăn thú bông nghiêng và nói mất bao lâu."
+    ]
+   },
+   "xem_lai": "Vì sao không nhét thìa vào miệng?",
+   "viec_ve_nha": "Con giải thích cho một người lớn 2 điều không được làm.",
+   "hay_nham": "Đè tay chân cho hết giật. Sửa: để yên, chỉ dọn đồ xung quanh.",
+   "xong_khi": "Con làm đủ dọn, đỡ đầu, gọi, lăn nghiêng.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, co giật và tờ sơ cứu co giật tiếng Việt, bệnh viện nhi Queensland: điều nên và không nên làm.",
+    "link": [
+     {
+      "ten": "First Aid Champions, co giật",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/seizures-epilepsy/"
+     },
+     {
+      "ten": "tờ sơ cứu co giật tiếng Việt, bệnh viện nhi Queensland",
+      "link": "https://childrens.health.qld.gov.au/__data/assets/pdf_file/0028/164764/seizures-first-aid-fact-sheet-vietnamese.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Gọi người lớn ngay và đẩy ghế ra xa; không cần chạm vào."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Đỡ đầu, xem giờ, lăn nghiêng sau cơn."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Ghi lại diễn biến, giữ người xem đứng xa, kể cho nhân viên y tế."
+    }
+   ]
+  },
+  {
+   "so": 21,
+   "chang": 4,
+   "ten": "Ngộ độc",
+   "muc_tieu": "Con không thử thứ lạ và biết báo gì khi có người nuốt phải.",
+   "khoi_dong": "Con chỉ 3 chai, lọ không được nếm.",
+   "bai_moi": [
+    "Thuốc, nước tẩy, thuốc diệt chuột, nấm lạ đều có thể gây độc.",
+    "Tìm ra: uống gì, lúc nào, bao nhiêu.",
+    "Gọi 115 hoặc đi viện ngay, mang theo chai lọ.",
+    "Không tự làm họ nôn."
+   ],
+   "luyen": {
+    "ten": "Ba câu hỏi",
+    "lam": [
+     "Đặt một chai rỗng sạch, dán chữ \"nước tẩy\".",
+     "Bố mẹ đóng người lỡ uống; con hỏi uống gì, lúc nào, bao nhiêu.",
+     "Con gọi 115 giả và đưa \"chai\" cho người lớn."
+    ]
+   },
+   "xem_lai": "Vì sao phải mang theo chai?",
+   "viec_ve_nha": "Cùng bố mẹ đưa một chai hóa chất lên cao, dán nhãn đúng.",
+   "hay_nham": "Đựng hóa chất trong chai nước uống. Sửa: giữ chai gốc, để riêng.",
+   "xong_khi": "Con hỏi đủ 3 câu và không đụng vào chất lạ.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, ngộ độc: ba câu hỏi, gọi cấp cứu. Mang theo chất nghi ngờ, không gây nôn theo tài liệu Nhi Trung ương.",
+    "link": [
+     {
+      "ten": "First Aid Champions, ngộ độc",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/poisoning-harmful-substances/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Nhớ không nếm đồ lạ; thấy ai nuốt nhầm thì gọi người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Hỏi đủ 3 câu và ghi ra giấy."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm tình huống bạn uống quá nhiều rượu hay thuốc: gọi giúp, không giấu."
+    }
+   ]
+  },
+  {
+   "so": 22,
+   "chang": 4,
+   "ten": "Đột quỵ và đau tim",
+   "muc_tieu": "Con nhận ra dấu hiệu ở người lớn tuổi và gọi 115.",
+   "khoi_dong": "Cả nhà cùng cười, giơ hai tay, nói một câu.",
+   "bai_moi": [
+    "Đột quỵ: mặt méo một bên, một tay yếu, nói khó.",
+    "Đau tim: đau thắt ngực kéo dài, có thể lan ra tay, cổ, hàm, lưng.",
+    "Thấy một dấu hiệu là gọi 115 ngay, không chờ.",
+    "Đau ngực thì đỡ ngồi tựa thoải mái, trấn an."
+   ],
+   "luyen": {
+    "ten": "Mặt, tay, nói",
+    "lam": [
+     "Bố mẹ đóng ông bà: cười lệch, một tay rơi xuống.",
+     "Con kiểm mặt, tay, lời nói rồi gọi 115 giả.",
+     "Đổi cảnh đau ngực: con đỡ ngồi dựa tường."
+    ]
+   },
+   "xem_lai": "Ba chỗ con cần xem là gì?",
+   "viec_ve_nha": "Con dạy ông bà hoặc người lớn trong nhà 3 dấu hiệu.",
+   "hay_nham": "Để người bệnh đi ngủ cho khỏe. Sửa: gọi 115 ngay, ghi giờ bắt đầu.",
+   "xong_khi": "Con nêu đủ 3 dấu hiệu đột quỵ và gọi giúp.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo First Aid Champions, đột quỵ và đau tim: dấu hiệu, gọi ngay, ngồi thoải mái.",
+    "link": [
+     {
+      "ten": "First Aid Champions, đột quỵ",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/stroke/"
+     },
+     {
+      "ten": "đau tim",
+      "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/heart-attack/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Thấy ông bà méo mặt hay ôm ngực thì hô người lớn ngay."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Tự kiểm mặt, tay, nói và gọi 115."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Ghi giờ phát bệnh, chuẩn bị giấy tờ, thuốc đang dùng để đưa bác sĩ."
+    }
+   ]
+  },
+  {
+   "so": 23,
+   "chang": 4,
+   "ten": "Túi sơ cứu và chăm sóc sau đó",
+   "muc_tieu": "Con xếp túi sơ cứu và kể lại một việc đã xảy ra.",
+   "khoi_dong": "Bịt mắt sờ đoán: băng dán, gạc, băng cuộn, găng.",
+   "bai_moi": [
+    "Túi để nơi người lớn biết và dễ lấy; thuốc để riêng.",
+    "Đồ rách, hết, quá hạn thì thay.",
+    "Không quay phim, chụp người bị nạn.",
+    "Kể lại: lúc nào, thấy gì, đã làm gì. Buồn, sợ lâu thì nói bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Xếp túi, kể lại",
+    "lam": [
+     "Bày đồ đang có, ghi món còn thiếu.",
+     "Con xếp vào hộp, dán nhãn công dụng.",
+     "Dán tờ số: 115, bố, mẹ, người gần nhà.",
+     "Đóng một cảnh ngã, con kể lại cho \"bác sĩ\"."
+    ]
+   },
+   "xem_lai": "Món nào con được tự dùng?",
+   "viec_ve_nha": "Con đọc lại nhãn túi cho cả nhà nghe.",
+   "hay_nham": "Thêm điều mình đoán khi kể. Sửa: chỉ kể điều thấy và nghe.",
+   "xong_khi": "Con nói đúng công dụng 5 món và kể đủ 3 ý.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "AI soạn, vì chuỗi bài không có bài về túi; phần an ủi, giữ bình tĩnh dựa trên mục đối phó trong chuỗi tiểu học.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Gọi tên đồ, dán nhãn hình; kể một điều đã thấy."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Viết công dụng từng món, kiểm hạn dùng cùng bố mẹ."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Tự chuẩn bị túi cho nhà và một túi nhỏ đi xa."
+    }
+   ]
+  },
+  {
+   "so": 24,
+   "chang": 4,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con xử lý 5 cảnh trộn của cả bốn chặng.",
+   "khoi_dong": "Con nhắc thứ tự: nhìn quanh, hỏi, gọi, giúp.",
+   "bai_moi": [
+    "Làm được gì thì làm, không chắc thì gọi.",
     "Hẹn ngày ôn lại sau 3 đến 6 tháng."
    ],
    "luyen": {
-    "ten": "Hai cảnh liền nhau",
+    "ten": "Năm cảnh",
     "lam": [
-     "Cảnh 1: người ngã, không đáp, còn thở.",
-     "Cảnh 2: người hóc, không ho được.",
-     "Con làm, gọi 115 giả, rồi kể lại.",
-     "Từ 15 tuổi: nói rõ đã học ép tim ở lớp chưa, chưa thì hẹn lịch."
+     "Bốc 5 thẻ: bỏng, hóc, co giật, đột quỵ, đập đầu.",
+     "Con làm từng cảnh, không được nhắc.",
+     "Con gọi 115 giả ở cảnh cần gọi.",
+     "Người đã học sơ cứu xem cùng, nếu mời được."
     ]
    },
-   "xem_lai": "Con tự tin nhất việc nào, cần học thêm việc nào?",
+   "xem_lai": "Con tự tin nhất việc nào, muốn học thêm việc nào?",
    "viec_ve_nha": "Ghi ngày ôn lại lên lịch nhà.",
-   "hay_nham": "Làm quá phần đã học. Sửa: gọi giúp và làm theo người trực.",
-   "xong_khi": "Con làm đúng cả hai cảnh và gọi 115 trong 1 phút mỗi cảnh.",
+   "hay_nham": "Nhớ bước làm mà quên nhìn quanh. Sửa: dừng một nhịp trước mỗi cảnh.",
+   "xong_khi": "Con làm đúng ít nhất 4 trong 5 cảnh.",
    "the_co": [],
-   "kiem_tra": true
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, theo bài test T83 trong kho: chỉ đóng vai, người đã học sơ cứu chấm.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Gọi người lớn, gọi 115 giả, dán băng, bóp mũi, kể tên đồ."
+    },
+    {
+     "tu": 11,
+     "den": 14,
+     "lam": "Thêm kiểm an toàn, xả bỏng, ép máu, không xê dịch người đau cổ."
+    },
+    {
+     "tu": 15,
+     "den": 18,
+     "lam": "Thêm xử lý hóc đã học, xác nhận đã học ép tim, tự soạn túi."
+    }
+   ]
   }
  ],
  "khoa_hoc": [
   {
-   "ten": "First Aid Champions, chuỗi bài tiểu học, British Red Cross",
+   "ten": "Chuỗi bài tiểu học, First Aid Champions, British Red Cross",
    "vai_tro": "chinh",
    "link": "https://firstaidchampions.redcross.org.uk/media/djanzje0/primary-teacher-sequence_first-aid-champions-1.pdf",
-   "lay_gi": "Thứ tự chủ đề, đóng vai, gọi cấp cứu, giữ an toàn."
+   "lay_gi": "Thứ tự chủ đề cho 8–10 tuổi."
   },
   {
-   "ten": "Choking, First Aid Champions",
+   "ten": "Chuỗi bài trung học, First Aid Champions",
    "vai_tro": "doi_chieu",
-   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/choking/",
-   "lay_gi": "Ho, vỗ lưng, gọi giúp."
+   "link": "https://firstaidchampions.redcross.org.uk/media/p34l52si/secondary-teacher-sequence_first-aid-champions.pdf",
+   "lay_gi": "Chủ đề cho 11–18 tuổi: dị ứng, co giật, ngộ độc, đột quỵ, đau tim."
   },
   {
-   "ten": "Updated CPR guidelines 2025, American Heart Association",
+   "ten": "Tài liệu sơ cấp cứu tai nạn thương tích ở trẻ, Bệnh viện Nhi Trung ương",
    "vai_tro": "doi_chieu",
-   "link": "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival",
-   "lay_gi": "Cách xử lý hóc theo tuổi; từ 12 tuổi có thể học ép tim."
-  },
-  {
-   "ten": "Nosebleeds, St John Ambulance",
-   "vai_tro": "doi_chieu",
-   "link": "https://www.sja.org.uk/first-aid-advice/nosebleed/",
-   "lay_gi": "Cúi đầu, bóp phần mềm của mũi, mốc 10 và 30 phút."
-  },
-  {
-   "ten": "Cẩm nang sơ cứu bản tiếng Việt, Australian Red Cross",
-   "vai_tro": "doi_chieu",
-   "link": "https://www.redcross.org.au/globalassets/cms/first-aid/first-aid-pdfs/first-aid-essentials/arc-essential-first-aid-guide-ebook-viet.pdf",
-   "lay_gi": "Xả bỏng 20 phút, ép vết chảy máu, ngồi thẳng khi hen."
+   "link": "https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf",
+   "lay_gi": "Số 115, cách làm ở Việt Nam, điện giật, đuối nước, vết cắn."
   }
  ],
  "nguon_khac": [
   {
-   "ten": "Unresponsive and breathing, First Aid Champions",
-   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/unresponsive-and-breathing/"
+   "ten": "Bệnh dại, Tổ chức Y tế Thế giới tại Việt Nam",
+   "link": "https://www.who.int/vietnam/news/fact-sheets/detail/rabies"
   },
   {
-   "ten": "Unresponsive child not breathing, British Red Cross",
-   "link": "https://www.redcross.org.uk/first-aid/learn-first-aid-for-babies-and-children/unresponsive-not-breathing-child"
+   "ten": "Phần an toàn tiểu học, First Aid Champions",
+   "link": "https://firstaidchampions.redcross.org.uk/primary/safety/"
   },
   {
-   "ten": "Burns, First Aid Champions",
+   "ten": "Gọi cấp cứu, tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/primary/safety/calling-999/"
+  },
+  {
+   "ten": "Gọi cấp cứu, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/safety-and-wellbeing/calling-999-secondary/"
+  },
+  {
+   "ten": "Bộ câu hỏi kỹ năng tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/media/lukjl0qz/primary-first-aid-skills-quiz-and-answers.pdf"
+  },
+  {
+   "ten": "Cơn hen, tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/asthma-attack/"
+  },
+  {
+   "ten": "Cơn hen, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/asthma-attack/"
+  },
+  {
+   "ten": "Bỏng, tiểu học",
    "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/burns/"
   },
   {
-   "ten": "Cứu đuối an toàn, Tổng đài 111 (số cấp cứu 115)",
-   "link": "https://tongdai111.vn/uploads/files/C%E1%BB%A9u%20%C4%91u%E1%BB%91i%20an%20to%C3%A0n.pdf"
+   "ten": "Chảy máu, tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/bleeding/"
+  },
+  {
+   "ten": "Chảy máu nhiều, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/bleeding-heavily/"
+  },
+  {
+   "ten": "Đập đầu, tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/head-injury/"
+  },
+  {
+   "ten": "Đập đầu, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/head-injury/"
+  },
+  {
+   "ten": "Gãy xương, tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/broken-bone/"
+  },
+  {
+   "ten": "Gãy xương, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/broken-bone/"
+  },
+  {
+   "ten": "Hóc, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/choking/"
+  },
+  {
+   "ten": "Không đáp còn thở, tiểu học",
+   "link": "https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/unresponsive-and-breathing/"
+  },
+  {
+   "ten": "Không đáp còn thở, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-breathing/"
+  },
+  {
+   "ten": "Không thở, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-not-breathing/"
+  },
+  {
+   "ten": "Dị ứng nặng, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/severe-allergic-reaction/"
+  },
+  {
+   "ten": "Co giật, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/seizures-epilepsy/"
+  },
+  {
+   "ten": "Ngộ độc, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/poisoning-harmful-substances/"
+  },
+  {
+   "ten": "Đột quỵ, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/stroke/"
+  },
+  {
+   "ten": "Đau tim, trung học",
+   "link": "https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/heart-attack/"
+  },
+  {
+   "ten": "Chảy máu cam, St John Ambulance",
+   "link": "https://www.sja.org.uk/first-aid-advice/nosebleed/"
+  },
+  {
+   "ten": "Hướng dẫn 2025 về hóc và ép tim, American Heart Association",
+   "link": "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival"
+  },
+  {
+   "ten": "Sơ cứu co giật, bản tiếng Việt, Children's Health Queensland",
+   "link": "https://childrens.health.qld.gov.au/__data/assets/pdf_file/0028/164764/seizures-first-aid-fact-sheet-vietnamese.pdf"
   },
   {
    "ten": "The beginning of the Red Cross, British Red Cross",
    "link": "https://www.redcross.org.uk/about-us/our-history/movement-origin"
   }
  ],
- "ai_soan": "Bài đóng vai, cách tách buổi, số giây và số thẻ, lời trấn an, túi sơ cứu, các buổi kiểm tra, các điều không nên bôi, loa ngoài, phần theo tuổi.",
+ "ai_soan": "Bài đóng vai, vật dụng, số lần và số giây tập, lời trấn an, túi sơ cứu, các buổi kiểm tra, phần lớn dòng Theo tuổi.",
  "nguoi_soan": "AI",
  "khung_trang_thai": "nhap",
  "trang_thai": "nhap",
@@ -646,9 +1541,10 @@
    "Giữ mình an toàn trước. Có xe cộ, điện, lửa, nước sâu, khói thì không lại gần, gọi người lớn.",
    "Con là người gọi giúp, không thay người lớn hay nhân viên y tế. Cấp cứu ở Việt Nam gọi 115.",
    "Khi tập không bấm gọi số thật. Dùng điện thoại đồ chơi hoặc hình vẽ.",
-   "Không ép ngực, ép bụng, hà hơi hay đánh mạnh lên người thật khi tập.",
-   "Không chạm máu của người khác bằng tay trần; dùng găng hoặc túi ni lông sạch.",
-   "Không cho con dùng thuốc thật để tập. Không cho xem ảnh máu me."
+   "Không ép ngực, ép bụng, thổi ngạt hay vỗ mạnh lên người thật khi tập.",
+   "Không chạm máu người khác bằng tay trần; dùng găng hoặc túi ni lông sạch.",
+   "Không cho con dùng thuốc, bút tiêm hay ống xịt thật để tập. Không cho trẻ dưới 10 tuổi xem ảnh máu me.",
+   "Không xuống nước cứu người."
   ],
   "dung_khi": [
    "Có chuyện thật: dừng tập, người lớn xử lý và gọi 115.",
@@ -656,7 +1552,15 @@
    "Con đùa bằng cách dìm, đè, bịt miệng bạn hay em: dừng ngay và nhắc luật.",
    "Người đóng vai bị đau khi được xoay hay nâng tay chân: dừng lại."
   ],
-  "ghi_chu": "Giáo án này do AI soạn, cần người có chuyên môn y tế xem trước khi phát hành. Con nên học lớp có người hướng dẫn; ép tim và ép bụng khi hóc chỉ học ở lớp, trên hình nộm."
+  "ghi_chu": "Giáo án do AI soạn, cần người có chuyên môn y tế xem trước khi phát hành. Con nên học lớp có người hướng dẫn; ép tim và ép bụng khi hóc chỉ tập ở lớp, trên hình nộm."
  },
- "kiem_nguon": "Khóa chính chia chủ đề theo năm học (hen, bỏng, chảy máu, đập đầu, gãy xương và hóc, bất tỉnh), gợi ý 1–2 giờ mỗi năm, không ghi phút từng bài. Giáo án gộp sáu năm thành 18 buổi. Chỗ khác nhau về hóc: trang trẻ em chỉ dạy vỗ lưng, Hội Tim Mỹ 2025 dạy xen vỗ lưng và ép bụng; ép bụng để học ở lớp. Chưa có người chuyên môn y tế duyệt. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+ "kiem_nguon": "Thứ tự chủ đề theo hai chuỗi của British Red Cross, gộp thành 24 buổi; chuỗi gợi ý 1–2 giờ mỗi năm, không ghi phút từng bài. Hóc: trang trung học làm 5 vỗ lưng rồi 5 ép bụng, Nhi Trung ương vỗ lưng và ép ngực dưới 5 tuổi, Hội Tim Mỹ xen kẽ; bản này theo Việt Nam. Gọi cấp cứu: Nhi Trung ương có chỗ bảo một mình thì ép tim 2 phút rồi gọi; với trẻ bản này cho gọi ngay, bật loa. Bỏng: trẻ chỉ xả nước, người lớn che gạc. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.",
+ "muc_nguon": "khoa",
+ "chua_du_tot": [
+  "Chưa có người chuyên môn y tế duyệt; bắt buộc trước khi phát hành.",
+  "Trang kỹ năng Chữ thập đỏ rất ngắn, thẻ đóng vai chưa tải được; bài tập là AI soạn.",
+  "Trang hóc tiểu học không mở được; dùng trang trung học và bộ câu hỏi tiểu học.",
+  "Tài liệu Nhi Trung ương đọc qua bản đăng lại 2022, tóm tắt bằng máy; cần đối chiếu bản gốc.",
+  "Không đáp, bút tiêm dị ứng, thổi ngạt: cần lớp thật; chưa tìm được lớp cho trẻ ở Việt Nam."
+ ]
 }

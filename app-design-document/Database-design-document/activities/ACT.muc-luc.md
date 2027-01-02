@@ -12,7 +12,7 @@
 | HD01-03 | [Trò chơi dân gian và phản xạ, cấp 1 (sơ cấp)](ACT.HD01-03.tro-choi-dan-gian-va-phan-xa.md) | 18 | nháp | nháp |
 | HD01-04 | [Bóng đá, cấp 1 (sơ cấp)](ACT.HD01-04.bong-da.md) | 18 | nháp | nháp |
 | HD01-05 | [Cầu lông, cấp 1 (sơ cấp)](ACT.HD01-05.cau-long.md) | 16 | nháp | nháp |
-| HD01-06 | [Bơi và an toàn dưới nước, cấp 1 (sơ cấp)](ACT.HD01-06.boi-va-an-toan-duoi-nuoc.md) | 21 | nháp | nháp |
+| HD01-06 | [Bơi và an toàn dưới nước, cấp 1 (sơ cấp)](ACT.HD01-06.boi-va-an-toan-duoi-nuoc.md) | 25 | nháp | nháp |
 | HD01-07 | [Võ Vovinam, cấp 1 (sơ cấp)](ACT.HD01-07.vo-vovinam.md) | 24 | nháp | nháp |
 | HD01-08 | [Chạy bộ, cấp 1 (sơ cấp)](ACT.HD01-08.chay-bo.md) | 16 | nháp | nháp |
 | HD01-09 | [Yoga và giãn cơ, cấp 1 (sơ cấp)](ACT.HD01-09.yoga-va-gian-co.md) | 15 | nháp | nháp |
@@ -44,7 +44,7 @@
 | HD02-11 | [Đọc truyện và gọi tên cảm xúc, cấp 1 (sơ cấp)](ACT.HD02-11.doc-truyen-goi-ten-cam-xuc.md) | 16 | nháp | nháp |
 | HD02-12 | [Trò chơi hợp tác cho anh chị em, cấp 1 (sơ cấp)](ACT.HD02-12.tro-choi-hop-tac-anh-chi-em.md) | 12 | nháp | nháp |
 | HD02-13 | [Thử một việc mới mỗi tuần, cấp 1 (sơ cấp)](ACT.HD02-13.thu-mot-viec-moi-moi-tuan.md) | 12 | nháp | nháp |
-| HD02-14 | [Tự học và ôn bài tại nhà, cấp 1 (sơ cấp)](ACT.HD02-14.tu-hoc-on-bai-tai-nha.md) | 13 | nháp | nháp |
+| HD02-14 | [Tự học và ôn bài tại nhà, cấp 1 (sơ cấp)](ACT.HD02-14.tu-hoc-on-bai-tai-nha.md) | 16 | nháp | nháp |
 | HD02-15 | [Trò chơi dừng, đi và đổi luật, cấp 1 (sơ cấp)](ACT.HD02-15.tro-choi-dung-di-doi-luat.md) | 16 | nháp | nháp |
 | HD02-16 | [Thuyết trình ngắn và podcast gia đình, cấp 1 (sơ cấp)](ACT.HD02-16.noi-truoc-ca-nha.md) | 16 | nháp | nháp |
 | HD02-17 | [Viết thư, nhắn tin cho người thân, cấp 1 (sơ cấp)](ACT.HD02-17.viet-thu-nhan-tin.md) | 12 | nháp | nháp |
@@ -69,7 +69,7 @@
 | HD03-08 | [Đóng kịch và ứng biến, cấp 1 (sơ cấp)](ACT.HD03-08.dong-kich-ung-bien.md) | 12 | nháp | nháp |
 | HD03-09 | [Múa và chuyển động biểu cảm, cấp 1 (sơ cấp)](ACT.HD03-09.mua-chuyen-dong-bieu-cam.md) | 12 | nháp | nháp |
 | HD03-10 | [Nhảy cover cùng nhóm bạn, cấp 1 (sơ cấp)](ACT.HD03-10.nhay-duong-pho.md) | 12 | nháp | nháp |
-| HD04-01 | [Lắp ráp mô hình, cấp 1 (sơ cấp)](ACT.HD04-01.lap-rap-mo-hinh.md) | 12 | nháp | nháp |
+| HD04-01 | [Lắp ráp mô hình, cấp 1 (sơ cấp)](ACT.HD04-01.lap-rap-mo-hinh.md) | 19 | nháp | nháp |
 | HD04-02 | [Mạch điện và robot, cấp 1 (sơ cấp)](ACT.HD04-02.mach-dien-va-robot.md) | 14 | nháp | nháp |
 | HD04-03 | [May vá tay, cấp 1 (sơ cấp)](ACT.HD04-03.may-va-tay-co-ban.md) | 12 | nháp | nháp |
 | HD04-04 | [Mộc mini dùng dụng cụ tay, cấp 1 (sơ cấp)](ACT.HD04-04.moc-mini-dung-cu-tay.md) | 15 | nháp | nháp |
@@ -77,7 +77,7 @@
 | HD04-06 | [Lập trình Scratch, cấp 1 (sơ cấp)](ACT.HD04-06.scratch-tu-lam.md) | 14 | nháp | nháp |
 | HD04-07 | [Thiết kế đồ họa 2D/3D và dựng video, cấp 1 (sơ cấp)](ACT.HD04-07.thiet-ke-do-hoa-dung-video.md) | 18 | nháp | nháp |
 | HD04-08 | [Học và sáng tạo cùng AI có kiểm chứng, cấp 1 (sơ cấp)](ACT.HD04-08.hoc-sang-tao-cung-ai.md) | 18 | nháp | nháp |
-| HD04-09 | [An toàn trên mạng, cấp 1 (sơ cấp)](ACT.HD04-09.an-toan-tren-mang.md) | 10 | nháp | nháp |
+| HD04-09 | [An toàn trên mạng, cấp 1 (sơ cấp)](ACT.HD04-09.an-toan-tren-mang.md) | 19 | nháp | nháp |
 | HD05-01 | [Góc riêng và việc nhà cố định, cấp 1 (sơ cấp)](ACT.HD05-01.goc-rieng-va-viec-nha.md) | 12 | nháp | nháp |
 | HD05-02 | [Bếp núc và dinh dưỡng, cấp 1 (sơ cấp)](ACT.HD05-02.bep-nuc-dinh-duong.md) | 16 | nháp | nháp |
 | HD05-03 | [Quản lý tiền tiêu vặt, cấp 1 (sơ cấp)](ACT.HD05-03.tien-tieu-vat.md) | 14 | nháp | nháp |
@@ -99,13 +99,13 @@
 | HD05-21 | [Chợ đồ chơi và đổi đồ, cấp 1 (sơ cấp)](ACT.HD05-21.cho-do-choi-doi-do.md) | 10 | nháp | nháp |
 | HD05-22 | [Con làm chủ một việc của nhà, cấp 1 (sơ cấp)](ACT.HD05-22.con-lam-chu-viec-nha.md) | 12 | nháp | nháp |
 | HD05-23 | [Lên kế hoạch chuyến đi của nhà, cấp 1 (sơ cấp)](ACT.HD05-23.len-ke-hoach-chuyen-di.md) | 12 | nháp | nháp |
-| HD05-24 | [Nếp chuẩn bị đi ngủ, cấp 1 (sơ cấp)](ACT.HD05-24.chuan-bi-di-ngu.md) | 12 | nháp | nháp |
+| HD05-24 | [Nếp chuẩn bị đi ngủ, cấp 1 (sơ cấp)](ACT.HD05-24.chuan-bi-di-ngu.md) | 13 | nháp | nháp |
 | HD05-25 | [Theo đuổi một mục tiêu 4 tuần, cấp 1 (sơ cấp)](ACT.HD05-25.theo-duoi-muc-tieu-4-tuan.md) | 12 | nháp | nháp |
 | HD05-26 | [Đoán và đo thời gian việc của mình, cấp 1 (sơ cấp)](ACT.HD05-26.doan-va-do-thoi-gian.md) | 12 | nháp | nháp |
 | HD06-01 | [Đi bộ giác quan ngoài trời, cấp 1 (sơ cấp)](ACT.HD06-01.di-bo-giac-quan.md) | 12 | nháp | nháp |
 | HD06-02 | [Quan sát trời, thời tiết, sinh vật, cấp 1 (sơ cấp)](ACT.HD06-02.quan-sat-troi-va-sinh-vat.md) | 13 | nháp | nháp |
 | HD06-03 | [Cắm trại và kỹ năng hướng đạo, cấp 1 (sơ cấp)](ACT.HD06-03.cam-trai-huong-dao.md) | 9 | nháp | nháp |
-| HD06-04 | [Sơ cứu và gọi giúp, cấp 1 (sơ cấp)](ACT.HD06-04.so-cuu-va-goi-giup.md) | 18 | nháp | nháp |
+| HD06-04 | [Sơ cứu và gọi giúp, cấp 1 (sơ cấp)](ACT.HD06-04.so-cuu-va-goi-giup.md) | 24 | nháp | nháp |
 | HD06-05 | [Chăm cây trong chậu, cấp 1 (sơ cấp)](ACT.HD06-05.cham-cay-trong-chau.md) | 12 | nháp | nháp |
 | HD06-06 | [Chăm sóc vật nuôi và bảo vệ động vật, cấp 1 (sơ cấp)](ACT.HD06-06.cham-soc-vat-nuoi.md) | 12 | nháp | nháp |
 | HD06-07 | [Thiện nguyện và phụng sự cộng đồng, cấp 1 (sơ cấp)](ACT.HD06-07.thien-nguyen-cong-dong.md) | 9 | nháp | nháp |

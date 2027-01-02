@@ -3,18 +3,18 @@
  "bien_the": "HD04-09:mac_dinh",
  "ten": "An toàn trên mạng, cấp 1 (sơ cấp)",
  "tong_quan": {
-  "la_gi": "Mỗi tháng một buổi, bố mẹ và con tập xử lý tình huống trên mạng bằng tin nhắn mẫu viết trên giấy. Con tập giữ kín thông tin, nhận ra lừa đảo và nhờ giúp.",
-  "lich_su": "Nhiều trường đã đưa cách cư xử và giữ an toàn trên mạng thành bài học. Tổ chức Common Sense ở Mỹ có bộ bài từ mẫu giáo đến lớp 12.",
-  "vi_sao": "Con tập trước cách từ chối, thoát ra và kể lại, khi chưa có chuyện thật. Tập không làm hết rủi ro, bố mẹ vẫn cần đồng hành.",
+  "la_gi": "Mỗi tháng một buổi, bố mẹ và con tập xử lý tình huống trên mạng bằng thẻ giấy và tin nhắn mẫu. Con tập giữ kín thông tin, nhận ra lừa đảo, cư xử tử tế và nhờ giúp.",
+  "lich_su": "Google có bộ bài Be Internet Awesome cho học sinh lớp 2 đến 6, gồm năm chủ đề. Tổ chức Common Sense ở Mỹ có bài công dân số cho nhiều lớp.",
+  "vi_sao": "Con được tập trước cách từ chối, thoát ra và kể lại, khi chưa có chuyện thật. Tập không làm hết rủi ro, bố mẹ vẫn cần đồng hành.",
   "dung_cu": [
    {
     "kieu": "Offline (nên dùng trước)",
-    "can": "Giấy, bút, vài tin nhắn mẫu tự viết.",
+    "can": "Giấy, bút, kéo, bìa nhỏ làm khung ngắm, vài thẻ tin nhắn tự viết.",
     "choi_voi": "Bố mẹ với con."
    },
    {
     "kieu": "Online (dùng máy và tài khoản của bố mẹ)",
-    "can": "Điện thoại hoặc máy tính để xem cài đặt riêng tư. Theo tuổi tối thiểu của từng dịch vụ.",
+    "can": "Điện thoại hoặc máy tính để xem cài đặt riêng tư, nút chặn, nút báo cáo. Theo tuổi tối thiểu của từng dịch vụ.",
     "choi_voi": "Bố mẹ ngồi cạnh suốt."
    }
   ]
@@ -31,25 +31,25 @@
   {
    "phan": "Bài mới",
    "phut": {
-    "8–10": 6,
+    "8–10": 5,
     "11–13": 7,
     "14–18": 8
    }
   },
   {
-   "phan": "Diễn tập",
+   "phan": "Luyện tập",
    "phut": {
-    "8–10": 7,
-    "11–13": 9,
-    "14–18": 11
+    "8–10": 8,
+    "11–13": 10,
+    "14–18": 12
    }
   },
   {
    "phan": "Xem lại",
    "phut": {
     "8–10": 4,
-    "11–13": 5,
-    "14–18": 7
+    "11–13": 4,
+    "14–18": 6
    }
   }
  ],
@@ -59,354 +59,1163 @@
    "den": 10,
    "phut": 20,
    "phut_it_nhat": 15,
-   "tuan_moi_chang": 16,
+   "tuan_moi_chang": 20,
    "buoi_hoc_tuan": 1,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Mỗi tháng chỉ một buổi. Chỉ dùng tình huống trên giấy."
+   "ghi_chu": "Mỗi tháng chỉ một buổi. Dùng thẻ giấy, không mở mạng xã hội."
   },
   {
    "tu": 11,
    "den": 13,
    "phut": 25,
    "phut_it_nhat": 20,
-   "tuan_moi_chang": 16,
+   "tuan_moi_chang": 20,
    "buoi_hoc_tuan": 1,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Mỗi tháng một buổi. Thêm chặn, báo cáo, mật khẩu riêng."
+   "ghi_chu": "Mỗi tháng một buổi. Thêm cài đặt, nút chặn và báo cáo trên máy bố mẹ."
   },
   {
    "tu": 14,
    "den": 18,
    "phut": 30,
    "phut_it_nhat": 20,
-   "tuan_moi_chang": 16,
+   "tuan_moi_chang": 20,
    "buoi_hoc_tuan": 1,
    "buoi_choi_tuan": 0,
-   "ghi_chu": "Mỗi tháng một buổi. Con tự làm trên máy của mình, bố mẹ hỏi cùng."
+   "ghi_chu": "Mỗi tháng một buổi. Con tự làm trên máy mình, quyết định đưa bố mẹ xem đến đâu."
   }
  ],
- "qua_som": "Con qua buổi kiểm tra thì sang chặng sau. Có app hay máy mới thì ôn lại buổi liên quan, không đợi đủ tháng.",
+ "qua_som": "Con qua buổi kiểm tra thì sang chặng sau. Có ứng dụng hay máy mới thì làm ngay buổi liên quan, không đợi đủ tháng.",
  "chang": [
   {
    "so": 1,
-   "ten": "Trách nhiệm và giữ kín",
+   "ten": "Chia sẻ có suy nghĩ",
    "giai_doan": "HD04-09:mac_dinh#1",
-   "muc_tieu": "Con biết kể ai khi có chuyện, đặt mật khẩu mạnh và không đưa thông tin riêng.",
+   "muc_tieu": "Con biết kể ai khi có chuyện và phân biệt điều giữ kín với điều nói được.",
    "buoi": [
     1,
-    4
+    5
    ],
    "buoi_choi": "Không bắt buộc. Trong tuần hỏi con một câu: \"Hôm nay trên mạng có gì vui, có gì lạ?\".",
-   "xong_khi": "Con chọn đúng 5 trong 6 thẻ thông tin: giữ kín hay nói được."
+   "xong_khi": "Con xếp đúng ít nhất 5 trong 6 thẻ thông tin và nói tên 2 người lớn sẽ kể."
   },
   {
    "so": 2,
-   "ten": "Lời nói và hình ảnh",
+   "ten": "Thật hay lừa",
    "giai_doan": "HD04-09:mac_dinh#2",
-   "muc_tieu": "Con chọn lời tử tế, biết chặn, báo cáo, và kiểm lại một ảnh đáng ngờ.",
+   "muc_tieu": "Con nhận ra tin lừa, người lạ đáng ngờ và biết kiểm lại một tin.",
    "buoi": [
-    5,
-    7
+    6,
+    9
    ],
-   "buoi_choi": "Không bắt buộc. Cùng xem một ảnh quảng cáo và đoán chỗ được chỉnh.",
-   "xong_khi": "Con nói được 3 bước khi bị trêu và 2 cách kiểm một ảnh."
+   "buoi_choi": "Không bắt buộc. Khi nhà nhận tin rác, cùng tìm một dấu hiệu lừa, không bấm vào.",
+   "xong_khi": "Với 5 tin mẫu có 2 tin lừa, con chỉ đúng cả 2 và nói sẽ làm gì."
   },
   {
    "so": 3,
-   "ten": "Lừa đảo và nhờ giúp",
+   "ten": "Giữ bí mật và sống tử tế",
    "giai_doan": "HD04-09:mac_dinh#3",
-   "muc_tieu": "Con nhận ra tin lừa, từ chối người lạ và biết làm gì khi có sự cố.",
+   "muc_tieu": "Con đặt mật khẩu mạnh, chỉnh quyền riêng tư và biết giúp người bị trêu.",
    "buoi": [
-    8,
-    10
+    10,
+    14
    ],
-   "buoi_choi": "Không bắt buộc. Khi cả nhà nhận tin rác, cùng tìm một dấu hiệu lừa, không bấm vào.",
-   "xong_khi": "Với 5 tin mẫu có 2 tin lừa, con chỉ đúng cả 2 và nói sẽ làm gì."
+   "buoi_choi": "Không bắt buộc. Mỗi tuần một người kể một lời tử tế đã gửi hoặc nhận.",
+   "xong_khi": "Con nói đúng 3 quy tắc mật khẩu và 2 cách giúp một bạn bị trêu."
+  },
+  {
+   "so": 4,
+   "ten": "Nói ra và nhờ giúp",
+   "giai_doan": "HD04-09:mac_dinh#4",
+   "muc_tieu": "Con dám từ chối nội dung khó chịu, sự ép buộc và biết tìm ai giúp.",
+   "buoi": [
+    15,
+    19
+   ],
+   "buoi_choi": "Không bắt buộc. Thỉnh thoảng hỏi: \"Nếu có chuyện, con kể ai trước?\".",
+   "xong_khi": "Với 5 tình huống cuối cấp, con đều chọn dừng và kể, và nói được nơi gọi giúp."
   }
  ],
  "buoi": [
   {
    "so": 1,
    "chang": 1,
-   "ten": "Chuẩn bị: các vòng trách nhiệm",
-   "muc_tieu": "Con nói được việc mình cần làm cho mình, cho người khác và người con sẽ kể.",
+   "ten": "Lời hứa của cả nhà",
+   "muc_tieu": "Con nói được 2 người lớn sẽ kể và bố mẹ hứa không mắng.",
    "khoi_dong": "Bố mẹ kể một lần mình bấm nhầm hoặc suýt bị lừa.",
    "bai_moi": [
-    "Trên mạng con có trách nhiệm với mình, với người quen và với mọi người.",
-    "Lời hứa hai chiều: con kể, bố mẹ không mắng.",
-    "Chọn 2 người lớn con sẽ kể."
+    "Kể cho người lớn là việc can đảm, không phải mách lẻo.",
+    "Lời hứa hai chiều: con kể, bố mẹ nghe hết rồi mới bàn.",
+    "Bố mẹ nói: \"Con lỡ làm gì cũng cứ kể. Bố mẹ giúp, không mắng.\"",
+    "Người lớn đầu tiên chưa giúp được thì tìm người thứ hai."
    ],
    "luyen": {
-    "ten": "Ba vòng tròn",
+    "ten": "Tờ lời hứa",
     "lam": [
-     "Vẽ ba vòng: mình, người quen, mọi người.",
-     "Con ghi một việc nên làm vào mỗi vòng.",
-     "Cả nhà viết lời hứa lên giấy và ký."
+     "Con viết hoặc vẽ tên 2 người lớn sẽ kể.",
+     "Cả nhà ghi 3 điều hứa, trong đó có 1 điều dành cho bố mẹ.",
+     "Mỗi người ký tên, dán gần chỗ dùng máy."
     ]
    },
    "xem_lai": "Chuyện gì con ngại kể nhất? Vì sao?",
-   "viec_ve_nha": "Dán tờ lời hứa gần chỗ dùng máy.",
-   "hay_nham": "Bố mẹ hứa rồi vẫn mắng khi con kể. Sửa: cảm ơn con trước, bàn cách sau.",
-   "xong_khi": "Tờ giấy có đủ ba vòng và tên 2 người con sẽ kể.",
-   "the_co": []
+   "viec_ve_nha": "Con đọc lại tờ lời hứa cho một người trong nhà nghe.",
+   "hay_nham": "Bố mẹ hứa rồi vẫn mắng khi con kể. Sửa: hít thở một hơi, cảm ơn con, rồi mới bàn.",
+   "xong_khi": "Tờ giấy có 2 tên người lớn, 3 điều hứa và chữ ký.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo cẩm nang bảo vệ trẻ em trên mạng 2024: thỏa thuận gia đình. Be Internet Awesome, bài khi nào cần nhờ giúp: nhờ giúp là can đảm. AI soạn: lời nói mẫu, ký tên.",
+    "link": [
+     {
+      "ten": "cẩm nang bảo vệ trẻ em trên mạng 2024",
+      "link": "https://khonggianmang.vn/uploads/Cam_nang_Bao_ve_tre_em_tren_moi_truong_mang_2024_31fa1da23d.pdf"
+     },
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Con vẽ 2 khuôn mặt người sẽ kể; bố mẹ viết giúp 3 điều hứa."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Con tự viết lời hứa, thêm giờ cất máy và chỗ không dùng máy."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con đề xuất cả điều bố mẹ phải giữ, như hỏi trước khi đăng ảnh con."
+    }
+   ]
   },
   {
    "so": 2,
    "chang": 1,
-   "ten": "Mật khẩu mạnh",
-   "muc_tieu": "Con tạo được một cụm mật khẩu tập và nói 3 quy tắc.",
-   "khoi_dong": "Bố mẹ viết \"123456\" và hỏi con đoán mất bao lâu.",
+   "ten": "Điều gì không nên chia sẻ",
+   "muc_tieu": "Con xếp đúng điều giữ kín và điều nói được.",
+   "khoi_dong": "Con bịa một \"bí mật giả\" vui, rồi nói sẽ kể cho ai và không kể cho ai.",
    "bai_moi": [
-    "Dài từ 8 ký tự trở lên, cụm từ dễ nhớ càng tốt.",
-    "Không dùng tên, ngày sinh; mỗi nơi một mật khẩu.",
-    "Chỉ chia sẻ với bố mẹ, không với bạn.",
-    "Từ 14 tuổi: bật xác thực hai lớp, tức thêm một bước xác nhận."
-   ],
-   "luyen": {
-    "ten": "Xưởng mật khẩu giả",
-    "lam": [
-     "Con ghép một cụm từ vui chỉ để tập.",
-     "Thêm số và ký hiệu, bố mẹ thử đoán.",
-     "Xé tờ giấy, không dùng cụm đó cho tài khoản thật."
-    ]
-   },
-   "xem_lai": "Vì sao không dùng chung một mật khẩu?",
-   "viec_ve_nha": "Cùng bố mẹ kiểm tra khóa màn hình một thiết bị.",
-   "hay_nham": "Đưa mật khẩu cho bạn thân để tỏ lòng tin. Sửa: tin bạn bằng cách khác.",
-   "xong_khi": "Con nói đúng 3 quy tắc và tạo được một cụm tập.",
-   "the_co": []
-  },
-  {
-   "so": 3,
-   "chang": 1,
-   "ten": "Thông tin riêng và dấu chân số",
-   "muc_tieu": "Con phân biệt thông tin giữ kín và thông tin nói được.",
-   "khoi_dong": "Con kể những app, trò chơi mình từng dùng.",
-   "bai_moi": [
-    "Giữ kín: họ tên đầy đủ, địa chỉ, trường, số điện thoại, vị trí, ảnh.",
-    "Điều đã đăng có thể bị lưu lại, khó xóa hết.",
-    "Đăng ảnh người khác thì hỏi họ trước."
+    "Giữ kín: họ tên đầy đủ, địa chỉ, trường, số điện thoại, mật khẩu, nơi đang đứng.",
+    "Chuyện của người khác cũng cần giữ, như ảnh hay bí mật của bạn.",
+    "Gửi đi rồi thì người nhận có thể chuyển cho người khác.",
+    "Không chắc thì hỏi bố mẹ trước khi gửi."
    ],
    "luyen": {
     "ten": "Thẻ hai rổ",
     "lam": [
-     "Viết 6 thẻ thông tin giả.",
-     "Con xếp vào rổ \"giữ kín\" hoặc \"nói được\".",
-     "Từ 11 tuổi: mở cài đặt riêng tư một tài khoản, xem ai thấy gì."
+     "Bố mẹ viết 6 thẻ thông tin bịa, đặt 2 bát ghi \"giữ kín\" và \"nói được\".",
+     "Con bỏ từng thẻ vào bát và nói một câu lý do.",
+     "Bố mẹ đọc 5 chuyện ngắn, con nói nên kể hay nên giữ."
     ]
    },
-   "xem_lai": "Ảnh nào con không muốn người lạ thấy?",
-   "viec_ve_nha": "Con chọn một thứ cũ để xóa hoặc chỉnh quyền xem, cùng bố mẹ.",
-   "hay_nham": "Nghĩ xóa rồi là mất hẳn. Sửa: nghĩ trước khi đăng.",
+   "xem_lai": "Có điều gì ở bát \"nói được\" nhưng tùy người nghe không?",
+   "viec_ve_nha": "Con nhắc cả nhà một điều không đăng lên mạng.",
+   "hay_nham": "Nghĩ nhóm kín thì gửi gì cũng được. Sửa: trong nhóm, ai cũng chụp lại được.",
    "xong_khi": "Con xếp đúng ít nhất 5 trong 6 thẻ.",
-   "the_co": []
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề chia sẻ cẩn thận, bài 1 và 2: bí mật giả, các tình huống riêng tư. Thẻ hai bát là AI soạn.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Dùng 6 thẻ chữ to hoặc có hình: tên, nhà, trường, món thích, màu thích, số điện thoại."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Thêm thẻ khó: ảnh mặc đồng phục, ảnh bạn đang ngủ, lịch đi học thêm."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con tự viết 6 thẻ từ bài đăng hay gặp, gồm ảnh vé, giấy tờ, định vị."
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Chữ và ảnh dễ bị hiểu sai",
+   "muc_tieu": "Con chỉ ra một tin hoặc ảnh có thể bị hiểu khác ý người gửi.",
+   "khoi_dong": "Mỗi người vẽ 3 mặt cảm xúc nói về ngày của mình, người kia đoán.",
+   "bai_moi": [
+    "Người đọc không thấy mặt, không nghe giọng nên dễ đoán sai.",
+    "Ảnh chỉ cho thấy phần nằm trong khung.",
+    "Trước khi gửi, hỏi: người khác đọc có thể hiểu thế nào?"
+   ],
+   "luyen": {
+    "ten": "Khung ngắm",
+    "lam": [
+     "Cắt một ô vuông cỡ nửa bàn tay giữa tấm bìa.",
+     "Con soi ô vào một góc phòng lộn xộn rồi một góc gọn, kể hai \"câu chuyện\".",
+     "Bố mẹ viết \"Ừ, sao cũng được\", con đọc bằng 3 giọng."
+    ]
+   },
+   "xem_lai": "Khi chưa chắc ý bạn, con làm gì?",
+   "viec_ve_nha": "Con soi khung ngắm vào một cảnh và đố người nhà cảnh thật.",
+   "hay_nham": "Đoán ý rồi giận luôn. Sửa: hỏi lại trực tiếp hoặc gọi điện.",
+   "xong_khi": "Con nêu được 2 cách hiểu khác nhau của cùng một tin.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề chia sẻ cẩn thận, bài 3 và 4: biểu tượng cảm xúc, khung ảnh. Vật dụng và câu mẫu là AI soạn.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chơi khung ngắm nhiều hơn; chỉ đọc 1 câu bằng giọng vui và giọng bực."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Con viết 3 tin dễ gây hiểu lầm trong nhóm lớp bịa, rồi sửa cho rõ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Bàn về ảnh cắt khung, câu chú thích đổi nghĩa ảnh, và lời đùa đăng công khai."
+    }
+   ]
   },
   {
    "so": 4,
    "chang": 1,
+   "ten": "Dấu chân số: người khác thấy mình thế nào",
+   "muc_tieu": "Con nói được người lạ đoán gì về một người qua bài đăng.",
+   "khoi_dong": "Con đoán: nhìn cặp sách, người ta biết gì về chủ nhân?",
+   "bai_moi": [
+    "Bài đăng, lượt thích, tên tài khoản để lại dấu vết, gọi là dấu chân số.",
+    "Người xem đoán về mình từ những mảnh đó, có khi đoán sai.",
+    "Hồ sơ của người khác trên mạng cũng có thể không đúng người thật.",
+    "Điều đã đăng có thể bị lưu lại, khó xóa hết."
+   ],
+   "luyen": {
+    "ten": "Nhân vật bịa",
+    "lam": [
+     "Bố mẹ viết 5 bài đăng của một bạn bịa tên Na.",
+     "Con viết 3 điều đoán về Na.",
+     "Bố mẹ lật tờ \"sự thật\", con so xem đoán sai chỗ nào.",
+     "Đổi vai: đọc như bạn của Na, rồi như thầy cô."
+    ]
+   },
+   "xem_lai": "Con muốn người lạ biết gì về mình, và không muốn biết gì?",
+   "viec_ve_nha": "Cùng bố mẹ chọn một ảnh cũ để ẩn, xóa hoặc giữ, nói lý do.",
+   "hay_nham": "Nghĩ xóa rồi là mất hẳn. Sửa: nghĩ trước khi đăng.",
+   "xong_khi": "Con chỉ ra 2 chi tiết trong bài của Na có thể làm lộ nơi học, nơi ở.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề chia sẻ cẩn thận, bài 5 và 6: đoán nhân vật từ bài đăng, đổi góc nhìn. Nhân vật Na là AI soạn.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Na có 3 bài vẽ tay; con chỉ nói 2 điều đoán được, không mở mạng."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Sau trò chơi, con cùng bố mẹ xem tài khoản của bố mẹ dưới góc người lạ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con tự tìm tên tài khoản của mình trên mạng, ghi 3 thứ người lạ thấy được."
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "chang": 1,
    "ten": "Kiểm tra chặng 1",
-   "muc_tieu": "Con xử lý 3 tình huống về mật khẩu và thông tin riêng.",
+   "muc_tieu": "Con tự xử lý 3 tình huống về chia sẻ mà không cần nhắc.",
    "khoi_dong": "Con đọc lại tờ lời hứa.",
    "bai_moi": [
-    "Trang, app hỏi nhiều thông tin thì dừng và hỏi bố mẹ.",
-    "Trang không hợp tuổi thì đóng lại và nói với bố mẹ."
+    "Nơi hỏi nhiều thông tin thì dừng và hỏi bố mẹ.",
+    "Đăng ảnh có người khác thì hỏi họ trước."
    ],
    "luyen": {
     "ten": "Con làm gì?",
     "lam": [
      "Trò chơi đòi địa chỉ để tặng quà.",
-     "Bạn xin mật khẩu để \"chơi hộ\".",
-     "Con lỡ thấy trang đáng sợ."
+     "Bạn nhờ đăng ảnh một bạn khác đang khóc.",
+     "Một người trong game hỏi con học trường nào."
     ]
    },
    "xem_lai": "Tình huống nào khó từ chối nhất?",
-   "viec_ve_nha": "Con chỉ cho em hoặc người nhà một quy tắc.",
-   "hay_nham": "Trả lời đúng trên giấy nhưng ngại kể thật. Sửa: nhắc lời hứa không trách.",
-   "xong_khi": "Con xử lý đúng cả 3: không đưa, từ chối, đóng và kể.",
+   "viec_ve_nha": "Con dạy một người trong nhà một quy tắc chia sẻ.",
+   "hay_nham": "Trả lời đúng trên giấy nhưng ngại kể thật. Sửa: nhắc lại lời hứa không trách.",
+   "xong_khi": "Con xử lý đúng cả 3: không đưa, không đăng, kể bố mẹ.",
    "the_co": [],
-   "kiem_tra": true
-  },
-  {
-   "so": 5,
-   "chang": 2,
-   "ten": "Lời nói trên mạng",
-   "muc_tieu": "Con nhận ra tin gây tổn thương và biết làm gì khi bị trêu.",
-   "khoi_dong": "Bố mẹ đọc câu \"Giỏi ghê\" bằng hai giọng, con đoán ý.",
-   "bai_moi": [
-    "Chữ không có giọng nói nên dễ bị hiểu lầm.",
-    "Bị trêu: không đáp trả, lưu lại, chặn, kể.",
-    "Thấy bạn bị bắt nạt: không hùa, hỏi thăm bạn, báo người lớn."
-   ],
-   "luyen": {
-    "ten": "Ngón cái lên hay xuống",
-    "lam": [
-     "Bố mẹ viết 5 tin nhắn mẫu.",
-     "Con giơ ngón cái: ổn, không ổn hay chưa rõ.",
-     "Con viết lại một tin khó chịu cho tử tế hơn.",
-     "Từ 11 tuổi: tìm nút chặn và báo cáo trên máy bố mẹ."
-    ]
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, dựa trên việc cần đạt của bài test trong kho và các bài chia sẻ cẩn thận ở buổi 2 đến 4.",
+    "link": []
    },
-   "xem_lai": "Trước khi gửi con tự hỏi gì?",
-   "viec_ve_nha": "Gửi một lời cảm ơn cho người con quý, cùng bố mẹ.",
-   "hay_nham": "Nhắn trả ngay lúc đang giận. Sửa: để máy xuống, đợi rồi tính.",
-   "xong_khi": "Con nói đủ lưu, chặn, kể.",
-   "the_co": []
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Bố mẹ đọc to, con trả lời miệng, được xem lại thẻ hai bát."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Con nói cách làm và một câu từ chối cụ thể cho từng tình huống."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con nêu thêm rủi ro về sau và cách sửa nếu lỡ đăng."
+    }
+   ]
   },
   {
    "so": 6,
    "chang": 2,
-   "ten": "Thật hay đã chỉnh sửa",
-   "muc_tieu": "Con dùng 2 cách để kiểm một ảnh hoặc tin.",
-   "khoi_dong": "Gập giấy che một phần tranh, con đoán cả bức.",
-   "bai_moi": [
-    "Ảnh, video, giọng nói có thể bị cắt ghép hoặc do AI tạo ra.",
-    "Hỏi: ai đăng, họ muốn mình làm gì?",
-    "Tìm cùng tin ở nguồn đáng tin; chưa chắc thì không chia sẻ."
-   ],
-   "luyen": {
-    "ten": "Thám tử ảnh",
-    "lam": [
-     "Bố mẹ đưa 3 ảnh, trong đó có ảnh đã cắt hoặc ghép.",
-     "Con đoán và nói vì sao.",
-     "Từ 11 tuổi: cùng bố mẹ tra xem nguồn khác có đưa tin đó không."
-    ]
-   },
-   "xem_lai": "Vì sao người ta chỉnh ảnh?",
-   "viec_ve_nha": "Con hỏi \"ai đăng?\" với một tin cả nhà vừa xem.",
-   "hay_nham": "Tin vì nhiều người chia sẻ. Sửa: tìm nguồn gốc, không đếm lượt thích.",
-   "xong_khi": "Con nêu 2 cách kiểm và không chia sẻ khi chưa chắc.",
-   "the_co": []
-  },
-  {
-   "so": 7,
-   "chang": 2,
-   "ten": "Kiểm tra chặng 2",
-   "muc_tieu": "Con diễn trọn một cảnh bị trêu trong nhóm chat giấy.",
-   "khoi_dong": "Con nhắc 3 bước khi bị trêu.",
-   "bai_moi": [
-    "Rời nhóm là một lựa chọn, không phải thua.",
-    "Tin đồn về người thật thì không chuyển tiếp."
-   ],
-   "luyen": {
-    "ten": "Nhóm chat trên giấy",
-    "lam": [
-     "Bố mẹ chuyền 4 mẩu tin, có trêu chọc và ảnh ghép.",
-     "Con chọn đáp, im lặng, rời nhóm hay kể.",
-     "Con kể lại cho bố mẹ như chuyện thật."
-    ]
-   },
-   "xem_lai": "Con sẽ giúp người bị trêu thế nào?",
-   "viec_ve_nha": "Xem lại cùng bố mẹ con đang ở những nhóm nào.",
-   "hay_nham": "Chuyển tiếp ảnh để \"hỏi ý kiến\". Sửa: đưa bố mẹ xem tại chỗ.",
-   "xong_khi": "Con không chuyển tiếp, biết lưu, chặn và kể.",
-   "the_co": [],
-   "kiem_tra": true
-  },
-  {
-   "so": 8,
-   "chang": 3,
-   "ten": "Tin nhắn lừa và đường dẫn lạ",
+   "ten": "Bẫy lừa: tin nhắn, cửa sổ bật lên, giả danh",
    "muc_tieu": "Con chỉ ra 3 dấu hiệu của tin lừa.",
-   "khoi_dong": "Bố mẹ hỏi: \"Nếu được tặng máy mới miễn phí, con làm gì?\".",
+   "khoi_dong": "Bố mẹ hỏi: \"Được báo trúng máy mới miễn phí, con làm gì?\".",
    "bai_moi": [
-    "Dấu hiệu: quà bất ngờ, hối thúc, xin mã hay mật khẩu, đường dẫn lạ.",
+    "Dấu hiệu: quà bất ngờ, hối thúc, dọa khóa tài khoản, xin mã hay mật khẩu.",
+    "Người gửi có thể giả làm bạn, thầy cô, công ty.",
     "Không bấm, không trả lời, hỏi bố mẹ.",
-    "Người quen nhắn xin tiền thì gọi lại bằng số đã biết.",
-    "Lỡ bấm: nói ngay để đổi mật khẩu."
+    "Người quen nhắn xin tiền thì gọi lại bằng số đã biết."
    ],
    "luyen": {
-    "ten": "Bắt tin lừa",
+    "ten": "Thật hay giả",
     "lam": [
-     "Bố mẹ viết 5 tin, trong đó có 2 tin lừa.",
-     "Con khoanh dấu hiệu.",
-     "Đóng vai lỡ bấm: con chạy đi kể."
+     "Bố mẹ viết 6 tin, 3 thật và 3 lừa.",
+     "Con dán nhãn từng tin và khoanh chỗ đáng ngờ.",
+     "Đóng vai lỡ bấm: con đi kể, bố mẹ nói \"Cảm ơn con đã báo\"."
     ]
    },
    "xem_lai": "Dấu hiệu nào dễ bỏ sót nhất?",
    "viec_ve_nha": "Con nhắc ông bà không đọc mã xác nhận cho ai.",
    "hay_nham": "Tin vì thấy tên người quen. Sửa: gọi lại để hỏi.",
-   "xong_khi": "Con nêu 3 dấu hiệu và không bấm.",
-   "the_co": []
+   "xong_khi": "Con nêu 3 dấu hiệu và phân đúng ít nhất 5 trong 6 tin.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề đừng mắc lừa, bài 1: dán nhãn ví dụ thật giả. Ghép Common Sense, Don't Feed the Phish: tìm manh mối trong tin.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     },
+     {
+      "ten": "Common Sense, Don't Feed the Phish",
+      "link": "https://www.commonsense.org/education/digital-citizenship/lesson/dont-feed-the-phish"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "4 tin ngắn về game và quà; con chỉ cần nói \"không bấm, hỏi bố mẹ\"."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "6 tin, thêm giả bạn xin mã xác nhận và giả nhà trường thu tiền."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "6 tin khó: việc làm thêm lương cao, học bổng, đầu tư; con nói kẻ gửi muốn gì."
+    }
+   ]
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Ai đang nhắn cho mình?",
+   "muc_tieu": "Con chọn được cách đáp khi người không quen nhắn tới.",
+   "khoi_dong": "Con kể cách nhận ra giọng người quen khi nghe điện thoại.",
+   "bai_moi": [
+    "Người trên mạng có thể không đúng tuổi, đúng tên như họ nói.",
+    "Đáng ngờ: khen quá mức, đòi giữ bí mật, xin ảnh, tặng quà, hỏi bố mẹ vắng nhà không.",
+    "Con thấy khó chịu là đủ lý do để dừng, không cần chắc chắn.",
+    "Không hẹn gặp người quen trên mạng khi bố mẹ chưa biết."
+   ],
+   "luyen": {
+    "ten": "Chọn cách đáp",
+    "lam": [
+     "Bố mẹ viết 4 tin từ người lạ, mỗi tin một thẻ.",
+     "Con chọn: lờ đi, nói không, chặn, hay kể.",
+     "Con tập nói: \"Mình không nói chuyện với người mình không biết.\""
+    ]
+   },
+   "xem_lai": "Vì sao người lạ muốn con giữ bí mật?",
+   "viec_ve_nha": "Cùng bố mẹ xem trong game hay ứng dụng, ai đang nhắn được cho con.",
+   "hay_nham": "Nghĩ chơi cùng lâu là người quen. Sửa: chưa gặp ngoài đời thì vẫn là người lạ.",
+   "xong_khi": "Cả 4 tin, con chọn cách không đưa thông tin và kể được cho bố mẹ.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề đừng mắc lừa, bài 2: chọn phản hồi cho tin nhắn. Ghép Common Sense, Chatting Safely Online: ranh giới và cảm giác cảnh báo.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     },
+     {
+      "ten": "Common Sense, Chatting Safely Online",
+      "link": "https://www.commonsense.org/education/digital-citizenship/lesson/chatting-safely-online"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "3 thẻ trong game; cách đáp chỉ gồm không trả lời và đi kể ngay."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Thêm chặn và báo cáo; con tìm hai nút đó trên máy bố mẹ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con liệt kê dấu hiệu tài khoản giả: mới lập, ít bạn chung, ảnh như ảnh mẫu."
+    }
+   ]
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Tin và đường dẫn có thật không?",
+   "muc_tieu": "Con dùng 2 cách kiểm một tin và nhận ra địa chỉ trang giả.",
+   "khoi_dong": "Bố mẹ nói 2 điều thật, 1 điều bịa; con đoán điều bịa.",
+   "bai_moi": [
+    "Ba bước: nghe có lý không, ai nói và họ muốn gì, nơi khác có nói không.",
+    "Trang giả thường thêm chữ, sai một chữ cái, hoặc đuôi lạ.",
+    "Ảnh, video, giọng nói có thể bị cắt ghép hoặc do máy tạo ra.",
+    "Chưa chắc thì không chia sẻ."
+   ],
+   "luyen": {
+    "ten": "Thám tử địa chỉ",
+    "lam": [
+     "Bố mẹ viết to 6 địa chỉ bịa theo cặp, ví dụ vuonthu.vn và vuonthuu-qua.co.",
+     "Con khoanh chữ khác nhau.",
+     "Con chọn một tin cả nhà vừa nghe và làm đủ ba bước."
+    ]
+   },
+   "xem_lai": "Nhiều người chia sẻ thì tin đó có chắc đúng không?",
+   "viec_ve_nha": "Con hỏi \"ai đăng?\" với một tin cả nhà vừa xem.",
+   "hay_nham": "Thấy ảnh là tin. Sửa: tìm xem nơi đáng tin khác có đưa tin đó không.",
+   "xong_khi": "Con nêu 2 cách kiểm và khoanh đúng cả 3 địa chỉ giả.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề đừng mắc lừa, bài 3 và 4: ba bước kiểm, phân biệt địa chỉ thật giả. Địa chỉ mẫu là AI soạn.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ 2 cặp địa chỉ chữ to; kiểm tin bằng cách hỏi người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Tự gõ tiêu đề vào ô tìm kiếm trên máy bố mẹ, so 2 nguồn."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thêm tìm ngược bằng ảnh và tự soi một tin mà con từng tin."
+    }
+   ]
   },
   {
    "so": 9,
-   "chang": 3,
-   "ten": "Người lạ, ảnh riêng và bị ép",
-   "muc_tieu": "Con biết từ chối, thoát ra và kể khi có người xin ảnh hay rủ gặp.",
-   "khoi_dong": "Con nói 2 người con sẽ kể.",
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con xử lý đúng 5 tin mẫu, trong đó có 2 tin lừa.",
+   "khoi_dong": "Con nhắc 3 dấu hiệu tin lừa mà không xem giấy.",
    "bai_moi": [
-    "Người quen trên mạng có thể không đúng như họ nói.",
-    "Không gửi ảnh riêng tư; không hẹn gặp khi bố mẹ chưa biết.",
-    "Bị dọa: không trả tiền, không gửi thêm, giữ lại tin nhắn, kể ngay.",
-    "Lỡ gửi rồi vẫn được giúp, không phải lỗi của con."
+    "Gặp tin lạ: dừng, không bấm, không gửi, kể.",
+    "Lỡ bấm hay lỡ nhập mật khẩu thì báo ngay để đổi mật khẩu."
    ],
    "luyen": {
-    "ten": "Từ chối, thoát, kể",
+    "ten": "Năm tin",
     "lam": [
-     "Bố mẹ đưa mẩu giấy: \"Bí mật nhé, gửi tớ một tấm ảnh\".",
-     "Con nói \"Không\", úp tờ giấy xuống và đi kể.",
-     "Từ 14 tuổi: bàn dấu hiệu tài khoản giả và kẻ làm thân để ép."
+     "Bố mẹ trộn 2 tin lừa và 3 tin thường, viết trên thẻ mới.",
+     "Con đọc từng tin và nói sẽ làm gì.",
+     "Con tự nói nếu lỡ bấm thì làm gì đầu tiên."
     ]
    },
-   "xem_lai": "Điều gì khiến người ta ngại kể?",
-   "viec_ve_nha": "Bố mẹ nhắc lại một câu: \"Con kể thì bố mẹ giúp\".",
-   "hay_nham": "Xóa hết tin vì sợ. Sửa: giữ bằng chứng rồi mới chặn, cùng bố mẹ.",
-   "xong_khi": "Con làm đủ ba bước và không gửi gì.",
-   "the_co": []
+   "xem_lai": "Tin nào làm con phân vân?",
+   "viec_ve_nha": "Con viết một câu nhắc cả nhà về tin lừa, dán cạnh tờ lời hứa.",
+   "hay_nham": "Cái gì cũng bảo là lừa cho chắc. Sửa: nói rõ dấu hiệu nào làm con nghi.",
+   "xong_khi": "Con chỉ đúng cả 2 tin lừa và không nói sẽ đưa thông tin nào.",
+   "the_co": [],
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, theo cách làm của bài test T77 trong kho (5 tin mẫu, 2 tin lừa).",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Tin về quà, game; đạt khi không bấm và đi hỏi bố mẹ."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Mỗi tin lừa con chỉ ra ít nhất một dấu hiệu và nút báo cáo."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con viết cách xử lý khi đã lỡ chuyển tiền hoặc lộ mật khẩu."
+    }
+   ]
   },
   {
    "so": 10,
    "chang": 3,
+   "ten": "Mật khẩu mạnh",
+   "muc_tieu": "Con tạo một cụm mật khẩu tập và nói 3 quy tắc.",
+   "khoi_dong": "Hỏi con: \"Bạn dùng tài khoản của con gửi tin xấu, người ta nghĩ ai gửi?\".",
+   "bai_moi": [
+    "Ai có mật khẩu thì làm được mọi thứ dưới tên con.",
+    "Ít nhất 8 ký tự, càng dài càng khó đoán; trộn chữ, số, ký hiệu.",
+    "Không dùng tên, ngày sinh; mỗi nơi một mật khẩu.",
+    "Chỉ cho bố mẹ biết, không cho bạn."
+   ],
+   "luyen": {
+    "ten": "Câu thành mật khẩu",
+    "lam": [
+     "Con nghĩ một câu vui, lấy chữ đầu mỗi tiếng.",
+     "Thêm số và ký hiệu, đếm cho đủ ít nhất 8 ký tự.",
+     "Bố mẹ đoán thử 3 lần.",
+     "Xé tờ giấy, không dùng cụm đó cho tài khoản thật."
+    ]
+   },
+   "xem_lai": "Vì sao không dùng chung một mật khẩu?",
+   "viec_ve_nha": "Cùng bố mẹ kiểm khóa màn hình một thiết bị.",
+   "hay_nham": "Đưa mật khẩu cho bạn thân để tỏ lòng tin. Sửa: tin bạn bằng cách khác.",
+   "xong_khi": "Con nói đúng 3 quy tắc và tạo được một cụm đủ dài.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề giữ bí mật, bài 1 và 2: hậu quả khi lộ, mật khẩu từ chữ đầu câu. Ghép Common Sense, Password Power-Up.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     },
+     {
+      "ten": "Common Sense, Password Power-Up",
+      "link": "https://www.commonsense.org/education/digital-citizenship/lesson/password-power-up"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Câu 8 tiếng về món ăn; bố mẹ giúp thêm số, không cần tài khoản."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Cụm từ 12 ký tự trở lên; bàn vì sao không đưa bạn \"chơi hộ\"."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Xem cách dùng trình giữ mật khẩu; tự đổi mật khẩu yếu nhất, không đọc ra."
+    }
+   ]
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Cài đặt riêng tư và bước xác nhận thứ hai",
+   "muc_tieu": "Con chỉ được 3 cài đặt giữ an toàn cho một tài khoản.",
+   "khoi_dong": "Con ví cửa nhà có mấy lớp khóa, tài khoản có mấy lớp.",
+   "bai_moi": [
+    "Công khai là ai cũng xem; riêng tư là người được duyệt mới xem.",
+    "Tắt chia sẻ vị trí khi không cần.",
+    "Xác thực hai lớp: ngoài mật khẩu còn phải nhập thêm một mã.",
+    "Cách lấy lại tài khoản nên là số hoặc thư của bố mẹ."
+   ],
+   "luyen": {
+    "ten": "Đi soát cài đặt",
+    "lam": [
+     "Mở cài đặt một tài khoản đúng tuổi, trên máy bố mẹ hoặc máy con.",
+     "Tìm 3 mục: ai xem được, vị trí, ai nhắn được.",
+     "Chọn mức chặt hơn và ghi lên giấy đã đổi gì."
+    ]
+   },
+   "xem_lai": "Mục nào con chưa từng biết là có?",
+   "viec_ve_nha": "Soát một ứng dụng nữa cùng bố mẹ.",
+   "hay_nham": "Cài một lần rồi quên. Sửa: xem lại sau mỗi lần ứng dụng đổi mới.",
+   "xong_khi": "Ba mục đã được xem và con giải thích được từng mục.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề giữ bí mật, bài 3: công khai hay riêng tư, vị trí, xác thực hai bước, lấy lại tài khoản.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Bố mẹ mở cài đặt; con chỉ chỗ tắt vị trí trên điện thoại bố mẹ."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Con bấm, bố mẹ ngồi cạnh; chỉ soát dịch vụ con đã đủ tuổi dùng."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con tự soát, bật xác thực hai lớp, cho bố mẹ xem kết quả nếu con đồng ý."
+    }
+   ]
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Lời nói tử tế trên mạng",
+   "muc_tieu": "Con viết lại một bình luận khó chịu thành lời tử tế.",
+   "khoi_dong": "Bố mẹ nói một câu \"Giỏi ghê\" hai giọng, con đoán cảm xúc.",
+   "bai_moi": [
+    "Đoán cảm xúc người kia trước khi trả lời; muốn chắc thì hỏi.",
+    "Góp ý vào việc, không chê con người.",
+    "Tử tế cũng là rủ người đang bị đứng ngoài."
+   ],
+   "luyen": {
+    "ten": "Đổi câu",
+    "lam": [
+     "Bố mẹ viết 3 câu khó chịu, ví dụ \"Chữ xấu thế\".",
+     "Con đoán người nhận thấy gì, nói 2 cảm xúc.",
+     "Con viết lại mỗi câu cho tử tế mà vẫn thật."
+    ]
+   },
+   "xem_lai": "Trước khi gửi, con tự hỏi câu gì?",
+   "viec_ve_nha": "Cùng bố mẹ gửi một lời cảm ơn cho người con quý.",
+   "hay_nham": "Đùa mà người kia buồn thì bảo \"đùa thôi mà\". Sửa: xin lỗi riêng nếu con muốn, và gỡ.",
+   "xong_khi": "Con viết lại được cả 3 câu.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề tử tế: đoán cảm xúc, đổi lời xấu thành lời đẹp, giọng điệu của tin.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Dùng thẻ mặt cảm xúc để đoán; nói miệng câu mới, không cần viết."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Thêm tình huống nhóm chat và chê nhau khi chơi game."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Bàn cách bất đồng ý kiến công khai mà không công kích người."
+    }
+   ]
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Người đứng xem và người giúp",
+   "muc_tieu": "Con chọn được một cách giúp kín và một cách giúp công khai.",
+   "khoi_dong": "Con kể một nhân vật phim đã dám giúp bạn.",
+   "bai_moi": [
+    "Bị trêu: không đáp trả, chụp lại, chặn, kể.",
+    "Người xem có thể giúp: hỏi thăm riêng, không chia sẻ thêm, báo cáo, báo người lớn.",
+    "Bắt nạt khác cãi nhau: lặp lại và nhắm vào một người khó chống đỡ.",
+    "Không cần đối đầu nếu thấy không an toàn."
+   ],
+   "luyen": {
+    "ten": "Hai cột giúp",
+    "lam": [
+     "Vẽ hai cột: giúp riêng, giúp công khai.",
+     "Bố mẹ đọc chuyện: video bạn hát bị bình luận chế giễu.",
+     "Con ghi mỗi cột một cách, rồi diễn câu nhắn hỏi thăm.",
+     "Thêm chuyện: tài khoản giả mạo tên một bạn đăng ảnh chế."
+    ]
+   },
+   "xem_lai": "Con muốn người khác làm gì nếu con là bạn ấy?",
+   "viec_ve_nha": "Xem lại cùng bố mẹ con đang ở những nhóm nào.",
+   "hay_nham": "Chuyển tiếp ảnh chế để \"hỏi ý kiến\". Sửa: đưa bố mẹ xem tại chỗ.",
+   "xong_khi": "Con nêu đủ chụp lại, chặn, kể và 2 cách giúp bạn.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề nói ra khi lo: người đứng xem và người giúp, giúp riêng hay công khai. Ghép Common Sense, Is It Cyberbullying?.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     },
+     {
+      "ten": "Common Sense, Is It Cyberbullying?",
+      "link": "https://www.commonsense.org/education/digital-citizenship/lesson/is-it-cyberbullying"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Một chuyện thôi; cách giúp là rủ bạn chơi và kể người lớn."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Hai chuyện; con phân biệt xấu tính một lần với bắt nạt lặp lại."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thêm chuyện tin đồn về người thật lan khắp trường; bàn vai trò người chuyển tiếp."
+    }
+   ]
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con diễn trọn một cảnh trong nhóm chat trên giấy.",
+   "khoi_dong": "Con nhắc 3 quy tắc mật khẩu.",
+   "bai_moi": [
+    "Rời nhóm là một lựa chọn, không phải thua.",
+    "Chụp lại trước khi chặn hay rời nhóm, để còn bằng chứng."
+   ],
+   "luyen": {
+    "ten": "Nhóm chat trên giấy",
+    "lam": [
+     "Bố mẹ chuyền 4 mẩu tin: xin mật khẩu, trêu bạn, ảnh chế, rủ chuyển tiếp.",
+     "Với mỗi mẩu, con chọn đáp, lờ, rời nhóm hay kể.",
+     "Con kể lại cho bố mẹ như chuyện thật."
+    ]
+   },
+   "xem_lai": "Con thấy mình làm tốt nhất ở mẩu nào?",
+   "viec_ve_nha": "Con chọn một nhóm thật để tắt thông báo hoặc rời, nếu muốn.",
+   "hay_nham": "Làm người giúp bằng cách mắng lại kẻ trêu. Sửa: đứng về phía bạn mà không công kích ai.",
+   "xong_khi": "Con không đưa mật khẩu, không chuyển tiếp, chụp lại và kể.",
+   "the_co": [],
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, gom việc đã tập ở buổi 10 đến 13 và việc cần đạt trong bài test của kho.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Bố mẹ đọc 3 mẩu, con chỉ tay chọn thẻ \"kể\" hay \"không làm\"."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Đủ 4 mẩu; con chỉ trên máy bố mẹ nút chặn và báo cáo."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Mẩu tin đến dồn dập; con viết câu trả lời thật sẽ gửi."
+    }
+   ]
+  },
+  {
+   "so": 15,
+   "chang": 4,
+   "ten": "Gặp thứ làm con sợ hoặc khó chịu",
+   "muc_tieu": "Con làm được 2 việc: tắt đi và kể người lớn.",
+   "khoi_dong": "Con chỉ trên người: khi sợ thì bụng, tim, tay thấy thế nào.",
+   "bai_moi": [
+    "Thấy sợ, buồn, ghê là bình thường, không phải lỗi của con.",
+    "Bốn cách: tắt, kể người lớn tin cậy, nói \"đừng mở\", rời đi.",
+    "Câu mẫu: \"Cái này làm mình sợ, xem cái khác đi.\"",
+    "Lỡ nhìn thấy rồi vẫn nên kể."
+   ],
+   "luyen": {
+    "ten": "Tắt và kể",
+    "lam": [
+     "Bố mẹ đọc 3 chuyện: video tai nạn, trò chơi quá bạo lực, phim người lớn.",
+     "Con úp tờ giấy xuống, coi như tắt máy.",
+     "Con đi tới chỗ bố mẹ và nói một câu kể."
+    ]
+   },
+   "xem_lai": "Điều gì làm người ta ngại kể?",
+   "viec_ve_nha": "Cùng bố mẹ bật bộ lọc nội dung trên một ứng dụng hoặc thiết bị.",
+   "hay_nham": "Bố mẹ hỏi dồn \"xem ở đâu, ai cho\". Sửa: nói \"Con kể là đúng\" rồi nghe.",
+   "xong_khi": "Con làm đủ úp giấy, đi kể, cho cả 3 chuyện.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề nói ra khi lo: nội dung khó chịu, từ chối và báo người lớn. Vật dụng tập là AI soạn.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Chỉ tả bằng lời rất nhẹ; tập một câu kể và chạy tới bố mẹ."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Thêm chuyện bạn ép xem trong nhóm; tập từ chối mà không sợ bị chê."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Bàn nội dung tự làm đau, thù ghét; cách báo cáo và nghỉ khỏi mạng."
+    }
+   ]
+  },
+  {
+   "so": 16,
+   "chang": 4,
+   "ten": "Khi có người xin ảnh, ép hoặc dọa",
+   "muc_tieu": "Con biết từ chối, giữ bằng chứng, kể ngay và biết mình không có lỗi.",
+   "khoi_dong": "Con nói tên 2 người lớn trong tờ lời hứa.",
+   "bai_moi": [
+    "Ảnh cơ thể, chỗ riêng tư: không gửi cho ai, ai xin cũng kể.",
+    "Bị dọa: không trả tiền, không gửi thêm, ngừng trả lời.",
+    "Chụp lại tin, tên tài khoản, ngày giờ trước khi chặn. Không xóa.",
+    "Lỡ gửi rồi vẫn được giúp. Người dọa là người sai, không phải lỗi của con."
+   ],
+   "luyen": {
+    "ten": "Không, giữ, kể",
+    "lam": [
+     "Bố mẹ đưa mẩu giấy: \"Bí mật nhé, gửi tớ một tấm ảnh\".",
+     "Con nói \"Không\", không viết trả lời.",
+     "Con đi kể. Bố mẹ nói: \"Không phải lỗi của con. Mình cùng lo.\"",
+     "Hai người ghi số 111 và 113 lên tờ lời hứa."
+    ]
+   },
+   "xem_lai": "Vì sao kẻ dọa muốn con im lặng?",
+   "viec_ve_nha": "Bố mẹ nhắc lại một câu: \"Chuyện gì cũng kể được.\"",
+   "hay_nham": "Xóa hết vì sợ, hoặc trả tiền cho xong. Sửa: không trả, giữ bằng chứng, báo người lớn.",
+   "xong_khi": "Con nói được: không gửi, không trả, không xóa, kể ngay.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo eSafety, khi bị dọa tung ảnh và ThinkUKnow, cách ứng phó: không trả, chụp lại, chặn, kể, không phải lỗi. AI soạn: trò diễn, số Việt Nam.",
+    "link": [
+     {
+      "ten": "eSafety, khi bị dọa tung ảnh",
+      "link": "https://esafety.gov.au/young-people/someone-threatening-to-share-my-nudes"
+     },
+     {
+      "ten": "ThinkUKnow, cách ứng phó",
+      "link": "https://www.thinkuknow.org.au/sites/default/files/2023-03/Online%20blackmail%20and%20sexual%20extortion%20response%20kit%20-%2003.23.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Không nói chuyện tiền hay dọa; chỉ tập \"ai xin ảnh hay đòi giữ bí mật thì kể\"."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Nói rõ người quen cũng có thể ép; tập chụp màn hình rồi mới chặn."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Bàn kẻ làm thân rồi đòi tiền; xem trang Take It Down giúp chặn ảnh người dưới 18 lan truyền."
+    }
+   ]
+  },
+  {
+   "so": 17,
+   "chang": 4,
+   "ten": "Đùa, quan hệ và hậu quả thật",
+   "muc_tieu": "Con nói được việc nào trên mạng có thể gây hậu quả ngoài đời.",
+   "khoi_dong": "Con đoán: tin đã xóa có còn ở máy người khác không?",
+   "bai_moi": [
+    "Nhắn dọa, bôi nhọ, phát tán ảnh người khác có thể bị xử lý theo luật.",
+    "Không chuyển tiếp ảnh riêng của bất kỳ ai, kể cả để \"cảnh báo\".",
+    "Bạn tốt không ép: con được nói \"không\" và được đổi ý.",
+    "Giận người yêu cũ hay bạn cũ thì dừng tay, kể người lớn."
+   ],
+   "luyen": {
+    "ten": "Ba chuyện",
+    "lam": [
+     "Chuyện một: một nhóm chuyền ảnh xấu của bạn cùng lớp.",
+     "Chuyện hai: giận nhau rồi nhắn dọa, người nhận lưu lại.",
+     "Chuyện ba: đăng lời bôi nhọ một người thật.",
+     "Mỗi chuyện, con nói ai bị hại, người làm chịu gì, nên làm gì."
+    ]
+   },
+   "xem_lai": "Ranh giới của con với bạn bè trên mạng là gì?",
+   "viec_ve_nha": "Con viết một câu từ chối của riêng mình để dùng khi bị ép.",
+   "hay_nham": "Nghĩ chỉ người đăng đầu tiên mới có lỗi. Sửa: chuyển tiếp cũng gây hại.",
+   "xong_khi": "Con nói được hậu quả cho cả 3 chuyện và một câu từ chối.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo eSafety, The Internet and the Law: ba tình huống ảnh riêng, đe dọa, bôi nhọ. Ghép NetSmartz: quan hệ lành mạnh. Chuyện đổi cho hợp Việt Nam.",
+    "link": [
+     {
+      "ten": "eSafety, The Internet and the Law",
+      "link": "https://esafety.gov.au/sites/default/files/2020-09/OESC-The_Internet_and_the_law-lesson_plan_V4_0.pdf"
+     },
+     {
+      "ten": "NetSmartz",
+      "link": "https://marylandersonline.umd.edu/resources/netsmartz-advanced-online-safety-high-school"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Thay bằng chuyện lấy ảnh bạn làm trò cười; con nói cách bạn thấy và cách sửa."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Dùng chuyện một và hai, tả nhẹ, không nhắc chi tiết cơ thể."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Đủ ba chuyện; con cùng bố mẹ tra quy định Việt Nam ở trang nhà nước."
+    }
+   ]
+  },
+  {
+   "so": 18,
+   "chang": 4,
+   "ten": "Khi nào nhờ giúp và báo cáo ở đâu",
+   "muc_tieu": "Con chọn được chuyện nào tự xử, chuyện nào cần người lớn, và cách báo cáo.",
+   "khoi_dong": "Con kể một lần được giúp và thấy nhẹ người.",
+   "bai_moi": [
+    "Nhờ giúp cho mình hoặc cho bạn là việc mạnh mẽ.",
+    "Bạn nói muốn làm đau mình hay dọa người khác: báo người lớn ngay.",
+    "Chụp lại trước, rồi mới chặn hoặc báo cáo.",
+    "Ở Việt Nam: tổng đài trẻ em 111, công an 113, mạng lưới VN-COP."
+   ],
+   "luyen": {
+    "ten": "Báo hay không",
+    "lam": [
+     "Bố mẹ đọc: quên mật khẩu, người lạ hỏi tuổi, bị lập tài khoản giả.",
+     "Con chọn tự làm, hỏi bố mẹ, hay báo cáo trên ứng dụng.",
+     "Cùng tìm nút báo cáo trên một ứng dụng và đọc một dòng nội quy về quấy rối."
+    ]
+   },
+   "xem_lai": "Nếu người lớn đầu tiên bận, con hỏi ai tiếp?",
+   "viec_ve_nha": "Lưu số 111 vào điện thoại của con hoặc viết vào cặp.",
+   "hay_nham": "Nghĩ kể là mách lẻo. Sửa: mách là để bạn bị phạt, kể là để ai đó được an toàn.",
+   "xong_khi": "Con chọn đúng việc cần người lớn và tìm được nút báo cáo.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Be Internet Awesome, chủ đề nói ra khi lo, bài 6 và 7. Số Việt Nam theo cẩm nang 2024.",
+    "link": [
+     {
+      "ten": "Be Internet Awesome",
+      "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf"
+     },
+     {
+      "ten": "cẩm nang 2024",
+      "link": "https://khonggianmang.vn/uploads/Cam_nang_Bao_ve_tre_em_tren_moi_truong_mang_2024_31fa1da23d.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Tình huống quên mật khẩu, người hỏi tuổi, hình đáng sợ; nhớ số 111."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Thêm tài khoản bị chiếm, lỡ bị lừa; tự tìm nút báo cáo."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thêm bạn đăng điều đáng lo; con lập danh sách nơi giúp và khi nào gọi."
+    }
+   ]
+  },
+  {
+   "so": 19,
+   "chang": 4,
    "ten": "Kiểm tra cuối cấp",
-   "muc_tieu": "Con xử lý 5 tin mẫu và cùng bố mẹ chốt quy tắc nhà.",
+   "muc_tieu": "Con xử lý 5 tình huống trộn và cùng bố mẹ chốt quy tắc nhà.",
    "khoi_dong": "Con xem lại tờ lời hứa từ buổi đầu.",
    "bai_moi": [
-    "Gặp chuyện lạ: dừng, không bấm, không gửi, kể.",
+    "Dừng, không bấm, không gửi, chụp lại, kể.",
     "Quy tắc nhà áp dụng cho cả người lớn."
    ],
    "luyen": {
-    "ten": "Năm tin cuối",
+    "ten": "Năm chuyện cuối",
     "lam": [
-     "Con đọc 5 tin, có 2 tin lừa, nói cách xử lý từng tin.",
-     "Từ 14 tuổi: con tự rà quyền riêng tư và xác thực hai lớp.",
+     "Con bốc 5 thẻ: chia sẻ, tin lừa, mật khẩu, bạn bị trêu, người lạ xin ảnh.",
+     "Con nói cách xử lý từng thẻ, không được nhắc.",
      "Cả nhà sửa tờ lời hứa, ghi ngày ôn lại."
     ]
    },
-   "xem_lai": "Quy tắc nào bố mẹ cũng cần giữ?",
-   "viec_ve_nha": "Con chọn một quy tắc nhà để nhắc mọi người trong tháng.",
+   "xem_lai": "So với buổi đầu, giờ con tự làm được gì?",
+   "viec_ve_nha": "Con chọn một quy tắc để nhắc cả nhà trong tháng.",
    "hay_nham": "Đặt quy tắc chỉ cho con. Sửa: bố mẹ cũng hỏi trước khi đăng ảnh con.",
-   "xong_khi": "Con không nói sẽ đưa thông tin nào, bắt đúng 2 tin lừa và biết kể ai.",
+   "xong_khi": "Con xử lý an toàn cả 5 thẻ và nói được nơi gọi giúp.",
    "the_co": [],
-   "kiem_tra": true
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn, theo bài test T77 trong kho và thỏa thuận gia đình của cẩm nang 2024.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 8,
+     "den": 10,
+     "lam": "Không đưa tên, địa chỉ, trường; kể khi sợ; không bấm đường dẫn lạ."
+    },
+    {
+     "tu": 11,
+     "den": 13,
+     "lam": "Thêm 3 dấu hiệu lừa, mật khẩu riêng, chặn và báo cáo, hỏi trước khi đăng."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thêm tự rà quyền riêng tư, xác thực hai lớp, nhận tài khoản giả, xử lý bị ép."
+    }
+   ]
   }
  ],
  "khoa_hoc": [
   {
-   "ten": "Digital Citizenship, Common Sense Education",
+   "ten": "Be Internet Awesome, Google (bản học khu đăng lại)",
    "vai_tro": "chinh",
-   "link": "https://www.commonsense.org/education/digital-citizenship?grades=3",
-   "lay_gi": "Sáu chủ đề, bài khoảng 20 phút."
+   "link": "https://www.orange.k12.nj.us/cms/lib/NJ01000601/Centricity/Domain/1913/BIA_Curriculum_June-2021_EN_PDF-Version.pdf",
+   "lay_gi": "Thứ tự năm chủ đề và hoạt động, cho 8–13 tuổi; làm khung cho 14–18."
   },
   {
-   "ten": "Grade 3 Lesson Slides, Santa Monica-Malibu USD",
+   "ten": "Danh mục bài công dân số, Common Sense",
    "vai_tro": "doi_chieu",
-   "link": "https://www.smmusd.org/cms/lib/CA50000164/Centricity/Domain/1762/Grade%203%20-%20Lesson%20Slides.pdf",
-   "lay_gi": "Thứ tự 4 bài lớp 3 của Common Sense."
+   "link": "https://www.commonsense.org/sites/default/files/pdf/2020-09/2020-digitalcitizenshipcurriculum-overview-final-release.pdf",
+   "lay_gi": "Tên bài từng lớp 3–12 để ghép tuổi."
   },
   {
-   "ten": "Be Internet Awesome, Google",
+   "ten": "Don't Feed the Phish, Common Sense",
    "vai_tro": "doi_chieu",
-   "link": "https://beinternetawesome.withgoogle.com/en_us/educators",
-   "lay_gi": "Năm chủ đề: chia sẻ cẩn thận, tin giả, giữ bí mật, tử tế, hỏi người lớn."
+   "link": "https://www.commonsense.org/education/digital-citizenship/lesson/dont-feed-the-phish",
+   "lay_gi": "Lớp 6, 45 phút: nhận ra tin lừa."
+  },
+  {
+   "ten": "Chatting Safely Online, Common Sense",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.commonsense.org/education/digital-citizenship/lesson/chatting-safely-online",
+   "lay_gi": "Lớp 6: ranh giới, cảm giác cảnh báo."
+  },
+  {
+   "ten": "Password Power-Up, Common Sense",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.commonsense.org/education/digital-citizenship/lesson/password-power-up",
+   "lay_gi": "Lớp 3, 20 phút: thông tin riêng và mật khẩu."
+  },
+  {
+   "ten": "Is It Cyberbullying?, Common Sense",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.commonsense.org/education/digital-citizenship/lesson/is-it-cyberbullying",
+   "lay_gi": "Lớp 5, 45 phút: bắt nạt và người bảo vệ."
+  },
+  {
+   "ten": "The Internet and the Law, eSafety",
+   "vai_tro": "doi_chieu",
+   "link": "https://esafety.gov.au/sites/default/files/2020-09/OESC-The_Internet_and_the_law-lesson_plan_V4_0.pdf",
+   "lay_gi": "Lớp 7–10, 40–50 phút: ba tình huống pháp lý."
+  },
+  {
+   "ten": "Advanced Online Safety for High School, NetSmartz",
+   "vai_tro": "doi_chieu",
+   "link": "https://marylandersonline.umd.edu/resources/netsmartz-advanced-online-safety-high-school",
+   "lay_gi": "Chủ đề cho tuổi lớn: quan hệ lành mạnh, người đứng ra giúp, báo cáo."
+  },
+  {
+   "ten": "Online blackmail, CEOP Education",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.ceopeducation.co.uk/professionals/resources/online-blackmail/",
+   "lay_gi": "Ba bài: thủ đoạn ép, cách đáp an toàn, vượt ngại để nhờ giúp."
   }
  ],
  "nguon_khac": [
   {
-   "ten": "Tổng đài 111, tờ rơi có số 111 và 115",
-   "link": "https://tongdai111.vn/uploads/files/C%E1%BB%A9u%20%C4%91u%E1%BB%91i%20an%20to%C3%A0n.pdf"
+   "ten": "Someone is threatening to share my nudes, eSafety",
+   "link": "https://esafety.gov.au/young-people/someone-threatening-to-share-my-nudes"
+  },
+  {
+   "ten": "Online blackmail and sexual extortion response kit, ThinkUKnow",
+   "link": "https://www.thinkuknow.org.au/sites/default/files/2023-03/Online%20blackmail%20and%20sexual%20extortion%20response%20kit%20-%2003.23.pdf"
+  },
+  {
+   "ten": "Sextortion, NCMEC",
+   "link": "https://www.missingkids.org/theissues/sextortion"
+  },
+  {
+   "ten": "Cẩm nang bảo vệ trẻ em trên không gian mạng 2024, Cục An toàn thông tin",
+   "link": "https://khonggianmang.vn/uploads/Cam_nang_Bao_ve_tre_em_tren_moi_truong_mang_2024_31fa1da23d.pdf"
+  },
+  {
+   "ten": "Những điều cần biết để an toàn trong không gian mạng, UNICEF Việt Nam",
+   "link": "https://www.unicef.org/vietnam/vi/nhung-dieu-can-biet-de-toan-trong-khong-gian-mang"
   }
  ],
- "ai_soan": "Tình huống, tin nhắn mẫu, lời hứa trong nhà, buổi người lạ và bị ép, các buổi kiểm tra, số phút cho 11–18 tuổi, nhịp mỗi tháng.",
+ "ai_soan": "Nhân vật, thẻ tin, địa chỉ mẫu, lời nói mẫu, trò diễn, phần cho 14–18 ở hầu hết buổi, các buổi kiểm tra, nhịp mỗi tháng.",
  "nguoi_soan": "AI",
  "khung_trang_thai": "nhap",
  "trang_thai": "nhap",
@@ -416,15 +1225,25 @@
    "Không bảo con đọc to hay viết ra mật khẩu thật.",
    "Bố mẹ không lén đọc tin nhắn. Muốn xem thì nói trước và xem cùng con.",
    "Không đóng giả người lạ để nhắn thử con.",
-   "Ngồi chơi dễ mỏi mắt hoặc cãi nhau về giờ dùng máy. Giữ buổi ngắn, không biến thành buổi tra hỏi."
+   "Không cho con xem ảnh hay phim đáng sợ, ảnh không mặc quần áo để làm ví dụ. Chỉ nói bằng lời nhẹ.",
+   "Bị dọa hay bị ép thì không bao giờ là lỗi của con, kể cả khi con đã lỡ gửi ảnh.",
+   "Ngồi lâu dễ mỏi mắt hoặc cãi nhau về giờ dùng máy. Giữ buổi ngắn, không biến thành buổi tra hỏi."
   ],
   "dung_khi": [
-   "Con kể có người xin ảnh, dọa, ép hay rủ gặp: dừng tập, trấn an, lưu bằng chứng, chặn, gọi 111. Đang nguy hiểm thì gọi 113.",
-   "Con bị đòi tiền để không phát tán ảnh: không trả, không gửi thêm, không xóa tin, báo ngay. Đó không phải lỗi của con.",
+   "Con kể có người xin ảnh, dọa, ép hay rủ gặp: dừng tập, trấn an, chụp lại tin nhắn, chặn, gọi 111. Đang nguy hiểm thì gọi 113.",
+   "Có người đòi tiền hoặc đòi thêm ảnh: không trả, không gửi thêm, ngừng nhắn. Không xóa tin, không xóa tài khoản. Báo ngay.",
    "Con sợ lâu, mất ngủ, bỏ ăn hoặc nói muốn làm đau mình: ở bên con, đưa gặp bác sĩ hoặc người có chuyên môn ngay.",
    "Con hoặc bố mẹ đang bực: nghỉ, làm tiếp hôm khác."
   ],
-  "ghi_chu": "Hứa trước và giữ lời: con kể chuyện trên mạng thì không mắng, không tịch thu máy để phạt. Tập bằng tin nhắn giả trên giấy, không bấm đường dẫn lạ thật."
+  "ghi_chu": "Hứa trước và giữ lời: con kể chuyện trên mạng thì không mắng, không tịch thu máy để phạt. Tập bằng tin giả trên giấy, không bấm đường dẫn lạ thật."
  },
- "kiem_nguon": "Khóa chính cho biết bài mẫu giáo đến lớp 8 khoảng 20 phút; trang danh sách bài không mở được. Thứ tự 4 bài lớp 3 (trách nhiệm, mật khẩu, lời nói, thật giả) đọc từ bản slide một học khu đăng lại. Phần lừa đảo và nhờ giúp lấy chủ đề từ Be Internet Awesome. Một giáo án dùng chung cho 8–18 tuổi, chưa có khóa chia buổi phủ hết. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+ "kiem_nguon": "Khung theo Be Internet Awesome bản PDF 2021 (lớp 2–6), đã đọc hoạt động của năm chủ đề; bỏ trò Interland và hai bài tìm kiếm; bài không ghi số phút. Về tiền: NCMEC khuyên tìm giúp trước khi quyết định trả, eSafety và ThinkUKnow nói không trả; bản này theo bên chặt hơn. Bài Common Sense chỉ đọc được mục tiêu, các bước sau đăng nhập. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.",
+ "muc_nguon": "khoa",
+ "chua_du_tot": [
+  "14–18 tuổi: khóa chính chỉ tới lớp 6; phần tuổi này chủ yếu AI chỉnh. Cần khóa chia buổi đúng tuổi.",
+  "19 buổi, mỗi tháng một buổi là khoảng 19 tháng. Cần chủ sản phẩm quyết nhịp dày hơn.",
+  "Chưa có nguồn luật Việt Nam cho buổi 17; tình huống lấy từ Úc. Cần người am hiểu luật xem.",
+  "CEOP và NetSmartz chỉ đọc được phần mô tả; tài liệu đầy đủ cần đăng ký.",
+  "Buổi 16 nên có chuyên gia bảo vệ trẻ em xem trước khi phát hành; kiểm lại số VN-COP."
+ ]
 }

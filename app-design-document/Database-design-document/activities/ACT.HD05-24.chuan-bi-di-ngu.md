@@ -37,412 +37,571 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 ## Tổng quan
 
-**Là gì:** Mỗi tối cả nhà làm một chuỗi việc giống nhau, cùng giờ, rồi tắt đèn. Mỗi tuần thêm một hai điều mới, các tối còn lại lặp lại.
+**Là gì:** Mỗi tối làm cùng một chuỗi việc, cùng giờ, rồi tắt đèn. Đây là một nếp: vài buổi học điều mới, các tối khác lặp lại.
 
-**Lịch sử:** Năm 2009, một nghiên cứu ba tuần với trẻ 7–36 tháng đã thử một chuỗi việc cố định trước khi ngủ. Nhóm làm theo chuỗi ít thức giấc ban đêm hơn lúc đầu.
+**Lịch sử:** Năm 2009, một thử nghiệm ba tuần với trẻ 7–36 tháng đã giao cho một nhóm mẹ chuỗi việc cố định trước khi ngủ. Nhóm này kể con vào giấc nhanh hơn.
 
-**Vì sao nên chơi:** Chuỗi việc quen báo cho con biết sắp đến giờ ngủ. Nghiên cứu ở trẻ nhỏ thấy ngủ tốt hơn theo lời mẹ kể; chưa đo bằng máy và chưa kiểm ở trẻ lớn.
+**Vì sao nên chơi:** Một khảo sát hơn 10.000 bà mẹ thấy nhà giữ nếp đều thì con nhỏ ngủ sớm hơn, ít thức hơn. Khảo sát chưa chứng minh được nguyên nhân.
 
 | Dụng cụ | Cần gì | Chơi với ai |
 |---|---|---|
-| Offline (nên dùng trước) | Bảng hình các bước, đèn dịu, bàn chải, vài cuốn sách, tờ ghi giấc ngủ. | Bố hoặc mẹ với con. Nhà có anh chị em thì làm chung được. |
+| Offline (nên dùng trước) | Tờ ghi giờ ngủ, bảng hình tự vẽ, chuông nhắc, đèn dịu, vài cuốn sách, một tấm thẻ. | Bố hoặc mẹ với con. Anh chị em làm chung được, giờ tắt đèn theo tuổi. |
 
 ## An toàn
 
-**Ghi chú:** Không dùng thuốc hay thực phẩm giúp ngủ khi chưa hỏi bác sĩ. Con ngáy to, thở ngắt quãng khi ngủ thì đưa đi khám.
+**Ghi chú:** Không cho con dùng thuốc hay đồ uống giúp ngủ khi chưa hỏi bác sĩ. Con ngáy to, ngừng thở từng lúc khi ngủ thì đưa đi khám.
 
 ### Luôn nhớ
 
-- Không để con một mình khi tắm. Thử nước trước, nước ấm vừa.
-- Điện thoại, máy tính bảng, tivi ra khỏi phòng ngủ.
-- Đánh răng rồi thì không ăn, không uống sữa hay nước ngọt nữa.
-- Đèn ngủ, dây sạc, quạt để xa giường, không phủ vải lên đèn.
+- Không để con nhỏ một mình khi tắm. Thử nước trước khi cho con vào.
+- Đèn ngủ, dây sạc, quạt để xa giường. Không phủ vải lên đèn.
 - Không dọa ma, không lấy việc đi ngủ làm hình phạt.
+- Không khóa cửa nhốt con trong phòng.
+- Con sợ, đau, ốm thì đến với con ngay, mọi quy ước về thẻ tạm dừng.
 
 ### Dừng lại khi
 
-- Con khó thở, tím tái hoặc gọi không dậy: gọi 115.
-- Con ngáy to, ngừng thở từng lúc, buồn ngủ nhiều ban ngày: đưa đi khám.
-- Con sợ hãi, mất ngủ nhiều tuần hoặc nói muốn làm đau mình: ở bên con, đưa gặp người có chuyên môn ngay.
+- Con khó thở, tím tái, co giật hoặc gọi không dậy: gọi 115.
+- Con ngáy to, thở ngắt quãng, ban ngày buồn ngủ nhiều: đưa đi khám.
+- Ác mộng xảy ra thường xuyên, sau một chuyện đáng sợ, hoặc ban ngày con cũng lo nhiều: đưa đi khám.
+- Con mất ngủ nhiều tuần hoặc nói muốn làm đau mình: ở bên con, đưa gặp người có chuyên môn ngay.
 
 ## Thời gian
 
-**Qua sớm:** Con đã đi hết chuỗi đều thì cứ giữ nguyên, không cần làm đủ mọi buổi. Giấc ngủ có thể xáo trộn lúc đầu, nên giữ ít nhất hai tuần rồi mới đánh giá.
+**Qua sớm:** Việc nào con đã quen thì không cần học lại. Đổi nếp có thể xáo trộn vài tối đầu, hãy giữ ít nhất hai tuần rồi mới đánh giá.
 
 ### Theo tuổi
 
 | Tuổi | Phút một buổi | Phút ít nhất | Tuần mỗi chặng | Buổi học mỗi tuần | Buổi chơi mỗi tuần | Ghi chú |
 |---|---|---|---|---|---|---|
-| 2–5 | 30 | 20 | 3 | 2 | 5 | Bố mẹ làm cùng cả chuỗi. Ngủ 2 tuổi 11–14 giờ, 3–5 tuổi 10–13 giờ, tính cả giấc trưa. |
-| 6–10 | 25 | 15 | 3 | 2 | 5 | Con tự làm, bố mẹ vào phần đọc sách và chào. Ngủ 9–12 giờ. |
+| 2–5 | 30 | 20 | 3 | 2 | 5 | Bố mẹ làm cùng cả chuỗi. Buổi học là tối chuỗi có thêm điều mới. |
+| 6–10 | 30 | 15 | 3 | 2 | 5 | Con tự làm dần, bố mẹ vào phần sách và chúc ngủ ngon. |
 
 ### Một buổi gồm
 
 | Phần | 2–5 tuổi | 6–10 tuổi |
 |---|---|---|
 | Khởi động | 3 | 3 |
-| Bài mới | 3 | 4 |
-| Luyện tập | 20 | 15 |
-| Xem lại | 4 | 3 |
+| Bài mới | 3 | 5 |
+| Luyện tập | 20 | 18 |
+| Xem lại | 4 | 4 |
 
 ## Chặng 1. Giờ ngủ và bảng hình
 
 **Giai đoạn trong kho:** `HD05-24:mac_dinh#1`
 
-**Mục tiêu:** Cả nhà có giờ ngủ, giờ dậy cố định và con biết các bước trên bảng.
+**Mục tiêu:** Nhà có giờ dậy, giờ tắt đèn cố định và con đi được bốn việc theo bảng.
 
-**Buổi chơi:** Các tối còn lại, làm theo bảng hình và đánh dấu giờ lên giường.
+**Buổi chơi:** Các tối còn lại, làm theo bảng và đánh dấu giờ lên giường.
 
-**Xong chặng khi:** Trong 7 tối, con lên giường lệch giờ hẹn không quá 30 phút ít nhất 4 tối.
+**Xong chặng khi:** Trong 7 tối có ít nhất 4 tối lên giường lệch không quá 30 phút.
 
-### Buổi 1. Xem giấc ngủ hiện tại và chọn giờ
+### Buổi 1. Chọn giờ dậy và giờ tắt đèn
 
-**Mục tiêu:** Cả nhà chọn được giờ lên giường và giờ dậy.
+**Mục tiêu:** Cả nhà viết ra một giờ dậy và một giờ tắt đèn đủ giấc.
 
-**Khởi động:** Hỏi con: sáng nay dậy con thấy thế nào.
+**Khởi động:** Lúc rảnh, hỏi con: "Sáng nay dậy con thấy thế nào?"
 
 **Bài mới:**
 
-- Bố mẹ tính lùi từ giờ phải dậy để đủ số giờ ngủ theo tuổi.
-- Giờ dậy cuối tuần giữ gần giống ngày thường.
-- Đang ngủ muộn nhiều thì dời sớm dần, mỗi lần 15–20 phút.
+- Số giờ ngủ mỗi ngày đêm: 2 tuổi 11–14, 3–5 tuổi 10–13, 6–10 tuổi 9–12.
+- Con dưới 6 tuổi tính cả giấc trưa.
+- Chọn giờ dậy trước, rồi đếm lùi ra giờ tắt đèn.
+- Đang ngủ muộn thì dời sớm từng 15 phút, không dời cả tiếng.
 
 **Luyện tập: Tờ ghi giấc ngủ**
 
-1. Ghi giờ lên giường, giờ ngủ, giờ dậy của vài hôm gần đây.
-2. Chọn giờ hẹn mới.
-3. Tối nay vẫn làm như thường, chỉ ghi lại.
+1. Kẻ tờ có bốn cột: lên giường, ngủ, dậy, con thấy sao khi dậy.
+2. Điền hôm qua và hôm kia theo trí nhớ.
+3. Nói với con: "Nhà mình sẽ dậy lúc ..., nên ... giờ tắt đèn."
+4. Nếu con phản đối, nói: "Con chọn chỗ dán tờ nhé."
 
-**Xem lại:** Hôm nào con thấy mệt nhất?
+**Xem lại:** "Hôm nào con dậy thấy khỏe nhất?"
 
-**Việc về nhà:** Sáng mai ghi giờ con dậy.
+**Việc về nhà:** Ghi giờ ngủ, giờ dậy đủ 7 ngày, mỗi sáng 1 phút.
 
-**Hay nhầm:** Đổi giờ sớm cả tiếng trong một tối. Sửa: dời từng bước 15 phút.
+**Hay nhầm:** Lấy giờ người lớn đi ngủ làm giờ của con. Sửa: tính từ giờ con phải dậy.
 
-**Xong khi:** Giờ hẹn đã viết ra, mọi người biết.
+**Xong khi:** Tờ ghi có giờ dậy, giờ tắt đèn và dán ở chỗ cả nhà thấy.
 
-### Buổi 2. Bảng hình chuỗi tối
+**Nguồn buổi:** Theo [Đồng thuận số giờ ngủ, AASM 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308): số giờ theo tuổi. Theo [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine): dời 15 phút. Theo [KidsHealth, lớp 3–5](https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf): nhật ký giấc ngủ. AI soạn: giờ mẫu.
 
-**Mục tiêu:** Con chỉ được 5 bước theo đúng thứ tự.
+**Theo tuổi:**
 
-**Khởi động:** Con đóng kịch thú bông đi ngủ.
+- 2–5 tuổi: Giờ mẫu: dậy 6:30, tắt đèn 20:30, cộng giấc trưa khoảng 1–2 giờ. Bố mẹ ghi; con dán hình mặt trăng.
+- 6–10 tuổi: Giờ mẫu: dậy 6:15, tắt đèn 20:45. Con tự ghi giờ, tự cộng số giờ ngủ cùng bố mẹ.
 
-**Bài mới:**
+### Buổi 2. Bảng hình bốn việc
 
-- Ví dụ chuỗi: cất máy, tắm, đánh răng, đọc sách, tắt đèn.
-- Bắt đầu khoảng 1 giờ trước giờ ngủ.
-- Mỗi bước một hình dán thấp.
+**Mục tiêu:** Con chỉ được bốn việc buổi tối theo đúng thứ tự.
 
-**Luyện tập: Vẽ và đi thử**
-
-1. Con vẽ hoặc chọn hình cho từng bước.
-2. Dán theo thứ tự.
-3. Đi hết chuỗi, xong bước nào đánh dấu bước đó. Từ 6 tuổi: con tự ghi giờ từng bước.
-
-**Xem lại:** Bước nào con muốn làm nhất?
-
-**Việc về nhà:** Tối mai con chỉ bảng và đọc bước đầu.
-
-**Hay nhầm:** Chuỗi quá dài, thay đổi mỗi tối. Sửa: giữ 5 bước giống nhau.
-
-**Xong khi:** Con nói hoặc chỉ đúng thứ tự.
-
-### Buổi 3. Kiểm tra chặng 1
-
-**Loại buổi:** Kiểm tra
-
-**Mục tiêu:** Con đi hết chuỗi với bảng hình, bố mẹ chỉ nhắc khi cần.
-
-**Khởi động:** Con cùng đếm số tối đã đánh dấu.
+**Khởi động:** Cho thú bông "đi ngủ": con làm mẫu, bố mẹ hỏi "Rồi gì nữa?"
 
 **Bài mới:**
 
-- Báo trước 5 phút rồi mới bắt đầu chuỗi.
-- Nhìn tờ ghi để biết con lên giường đúng giờ mấy tối.
+- Chuỗi việc: rửa ráy, đánh răng, đọc sách, tắt đèn.
+- Cả chuỗi khoảng nửa tiếng, có tắm thì lâu hơn một chút.
+- Cùng thứ tự mỗi tối; cho con chọn đồ ngủ và sách.
 
-**Luyện tập: Chuỗi trọn vẹn**
+**Luyện tập: Làm bảng**
 
-1. Bố mẹ báo trước.
-2. Con nhìn bảng và làm từng bước.
-3. Cùng ghi giờ tắt đèn.
+1. Con vẽ hoặc chọn hình cho bốn việc.
+2. Dán thành một hàng ngang, thấp ngang mắt con.
+3. Đi thử một vòng ban ngày, xong việc nào chạm vào hình đó.
+4. Câu mẫu: "Xong hình này rồi, hình tiếp theo là gì con?"
 
-**Xem lại:** Bước nào hay làm con chậm?
+**Xem lại:** "Việc nào con muốn tự làm?"
 
-**Việc về nhà:** Chuyển bảng hình tới chỗ con dễ thấy hơn nếu cần.
+**Việc về nhà:** Tối nay làm theo bảng một lần, chưa cần nhanh.
 
-**Hay nhầm:** Bắt đầu muộn rồi hối con. Sửa: đặt chuông nhắc cho người lớn.
+**Hay nhầm:** Bảng quá nhiều việc. Sửa: giữ bốn hình, việc khác làm trước giờ chuỗi.
 
-**Xong khi:** Con làm đủ 5 bước và có ít nhất 4 trong 7 tối đúng giờ.
+**Xong khi:** Con chỉ đúng thứ tự bốn hình.
 
-## Chặng 2. Làm dịu buổi tối
+**Nguồn buổi:** Theo [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine): ba đến bốn việc cùng thứ tự, khoảng nửa tiếng, cho con chọn đồ ngủ, sách. Theo [Mindell 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894): chuỗi cố định. AI soạn: bảng hình.
 
-**Giai đoạn trong kho:** `HD05-24:mac_dinh#2`
+**Theo tuổi:**
 
-**Mục tiêu:** Con cất màn hình, vào không khí yên và tắm, đánh răng đúng chỗ trong chuỗi.
+- 2–5 tuổi: Lịch mẫu: 20:00 rửa ráy, 20:10 răng, 20:15 sách, 20:30 tắt đèn. Bảng dùng hình, chưa cần chữ.
+- 6–10 tuổi: Lịch mẫu: 20:15 tắm, 20:25 răng, 20:30 sách, 20:45 tắt đèn. Con tự viết chữ dưới hình và tự xem đồng hồ.
 
-**Buổi chơi:** Các tối còn lại, làm đủ chuỗi, thay đổi việc yên tĩnh con chọn.
+### Buổi 3. Tắm rửa và đánh răng không cù cưa
 
-**Xong chặng khi:** Trong 7 tối, màn hình tắt trước giờ ngủ 60 phút ít nhất 5 tối.
+**Mục tiêu:** Con đi từ rửa ráy sang đánh răng sau một lời nhắc.
 
-### Buổi 4. Máy đi ngủ trước
-
-**Mục tiêu:** Con tự đặt thiết bị vào chỗ sạc ngoài phòng ngủ.
-
-**Khởi động:** Cả nhà tìm một "chỗ ngủ" cho điện thoại.
-
-**Bài mới:**
-
-- Tắt mọi màn hình ít nhất 60 phút trước giờ ngủ.
-- Phòng ngủ không để tivi, điện thoại.
-- Người lớn cũng cất máy trong lúc làm cùng con.
-
-**Luyện tập: Trạm sạc**
-
-1. Đặt chuông trước giờ ngủ 60 phút.
-2. Chuông kêu, mỗi người cất máy.
-3. Tiếp tục chuỗi việc. Từ 6 tuổi: con là người báo chuông cho cả nhà.
-
-**Xem lại:** Tắt máy rồi mình làm gì vui?
-
-**Việc về nhà:** Tối mai cất máy khi chuông kêu.
-
-**Hay nhầm:** Giật máy khỏi tay con giữa chừng. Sửa: báo trước 5 phút để con kết thúc.
-
-**Xong khi:** Không còn màn hình trong giờ trước khi ngủ.
-
-### Buổi 5. Đèn dịu và phòng yên
-
-**Mục tiêu:** Con cùng chuẩn bị phòng tối và yên hơn.
-
-**Khởi động:** Nhắm mắt 30 giây, kể những tiếng nghe thấy.
+**Khởi động:** Con lấy hai hình "tắm" và "răng", đặt đúng thứ tự.
 
 **Bài mới:**
 
-- Giảm đèn trong giờ trước khi ngủ.
-- Phòng thoáng, không quá nóng.
-- Ban ngày cho con ra nắng sáng và chạy chơi.
-
-**Luyện tập: Dọn phòng ngủ**
-
-1. Con tắt đèn lớn, bật đèn nhỏ.
-2. Cất đồ chơi khỏi giường.
-3. Chỉnh quạt, rèm cùng bố mẹ.
-
-**Xem lại:** Trong phòng còn gì làm con khó ngủ?
-
-**Việc về nhà:** Con tự giảm đèn tối mai.
-
-**Hay nhầm:** Tối hẳn làm con sợ. Sửa: để một đèn nhỏ nếu con cần.
-
-**Xong khi:** Giường trống đồ chơi, đèn đã dịu.
-
-### Buổi 6. Việc yên tĩnh trước khi tắm
-
-**Mục tiêu:** Con chọn được một việc êm và dừng đúng lúc.
-
-**Khởi động:** Cùng kể việc nào làm con thấy nhộn, việc nào thấy êm.
-
-**Bài mới:**
-
-- Việc êm: ghép hình, tô màu, xâu hạt to, xếp bài.
-- Đói thì ăn nhẹ một chút ở bước này, trước khi đánh răng.
-- Tránh rượt đuổi, cù léc sát giờ ngủ.
-
-**Luyện tập: Hộp buổi tối**
-
-1. Con bỏ 3 món vào một hộp.
-2. Chọn một món chơi trong 10 phút.
-3. Hết giờ, cất hộp và sang bước tắm. Từ 6 tuổi: có thể đọc hoặc vẽ.
-
-**Xem lại:** Món nào làm con thấy dễ chịu?
-
-**Việc về nhà:** Tự cất hộp khi hết giờ.
-
-**Hay nhầm:** Chọn trò hào hứng quá khó dừng. Sửa: đổi sang món có điểm kết rõ.
-
-**Xong khi:** Con cất hộp sau không quá một lần nhắc.
-
-### Buổi 7. Tắm và đánh răng
-
-**Mục tiêu:** Con tắm hoặc rửa ráy, đánh răng theo cùng một thứ tự mỗi tối.
-
-**Khởi động:** Con xếp hai hình tắm và đánh răng vào đúng chỗ.
-
-**Bài mới:**
-
-- Tắm ấm khoảng 30 phút trước khi ngủ, trời nóng lạnh thì chỉnh cho vừa.
-- Đánh răng là việc ăn uống cuối cùng, chải khoảng 2 phút.
-- Dưới 7 tuổi, người lớn kiểm và chải lại.
+- Báo trước: "Còn 5 phút nữa mình đi rửa ráy."
+- Con đói thì ăn nhẹ trước khi đánh răng.
+- Đánh răng xong thì chỉ còn uống nước lọc.
+- Con lớn dần thì bố mẹ làm ít đi, đứng cạnh kiểm.
 
 **Luyện tập: Vào nhà tắm**
 
-1. Con lấy đồ ngủ, khăn.
-2. Tắm, mặc đồ.
-3. Đánh răng. Từ 6 tuổi: con tự làm, bố mẹ chỉ kiểm.
+1. Con tự lấy đồ ngủ và khăn.
+2. Rửa ráy hoặc tắm nước ấm, người lớn thử nước.
+3. Đánh răng; câu mẫu: "Con chải trước, bố mẹ chải nốt."
+4. Chạm vào hai hình đã xong trên bảng.
 
-**Xem lại:** Đánh răng xong rồi còn được ăn không?
+**Xem lại:** "Đoạn nào lâu nhất? Làm sao nhanh hơn một chút?"
 
-**Việc về nhà:** Chuẩn bị đồ ngủ trước khi tắm.
+**Việc về nhà:** Trước giờ chuỗi, con đặt sẵn đồ ngủ lên giường.
 
-**Hay nhầm:** Tắm thành giờ nghịch nước lâu. Sửa: hẹn trước hai lượt chơi rồi đứng lên.
+**Hay nhầm:** Tắm thành giờ nghịch nước dài. Sửa: hẹn "hai lượt chơi rồi đứng lên".
 
-**Xong khi:** Con đi từ tắm sang đánh răng không bỏ bước.
+**Xong khi:** Con sang đánh răng sau không quá một lần nhắc.
 
-### Buổi 8. Kiểm tra chặng 2
+**Nguồn buổi:** Theo [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine): tắm, đánh răng, ăn nhẹ là việc trong nếp. Theo [Sleep and young children, NHS](https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/): ăn nhẹ rồi mới đánh răng. AI soạn: câu mẫu, số lần nhắc.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: 20:00 tắm, bố mẹ làm cùng; đánh răng bố mẹ chải lại. Cho con cầm bàn chải trước.
+- 6–10 tuổi: 20:15 con tự tắm, cửa không khóa; tự đánh răng 2 phút theo đồng hồ, bố mẹ kiểm.
+
+### Buổi 4. Nhìn lại chặng 1
 
 **Loại buổi:** Kiểm tra
 
-**Mục tiêu:** Con đi hết phần từ cất máy đến đánh răng với ít lời nhắc.
+**Mục tiêu:** Con đi hết bốn việc nhìn theo bảng, và nhà biết mấy tối đúng giờ.
 
-**Khởi động:** Con kể lại các bước không nhìn bảng.
+**Khởi động:** Cùng đếm số tối đã có dấu trên tờ ghi.
 
 **Bài mới:**
 
-- Nhắc bằng cách chỉ hình, không nói nhiều.
-- So tờ ghi tuần này với tuần đầu.
+- Đúng giờ nghĩa là lên giường lệch giờ hẹn không quá 30 phút.
+- Nhìn lại để sửa bảng, không để trách con.
 
-**Luyện tập: Con dẫn đường**
+**Luyện tập: Tối con dẫn đường**
 
-1. Con báo bước đầu tiên.
-2. Con làm, bố mẹ đi cạnh.
+1. Con báo: "Đến giờ rồi."
+2. Con làm, bố mẹ đứng cạnh, chỉ vào bảng thay cho nói.
 3. Đếm số lần phải nhắc.
+4. Câu mẫu: "Tuần này mình đúng giờ ... tối. Mai thử thêm một tối nhé."
 
-**Xem lại:** Tuần này con ngủ dậy thấy thế nào?
+**Xem lại:** "Bảng của mình cần đổi gì không?"
 
-**Việc về nhà:** Dán thêm dấu cho những tối tắt máy đúng giờ.
+**Việc về nhà:** Sửa đúng một chỗ trên bảng hoặc giờ bắt đầu.
 
-**Hay nhầm:** Thất vọng vì một tối lỡ nhịp. Sửa: tối sau làm lại như thường.
+**Hay nhầm:** Bắt đầu muộn rồi hối con. Sửa: đặt chuông cho người lớn trước giờ chuỗi 10 phút.
 
-**Xong khi:** Không quá 2 lần nhắc và ít nhất 5 trong 7 tối không màn hình.
+**Xong khi:** Trong 7 tối có ít nhất 4 tối đúng giờ. Chưa được thì tuần sau làm tiếp chặng 1.
 
-## Chặng 3. Lên giường và tắt đèn
+**Nguồn buổi:** AI soạn: buổi nhìn lại, mốc 4 trong 7 tối; dựa trên cách tính tối đúng giờ của bài theo dõi trong app.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Giờ mẫu tắt đèn 20:30. Bố mẹ dán một chấm cho mỗi tối đúng giờ; con đếm chấm. Xem lúc 17:00, đừng xem sát giờ ngủ.
+- 6–10 tuổi: Giờ mẫu tắt đèn 20:45. Con tự đánh dấu, tự tính số giờ ngủ trung bình, tự đề nghị một điều muốn sửa.
+
+## Chặng 2. Làm dịu và tắt đèn
+
+**Giai đoạn trong kho:** `HD05-24:mac_dinh#2`
+
+**Mục tiêu:** Con cất máy, nghe sách, chúc ngủ ngon và biết quy ước gọi thêm.
+
+**Buổi chơi:** Các tối còn lại, làm đủ chuỗi; con đổi sách và việc êm tùy thích.
+
+**Xong chặng khi:** Trong 7 tối có ít nhất 5 tối không màn hình trong 60 phút trước khi tắt đèn.
+
+### Buổi 5. Cất máy, giảm đèn
+
+**Mục tiêu:** Cả nhà cất màn hình trước giờ tắt đèn 60 phút.
+
+**Khởi động:** Cả nhà chọn một "chỗ ngủ" cho điện thoại, ngoài phòng ngủ.
+
+**Bài mới:**
+
+- Màn hình tắt ít nhất 30–60 phút trước giờ ngủ; nhà mình chọn 60.
+- Sau khi cất máy thì giảm đèn, nói nhỏ.
+- Phòng ngủ tối, yên, mát vừa phải.
+- Người lớn cũng cất máy khi làm cùng con.
+
+**Luyện tập: Chuông cất máy**
+
+1. Đặt chuông trước giờ tắt đèn 60 phút.
+2. Báo trước 5 phút: "Hết đoạn này mình cất máy."
+3. Chuông kêu, mỗi người tự đặt máy vào chỗ.
+4. Con chọn một việc êm: xếp hình, tô màu.
+
+**Xem lại:** "Tắt máy rồi, việc gì làm con thấy dễ chịu?"
+
+**Việc về nhà:** Con tự làm một hộp 3 món chơi êm cho buổi tối.
+
+**Hay nhầm:** Giật máy khỏi tay con. Sửa: báo trước, chờ hết đoạn rồi cất.
+
+**Xong khi:** Không còn màn hình trong giờ trước khi tắt đèn.
+
+**Nguồn buổi:** Theo [Sleep and young children, NHS](https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/): tránh màn hình 30–60 phút trước khi ngủ. Theo [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine): giảm đèn, tắt màn hình. Theo [KidsHealth, lớp 3–5](https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf): phòng tối, yên, mát. AI soạn: chuông, hộp.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Chuông 19:30. Bố mẹ cất máy cho con và đưa hộp đồ chơi êm.
+- 6–10 tuổi: Chuông 19:45. Con là người báo chuông cho cả nhà; bài tập cần máy thì làm trước giờ này.
+
+### Buổi 6. Đọc sách và câu chúc ngủ ngon
+
+**Mục tiêu:** Đèn tắt đúng sau số cuốn hoặc số trang đã hẹn.
+
+**Khởi động:** Con chọn sách cho tối nay từ hai, ba cuốn để sẵn.
+
+**Bài mới:**
+
+- Hẹn số cuốn trước khi mở sách.
+- Kết bằng việc giống nhau: một cái ôm, một câu.
+- Câu mẫu: "Chúc con ngủ ngon. Bố mẹ ở ngay ngoài. Mai gặp con."
+- Có thể hỏi một chuyện trong ngày trước khi tắt đèn.
+
+**Luyện tập: Đọc rồi tắt**
+
+1. Đọc dưới đèn dịu, khoảng 10–15 phút.
+2. Hỏi: "Hôm nay có gì vui? Có gì làm con lo không?"
+3. Nói đúng câu chúc của nhà.
+4. Tắt đèn và ra khỏi phòng nếu con đã quen ngủ riêng.
+
+**Xem lại:** "Con thích câu chúc nào?"
+
+**Việc về nhà:** Con tự đặt sách lên gối trước giờ chuỗi.
+
+**Hay nhầm:** Thêm "một cuốn nữa" mãi. Sửa: giơ số ngón tay bằng số cuốn đã hẹn.
+
+**Xong khi:** Ba tối liền đèn tắt sau đúng số cuốn đã hẹn.
+
+**Nguồn buổi:** Theo [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine): đọc sách, trò chuyện về ngày, ôm, cùng thứ tự. AI soạn: câu chúc, số phút đọc, số tối.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: 20:15 đọc 1–2 cuốn tranh; con lật trang. Ngồi cạnh đến khi xong câu chúc.
+- 6–10 tuổi: 20:30 con đọc một trang, bố mẹ đọc tiếp; hoặc con tự đọc 10 phút rồi gọi chúc ngủ ngon.
+
+### Buổi 7. Khi con đòi thêm
+
+**Mục tiêu:** Con biết tối nay được gọi thêm một lần và dùng thẻ cho lần đó.
+
+**Khởi động:** Chơi đổi vai: con làm bố mẹ, thú bông xin thêm đủ thứ.
+
+**Bài mới:**
+
+- Làm sẵn trước khi tắt đèn: đi vệ sinh, nước, thú bông, ôm.
+- Một thẻ đổi một lần ra khỏi phòng cho việc ngắn.
+- Hết thẻ thì đưa con về giường, nói ít, giọng bình thường.
+- Thẻ mới được thử với 4 bé 3 tuổi; chưa chắc hợp mọi con.
+
+**Luyện tập: Thẻ gọi thêm**
+
+1. Con trang trí một tấm thẻ.
+2. Nói: "Con có một thẻ. Đổi thẻ được một việc: uống nước hoặc ôm."
+3. Diễn thử ban ngày: gọi, đưa thẻ, làm việc đó, nằm lại.
+4. Lần gọi sau chỉ nói: "Đến giờ ngủ rồi con," và dẫn về.
+
+**Xem lại:** "Con để thẻ ở đâu cho dễ thấy?"
+
+**Việc về nhà:** Tối nay dùng thẻ thật; sáng mai khen đúng việc con làm được.
+
+**Hay nhầm:** Lúc cho, lúc mắng. Sửa: tối nào cũng đáp giống nhau. Con sợ hay đau thì không áp dụng thẻ.
+
+**Xong khi:** Con nói được thẻ dùng khi nào và đổi thẻ đúng một lần trong buổi diễn thử.
+
+**Nguồn buổi:** Theo [Bedtime pass, Freeman 2006](https://pmc.ncbi.nlm.nih.gov/articles/PMC1702334): thẻ một lần, đưa về giường không bàn cãi; chỉ thử trên 4 bé ba tuổi. AI soạn: lời mẫu, diễn thử.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: 20:25 làm sẵn mọi thứ, 20:30 tắt đèn. Từ 3 tuổi mới dùng thẻ; bé 2 tuổi chỉ cần bố mẹ đưa về và nhắc một câu giống nhau.
+- 6–10 tuổi: 20:40 làm sẵn mọi thứ, 20:45 tắt đèn. Con tự viết trên thẻ việc được đổi. Bố mẹ nói rõ đây là cách mới thử ở trẻ nhỏ hơn con.
+
+### Buổi 8. Nhìn lại chặng 2
+
+**Loại buổi:** Kiểm tra
+
+**Mục tiêu:** Con đi từ cất máy đến tắt đèn với ít lời nhắc.
+
+**Khởi động:** Con kể các việc buổi tối mà không nhìn bảng.
+
+**Bài mới:**
+
+- Nhắc bằng cách chỉ hình, không giảng.
+- So tờ ghi tuần này với tuần đầu của chính con.
+
+**Luyện tập: Đếm ba điều**
+
+1. Tối nay đếm số lần nhắc.
+2. Đếm số lần con gọi sau khi tắt đèn.
+3. Sáng mai hỏi con dậy thấy thế nào.
+4. Câu mẫu: "Bố mẹ thấy con tự cất máy. Con làm được thật."
+
+**Xem lại:** "Việc nào giờ con làm dễ hơn trước?"
+
+**Việc về nhà:** Bỏ một lời nhắc: để con tự làm việc con đã quen.
+
+**Hay nhầm:** Một tối lỡ nhịp thì bỏ luôn. Sửa: tối sau làm lại như thường, không nhắc chuyện cũ.
+
+**Xong khi:** Trong 7 tối có ít nhất 5 tối không màn hình trong 60 phút cuối. Chưa được thì ở lại chặng 2.
+
+**Nguồn buổi:** AI soạn: buổi nhìn lại và mốc 5 trong 7 tối.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Mốc đếm: cất máy 19:30, tắt đèn 20:30. Bố mẹ đếm; khen ngay khi con làm xong một hình. Không đưa con xem con số.
+- 6–10 tuổi: Mốc đếm: cất máy 19:45, tắt đèn 20:45. Con tự đếm số lần được nhắc và đặt mục tiêu bớt một lần cho tuần sau.
+
+## Chặng 3. Khi tối không như mọi tối
 
 **Giai đoạn trong kho:** `HD05-24:mac_dinh#3`
 
-**Mục tiêu:** Con lên giường đúng giờ, nghe sách, chào và nằm lại.
+**Mục tiêu:** Nhà biết làm gì khi con sợ, dậy đêm, vào ngày nghỉ và lúc ốm.
 
-**Buổi chơi:** Các tối còn lại, đọc sách con chọn và giữ đúng câu chào.
+**Buổi chơi:** Các tối còn lại, giữ chuỗi quen; gặp tình huống nào thì làm đúng cách đã tập.
 
-**Xong chặng khi:** Trong 4 tuần, ít nhất 24 tối con lên giường lệch không quá 30 phút.
+**Xong chặng khi:** Đạt 24 trên 28 tối đúng giờ, hoặc viết rõ điều còn vướng (xét từ 3 tuổi).
 
-### Buổi 9. Sách và câu chào
+### Buổi 9. Khi con sợ tối, gặp ác mộng
 
-**Mục tiêu:** Con biết sau số trang hoặc số cuốn đã hẹn là tắt đèn.
+**Mục tiêu:** Con có hai cách tự trấn an và biết bố mẹ sẽ đến.
 
-**Khởi động:** Con chọn sách cho tối nay.
-
-**Bài mới:**
-
-- Đọc khoảng 15 phút, hẹn trước số cuốn.
-- Kết bằng một cái ôm và một câu chào giống nhau mỗi tối.
-
-**Luyện tập: Đọc rồi tắt đèn**
-
-1. Đọc cùng con dưới đèn dịu.
-2. Nói câu chào của nhà mình.
-3. Tắt đèn. Từ 6 tuổi: con đọc một trang cho bố mẹ nghe.
-
-**Xem lại:** Câu chào nào con thích?
-
-**Việc về nhà:** Tối mai con tự đặt sách lên gối.
-
-**Hay nhầm:** Thêm "một cuốn nữa" mãi. Sửa: hẹn số cuốn trước khi mở sách.
-
-**Xong khi:** Đèn tắt sau đúng số cuốn đã hẹn.
-
-### Buổi 10. Khi con cứ gọi hay dậy
-
-**Mục tiêu:** Con biết trước điều gì được làm sau khi tắt đèn.
-
-**Khởi động:** Chơi thú bông xin thêm đủ thứ trước khi ngủ.
+**Khởi động:** Ban ngày, cùng con vẽ điều con sợ khi tắt đèn.
 
 **Bài mới:**
 
-- Lo sẵn nước, đi vệ sinh, thú bông trước khi tắt đèn.
-- Con dậy thì đưa về giường, nói ít, giọng bình thường.
-- Con sợ thật thì ở lại trấn an, không bỏ mặc.
+- Nghe con, không cười, không bảo "có gì mà sợ".
+- Nói chuyện về nỗi sợ vào ban ngày, không phải lúc đã nằm.
+- Đèn ngủ nhỏ được; tránh phim, truyện đáng sợ.
+- Ác mộng: nói "Con mơ thôi. Bố mẹ đây, con an toàn," rồi ôm.
 
-**Luyện tập: Thẻ gọi một lần**
+**Luyện tập: Hộp can đảm**
 
-1. Làm một thẻ "gọi thêm một lần".
-2. Thử: con đưa thẻ, bố mẹ vào một lát rồi ra.
-3. Hỏi con điều gì làm con lo. Từ 6 tuổi: con ghi điều lo ra giấy.
+1. Con chọn một thú bông hoặc vật ôm khi ngủ.
+2. Tập thở: hít vào, thở ra chậm 5 lần, tay đặt lên bụng.
+3. Hẹn: "5 phút nữa bố mẹ vào xem con." Rồi vào đúng hẹn.
+4. Lần sau nhìn lại sau 10 phút.
 
-**Xem lại:** Trước khi tắt đèn con cần gì nữa?
+**Xem lại:** "Khi sợ, con làm gì trước, rồi gọi ai?"
 
-**Việc về nhà:** Cùng soát danh sách cần trước khi tắt đèn.
+**Việc về nhà:** Ban ngày tập thở cùng con 2 phút.
 
-**Hay nhầm:** Lúc cho lúc mắng. Sửa: đáp lại giống nhau mỗi tối.
+**Hay nhầm:** Ngủ cùng con mỗi khi con sợ. Sửa: ngồi gần tới khi con yên, không làm nhiều tối liền.
 
-**Xong khi:** Con biết cách dùng thẻ và chỗ để thẻ.
+**Xong khi:** Con làm được 5 hơi thở chậm và nói được "sợ thì con gọi, bố mẹ đến".
 
-### Buổi 11. Tối khác thường
+**Nguồn buổi:** Theo [Nighttime fears, Seattle Children's](https://www.seattlechildrens.org/pe/sleep-medicine/nighttime-fears/): nghe, vật ôm, đèn, thở, vào xem theo hẹn. Theo [Nightmares, Raising Children Network](https://raisingchildren.net.au/school-age/sleep/night-time-problems/nightmares): lời trấn an khi ác mộng.
 
-**Mục tiêu:** Con giữ được vài bước chính khi đi xa hoặc có khách.
+**Theo tuổi:**
 
-**Khởi động:** Con đoán tối nào khó đi ngủ đúng giờ.
+- 2–5 tuổi: Sau 20:30, vào xem lúc 20:35. Soi gầm giường cùng con một lần. Có thể xịt "bình đuổi ma" chứa nước lã nếu con thích.
+- 6–10 tuổi: Sau 20:45, vào xem lúc 20:50. Con tự nghĩ một đoạn kết khác cho giấc mơ, kể vào ban ngày; hỏi chuyện trường, bạn, video gần đây.
+
+### Buổi 10. Khi con dậy giữa đêm
+
+**Mục tiêu:** Cả nhà thống nhất một cách đáp khi con thức giấc.
+
+**Khởi động:** Hai người lớn nói với nhau: đêm nay ai đáp con.
 
 **Bài mới:**
 
-- Giữ ba bước gọn: đánh răng, đọc sách, tắt đèn.
-- Hôm sau quay lại giờ thường.
+- Con dậy đi ra thì dẫn về giường, ít lời, không bật đèn sáng.
+- Câu mẫu: "Còn đang đêm. Con nằm xuống ngủ tiếp nhé."
+- Con sợ, đau, ốm thì ở lại chăm con, không áp dụng câu trên.
+- Cơn hoảng khi ngủ (la hét, không nhận ra ai): không đánh thức, giữ con khỏi va đập, chờ.
 
-**Luyện tập: Chuỗi mang theo**
+**Luyện tập: Diễn tập ban ngày**
 
-1. Con chọn 3 hình quan trọng nhất.
-2. Bỏ hình, bàn chải, một cuốn sách vào túi.
-3. Làm thử chuỗi gọn ở phòng khác.
+1. Con giả dậy, đi ra khỏi phòng.
+2. Bố mẹ dẫn về, nói đúng câu mẫu, rồi ra.
+3. Đổi vai để con dẫn thú bông về giường.
+4. Viết câu mẫu dán cạnh giường người lớn.
 
-**Xem lại:** Đi xa thì con mang gì theo?
+**Xem lại:** "Đêm tỉnh dậy, con làm gì được mà không cần gọi?"
 
-**Việc về nhà:** Cất túi buổi tối vào chỗ dễ lấy.
+**Việc về nhà:** Ghi vào tờ: đêm qua dậy mấy lần, khoảng mấy giờ.
 
-**Hay nhầm:** Bỏ hẳn nếp suốt kỳ nghỉ. Sửa: giữ chuỗi gọn dù ngủ muộn hơn.
+**Hay nhầm:** Nửa đêm mở máy hoặc cho ăn để con yên. Sửa: giữ đêm thật "chán": tối, ít nói.
 
-**Xong khi:** Túi đủ đồ, con làm được 3 bước.
+**Xong khi:** Người lớn trong nhà nói được cùng một câu và cùng một cách làm.
 
-### Buổi 12. Kiểm tra cuối cấp
+**Nguồn buổi:** Theo [Sleep and young children, NHS](https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/): đưa con về giường ít ồn ào, đều đặn, để đèn tắt. Theo [Night terrors, NHS](https://www.nhs.uk/conditions/night-terrors/): không đánh thức khi hoảng. AI soạn: diễn tập.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Đêm giữa 20:30 và 6:30: Dẫn hoặc bế con về, đắp chăn, nói đúng một câu. Chuẩn bị bỉm, nước sẵn nếu cần.
+- 6–10 tuổi: Đêm giữa 20:45 và 6:15: Con tự đi vệ sinh theo đèn nhỏ rồi về nằm; tỉnh lâu thì thở chậm, không lấy máy.
+
+### Buổi 11. Cuối tuần, lễ, đi xa
+
+**Mục tiêu:** Nhà giữ giờ ngủ, giờ dậy không lệch quá một tiếng trong ngày nghỉ.
+
+**Khởi động:** Cùng xem lịch: tối nào sắp tới có khách, đi chơi, đi xa?
+
+**Bài mới:**
+
+- Giờ dậy ngày nghỉ không muộn hơn ngày thường quá một tiếng.
+- Giờ lên giường cũng giữ trong khoảng một tiếng.
+- Đi xa: giữ ba việc: đánh răng, đọc sách, tắt đèn.
+- Câu mẫu: "Tối nay muộn hơn chút, nhưng mình vẫn có sách."
+
+**Luyện tập: Túi đi ngủ**
+
+1. Con bỏ bàn chải, một cuốn sách, vật ôm vào túi.
+2. Gỡ hoặc chụp ba hình quan trọng của bảng.
+3. Làm thử chuỗi ngắn ở một phòng khác.
+4. Hẹn trước giờ dậy sáng chủ nhật.
+
+**Xem lại:** "Ngủ ở nhà ông bà, con cần mang gì?"
+
+**Việc về nhà:** Cuối tuần này ghi giờ dậy hai sáng và so với ngày thường.
+
+**Hay nhầm:** Để con ngủ bù đến trưa. Sửa: đánh thức trong vòng một tiếng so với ngày thường.
+
+**Xong khi:** Hai sáng cuối tuần con dậy lệch không quá một tiếng.
+
+**Nguồn buổi:** Theo [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine): không ngủ nướng quá một tiếng. Theo [Sleep tips, Sleep Health Foundation](https://www.sleephealthfoundation.org.au/sleep-tips-for-children.html): giờ ngủ, giờ dậy lệch không quá một tiếng. AI soạn: túi đi ngủ.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Ngày nghỉ mẫu: tắt đèn chậm nhất 21:30, dậy chậm nhất 7:30; giấc trưa vẫn đúng giờ.
+- 6–10 tuổi: Ngày nghỉ mẫu: tắt đèn chậm nhất 21:45, dậy chậm nhất 7:15; con tự xếp túi.
+
+### Buổi 12. Khi con ốm
+
+**Mục tiêu:** Nhà biết việc nào giữ, việc nào nới khi con ốm, và cách quay lại.
+
+**Khởi động:** Hỏi con: "Lần ốm trước, điều gì làm con dễ chịu?"
+
+**Bài mới:**
+
+- Ốm vẫn giữ chuỗi quen, làm nhẹ và ngắn lại.
+- Được nới: thêm ôm, ngồi cạnh lâu hơn, dậy đêm thì đến ngay.
+- Khỏi rồi, có thể vài ngày con mới về nếp cũ.
+- Khó ngủ vì đau, ho, khó chịu kéo dài: hỏi bác sĩ.
+
+**Luyện tập: Chuỗi lúc ốm**
+
+1. Chọn ba việc: lau người, đánh răng, nghe đọc.
+2. Câu mẫu: "Con đang mệt, mình làm ít thôi. Bố mẹ ở đây."
+3. Vẽ hình "ngày ốm" đính cạnh bảng.
+4. Hẹn ngày quay lại: "Hết ốm, mình về bảng cũ."
+
+**Xem lại:** "Ốm thì con muốn nghe truyện gì?"
+
+**Việc về nhà:** Để một cuốn sách nhẹ nhàng riêng cho ngày ốm.
+
+**Hay nhầm:** Khỏi ốm vẫn giữ mọi nới lỏng. Sửa: bớt dần trong vài ngày, nói trước cho con.
+
+**Xong khi:** Nhà viết được ba việc giữ và ngày sẽ quay lại nếp.
+
+**Nguồn buổi:** Theo [Sleeping while sick, Children's Wisconsin](https://childrenswi.org/at-every-turn/stories/sleeping-while-sick): giữ nếp, nới khi cần, vài ngày mới về nếp. Theo [Sleep Health Foundation](https://www.sleephealthfoundation.org.au/sleep-tips-for-children.html): hỏi bác sĩ. AI soạn: lời mẫu.
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Giờ mẫu: có thể tắt đèn sớm 19:30, ngủ trưa thêm; bố mẹ theo dõi con trong đêm.
+- 6–10 tuổi: Giờ mẫu: tắt đèn 20:15; con nói được chỗ đau; không xem máy trên giường dù đang mệt.
+
+### Buổi 13. Nhìn lại cả cấp: 4 tuần
 
 **Loại buổi:** Kiểm tra
 
-**Mục tiêu:** Cả nhà nhìn lại giấc ngủ sau các tuần làm nếp.
+**Mục tiêu:** Nhà đếm được số tối đúng giờ trong 28 tối và chọn một điều giữ, một điều sửa.
 
-**Khởi động:** Mở tờ ghi tuần đầu và tuần này.
+**Khởi động:** Mở tờ ghi tuần đầu và 4 tuần gần nhất.
 
 **Bài mới:**
 
-- Đếm số tối đúng giờ trong 4 tuần gần nhất.
-- Giữ điều đang ổn, chỉ sửa một điều.
+- Mốc của app: 24 trong 28 tối lên giường lệch không quá 30 phút.
+- Chưa đạt thì xem vướng chỗ nào, không phạt con.
 
 **Luyện tập: Tối con tự lo**
 
 1. Con tự bắt đầu khi chuông kêu.
 2. Con đi hết chuỗi, bố mẹ vào phần sách.
-3. Cùng đếm dấu và chọn một điều cần sửa.
+3. Cùng đếm số tối đúng giờ.
+4. Câu mẫu: "Nhà mình giữ điều gì? Sửa một điều gì?"
 
-**Xem lại:** Con thấy điều gì giúp con dễ ngủ?
+**Xem lại:** "Điều gì giúp con dễ ngủ nhất?"
 
-**Việc về nhà:** Sửa bảng hình theo điều đã chọn.
+**Việc về nhà:** Vẽ lại bảng theo điều đã chọn. Nghỉ ghi tờ nếu mọi việc đã ổn.
 
-**Hay nhầm:** Thưởng bằng việc thức khuya. Sửa: thưởng bằng thêm một cuốn sách vào tối không đi học sớm, trong giờ hẹn.
+**Hay nhầm:** Thưởng bằng thức khuya. Sửa: thưởng cho con chọn sách hoặc câu chúc, vẫn đúng giờ.
 
-**Xong khi:** Có ít nhất 24 tối trong 28 tối đúng giờ, hoặc biết rõ điều còn vướng.
+**Xong khi:** Đạt 24 trên 28 tối, hoặc viết rõ điều còn vướng và cách thử tiếp.
+
+**Nguồn buổi:** Theo [KidsHealth, lớp 3–5](https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf): xem lại nhật ký, lập kế hoạch ngủ. AI soạn: mốc 24 trên 28 tối (đề xuất nội bộ của app).
+
+**Theo tuổi:**
+
+- 2–5 tuổi: Giờ mẫu 20:30 đến 6:30. Bố mẹ đếm và kể lại bằng hình; bé 2 tuổi chỉ cần quen chuỗi, không xét số tối.
+- 6–10 tuổi: Giờ mẫu 20:45 đến 6:15. Con tự trình bày tờ ghi cho cả nhà và viết kế hoạch một dòng cho tháng sau.
 
 ## Nguồn
 
-**Phần AI soạn:** Cách chia buổi, trò khởi động, thẻ gọi, túi đi xa, mốc mỗi chặng, số phút. Mốc 24 trên 28 tối là đề xuất nội bộ trong kho.
+**Phần AI soạn:** Cách chia buổi, lời nói mẫu, giờ mẫu theo tuổi, bảng hình, tờ ghi, diễn tập, số lần nhắc, mốc 4 và 5 trong 7 tối, mốc 24 trên 28 tối.
 
-**Kiểm nguồn:** Khóa chính chỉ liệt kê các bước đi ngủ, không chia buổi, không ghi tuổi. Nghiên cứu ba tuần chỉ áp dụng cho 7–36 tháng. Số giờ ngủ lấy từ đồng thuận của hội y học giấc ngủ Mỹ. Khóa chính do agent soạn mở, agent chính chưa mở lại.
+**Kiểm nguồn:** Không có khóa chia buổi cho nếp đi ngủ ở nhà. Thứ tự và cách làm dựa vào hướng dẫn của Sleep Foundation, NHS và các bệnh viện nhi. Số giờ ngủ theo AASM 2016. KidsHealth lớp 3–5 chỉ có nhật ký ngủ và một hoạt động thói quen. Nghiên cứu của Mindell do công ty Johnson & Johnson tài trợ. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.
+
+**Mức nguồn:** Theo hướng dẫn
+
+**Chưa đủ tốt:**
+
+- Không có khóa chia buổi; thứ tự 13 buổi là AI sắp xếp.
+- Bằng chứng về nếp chủ yếu do mẹ kể, trẻ dưới 6 tuổi, hãng tài trợ.
+- Trẻ 6–10 tuổi chưa có nghiên cứu trực tiếp về nếp đi ngủ.
+- Thẻ gọi thêm chỉ thử trên 4 bé ba tuổi; cần người chuyên môn xem.
+- Giờ mẫu là ví dụ theo giờ dậy 6:15–6:30; nhà đi học giờ khác phải tính lại.
 
 ### Khóa học
 
 | Khóa | Vai trò | Lấy gì |
 |---|---|---|
-| [Bedtime routines, The Sleep Charity (Anh)](https://thesleepcharity.org.uk/children/bedtime-routines/) | Khóa chính | Thứ tự: viết chuỗi, giữ giờ, tắt màn hình, giảm đèn, việc êm, tắm, kể chuyện. |
-| [A nightly bedtime routine, nghiên cứu Mindell và cộng sự](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894) | Đối chiếu | Một tuần ghi như thường rồi hai tuần làm chuỗi cố định. |
-| [Brush, Book, Bed, Viện Hàn lâm Nhi khoa Mỹ](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) | Đối chiếu | Đánh răng, đọc sách, giờ ngủ cố định, dời sớm từng 15–20 phút. |
+| [Bedtime routines, Sleep Foundation](https://www.sleepfoundation.org/children-and-sleep/bedtime-routine) | Khóa chính | Không phải khóa chia buổi. Lấy việc trong nếp, độ dài, dời giờ, ngày nghỉ. |
+| [A nightly bedtime routine, Mindell 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894) | Đối chiếu | Chuỗi cố định, thử ba tuần, 7–36 tháng. |
+| [Human Body: Sleep, KidsHealth in the Classroom](https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf) | Đối chiếu | Lớp 3–5: nhật ký giấc ngủ, thói quen giúp ngủ; dùng cho 6–10 tuổi. |
 
 ### Nguồn khác
 
-- [Số giờ ngủ cho trẻ, đồng thuận AASM](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308)
-- [Thói quen ngủ lành mạnh, HealthyChildren](https://healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx)
+- [Bedtime routines and sleep in young children, Mindell 2015](https://socsci3.tau.ac.il/clinic/articles/Mindell%202015%20-%20bedtime%20routines.pdf)
+- [Đồng thuận số giờ ngủ, AASM 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308)
+- [Sleep and young children, NHS](https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/)
+- [Night terrors, NHS](https://www.nhs.uk/conditions/night-terrors/)
+- [Sleep tips for children, Sleep Health Foundation](https://www.sleephealthfoundation.org.au/sleep-tips-for-children.html)
+- [Bedtime pass, Freeman 2006](https://pmc.ncbi.nlm.nih.gov/articles/PMC1702334)
+- [Nighttime fears, Seattle Children's](https://www.seattlechildrens.org/pe/sleep-medicine/nighttime-fears/)
+- [Nightmares, Raising Children Network](https://raisingchildren.net.au/school-age/sleep/night-time-problems/nightmares)
+- [Sleeping while sick, Children's Wisconsin](https://childrenswi.org/at-every-turn/stories/sleeping-while-sick)

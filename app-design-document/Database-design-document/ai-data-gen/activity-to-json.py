@@ -109,6 +109,7 @@ def link(x):
     return m[1], m[2]
 
 
+MUC_NGUON = {"Theo khóa": "khoa", "Theo hướng dẫn": "huong_dan", "AI soạn là chính": "ai"}
 COT_THE = ("Câu hỏi", "Thế cờ", "Đáp án", "Ô tô màu", "Nước đúng", "Tên đòn")
 
 
@@ -136,6 +137,17 @@ def doc_buoi(tieu_de, s, chang):
         loai = truong(s, "Loại buổi", False)
         can(loai in (None, "Kiểm tra"), f"Loại buổi chỉ nhận 'Kiểm tra', đang là '{loai}'")
         if loai: b["kiem_tra"] = True
+        # D-138: nguồn của từng buổi và cách làm theo nhóm tuổi; giáo án cũ chưa có thì bỏ qua.
+        ng = truong(s, "Nguồn buổi", False)
+        if ng:
+            can(ng.startswith("Theo ") or ng.startswith("AI soạn"), "'Nguồn buổi' phải bắt đầu bằng 'Theo ' hoặc 'AI soạn'")
+            b["nguon_buoi"] = {"chu": re.sub(r"\[([^\]]+)\]\(https?://[^\s)]+\)", r"\1", ng), "link": [{"ten": a, "link": u} for a, u in re.findall(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", ng)]}
+            can(ng.startswith("AI soạn") or b["nguon_buoi"]["link"], "'Nguồn buổi' ghi 'Theo ' thì phải có link")
+        if "**Theo tuổi:**" in s:
+            b["theo_tuoi"] = []
+            for x in ds_dong(s, r"\*\*Theo tuổi:\*\*")[1]:
+                m = re.fullmatch(r"(\d+–\d+) tuổi: (.+)", x); can(m, f"'Theo tuổi' cần dạng '- 6–8 tuổi: ...', đang là '{x}'")
+                tu, den = tuoi(m[1]); b["theo_tuoi"].append({"tu": tu, "den": den, "lam": m[2]})
     except Sai as e: raise Sai(f"Buổi {b['so']}: {e}")
     return b
 
@@ -185,6 +197,12 @@ def doc_hoat_dong(s, ma_ten):
         g["an_toan"] = {"luon_nho": ds_muc(muc(a, "Luôn nhớ")), "dung_khi": ds_muc(muc(a, "Dừng lại khi"))}
         if truong(a[0][1], "Ghi chú", False): g["an_toan"]["ghi_chu"] = truong(a[0][1], "Ghi chú")
     if truong(muc(p, "Nguồn"), "Kiểm nguồn", False): g["kiem_nguon"] = truong(muc(p, "Nguồn"), "Kiểm nguồn")
+    mn, cd = truong(muc(p, "Nguồn"), "Mức nguồn", False), "**Chưa đủ tốt:**" in muc(p, "Nguồn")
+    if mn:
+        can(mn in MUC_NGUON, f"'Mức nguồn' cần là {', '.join(MUC_NGUON)}; đang là '{mn}'"); g["muc_nguon"] = MUC_NGUON[mn]
+        can(all("nguon_buoi" in b and [(x["tu"], x["den"]) for x in b.get("theo_tuoi", [])] == [(t["tu"], t["den"]) for t in g["thoi_gian"]] for b in g["buoi"]),
+            "giáo án có 'Mức nguồn' thì mọi buổi phải có 'Nguồn buổi' và 'Theo tuổi' đủ các nhóm tuổi")
+    if cd: g["chua_du_tot"] = ds_dong(muc(p, "Nguồn"), r"\*\*Chưa đủ tốt:\*\*")[1]
     biet = {"", "Tổng quan", "An toàn", "Thời gian", "Nguồn"}
     la = [t for t, _ in p if t not in biet and not t.startswith("Chặng ")]
     can(not la, f"đề mục lạ: {', '.join(la)}")

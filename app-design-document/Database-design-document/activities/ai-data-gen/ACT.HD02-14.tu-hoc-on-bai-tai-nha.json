@@ -3,14 +3,14 @@
  "bien_the": "HD02-14:mac_dinh",
  "ten": "Tự học và ôn bài tại nhà, cấp 1 (sơ cấp)",
  "tong_quan": {
-  "la_gi": "Con học cách tự ngồi vào học, ghi lại ý chính, tự hỏi để nhớ và ôn lại sau vài ngày. Bài dùng để tập là bài ở trường của con.",
-  "lich_su": "Chuyện người ta quên dần và ôn rải ra thì nhớ lâu hơn đã được các nhà tâm lý nghiên cứu từ hơn một trăm năm trước.",
-  "vi_sao": "Tự nhớ lại và ôn cách quãng là hai trong số cách học được nhóm nghiên cứu Learning Scientists khuyên dùng.",
+  "la_gi": "Con tập tự ngồi vào học, ghi ý chính, tự hỏi để nhớ, ôn lại sau vài ngày và tự xếp việc. Bài để tập là bài ở trường của con.",
+  "lich_su": "Ôn bài ở nhà là việc quen thuộc của học sinh. Những năm gần đây, các nhà tâm lý đã thử cách tự nhớ lại ngay với học sinh tiểu học.",
+  "vi_sao": "Ở vài nghiên cứu với trẻ 9–11 tuổi, tự nhớ lại giúp nhớ hơn xem lại, khi trẻ nhớ ra được đủ nhiều.",
   "dung_cu": [
    {
     "kieu": "Offline (nên dùng trước)",
-    "can": "Sách vở đang học, vở nháp, giấy cắt làm thẻ, 3 cái hộp hoặc phong bì, đồng hồ hẹn giờ.",
-    "choi_voi": "Con tự học, bố mẹ hỏi cuối buổi."
+    "can": "Sách vở đang học, sổ ghi bài tập, giấy nháp, giấy cắt làm thẻ, 3 phong bì, bút hai màu, đồng hồ hẹn giờ, tờ lịch.",
+    "choi_voi": "Con tự học, bố mẹ làm mẫu và hỏi cuối buổi."
    }
   ]
  },
@@ -26,7 +26,7 @@
   {
    "phan": "Bài mới",
    "phut": {
-    "7–9": 5,
+    "7–9": 4,
     "10–13": 7,
     "14–18": 7
    }
@@ -34,7 +34,7 @@
   {
    "phan": "Luyện tập",
    "phut": {
-    "7–9": 9,
+    "7–9": 10,
     "10–13": 12,
     "14–18": 16
    }
@@ -57,7 +57,7 @@
    "tuan_moi_chang": 3,
    "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 2,
-   "ghi_chu": "Bố mẹ làm mẫu, con nói miệng nhiều hơn viết."
+   "ghi_chu": "Bố mẹ ngồi gần, làm mẫu; con nói miệng nhiều hơn viết."
   },
   {
    "tu": 10,
@@ -67,7 +67,7 @@
    "tuan_moi_chang": 3,
    "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 2,
-   "ghi_chu": "Con tự ra câu hỏi, đoán điểm rồi chấm."
+   "ghi_chu": "Con tự ra câu hỏi, đoán số câu đúng rồi dò."
   },
   {
    "tu": 14,
@@ -77,374 +77,890 @@
    "tuan_moi_chang": 3,
    "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 2,
-   "ghi_chu": "Con tự lập lịch ôn nhiều ngày và sửa khi trễ."
+   "ghi_chu": "Con tự lập lịch ôn nhiều ngày, tự sửa khi trễ."
   }
  ],
  "qua_som": "Con làm được buổi kiểm tra sớm thì sang chặng sau. Chưa được thì thêm 1–2 tuần, mỗi lần chỉ tập một môn.",
  "chang": [
   {
    "so": 1,
-   "ten": "Sẵn sàng học và ghi ý chính",
+   "ten": "Chỗ học, giờ học và ghi chép",
    "giai_doan": "HD02-14:mac_dinh#1",
-   "muc_tieu": "Con có góc học, giờ học cố định và ghi được ý chính của một bài.",
+   "muc_tieu": "Con biết mình phải học gì, học ở đâu, lúc nào và ghi được ý chính.",
    "buoi": [
     1,
-    4
+    5
    ],
-   "buoi_choi": "Con học phiên ngắn đúng giờ đã hẹn, cuối phiên nói một ý vừa học.",
-   "xong_khi": "Con tự ngồi vào bàn đúng giờ ít nhất 4 lần trong một tuần và có một trang ghi ý chính."
+   "buoi_choi": "Một phiên học bài thật đúng giờ đã hẹn. Cuối phiên con kể một ý vừa học, bố mẹ chỉ nghe.",
+   "xong_khi": "Trong một tuần, con tự ngồi vào học đúng giờ ít nhất 4 lần và có 1 trang ghi ý chính."
   },
   {
    "so": 2,
-   "ten": "Nhớ lại thay vì đọc lại",
+   "ten": "Tự nhớ lại thay vì đọc lại",
    "giai_doan": "HD02-14:mac_dinh#2",
-   "muc_tieu": "Con tự hỏi, tự trả lời khi đã gấp sách và biết mình còn nhầm đâu.",
+   "muc_tieu": "Con gấp sách, trả lời được, dò đáp án và biết mình còn sót gì.",
    "buoi": [
-    5,
-    8
+    6,
+    10
    ],
-   "buoi_choi": "Rút 5 thẻ, trả lời miệng, thẻ sai cho vào hộp ôn sớm.",
-   "xong_khi": "Con có ít nhất 10 thẻ tự làm và trả lời khi không nhìn sách."
+   "buoi_choi": "Rút 5 thẻ hoặc 5 câu, trả lời miệng, lật xem đáp án ngay.",
+   "xong_khi": "Con có bộ ít nhất 10 câu hỏi tự làm, trả lời khi đã gấp sách và tự dò."
   },
   {
    "so": 3,
-   "ten": "Ôn cách quãng và tự điều chỉnh",
+   "ten": "Ôn cách quãng và tự lo kế hoạch",
    "giai_doan": "HD02-14:mac_dinh#3",
-   "muc_tieu": "Con chia bài ôn ra nhiều ngày, xử lý lỗi sai và sửa lịch khi trễ.",
+   "muc_tieu": "Con chia bài ôn ra nhiều ngày, xoay xở khi căng hoặc khi lịch bị xáo.",
    "buoi": [
-    9,
-    13
+    11,
+    16
    ],
-   "buoi_choi": "Mở hộp thẻ đến hạn hôm nay, trả lời rồi chuyển thẻ sang hộp phù hợp.",
-   "xong_khi": "Một phần bài được ôn đủ 3 lần vào 3 ngày khác nhau theo lịch con lập."
+   "buoi_choi": "Mở chồng thẻ đến hẹn hôm nay, trả lời rồi hẹn ngày mới.",
+   "xong_khi": "Một phần bài được tự nhớ lại vào 3 ngày khác nhau theo lịch con ghi."
   }
  ],
  "buoi": [
   {
    "so": 1,
    "chang": 1,
-   "ten": "Góc học và giờ học",
-   "muc_tieu": "Con chọn được chỗ học và giờ học đều đặn.",
-   "khoi_dong": "Con kể chỗ nào trong nhà làm con dễ mất tập trung.",
+   "ten": "Bài tập ghi một chỗ",
+   "muc_tieu": "Con có một chỗ duy nhất ghi bài tập và biết hỏi ai khi bí.",
+   "khoi_dong": "Con đoán: tuần này mình quên bài hoặc quên đồ mấy lần?",
    "bai_moi": [
-    "Chỗ học tốt: đủ sáng, ít ồn, đồ dùng trong tầm tay.",
-    "Cùng một giờ mỗi ngày thì đỡ phải mặc cả.",
-    "Việc về nhà ghi vào một chỗ duy nhất."
+    "Mọi bài tập ghi vào một chỗ: một cuốn sổ nhỏ hoặc một tờ trên tủ.",
+    "Đặt ký hiệu cho đồ cần mang, ví dụ S là sách, V là vở.",
+    "Chọn sẵn 2 người để hỏi khi bí. Bố mẹ nói: \"Hỏi là việc của người đang học.\""
    ],
    "luyen": {
-    "ten": "Dựng góc học",
+    "ten": "Sổ bài tập đầu tiên",
     "lam": [
-     "Con vẽ góc học mong muốn.",
-     "Dọn góc thật, để sẵn bút, vở, đồng hồ.",
-     "Chọn giờ học và ghi lên giấy dán."
+     "Con mở vở, sách, tin nhắn của lớp (bố mẹ mở) và chép mọi bài đang có.",
+     "Đánh ký hiệu đồ cần mang bên cạnh từng bài.",
+     "Ghi tên 2 người để hỏi ở trang đầu.",
+     "Trước khi đóng cặp, dò lại danh sách một lượt."
     ]
    },
-   "xem_lai": "Vật gì nên cất đi lúc học?",
-   "viec_ve_nha": "Ngồi vào góc đúng giờ đã chọn.",
-   "hay_nham": "Bố mẹ chọn giờ lúc con đang đói hoặc buồn ngủ. Sửa: hỏi con giờ nào tỉnh nhất.",
-   "xong_khi": "Góc học đã dọn và giờ học đã ghi.",
-   "the_co": []
+   "xem_lai": "Có bài nào con suýt quên không?",
+   "viec_ve_nha": "Ghi bài tập ngày mai vào đúng chỗ đó.",
+   "hay_nham": "Bố mẹ ghi hộ. Sửa: con tự ghi, bố mẹ chỉ hỏi \"còn môn nào nữa?\"",
+   "xong_khi": "Có danh sách bài do con ghi và tên 2 người để hỏi.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Finding a Time and Place to Study, Roads to Success lớp 7: một chỗ ghi bài, ký hiệu đồ cần mang, hai bạn để hỏi. AI soạn: cách làm ở nhà.",
+    "link": [
+     {
+      "ten": "Finding a Time and Place to Study, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Vẽ hình quyển sách, cây bút thay chữ. Bố mẹ dò cùng. Người để hỏi có thể là người nhà."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Tự ghi và tự dò. Người để hỏi là 2 bạn cùng lớp."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Dùng sổ hoặc lịch điện thoại, ghi cả hạn nộp và ngày kiểm tra của từng môn."
+    }
+   ]
   },
   {
    "so": 2,
    "chang": 1,
-   "ten": "Việc nào trước, mất bao lâu",
-   "muc_tieu": "Con xếp việc học hôm nay theo thứ tự và đoán thời gian.",
-   "khoi_dong": "Đoán một phút rồi bấm giờ kiểm tra.",
+   "ten": "Giờ học và góc học",
+   "muc_tieu": "Con chọn giờ học đều mỗi ngày và dọn được một góc học.",
+   "khoi_dong": "Con kể hai thứ trong nhà làm con dễ xao lãng.",
    "bai_moi": [
-    "Đặt một mục tiêu rõ cho phiên học, ví dụ \"xong 5 bài toán\".",
-    "Việc khó làm lúc còn tỉnh.",
-    "Nghỉ ngắn giữa các việc, xong giờ nghỉ thì quay lại."
+    "Học cùng một giờ mỗi ngày thì đỡ phải mặc cả.",
+    "Góc học cần đủ sáng, ít ồn, đủ đồ trong tầm tay. Bàn ăn cũng được.",
+    "Nghỉ thì nghỉ ngắn, có hẹn giờ quay lại."
    ],
    "luyen": {
-    "ten": "Phiên có kế hoạch",
+    "ten": "Dựng góc học",
     "lam": [
-     "Con ghi các việc học của hôm nay.",
-     "Đánh số thứ tự, ghi số phút đoán.",
-     "Làm việc đầu tiên, bấm giờ.",
-     "So số đoán với số thật."
+     "Con vẽ góc học mình muốn.",
+     "Dọn góc thật: bút, thước, vở, cốc nước. Tắt tivi, cất điện thoại.",
+     "Con chọn giờ mình tỉnh nhất và dán giờ đó lên tường.",
+     "Học thử một phiên ngắn ngay tại đó."
     ]
    },
-   "xem_lai": "Việc nào lâu hơn con nghĩ?",
-   "viec_ve_nha": "Soạn sách vở cho ngày mai.",
-   "hay_nham": "Nghỉ thành xem điện thoại lâu. Sửa: nghỉ bằng đi lại, uống nước, có hẹn giờ.",
-   "xong_khi": "Có danh sách việc với số phút đoán và số phút thật.",
-   "the_co": []
+   "xem_lai": "Khi học thử, cái gì làm con rời mắt khỏi bài?",
+   "viec_ve_nha": "Ngồi vào góc đúng giờ đã dán.",
+   "hay_nham": "Bố mẹ chọn giờ lúc con đang đói hoặc buồn ngủ. Sửa: hỏi con giờ nào tỉnh nhất.",
+   "xong_khi": "Góc học đã dọn, giờ học đã dán và con học thử xong.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Finding a Time and Place, Roads to Success: giờ cố định, vẽ góc học, tính tiếng ồn. Theo hướng dẫn của sở giáo dục New South Wales: tắt tivi, trẻ nhỏ tập trung khoảng 15 phút.",
+    "link": [
+     {
+      "ten": "Finding a Time and Place, Roads to Success",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     },
+     {
+      "ten": "hướng dẫn của sở giáo dục New South Wales",
+      "link": "https://education.nsw.gov.au/schooling/parents-and-carers/going-to-school/learning-resources/homework/helping-your-primary-school-child-with-homework"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Phiên 10–15 phút rồi nghỉ. Ngồi gần bố mẹ, ví dụ ở bàn ăn."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Phiên 20 phút. Con đặt một mục tiêu cho mỗi môn."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Phiên 25 phút, nghỉ 5 phút. Con tự chọn chỗ và cất điện thoại sang phòng khác."
+    }
+   ]
   },
   {
    "so": 3,
    "chang": 1,
-   "ten": "Ghi ý chính",
-   "muc_tieu": "Con ghi một bài ngắn thành sơ đồ hoặc ba vùng.",
-   "khoi_dong": "Bố mẹ đọc một đoạn tin ngắn, con nói đoạn đó kể gì.",
+   "ten": "Ba cách ghi chép",
+   "muc_tieu": "Con thử ghi một đoạn bằng dàn ý, sơ đồ hoặc ba vùng.",
+   "khoi_dong": "Bố mẹ đọc một lần 6 món đồ trong nhà. Con đi lấy, xem nhớ được mấy món.",
    "bai_moi": [
-    "Ghi bằng lời của con, không chép cả câu trong sách.",
-    "Sơ đồ: ý chính ở giữa, ý phụ tỏa ra.",
-    "Ba vùng: cột câu hỏi, cột ghi chép, dòng tóm tắt ở dưới."
+    "Ghi lại giúp không phải giữ hết trong đầu.",
+    "Dàn ý: gạch đầu dòng, ý nhỏ lùi vào. Sơ đồ: ý chính ở giữa, ý phụ tỏa ra.",
+    "Ba vùng: cột câu hỏi bên trái, ghi chép bên phải, dòng tóm tắt ở dưới."
    ],
    "luyen": {
-    "ten": "Một bài, một trang",
+    "ten": "Một tin, vài cách ghi",
     "lam": [
-     "Con chọn một bài ở trường.",
-     "Trẻ nhỏ vẽ sơ đồ, trẻ lớn chia ba vùng.",
-     "Gấp sách, nhìn trang ghi và nói lại bài."
+     "Bố mẹ đọc chậm một mẩu tin ngắn hoặc đoạn sách giáo khoa.",
+     "Bố mẹ làm mẫu một cách ghi trên giấy, vừa viết vừa nói vì sao chọn ý đó.",
+     "Nghe lại đoạn đó, con ghi theo cách con chọn.",
+     "Gấp sách, nhìn trang ghi và kể lại."
     ]
    },
-   "xem_lai": "Con thấy cách ghi nào dễ dùng hơn?",
-   "viec_ve_nha": "Ghi một trang cho một bài khác.",
-   "hay_nham": "Chép nguyên đoạn. Sửa: đọc xong một đoạn, che lại rồi mới viết.",
-   "xong_khi": "Trang ghi có ý chính và ít nhất 3 ý phụ.",
-   "the_co": []
+   "xem_lai": "Cách nào con viết nhanh và đọc lại hiểu nhất?",
+   "viec_ve_nha": "Ghi một trang cho một bài đang học.",
+   "hay_nham": "Chép nguyên câu. Sửa: nghe hết một ý, rồi viết bằng lời của con, vài chữ.",
+   "xong_khi": "Con kể lại được đoạn đó chỉ nhờ trang ghi.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Taking Notes, Roads to Success lớp 7: trò nhớ danh sách, ba cách ghi, làm mẫu rồi tự ghi. AI soạn: vật liệu ở nhà.",
+    "link": [
+     {
+      "ten": "Taking Notes, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Chỉ dùng sơ đồ, vẽ hình thay chữ, 3 nhánh. Đọc 4 món đồ."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Thử dàn ý và sơ đồ, chọn một. Có ít nhất 3 ý phụ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thử ba vùng cho một bài dài, viết 3 câu hỏi ở cột trái và tóm tắt 2 câu."
+    }
+   ]
   },
   {
    "so": 4,
    "chang": 1,
-   "ten": "Kiểm tra chặng 1",
-   "muc_tieu": "Con tự chạy một phiên học từ chuẩn bị đến ghi ý.",
-   "khoi_dong": "Con xem lại giấy giờ học và góc học.",
+   "ten": "Dò lại trang ghi",
+   "muc_tieu": "Con tìm ra chỗ thiếu trong trang ghi và tự bổ sung.",
+   "khoi_dong": "Con đọc trang ghi hôm trước, kể lại trong 1 phút.",
    "bai_moi": [
-    "Trước khi học: đủ đồ, biết việc, biết thứ tự.",
-    "Sau khi học: đánh dấu chỗ chưa hiểu để hỏi."
+    "Ghi lần đầu thường sót. Dò với sách là một phần của việc học.",
+    "Dùng bút màu khác để thấy mình hay sót loại ý nào."
+   ],
+   "luyen": {
+    "ten": "Đi tìm chỗ thiếu",
+    "lam": [
+     "Bố mẹ chép một trang ghi mẫu, chừa 3 chỗ đánh dấu hỏi.",
+     "Con tìm trong sách và điền 3 chỗ đó.",
+     "Con mở trang ghi của mình, so với sách, thêm ý thiếu bằng màu khác.",
+     "Khoanh chỗ chưa hiểu để hỏi thầy cô."
+    ]
+   },
+   "xem_lai": "Con hay sót ví dụ, con số hay từ mới?",
+   "viec_ve_nha": "Hỏi một người về chỗ đã khoanh.",
+   "hay_nham": "Chép lại cả trang cho sạch. Sửa: chỉ thêm chỗ thiếu, không viết lại.",
+   "xong_khi": "Trang ghi có ý bổ sung màu khác và 3 chỗ trống đã điền đúng.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo How to Study, Roads to Success lớp 7: so ghi chép với bài đọc, điền chỗ đánh dấu hỏi. AI soạn: khoanh chỗ chưa hiểu.",
+    "link": [
+     {
+      "ten": "How to Study, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Bố mẹ chừa 2 chỗ, chỉ trang sách cần tìm."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Tự tìm 3 chỗ, tự so trang của mình."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Dò ghi chép của cả một chương, ghi loại lỗi hay gặp vào góc trang."
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: tự vào phiên học",
+   "muc_tieu": "Con tự chạy một phiên từ mở sổ bài tập tới ghi ý chính.",
+   "khoi_dong": "Con đọc danh sách thói quen: ghi bài một chỗ, giờ cố định, đủ đồ, có người hỏi.",
+   "bai_moi": [
+    "Đánh dấu thói quen đã có. Chọn một thói quen muốn tập thêm.",
+    "Đây là để con tự nhìn mình, không chấm điểm."
    ],
    "luyen": {
     "ten": "Phiên tự lái",
     "lam": [
-     "Con tự chuẩn bị, không đợi nhắc.",
-     "Xếp việc và làm một việc.",
-     "Ghi ý chính và khoanh chỗ chưa hiểu."
+     "Đến giờ, con tự ngồi vào. Bố mẹ không gọi quá một lần.",
+     "Con mở sổ bài tập, chọn một việc và làm.",
+     "Con ghi ý chính của phần vừa học.",
+     "Con chỉ chỗ chưa hiểu."
     ]
    },
    "xem_lai": "Bước nào con còn cần nhắc?",
-   "viec_ve_nha": "Hỏi thầy cô hoặc người nhà chỗ đã khoanh.",
-   "hay_nham": "Giấu chỗ chưa hiểu. Sửa: bố mẹ cảm ơn khi con chỉ ra.",
-   "xong_khi": "Con làm đủ 3 bước với tối đa một lần nhắc.",
+   "viec_ve_nha": "Dán thói quen đã chọn ở góc học.",
+   "hay_nham": "Giấu chỗ chưa hiểu. Sửa: bố mẹ nói \"cảm ơn con đã chỉ ra\".",
+   "xong_khi": "Con làm đủ 4 bước, được nhắc tối đa một lần.",
    "the_co": [],
-   "kiem_tra": true
-  },
-  {
-   "so": 5,
-   "chang": 2,
-   "ten": "Gấp sách và nói lại",
-   "muc_tieu": "Con viết hoặc nói lại bài mà không nhìn, rồi đối chiếu.",
-   "khoi_dong": "Con kể lại việc đã làm sáng nay.",
-   "bai_moi": [
-    "Đọc lại thấy quen, nhưng quen chưa chắc là nhớ.",
-    "Tự lôi ra khỏi đầu mới biết mình nhớ gì.",
-    "Quên là dấu hiệu chỗ cần ôn, không phải lỗi."
-   ],
-   "luyen": {
-    "ten": "Trang trắng",
-    "lam": [
-     "Con đọc một đoạn bài trong vài phút.",
-     "Gấp sách, viết hoặc nói mọi điều nhớ được.",
-     "Mở sách, thêm phần thiếu bằng bút màu khác."
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "Theo Study Skills Checklist ở bài 1, Roads to Success: đánh dấu thói quen đã có, chọn một để tập. AI soạn: tiêu chí kiểm tra.",
+    "link": [
+     {
+      "ten": "Study Skills Checklist ở bài 1, Roads to Success",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
     ]
    },
-   "xem_lai": "Phần màu khác nói con cần ôn gì?",
-   "viec_ve_nha": "Làm trang trắng cho một đoạn nữa.",
-   "hay_nham": "Lén mở sách giữa chừng. Sửa: để sách sang bàn khác.",
-   "xong_khi": "Có trang nhớ lại đã bổ sung bằng màu khác.",
-   "the_co": []
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Danh sách 3 thói quen bằng hình. Bố mẹ ngồi gần, được nhắc 2 lần."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Đủ 4 thói quen, tự bấm giờ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thêm thói quen về ngủ và điện thoại. Con tự đặt ngày xem lại sau 2 tuần."
+    }
+   ]
   },
   {
    "so": 6,
    "chang": 2,
-   "ten": "Thẻ hỏi đáp",
-   "muc_tieu": "Con tự ra câu hỏi và làm thẻ.",
-   "khoi_dong": "Con đố bố mẹ một câu về bài đã học.",
+   "ten": "Bản đồ câu hỏi",
+   "muc_tieu": "Con trả lời 5 câu về một đoạn bài, lúc đầu mở sách, sau đó gấp sách.",
+   "khoi_dong": "Con đọc lại đoạn bài hai lượt rồi nói: \"Con nghĩ con nhớ được mấy phần?\"",
    "bai_moi": [
-    "Mặt trước một câu hỏi, mặt sau câu trả lời ngắn.",
-    "Hỏi cả \"vì sao\" và \"khác nhau chỗ nào\", không chỉ \"là gì\"."
+    "Đọc lại thấy quen, nhưng quen chưa chắc là nhớ.",
+    "Tự lôi câu trả lời ra khỏi đầu là một cách ôn.",
+    "Mới tập thì cần khung đỡ: câu hỏi sẵn, để con nhớ ra được đủ nhiều."
    ],
    "luyen": {
-    "ten": "Bộ thẻ đầu tiên",
+    "ten": "Năm ô quanh tên bài",
     "lam": [
-     "Con viết 5 thẻ, từ 10 tuổi viết 10 thẻ.",
-     "Xáo thẻ và trả lời.",
-     "Thẻ sai cho vào hộp ôn ngày mai."
+     "Bố mẹ viết tên bài giữa tờ giấy, quanh đó 5 ô, mỗi ô một câu hỏi.",
+     "Vòng một: sách mở, con tìm và điền 5 ô.",
+     "Cất tờ đó và sách. Đưa tờ mới y hệt, con điền theo trí nhớ.",
+     "Mở ra so, sửa ô sai bằng màu khác."
     ]
    },
-   "xem_lai": "Câu nào con viết khó trả lời nhất?",
-   "viec_ve_nha": "Rút lại các thẻ trong hộp ngày mai.",
-   "hay_nham": "Lật thẻ ngay khi chưa nghĩ. Sửa: nói đáp án thành tiếng rồi mới lật.",
-   "xong_khi": "Có bộ thẻ tự viết và đã trả lời một lượt.",
-   "the_co": []
+   "xem_lai": "Ô nào con nhớ ngay, ô nào phải nghĩ lâu?",
+   "viec_ve_nha": "Tối nay kể lại 5 ô cho một người trong nhà.",
+   "hay_nham": "Bắt con gấp sách viết cả bài ngay lần đầu. Sửa: bắt đầu bằng câu hỏi gợi ý.",
+   "xong_khi": "Vòng gấp sách, con điền đúng ít nhất 3 trong 5 ô.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo thí nghiệm 3 của Karpicke và cộng sự 2014: bản đồ 5 câu hỏi, điền khi mở sách rồi gấp sách, ở trẻ 9–11 tuổi. AI soạn: mốc 3 trên 5.",
+    "link": [
+     {
+      "ten": "thí nghiệm 3 của Karpicke và cộng sự 2014",
+      "link": "https://learninglab.psych.purdue.edu/downloads/2014/2014_Karpicke_etal_JARMAC.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Dùng 3 ô, đoạn 5–6 câu. Trả lời bằng miệng hoặc vẽ. Áp cách làm cho tuổi nhỏ hơn nghiên cứu."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Đủ 5 ô, tự viết câu trả lời ngắn."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Con tự viết 5 câu hỏi \"vì sao\", \"khác gì\" cho một mục dài rồi tự trả lời."
+    }
+   ]
   },
   {
    "so": 7,
    "chang": 2,
-   "ten": "Đoán đề và mẹo nhớ",
-   "muc_tieu": "Con đoán được phần có thể bị hỏi và làm một mẹo nhớ.",
-   "khoi_dong": "Rút 3 thẻ cũ.",
+   "ten": "Gợi ý ít dần",
+   "muc_tieu": "Con nhớ lại được với ít gợi ý hơn lần trước.",
+   "khoi_dong": "Bố mẹ đọc 5 câu hỏi hôm trước, con trả lời miệng.",
    "bai_moi": [
-    "Gợi ý về đề nằm ở lời thầy cô, mục tiêu bài và bài tập.",
-    "Mẹo nhớ: chữ cái đầu, hình vẽ, ví dụ gần nhà.",
-    "Giảng lại cho người khác cho thấy chỗ hổng."
+    "Gợi ý như chữ cái đầu hay sơ đồ chừa trống giúp con nhớ ra được.",
+    "Nhớ được rồi thì bớt gợi ý: chừa trống nhiều hơn.",
+    "Không nhớ ra thì xem đáp án ngay, rồi thử lại sau vài phút."
    ],
    "luyen": {
-    "ten": "Làm thầy",
+    "ten": "Ba vòng gợi ý",
     "lam": [
-     "Con đoán 3 câu có thể bị hỏi và nói vì sao.",
-     "Tạo một mẹo nhớ cho phần khó.",
-     "Giảng phần đó cho bố mẹ trong vài phút."
+     "Bố mẹ viết 8 từ khóa của bài, vòng một cho xem đủ.",
+     "Vòng hai chỉ để 2 chữ cái đầu, con viết nốt.",
+     "Vòng ba chỉ để tên bài, con viết mọi điều nhớ được.",
+     "Mở sách, thêm phần sót bằng màu khác."
     ]
    },
-   "xem_lai": "Lúc giảng, con bị tắc chỗ nào?",
-   "viec_ve_nha": "Làm thẻ cho chỗ bị tắc.",
-   "hay_nham": "Mẹo nhớ dài hơn cả bài. Sửa: chỉ dùng cho phần khó nhớ.",
-   "xong_khi": "Con giảng được một phần và nói ra chỗ còn hổng.",
-   "the_co": []
+   "xem_lai": "Vòng nào khó nhất, con làm gì khi bí?",
+   "viec_ve_nha": "Sau bữa tối, làm lại vòng hai một lượt.",
+   "hay_nham": "Lén mở sách giữa chừng. Sửa: để sách sang bàn khác tới lúc dò.",
+   "xong_khi": "Con có trang vòng ba đã được dò và bổ sung.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Karpicke và cộng sự 2016: trẻ khoảng 10 tuổi nhớ lại từ với gợi ý hai chữ cái đầu, nhớ tốt hơn xem lại. AI soạn: ba vòng.",
+    "link": [
+     {
+      "ten": "Karpicke và cộng sự 2016",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4786565"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "5 từ khóa. Chỉ làm vòng một và hai. Nói miệng thay viết."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "8 từ khóa, đủ ba vòng."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Bỏ vòng một. Vòng ba vẽ lại cả sơ đồ của chương, rồi dò."
+    }
+   ]
   },
   {
    "so": 8,
    "chang": 2,
-   "ten": "Kiểm tra chặng 2",
-   "muc_tieu": "Con tự ra đề 5 câu, đoán điểm rồi chấm.",
+   "ten": "Thẻ hỏi đáp và mẹo nhớ",
+   "muc_tieu": "Con tự làm thẻ và một mẹo nhớ cho phần khó.",
+   "khoi_dong": "Con đố bố mẹ một câu về bài đã học.",
+   "bai_moi": [
+    "Mặt trước một câu hỏi, mặt sau câu trả lời ngắn.",
+    "Mẹo nhớ: ghép chữ cái đầu thành một từ hoặc một câu vui.",
+    "Nói đáp án thành tiếng rồi mới lật thẻ."
+   ],
+   "luyen": {
+    "ten": "Bộ thẻ đầu tiên",
+    "lam": [
+     "Con cắt giấy và viết thẻ từ bài đang học.",
+     "Xáo thẻ, trả lời. Thẻ đúng và thẻ sai để hai chồng.",
+     "Với một danh sách khó, con đặt một câu vui ghép chữ cái đầu.",
+     "Trả lời lại riêng chồng sai."
+    ]
+   },
+   "xem_lai": "Thẻ nào con viết khó trả lời nhất, vì sao?",
+   "viec_ve_nha": "Rút lại chồng sai một lượt.",
+   "hay_nham": "Lật thẻ khi chưa nghĩ. Sửa: nghĩ và nói ra, rồi mới lật.",
+   "xong_khi": "Có bộ thẻ con viết và một mẹo nhớ con nói lại được.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo How to Study, Roads to Success lớp 7: thẻ ghi nhớ, chữ viết tắt, câu viết tắt. AI soạn: hai chồng thẻ.",
+    "link": [
+     {
+      "ten": "How to Study, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "5 thẻ, được vẽ hình. Bố mẹ viết hộ nếu con viết chậm."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "10 thẻ, một câu vui tự nghĩ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "15 thẻ, có câu \"vì sao\" và \"so sánh\", không chỉ hỏi \"là gì\"."
+    }
+   ]
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Bài kiểm tra có thể hỏi gì",
+   "muc_tieu": "Con đoán được phần sẽ bị hỏi và nói vì sao đoán vậy.",
+   "khoi_dong": "Con trả lời 3 thẻ cũ.",
+   "bai_moi": [
+    "Có năm nơi để tìm gợi ý: lời thầy cô, sách, trang ghi, bạn, câu tự đặt.",
+    "Tiêu đề, chữ in đậm, câu hỏi cuối bài thường chỉ ra ý quan trọng."
+   ],
+   "luyen": {
+    "ten": "Làm người ra đề",
+    "lam": [
+     "Con lật bài sắp kiểm tra, đánh dấu chỗ thầy cô nhấn mạnh.",
+     "Viết câu hỏi từ ít nhất 3 trong 5 nơi trên.",
+     "Trả lời khi gấp sách.",
+     "Câu chưa được thì thêm vào bộ thẻ."
+    ]
+   },
+   "xem_lai": "Gợi ý ở đâu giúp con nhiều nhất?",
+   "viec_ve_nha": "Hỏi một bạn xem bạn đoán câu nào.",
+   "hay_nham": "Chỉ ôn phần mình thích. Sửa: mỗi mục lớn của bài phải có một câu.",
+   "xong_khi": "Con có danh sách câu dự đoán, mỗi câu ghi lấy từ đâu.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo How to Study, Roads to Success lớp 7: đoán nội dung thi từ năm nguồn. AI soạn: bài tập người ra đề.",
+    "link": [
+     {
+      "ten": "How to Study, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Đoán 2 câu từ câu hỏi cuối bài. Bố mẹ đọc câu, con trả lời miệng."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "5 câu từ ít nhất 3 nơi."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Lập đề cho cả phạm vi thi, chia theo mục và đánh dấu mục còn yếu."
+    }
+   ]
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: tự ra đề, tự dò",
+   "muc_tieu": "Con làm đề của chính mình khi gấp sách, đoán số câu đúng rồi dò.",
    "khoi_dong": "Con xáo bộ thẻ, trả lời 3 thẻ.",
    "bai_moi": [
-    "Đoán điểm trước rồi so giúp con biết mình hiểu tới đâu.",
-    "Điểm ở đây chỉ để con tự xem, không để khen chê."
+    "Đoán trước rồi so giúp con biết mình hiểu tới đâu.",
+    "Con số chỉ để con xem, không để khen chê hay so với ai."
    ],
    "luyen": {
     "ten": "Đề của con",
     "lam": [
-     "Con tự viết 5 câu, trẻ lớn viết 10 câu.",
-     "Trả lời khi đã cất sách.",
-     "Đoán số câu đúng, rồi mở sách chấm.",
-     "Đánh dấu câu sai."
+     "Con chọn câu từ bộ thẻ và từ danh sách dự đoán.",
+     "Cất sách, trả lời hết.",
+     "Đoán số câu đúng và ghi ra.",
+     "Mở sách dò, đánh dấu câu sai và làm lại câu đó."
     ]
    },
-   "xem_lai": "Số đoán lệch số thật bao nhiêu?",
-   "viec_ve_nha": "Làm thẻ cho câu sai.",
-   "hay_nham": "Chỉ ra câu dễ. Sửa: yêu cầu có 2 câu từ chỗ từng nhầm.",
+   "xem_lai": "Số đoán và số thật lệch mấy câu?",
+   "viec_ve_nha": "Câu sai làm thành thẻ, để riêng.",
+   "hay_nham": "Chỉ chọn câu dễ. Sửa: ít nhất 2 câu phải lấy từ chồng từng sai.",
    "xong_khi": "Con nói được số câu đúng, số đã đoán và phần cần ôn.",
    "the_co": [],
-   "kiem_tra": true
-  },
-  {
-   "so": 9,
-   "chang": 3,
-   "ten": "Lịch ôn 1 ngày, 3 ngày, 1 tuần",
-   "muc_tieu": "Con lập lịch ôn cách quãng cho một phần bài.",
-   "khoi_dong": "Con nhớ lại bài học cách đây một tuần.",
-   "bai_moi": [
-    "Ôn nhiều lần cách nhau thường nhớ lâu hơn học dồn một tối.",
-    "Mỗi lần ôn là tự trả lời, không đọc lại.",
-    "Nhớ chắc thì giãn ra, quên thì ôn sớm hơn."
-   ],
-   "luyen": {
-    "ten": "Ba hộp",
-    "lam": [
-     "Ghi lên ba hộp: ngày mai, sau 3 ngày, sau 1 tuần.",
-     "Trả lời từng thẻ rồi bỏ vào hộp hợp.",
-     "Ghi ba ngày ôn lên lịch."
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "Theo How to Study, Roads to Success lớp 7: tự đặt câu hỏi ôn thi. AI soạn: đoán điểm, tiêu chí theo bài test của kho.",
+    "link": [
+     {
+      "ten": "How to Study, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
     ]
    },
-   "xem_lai": "Ngày ôn nào dễ bị trùng việc khác?",
-   "viec_ve_nha": "Ôn hộp ngày mai đúng hẹn.",
-   "hay_nham": "Dồn mọi thẻ vào một ngày. Sửa: mỗi lần thêm ít thẻ mới.",
-   "xong_khi": "Ba ngày ôn đã có trên lịch và hộp đã chia thẻ.",
-   "the_co": []
-  },
-  {
-   "so": 10,
-   "chang": 3,
-   "ten": "Khi thấy căng",
-   "muc_tieu": "Con nhận ra dấu hiệu căng và chọn một cách dịu lại.",
-   "khoi_dong": "Con kể cơ thể thấy gì trước một bài kiểm tra.",
-   "bai_moi": [
-    "Căng thẳng có thể làm tim nhanh, bụng khó chịu, khó tập trung.",
-    "Thở chậm, đi lại, nói với người tin cậy thường giúp dịu hơn.",
-    "Căng quá lâu thì cần người lớn giúp."
-   ],
-   "luyen": {
-    "ten": "Nghỉ đúng cách",
-    "lam": [
-     "Con chọn 2 cách dịu lại.",
-     "Tập thở chậm 5 nhịp.",
-     "Làm một câu ôn ngay sau đó."
-    ]
-   },
-   "xem_lai": "Khi nào con sẽ nói với bố mẹ?",
-   "viec_ve_nha": "Dùng một cách khi thấy căng.",
-   "hay_nham": "Bố mẹ bảo \"có gì mà lo\". Sửa: nghe con kể hết rồi mới góp ý.",
-   "xong_khi": "Con nói được một dấu hiệu và hai cách của mình.",
-   "the_co": []
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "5 câu hỏi miệng. Con chỉ chỗ chưa hiểu, chưa cần đoán số."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "10 câu, đoán lệch không quá 2 câu."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "15 câu trong thời gian đặt trước, phân lỗi: quên, hiểu sai hay vội."
+    }
+   ]
   },
   {
    "so": 11,
    "chang": 3,
-   "ten": "Kế hoạch ôn ngắn hạn khi có việc chen vào",
-   "muc_tieu": "Con xếp lại lịch ôn khi trễ mà không bỏ.",
-   "khoi_dong": "Con xem hộp nào đang quá hạn.",
+   "ten": "Hẹn ngày ôn lại",
+   "muc_tieu": "Con ghi lên lịch ba ngày ôn cho một phần bài.",
+   "khoi_dong": "Con nhớ lại một bài học từ tuần trước, chưa mở sách.",
    "bai_moi": [
-    "Liệt kê, chọn việc trước, đoán giờ, đặt việc có giờ cố định trước.",
-    "Trễ thì làm thẻ khó trước, không ôn bù cả đống."
+    "Ôn vài lần, cách nhau, thường được khuyên hơn là dồn một tối.",
+    "Mốc 1, 3, 7 ngày là gợi ý để dễ nhớ, không phải số đã chứng minh là tốt nhất.",
+    "Lần ôn nào cũng tự trả lời trước, dò đáp án sau."
    ],
    "luyen": {
-    "ten": "Lịch bị xáo",
+    "ten": "Ba phong bì",
     "lam": [
-     "Bố mẹ đưa một tình huống: mai có hai bài kiểm tra.",
-     "Con xếp lại việc cho chiều nay và tuần này.",
-     "Con nói đã dời gì và vì sao."
+     "Ghi lên ba phong bì: ngày mai, sau 3 ngày, sau 1 tuần.",
+     "Trả lời từng thẻ. Sai thì vào \"ngày mai\", đúng thì vào ngày xa hơn.",
+     "Ghi ba ngày đó lên lịch treo tường.",
+     "Xem ngày nào trùng việc khác thì dời một ngày."
     ]
    },
-   "xem_lai": "Giờ ngủ và giờ chơi còn đủ không?",
-   "viec_ve_nha": "Sửa lịch ôn thật nếu có trễ.",
-   "hay_nham": "Thức khuya để bù. Sửa: chia phần còn lại sang ngày khác.",
-   "xong_khi": "Lịch mới có việc chính và không lấn giờ ngủ.",
-   "the_co": []
+   "xem_lai": "Ngày ôn nào con dễ quên nhất, nhắc bằng cách nào?",
+   "viec_ve_nha": "Ôn phong bì ngày mai đúng hẹn.",
+   "hay_nham": "Dồn hết thẻ vào một ngày. Sửa: mỗi lần chỉ thêm vài thẻ mới.",
+   "xong_khi": "Lịch có ba ngày ôn và thẻ đã chia phong bì.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo The Learning Scientists: ôn cách quãng và tự nhớ lại. Một nghiên cứu lớp 5: tự kiểm tra hơn đọc lại, khoảng cách 1 và 4 ngày chưa khác rõ. AI soạn: phong bì.",
+    "link": [
+     {
+      "ten": "The Learning Scientists",
+      "link": "https://www.learningscientists.org/downloadable-materials"
+     },
+     {
+      "ten": "Một nghiên cứu lớp 5",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372469/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Hai phong bì: ngày mai, cuối tuần. Bố mẹ nhắc ngày."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Ba phong bì, con tự xem lịch."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Lịch ôn lùi từ ngày thi cho 2–3 môn, trộn môn trong một tuần."
+    }
+   ]
   },
   {
    "so": 12,
    "chang": 3,
-   "ten": "Xem lỗi sai và chọn cách học từng môn",
-   "muc_tieu": "Con làm lại dạng từng sai và chọn cách ôn hợp từng môn.",
-   "khoi_dong": "Con chọn một bài đã bị sai gần đây.",
+   "ten": "Khi thấy căng",
+   "muc_tieu": "Con nhận ra dấu hiệu căng của mình và thử một cách dịu lại.",
+   "khoi_dong": "Đặt một vạch từ \"không lo\" tới \"rất lo\". Bố mẹ đọc tình huống, con đứng vào chỗ của mình.",
    "bai_moi": [
-    "Lỗi có thể do quên, hiểu sai hoặc vội.",
-    "Môn nhớ nhiều hợp thẻ; toán hợp làm bài khi che lời giải."
+    "Cùng một chuyện, người lo nhiều, người lo ít. Không ai sai.",
+    "Cơ thể có thể báo: đau đầu, khó ngủ, khó tập trung.",
+    "Thở bụng chậm, vận động, ngủ đủ, nói với người tin cậy là các cách hay dùng."
    ],
    "luyen": {
-    "ten": "Sửa lỗi",
+    "ten": "Thở rồi làm tiếp",
     "lam": [
-     "Con nói vì sao sai.",
-     "Che đáp án, làm lại.",
-     "Làm thêm một bài cùng dạng.",
-     "Lập bảng nhỏ: mỗi môn một cách ôn."
+     "Con kể 2 dấu hiệu của mình.",
+     "Đặt tay lên bụng, thở chậm 5 nhịp, bụng phồng rồi xẹp.",
+     "Muốn thì viết điều đang lo lên giấy nháp, vò lại và bỏ đi.",
+     "Làm ngay một câu ôn dễ."
     ]
    },
-   "xem_lai": "Vì sao con chọn cách đó cho môn đó?",
-   "viec_ve_nha": "Hai ngày sau làm lại bài đã sai.",
-   "hay_nham": "Chỉ chép đáp án đúng. Sửa: che lại rồi tự làm.",
-   "xong_khi": "Bài sai đã tự làm lại và mỗi môn chính có một cách ôn.",
-   "the_co": []
+   "xem_lai": "Lúc nào thì con muốn bố mẹ giúp?",
+   "viec_ve_nha": "Dùng một cách khi thấy căng trong tuần này.",
+   "hay_nham": "Bố mẹ bảo \"có gì mà lo\". Sửa: nghe hết rồi nói \"ừ, chuyện đó làm con lo\".",
+   "xong_khi": "Con nói được một dấu hiệu và hai cách của mình.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Managing Stress, Roads to Success lớp 7: thang mức căng, dấu hiệu, thở bụng, vò giấy. AI soạn: lời bố mẹ.",
+    "link": [
+     {
+      "ten": "Managing Stress, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Vẽ mặt cười, mặt lo thay thang. Thở 3 nhịp cùng bố mẹ. Không ép kể."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Làm đủ, tự chọn 2 cách dịu lại."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Lập danh sách cách lâu dài: giờ ngủ, vận động, người để nói chuyện. Không bắt chia sẻ nội dung lo."
+    }
+   ]
   },
   {
    "so": 13,
    "chang": 3,
-   "ten": "Kiểm tra cuối cấp",
-   "muc_tieu": "Con trình bày cách học của mình và làm đề trên bài cũ.",
-   "khoi_dong": "Con bày lịch ôn, hộp thẻ, trang ghi.",
+   "ten": "Xếp việc cho một buổi chiều",
+   "muc_tieu": "Con lập được lịch chiều theo 4 bước, việc có giờ cố định đặt trước.",
+   "khoi_dong": "Con kể mọi việc từ lúc tan học tới lúc ngủ.",
    "bai_moi": [
-    "So cách học bây giờ với cách lúc đầu.",
-    "Giữ 2–3 thói quen thấy giúp nhất."
+    "Bốn bước: liệt kê, xếp ưu tiên, đoán số phút, đặt việc có giờ trước.",
+    "Việc có giờ cố định: học thêm, ăn tối, đi ngủ. Tô màu cho dễ thấy.",
+    "Nhớ chừa giờ chơi và giờ nghỉ."
    ],
    "luyen": {
-    "ten": "Thử thách của con",
+    "ten": "Lịch cho bạn Nam, rồi cho mình",
     "lam": [
-     "Con làm đề ngắn từ bài học từ tuần trước trở về.",
-     "Đoán điểm rồi chấm.",
-     "Con giải thích lịch ôn của mình.",
-     "Con viết 3 thói quen sẽ giữ."
+     "Bố mẹ kể chiều của bạn Nam: học bơi, hai bài tập, muốn đá cầu.",
+     "Con xếp lịch cho Nam và nói vì sao đặt việc đó trước.",
+     "Con lập lịch chiều nay của mình theo 4 bước.",
+     "Bố mẹ thêm một việc bất ngờ, con xếp lại."
     ]
    },
-   "xem_lai": "Khi gặp môn khó, con sẽ bắt đầu từ đâu?",
-   "viec_ve_nha": "Dán 3 thói quen ở góc học.",
-   "hay_nham": "Chỉ nhìn số điểm. Sửa: hỏi con đã ôn thế nào và muốn đổi gì.",
-   "xong_khi": "Con chỉ ra lịch đã làm, phần còn yếu và cách ôn tiếp.",
+   "xem_lai": "Việc nào con đoán sai số phút nhiều nhất?",
+   "viec_ve_nha": "Làm theo lịch đã lập, ghi số phút thật.",
+   "hay_nham": "Thức khuya để nhét đủ việc. Sửa: dời việc chưa gấp sang hôm sau.",
+   "xong_khi": "Lịch có việc cố định được tô màu và không lấn giờ ngủ.",
    "the_co": [],
-   "kiem_tra": true
+   "nguon_buoi": {
+    "chu": "Theo Short-Term Planning, Roads to Success lớp 7: lịch cho một bạn giả định, bốn bước, tô việc cố định. AI soạn: ví dụ bạn Nam, việc bất ngờ.",
+    "link": [
+     {
+      "ten": "Short-Term Planning, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Dùng thẻ hình 4 việc, xếp theo thứ tự, chưa cần số phút."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Lập lịch đủ 4 bước cho một buổi chiều."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Lập lịch cả tuần có ngày kiểm tra, chia việc lớn thành phần mỗi ngày."
+    }
+   ]
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Chia giờ khi làm bài",
+   "muc_tieu": "Con làm đề ngắn có bấm giờ, biết bỏ qua câu bí rồi quay lại.",
+   "khoi_dong": "Con đoán một phút bằng nhẩm thầm, bố mẹ bấm giờ so.",
+   "bai_moi": [
+    "Đếm số câu và số phút để biết mỗi câu được khoảng bao lâu.",
+    "Câu bí thì đánh dấu, làm câu khác, quay lại sau.",
+    "Nộp bài trước khi dò lại là bỏ phí thời gian còn."
+   ],
+   "luyen": {
+    "ten": "Đề nhỏ bấm giờ",
+    "lam": [
+     "Bố mẹ và con chọn vài câu từ bài đã học, đặt số phút.",
+     "Con xem lướt cả đề, tính mỗi câu mấy phút.",
+     "Làm bài, khoanh câu bỏ lại.",
+     "Quay lại câu khoanh, rồi dò."
+    ]
+   },
+   "xem_lai": "Câu nào làm con mất giờ nhất?",
+   "viec_ve_nha": "Tập đánh dấu câu bí khi làm bài tập về nhà.",
+   "hay_nham": "Ngồi mãi một câu. Sửa: quá giờ dự định thì khoanh và đi tiếp.",
+   "xong_khi": "Con đã xem hết các câu và quay lại ít nhất một câu khoanh.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Taking Tests 2, Roads to Success lớp 10: tính giờ mỗi câu, bỏ qua câu khó rồi quay lại. AI soạn: đề từ bài ở trường.",
+    "link": [
+     {
+      "ten": "Taking Tests 2, Roads to Success lớp 10",
+      "link": "https://secure.ruready.nd.gov/Images/ND/pdfs/rts/grade_10/ND-RTS_FG_Grade10.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "3 câu, không đếm ngược. Chỉ tập khoanh câu khó rồi quay lại."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "8 câu trong 10 phút."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "13 câu trong 25 phút như ví dụ trong bài, thêm bước đọc kỹ yêu cầu."
+    }
+   ]
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Một mục tiêu học của con",
+   "muc_tieu": "Con viết một mục tiêu rõ về thói quen học và hẹn ngày xem lại.",
+   "khoi_dong": "Bố mẹ đọc câu: \"Học dồn tối cuối là đủ.\" Con bước lên nếu đồng ý, lùi nếu không.",
+   "bai_moi": [
+    "Mục tiêu rõ: làm gì, mấy lần, đến khi nào, có làm nổi không.",
+    "Viết ra, chia bước nhỏ, ghi ngày xem lại, chọn một người ủng hộ.",
+    "Chưa đạt thì tìm cái gì cản, rồi chỉnh."
+   ],
+   "luyen": {
+    "ten": "Phiếu một thói quen",
+    "lam": [
+     "Con chọn một thói quen muốn đổi.",
+     "Viết thành mục tiêu, ví dụ \"ôn thẻ 3 tối mỗi tuần, trong 2 tuần\".",
+     "Ghi các bước và đồ cần.",
+     "Ghi hai ngày xem lại lên lịch."
+    ]
+   },
+   "xem_lai": "Cái gì có thể làm con bỏ dở?",
+   "viec_ve_nha": "Làm bước đầu tiên ngay tối nay.",
+   "hay_nham": "Đặt quá to như \"học giỏi hơn\". Sửa: đổi thành việc đếm được.",
+   "xong_khi": "Phiếu có mục tiêu đếm được, các bước và ngày xem lại.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo sổ tay học sinh lớp 9–12, Roads to Success: mục tiêu rõ, bước, ngày xem lại, người ủng hộ. Wisconsin: bước lên lùi xuống theo câu về thói quen.",
+    "link": [
+     {
+      "ten": "sổ tay học sinh lớp 9–12, Roads to Success",
+      "link": "https://secure.ruready.nd.gov/Images/ND/pdfs/rts/grade_9_9-12/G9_9-12_SH_2012.pdf"
+     },
+     {
+      "ten": "Wisconsin",
+      "link": "https://wlresources.dpi.wi.gov/authoring/1454-study-skills-for-middle-school/view"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Một việc trong một tuần, ví dụ \"soạn cặp mỗi tối\". Dán sao đếm ngày."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Mục tiêu 2 tuần, xem lại 1 lần giữa chừng."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Tự đánh giá đủ 5 ý: rõ, đo được, làm nổi, thực tế, có hạn. Xem lại 2 lần."
+    }
+   ]
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: thử thách kỹ năng học",
+   "muc_tieu": "Con kể và dùng được cách ghi, cách ôn, cách dịu và cách xếp lịch của mình.",
+   "khoi_dong": "Bố mẹ hỏi nhanh: một cách ghi, một cách ôn, một cách dịu lại, bốn bước xếp việc.",
+   "bai_moi": [
+    "So cách học bây giờ với lúc buổi 5.",
+    "Giữ 2–3 thói quen con thấy giúp nhất."
+   ],
+   "luyen": {
+    "ten": "Bốn trạm",
+    "lam": [
+     "Trạm một: ghi một đoạn ngắn theo cách con chọn.",
+     "Trạm hai: gấp sách, trả lời bộ câu của phần ôn cách đây vài ngày.",
+     "Trạm ba: xếp lại lịch khi mai có hai bài kiểm tra.",
+     "Trạm bốn: con \"chế\" một món đồ hoặc mẹo giúp học dễ hơn và giới thiệu."
+    ]
+   },
+   "xem_lai": "Gặp môn khó, con sẽ bắt đầu từ đâu?",
+   "viec_ve_nha": "Dán 3 thói quen sẽ giữ ở góc học.",
+   "hay_nham": "Chỉ nhìn số câu đúng. Sửa: hỏi con đã ôn thế nào và muốn đổi gì.",
+   "xong_khi": "Con qua ít nhất 3 trong 4 trạm và nói được 2 thói quen sẽ giữ.",
+   "the_co": [],
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "Theo Study Skills Challenge, Roads to Success lớp 7: ôn cả phần bằng trò chơi, chế món đồ giúp học. AI soạn: bốn trạm, tiêu chí.",
+    "link": [
+     {
+      "ten": "Study Skills Challenge, Roads to Success lớp 7",
+      "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 7,
+     "den": 9,
+     "lam": "Ba trạm đầu làm bằng miệng, chơi cùng cả nhà."
+    },
+    {
+     "tu": 10,
+     "den": 13,
+     "lam": "Đủ bốn trạm, tự bấm giờ."
+    },
+    {
+     "tu": 14,
+     "den": 18,
+     "lam": "Thêm phần con giải thích lịch ôn thật và một chỗ đã tự sửa khi trễ."
+    }
+   ]
   }
  ],
  "khoa_hoc": [
@@ -452,28 +968,58 @@
    "ten": "Study Skills lớp 7, Roads to Success",
    "vai_tro": "chinh",
    "link": "https://securerev.ruready.nd.gov/Images/ND/pdfs/rts/grade_7/nd-rts_fg_g7_unit4_studyskills.pdf",
-   "lay_gi": "Thứ tự 6 bài; giờ và chỗ học, cách ghi chép, mẹo nhớ, căng thẳng, kế hoạch ngắn."
+   "lay_gi": "Tuổi 10–13: giờ và chỗ học, ghi chép, cách ôn, căng thẳng, kế hoạch ngày, ôn tổng."
   },
   {
-   "ten": "Six strategies for effective learning, Learning Scientists",
+   "ten": "Student Handbook lớp 9–12, Roads to Success",
    "vai_tro": "doi_chieu",
-   "link": "https://www.learningscientists.org/downloadable-materials",
-   "lay_gi": "Ôn cách quãng và tự nhớ lại."
+   "link": "https://secure.ruready.nd.gov/Images/ND/pdfs/rts/grade_9_9-12/G9_9-12_SH_2012.pdf",
+   "lay_gi": "Tuổi 14–18: thói quen học, đặt mục tiêu, ngày xem lại."
   },
   {
-   "ten": "Spaced Practice Lesson, UBEATS",
+   "ten": "Taking Tests lớp 10, Roads to Success",
    "vai_tro": "doi_chieu",
-   "link": "https://www.unmc.edu/ubeatsgo/wp-content/uploads/2026/08/W1M4-Spaced-Practice-Lesson.pdf",
-   "lay_gi": "Vì sao học dồn kém, tự kiểm tra, viết kế hoạch ôn vài ngày."
+   "link": "https://secure.ruready.nd.gov/Images/ND/pdfs/rts/grade_10/ND-RTS_FG_Grade10.pdf",
+   "lay_gi": "Tuổi 14–18: chia giờ, bỏ qua câu khó rồi quay lại."
+  },
+  {
+   "ten": "Study Skills for Middle School, Wisconsin DPI",
+   "vai_tro": "doi_chieu",
+   "link": "https://wlresources.dpi.wi.gov/authoring/1454-study-skills-for-middle-school/view",
+   "lay_gi": "Tuổi 10–13: trò bước lên lùi xuống về thói quen học."
   }
  ],
  "nguon_khac": [
+  {
+   "ten": "Helping your primary school child with homework, NSW Education",
+   "link": "https://education.nsw.gov.au/schooling/parents-and-carers/going-to-school/learning-resources/homework/helping-your-primary-school-child-with-homework"
+  },
+  {
+   "ten": "Homework, Raising Children Network",
+   "link": "https://raisingchildren.net.au/pre-teens/school-education/school-homework-tips/homework"
+  },
+  {
+   "ten": "Karpicke và cộng sự 2014, nhớ lại có hướng dẫn ở trẻ tiểu học",
+   "link": "https://learninglab.psych.purdue.edu/downloads/2014/2014_Karpicke_etal_JARMAC.pdf"
+  },
+  {
+   "ten": "Karpicke, Blunt, Smith 2016, nhớ lại ở trẻ tiểu học",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4786565"
+  },
+  {
+   "ten": "Franzoi và cộng sự 2025, nghiên cứu lớp 5",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372469/"
+  },
+  {
+   "ten": "Downloadable materials, The Learning Scientists",
+   "link": "https://www.learningscientists.org/downloadable-materials"
+  },
   {
    "ten": "Metacognition and Self-Regulated Learning, Education Endowment Foundation",
    "link": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition"
   }
  ],
- "ai_soan": "Bài tập từng buổi, trang trắng, ba hộp thẻ, mốc 1, 3, 7 ngày (theo hướng dẫn của kho), buổi kiểm tra, mức theo tuổi, số buổi và số phút.",
+ "ai_soan": "Bài tập ở nhà, lời bố mẹ, ví dụ, mức theo tuổi, tiêu chí kiểm tra, phong bì ôn, mốc 1, 3, 7 ngày (mốc gợi ý của kho), số buổi và số phút.",
  "nguoi_soan": "AI",
  "khung_trang_thai": "nhap",
  "trang_thai": "nhap",
@@ -481,15 +1027,25 @@
   "luon_nho": [
    "Nghỉ mắt và đứng dậy giữa các phiên; ngồi đủ sáng.",
    "Điện thoại để ngoài tầm tay trong lúc học.",
-   "Không dạy vượt tuổi, không biến buổi ôn thành thi thử liên tục.",
-   "Không so điểm của con với bạn hay anh chị em."
+   "Bố mẹ không giải hộ, không biến buổi ôn thành thi thử liên tục.",
+   "Không so điểm của con với bạn hay anh chị em.",
+   "Tin nhắn lớp và tài khoản học do bố mẹ mở cùng con nhỏ."
   ],
   "dung_khi": [
    "Con đau đầu, mỏi mắt, cáu hoặc khóc: nghỉ, rút ngắn phiên sau.",
-   "Con lo lắng nhiều, mất ngủ, bỏ ăn vì việc học: dừng và đưa con gặp người có chuyên môn.",
-   "Con nói muốn làm đau mình: ở bên con và đưa đi gặp bác sĩ ngay."
+   "Con lo nhiều, mất ngủ, bỏ ăn vì việc học: dừng và đưa con gặp người có chuyên môn.",
+   "Con nói muốn làm đau mình: ở bên con và đưa đi gặp bác sĩ ngay.",
+   "Con khó tập trung hoặc học mãi không vào trong thời gian dài: nói chuyện với thầy cô, rồi bác sĩ."
   ],
-  "ghi_chu": "Thời gian ở đây nằm trong giờ học ở nhà, không cộng thêm lên trên bài tập. Không học bù bằng giờ ngủ."
+  "ghi_chu": "Thời gian này nằm trong giờ học ở nhà, không cộng thêm lên trên bài tập. Không học bù bằng giờ ngủ."
  },
- "kiem_nguon": "Khóa chính có 6 bài 45 phút cho lớp 7, theo thứ tự chỗ và giờ học, ghi chép, cách học, căng thẳng, kế hoạch ngắn, ôn tổng. Đã tách thành 13 buổi; nhớ lại và ôn cách quãng lấy từ nguồn đối chiếu. Khóa không phủ đủ 7–18. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+ "kiem_nguon": "Roads to Success lớp 7 có 6 bài 45 phút (đọc đủ mục tiêu và hoạt động, phần đầu bài 5 bị cắt). Tách thành 16 buổi, thêm phần tự nhớ lại từ nghiên cứu, làm bài từ lớp 10, đặt mục tiêu từ sổ tay lớp 9–12. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.",
+ "muc_nguon": "khoa",
+ "chua_du_tot": [
+  "Khóa chính chỉ cho lớp 7. Tuổi 7–9 và 14–18 phần lớn là AI điều chỉnh.",
+  "Chưa có khóa cho 7–9. Nghiên cứu nhớ lại đã đọc là trẻ 9–11 tuổi, chưa tới 7–8.",
+  "Mốc ôn 1, 3, 7 ngày chưa được chứng minh. Nghiên cứu lớp 5: cách 1 và 4 ngày chưa khác rõ.",
+  "14–18 chỉ có sổ tay thói quen và bài luyện thi, chưa có khóa ôn bài theo buổi.",
+  "Chưa có nguồn Việt Nam. Cần giáo viên trong nước xem cách ghi chép và ôn thi."
+ ]
 }
