@@ -3,14 +3,14 @@
  "bien_the": "HD05-24:mac_dinh",
  "ten": "Nếp chuẩn bị đi ngủ, cấp 1 (sơ cấp)",
  "tong_quan": {
-  "la_gi": "Mỗi tối cả nhà làm một chuỗi việc giống nhau, cùng giờ, rồi tắt đèn. Mỗi tuần thêm một hai điều mới, các tối còn lại lặp lại.",
-  "lich_su": "Năm 2009, một nghiên cứu ba tuần với trẻ 7–36 tháng đã thử một chuỗi việc cố định trước khi ngủ. Nhóm làm theo chuỗi ít thức giấc ban đêm hơn lúc đầu.",
-  "vi_sao": "Chuỗi việc quen báo cho con biết sắp đến giờ ngủ. Nghiên cứu ở trẻ nhỏ thấy ngủ tốt hơn theo lời mẹ kể; chưa đo bằng máy và chưa kiểm ở trẻ lớn.",
+  "la_gi": "Mỗi tối làm cùng một chuỗi việc, cùng giờ, rồi tắt đèn. Đây là một nếp: vài buổi học điều mới, các tối khác lặp lại.",
+  "lich_su": "Năm 2009, một thử nghiệm ba tuần với trẻ 7–36 tháng đã giao cho một nhóm mẹ chuỗi việc cố định trước khi ngủ. Nhóm này kể con vào giấc nhanh hơn.",
+  "vi_sao": "Một khảo sát hơn 10.000 bà mẹ thấy nhà giữ nếp đều thì con nhỏ ngủ sớm hơn, ít thức hơn. Khảo sát chưa chứng minh được nguyên nhân.",
   "dung_cu": [
    {
     "kieu": "Offline (nên dùng trước)",
-    "can": "Bảng hình các bước, đèn dịu, bàn chải, vài cuốn sách, tờ ghi giấc ngủ.",
-    "choi_voi": "Bố hoặc mẹ với con. Nhà có anh chị em thì làm chung được."
+    "can": "Tờ ghi giờ ngủ, bảng hình tự vẽ, chuông nhắc, đèn dịu, vài cuốn sách, một tấm thẻ.",
+    "choi_voi": "Bố hoặc mẹ với con. Anh chị em làm chung được, giờ tắt đèn theo tuổi."
    }
   ]
  },
@@ -26,21 +26,21 @@
    "phan": "Bài mới",
    "phut": {
     "2–5": 3,
-    "6–10": 4
+    "6–10": 5
    }
   },
   {
    "phan": "Luyện tập",
    "phut": {
     "2–5": 20,
-    "6–10": 15
+    "6–10": 18
    }
   },
   {
    "phan": "Xem lại",
    "phut": {
     "2–5": 4,
-    "6–10": 3
+    "6–10": 4
    }
   }
  ],
@@ -53,406 +53,795 @@
    "tuan_moi_chang": 3,
    "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 5,
-   "ghi_chu": "Bố mẹ làm cùng cả chuỗi. Ngủ 2 tuổi 11–14 giờ, 3–5 tuổi 10–13 giờ, tính cả giấc trưa."
+   "ghi_chu": "Bố mẹ làm cùng cả chuỗi. Buổi học là tối chuỗi có thêm điều mới."
   },
   {
    "tu": 6,
    "den": 10,
-   "phut": 25,
+   "phut": 30,
    "phut_it_nhat": 15,
    "tuan_moi_chang": 3,
    "buoi_hoc_tuan": 2,
    "buoi_choi_tuan": 5,
-   "ghi_chu": "Con tự làm, bố mẹ vào phần đọc sách và chào. Ngủ 9–12 giờ."
+   "ghi_chu": "Con tự làm dần, bố mẹ vào phần sách và chúc ngủ ngon."
   }
  ],
- "qua_som": "Con đã đi hết chuỗi đều thì cứ giữ nguyên, không cần làm đủ mọi buổi. Giấc ngủ có thể xáo trộn lúc đầu, nên giữ ít nhất hai tuần rồi mới đánh giá.",
+ "qua_som": "Việc nào con đã quen thì không cần học lại. Đổi nếp có thể xáo trộn vài tối đầu, hãy giữ ít nhất hai tuần rồi mới đánh giá.",
  "chang": [
   {
    "so": 1,
    "ten": "Giờ ngủ và bảng hình",
    "giai_doan": "HD05-24:mac_dinh#1",
-   "muc_tieu": "Cả nhà có giờ ngủ, giờ dậy cố định và con biết các bước trên bảng.",
+   "muc_tieu": "Nhà có giờ dậy, giờ tắt đèn cố định và con đi được bốn việc theo bảng.",
    "buoi": [
     1,
-    3
+    4
    ],
-   "buoi_choi": "Các tối còn lại, làm theo bảng hình và đánh dấu giờ lên giường.",
-   "xong_khi": "Trong 7 tối, con lên giường lệch giờ hẹn không quá 30 phút ít nhất 4 tối."
+   "buoi_choi": "Các tối còn lại, làm theo bảng và đánh dấu giờ lên giường.",
+   "xong_khi": "Trong 7 tối có ít nhất 4 tối lên giường lệch không quá 30 phút."
   },
   {
    "so": 2,
-   "ten": "Làm dịu buổi tối",
+   "ten": "Làm dịu và tắt đèn",
    "giai_doan": "HD05-24:mac_dinh#2",
-   "muc_tieu": "Con cất màn hình, vào không khí yên và tắm, đánh răng đúng chỗ trong chuỗi.",
+   "muc_tieu": "Con cất máy, nghe sách, chúc ngủ ngon và biết quy ước gọi thêm.",
    "buoi": [
-    4,
+    5,
     8
    ],
-   "buoi_choi": "Các tối còn lại, làm đủ chuỗi, thay đổi việc yên tĩnh con chọn.",
-   "xong_khi": "Trong 7 tối, màn hình tắt trước giờ ngủ 60 phút ít nhất 5 tối."
+   "buoi_choi": "Các tối còn lại, làm đủ chuỗi; con đổi sách và việc êm tùy thích.",
+   "xong_khi": "Trong 7 tối có ít nhất 5 tối không màn hình trong 60 phút trước khi tắt đèn."
   },
   {
    "so": 3,
-   "ten": "Lên giường và tắt đèn",
+   "ten": "Khi tối không như mọi tối",
    "giai_doan": "HD05-24:mac_dinh#3",
-   "muc_tieu": "Con lên giường đúng giờ, nghe sách, chào và nằm lại.",
+   "muc_tieu": "Nhà biết làm gì khi con sợ, dậy đêm, vào ngày nghỉ và lúc ốm.",
    "buoi": [
     9,
-    12
+    13
    ],
-   "buoi_choi": "Các tối còn lại, đọc sách con chọn và giữ đúng câu chào.",
-   "xong_khi": "Trong 4 tuần, ít nhất 24 tối con lên giường lệch không quá 30 phút."
+   "buoi_choi": "Các tối còn lại, giữ chuỗi quen; gặp tình huống nào thì làm đúng cách đã tập.",
+   "xong_khi": "Đạt 24 trên 28 tối đúng giờ, hoặc viết rõ điều còn vướng (xét từ 3 tuổi)."
   }
  ],
  "buoi": [
   {
    "so": 1,
    "chang": 1,
-   "ten": "Xem giấc ngủ hiện tại và chọn giờ",
-   "muc_tieu": "Cả nhà chọn được giờ lên giường và giờ dậy.",
-   "khoi_dong": "Hỏi con: sáng nay dậy con thấy thế nào.",
+   "ten": "Chọn giờ dậy và giờ tắt đèn",
+   "muc_tieu": "Cả nhà viết ra một giờ dậy và một giờ tắt đèn đủ giấc.",
+   "khoi_dong": "Lúc rảnh, hỏi con: \"Sáng nay dậy con thấy thế nào?\"",
    "bai_moi": [
-    "Bố mẹ tính lùi từ giờ phải dậy để đủ số giờ ngủ theo tuổi.",
-    "Giờ dậy cuối tuần giữ gần giống ngày thường.",
-    "Đang ngủ muộn nhiều thì dời sớm dần, mỗi lần 15–20 phút."
+    "Số giờ ngủ mỗi ngày đêm: 2 tuổi 11–14, 3–5 tuổi 10–13, 6–10 tuổi 9–12.",
+    "Con dưới 6 tuổi tính cả giấc trưa.",
+    "Chọn giờ dậy trước, rồi đếm lùi ra giờ tắt đèn.",
+    "Đang ngủ muộn thì dời sớm từng 15 phút, không dời cả tiếng."
    ],
    "luyen": {
     "ten": "Tờ ghi giấc ngủ",
     "lam": [
-     "Ghi giờ lên giường, giờ ngủ, giờ dậy của vài hôm gần đây.",
-     "Chọn giờ hẹn mới.",
-     "Tối nay vẫn làm như thường, chỉ ghi lại."
+     "Kẻ tờ có bốn cột: lên giường, ngủ, dậy, con thấy sao khi dậy.",
+     "Điền hôm qua và hôm kia theo trí nhớ.",
+     "Nói với con: \"Nhà mình sẽ dậy lúc ..., nên ... giờ tắt đèn.\"",
+     "Nếu con phản đối, nói: \"Con chọn chỗ dán tờ nhé.\""
     ]
    },
-   "xem_lai": "Hôm nào con thấy mệt nhất?",
-   "viec_ve_nha": "Sáng mai ghi giờ con dậy.",
-   "hay_nham": "Đổi giờ sớm cả tiếng trong một tối. Sửa: dời từng bước 15 phút.",
-   "xong_khi": "Giờ hẹn đã viết ra, mọi người biết.",
-   "the_co": []
+   "xem_lai": "Hỏi con: \"Hôm nào con dậy thấy khỏe nhất?\"",
+   "viec_ve_nha": "Ghi giờ ngủ, giờ dậy đủ 7 ngày, mỗi sáng 1 phút.",
+   "hay_nham": "Lấy giờ người lớn đi ngủ làm giờ của con. Sửa: tính từ giờ con phải dậy.",
+   "xong_khi": "Tờ ghi có giờ dậy, giờ tắt đèn và dán ở chỗ cả nhà thấy.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Đồng thuận số giờ ngủ, AASM 2016: số giờ theo tuổi. Theo Bedtime routines, Sleep Foundation: dời 15 phút. Theo KidsHealth, lớp 3–5: nhật ký giấc ngủ. AI soạn: giờ mẫu.",
+    "link": [
+     {
+      "ten": "Đồng thuận số giờ ngủ, AASM 2016",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308"
+     },
+     {
+      "ten": "Bedtime routines, Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine"
+     },
+     {
+      "ten": "KidsHealth, lớp 3–5",
+      "link": "https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Giờ mẫu: dậy 6:30, tắt đèn 20:30, cộng giấc trưa khoảng 1–2 giờ. Bố mẹ ghi; con dán hình mặt trăng."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Giờ mẫu: dậy 6:15, tắt đèn 20:45. Con tự ghi giờ, tự cộng số giờ ngủ cùng bố mẹ."
+    }
+   ]
   },
   {
    "so": 2,
    "chang": 1,
-   "ten": "Bảng hình chuỗi tối",
-   "muc_tieu": "Con chỉ được 5 bước theo đúng thứ tự.",
-   "khoi_dong": "Con đóng kịch thú bông đi ngủ.",
+   "ten": "Bảng hình bốn việc",
+   "muc_tieu": "Con chỉ được bốn việc buổi tối theo đúng thứ tự.",
+   "khoi_dong": "Cho thú bông \"đi ngủ\": con làm mẫu, bố mẹ hỏi \"Rồi gì nữa?\"",
    "bai_moi": [
-    "Ví dụ chuỗi: cất máy, tắm, đánh răng, đọc sách, tắt đèn.",
-    "Bắt đầu khoảng 1 giờ trước giờ ngủ.",
-    "Mỗi bước một hình dán thấp."
+    "Chuỗi việc: rửa ráy, đánh răng, đọc sách, tắt đèn.",
+    "Cả chuỗi khoảng nửa tiếng, có tắm thì lâu hơn một chút.",
+    "Cùng thứ tự mỗi tối; cho con chọn đồ ngủ và sách."
    ],
    "luyen": {
-    "ten": "Vẽ và đi thử",
+    "ten": "Làm bảng",
     "lam": [
-     "Con vẽ hoặc chọn hình cho từng bước.",
-     "Dán theo thứ tự.",
-     "Đi hết chuỗi, xong bước nào đánh dấu bước đó. Từ 6 tuổi: con tự ghi giờ từng bước."
+     "Con vẽ hoặc chọn hình cho bốn việc.",
+     "Dán thành một hàng ngang, thấp ngang mắt con.",
+     "Đi thử một vòng ban ngày, xong việc nào chạm vào hình đó.",
+     "Câu mẫu: \"Xong hình này rồi, hình tiếp theo là gì con?\""
     ]
    },
-   "xem_lai": "Bước nào con muốn làm nhất?",
-   "viec_ve_nha": "Tối mai con chỉ bảng và đọc bước đầu.",
-   "hay_nham": "Chuỗi quá dài, thay đổi mỗi tối. Sửa: giữ 5 bước giống nhau.",
-   "xong_khi": "Con nói hoặc chỉ đúng thứ tự.",
-   "the_co": []
+   "xem_lai": "Hỏi con: \"Việc nào con muốn tự làm?\"",
+   "viec_ve_nha": "Tối nay làm theo bảng một lần, chưa cần nhanh.",
+   "hay_nham": "Bảng quá nhiều việc. Sửa: giữ bốn hình, việc khác làm trước giờ chuỗi.",
+   "xong_khi": "Con chỉ đúng thứ tự bốn hình.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Bedtime routines, Sleep Foundation: ba đến bốn việc cùng thứ tự, khoảng nửa tiếng, cho con chọn đồ ngủ, sách. Theo Mindell 2009: chuỗi cố định. AI soạn: bảng hình.",
+    "link": [
+     {
+      "ten": "Bedtime routines, Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine"
+     },
+     {
+      "ten": "Mindell 2009",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Lịch mẫu: 20:00 rửa ráy, 20:10 răng, 20:15 sách, 20:30 tắt đèn. Bảng dùng hình, chưa cần chữ."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Lịch mẫu: 20:15 tắm, 20:25 răng, 20:30 sách, 20:45 tắt đèn. Con tự viết chữ dưới hình và tự xem đồng hồ."
+    }
+   ]
   },
   {
    "so": 3,
    "chang": 1,
-   "ten": "Kiểm tra chặng 1",
-   "muc_tieu": "Con đi hết chuỗi với bảng hình, bố mẹ chỉ nhắc khi cần.",
-   "khoi_dong": "Con cùng đếm số tối đã đánh dấu.",
+   "ten": "Tắm rửa và đánh răng không cù cưa",
+   "muc_tieu": "Con đi từ rửa ráy sang đánh răng sau một lời nhắc.",
+   "khoi_dong": "Con lấy hai hình \"tắm\" và \"răng\", đặt đúng thứ tự.",
    "bai_moi": [
-    "Báo trước 5 phút rồi mới bắt đầu chuỗi.",
-    "Nhìn tờ ghi để biết con lên giường đúng giờ mấy tối."
-   ],
-   "luyen": {
-    "ten": "Chuỗi trọn vẹn",
-    "lam": [
-     "Bố mẹ báo trước.",
-     "Con nhìn bảng và làm từng bước.",
-     "Cùng ghi giờ tắt đèn."
-    ]
-   },
-   "xem_lai": "Bước nào hay làm con chậm?",
-   "viec_ve_nha": "Chuyển bảng hình tới chỗ con dễ thấy hơn nếu cần.",
-   "hay_nham": "Bắt đầu muộn rồi hối con. Sửa: đặt chuông nhắc cho người lớn.",
-   "xong_khi": "Con làm đủ 5 bước và có ít nhất 4 trong 7 tối đúng giờ.",
-   "the_co": [],
-   "kiem_tra": true
-  },
-  {
-   "so": 4,
-   "chang": 2,
-   "ten": "Máy đi ngủ trước",
-   "muc_tieu": "Con tự đặt thiết bị vào chỗ sạc ngoài phòng ngủ.",
-   "khoi_dong": "Cả nhà tìm một \"chỗ ngủ\" cho điện thoại.",
-   "bai_moi": [
-    "Tắt mọi màn hình ít nhất 60 phút trước giờ ngủ.",
-    "Phòng ngủ không để tivi, điện thoại.",
-    "Người lớn cũng cất máy trong lúc làm cùng con."
-   ],
-   "luyen": {
-    "ten": "Trạm sạc",
-    "lam": [
-     "Đặt chuông trước giờ ngủ 60 phút.",
-     "Chuông kêu, mỗi người cất máy.",
-     "Tiếp tục chuỗi việc. Từ 6 tuổi: con là người báo chuông cho cả nhà."
-    ]
-   },
-   "xem_lai": "Tắt máy rồi mình làm gì vui?",
-   "viec_ve_nha": "Tối mai cất máy khi chuông kêu.",
-   "hay_nham": "Giật máy khỏi tay con giữa chừng. Sửa: báo trước 5 phút để con kết thúc.",
-   "xong_khi": "Không còn màn hình trong giờ trước khi ngủ.",
-   "the_co": []
-  },
-  {
-   "so": 5,
-   "chang": 2,
-   "ten": "Đèn dịu và phòng yên",
-   "muc_tieu": "Con cùng chuẩn bị phòng tối và yên hơn.",
-   "khoi_dong": "Nhắm mắt 30 giây, kể những tiếng nghe thấy.",
-   "bai_moi": [
-    "Giảm đèn trong giờ trước khi ngủ.",
-    "Phòng thoáng, không quá nóng.",
-    "Ban ngày cho con ra nắng sáng và chạy chơi."
-   ],
-   "luyen": {
-    "ten": "Dọn phòng ngủ",
-    "lam": [
-     "Con tắt đèn lớn, bật đèn nhỏ.",
-     "Cất đồ chơi khỏi giường.",
-     "Chỉnh quạt, rèm cùng bố mẹ."
-    ]
-   },
-   "xem_lai": "Trong phòng còn gì làm con khó ngủ?",
-   "viec_ve_nha": "Con tự giảm đèn tối mai.",
-   "hay_nham": "Tối hẳn làm con sợ. Sửa: để một đèn nhỏ nếu con cần.",
-   "xong_khi": "Giường trống đồ chơi, đèn đã dịu.",
-   "the_co": []
-  },
-  {
-   "so": 6,
-   "chang": 2,
-   "ten": "Việc yên tĩnh trước khi tắm",
-   "muc_tieu": "Con chọn được một việc êm và dừng đúng lúc.",
-   "khoi_dong": "Cùng kể việc nào làm con thấy nhộn, việc nào thấy êm.",
-   "bai_moi": [
-    "Việc êm: ghép hình, tô màu, xâu hạt to, xếp bài.",
-    "Đói thì ăn nhẹ một chút ở bước này, trước khi đánh răng.",
-    "Tránh rượt đuổi, cù léc sát giờ ngủ."
-   ],
-   "luyen": {
-    "ten": "Hộp buổi tối",
-    "lam": [
-     "Con bỏ 3 món vào một hộp.",
-     "Chọn một món chơi trong 10 phút.",
-     "Hết giờ, cất hộp và sang bước tắm. Từ 6 tuổi: có thể đọc hoặc vẽ."
-    ]
-   },
-   "xem_lai": "Món nào làm con thấy dễ chịu?",
-   "viec_ve_nha": "Tự cất hộp khi hết giờ.",
-   "hay_nham": "Chọn trò hào hứng quá khó dừng. Sửa: đổi sang món có điểm kết rõ.",
-   "xong_khi": "Con cất hộp sau không quá một lần nhắc.",
-   "the_co": []
-  },
-  {
-   "so": 7,
-   "chang": 2,
-   "ten": "Tắm và đánh răng",
-   "muc_tieu": "Con tắm hoặc rửa ráy, đánh răng theo cùng một thứ tự mỗi tối.",
-   "khoi_dong": "Con xếp hai hình tắm và đánh răng vào đúng chỗ.",
-   "bai_moi": [
-    "Tắm ấm khoảng 30 phút trước khi ngủ, trời nóng lạnh thì chỉnh cho vừa.",
-    "Đánh răng là việc ăn uống cuối cùng, chải khoảng 2 phút.",
-    "Dưới 7 tuổi, người lớn kiểm và chải lại."
+    "Báo trước: \"Còn 5 phút nữa mình đi rửa ráy.\"",
+    "Con đói thì ăn nhẹ trước khi đánh răng.",
+    "Đánh răng xong thì chỉ còn uống nước lọc.",
+    "Con lớn dần thì bố mẹ làm ít đi, đứng cạnh kiểm."
    ],
    "luyen": {
     "ten": "Vào nhà tắm",
     "lam": [
-     "Con lấy đồ ngủ, khăn.",
-     "Tắm, mặc đồ.",
-     "Đánh răng. Từ 6 tuổi: con tự làm, bố mẹ chỉ kiểm."
+     "Con tự lấy đồ ngủ và khăn.",
+     "Rửa ráy hoặc tắm nước ấm, người lớn thử nước.",
+     "Đánh răng; câu mẫu: \"Con chải trước, bố mẹ chải nốt.\"",
+     "Chạm vào hai hình đã xong trên bảng."
     ]
    },
-   "xem_lai": "Đánh răng xong rồi còn được ăn không?",
-   "viec_ve_nha": "Chuẩn bị đồ ngủ trước khi tắm.",
-   "hay_nham": "Tắm thành giờ nghịch nước lâu. Sửa: hẹn trước hai lượt chơi rồi đứng lên.",
-   "xong_khi": "Con đi từ tắm sang đánh răng không bỏ bước.",
-   "the_co": []
+   "xem_lai": "Hỏi con: \"Đoạn nào lâu nhất? Làm sao nhanh hơn một chút?\"",
+   "viec_ve_nha": "Trước giờ chuỗi, con đặt sẵn đồ ngủ lên giường.",
+   "hay_nham": "Tắm thành giờ nghịch nước dài. Sửa: hẹn \"hai lượt chơi rồi đứng lên\".",
+   "xong_khi": "Con sang đánh răng sau không quá một lần nhắc.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Bedtime routines, Sleep Foundation: tắm, đánh răng, ăn nhẹ là việc trong nếp. Theo Sleep and young children, NHS: ăn nhẹ rồi mới đánh răng. AI soạn: câu mẫu, số lần nhắc.",
+    "link": [
+     {
+      "ten": "Bedtime routines, Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine"
+     },
+     {
+      "ten": "Sleep and young children, NHS",
+      "link": "https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "20:00 tắm, bố mẹ làm cùng; đánh răng bố mẹ chải lại. Cho con cầm bàn chải trước."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "20:15 con tự tắm, cửa không khóa; tự đánh răng 2 phút theo đồng hồ, bố mẹ kiểm."
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Nhìn lại chặng 1",
+   "muc_tieu": "Con đi hết bốn việc nhìn theo bảng, và nhà biết mấy tối đúng giờ.",
+   "khoi_dong": "Cùng đếm số tối đã có dấu trên tờ ghi.",
+   "bai_moi": [
+    "Đúng giờ nghĩa là lên giường lệch giờ hẹn không quá 30 phút.",
+    "Nhìn lại để sửa bảng, không để trách con."
+   ],
+   "luyen": {
+    "ten": "Tối con dẫn đường",
+    "lam": [
+     "Con báo: \"Đến giờ rồi.\"",
+     "Con làm, bố mẹ đứng cạnh, chỉ vào bảng thay cho nói.",
+     "Đếm số lần phải nhắc.",
+     "Câu mẫu: \"Tuần này mình đúng giờ ... tối. Mai thử thêm một tối nhé.\""
+    ]
+   },
+   "xem_lai": "Hỏi con: \"Bảng của mình cần đổi gì không?\"",
+   "viec_ve_nha": "Sửa đúng một chỗ trên bảng hoặc giờ bắt đầu.",
+   "hay_nham": "Bắt đầu muộn rồi hối con. Sửa: đặt chuông cho người lớn trước giờ chuỗi 10 phút.",
+   "xong_khi": "Trong 7 tối có ít nhất 4 tối đúng giờ. Chưa được thì tuần sau làm tiếp chặng 1.",
+   "the_co": [],
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn: buổi nhìn lại, mốc 4 trong 7 tối; dựa trên cách tính tối đúng giờ của bài theo dõi trong app.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Giờ mẫu tắt đèn 20:30. Bố mẹ dán một chấm cho mỗi tối đúng giờ; con đếm chấm. Xem lúc 17:00, đừng xem sát giờ ngủ."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Giờ mẫu tắt đèn 20:45. Con tự đánh dấu, tự tính số giờ ngủ trung bình, tự đề nghị một điều muốn sửa."
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Cất máy, giảm đèn",
+   "muc_tieu": "Cả nhà cất màn hình trước giờ tắt đèn 60 phút.",
+   "khoi_dong": "Cả nhà chọn một \"chỗ ngủ\" cho điện thoại, ngoài phòng ngủ.",
+   "bai_moi": [
+    "Màn hình tắt ít nhất 30–60 phút trước giờ ngủ; nhà mình chọn 60.",
+    "Sau khi cất máy thì giảm đèn, nói nhỏ.",
+    "Phòng ngủ tối, yên, mát vừa phải.",
+    "Người lớn cũng cất máy khi làm cùng con."
+   ],
+   "luyen": {
+    "ten": "Chuông cất máy",
+    "lam": [
+     "Đặt chuông trước giờ tắt đèn 60 phút.",
+     "Báo trước 5 phút: \"Hết đoạn này mình cất máy.\"",
+     "Chuông kêu, mỗi người tự đặt máy vào chỗ.",
+     "Con chọn một việc êm: xếp hình, tô màu."
+    ]
+   },
+   "xem_lai": "Hỏi con: \"Tắt máy rồi, việc gì làm con thấy dễ chịu?\"",
+   "viec_ve_nha": "Con tự làm một hộp 3 món chơi êm cho buổi tối.",
+   "hay_nham": "Giật máy khỏi tay con. Sửa: báo trước, chờ hết đoạn rồi cất.",
+   "xong_khi": "Không còn màn hình trong giờ trước khi tắt đèn.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Sleep and young children, NHS: tránh màn hình 30–60 phút trước khi ngủ. Theo Bedtime routines, Sleep Foundation: giảm đèn, tắt màn hình. Theo KidsHealth, lớp 3–5: phòng tối, yên, mát. AI soạn: chuông, hộp.",
+    "link": [
+     {
+      "ten": "Sleep and young children, NHS",
+      "link": "https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/"
+     },
+     {
+      "ten": "Bedtime routines, Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine"
+     },
+     {
+      "ten": "KidsHealth, lớp 3–5",
+      "link": "https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Chuông 19:30. Bố mẹ cất máy cho con và đưa hộp đồ chơi êm."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Chuông 19:45. Con là người báo chuông cho cả nhà; bài tập cần máy thì làm trước giờ này."
+    }
+   ]
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Đọc sách và câu chúc ngủ ngon",
+   "muc_tieu": "Đèn tắt đúng sau số cuốn hoặc số trang đã hẹn.",
+   "khoi_dong": "Con chọn sách cho tối nay từ hai, ba cuốn để sẵn.",
+   "bai_moi": [
+    "Hẹn số cuốn trước khi mở sách.",
+    "Kết bằng việc giống nhau: một cái ôm, một câu.",
+    "Câu mẫu: \"Chúc con ngủ ngon. Bố mẹ ở ngay ngoài. Mai gặp con.\"",
+    "Có thể hỏi một chuyện trong ngày trước khi tắt đèn."
+   ],
+   "luyen": {
+    "ten": "Đọc rồi tắt",
+    "lam": [
+     "Đọc dưới đèn dịu, khoảng 10–15 phút.",
+     "Hỏi: \"Hôm nay có gì vui? Có gì làm con lo không?\"",
+     "Nói đúng câu chúc của nhà.",
+     "Tắt đèn và ra khỏi phòng nếu con đã quen ngủ riêng."
+    ]
+   },
+   "xem_lai": "Hỏi con: \"Con thích câu chúc nào?\"",
+   "viec_ve_nha": "Con tự đặt sách lên gối trước giờ chuỗi.",
+   "hay_nham": "Thêm \"một cuốn nữa\" mãi. Sửa: giơ số ngón tay bằng số cuốn đã hẹn.",
+   "xong_khi": "Ba tối liền đèn tắt sau đúng số cuốn đã hẹn.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Bedtime routines, Sleep Foundation: đọc sách, trò chuyện về ngày, ôm, cùng thứ tự. AI soạn: câu chúc, số phút đọc, số tối.",
+    "link": [
+     {
+      "ten": "Bedtime routines, Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "20:15 đọc 1–2 cuốn tranh; con lật trang. Ngồi cạnh đến khi xong câu chúc."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "20:30 con đọc một trang, bố mẹ đọc tiếp; hoặc con tự đọc 10 phút rồi gọi chúc ngủ ngon."
+    }
+   ]
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Khi con đòi thêm",
+   "muc_tieu": "Con biết tối nay được gọi thêm một lần và dùng thẻ cho lần đó.",
+   "khoi_dong": "Chơi đổi vai: con làm bố mẹ, thú bông xin thêm đủ thứ.",
+   "bai_moi": [
+    "Làm sẵn trước khi tắt đèn: đi vệ sinh, nước, thú bông, ôm.",
+    "Một thẻ đổi một lần ra khỏi phòng cho việc ngắn.",
+    "Hết thẻ thì đưa con về giường, nói ít, giọng bình thường.",
+    "Thẻ mới được thử với 4 bé 3 tuổi; chưa chắc hợp mọi con."
+   ],
+   "luyen": {
+    "ten": "Thẻ gọi thêm",
+    "lam": [
+     "Con trang trí một tấm thẻ.",
+     "Nói: \"Con có một thẻ. Đổi thẻ được một việc: uống nước hoặc ôm.\"",
+     "Diễn thử ban ngày: gọi, đưa thẻ, làm việc đó, nằm lại.",
+     "Lần gọi sau chỉ nói: \"Đến giờ ngủ rồi con,\" và dẫn về."
+    ]
+   },
+   "xem_lai": "Hỏi con: \"Con để thẻ ở đâu cho dễ thấy?\"",
+   "viec_ve_nha": "Tối nay dùng thẻ thật; sáng mai khen đúng việc con làm được.",
+   "hay_nham": "Lúc cho, lúc mắng. Sửa: tối nào cũng đáp giống nhau. Con sợ hay đau thì không áp dụng thẻ.",
+   "xong_khi": "Con nói được thẻ dùng khi nào và đổi thẻ đúng một lần trong buổi diễn thử.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Bedtime pass, Freeman 2006: thẻ một lần, đưa về giường không bàn cãi; chỉ thử trên 4 bé ba tuổi. AI soạn: lời mẫu, diễn thử.",
+    "link": [
+     {
+      "ten": "Bedtime pass, Freeman 2006",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1702334"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "20:25 làm sẵn mọi thứ, 20:30 tắt đèn. Từ 3 tuổi mới dùng thẻ; bé 2 tuổi chỉ cần bố mẹ đưa về và nhắc một câu giống nhau."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "20:40 làm sẵn mọi thứ, 20:45 tắt đèn. Con tự viết trên thẻ việc được đổi. Bố mẹ nói rõ đây là cách mới thử ở trẻ nhỏ hơn con."
+    }
+   ]
   },
   {
    "so": 8,
    "chang": 2,
-   "ten": "Kiểm tra chặng 2",
-   "muc_tieu": "Con đi hết phần từ cất máy đến đánh răng với ít lời nhắc.",
-   "khoi_dong": "Con kể lại các bước không nhìn bảng.",
+   "ten": "Nhìn lại chặng 2",
+   "muc_tieu": "Con đi từ cất máy đến tắt đèn với ít lời nhắc.",
+   "khoi_dong": "Con kể các việc buổi tối mà không nhìn bảng.",
    "bai_moi": [
-    "Nhắc bằng cách chỉ hình, không nói nhiều.",
-    "So tờ ghi tuần này với tuần đầu."
+    "Nhắc bằng cách chỉ hình, không giảng.",
+    "So tờ ghi tuần này với tuần đầu của chính con."
    ],
    "luyen": {
-    "ten": "Con dẫn đường",
+    "ten": "Đếm ba điều",
     "lam": [
-     "Con báo bước đầu tiên.",
-     "Con làm, bố mẹ đi cạnh.",
-     "Đếm số lần phải nhắc."
+     "Tối nay đếm số lần nhắc.",
+     "Đếm số lần con gọi sau khi tắt đèn.",
+     "Sáng mai hỏi con dậy thấy thế nào.",
+     "Câu mẫu: \"Bố mẹ thấy con tự cất máy. Con làm được thật.\""
     ]
    },
-   "xem_lai": "Tuần này con ngủ dậy thấy thế nào?",
-   "viec_ve_nha": "Dán thêm dấu cho những tối tắt máy đúng giờ.",
-   "hay_nham": "Thất vọng vì một tối lỡ nhịp. Sửa: tối sau làm lại như thường.",
-   "xong_khi": "Không quá 2 lần nhắc và ít nhất 5 trong 7 tối không màn hình.",
+   "xem_lai": "Hỏi con: \"Việc nào giờ con làm dễ hơn trước?\"",
+   "viec_ve_nha": "Bỏ một lời nhắc: để con tự làm việc con đã quen.",
+   "hay_nham": "Một tối lỡ nhịp thì bỏ luôn. Sửa: tối sau làm lại như thường, không nhắc chuyện cũ.",
+   "xong_khi": "Trong 7 tối có ít nhất 5 tối không màn hình trong 60 phút cuối. Chưa được thì ở lại chặng 2.",
    "the_co": [],
-   "kiem_tra": true
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "AI soạn: buổi nhìn lại và mốc 5 trong 7 tối.",
+    "link": []
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Mốc đếm: cất máy 19:30, tắt đèn 20:30. Bố mẹ đếm; khen ngay khi con làm xong một hình. Không đưa con xem con số."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Mốc đếm: cất máy 19:45, tắt đèn 20:45. Con tự đếm số lần được nhắc và đặt mục tiêu bớt một lần cho tuần sau."
+    }
+   ]
   },
   {
    "so": 9,
    "chang": 3,
-   "ten": "Sách và câu chào",
-   "muc_tieu": "Con biết sau số trang hoặc số cuốn đã hẹn là tắt đèn.",
-   "khoi_dong": "Con chọn sách cho tối nay.",
+   "ten": "Khi con sợ tối, gặp ác mộng",
+   "muc_tieu": "Con có hai cách tự trấn an và biết bố mẹ sẽ đến.",
+   "khoi_dong": "Ban ngày, cùng con vẽ điều con sợ khi tắt đèn.",
    "bai_moi": [
-    "Đọc khoảng 15 phút, hẹn trước số cuốn.",
-    "Kết bằng một cái ôm và một câu chào giống nhau mỗi tối."
+    "Nghe con, không cười, không bảo \"có gì mà sợ\".",
+    "Nói chuyện về nỗi sợ vào ban ngày, không phải lúc đã nằm.",
+    "Đèn ngủ nhỏ được; tránh phim, truyện đáng sợ.",
+    "Ác mộng: nói \"Con mơ thôi. Bố mẹ đây, con an toàn,\" rồi ôm."
    ],
    "luyen": {
-    "ten": "Đọc rồi tắt đèn",
+    "ten": "Hộp can đảm",
     "lam": [
-     "Đọc cùng con dưới đèn dịu.",
-     "Nói câu chào của nhà mình.",
-     "Tắt đèn. Từ 6 tuổi: con đọc một trang cho bố mẹ nghe."
+     "Con chọn một thú bông hoặc vật ôm khi ngủ.",
+     "Tập thở: hít vào, thở ra chậm 5 lần, tay đặt lên bụng.",
+     "Hẹn: \"5 phút nữa bố mẹ vào xem con.\" Rồi vào đúng hẹn.",
+     "Lần sau nhìn lại sau 10 phút."
     ]
    },
-   "xem_lai": "Câu chào nào con thích?",
-   "viec_ve_nha": "Tối mai con tự đặt sách lên gối.",
-   "hay_nham": "Thêm \"một cuốn nữa\" mãi. Sửa: hẹn số cuốn trước khi mở sách.",
-   "xong_khi": "Đèn tắt sau đúng số cuốn đã hẹn.",
-   "the_co": []
+   "xem_lai": "Hỏi con: \"Khi sợ, con làm gì trước, rồi gọi ai?\"",
+   "viec_ve_nha": "Ban ngày tập thở cùng con 2 phút.",
+   "hay_nham": "Ngủ cùng con mỗi khi con sợ. Sửa: ngồi gần tới khi con yên, không làm nhiều tối liền.",
+   "xong_khi": "Con làm được 5 hơi thở chậm và nói được \"sợ thì con gọi, bố mẹ đến\".",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Nighttime fears, Seattle Children's: nghe, vật ôm, đèn, thở, vào xem theo hẹn. Theo Nightmares, Raising Children Network: lời trấn an khi ác mộng.",
+    "link": [
+     {
+      "ten": "Nighttime fears, Seattle Children's",
+      "link": "https://www.seattlechildrens.org/pe/sleep-medicine/nighttime-fears/"
+     },
+     {
+      "ten": "Nightmares, Raising Children Network",
+      "link": "https://raisingchildren.net.au/school-age/sleep/night-time-problems/nightmares"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Sau 20:30, vào xem lúc 20:35. Soi gầm giường cùng con một lần. Có thể xịt \"bình đuổi ma\" chứa nước lã nếu con thích."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Sau 20:45, vào xem lúc 20:50. Con tự nghĩ một đoạn kết khác cho giấc mơ, kể vào ban ngày; hỏi chuyện trường, bạn, video gần đây."
+    }
+   ]
   },
   {
    "so": 10,
    "chang": 3,
-   "ten": "Khi con cứ gọi hay dậy",
-   "muc_tieu": "Con biết trước điều gì được làm sau khi tắt đèn.",
-   "khoi_dong": "Chơi thú bông xin thêm đủ thứ trước khi ngủ.",
+   "ten": "Khi con dậy giữa đêm",
+   "muc_tieu": "Cả nhà thống nhất một cách đáp khi con thức giấc.",
+   "khoi_dong": "Hai người lớn nói với nhau: đêm nay ai đáp con.",
    "bai_moi": [
-    "Lo sẵn nước, đi vệ sinh, thú bông trước khi tắt đèn.",
-    "Con dậy thì đưa về giường, nói ít, giọng bình thường.",
-    "Con sợ thật thì ở lại trấn an, không bỏ mặc."
+    "Con dậy đi ra thì dẫn về giường, ít lời, không bật đèn sáng.",
+    "Câu mẫu: \"Còn đang đêm. Con nằm xuống ngủ tiếp nhé.\"",
+    "Con sợ, đau, ốm thì ở lại chăm con, không áp dụng câu trên.",
+    "Cơn hoảng khi ngủ (la hét, không nhận ra ai): không đánh thức, giữ con khỏi va đập, chờ."
    ],
    "luyen": {
-    "ten": "Thẻ gọi một lần",
+    "ten": "Diễn tập ban ngày",
     "lam": [
-     "Làm một thẻ \"gọi thêm một lần\".",
-     "Thử: con đưa thẻ, bố mẹ vào một lát rồi ra.",
-     "Hỏi con điều gì làm con lo. Từ 6 tuổi: con ghi điều lo ra giấy."
+     "Con giả dậy, đi ra khỏi phòng.",
+     "Bố mẹ dẫn về, nói đúng câu mẫu, rồi ra.",
+     "Đổi vai để con dẫn thú bông về giường.",
+     "Viết câu mẫu dán cạnh giường người lớn."
     ]
    },
-   "xem_lai": "Trước khi tắt đèn con cần gì nữa?",
-   "viec_ve_nha": "Cùng soát danh sách cần trước khi tắt đèn.",
-   "hay_nham": "Lúc cho lúc mắng. Sửa: đáp lại giống nhau mỗi tối.",
-   "xong_khi": "Con biết cách dùng thẻ và chỗ để thẻ.",
-   "the_co": []
+   "xem_lai": "Hỏi con: \"Đêm tỉnh dậy, con làm gì được mà không cần gọi?\"",
+   "viec_ve_nha": "Ghi vào tờ: đêm qua dậy mấy lần, khoảng mấy giờ.",
+   "hay_nham": "Nửa đêm mở máy hoặc cho ăn để con yên. Sửa: giữ đêm thật \"chán\": tối, ít nói.",
+   "xong_khi": "Người lớn trong nhà nói được cùng một câu và cùng một cách làm.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Sleep and young children, NHS: đưa con về giường ít ồn ào, đều đặn, để đèn tắt. Theo Night terrors, NHS: không đánh thức khi hoảng. AI soạn: diễn tập.",
+    "link": [
+     {
+      "ten": "Sleep and young children, NHS",
+      "link": "https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/"
+     },
+     {
+      "ten": "Night terrors, NHS",
+      "link": "https://www.nhs.uk/conditions/night-terrors/"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Đêm giữa 20:30 và 6:30: Dẫn hoặc bế con về, đắp chăn, nói đúng một câu. Chuẩn bị bỉm, nước sẵn nếu cần."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Đêm giữa 20:45 và 6:15: Con tự đi vệ sinh theo đèn nhỏ rồi về nằm; tỉnh lâu thì thở chậm, không lấy máy."
+    }
+   ]
   },
   {
    "so": 11,
    "chang": 3,
-   "ten": "Tối khác thường",
-   "muc_tieu": "Con giữ được vài bước chính khi đi xa hoặc có khách.",
-   "khoi_dong": "Con đoán tối nào khó đi ngủ đúng giờ.",
+   "ten": "Cuối tuần, lễ, đi xa",
+   "muc_tieu": "Nhà giữ giờ ngủ, giờ dậy không lệch quá một tiếng trong ngày nghỉ.",
+   "khoi_dong": "Cùng xem lịch: tối nào sắp tới có khách, đi chơi, đi xa?",
    "bai_moi": [
-    "Giữ ba bước gọn: đánh răng, đọc sách, tắt đèn.",
-    "Hôm sau quay lại giờ thường."
+    "Giờ dậy ngày nghỉ không muộn hơn ngày thường quá một tiếng.",
+    "Giờ lên giường cũng giữ trong khoảng một tiếng.",
+    "Đi xa: giữ ba việc: đánh răng, đọc sách, tắt đèn.",
+    "Câu mẫu: \"Tối nay muộn hơn chút, nhưng mình vẫn có sách.\""
    ],
    "luyen": {
-    "ten": "Chuỗi mang theo",
+    "ten": "Túi đi ngủ",
     "lam": [
-     "Con chọn 3 hình quan trọng nhất.",
-     "Bỏ hình, bàn chải, một cuốn sách vào túi.",
-     "Làm thử chuỗi gọn ở phòng khác."
+     "Con bỏ bàn chải, một cuốn sách, vật ôm vào túi.",
+     "Gỡ hoặc chụp ba hình quan trọng của bảng.",
+     "Làm thử chuỗi ngắn ở một phòng khác.",
+     "Hẹn trước giờ dậy sáng chủ nhật."
     ]
    },
-   "xem_lai": "Đi xa thì con mang gì theo?",
-   "viec_ve_nha": "Cất túi buổi tối vào chỗ dễ lấy.",
-   "hay_nham": "Bỏ hẳn nếp suốt kỳ nghỉ. Sửa: giữ chuỗi gọn dù ngủ muộn hơn.",
-   "xong_khi": "Túi đủ đồ, con làm được 3 bước.",
-   "the_co": []
+   "xem_lai": "Hỏi con: \"Ngủ ở nhà ông bà, con cần mang gì?\"",
+   "viec_ve_nha": "Cuối tuần này ghi giờ dậy hai sáng và so với ngày thường.",
+   "hay_nham": "Để con ngủ bù đến trưa. Sửa: đánh thức trong vòng một tiếng so với ngày thường.",
+   "xong_khi": "Hai sáng cuối tuần con dậy lệch không quá một tiếng.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Bedtime routines, Sleep Foundation: không ngủ nướng quá một tiếng. Theo Sleep tips, Sleep Health Foundation: giờ ngủ, giờ dậy lệch không quá một tiếng. AI soạn: túi đi ngủ.",
+    "link": [
+     {
+      "ten": "Bedtime routines, Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine"
+     },
+     {
+      "ten": "Sleep tips, Sleep Health Foundation",
+      "link": "https://www.sleephealthfoundation.org.au/sleep-tips-for-children.html"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Ngày nghỉ mẫu: tắt đèn chậm nhất 21:30, dậy chậm nhất 7:30; giấc trưa vẫn đúng giờ."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Ngày nghỉ mẫu: tắt đèn chậm nhất 21:45, dậy chậm nhất 7:15; con tự xếp túi."
+    }
+   ]
   },
   {
    "so": 12,
    "chang": 3,
-   "ten": "Kiểm tra cuối cấp",
-   "muc_tieu": "Cả nhà nhìn lại giấc ngủ sau các tuần làm nếp.",
-   "khoi_dong": "Mở tờ ghi tuần đầu và tuần này.",
+   "ten": "Khi con ốm",
+   "muc_tieu": "Nhà biết việc nào giữ, việc nào nới khi con ốm, và cách quay lại.",
+   "khoi_dong": "Hỏi con: \"Lần ốm trước, điều gì làm con dễ chịu?\"",
    "bai_moi": [
-    "Đếm số tối đúng giờ trong 4 tuần gần nhất.",
-    "Giữ điều đang ổn, chỉ sửa một điều."
+    "Ốm vẫn giữ chuỗi quen, làm nhẹ và ngắn lại.",
+    "Được nới: thêm ôm, ngồi cạnh lâu hơn, dậy đêm thì đến ngay.",
+    "Khỏi rồi, có thể vài ngày con mới về nếp cũ.",
+    "Khó ngủ vì đau, ho, khó chịu kéo dài: hỏi bác sĩ."
+   ],
+   "luyen": {
+    "ten": "Chuỗi lúc ốm",
+    "lam": [
+     "Chọn ba việc: lau người, đánh răng, nghe đọc.",
+     "Câu mẫu: \"Con đang mệt, mình làm ít thôi. Bố mẹ ở đây.\"",
+     "Vẽ hình \"ngày ốm\" đính cạnh bảng.",
+     "Hẹn ngày quay lại: \"Hết ốm, mình về bảng cũ.\""
+    ]
+   },
+   "xem_lai": "Hỏi con: \"Ốm thì con muốn nghe truyện gì?\"",
+   "viec_ve_nha": "Để một cuốn sách nhẹ nhàng riêng cho ngày ốm.",
+   "hay_nham": "Khỏi ốm vẫn giữ mọi nới lỏng. Sửa: bớt dần trong vài ngày, nói trước cho con.",
+   "xong_khi": "Nhà viết được ba việc giữ và ngày sẽ quay lại nếp.",
+   "the_co": [],
+   "nguon_buoi": {
+    "chu": "Theo Sleeping while sick, Children's Wisconsin: giữ nếp, nới khi cần, vài ngày mới về nếp. Theo Sleep Health Foundation: hỏi bác sĩ. AI soạn: lời mẫu.",
+    "link": [
+     {
+      "ten": "Sleeping while sick, Children's Wisconsin",
+      "link": "https://childrenswi.org/at-every-turn/stories/sleeping-while-sick"
+     },
+     {
+      "ten": "Sleep Health Foundation",
+      "link": "https://www.sleephealthfoundation.org.au/sleep-tips-for-children.html"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Giờ mẫu: có thể tắt đèn sớm 19:30, ngủ trưa thêm; bố mẹ theo dõi con trong đêm."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Giờ mẫu: tắt đèn 20:15; con nói được chỗ đau; không xem máy trên giường dù đang mệt."
+    }
+   ]
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Nhìn lại cả cấp: 4 tuần",
+   "muc_tieu": "Nhà đếm được số tối đúng giờ trong 28 tối và chọn một điều giữ, một điều sửa.",
+   "khoi_dong": "Mở tờ ghi tuần đầu và 4 tuần gần nhất.",
+   "bai_moi": [
+    "Mốc của app: 24 trong 28 tối lên giường lệch không quá 30 phút.",
+    "Chưa đạt thì xem vướng chỗ nào, không phạt con."
    ],
    "luyen": {
     "ten": "Tối con tự lo",
     "lam": [
      "Con tự bắt đầu khi chuông kêu.",
      "Con đi hết chuỗi, bố mẹ vào phần sách.",
-     "Cùng đếm dấu và chọn một điều cần sửa."
+     "Cùng đếm số tối đúng giờ.",
+     "Câu mẫu: \"Nhà mình giữ điều gì? Sửa một điều gì?\""
     ]
    },
-   "xem_lai": "Con thấy điều gì giúp con dễ ngủ?",
-   "viec_ve_nha": "Sửa bảng hình theo điều đã chọn.",
-   "hay_nham": "Thưởng bằng việc thức khuya. Sửa: thưởng bằng thêm một cuốn sách vào tối không đi học sớm, trong giờ hẹn.",
-   "xong_khi": "Có ít nhất 24 tối trong 28 tối đúng giờ, hoặc biết rõ điều còn vướng.",
+   "xem_lai": "Hỏi con: \"Điều gì giúp con dễ ngủ nhất?\"",
+   "viec_ve_nha": "Vẽ lại bảng theo điều đã chọn. Nghỉ ghi tờ nếu mọi việc đã ổn.",
+   "hay_nham": "Thưởng bằng thức khuya. Sửa: thưởng cho con chọn sách hoặc câu chúc, vẫn đúng giờ.",
+   "xong_khi": "Đạt 24 trên 28 tối, hoặc viết rõ điều còn vướng và cách thử tiếp.",
    "the_co": [],
-   "kiem_tra": true
+   "kiem_tra": true,
+   "nguon_buoi": {
+    "chu": "Theo KidsHealth, lớp 3–5: xem lại nhật ký, lập kế hoạch ngủ. AI soạn: mốc 24 trên 28 tối (đề xuất nội bộ của app).",
+    "link": [
+     {
+      "ten": "KidsHealth, lớp 3–5",
+      "link": "https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf"
+     }
+    ]
+   },
+   "theo_tuoi": [
+    {
+     "tu": 2,
+     "den": 5,
+     "lam": "Giờ mẫu 20:30 đến 6:30. Bố mẹ đếm và kể lại bằng hình; bé 2 tuổi chỉ cần quen chuỗi, không xét số tối."
+    },
+    {
+     "tu": 6,
+     "den": 10,
+     "lam": "Giờ mẫu 20:45 đến 6:15. Con tự trình bày tờ ghi cho cả nhà và viết kế hoạch một dòng cho tháng sau."
+    }
+   ]
   }
  ],
  "khoa_hoc": [
   {
-   "ten": "Bedtime routines, The Sleep Charity (Anh)",
+   "ten": "Bedtime routines, Sleep Foundation",
    "vai_tro": "chinh",
-   "link": "https://thesleepcharity.org.uk/children/bedtime-routines/",
-   "lay_gi": "Thứ tự: viết chuỗi, giữ giờ, tắt màn hình, giảm đèn, việc êm, tắm, kể chuyện."
+   "link": "https://www.sleepfoundation.org/children-and-sleep/bedtime-routine",
+   "lay_gi": "Không phải khóa chia buổi. Lấy việc trong nếp, độ dài, dời giờ, ngày nghỉ."
   },
   {
-   "ten": "A nightly bedtime routine, nghiên cứu Mindell và cộng sự",
+   "ten": "A nightly bedtime routine, Mindell 2009",
    "vai_tro": "doi_chieu",
    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894",
-   "lay_gi": "Một tuần ghi như thường rồi hai tuần làm chuỗi cố định."
+   "lay_gi": "Chuỗi cố định, thử ba tuần, 7–36 tháng."
   },
   {
-   "ten": "Brush, Book, Bed, Viện Hàn lâm Nhi khoa Mỹ",
+   "ten": "Human Body: Sleep, KidsHealth in the Classroom",
    "vai_tro": "doi_chieu",
-   "link": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
-   "lay_gi": "Đánh răng, đọc sách, giờ ngủ cố định, dời sớm từng 15–20 phút."
+   "link": "https://classroom.kidshealth.org/classroom/3to5/body/functions/sleep.pdf",
+   "lay_gi": "Lớp 3–5: nhật ký giấc ngủ, thói quen giúp ngủ; dùng cho 6–10 tuổi."
   }
  ],
  "nguon_khac": [
   {
-   "ten": "Số giờ ngủ cho trẻ, đồng thuận AASM",
+   "ten": "Bedtime routines and sleep in young children, Mindell 2015",
+   "link": "https://socsci3.tau.ac.il/clinic/articles/Mindell%202015%20-%20bedtime%20routines.pdf"
+  },
+  {
+   "ten": "Đồng thuận số giờ ngủ, AASM 2016",
    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308"
   },
   {
-   "ten": "Thói quen ngủ lành mạnh, HealthyChildren",
-   "link": "https://healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx"
+   "ten": "Sleep and young children, NHS",
+   "link": "https://www.nhs.uk/conditions/baby/health/sleep-and-young-children/"
+  },
+  {
+   "ten": "Night terrors, NHS",
+   "link": "https://www.nhs.uk/conditions/night-terrors/"
+  },
+  {
+   "ten": "Sleep tips for children, Sleep Health Foundation",
+   "link": "https://www.sleephealthfoundation.org.au/sleep-tips-for-children.html"
+  },
+  {
+   "ten": "Bedtime pass, Freeman 2006",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1702334"
+  },
+  {
+   "ten": "Nighttime fears, Seattle Children's",
+   "link": "https://www.seattlechildrens.org/pe/sleep-medicine/nighttime-fears/"
+  },
+  {
+   "ten": "Nightmares, Raising Children Network",
+   "link": "https://raisingchildren.net.au/school-age/sleep/night-time-problems/nightmares"
+  },
+  {
+   "ten": "Sleeping while sick, Children's Wisconsin",
+   "link": "https://childrenswi.org/at-every-turn/stories/sleeping-while-sick"
   }
  ],
- "ai_soan": "Cách chia buổi, trò khởi động, thẻ gọi, túi đi xa, mốc mỗi chặng, số phút. Mốc 24 trên 28 tối là đề xuất nội bộ trong kho.",
+ "ai_soan": "Cách chia buổi, lời nói mẫu, giờ mẫu theo tuổi, bảng hình, tờ ghi, diễn tập, số lần nhắc, mốc 4 và 5 trong 7 tối, mốc 24 trên 28 tối.",
  "nguoi_soan": "AI",
  "khung_trang_thai": "nhap",
  "trang_thai": "nhap",
  "an_toan": {
   "luon_nho": [
-   "Không để con một mình khi tắm. Thử nước trước, nước ấm vừa.",
-   "Điện thoại, máy tính bảng, tivi ra khỏi phòng ngủ.",
-   "Đánh răng rồi thì không ăn, không uống sữa hay nước ngọt nữa.",
-   "Đèn ngủ, dây sạc, quạt để xa giường, không phủ vải lên đèn.",
-   "Không dọa ma, không lấy việc đi ngủ làm hình phạt."
+   "Không để con nhỏ một mình khi tắm. Thử nước trước khi cho con vào.",
+   "Đèn ngủ, dây sạc, quạt để xa giường. Không phủ vải lên đèn.",
+   "Không dọa ma, không lấy việc đi ngủ làm hình phạt.",
+   "Không khóa cửa nhốt con trong phòng.",
+   "Con sợ, đau, ốm thì đến với con ngay, mọi quy ước về thẻ tạm dừng."
   ],
   "dung_khi": [
-   "Con khó thở, tím tái hoặc gọi không dậy: gọi 115.",
-   "Con ngáy to, ngừng thở từng lúc, buồn ngủ nhiều ban ngày: đưa đi khám.",
-   "Con sợ hãi, mất ngủ nhiều tuần hoặc nói muốn làm đau mình: ở bên con, đưa gặp người có chuyên môn ngay."
+   "Con khó thở, tím tái, co giật hoặc gọi không dậy: gọi 115.",
+   "Con ngáy to, thở ngắt quãng, ban ngày buồn ngủ nhiều: đưa đi khám.",
+   "Ác mộng xảy ra thường xuyên, sau một chuyện đáng sợ, hoặc ban ngày con cũng lo nhiều: đưa đi khám.",
+   "Con mất ngủ nhiều tuần hoặc nói muốn làm đau mình: ở bên con, đưa gặp người có chuyên môn ngay."
   ],
-  "ghi_chu": "Không dùng thuốc hay thực phẩm giúp ngủ khi chưa hỏi bác sĩ. Con ngáy to, thở ngắt quãng khi ngủ thì đưa đi khám."
+  "ghi_chu": "Không cho con dùng thuốc hay đồ uống giúp ngủ khi chưa hỏi bác sĩ. Con ngáy to, ngừng thở từng lúc khi ngủ thì đưa đi khám."
  },
- "kiem_nguon": "Khóa chính chỉ liệt kê các bước đi ngủ, không chia buổi, không ghi tuổi. Nghiên cứu ba tuần chỉ áp dụng cho 7–36 tháng. Số giờ ngủ lấy từ đồng thuận của hội y học giấc ngủ Mỹ. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+ "kiem_nguon": "Không có khóa chia buổi cho nếp đi ngủ ở nhà. Thứ tự và cách làm dựa vào hướng dẫn của Sleep Foundation, NHS và các bệnh viện nhi. Số giờ ngủ theo AASM 2016. KidsHealth lớp 3–5 chỉ có nhật ký ngủ và một hoạt động thói quen. Nghiên cứu của Mindell do công ty Johnson & Johnson tài trợ. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.",
+ "muc_nguon": "huong_dan",
+ "chua_du_tot": [
+  "Không có khóa chia buổi; thứ tự 13 buổi là AI sắp xếp.",
+  "Bằng chứng về nếp chủ yếu do mẹ kể, trẻ dưới 6 tuổi, hãng tài trợ.",
+  "Trẻ 6–10 tuổi chưa có nghiên cứu trực tiếp về nếp đi ngủ.",
+  "Thẻ gọi thêm chỉ thử trên 4 bé ba tuổi; cần người chuyên môn xem.",
+  "Giờ mẫu là ví dụ theo giờ dậy 6:15–6:30; nhà đi học giờ khác phải tính lại."
+ ]
 }

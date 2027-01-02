@@ -17,6 +17,7 @@ Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua,
 - Mỗi giáo án (trừ cờ vua) có mục `An toàn`: một ghi chú chính, `Luôn nhớ`, `Dừng lại khi`. Môn có huấn luyện viên thì ghi phần nào chỉ tập ở lớp.
 - Mỗi chặng có `Xong chặng khi`. Mỗi buổi có `Việc về nhà` (cờ vua dùng `Câu đố về nhà`).
 - Mục Nguồn có `Kiểm nguồn`: khóa chính có gì, thiếu gì, ai đã mở lại. Chưa tìm được khóa chia buổi thì nói thẳng ở đây.
+- **Bản chi tiết (D-138):** ngay sau `Xong khi`, mỗi buổi có `**Nguồn buổi:**` (bắt đầu bằng "Theo [tên bài](link)" hoặc "AI soạn") và `**Theo tuổi:**` (mỗi nhóm tuổi một dòng, làm khác nhau thật). Mục Nguồn có `**Mức nguồn:**` và danh sách `**Chưa đủ tốt:**`. Ba mức: `Theo khóa` (ít nhất 70% số buổi có bài tương ứng đã đọc), `Theo hướng dẫn` (tổ chức uy tín, nghiên cứu, không có khóa chia buổi), `AI soạn là chính`. Mỗi nhóm tuổi nên có nguồn đúng tuổi, ghép 2–3 khóa là bình thường.
 
 ## Bước 3. Chỉnh thời gian trong kho
 
@@ -57,7 +58,8 @@ Bài test mới: chép một file cùng loại trong `assessment/` (xem cột Lo
 | `thoi_gian` | Theo tuổi: phút một buổi, phút ít nhất, tuần mỗi chặng, buổi học và buổi chơi mỗi tuần. Thuật toán đọc trường này (QD-93) |
 | `an_toan` | `ghi_chu`, `luon_nho`, `dung_khi` |
 | `chang` | Các chặng; khi đã duyệt thì khớp 1–1 với giai đoạn trong kho |
-| `buoi` | Nội dung từng buổi. Hiển thị mỗi buổi một tab, sau tab Tổng quan |
+| `buoi` | Nội dung từng buổi. Hiển thị mỗi buổi một tab, sau tab Tổng quan. Bản chi tiết có thêm `theo_tuoi` (`tu`, `den`, `lam`) và `nguon_buoi` (`chu`, `link`) |
+| `muc_nguon`, `chua_du_tot` | Chỉ có ở bản chi tiết: `khoa`, `huong_dan` hoặc `ai`; danh sách chỗ còn yếu. Dùng để duyệt, không hiện cho phụ huynh |
 | `khoa_hoc`, `nguon_khac`, `kiem_nguon` | Nguồn, lấy gì từ nguồn đó, đã kiểm tới đâu |
 
 Kiểm: `python3 ai-data-gen/kiem-giao-an.py` (chạy trong CI).

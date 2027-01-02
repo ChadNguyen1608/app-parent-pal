@@ -49,16 +49,17 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 ## An toàn
 
-**Ghi chú:** Giáo án này do AI soạn, cần người có chuyên môn y tế xem trước khi phát hành. Con nên học lớp có người hướng dẫn; ép tim và ép bụng khi hóc chỉ học ở lớp, trên hình nộm.
+**Ghi chú:** Giáo án do AI soạn, cần người có chuyên môn y tế xem trước khi phát hành. Con nên học lớp có người hướng dẫn; ép tim và ép bụng khi hóc chỉ tập ở lớp, trên hình nộm.
 
 ### Luôn nhớ
 
 - Giữ mình an toàn trước. Có xe cộ, điện, lửa, nước sâu, khói thì không lại gần, gọi người lớn.
 - Con là người gọi giúp, không thay người lớn hay nhân viên y tế. Cấp cứu ở Việt Nam gọi 115.
 - Khi tập không bấm gọi số thật. Dùng điện thoại đồ chơi hoặc hình vẽ.
-- Không ép ngực, ép bụng, hà hơi hay đánh mạnh lên người thật khi tập.
-- Không chạm máu của người khác bằng tay trần; dùng găng hoặc túi ni lông sạch.
-- Không cho con dùng thuốc thật để tập. Không cho xem ảnh máu me.
+- Không ép ngực, ép bụng, thổi ngạt hay vỗ mạnh lên người thật khi tập.
+- Không chạm máu người khác bằng tay trần; dùng găng hoặc túi ni lông sạch.
+- Không cho con dùng thuốc, bút tiêm hay ống xịt thật để tập. Không cho trẻ dưới 10 tuổi xem ảnh máu me.
+- Không xuống nước cứu người.
 
 ### Dừng lại khi
 
@@ -69,24 +70,24 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 ## Thời gian
 
-**Qua sớm:** Con làm đúng buổi kiểm tra thì sang chặng sau. Sau cấp này, ôn lại mỗi 3 đến 6 tháng.
+**Qua sớm:** Con làm đúng buổi kiểm tra thì sang chặng sau. Xong cấp này, ôn lại mỗi 3 đến 6 tháng.
 
 ### Theo tuổi
 
 | Tuổi | Phút một buổi | Phút ít nhất | Tuần mỗi chặng | Buổi học mỗi tuần | Buổi chơi mỗi tuần | Ghi chú |
 |---|---|---|---|---|---|---|
-| 8–10 | 45 | 30 | 8 | 1 | 0 | Nói ít, đóng vai nhiều. Có thể chia buổi làm hai lần. |
-| 11–14 | 45 | 30 | 6 | 1 | 0 | Làm thêm phần "Từ 11 tuổi". |
-| 15–18 | 50 | 35 | 6 | 1 | 0 | Nên đăng ký thêm lớp có chứng nhận, học ép tim. |
+| 8–10 | 30 | 20 | 8 | 1 | 0 | Chỉ nhận ra, gọi giúp và việc đơn giản. Đóng vai nhiều, nói ít. |
+| 11–14 | 40 | 25 | 8 | 1 | 0 | Thêm thứ tự xử lý đầy đủ. Từ 12 tuổi nên học lớp ép tim. |
+| 15–18 | 45 | 30 | 8 | 1 | 0 | Đăng ký lớp có chứng nhận, học ép tim và xử lý hóc trên hình nộm. |
 
 ### Một buổi gồm
 
 | Phần | 8–10 tuổi | 11–14 tuổi | 15–18 tuổi |
 |---|---|---|---|
-| Khởi động | 7 | 5 | 5 |
-| Bài mới | 10 | 12 | 15 |
-| Luyện tập đóng vai | 20 | 20 | 22 |
-| Xem lại | 8 | 8 | 8 |
+| Khởi động | 5 | 5 | 5 |
+| Bài mới | 7 | 10 | 12 |
+| Luyện tập đóng vai | 13 | 18 | 20 |
+| Xem lại | 5 | 7 | 8 |
 
 ## Chặng 1. An toàn trước, gọi đúng người
 
@@ -94,35 +95,43 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Mục tiêu:** Con chỉ ra chỗ nguy hiểm, gọi người lớn, đóng vai gọi 115 và giúp người lên cơn hen.
 
-**Buổi chơi:** Không bắt buộc. Nếu con thích: chơi "phóng viên 115", con hỏi và trả lời nơi ở, chuyện gì, ai bị.
+**Buổi chơi:** Không bắt buộc. Nếu con thích: chơi "tổng đài", con hỏi và trả lời ở đâu, chuyện gì, ai bị.
 
 **Xong chặng khi:** Con đóng vai gọi 115 nói đủ 3 ý: ở đâu, chuyện gì, ai bị.
 
 ### Buổi 1. Chuyện nào cần gọi giúp
 
-**Mục tiêu:** Con xếp đúng ít nhất 5 trong 6 tình huống vào "gọi ngay" hoặc "báo bố mẹ".
+**Mục tiêu:** Con xếp đúng ít nhất 5 trong 6 chuyện vào "gọi ngay" hoặc "báo bố mẹ".
 
 **Khởi động:** Bố mẹ hỏi: "Lần gần nhất con bị đau, ai đã giúp con?"
 
 **Bài mới:**
 
-- Sơ cứu là giúp lúc đầu, trong khi chờ người lớn hoặc y tế.
+- Sơ cứu là giúp lúc đầu, trong khi chờ người lớn hoặc nhân viên y tế.
 - Gọi ngay: không đáp, khó thở, máu chảy nhiều, đập đầu rồi lơ mơ.
 - Chuyện nhỏ cũng báo bố mẹ.
 
 **Luyện tập: Hai cái hộp**
 
-1. Viết 6 tình huống gần nhà lên giấy.
-2. Con bỏ từng tờ vào hộp "Gọi ngay" hoặc "Báo bố mẹ".
-3. Cùng xem lại tờ nào còn phân vân; phân vân thì gọi người lớn.
+1. Viết 6 chuyện gần nhà lên 6 mảnh giấy.
+2. Con bỏ từng mảnh vào hộp "Gọi ngay" hoặc "Báo bố mẹ".
+3. Cùng xem lại mảnh còn phân vân; phân vân thì gọi người lớn.
 
 **Xem lại:** Không chắc nặng hay nhẹ thì con làm gì?
 
 **Việc về nhà:** Con kể tên 3 người lớn gần nhà có thể nhờ.
 
-**Hay nhầm:** Nghĩ chuyện không chảy máu là nhẹ. Sửa: không đáp hoặc khó thở cũng phải gọi ngay.
+**Hay nhầm:** Nghĩ không chảy máu là nhẹ. Sửa: không đáp hoặc khó thở cũng phải gọi ngay.
 
-**Xong khi:** Con xếp đúng 5 trong 6 tình huống.
+**Xong khi:** Con xếp đúng 5 trong 6 chuyện.
+
+**Nguồn buổi:** Theo [First Aid Champions, chuỗi tiểu học](https://firstaidchampions.redcross.org.uk/media/djanzje0/primary-teacher-sequence_first-aid-champions-1.pdf): mở đầu bằng vì sao cần sơ cứu. Trò hai hộp là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Dùng 6 mảnh có hình vẽ, không có hình máu; con chỉ cần chọn hộp.
+- 11–14 tuổi: Con nói thêm lý do và dấu hiệu nào làm chuyện nhẹ thành nặng.
+- 15–18 tuổi: Con tự viết 6 chuyện ở trường, ngoài đường và nói ai cần làm gì.
 
 ### Buổi 2. Nhìn quanh trước khi lại gần
 
@@ -133,14 +142,14 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 **Bài mới:**
 
 - Dừng, nhìn, nghe rồi mới bước tới.
-- Có điện, lửa, khói, xe, nước sâu thì đứng xa và gọi người lớn.
-- Không biết chắc người lớn đó là ai thì tìm người con tin cậy.
+- Có điện, lửa, khói, xe, nước thì đứng xa và gọi người lớn.
+- Chỉ giúp khi có người lớn con tin cậy ở cùng hoặc đã được gọi.
 
 **Luyện tập: Thám tử nguy hiểm**
 
-1. Đi một vòng nhà, con chỉ chỗ dễ bỏng, ngã, giật điện.
-2. Đóng vai: thú bông nằm cạnh dây điện đồ chơi, con làm gì?
-3. Từ 11 tuổi: thêm cảnh tai nạn xe, nói chỗ mình sẽ đứng.
+1. Đi một vòng bếp và nhà tắm, con chỉ chỗ dễ bỏng, ngã, giật điện.
+2. Thú bông nằm cạnh dây điện đồ chơi, con nói mình đứng đâu.
+3. Với mỗi chỗ nguy, con nói một cách làm cho an toàn.
 
 **Xem lại:** Vì sao không chạy ngay tới người bị nạn?
 
@@ -148,50 +157,66 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Hay nhầm:** Vội chạm vào người đang bị điện giật. Sửa: đứng xa, hô người lớn ngắt điện.
 
-**Xong khi:** Con nêu được 3 mối nguy và nói cách tránh.
+**Xong khi:** Con nêu được 3 mối nguy và cách tránh.
+
+**Nguồn buổi:** Theo [First Aid Champions, phần an toàn tiểu học](https://firstaidchampions.redcross.org.uk/primary/safety/): giữ mình an toàn, tìm mối nguy trong bếp, đi cùng người lớn tin cậy. Trò đèn đỏ là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Chỉ trong nhà, tìm 3 chỗ nguy; luôn có bố mẹ đi cạnh.
+- 11–14 tuổi: Thêm cảnh tai nạn xe trên tranh, con chọn chỗ đứng và người cần gọi.
+- 15–18 tuổi: Con đánh giá một đoạn đường quen: xe, đèn, chỗ đứng chờ, cách báo hiệu.
 
 ### Buổi 3. Gọi người lớn và gọi 115
 
 **Mục tiêu:** Con đóng vai gọi 115, nói đủ nơi, chuyện và người.
 
-**Khởi động:** Con đọc địa chỉ nhà và số điện thoại của bố mẹ, chỉ trong nhà.
+**Khởi động:** Con đọc địa chỉ nhà và số điện thoại của bố mẹ.
 
 **Bài mới:**
 
-- Hô to "Cứu với!" và chỉ đích danh người nhờ gọi.
-- Nói: tôi ở đâu, có chuyện gì, ai bị, còn tỉnh và thở không.
-- Không cúp máy trước, làm theo người trực dặn; bật loa ngoài nếu được.
+- Hô to và chỉ đích danh người mình nhờ gọi.
+- Nói: ở đâu, chuyện gì, ai bị, còn tỉnh và thở không.
+- Giữ máy, làm theo người trực dặn; bật loa ngoài nếu được.
 
-**Luyện tập: Tổng đài tại nhà (không bấm số thật)**
+**Luyện tập: Tổng đài tại nhà**
 
-1. Bố mẹ đóng người trực, hỏi từng câu.
+1. Bố mẹ đóng người trực, hỏi từng câu; không bấm số thật.
 2. Con trả lời bằng câu ngắn, rõ.
-3. Đổi cảnh: ở công viên, con tả mốc gần đó.
+3. Đổi cảnh: ở công viên, con tả một mốc gần đó.
 
 **Xem lại:** Câu nào quan trọng nhất để xe tìm tới?
 
 **Việc về nhà:** Dán số 115 và địa chỉ nhà cạnh cửa.
 
-**Hay nhầm:** Nói dài chuyện đã xảy ra mà quên địa chỉ. Sửa: nói nơi trước.
+**Hay nhầm:** Kể dài chuyện đã xảy ra mà quên địa chỉ. Sửa: nói nơi trước.
 
 **Xong khi:** Con nói đủ nơi, chuyện, người mà không cần gợi ý.
 
-### Buổi 4. Giữ bình tĩnh và trấn an
+**Nguồn buổi:** Theo [First Aid Champions, gọi cấp cứu tiểu học](https://firstaidchampions.redcross.org.uk/primary/safety/calling-999/) và [bản trung học](https://firstaidchampions.redcross.org.uk/secondary/safety-and-wellbeing/calling-999-secondary/): đóng vai gọi, nói nơi và chuyện, giữ máy. Số đổi thành 115.
 
-**Mục tiêu:** Con thở chậm rồi nói được một câu trấn an.
+**Theo tuổi:**
+
+- 8–10 tuổi: Nhìn tờ địa chỉ được; nói 3 ý: ở đâu, chuyện gì, ai.
+- 11–14 tuổi: Không nhìn giấy, nói xong trong 1 phút, thêm tỉnh và thở.
+- 15–18 tuổi: Người trực hỏi dồn; con vừa trả lời vừa chỉ người khác ra đón xe.
+
+### Buổi 4. Giữ bình tĩnh và chọn giúp
+
+**Mục tiêu:** Con thở chậm, nói một câu trấn an rồi làm một việc giúp.
 
 **Khởi động:** Đặt tay lên bụng, thở ra chậm 3 lần.
 
 **Bài mới:**
 
-- Thở chậm trước giúp nghĩ rõ hơn.
-- Nói ngắn, thật: "Mình ở đây, mình gọi người lớn rồi".
-- Sợ là bình thường; gọi giúp đã là giúp.
+- Sợ là bình thường; thở chậm giúp nghĩ rõ hơn.
+- Nói ngắn, thật: "Mình ở đây, mình gọi người lớn rồi."
+- Gọi giúp đã là giúp, dù chưa biết sơ cứu.
 
 **Luyện tập: Giọng nói bình tĩnh**
 
 1. Bố mẹ đóng người ngã, kêu đau.
-2. Con thở một nhịp, rồi trấn an và gọi người lớn.
+2. Con thở một nhịp, trấn an, rồi gọi người lớn.
 3. Đổi vai để con nghe thử câu nào dễ chịu.
 
 **Xem lại:** Khi sợ, người con có dấu hiệu gì?
@@ -200,34 +225,50 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Hay nhầm:** Hứa "không sao đâu" khi chưa biết. Sửa: nói việc mình đang làm.
 
-**Xong khi:** Con thở chậm, nói câu trấn an rồi gọi người lớn đúng thứ tự.
+**Xong khi:** Con thở, trấn an, gọi người lớn đúng thứ tự.
+
+**Nguồn buổi:** Theo [First Aid Champions, chuỗi trung học](https://firstaidchampions.redcross.org.uk/media/p34l52si/secondary-teacher-sequence_first-aid-champions.pdf) và chuỗi tiểu học: bài chọn giúp, đối phó và giữ bình tĩnh. Câu trấn an là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Học một câu trấn an thuộc lòng; thở như thổi nến.
+- 11–14 tuổi: Bàn vì sao người đứng xem hay ngại; chọn một việc nhỏ mình làm được.
+- 15–18 tuổi: Đóng cảnh đông người đứng nhìn; con phân việc cho từng người.
 
 ### Buổi 5. Người lên cơn hen
 
-**Mục tiêu:** Con nhận ra khó thở do hen và biết 3 việc cần làm.
+**Mục tiêu:** Con nhận ra khó thở do hen và làm 3 việc.
 
-**Khởi động:** Hít thở bình thường, rồi thở qua ống hút một lần để hiểu cảm giác khó; khó chịu thì thôi.
+**Khởi động:** Con đặt tay lên ngực, cảm nhận một hơi thở thường.
 
 **Bài mới:**
 
-- Dấu hiệu: khó thở, thở rít, ôm ngực.
+- Dấu hiệu: khó thở, thở rít, nói đứt quãng, ôm ngực.
 - Giúp ngồi thoải mái, nói nhẹ nhàng, không bắt nằm.
 - Giúp họ dùng ống xịt của chính họ, báo người lớn.
-- Không có người lớn hoặc khó nói, môi tím: gọi 115 ngay.
+- Không đỡ, khó nói hoặc môi tím: gọi 115 ngay.
 
 **Luyện tập: Đóng vai cơn hen**
 
-1. Bố mẹ đóng người khó thở, có ống xịt giả.
+1. Bố mẹ đóng người khó thở, dùng ống giấy làm ống xịt.
 2. Con giúp ngồi, đưa ống giả, gọi người lớn.
-3. Từ 11 tuổi: đóng thêm cảnh không đỡ, con gọi 115.
+3. Đóng thêm cảnh không đỡ: gọi 115.
 
 **Xem lại:** Vì sao chỉ dùng ống xịt của chính người đó?
 
-**Việc về nhà:** Hỏi bố mẹ: nhà mình hay lớp mình có ai bị hen không.
+**Việc về nhà:** Hỏi bố mẹ: nhà mình có ai bị hen không, ống xịt để đâu.
 
 **Hay nhầm:** Bắt người khó thở nằm xuống. Sửa: để họ ngồi thẳng.
 
-**Xong khi:** Con làm đúng: ngồi, ống xịt của họ, gọi người lớn.
+**Xong khi:** Con làm đúng: cho ngồi, đưa ống của họ, gọi người lớn.
+
+**Nguồn buổi:** Theo [First Aid Champions, cơn hen tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/asthma-attack/) và [trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/asthma-attack/): ngồi, ống xịt của người bệnh. Dấu hiệu nặng là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Chỉ cần nhận ra, đi gọi người lớn, lấy giúp túi có ống xịt.
+- 11–14 tuổi: Con cho người đóng vai ngồi, đưa ống, theo dõi xem có đỡ không.
+- 15–18 tuổi: Con xử lý khi vắng người lớn, vừa giúp vừa gọi 115 bật loa.
 
 ### Buổi 6. Kiểm tra chặng 1
 
@@ -240,11 +281,11 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 **Bài mới:**
 
 - Thứ tự: nhìn quanh, hỏi thăm, gọi người lớn, gọi 115 khi cần.
-- Nói với người bị nạn mình đang làm gì.
+- Nói cho người bị nạn biết mình đang làm gì.
 
-**Luyện tập: Cảnh bất ngờ ở phòng khách**
+**Luyện tập: Cảnh ở phòng khách**
 
-1. Bố mẹ dựng cảnh: ghế đổ, người kêu khó thở.
+1. Bố mẹ dựng cảnh: ghế đổ, một người kêu khó thở.
 2. Con làm trọn: nhìn, trấn an, giúp ngồi, gọi người lớn.
 3. Con đóng vai gọi 115 và trả lời câu hỏi.
 
@@ -256,13 +297,21 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Xong khi:** Con làm đủ thứ tự và nói đủ nơi, chuyện, người.
 
+**Nguồn buổi:** AI soạn, gom buổi 1 đến 5 và các việc cần đạt trong bài test của kho.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Được gợi ý một lần; đạt khi gọi người lớn và nói đủ 3 ý.
+- 11–14 tuổi: Không gợi ý; kiểm tra an toàn trước, gọi 115 trong 1 phút.
+- 15–18 tuổi: Không gợi ý, có người đứng xem; con nhận biết lúc phải gọi cấp cứu.
+
 ## Chặng 2. Vết thương hay gặp
 
 **Giai đoạn trong kho:** `HD06-04:mac_dinh#2`
 
-**Mục tiêu:** Con làm mẫu đúng cách xử lý bỏng, chảy máu, chảy máu cam, đập đầu và nghi gãy xương.
+**Mục tiêu:** Con làm mẫu đúng cách xử lý bỏng, chảy máu, đập đầu, nghi gãy xương và vết cắn.
 
-**Buổi chơi:** Không bắt buộc. Nếu con thích: sơ cứu cho thú bông, mỗi lần một loại vết thương vẽ bằng bút.
+**Buổi chơi:** Không bắt buộc. Nếu con thích: sơ cứu cho thú bông, vết thương vẽ bằng bút.
 
 **Xong chặng khi:** Con làm đúng ít nhất 4 trong 5 thẻ tình huống và biết khi nào gọi 115.
 
@@ -274,51 +323,67 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Bài mới:**
 
-- Xả vết bỏng dưới vòi nước mát ít nhất 20 phút.
+- Đưa vết bỏng dưới vòi nước mát chảy ít nhất 20 phút.
 - Trong lúc xả, nhờ người đi gọi người lớn.
-- Nguội rồi, người lớn che bằng màng bọc thực phẩm hoặc túi sạch.
-- Không bôi kem đánh răng, mỡ, nước mắm, không chườm đá.
+- Không bôi kem đánh răng, dầu mỡ, nước mắm, cồn; không chườm đá.
+- Không chọc bọng nước. Bỏng rộng, sâu, ở mặt: gọi 115.
 
 **Luyện tập: Vết bỏng vẽ bút**
 
-1. Vẽ chấm đỏ lên tay thú bông hoặc tay con.
-2. Con đưa tay tới vòi, mở nước nhẹ, đặt đồng hồ hẹn giờ rồi tắt sớm vì đang tập.
-3. Con nói: bỏng rộng, sâu, ở mặt hay đáng lo thì gọi 115.
+1. Vẽ chấm đỏ lên tay thú bông.
+2. Con đưa tới vòi, mở nước nhẹ, đặt hẹn giờ 20 phút rồi tắt sớm vì đang tập.
+3. Con gọi người lớn và nói chuyện gì xảy ra.
 
 **Xem lại:** Xả bao lâu?
 
-**Việc về nhà:** Con chỉ cho cả nhà chỗ vòi nước gần bếp nhất.
+**Việc về nhà:** Con chỉ cho cả nhà vòi nước gần bếp nhất.
 
 **Hay nhầm:** Xả một chút rồi bôi thứ gì đó. Sửa: xả đủ 20 phút, không bôi.
 
-**Xong khi:** Con nói đúng 20 phút, nước mát, gọi người lớn.
+**Xong khi:** Con nói đúng nước mát, 20 phút, gọi người lớn.
+
+**Nguồn buổi:** Theo [First Aid Champions, bỏng tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/burns/): 20 phút dưới nước chảy. Ghép [tài liệu Bệnh viện Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf): không bôi, không chọc bọng.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Chỉ xả nước và gọi người lớn, không che hay băng gì lên vết bỏng.
+- 11–14 tuổi: Thêm: nhìn người lớn che gạc sạch sau khi xả; nói khi nào gọi 115.
+- 15–18 tuổi: Thêm bỏng điện và hóa chất: ngắt điện trước; hóa chất thì xả nhiều lần.
 
 ### Buổi 8. Vết xước và máu chảy nhiều
 
 **Mục tiêu:** Con dán băng vết nhỏ và ép giữ vết chảy nhiều.
 
-**Khởi động:** Con rửa tay đúng cách bằng xà phòng.
+**Khởi động:** Con rửa tay bằng xà phòng.
 
 **Bài mới:**
 
 - Vết nhỏ: rửa nước sạch, thấm khô quanh vết, dán băng.
-- Máu nhiều, băng dán không đủ: lấy khăn ép mạnh lên.
-- Nhờ gọi người lớn và 115, giữ ép tới khi có người giúp.
-- Vật cắm trong vết thương thì để yên, gọi người lớn.
+- Máu nhiều: lấy khăn hay áo ép mạnh, không nhấc ra xem.
+- Nhờ gọi người lớn và 115; ép 5 phút chưa cầm càng phải gọi.
+- Vật cắm trong vết thương thì để yên, ép quanh nó.
 
 **Luyện tập: Băng và ép**
 
 1. Con dán băng lên chấm vẽ ở tay bố mẹ.
 2. Con đeo găng, ép khăn lên gối, đếm chậm đến 60.
-3. Đóng vai: máu thấm khăn thì đặt thêm khăn, vẫn ép.
+3. Đóng vai khăn thấm đỏ: đặt thêm khăn, vẫn ép.
 
-**Xem lại:** Khi nào băng dán là không đủ?
+**Xem lại:** Khi nào dán băng là không đủ?
 
-**Việc về nhà:** Con cùng bố mẹ kiểm tra hộp băng dán.
+**Việc về nhà:** Con cùng bố mẹ xem hộp băng dán còn gì.
 
-**Hay nhầm:** Cứ mở khăn ra xem liên tục. Sửa: ép liền tay, chờ người lớn.
+**Hay nhầm:** Mở khăn ra xem liên tục. Sửa: ép liền tay đến khi có người giúp.
 
 **Xong khi:** Con dán gọn một miếng băng và ép liền đủ 60 giây.
+
+**Nguồn buổi:** Theo [First Aid Champions, chảy máu tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/bleeding/) và [trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/bleeding-heavily/): ép đến khi có người giúp. Mốc 5 phút theo tài liệu Nhi Trung ương.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Dán băng vết nhỏ; vết nhiều máu thì ép khăn và gọi người lớn.
+- 11–14 tuổi: Ép giữ liền 2 phút trên gối, vừa ép vừa chỉ người gọi 115.
+- 15–18 tuổi: Tập thêm quấn băng quanh vật cắm, xem ngón tay còn hồng không.
 
 ### Buổi 9. Chảy máu cam
 
@@ -328,16 +393,16 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Bài mới:**
 
-- Ngồi xuống, đầu hơi cúi về trước, thở bằng miệng.
-- Bóp phần mềm của mũi trong 10 phút, chưa cầm thì bóp thêm.
-- Không ngửa đầu vì máu chảy xuống họng.
-- Chảy nhiều, sau va đập mạnh, hay quá 30 phút: gọi 115.
+- Ngồi, đầu hơi cúi về trước, thở bằng miệng.
+- Bóp phần mềm của mũi 10 phút; chưa cầm thì thêm tối đa 2 lần.
+- Không ngửa đầu, vì máu chảy xuống họng.
+- Chảy nhiều hoặc quá 30 phút: đi viện hoặc gọi 115.
 
 **Luyện tập: Bóp mũi đếm giờ**
 
-1. Con tự làm tư thế trên ghế, bóp nhẹ.
+1. Con tự ngồi đúng tư thế, bóp nhẹ.
 2. Con hướng dẫn bố mẹ làm.
-3. Đặt đồng hồ 10 phút, tập giữ 1 phút cho quen.
+3. Đặt đồng hồ, giữ 1 phút cho quen.
 
 **Xem lại:** Vì sao không ngửa đầu?
 
@@ -347,32 +412,48 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Xong khi:** Con cúi đầu, bóp đúng chỗ và nói được 10 phút.
 
+**Nguồn buổi:** Theo [St John Ambulance, chảy máu cam](https://www.sja.org.uk/first-aid-advice/nosebleed/) và [tài liệu Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf): cúi đầu, 10 phút, mốc 30 phút. Chuỗi Chữ thập đỏ không có bài này.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Con tự làm cho mình và gọi người lớn.
+- 11–14 tuổi: Con giúp người khác, xem giờ và tính đủ 10 phút.
+- 15–18 tuổi: Con quyết định khi nào đi viện và kể lại đã bóp mấy lần.
+
 ### Buổi 10. Đập đầu
 
 **Mục tiêu:** Con nhận ra dấu hiệu nguy hiểm sau khi đập đầu.
 
-**Khởi động:** Con gõ nhẹ lên mũ bảo hiểm, nói mũ che chỗ nào.
+**Khởi động:** Con đội mũ bảo hiểm, chỉ chỗ mũ che.
 
 **Bài mới:**
 
 - Cho người bị đau nghỉ, không chơi tiếp.
 - Chườm vật lạnh bọc khăn lên chỗ sưng.
-- Luôn báo người lớn. Buồn ngủ, nôn, lú lẫn thì gọi 115.
-- Ngã cao hoặc đau cổ thì không xê dịch họ.
+- Luôn báo người lớn để theo dõi.
+- Bất tỉnh, nôn, lú lẫn, chảy nước hay máu từ tai mũi: gọi 115.
 
-**Luyện tập: Ba câu hỏi**
+**Luyện tập: Chườm và hỏi**
 
 1. Bố mẹ đóng người va đầu vào cạnh bàn.
-2. Con chườm, hỏi tên, hỏi đang ở đâu.
+2. Con chườm túi rau lạnh bọc khăn, hỏi tên, hỏi đang ở đâu.
 3. Bố mẹ trả lời lẫn lộn, con gọi người lớn và đóng vai gọi 115.
 
 **Xem lại:** Dấu hiệu nào khiến con gọi 115?
 
-**Việc về nhà:** Con kiểm tra quai mũ bảo hiểm của mình cùng bố mẹ.
+**Việc về nhà:** Con kiểm tra quai mũ bảo hiểm cùng bố mẹ.
 
-**Hay nhầm:** Thấy người kia cười là cho chơi tiếp. Sửa: vẫn báo người lớn để theo dõi.
+**Hay nhầm:** Thấy người kia cười là cho chơi tiếp. Sửa: vẫn báo người lớn.
 
 **Xong khi:** Con nêu được 3 dấu hiệu nguy hiểm.
+
+**Nguồn buổi:** Theo [First Aid Champions, đập đầu tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/head-injury/) và [trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/head-injury/): chườm lạnh, theo dõi. Dấu hiệu tai mũi theo tài liệu Nhi Trung ương.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Chườm và đi gọi người lớn; nhớ 2 dấu hiệu: ngủ gọi khó dậy, nôn.
+- 11–14 tuổi: Hỏi 3 câu kiểm tra tỉnh táo, ghi giờ bị đập đầu.
+- 15–18 tuổi: Thêm tình huống ngã xe: không tự xê dịch người đau cổ.
 
 ### Buổi 11. Nghi gãy xương
 
@@ -382,26 +463,69 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Bài mới:**
 
-- Nghi gãy khi ngã hoặc va mạnh, đau nhiều, sưng, méo.
-- Giữ yên, đỡ bằng gối hoặc áo gấp.
+- Nghi gãy khi ngã, va mạnh rồi đau nhiều, sưng, méo.
+- Giữ yên, đỡ bằng gối, áo gấp hay tay mình.
 - Không nắn, không kéo, báo người lớn.
-- Đau cổ, lưng hoặc xương lòi ra: đứng yên bên họ, gọi 115.
+- Đau cổ, lưng, đùi hoặc xương lòi ra: gọi 115, để yên.
 
 **Luyện tập: Gối đỡ tay**
 
 1. Bố mẹ đóng người đau cẳng tay.
 2. Con kê gối, nhờ họ dùng tay lành đỡ thêm.
-3. Từ 11 tuổi: đóng cảnh đau chân, con không cho đứng dậy.
+3. Đổi cảnh đau chân: con không cho đứng dậy.
 
 **Xem lại:** Vì sao không thử cử động xem có gãy không?
 
-**Việc về nhà:** Con tìm 2 thứ trong nhà dùng để đỡ tay được.
+**Việc về nhà:** Con tìm 2 thứ trong nhà đỡ tay được.
 
-**Hay nhầm:** Kéo người bị đau đứng dậy. Sửa: để họ ở yên, đỡ chỗ đau.
+**Hay nhầm:** Kéo người đau đứng dậy. Sửa: để họ ở yên, đỡ chỗ đau.
 
 **Xong khi:** Con đỡ chỗ đau mà không làm nó xê dịch.
 
-### Buổi 12. Kiểm tra chặng 2
+**Nguồn buổi:** Theo [First Aid Champions, gãy xương tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/broken-bone/) và [trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/broken-bone/): giữ yên, đỡ. Không nắn theo tài liệu Nhi Trung ương.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Chỉ kê gối, ngồi cạnh, gọi người lớn.
+- 11–14 tuổi: Dùng khăn đỡ cẳng tay theo tư thế người đau thấy dễ chịu.
+- 15–18 tuổi: Xem người dạy ở lớp làm nẹp; ở nhà chỉ giữ yên, không tự nẹp chân.
+
+### Buổi 12. Chó mèo cắn và ong đốt
+
+**Mục tiêu:** Con biết rửa vết cắn và báo người lớn ngay.
+
+**Khởi động:** Con diễn cách đứng yên khi gặp chó lạ.
+
+**Bài mới:**
+
+- Chó mèo cắn, cào: rửa bằng xà phòng dưới vòi nước ít nhất 15 phút.
+- Vết nhỏ cũng phải đi khám ngay, vì có thể cần tiêm phòng dại.
+- Ong đốt: người lớn gạt ngòi ra, không nặn; chườm lạnh.
+- Rắn cắn: nằm yên, không buộc ga-rô, không rạch, không hút; đi viện gấp.
+
+**Luyện tập: Rửa và kể**
+
+1. Vẽ chấm lên tay con làm vết cào.
+2. Con rửa xà phòng dưới vòi 1 phút cho quen, và nói "vết thật phải đủ 15 phút".
+3. Con kể: con gì cắn, lúc nào, ở đâu.
+
+**Xem lại:** Vì sao vết cắn bé vẫn phải nói?
+
+**Việc về nhà:** Cùng bố mẹ nhắc quy tắc không trêu chó mèo lạ.
+
+**Hay nhầm:** Giấu vì sợ bị mắng. Sửa: bố mẹ hứa không mắng khi con kể.
+
+**Xong khi:** Con rửa đúng cách và kể đủ 3 ý.
+
+**Nguồn buổi:** Theo [tài liệu Bệnh viện Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf): phần vết cắn và côn trùng đốt. Mốc 15 phút theo [trang về bệnh dại, Tổ chức Y tế Thế giới](https://www.who.int/vietnam/news/fact-sheets/detail/rabies). Trò tập là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Rửa vết cào và kể ngay; không đụng vào tổ ong, con rắn.
+- 11–14 tuổi: Thêm dấu hiệu phải đi viện sau ong đốt: nổi mẩn, mệt lả, đốt nhiều nốt.
+- 15–18 tuổi: Thêm rắn cắn: giữ tay chân thấp hơn tim, gọi giúp, không đuổi bắt rắn.
+
+### Buổi 13. Kiểm tra chặng 2
 
 **Loại buổi:** Kiểm tra
 
@@ -411,12 +535,12 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Bài mới:**
 
-- Một người có thể bị hai thứ; việc đe dọa tính mạng làm trước.
-- Sau khi giúp thì kể lại cho người lớn đã làm gì.
+- Bị hai thứ cùng lúc thì việc nguy hiểm tính mạng làm trước.
+- Giúp xong thì kể cho người lớn mình đã làm gì.
 
-**Luyện tập: Năm thẻ tình huống**
+**Luyện tập: Năm thẻ**
 
-1. Làm 5 thẻ: bỏng, đứt tay, máu cam, đập đầu, đau tay sau ngã.
+1. Làm 5 thẻ: bỏng, đứt tay, đập đầu, đau tay sau ngã, chó cào.
 2. Con rút từng thẻ và đóng vai xử lý.
 3. Mỗi thẻ con nói có cần gọi 115 không.
 
@@ -424,92 +548,116 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Việc về nhà:** Con kể cho ông bà cách xử lý bỏng.
 
-**Hay nhầm:** Nhầm cách của vết này sang vết kia. Sửa: nói tên vết thương trước khi làm.
+**Hay nhầm:** Lấy cách của vết này làm cho vết kia. Sửa: nói tên vết thương trước khi làm.
 
 **Xong khi:** Con đúng ít nhất 4 trong 5 thẻ.
 
-## Chặng 3. Tình huống khẩn
+**Nguồn buổi:** AI soạn, gom buổi 7 đến 12 và các việc cần đạt trong bài test của kho.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Thẻ có hình; đạt khi làm bước đầu và gọi người lớn.
+- 11–14 tuổi: Làm đủ bước, nói đúng 20 phút và 10 phút.
+- 15–18 tuổi: Rút 2 thẻ cùng lúc, nói việc nào làm trước và vì sao.
+
+## Chặng 3. Nguy hiểm tính mạng
 
 **Giai đoạn trong kho:** `HD06-04:mac_dinh#3`
 
-**Mục tiêu:** Con nhận ra hóc, bất tỉnh, ngừng thở; gọi giúp ngay và làm đúng phần việc hợp tuổi.
+**Mục tiêu:** Con nhận ra hóc, không đáp, không thở, tai nạn điện và nước; gọi giúp ngay.
 
-**Buổi chơi:** Không bắt buộc. Ôn một cảnh cũ, đổi chỗ sang sân hoặc phòng ngủ.
+**Buổi chơi:** Không bắt buộc. Ôn một cảnh cũ, đổi sang sân hoặc phòng ngủ.
 
 **Xong chặng khi:** Con phân biệt được "đáp hay không", "thở hay không" và gọi 115 trong 1 phút đóng vai.
 
-### Buổi 13. Hóc, nghẹn
+### Buổi 14. Hóc, nghẹn
 
-**Mục tiêu:** Con nhận ra hóc và biết khuyến khích ho, vỗ lưng.
+**Mục tiêu:** Con nhận ra hóc và biết khuyến khích ho, gọi giúp.
 
-**Khởi động:** Cùng kể những thứ dễ hóc: hạt, thạch, đồ chơi nhỏ.
+**Khởi động:** Cùng kể thứ dễ hóc: hạt, thạch, nhãn, đồ chơi nhỏ.
 
 **Bài mới:**
 
 - Còn ho được thì bảo họ cố ho.
-- Không nói, không ho, không thở được: gọi người lớn ngay.
-- Cúi người họ về trước, vỗ mạnh giữa hai xương bả vai, tối đa 5 cái.
-- Chưa ra thì gọi 115. Ép bụng chỉ học ở lớp; em bé có cách riêng, để người lớn làm.
+- Không nói, không ho, không thở được: hô người lớn, gọi 115.
+- Cúi người về trước, vỗ giữa hai xương bả vai bằng gót bàn tay, tối đa 5 cái.
+- Chưa ra thì ép bụng, học ở lớp. Em bé có cách riêng, người lớn làm.
 
 **Luyện tập: Vỗ lưng vào gối**
 
 1. Con tập vỗ bằng gót bàn tay lên gối ôm.
-2. Đóng vai với bố mẹ: chỉ đặt tay đúng chỗ, không vỗ mạnh.
+2. Đóng vai với bố mẹ: chỉ đặt tay đúng chỗ, không vỗ.
 3. Con hô người lớn và đóng vai gọi 115.
 
 **Xem lại:** Người còn ho được thì con làm gì?
 
-**Việc về nhà:** Con cất một món nhỏ mà em bé có thể cho vào miệng.
+**Việc về nhà:** Con cất một món nhỏ em bé có thể cho vào miệng.
 
-**Hay nhầm:** Thò tay mò vào miệng người đang hóc. Sửa: bảo ho, vỗ lưng, gọi giúp.
+**Hay nhầm:** Thò tay móc trong miệng. Sửa: không móc; bảo ho, vỗ lưng, gọi giúp.
 
-**Xong khi:** Con đặt đúng vị trí vỗ và nói được lúc nào gọi.
+**Xong khi:** Con đặt đúng chỗ vỗ và nói được lúc nào gọi.
 
-### Buổi 14. Không đáp nhưng còn thở
+**Nguồn buổi:** Theo [First Aid Champions, hóc](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/choking/) và [tài liệu Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf): ho, vỗ lưng, không móc. Xen kẽ vỗ và ép theo Hội Tim Mỹ.
 
-**Mục tiêu:** Con kiểm tra đáp và thở, rồi đặt người đóng vai nằm nghiêng.
+**Theo tuổi:**
+
+- 8–10 tuổi: Nhận ra, bảo ho, hô người lớn, vỗ vào gối; không tập ép bụng.
+- 11–14 tuổi: Học thứ tự 5 vỗ lưng rồi 5 ép bụng, xen kẽ; ép chỉ tập ở lớp.
+- 15–18 tuổi: Tập ở lớp trên hình nộm; biết dưới 5 tuổi ép ngực thay ép bụng.
+
+### Buổi 15. Không đáp nhưng còn thở
+
+**Mục tiêu:** Con kiểm tra đáp và thở, rồi giúp người đóng vai nằm nghiêng.
 
 **Khởi động:** Chơi "gọi mà không đáp": gọi tên, vỗ nhẹ vai.
 
 **Bài mới:**
 
-- Gọi tên, vỗ nhẹ vai để xem có đáp không.
+- Gọi tên, vỗ vai để xem có đáp không.
 - Ngửa nhẹ đầu, nhìn ngực, nghe và cảm hơi thở.
-- Còn thở: lăn nghiêng, ngửa nhẹ đầu, gọi người lớn và 115 ngay.
-- Nghi chấn thương cổ, lưng thì không lăn, trừ khi người trực 115 dặn.
+- Còn thở: lăn nghiêng, giữ đầu hơi ngửa, gọi người lớn và 115.
+- Nghi đau cổ, lưng thì không lăn, trừ khi người trực dặn.
 
-**Luyện tập: Lăn nghiêng nhẹ nhàng**
+**Luyện tập: Lăn nghiêng**
 
 1. Bố mẹ nằm thả lỏng, con gọi và vỗ vai.
-2. Con nhìn, nghe hơi thở rồi lăn bố mẹ nghiêng, bố mẹ tự đỡ một phần.
+2. Con nhìn, nghe thở rồi lăn; bố mẹ tự đỡ một phần.
 3. Con gọi 115 giả và ở lại nhìn hơi thở.
 
 **Xem lại:** Vì sao đặt nằm nghiêng?
 
-**Việc về nhà:** Con đứng nhìn ngực một người đang nằm nghỉ, đếm nhịp thở.
+**Việc về nhà:** Con nhìn ngực một người đang nằm nghỉ, đếm nhịp thở.
 
-**Hay nhầm:** Bỏ đi sau khi lăn nghiêng. Sửa: ở lại, nhìn thở đến khi có người tới.
+**Hay nhầm:** Bỏ đi sau khi lăn nghiêng. Sửa: ở lại nhìn thở đến khi có người tới.
 
-**Xong khi:** Con làm đúng thứ tự: gọi, kiểm tra thở, lăn nghiêng, gọi 115.
+**Xong khi:** Con làm đúng thứ tự: gọi hỏi, xem thở, lăn nghiêng, gọi 115.
 
-### Buổi 15. Không đáp và không thở
+**Nguồn buổi:** Theo [First Aid Champions, còn thở tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/unresponsive-and-breathing/) và [trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-breathing/): kiểm tra đáp, thở, lăn nghiêng, gọi.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Gọi, vỗ vai, hô người lớn; tập lăn thú bông.
+- 11–14 tuổi: Lăn người lớn đang đóng vai, theo dõi thở cho đến khi có người.
+- 15–18 tuổi: Thêm cảnh một mình và cảnh nghi đau cổ, nói cách làm khác đi.
+
+### Buổi 16. Không đáp và không thở
 
 **Mục tiêu:** Con nhận ra không thở và gọi giúp ngay.
 
-**Khởi động:** Con đếm chậm đến 10, là lúc dành để kiểm tra thở.
+**Khởi động:** Con đếm chậm đến 10, là thời gian xem thở.
 
 **Bài mới:**
 
-- Kiểm tra thở không quá 10 giây. Thở ngáp, ngắt quãng cũng là không thở.
-- Hô to nhờ gọi 115, bật loa ngoài, làm theo người trực.
-- Ép tim, thổi ngạt phải học ở lớp trên hình nộm.
-- Từ 12 tuổi nên đi học lớp ép tim; chỗ công cộng có thể có máy khử rung.
+- Xem thở không quá 10 giây. Thở ngáp cũng là không thở.
+- Hô người gọi 115 ngay, bật loa ngoài, nghe người trực.
+- Ép tim và thổi ngạt phải học ở lớp, trên hình nộm.
+- Nơi công cộng có thể có máy khử rung tim; nhờ người đi lấy.
 
 **Luyện tập: Một mình và hai người**
 
-1. Dùng thú bông: con kiểm tra thở, hô to.
-2. Bố mẹ chạy lại, con chỉ đích danh: "Mẹ gọi 115".
-3. Nếu chỉ có một mình, con gọi 115, bật loa, nghe dặn.
+1. Đặt thú bông: con xem thở, hô to.
+2. Bố mẹ chạy lại, con chỉ đích danh: "Mẹ gọi 115."
+3. Nếu một mình, con gọi 115, bật loa, nghe dặn.
 
 **Xem lại:** Thở ngáp có tính là đang thở không?
 
@@ -519,108 +667,356 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 
 **Xong khi:** Con nhận ra "không thở" và gọi giúp trong 1 phút đóng vai.
 
-### Buổi 16. Túi sơ cứu của nhà
+**Nguồn buổi:** Theo [First Aid Champions, không thở](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-not-breathing/) và [tài liệu Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf): gọi ngay, thở ngáp là không thở.
 
-**Mục tiêu:** Con xếp túi sơ cứu và nói công dụng 5 món.
+**Theo tuổi:**
 
-**Khởi động:** Bịt mắt sờ đoán: băng, gạc, băng cuộn, găng.
+- 8–10 tuổi: Chỉ nhận ra, hô to, gọi người lớn và 115; người lớn ép tim.
+- 11–14 tuổi: Từ 12 tuổi, học ép tim và dùng máy khử rung ở lớp.
+- 15–18 tuổi: Hoàn thành lớp có chứng nhận, học cả thổi ngạt và dùng máy khử rung.
 
-**Bài mới:**
+### Buổi 17. Điện giật và đuối nước
 
-- Túi để chỗ người lớn biết và dễ lấy.
-- Thuốc để riêng, khóa hoặc để cao, chỉ người lớn dùng.
-- Món nào hết, rách, quá hạn thì thay.
+**Mục tiêu:** Con biết không chạm, không xuống nước, và gọi giúp.
 
-**Luyện tập: Xếp và dán nhãn**
-
-1. Bày đồ đang có, gạch món còn thiếu.
-2. Con xếp vào hộp, dán nhãn công dụng.
-3. Dán tờ số: 115, bố, mẹ, người gần nhà.
-
-**Xem lại:** Món nào con được tự dùng?
-
-**Việc về nhà:** Từ 15 tuổi: tự lập danh sách túi cho chuyến đi; bé hơn: đọc lại nhãn.
-
-**Hay nhầm:** Để thuốc chung với băng dán cho tiện. Sửa: tách thuốc ra.
-
-**Xong khi:** Con nói đúng công dụng 5 món.
-
-### Buổi 17. An ủi và kể lại
-
-**Mục tiêu:** Con lắng nghe người bị nạn và kể lại việc đã xảy ra.
-
-**Khởi động:** Mỗi người kể một lần được ai giúp.
+**Khởi động:** Con chỉ cầu dao của nhà, chỉ nhìn, không động.
 
 **Bài mới:**
 
-- Ở cạnh, nói khẽ, đừng hỏi dồn.
-- Không quay phim, chụp người bị nạn.
-- Kể lại: lúc nào, thấy gì, đã làm gì.
-- Sau chuyện thật, con buồn hay sợ lâu thì nói với bố mẹ; cần thì gặp bác sĩ.
+- Người bị điện giật: không chạm vào họ, hô người lớn ngắt điện.
+- Người đuối nước: không nhảy xuống, hô to nhờ người biết cứu.
+- Đứng trên bờ, đưa gậy hoặc ném phao, vật nổi cho họ.
+- Đưa lên rồi mà không thở: cần ép tim kèm thổi ngạt ngay; gọi 115.
 
-**Luyện tập: Người kể lại**
+**Luyện tập: Cứu từ xa**
 
-1. Đóng một cảnh ngã ngắn.
-2. Con an ủi, rồi kể lại cho "bác sĩ" là bố mẹ.
-3. Cùng nói về cảm xúc, con không muốn thì thôi.
+1. Vạch một "bờ ao" bằng dây trên sàn.
+2. Con ném can nhựa rỗng buộc dây về phía thú bông.
+3. Cảnh điện: con lùi lại, hô "Ngắt điện!" và gọi người lớn.
 
-**Xem lại:** Sau khi giúp ai, con muốn được gì?
+**Xem lại:** Vì sao con không nhảy xuống cứu bạn?
 
-**Việc về nhà:** Con nói với người con tin một điều làm con thấy yên.
+**Việc về nhà:** Cùng bố mẹ tìm chỗ nước hở quanh nhà và cách che.
 
-**Hay nhầm:** Thêm chi tiết mình đoán. Sửa: chỉ kể điều nhìn thấy, nghe thấy.
+**Hay nhầm:** Dốc ngược người đuối nước chạy vòng quanh. Sửa: đặt nằm, xem thở, gọi 115.
 
-**Xong khi:** Con kể đủ 3 ý và nói được một câu an ủi.
+**Xong khi:** Con làm cả 2 cảnh mà không chạm, không bước qua "bờ".
 
-### Buổi 18. Kiểm tra cuối cấp
+**Nguồn buổi:** Theo [tài liệu Bệnh viện Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf): điện giật, cứu đuối gián tiếp, trẻ không tự xuống cứu. Trò bờ dây và lỗi dốc ngược là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Chỉ hô to, gọi người lớn, đứng xa nước và dây điện.
+- 11–14 tuổi: Thêm ném vật nổi, đưa gậy khi nằm thấp và đứng vững.
+- 15–18 tuổi: Thêm: tắt cầu dao nếu an toàn và biết chắc; học cứu đuối ở lớp.
+
+### Buổi 18. Kiểm tra chặng 3
 
 **Loại buổi:** Kiểm tra
 
-**Mục tiêu:** Con xử lý hai cảnh khẩn và chọn đúng việc hợp tuổi.
+**Mục tiêu:** Con xử lý 3 cảnh khẩn và chọn đúng việc hợp tuổi.
 
-**Khởi động:** Con xem lại tờ số điện thoại, nhắc không gọi số thật.
+**Khởi động:** Con xem lại tờ số điện thoại.
 
 **Bài mới:**
 
 - Luôn bắt đầu bằng an toàn của mình.
-- Làm được gì thì làm, việc chưa học thì gọi người biết làm.
-- Hẹn ngày ôn lại sau 3 đến 6 tháng.
+- Việc chưa học thì gọi người biết làm, và làm theo người trực.
 
-**Luyện tập: Hai cảnh liền nhau**
+**Luyện tập: Ba cảnh**
 
-1. Cảnh 1: người ngã, không đáp, còn thở.
-2. Cảnh 2: người hóc, không ho được.
-3. Con làm, gọi 115 giả, rồi kể lại.
-4. Từ 15 tuổi: nói rõ đã học ép tim ở lớp chưa, chưa thì hẹn lịch.
+1. Người ngã, không đáp, còn thở.
+2. Người hóc, không ho được.
+3. Bạn trượt xuống ao.
+4. Mỗi cảnh con làm, gọi 115 giả, rồi kể lại.
 
-**Xem lại:** Con tự tin nhất việc nào, cần học thêm việc nào?
+**Xem lại:** Cảnh nào khó nhất?
 
-**Việc về nhà:** Ghi ngày ôn lại lên lịch nhà.
+**Việc về nhà:** Con vẽ một tranh nhắc "không xuống nước cứu".
 
 **Hay nhầm:** Làm quá phần đã học. Sửa: gọi giúp và làm theo người trực.
 
-**Xong khi:** Con làm đúng cả hai cảnh và gọi 115 trong 1 phút mỗi cảnh.
+**Xong khi:** Con làm đúng cả 3 cảnh, mỗi cảnh gọi giúp trong 1 phút.
+
+**Nguồn buổi:** AI soạn, gom buổi 14 đến 17 và bài test trong kho.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Đạt khi không liều, gọi người lớn và nói đủ 3 ý.
+- 11–14 tuổi: Thêm vỗ lưng đúng chỗ, lăn nghiêng đúng, ném vật nổi.
+- 15–18 tuổi: Nói rõ đã học ép tim ở lớp chưa; chưa thì hẹn ngày học.
+
+## Chặng 4. Bệnh đột ngột và giúp người
+
+**Giai đoạn trong kho:** `HD06-04:mac_dinh#4`
+
+**Mục tiêu:** Con nhận ra dị ứng nặng, co giật, ngộ độc, đột quỵ, đau tim và gọi giúp.
+
+**Buổi chơi:** Không bắt buộc. Rút một thẻ cũ, làm trong 2 phút.
+
+**Xong chặng khi:** Con xử lý đúng ít nhất 4 trong 5 cảnh cuối cấp.
+
+### Buổi 19. Dị ứng nặng
+
+**Mục tiêu:** Con nhận ra dị ứng nặng và gọi giúp ngay.
+
+**Khởi động:** Cả nhà kể món ăn, thuốc, con vật từng làm ai đó dị ứng.
+
+**Bài mới:**
+
+- Dấu hiệu: sưng mặt, môi; nổi mẩn; khó thở, khó nói; hoảng hốt.
+- Gọi 115 ngay, hô người lớn.
+- Người đó có bút tiêm cấp cứu thì giúp họ dùng.
+
+**Luyện tập: Nhận ra và gọi**
+
+1. Bố mẹ đóng người ăn xong thì khó nói, gãi cổ.
+2. Con hô to, đóng vai gọi 115, nói đã ăn gì.
+3. Con chỉ vào đùi, nơi người có bút tiêm dùng nó.
+
+**Xem lại:** Dấu hiệu nào làm con gọi ngay?
+
+**Việc về nhà:** Ghi lên tủ lạnh ai trong nhà dị ứng gì.
+
+**Hay nhầm:** Chờ xem có tự đỡ không. Sửa: khó thở thì gọi ngay.
+
+**Xong khi:** Con nêu 3 dấu hiệu và gọi giúp.
+
+**Nguồn buổi:** Theo [First Aid Champions, dị ứng nặng](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/severe-allergic-reaction/): dấu hiệu, gọi cấp cứu, bút tiêm. Trò đóng vai là AI soạn.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Nhận ra khó thở, sưng mặt và gọi người lớn; không cầm bút tiêm.
+- 11–14 tuổi: Lấy giúp bút tiêm của người bệnh, biết tiêm vào mặt ngoài đùi.
+- 15–18 tuổi: Xem bút tiêm tập ở lớp; ghi giờ dùng để báo nhân viên y tế.
+
+### Buổi 20. Co giật
+
+**Mục tiêu:** Con biết giữ an toàn cho người co giật và không nhét gì vào miệng.
+
+**Khởi động:** Con chỉ những vật cứng, nhọn quanh ghế ngồi.
+
+**Bài mới:**
+
+- Dời đồ nguy hiểm ra xa, che đỡ đầu họ.
+- Không giữ chặt, không cho gì vào miệng, không cho ăn uống.
+- Gọi người lớn và 115, xem đồng hồ lúc bắt đầu.
+- Hết cơn thì lăn nghiêng, ở bên họ.
+
+**Luyện tập: Dọn chỗ và xem giờ**
+
+1. Thú bông "co giật" trên sàn, bố mẹ lắc nhẹ.
+2. Con dời đồ, kê áo gấp dưới đầu, nhìn đồng hồ.
+3. Bố mẹ ngừng lắc, con lăn thú bông nghiêng và nói mất bao lâu.
+
+**Xem lại:** Vì sao không nhét thìa vào miệng?
+
+**Việc về nhà:** Con giải thích cho một người lớn 2 điều không được làm.
+
+**Hay nhầm:** Đè tay chân cho hết giật. Sửa: để yên, chỉ dọn đồ xung quanh.
+
+**Xong khi:** Con làm đủ dọn, đỡ đầu, gọi, lăn nghiêng.
+
+**Nguồn buổi:** Theo [First Aid Champions, co giật](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/seizures-epilepsy/) và [tờ sơ cứu co giật tiếng Việt, bệnh viện nhi Queensland](https://childrens.health.qld.gov.au/__data/assets/pdf_file/0028/164764/seizures-first-aid-fact-sheet-vietnamese.pdf): điều nên và không nên làm.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Gọi người lớn ngay và đẩy ghế ra xa; không cần chạm vào.
+- 11–14 tuổi: Đỡ đầu, xem giờ, lăn nghiêng sau cơn.
+- 15–18 tuổi: Ghi lại diễn biến, giữ người xem đứng xa, kể cho nhân viên y tế.
+
+### Buổi 21. Ngộ độc
+
+**Mục tiêu:** Con không thử thứ lạ và biết báo gì khi có người nuốt phải.
+
+**Khởi động:** Con chỉ 3 chai, lọ không được nếm.
+
+**Bài mới:**
+
+- Thuốc, nước tẩy, thuốc diệt chuột, nấm lạ đều có thể gây độc.
+- Tìm ra: uống gì, lúc nào, bao nhiêu.
+- Gọi 115 hoặc đi viện ngay, mang theo chai lọ.
+- Không tự làm họ nôn.
+
+**Luyện tập: Ba câu hỏi**
+
+1. Đặt một chai rỗng sạch, dán chữ "nước tẩy".
+2. Bố mẹ đóng người lỡ uống; con hỏi uống gì, lúc nào, bao nhiêu.
+3. Con gọi 115 giả và đưa "chai" cho người lớn.
+
+**Xem lại:** Vì sao phải mang theo chai?
+
+**Việc về nhà:** Cùng bố mẹ đưa một chai hóa chất lên cao, dán nhãn đúng.
+
+**Hay nhầm:** Đựng hóa chất trong chai nước uống. Sửa: giữ chai gốc, để riêng.
+
+**Xong khi:** Con hỏi đủ 3 câu và không đụng vào chất lạ.
+
+**Nguồn buổi:** Theo [First Aid Champions, ngộ độc](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/poisoning-harmful-substances/): ba câu hỏi, gọi cấp cứu. Mang theo chất nghi ngờ, không gây nôn theo tài liệu Nhi Trung ương.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Nhớ không nếm đồ lạ; thấy ai nuốt nhầm thì gọi người lớn.
+- 11–14 tuổi: Hỏi đủ 3 câu và ghi ra giấy.
+- 15–18 tuổi: Thêm tình huống bạn uống quá nhiều rượu hay thuốc: gọi giúp, không giấu.
+
+### Buổi 22. Đột quỵ và đau tim
+
+**Mục tiêu:** Con nhận ra dấu hiệu ở người lớn tuổi và gọi 115.
+
+**Khởi động:** Cả nhà cùng cười, giơ hai tay, nói một câu.
+
+**Bài mới:**
+
+- Đột quỵ: mặt méo một bên, một tay yếu, nói khó.
+- Đau tim: đau thắt ngực kéo dài, có thể lan ra tay, cổ, hàm, lưng.
+- Thấy một dấu hiệu là gọi 115 ngay, không chờ.
+- Đau ngực thì đỡ ngồi tựa thoải mái, trấn an.
+
+**Luyện tập: Mặt, tay, nói**
+
+1. Bố mẹ đóng ông bà: cười lệch, một tay rơi xuống.
+2. Con kiểm mặt, tay, lời nói rồi gọi 115 giả.
+3. Đổi cảnh đau ngực: con đỡ ngồi dựa tường.
+
+**Xem lại:** Ba chỗ con cần xem là gì?
+
+**Việc về nhà:** Con dạy ông bà hoặc người lớn trong nhà 3 dấu hiệu.
+
+**Hay nhầm:** Để người bệnh đi ngủ cho khỏe. Sửa: gọi 115 ngay, ghi giờ bắt đầu.
+
+**Xong khi:** Con nêu đủ 3 dấu hiệu đột quỵ và gọi giúp.
+
+**Nguồn buổi:** Theo [First Aid Champions, đột quỵ](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/stroke/) và [đau tim](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/heart-attack/): dấu hiệu, gọi ngay, ngồi thoải mái.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Thấy ông bà méo mặt hay ôm ngực thì hô người lớn ngay.
+- 11–14 tuổi: Tự kiểm mặt, tay, nói và gọi 115.
+- 15–18 tuổi: Ghi giờ phát bệnh, chuẩn bị giấy tờ, thuốc đang dùng để đưa bác sĩ.
+
+### Buổi 23. Túi sơ cứu và chăm sóc sau đó
+
+**Mục tiêu:** Con xếp túi sơ cứu và kể lại một việc đã xảy ra.
+
+**Khởi động:** Bịt mắt sờ đoán: băng dán, gạc, băng cuộn, găng.
+
+**Bài mới:**
+
+- Túi để nơi người lớn biết và dễ lấy; thuốc để riêng.
+- Đồ rách, hết, quá hạn thì thay.
+- Không quay phim, chụp người bị nạn.
+- Kể lại: lúc nào, thấy gì, đã làm gì. Buồn, sợ lâu thì nói bố mẹ.
+
+**Luyện tập: Xếp túi, kể lại**
+
+1. Bày đồ đang có, ghi món còn thiếu.
+2. Con xếp vào hộp, dán nhãn công dụng.
+3. Dán tờ số: 115, bố, mẹ, người gần nhà.
+4. Đóng một cảnh ngã, con kể lại cho "bác sĩ".
+
+**Xem lại:** Món nào con được tự dùng?
+
+**Việc về nhà:** Con đọc lại nhãn túi cho cả nhà nghe.
+
+**Hay nhầm:** Thêm điều mình đoán khi kể. Sửa: chỉ kể điều thấy và nghe.
+
+**Xong khi:** Con nói đúng công dụng 5 món và kể đủ 3 ý.
+
+**Nguồn buổi:** AI soạn, vì chuỗi bài không có bài về túi; phần an ủi, giữ bình tĩnh dựa trên mục đối phó trong chuỗi tiểu học.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Gọi tên đồ, dán nhãn hình; kể một điều đã thấy.
+- 11–14 tuổi: Viết công dụng từng món, kiểm hạn dùng cùng bố mẹ.
+- 15–18 tuổi: Tự chuẩn bị túi cho nhà và một túi nhỏ đi xa.
+
+### Buổi 24. Kiểm tra cuối cấp
+
+**Loại buổi:** Kiểm tra
+
+**Mục tiêu:** Con xử lý 5 cảnh trộn của cả bốn chặng.
+
+**Khởi động:** Con nhắc thứ tự: nhìn quanh, hỏi, gọi, giúp.
+
+**Bài mới:**
+
+- Làm được gì thì làm, không chắc thì gọi.
+- Hẹn ngày ôn lại sau 3 đến 6 tháng.
+
+**Luyện tập: Năm cảnh**
+
+1. Bốc 5 thẻ: bỏng, hóc, co giật, đột quỵ, đập đầu.
+2. Con làm từng cảnh, không được nhắc.
+3. Con gọi 115 giả ở cảnh cần gọi.
+4. Người đã học sơ cứu xem cùng, nếu mời được.
+
+**Xem lại:** Con tự tin nhất việc nào, muốn học thêm việc nào?
+
+**Việc về nhà:** Ghi ngày ôn lại lên lịch nhà.
+
+**Hay nhầm:** Nhớ bước làm mà quên nhìn quanh. Sửa: dừng một nhịp trước mỗi cảnh.
+
+**Xong khi:** Con làm đúng ít nhất 4 trong 5 cảnh.
+
+**Nguồn buổi:** AI soạn, theo bài test T83 trong kho: chỉ đóng vai, người đã học sơ cứu chấm.
+
+**Theo tuổi:**
+
+- 8–10 tuổi: Gọi người lớn, gọi 115 giả, dán băng, bóp mũi, kể tên đồ.
+- 11–14 tuổi: Thêm kiểm an toàn, xả bỏng, ép máu, không xê dịch người đau cổ.
+- 15–18 tuổi: Thêm xử lý hóc đã học, xác nhận đã học ép tim, tự soạn túi.
 
 ## Nguồn
 
-**Phần AI soạn:** Bài đóng vai, cách tách buổi, số giây và số thẻ, lời trấn an, túi sơ cứu, các buổi kiểm tra, các điều không nên bôi, loa ngoài, phần theo tuổi.
+**Phần AI soạn:** Bài đóng vai, vật dụng, số lần và số giây tập, lời trấn an, túi sơ cứu, các buổi kiểm tra, phần lớn dòng Theo tuổi.
 
-**Kiểm nguồn:** Khóa chính chia chủ đề theo năm học (hen, bỏng, chảy máu, đập đầu, gãy xương và hóc, bất tỉnh), gợi ý 1–2 giờ mỗi năm, không ghi phút từng bài. Giáo án gộp sáu năm thành 18 buổi. Chỗ khác nhau về hóc: trang trẻ em chỉ dạy vỗ lưng, Hội Tim Mỹ 2025 dạy xen vỗ lưng và ép bụng; ép bụng để học ở lớp. Chưa có người chuyên môn y tế duyệt. Agent chính đã mở lại khóa chính ngày 02/01/2027.
+**Kiểm nguồn:** Thứ tự chủ đề theo hai chuỗi của British Red Cross, gộp thành 24 buổi; chuỗi gợi ý 1–2 giờ mỗi năm, không ghi phút từng bài. Hóc: trang trung học làm 5 vỗ lưng rồi 5 ép bụng, Nhi Trung ương vỗ lưng và ép ngực dưới 5 tuổi, Hội Tim Mỹ xen kẽ; bản này theo Việt Nam. Gọi cấp cứu: Nhi Trung ương có chỗ bảo một mình thì ép tim 2 phút rồi gọi; với trẻ bản này cho gọi ngay, bật loa. Bỏng: trẻ chỉ xả nước, người lớn che gạc. Agent chính đã mở lại khóa chính và đọc hết từng buổi ngày 02/01/2027.
+
+**Mức nguồn:** Theo khóa
+
+**Chưa đủ tốt:**
+
+- Chưa có người chuyên môn y tế duyệt; bắt buộc trước khi phát hành.
+- Trang kỹ năng Chữ thập đỏ rất ngắn, thẻ đóng vai chưa tải được; bài tập là AI soạn.
+- Trang hóc tiểu học không mở được; dùng trang trung học và bộ câu hỏi tiểu học.
+- Tài liệu Nhi Trung ương đọc qua bản đăng lại 2022, tóm tắt bằng máy; cần đối chiếu bản gốc.
+- Không đáp, bút tiêm dị ứng, thổi ngạt: cần lớp thật; chưa tìm được lớp cho trẻ ở Việt Nam.
 
 ### Khóa học
 
 | Khóa | Vai trò | Lấy gì |
 |---|---|---|
-| [First Aid Champions, chuỗi bài tiểu học, British Red Cross](https://firstaidchampions.redcross.org.uk/media/djanzje0/primary-teacher-sequence_first-aid-champions-1.pdf) | Khóa chính | Thứ tự chủ đề, đóng vai, gọi cấp cứu, giữ an toàn. |
-| [Choking, First Aid Champions](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/choking/) | Đối chiếu | Ho, vỗ lưng, gọi giúp. |
-| [Updated CPR guidelines 2025, American Heart Association](https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival) | Đối chiếu | Cách xử lý hóc theo tuổi; từ 12 tuổi có thể học ép tim. |
-| [Nosebleeds, St John Ambulance](https://www.sja.org.uk/first-aid-advice/nosebleed/) | Đối chiếu | Cúi đầu, bóp phần mềm của mũi, mốc 10 và 30 phút. |
-| [Cẩm nang sơ cứu bản tiếng Việt, Australian Red Cross](https://www.redcross.org.au/globalassets/cms/first-aid/first-aid-pdfs/first-aid-essentials/arc-essential-first-aid-guide-ebook-viet.pdf) | Đối chiếu | Xả bỏng 20 phút, ép vết chảy máu, ngồi thẳng khi hen. |
+| [Chuỗi bài tiểu học, First Aid Champions, British Red Cross](https://firstaidchampions.redcross.org.uk/media/djanzje0/primary-teacher-sequence_first-aid-champions-1.pdf) | Khóa chính | Thứ tự chủ đề cho 8–10 tuổi. |
+| [Chuỗi bài trung học, First Aid Champions](https://firstaidchampions.redcross.org.uk/media/p34l52si/secondary-teacher-sequence_first-aid-champions.pdf) | Đối chiếu | Chủ đề cho 11–18 tuổi: dị ứng, co giật, ngộ độc, đột quỵ, đau tim. |
+| [Tài liệu sơ cấp cứu tai nạn thương tích ở trẻ, Bệnh viện Nhi Trung ương](https://new.dongnai.gov.vn/uploads/binhphuoc/news/2025_05/tai-lieu-huong-dan-scc-ban-dau-tntt-thuong-gap-o-te-final.pdf) | Đối chiếu | Số 115, cách làm ở Việt Nam, điện giật, đuối nước, vết cắn. |
 
 ### Nguồn khác
 
-- [Unresponsive and breathing, First Aid Champions](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/unresponsive-and-breathing/)
-- [Unresponsive child not breathing, British Red Cross](https://www.redcross.org.uk/first-aid/learn-first-aid-for-babies-and-children/unresponsive-not-breathing-child)
-- [Burns, First Aid Champions](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/burns/)
-- [Cứu đuối an toàn, Tổng đài 111 (số cấp cứu 115)](https://tongdai111.vn/uploads/files/C%E1%BB%A9u%20%C4%91u%E1%BB%91i%20an%20to%C3%A0n.pdf)
+- [Bệnh dại, Tổ chức Y tế Thế giới tại Việt Nam](https://www.who.int/vietnam/news/fact-sheets/detail/rabies)
+- [Phần an toàn tiểu học, First Aid Champions](https://firstaidchampions.redcross.org.uk/primary/safety/)
+- [Gọi cấp cứu, tiểu học](https://firstaidchampions.redcross.org.uk/primary/safety/calling-999/)
+- [Gọi cấp cứu, trung học](https://firstaidchampions.redcross.org.uk/secondary/safety-and-wellbeing/calling-999-secondary/)
+- [Bộ câu hỏi kỹ năng tiểu học](https://firstaidchampions.redcross.org.uk/media/lukjl0qz/primary-first-aid-skills-quiz-and-answers.pdf)
+- [Cơn hen, tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/asthma-attack/)
+- [Cơn hen, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/asthma-attack/)
+- [Bỏng, tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/burns/)
+- [Chảy máu, tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/bleeding/)
+- [Chảy máu nhiều, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/bleeding-heavily/)
+- [Đập đầu, tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/head-injury/)
+- [Đập đầu, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/head-injury/)
+- [Gãy xương, tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/broken-bone/)
+- [Gãy xương, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/broken-bone/)
+- [Hóc, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/choking/)
+- [Không đáp còn thở, tiểu học](https://firstaidchampions.redcross.org.uk/en/primary/first-aid-skills/unresponsive-and-breathing/)
+- [Không đáp còn thở, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-breathing/)
+- [Không thở, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/unresponsive-and-not-breathing/)
+- [Dị ứng nặng, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/severe-allergic-reaction/)
+- [Co giật, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/seizures-epilepsy/)
+- [Ngộ độc, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/poisoning-harmful-substances/)
+- [Đột quỵ, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/stroke/)
+- [Đau tim, trung học](https://firstaidchampions.redcross.org.uk/secondary/first-aid-skills/heart-attack/)
+- [Chảy máu cam, St John Ambulance](https://www.sja.org.uk/first-aid-advice/nosebleed/)
+- [Hướng dẫn 2025 về hóc và ép tim, American Heart Association](https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival)
+- [Sơ cứu co giật, bản tiếng Việt, Children's Health Queensland](https://childrens.health.qld.gov.au/__data/assets/pdf_file/0028/164764/seizures-first-aid-fact-sheet-vietnamese.pdf)
 - [The beginning of the Red Cross, British Red Cross](https://www.redcross.org.uk/about-us/our-history/movement-origin)
