@@ -63,9 +63,9 @@ export interface Kho {
 const doc = (duong: string): any => JSON.parse(readFileSync(new URL(duong, import.meta.url), 'utf8'));
 const KHO = '../../../app-design-document/Database-design-document/ai-data-gen/knowledge.';
 const HOAT_DONG = new URL('../../../app-design-document/Database-design-document/activities/ai-data-gen/', import.meta.url);
-/** Mỗi giáo án một file .json, sinh từ file .md ở activities/ (D-134, D-135). */
+/** Mỗi giáo án một file .json, sinh từ file .md ở activities/ (D-134, D-135). Khung chưa duyệt thì chưa dùng để xếp lịch (D-136). */
 const docGiaoAn = (): GiaoAn[] => readdirSync(HOAT_DONG).filter((t) => t.startsWith('ACT.') && t.endsWith('.json')).sort()
-  .map((t) => JSON.parse(readFileSync(new URL(t, HOAT_DONG), 'utf8')));
+  .map((t) => JSON.parse(readFileSync(new URL(t, HOAT_DONG), 'utf8'))).filter((g) => g.khung_trang_thai === 'da_duyet');
 let luu: Kho | null = null;
 
 export function kho(): Kho {

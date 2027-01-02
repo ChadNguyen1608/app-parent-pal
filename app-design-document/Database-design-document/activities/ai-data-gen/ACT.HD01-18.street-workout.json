@@ -1,0 +1,767 @@
+{
+ "ma": "GA-HD01-18-mac-dinh-1",
+ "bien_the": "HD01-18:mac_dinh",
+ "ten": "Street workout, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Tập sức mạnh bằng chính sức nặng cơ thể: treo xà, kéo, chống đẩy, ngồi xổm. Con đi từng bậc từ dễ đến khó.",
+  "lich_su": "Street workout là tên gọi mới của việc tập thể dục với trọng lượng cơ thể ở công viên. Video trên mạng giúp phong trào lan rộng.",
+  "vi_sao": "Nhi khoa Mỹ cho rằng trẻ có thể tập sức mạnh khi có người giám sát, mức vừa sức và đúng dáng.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Xà công viên chắc có xà thấp; bục hoặc ghế đá chắc; giày đế bám; nước; sổ ghi.",
+    "choi_voi": "Bố mẹ ở cạnh khi con lên xà."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "10–13": 8,
+    "14–18": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "10–13": 5,
+    "14–18": 7
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "10–13": 12,
+    "14–18": 17
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "10–13": 5,
+    "14–18": 6
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Ưu tiên kéo nghiêng, chống đẩy tì; giảm một lượt nếu dáng sai."
+  },
+  {
+   "tu": 14,
+   "den": 18,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đủ số lượt trong buổi."
+  }
+ ],
+ "qua_som": "Con đạt sớm thì sang chặng sau. Chưa đạt thì lặp lại hai tuần cuối, không ép.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen xà và bậc dễ",
+   "giai_doan": "HD01-18:mac_dinh#1",
+   "muc_tieu": "Con kiểm xà, treo, chống đẩy tì và kéo nghiêng.",
+   "buoi": [
+    1,
+    8
+   ],
+   "buoi_choi": "Ngày chơi: đi bộ tới công viên, tập chân nhẹ, leo thang thấp.",
+   "xong_khi": "Con treo 15 giây và kéo nghiêng 8 lần đúng dáng."
+  },
+  {
+   "so": 2,
+   "ten": "Nặng hơn một bậc",
+   "giai_doan": "HD01-18:mac_dinh#2",
+   "muc_tieu": "Con hạ thấp bục, kéo bả vai trên xà và tăng số lượt.",
+   "buoi": [
+    9,
+    16
+   ],
+   "buoi_choi": "Trò bắt chước: con làm huấn luyện viên, bố mẹ tập chống đẩy tường theo.",
+   "xong_khi": "Con treo 20 giây và kéo bả vai 5 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Tiến tới lần kéo xà đầu tiên",
+   "giai_doan": "HD01-18:mac_dinh#3",
+   "muc_tieu": "Con kéo có đỡ, thả người chậm và chống đẩy sàn.",
+   "buoi": [
+    17,
+    24
+   ],
+   "buoi_choi": "Đường đi ở sân chơi: thang, thanh đu thấp, giữ thăng bằng.",
+   "xong_khi": "Con có 1 lần kéo đúng hoặc thả chậm 5 giây."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Kiểm xà, treo người, chống đẩy tường",
+   "muc_tieu": "Con biết thử xà và treo người đúng.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Bố mẹ và con lắc thử xà.",
+   "bai_moi": [
+    "Xà chắc, khô, không gỉ; nền dưới mềm, không có vật cứng.",
+    "Treo: hai tay nắm cả ngón cái, người yên.",
+    "Lên xà bằng bục chắc, đặt chân xuống rồi mới buông."
+   ],
+   "luyen": {
+    "ten": "Tập làm quen (thân trên)",
+    "lam": [
+     "Chống đẩy tường 2 lượt, mỗi lượt 10 lần.",
+     "Treo 3 lượt, mỗi lượt tới 10 giây, dừng trước khi tuột.",
+     "Nghỉ 1 phút giữa các lượt."
+    ]
+   },
+   "xem_lai": "Xà thế nào thì không được tập?",
+   "viec_ve_nha": "Chống đẩy tường 8 lần.",
+   "hay_nham": "Nhảy lên bám rồi rơi xuống. Sửa: dùng bục, chân chạm trước khi buông.",
+   "xong_khi": "Con treo 10 giây và nói được 2 việc kiểm xà.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Toàn thân: chống đẩy tì cao, treo chủ động",
+   "muc_tieu": "Con làm được chống đẩy tay đặt trên bục cao và kéo nhẹ vai khi treo.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Ngồi xổm 8 lần.",
+   "bai_moi": [
+    "Tay tì lên bàn đá hoặc ghế đá gắn chắc, người thẳng.",
+    "Treo chủ động: kéo vai xuống xa tai, tay vẫn thẳng.",
+    "Bước lùi, ngồi xổm chậm để tập chân."
+   ],
+   "luyen": {
+    "ten": "Vòng toàn thân",
+    "lam": [
+     "Chống đẩy tì cao 2 lượt, mỗi lượt 10 lần.",
+     "Treo chủ động 3 lượt 5 giây.",
+     "Bước lùi mỗi chân 8 lần, 2 lượt."
+    ]
+   },
+   "xem_lai": "Khi kéo vai xuống, cổ con thấy sao?",
+   "viec_ve_nha": "Ngồi xổm chậm 10 lần.",
+   "hay_nham": "Võng lưng khi chống đẩy. Sửa: gồng bụng, mông ngang vai.",
+   "xong_khi": "Con chống đẩy tì cao 10 lần, lưng thẳng.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Thêm lượt, xương bả vai",
+   "muc_tieu": "Con chống đẩy tì cao nhiều lượt hơn và đẩy được bả vai.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Chống đẩy tường 8 lần.",
+   "bai_moi": [
+    "Đẩy bả vai: tay thẳng, chỉ cho ngực hạ xuống rồi đẩy xa ra.",
+    "Tăng lên 3 lượt chống đẩy.",
+    "Treo lâu thêm một chút nếu vẫn chắc."
+   ],
+   "luyen": {
+    "ten": "Tăng lượng (thân trên)",
+    "lam": [
+     "Chống đẩy tì cao 4 lượt, mỗi lượt 8 lần.",
+     "Đẩy bả vai 3 lượt 8 lần.",
+     "Treo 4 lượt, ghi số giây lâu nhất."
+    ]
+   },
+   "xem_lai": "Con treo lâu hơn buổi đầu mấy giây?",
+   "viec_ve_nha": "Đẩy bả vai ở tường 10 lần.",
+   "hay_nham": "Gập khuỷu khi đẩy bả vai. Sửa: khóa nhẹ tay, làm biên độ nhỏ.",
+   "xong_khi": "Con làm đủ 4 lượt mà không đau.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kéo người nghiêng ở xà thấp",
+   "muc_tieu": "Con kéo ngực về xà thấp, chân chạm đất.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Treo 10 giây.",
+   "bai_moi": [
+    "Xà ngang ngực hoặc cao hơn; người càng đứng thẳng càng dễ.",
+    "Giữ thân thẳng từ đầu tới gót.",
+    "Kéo ngực tới xà, hạ chậm."
+   ],
+   "luyen": {
+    "ten": "Kéo và đẩy",
+    "lam": [
+     "Kéo nghiêng 3 lượt 8 lần.",
+     "Chống đẩy tì thấp hơn buổi trước 3 lượt 10 lần.",
+     "Giữ chống người trên khuỷu 3 lượt 20 giây."
+    ]
+   },
+   "xem_lai": "Đứng thế nào thì kéo dễ hơn?",
+   "viec_ve_nha": "Giữ chống người trên khuỷu 20 giây.",
+   "hay_nham": "Gập hông để kéo. Sửa: đứng thẳng hơn một chút và gồng mông.",
+   "xong_khi": "Con kéo nghiêng 8 lần, người thẳng.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Nhịp ổn định: ngực và lưng",
+   "muc_tieu": "Con làm chống đẩy và kéo nghiêng với nhịp chậm đều.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Đẩy bả vai 8 lần.",
+   "bai_moi": [
+    "Đếm hai nhịp xuống, một nhịp lên.",
+    "Khuỷu hướng chếch ra sau, không dang ngang.",
+    "Tuần này giữ mức, không ép thêm."
+   ],
+   "luyen": {
+    "ten": "Nhịp 2-1",
+    "lam": [
+     "Chống đẩy tì ghế 3 lượt 10 lần, đếm nhịp.",
+     "Đẩy bả vai 2 lượt.",
+     "Treo 4 lượt, dừng khi còn chắc."
+    ]
+   },
+   "xem_lai": "Làm chậm khó hơn ở đâu?",
+   "viec_ve_nha": "Chống đẩy tì cao 8 lần chậm.",
+   "hay_nham": "Làm nhanh để đủ số. Sửa: đếm to, thiếu số cũng được.",
+   "xong_khi": "Con đủ 3 lượt đúng nhịp.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Nhịp ổn định: kéo và giữ thân",
+   "muc_tieu": "Con kéo nghiêng nhịp đều và giữ thân khi nằm tập bụng.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Treo chủ động 2 lượt.",
+   "bai_moi": [
+    "Dừng 1 giây khi ngực gần xà.",
+    "Nằm ngửa, tay chân đối diện duỗi ra, lưng áp sàn.",
+    "Quỳ bốn điểm, duỗi tay chân đối diện."
+   ],
+   "luyen": {
+    "ten": "Toàn thân chậm",
+    "lam": [
+     "Kéo nghiêng 3 lượt 6 lần, dừng 1 giây.",
+     "Quỳ bốn điểm duỗi tay chân 3 lượt 8 lần mỗi bên.",
+     "Nằm ngửa duỗi tay chân 3 lượt 8 lần mỗi bên."
+    ]
+   },
+   "xem_lai": "Lưng con có rời sàn không?",
+   "viec_ve_nha": "Bài quỳ bốn điểm 8 lần mỗi bên.",
+   "hay_nham": "Nhún vai khi kéo. Sửa: kéo vai xuống trước, rồi kéo tay.",
+   "xong_khi": "Con làm đủ, dừng rõ ở mỗi lần kéo.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 1,
+   "ten": "Tuần nhẹ: nghỉ để khỏe",
+   "muc_tieu": "Con tập nhẹ và biết vì sao cần ngày nghỉ.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "Tuần này giảm số lượt cho cơ hồi phục.",
+    "Giãn vai, ngực, cẳng tay.",
+    "Đau khác mỏi: đau nhói ở khớp thì dừng."
+   ],
+   "luyen": {
+    "ten": "Buổi nhẹ",
+    "lam": [
+     "Chống đẩy tường 2 lượt 15 lần.",
+     "Treo 2 lượt.",
+     "Ngồi xổm 2 lượt 10 lần.",
+     "Giãn cơ 5 phút."
+    ]
+   },
+   "xem_lai": "Mỏi khác đau thế nào?",
+   "viec_ve_nha": "Nghỉ tay. Đi bộ nhẹ cùng bố mẹ.",
+   "hay_nham": "Tập thêm cho bõ. Sửa: dừng đúng số đã ghi.",
+   "xong_khi": "Con nói được 2 dấu hiệu cần dừng.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con treo, chống đẩy và kéo nghiêng đúng dáng.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Treo nhẹ 5 giây.",
+   "bai_moi": [
+    "Không học mới.",
+    "Đếm tới khi dáng sai, không cố thêm.",
+    "Ghi vào sổ để so với chính con."
+   ],
+   "luyen": {
+    "ten": "Ba việc đo được",
+    "lam": [
+     "Treo thẳng tay, ghi số giây, dừng khi tay sắp tuột.",
+     "Chống đẩy đúng tư thế trên sàn hoặc tì ghế, ghi mức và số lần.",
+     "Kéo nghiêng, ghi số lần đúng."
+    ]
+   },
+   "xem_lai": "Số nào tăng so với tuần đầu?",
+   "viec_ve_nha": "Ghi ba con số vào sổ.",
+   "hay_nham": "Cố thêm khi đã sai dáng. Sửa: bố mẹ hô dừng ở lần sai thứ hai.",
+   "xong_khi": "Con treo 15 giây và kéo nghiêng 8 lần đúng dáng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Chống đẩy tì thấp hơn",
+   "muc_tieu": "Con chống đẩy ở bục thấp hơn chặng 1.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Chống đẩy tường 8 lần.",
+   "bai_moi": [
+    "Bục thấp thì nặng hơn.",
+    "Chọn mức làm được 8 lần đẹp.",
+    "Ngực xuống tới gần mép bục."
+   ],
+   "luyen": {
+    "ten": "Đẩy mức mới",
+    "lam": [
+     "Thử mức thấp hơn một bậc 3 lượt 8 lần.",
+     "Đẩy bả vai 3 lượt.",
+     "Treo 5 lượt."
+    ]
+   },
+   "xem_lai": "Con đang ở mức bục nào?",
+   "viec_ve_nha": "Chống đẩy ở mức cũ 10 lần.",
+   "hay_nham": "Hạ nửa chừng. Sửa: nâng bục lên để đi đủ đường.",
+   "xong_khi": "Con làm 3 lượt 8 lần ở mức thấp hơn.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kéo xương bả vai trên xà",
+   "muc_tieu": "Con kéo được người lên vài phân bằng bả vai khi treo.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Treo 2 lượt.",
+   "bai_moi": [
+    "Tay vẫn thẳng, chỉ kéo vai xuống và sau.",
+    "Người nhích lên một chút rồi hạ chậm.",
+    "Chân có thể chạm bục để đỡ."
+   ],
+   "luyen": {
+    "ten": "Kéo vai",
+    "lam": [
+     "Kéo bả vai khi treo 3 lượt 5 lần.",
+     "Kéo nghiêng ở xà thấp hơn 3 lượt 8 lần.",
+     "Ngồi xổm dừng 2 giây 3 lượt 10 lần."
+    ]
+   },
+   "xem_lai": "Bộ phận nào làm người nhích lên?",
+   "viec_ve_nha": "Đẩy bả vai 10 lần.",
+   "hay_nham": "Gập khuỷu để kéo. Sửa: nghĩ tay là dây thừng thẳng.",
+   "xong_khi": "Con kéo bả vai đúng 5 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Đỉnh lượng: đẩy",
+   "muc_tieu": "Con chống đẩy 4 lượt ở mức thấp.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "Tuần này nhiều lượt nhất trong chặng.",
+    "Nghỉ đủ 1–2 phút giữa các lượt.",
+    "Bài giữ thân hình thuyền: nằm ngửa, gối co, vai nhấc nhẹ."
+   ],
+   "luyen": {
+    "ten": "Bốn lượt đẩy",
+    "lam": [
+     "Chống đẩy 4 lượt 8–10 lần.",
+     "Giữ thân hình thuyền gối co 3 lượt 10 giây.",
+     "Treo 4 lượt."
+    ]
+   },
+   "xem_lai": "Lượt thứ tư con thấy khác gì?",
+   "viec_ve_nha": "Thân hình thuyền 10 giây, 2 lần.",
+   "hay_nham": "Nghỉ quá ngắn rồi sai dáng. Sửa: nhìn đồng hồ, nghỉ đủ.",
+   "xong_khi": "Con đủ 4 lượt, lượt cuối vẫn thẳng lưng.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Đỉnh lượng: kéo",
+   "muc_tieu": "Con kéo nghiêng với xà thấp hơn, đủ 4 lượt.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Kéo bả vai 3 lần.",
+   "bai_moi": [
+    "Xà thấp hơn hoặc chân đặt xa hơn thì nặng hơn.",
+    "Chỉ đổi một thứ mỗi lần.",
+    "Giữ chống người lâu hơn: 25–30 giây."
+   ],
+   "luyen": {
+    "ten": "Bốn lượt kéo",
+    "lam": [
+     "Kéo nghiêng 4 lượt 6–8 lần.",
+     "Chống người trên khuỷu 3 lượt 25 giây.",
+     "Bước lùi mỗi chân 10 lần, 3 lượt."
+    ]
+   },
+   "xem_lai": "Con đổi xà hay đổi chân?",
+   "viec_ve_nha": "Chống người trên khuỷu 25 giây.",
+   "hay_nham": "Đổi cả hai cùng lúc rồi quá sức. Sửa: quay về một mức dễ hơn.",
+   "xong_khi": "Con đủ 4 lượt ở mức mới.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 2,
+   "ten": "Vừa sức: đẩy kèm dừng",
+   "muc_tieu": "Con dừng được 1 giây ở điểm thấp khi chống đẩy.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "Dừng ở dưới giúp kiểm soát vai.",
+    "Giảm còn 3 lượt.",
+    "Dưới xà chống đẩy thử xà kép thấp: chỉ giữ, chân chạm đất."
+   ],
+   "luyen": {
+    "ten": "Đẩy dừng và giữ",
+    "lam": [
+     "Chống đẩy dừng 1 giây 3 lượt 6 lần.",
+     "Chống tay thẳng trên xà kép thấp, chân chạm đất, 3 lượt 10 giây.",
+     "Treo 3 lượt."
+    ]
+   },
+   "xem_lai": "Vai con có gần tai không?",
+   "viec_ve_nha": "Chống đẩy tì cao 8 lần, dừng 1 giây.",
+   "hay_nham": "Rụt vai khi giữ trên xà kép. Sửa: ấn vai xuống, mỏi thì đứng lên.",
+   "xong_khi": "Con dừng đủ 1 giây ở 6 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 2,
+   "ten": "Vừa sức: kéo dừng ở trên",
+   "muc_tieu": "Con giữ ngực sát xà thấp 2 giây.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Kéo bả vai 5 lần.",
+   "bai_moi": [
+    "Giữ ở trên làm lưng làm việc lâu hơn.",
+    "Hạ chậm 3 nhịp.",
+    "Thở đều, không nín."
+   ],
+   "luyen": {
+    "ten": "Kéo giữ",
+    "lam": [
+     "Kéo nghiêng giữ 2 giây 3 lượt 5 lần.",
+     "Thân hình thuyền 3 lượt 10 giây.",
+     "Ngồi xổm dừng 2 giây 3 lượt 10 lần."
+    ]
+   },
+   "xem_lai": "Con thở lúc nào?",
+   "viec_ve_nha": "Ngồi xổm dừng 2 giây 10 lần.",
+   "hay_nham": "Nín thở khi giữ. Sửa: đếm thành tiếng.",
+   "xong_khi": "Con giữ đủ 2 giây ở 4 trong 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 2,
+   "ten": "Tuần nhẹ trên xà",
+   "muc_tieu": "Con tập nhẹ và tự kiểm xà trước khi tập.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "Con tự kiểm xà, bố mẹ xem.",
+    "Giảm số lượt.",
+    "Chọn một động tác muốn làm đẹp hơn."
+   ],
+   "luyen": {
+    "ten": "Nhẹ và đẹp",
+    "lam": [
+     "Chống đẩy 2 lượt 8 lần.",
+     "Kéo nghiêng 2 lượt 5 lần.",
+     "Treo 2 lượt.",
+     "Giãn vai, ngực."
+    ]
+   },
+   "xem_lai": "Động tác nào con muốn làm đẹp hơn?",
+   "viec_ve_nha": "Vẽ hoặc ghi ba bậc chống đẩy con đã qua.",
+   "hay_nham": "Bỏ khởi động vì buổi nhẹ. Sửa: khởi động như mọi buổi.",
+   "xong_khi": "Con tự kiểm xà đủ: lung lay, gỉ, ướt, nền.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con đo lại ba việc ở mức khó hơn.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "Không học mới.",
+    "Đo cùng xà, cùng bục như đã ghi.",
+    "So với số chặng 1 của chính con."
+   ],
+   "luyen": {
+    "ten": "Đo lại",
+    "lam": [
+     "Treo, ghi số giây.",
+     "Chống đẩy ở mức đang tập, đếm tới khi sai dáng hai lần.",
+     "Kéo bả vai trên xà, đếm số lần đúng."
+    ]
+   },
+   "xem_lai": "Việc nào con tiến nhiều nhất?",
+   "viec_ve_nha": "Ghi số mới cạnh số cũ.",
+   "hay_nham": "Đổi mức để số đẹp. Sửa: ghi cả mức bục, mức xà.",
+   "xong_khi": "Con treo 20 giây, kéo bả vai 5 lần và chống đẩy tăng mức hoặc số lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Chống đẩy trên sàn",
+   "muc_tieu": "Con thử chống đẩy sàn, đi được một phần đường cũng được.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Chống đẩy tì cao 8 lần.",
+   "bai_moi": [
+    "Bắt đầu từ sàn, xuống tới mức còn giữ được lưng thẳng.",
+    "Chưa được thì tì bục thấp.",
+    "Quỳ gối cũng là một mức hợp lệ."
+   ],
+   "luyen": {
+    "ten": "Xuống sàn",
+    "lam": [
+     "Chống đẩy sàn 3 lượt, mỗi lượt 3–6 lần.",
+     "Thêm 1 lượt ở bục thấp.",
+     "Treo 3 lượt."
+    ]
+   },
+   "xem_lai": "Con hạ được sâu tới đâu?",
+   "viec_ve_nha": "Thân người thẳng trên tay 15 giây.",
+   "hay_nham": "Hạ đầu trước, mông cao. Sửa: xuống ít hơn nhưng cả người cùng xuống.",
+   "xong_khi": "Con làm 3 lần sàn đúng, hoặc 8 lần bục thấp đúng.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Có chân đỡ lên xà",
+   "muc_tieu": "Con kéo qua xà với chân đỡ trên bục.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Kéo bả vai 5 lần.",
+   "bai_moi": [
+    "Chân đặt trên bục chắc, chỉ đẩy đủ để lên.",
+    "Tay kéo là chính.",
+    "Cằm qua xà rồi hạ chậm."
+   ],
+   "luyen": {
+    "ten": "Kéo có đỡ",
+    "lam": [
+     "Kéo có chân đỡ 3 lượt 4 lần.",
+     "Kéo nghiêng 2 lượt 8 lần.",
+     "Thân hình thuyền 3 lượt 15 giây."
+    ]
+   },
+   "xem_lai": "Chân con giúp nhiều hay ít?",
+   "viec_ve_nha": "Chống người trên khuỷu 30 giây.",
+   "hay_nham": "Bật nhảy để lên. Sửa: đẩy chân êm, bớt dần sức chân.",
+   "xong_khi": "Con lên quá xà 4 lần, không giật.",
+   "the_co": []
+  },
+  {
+   "so": 19,
+   "chang": 3,
+   "ten": "Thả người chậm",
+   "muc_tieu": "Con hạ từ trên xà xuống trong 3 giây.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Kéo có đỡ 3 lần.",
+   "bai_moi": [
+    "Đứng trên bục để vào tư thế cằm trên xà.",
+    "Nhấc chân, hạ chậm đếm 1 đến 3.",
+    "Chân chạm bục trước khi buông."
+   ],
+   "luyen": {
+    "ten": "Hạ 3 giây",
+    "lam": [
+     "Thả chậm 3 lượt 3 lần.",
+     "Chống đẩy 3 lượt ở mức đang tập.",
+     "Đẩy bả vai 2 lượt."
+    ]
+   },
+   "xem_lai": "Đoạn nào tay con khó giữ nhất?",
+   "viec_ve_nha": "Chống đẩy tì cao 10 lần.",
+   "hay_nham": "Rơi tự do ở nửa cuối. Sửa: làm ít lần hơn, đặt chân sớm.",
+   "xong_khi": "Con hạ đủ 3 giây 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 20,
+   "chang": 3,
+   "ten": "Đỉnh lượng: thả chậm 5 giây",
+   "muc_tieu": "Con tăng thời gian hạ lên 4–5 giây.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Thả chậm 1 lần nhẹ.",
+   "bai_moi": [
+    "Tăng từng giây, không nhảy vọt.",
+    "Nghỉ 2 phút giữa các lượt.",
+    "Đau khuỷu thì quay về kéo nghiêng."
+   ],
+   "luyen": {
+    "ten": "Hạ lâu hơn",
+    "lam": [
+     "Thả chậm 4 lượt 3 lần, mỗi lần 4–5 giây.",
+     "Kéo nghiêng 3 lượt 8 lần.",
+     "Bước lùi 3 lượt."
+    ]
+   },
+   "xem_lai": "Khuỷu, vai con có đau không?",
+   "viec_ve_nha": "Nghỉ tay, giãn cẳng tay 2 phút.",
+   "hay_nham": "Tập thả chậm hai ngày liền. Sửa: cách ít nhất một ngày.",
+   "xong_khi": "Con hạ đủ 4 giây 3 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 21,
+   "chang": 3,
+   "ten": "Đỉnh lượng: đẩy sàn",
+   "muc_tieu": "Con chống đẩy sàn nhiều lượt hơn.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "4 lượt ở mức đang làm đẹp.",
+    "Giữ trên xà kép thấp lâu hơn, chân chạm đất.",
+    "Xoay, lộn, đu người trên xà vẫn chưa tập."
+   ],
+   "luyen": {
+    "ten": "Đẩy và giữ",
+    "lam": [
+     "Chống đẩy 4 lượt.",
+     "Giữ trên xà kép thấp 3 lượt 15 giây.",
+     "Thân hình thuyền 3 lượt 15 giây."
+    ]
+   },
+   "xem_lai": "Con muốn thử gì sau này, cần ai dạy?",
+   "viec_ve_nha": "Chống người thẳng trên tay 20 giây.",
+   "hay_nham": "Thử động tác xem trên mạng. Sửa: hẹn học với người hướng dẫn.",
+   "xong_khi": "Con đủ 4 lượt, giữ xà kép 15 giây.",
+   "the_co": []
+  },
+  {
+   "so": 22,
+   "chang": 3,
+   "ten": "Tự sắp thứ tự buổi tập",
+   "muc_tieu": "Con tự xếp thứ tự khởi động, kéo, đẩy, chân.",
+   "khoi_dong": "Con tự chọn và dẫn khởi động.",
+   "bai_moi": [
+    "Bài khó làm trước khi còn khỏe.",
+    "Xen kéo và đẩy để tay được nghỉ.",
+    "Cách một ngày mới tập lại."
+   ],
+   "luyen": {
+    "ten": "Buổi của con",
+    "lam": [
+     "Con viết 4 việc và số lượt.",
+     "Bố mẹ xem có việc quá sức không.",
+     "Con tập đúng như đã viết."
+    ]
+   },
+   "xem_lai": "Vì sao con xếp việc đó trước?",
+   "viec_ve_nha": "Viết lịch tập cho tuần sau, có ngày nghỉ.",
+   "hay_nham": "Toàn chọn bài thích. Sửa: đủ kéo, đẩy, chân, thân.",
+   "xong_khi": "Con tự dẫn hết buổi, chỉ cần nhắc tối đa một lần.",
+   "the_co": []
+  },
+  {
+   "so": 23,
+   "chang": 3,
+   "ten": "Tuần nhẹ trước kiểm tra",
+   "muc_tieu": "Con tập nhẹ để tay hồi sức.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay.",
+   "bai_moi": [
+    "Không thử tối đa trong buổi này.",
+    "Ôn dáng từng việc.",
+    "Ngủ đủ, uống nước."
+   ],
+   "luyen": {
+    "ten": "Ôn dáng",
+    "lam": [
+     "Chống đẩy 2 lượt 6 lần.",
+     "Kéo có đỡ 2 lượt 3 lần.",
+     "Treo 2 lượt.",
+     "Giãn cơ."
+    ]
+   },
+   "xem_lai": "Con sẽ chú ý điều gì khi đo?",
+   "viec_ve_nha": "Nghỉ tập, đi bộ hoặc chơi nhẹ.",
+   "hay_nham": "Thử kéo tối đa trước ngày đo. Sửa: để dành sức.",
+   "xong_khi": "Con làm đúng dáng cả ba việc, không đau.",
+   "the_co": []
+  },
+  {
+   "so": 24,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Con đo kéo xà, chống đẩy và treo.",
+   "khoi_dong": "Đi nhanh 3 phút, xoay vai, khuỷu, cổ tay. Kéo bả vai 5 lần.",
+   "bai_moi": [
+    "Không học mới.",
+    "Kéo xà tính từ tay thẳng tới cằm qua xà. Được 0 lần cũng là bình thường.",
+    "So với chính con ở buổi 8 và 16."
+   ],
+   "luyen": {
+    "ten": "Đo cuối cấp",
+    "lam": [
+     "Kéo xà đơn, đếm lần đúng.",
+     "Nếu 0 lần, đo giây thả chậm.",
+     "Chống đẩy đúng tư thế, đếm.",
+     "Treo, ghi số giây."
+    ]
+   },
+   "xem_lai": "Con muốn đặt mục tiêu nhỏ nào tiếp?",
+   "viec_ve_nha": "Cùng bố mẹ ghi mục tiêu cho 4 tuần tới.",
+   "hay_nham": "Giật, đung đưa để được một lần. Sửa: không tính lần giật.",
+   "xong_khi": "Con có ít nhất 1 lần kéo đúng hoặc thả chậm 5 giây, và treo 25 giây.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Beginner program 12 tuần, Calisthenics Association",
+   "vai_tro": "chinh",
+   "link": "https://calisthenicsassociation.org/lessons/sample-programs-and-long-term-planning",
+   "lay_gi": "3 chu kỳ 4 tuần, thứ tự động tác"
+  },
+  {
+   "ten": "How to get your first pull-up, Caliplaces",
+   "vai_tro": "doi_chieu",
+   "link": "https://blog.caliplaces.com/posts/how-to-get-your-first-pull-up",
+   "lay_gi": "Thứ tự treo, kéo nghiêng, thả chậm, kéo có đỡ"
+  },
+  {
+   "ten": "Strength Training, HealthyChildren",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx",
+   "lay_gi": "2–3 buổi mỗi tuần, 20–30 phút, khởi động, giám sát"
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Playground Safety Guide, OrthoInfo",
+   "link": "https://www.orthoinfo.org/staying-healthy/home--recreational-safety/playground-safety-guide"
+  },
+  {
+   "ten": "Street workout, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Street_workout"
+  }
+ ],
+ "ai_soan": "AI gộp bài thân trên, toàn thân và chân thành hai buổi mỗi tuần, đổi bài dùng dây thun thành bài có chân đỡ. Xà kép, trò chơi, số lượt ở chặng 2–3, tiêu chí và lỗi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Xà không lung lay, không gỉ, không ướt; nền dưới mềm và không có vật cứng.",
+   "Không mặc áo có dây ở cổ. Không đeo găng quá rộng.",
+   "Không xoay, lộn, đứng trên xà. Không tập kéo nặng hai ngày liền.",
+   "Đang chấn thương vai, khuỷu, cổ tay thì không tập.",
+   "Không thi số lần tối đa, không đeo thêm tạ."
+  ],
+  "dung_khi": [
+   "Đau vai, khuỷu, cổ tay: xuống xà ngay, nghỉ; đau sang hôm sau thì đi khám.",
+   "Tay mỏi sắp tuột, chóng mặt: đặt chân xuống, ngồi nghỉ.",
+   "Bất tỉnh, khó thở, đập đầu hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Lần đầu đi cùng con và lắc thử xà. Khi con treo hoặc kéo xà, người lớn đứng cạnh."
+ },
+ "kiem_nguon": "Khóa chính dài 12 tuần, 3 chu kỳ, 3 buổi mỗi tuần, viết cho phụ nữ trưởng thành mới tập, chưa phải cho thiếu niên; không ghi tuổi, số phút; chỉ chu kỳ 1 có số lượt cụ thể. Giáo án lấy 2 buổi mỗi tuần, 24 buổi, số lượt giảm cho thiếu niên. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

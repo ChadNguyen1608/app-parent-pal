@@ -1,0 +1,632 @@
+{
+ "ma": "GA-HD03-06-origami-1",
+ "bien_the": "HD03-06:origami",
+ "ten": "Gấp giấy origami, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con gấp tờ giấy theo từng bước thành đồ vật và con vật: mũ, thuyền, ếch, hạc. Gần như không cần cắt, dán.",
+  "lich_su": "Origami là tiếng Nhật, ghép từ chữ gấp và chữ giấy. Cuốn sách dạy gấp hạc Hiden senbazuru orikata in ở Nhật năm 1797.",
+  "vi_sao": "Con tập ngón tay khéo, làm đúng thứ tự và theo tới cùng. Vài tờ giấy cũ là đã có một món tự làm.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Giấy vuông khoảng 15–20 cm, báo hoặc lịch cũ, bìa mỏng, kéo đầu tròn, hình hướng dẫn.",
+    "choi_voi": "Một mình có người lớn ở gần, cùng bố mẹ, anh chị em."
+   },
+   {
+    "kieu": "Online (khi cần xem mẫu)",
+    "can": "Video và hình gấp của khóa chính (tiếng Anh).",
+    "choi_voi": "Bố mẹ mở và cùng xem."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–6": 3,
+    "7–9": 4,
+    "10–13": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–6": 5,
+    "7–9": 8,
+    "10–13": 10
+   }
+  },
+  {
+   "phan": "Con gấp",
+   "phut": {
+    "5–6": 10,
+    "7–9": 14,
+    "10–13": 20
+   }
+  },
+  {
+   "phan": "Khoe, cất, dọn",
+   "phut": {
+    "5–6": 2,
+    "7–9": 4,
+    "10–13": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 6,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ gấp song song một tờ. Chặng 3 khó: gấp chung hoặc để năm sau."
+  },
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con xem hình trước, bố mẹ chỉ làm mẫu bước khó."
+  },
+  {
+   "tu": 10,
+   "den": 13,
+   "phut": 40,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Lướt nhanh chặng 1; con tự đọc ký hiệu và tìm thêm mẫu."
+  }
+ ],
+ "qua_som": "Con đạt buổi kiểm tra sớm thì sang chặng sau. Chưa đạt thì gấp lại mẫu còn vướng, dùng giấy to hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Nếp cơ bản và mẫu dễ",
+   "giai_doan": "HD03-06:origami#1",
+   "muc_tieu": "Con gấp khớp mép, hiểu gấp vào gấp ra, tự làm được mẫu 5–8 bước.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Đóng vai bán hàng bằng mũ, cốc và kẹp sách con gấp.",
+   "xong_khi": "Con tự gấp xong 3 hình mà không cần giúp."
+  },
+  {
+   "so": 2,
+   "ten": "Nếp thường gặp và đọc hình",
+   "giai_doan": "HD03-06:origami#2",
+   "muc_tieu": "Con gấp được mẫu 10 bước trở lên và bắt đầu đọc hình hướng dẫn.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Thả thuyền trong chậu, chơi đoán chữ bốn mỏ.",
+   "xong_khi": "Con đúng ít nhất 6 trong 10 bước khi chỉ nhìn hình."
+  },
+  {
+   "so": 3,
+   "ten": "Các đế gấp và con hạc",
+   "giai_doan": "HD03-06:origami#3",
+   "muc_tieu": "Con gấp được hai đế cơ bản, ếch nhảy và hạc.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Cho ếch nhảy qua vạch, đổi nếp gấp rồi thử lại.",
+   "xong_khi": "Con tự gấp xong một mẫu mới chỉ nhìn hình."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Giấy vuông và nếp gấp đầu tiên",
+   "muc_tieu": "Con tự làm được tờ giấy vuông và gấp đôi khớp mép.",
+   "khoi_dong": "Vỗ tay, xòe nắm bàn tay. Đoán xem nhà có những loại giấy gì.",
+   "bai_moi": [
+    "Gấp trên mặt bàn phẳng, khớp góc trước rồi mới miết.",
+    "Miết từ giữa ra hai đầu bằng móng tay.",
+    "Tờ chữ nhật thành vuông: gấp một góc chéo xuống mép dài, cắt bỏ dải thừa."
+   ],
+   "luyen": {
+    "ten": "Bốn nếp",
+    "lam": [
+     "Cắt 2 tờ vuông từ giấy cũ bằng kéo đầu tròn.",
+     "Gấp đôi thành chữ nhật, mở ra; gấp chiều kia.",
+     "Gấp chéo thành tam giác theo cả hai đường chéo."
+    ]
+   },
+   "xem_lai": "Mở tờ giấy ra, con thấy mấy đường gấp?",
+   "viec_ve_nha": "Gấp khăn mặt hoặc khăn ăn thành vuông và tam giác.",
+   "hay_nham": "Miết khi góc chưa khớp. Sửa: giữ hai góc bằng một tay, xong mới miết.",
+   "xong_khi": "Con gấp 4 nếp, góc lệch không quá bề rộng một que tăm.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Gấp vào, gấp ra: mặt chú chó",
+   "muc_tieu": "Con phân biệt gấp vào phía mình và gấp ra phía sau.",
+   "khoi_dong": "Gấp đôi một tờ, mở ra, sờ đường gấp.",
+   "bai_moi": [
+    "Nét đứt trên hình là gấp vào phía mình, đường lõm như máng nước.",
+    "Nét gạch chấm là gấp ra sau, đường nhô như mái nhà.",
+    "Mũi tên chỉ hướng giấy đi."
+   ],
+   "luyen": {
+    "ten": "Mặt chó",
+    "lam": [
+     "Gấp tờ vuông thành tam giác, xoay đỉnh nhọn xuống dưới.",
+     "Gập hai góc trái, phải xuống làm tai.",
+     "Gập đỉnh dưới ra sau làm cằm, vẽ mắt mũi."
+    ]
+   },
+   "xem_lai": "Nếp nào con gấp vào, nếp nào gấp ra?",
+   "viec_ve_nha": "Gấp thêm một chú chó tai dài hơn.",
+   "hay_nham": "Hai tai lệch nhau. Sửa: gập một tai, đặt mép tai kia ngang bằng rồi mới miết.",
+   "xong_khi": "Con làm đúng một nếp vào và một nếp ra khi được gọi tên.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Kẹp sách hình góc",
+   "muc_tieu": "Con gấp được kẹp sách có túi cài.",
+   "khoi_dong": "Gấp 2 tam giác.",
+   "bai_moi": [
+    "Gấp tờ vuông thành tam giác, cạnh dài ở dưới.",
+    "Gập hai góc đáy lên đỉnh rồi mở ra; gập một lớp đỉnh xuống cạnh đáy làm túi.",
+    "Gập lại hai góc đáy và nhét vào túi."
+   ],
+   "luyen": {
+    "ten": "Kẹp sách của con",
+    "lam": [
+     "Bố mẹ gấp chậm một lần, con xem.",
+     "Con gấp cùng, từng bước một.",
+     "Con gấp cái thứ hai và trang trí."
+    ]
+   },
+   "xem_lai": "Bước nào tạo ra cái túi?",
+   "viec_ve_nha": "Kẹp vào cuốn sách đang đọc.",
+   "hay_nham": "Gập cả hai lớp đỉnh xuống nên không có túi. Sửa: dùng móng tách đúng một lớp.",
+   "xong_khi": "Kẹp sách giữ được ở góc trang.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Mũ giấy",
+   "muc_tieu": "Con gấp được cái mũ từ tờ báo.",
+   "khoi_dong": "Gấp đôi tờ giấy theo hai chiều.",
+   "bai_moi": [
+    "Dùng tờ chữ nhật to như trang báo. Gấp đôi, nếp gấp nằm trên.",
+    "Đánh dấu đường giữa, gập hai góc trên vào đường giữa.",
+    "Gập dải giấy dưới lên ở mặt trước, lật lại gập dải kia."
+   ],
+   "luyen": {
+    "ten": "Đội thử",
+    "lam": [
+     "Gấp một mũ nhỏ bằng giấy tập để thuộc bước.",
+     "Gấp mũ to bằng giấy báo hoặc lịch cũ.",
+     "Đội thử và tô màu."
+    ]
+   },
+   "xem_lai": "Con đọc lại được mấy bước?",
+   "viec_ve_nha": "Dạy một người trong nhà gấp mũ.",
+   "hay_nham": "Gập hai góc chưa sát đường giữa. Sửa: cho hai mép chạm nhau, không chồng lên.",
+   "xong_khi": "Mũ mở ra đội được, không tuột nếp.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Cốc giấy",
+   "muc_tieu": "Con gấp được cái cốc đựng được đồ khô.",
+   "khoi_dong": "Gấp tam giác từ tờ vuông.",
+   "bai_moi": [
+    "Đặt tam giác với cạnh dài ở dưới.",
+    "Gập góc phải sang giữa cạnh trái, sao cho mép trên nằm ngang; góc trái làm tương tự.",
+    "Gập một lớp đỉnh xuống phía trước, lớp kia xuống phía sau."
+   ],
+   "luyen": {
+    "ten": "Cốc đựng hạt nút",
+    "lam": [
+     "Bố mẹ chỉ điểm cần chạm bằng chấm chì.",
+     "Con gấp cốc thứ nhất theo chấm.",
+     "Gấp cốc thứ hai không cần chấm."
+    ]
+   },
+   "xem_lai": "Miệng cốc mở ra bằng cách nào?",
+   "viec_ve_nha": "Dùng cốc đựng kẹp giấy hoặc vỏ hạt khi dọn bàn.",
+   "hay_nham": "Góc gập quá cao làm cốc méo. Sửa: kiểm tra mép trên đã ngang chưa.",
+   "xong_khi": "Cốc đứng hoặc mở miệng được, đựng đồ khô không rơi.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra: ba hình tự gấp",
+   "muc_tieu": "Biết con đã tự gấp được mẫu dễ chưa.",
+   "khoi_dong": "Gấp một nếp chéo, một nếp đôi.",
+   "bai_moi": [
+    "Con chọn 3 trong các mẫu: chó, kẹp sách, mũ, cốc.",
+    "Được nhìn hình mẫu, bố mẹ không cầm tay."
+   ],
+   "luyen": {
+    "ten": "Quầy hàng giấy",
+    "lam": [
+     "Con gấp hình thứ nhất.",
+     "Con gấp hình thứ hai và thứ ba.",
+     "Bày ra, nói bước nào từng khó."
+    ]
+   },
+   "xem_lai": "Hình nào con gấp không cần nhìn gì?",
+   "viec_ve_nha": "Đặt ba hình vào hộp, ghi ngày.",
+   "hay_nham": "Bố mẹ vội nhắc bước tiếp. Sửa: đếm thầm đến 20, chờ con tự thử.",
+   "xong_khi": "Con tự gấp xong 3 hình mà không cần giúp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Gấp mép về đường giữa",
+   "muc_tieu": "Con gấp được hình diều cân hai bên.",
+   "khoi_dong": "Gấp mặt chó một lần cho nóng tay.",
+   "bai_moi": [
+    "Gấp chéo rồi mở ra để có đường giữa.",
+    "Đưa hai mép kề một góc vào sát đường giữa.",
+    "Hai mép chạm nhau, không đè lên nhau."
+   ],
+   "luyen": {
+    "ten": "Con diều và kem ốc quế",
+    "lam": [
+     "Gấp hình diều.",
+     "Gập góc trên xuống, vẽ thành que kem.",
+     "Gấp thêm một hình diều bằng giấy nhỏ hơn."
+    ]
+   },
+   "xem_lai": "Hai cánh diều có bằng nhau không?",
+   "viec_ve_nha": "Gấp 2 hình diều, đặt chồng lên so.",
+   "hay_nham": "Mép đè qua đường giữa. Sửa: chừa một khe mảnh bằng sợi tóc.",
+   "xong_khi": "Hai hình liên tiếp có hai bên cân nhau.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Thiên nga",
+   "muc_tieu": "Con gấp được thiên nga có cổ và đầu.",
+   "khoi_dong": "Gấp một hình diều.",
+   "bai_moi": [
+    "Từ hình diều, lật mặt sau, đưa hai mép vào giữa lần nữa từ cùng đầu nhọn.",
+    "Gập đầu nhọn lên làm cổ, gập chóp xuống làm đầu.",
+    "Gập đôi theo đường giữa, kéo cổ và đầu dựng lên rồi miết gốc."
+   ],
+   "luyen": {
+    "ten": "Đàn thiên nga",
+    "lam": [
+     "Bố mẹ làm mẫu bước kéo cổ.",
+     "Con gấp con thứ nhất cùng bố mẹ.",
+     "Con gấp con thứ hai tự làm tới đâu hay tới đó."
+    ]
+   },
+   "xem_lai": "Kéo cổ lên cao hay thấp thì đứng vững hơn?",
+   "viec_ve_nha": "Bày thiên nga lên kệ.",
+   "hay_nham": "Cổ tụt xuống. Sửa: giữ cổ ở vị trí mới, miết mạnh phần gốc.",
+   "xong_khi": "Thiên nga đứng được, thấy rõ cổ và đầu.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Thuyền giấy",
+   "muc_tieu": "Con biến cái mũ thành chiếc thuyền.",
+   "khoi_dong": "Gấp một cái mũ nhỏ.",
+   "bai_moi": [
+    "Mở lòng mũ, kéo hai bên ra rồi ép thành hình vuông, cài góc thừa.",
+    "Gập góc dưới lên đỉnh ở cả hai mặt, lại mở lòng và ép thành vuông.",
+    "Cầm hai chóp trên kéo nhẹ sang hai bên."
+   ],
+   "luyen": {
+    "ten": "Thả thuyền",
+    "lam": [
+     "Con gấp mũ từ tờ A4.",
+     "Làm tiếp thành thuyền cùng bố mẹ.",
+     "Thả thử trong chậu nước nông, có người lớn đứng cạnh."
+    ]
+   },
+   "xem_lai": "Bước ép thành hình vuông lần hai khác gì lần đầu?",
+   "viec_ve_nha": "Gấp thêm một thuyền bằng giấy bìa mỏng và xem cái nào nổi lâu hơn.",
+   "hay_nham": "Kéo mạnh làm rách. Sửa: kéo chậm, cầm sát hai chóp.",
+   "xong_khi": "Thuyền đặt trên mặt nước đứng được, không đổ ngay.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Bốn mỏ đoán chữ",
+   "muc_tieu": "Con gấp được đồ chơi bốn mỏ và chơi được.",
+   "khoi_dong": "Gấp hai đường chéo, mở ra.",
+   "bai_moi": [
+    "Gập bốn góc vào tâm.",
+    "Lật mặt, gập bốn góc mới vào tâm lần nữa.",
+    "Gập đôi hai chiều, luồn bốn ngón vào bốn túi."
+   ],
+   "luyen": {
+    "ten": "Đố vui",
+    "lam": [
+     "Con gấp theo từng bước, bố mẹ chỉ tâm bằng chấm chì.",
+     "Viết màu hoặc số ở ngoài, việc vui ở trong.",
+     "Chơi với bố mẹ vài lượt."
+    ]
+   },
+   "xem_lai": "Con đã gập vào tâm mấy lần?",
+   "viec_ve_nha": "Chơi với anh chị em, trong ô viết việc như hát một câu.",
+   "hay_nham": "Góc vượt quá tâm. Sửa: dừng khi đầu góc vừa chạm chấm.",
+   "xong_khi": "Con mở, khép được cả hai chiều.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Hộp vuông",
+   "muc_tieu": "Con gấp được hộp đựng đồ nhỏ, đi theo hơn 10 bước.",
+   "khoi_dong": "Gập bốn góc tờ giấy vào tâm rồi mở ra.",
+   "bai_moi": [
+    "Gập bốn góc vào tâm, giữ nguyên.",
+    "Gập mép trên, dưới vào giữa rồi mở; làm tương tự với trái, phải.",
+    "Mở hai góc trên dưới, dựng thành hai bên, gập đầu còn lại vào trong hộp."
+   ],
+   "luyen": {
+    "ten": "Hộp đựng tẩy",
+    "lam": [
+     "Con làm phần nếp sẵn.",
+     "Bố mẹ làm mẫu dựng một đầu, con làm đầu kia.",
+     "Gấp hộp thứ hai bằng giấy to hơn chút làm nắp."
+    ]
+   },
+   "xem_lai": "Nếp nào giúp thành hộp dựng lên?",
+   "viec_ve_nha": "Dùng hộp đựng đồ trên bàn học.",
+   "hay_nham": "Các nếp sẵn quá nhẹ nên không dựng được. Sửa: miết kỹ từng nếp trước khi dựng.",
+   "xong_khi": "Hộp đứng bốn thành, đựng được cục tẩy.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra: mẫu 10 bước theo hình",
+   "muc_tieu": "Con gấp theo hình vẽ một mẫu khoảng 10 bước.",
+   "khoi_dong": "Nhắc lại ký hiệu gấp vào, gấp ra.",
+   "bai_moi": [
+    "Bố mẹ chọn hình hướng dẫn 10 bước của thiên nga hoặc hộp.",
+    "Con nhìn hình, bố mẹ không làm mẫu."
+   ],
+   "luyen": {
+    "ten": "Đúng từng bước",
+    "lam": [
+     "Xem cả hình một lượt trước.",
+     "Gấp và so từng bước với hình.",
+     "Cùng đếm số bước đúng, mép lệch không quá 2 mm."
+    ]
+   },
+   "xem_lai": "Bước nào con phải xem lại hình nhiều nhất?",
+   "viec_ve_nha": "Gấp lại riêng bước đó 3 lần.",
+   "hay_nham": "Nhảy bước. Sửa: đặt ngón tay ở số bước đang làm.",
+   "xong_khi": "Con đúng ít nhất 6 trong 10 bước; 7 tuổi trở lên hướng tới 8.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Đế tam giác",
+   "muc_tieu": "Con gấp được đế tam giác, một nền của nhiều mẫu.",
+   "khoi_dong": "Gấp đôi, gấp chéo tờ giấy.",
+   "bai_moi": [
+    "Đế là phần gấp chung, từ đó làm ra nhiều hình.",
+    "Gấp sẵn hai đường chéo và một đường ngang.",
+    "Đẩy hai bên vào trong theo nếp, ép thành tam giác."
+   ],
+   "luyen": {
+    "ten": "Bật nếp",
+    "lam": [
+     "Con ấn vào tâm để giấy tự nhún.",
+     "Đẩy hai cạnh vào và ép phẳng.",
+     "Gấp lại 2 lần nữa cho quen."
+    ]
+   },
+   "xem_lai": "Giấy có mấy lớp ở mỗi bên?",
+   "viec_ve_nha": "Gấp một đế từ tờ quảng cáo cũ.",
+   "hay_nham": "Ép khi nếp chưa đúng chiều. Sửa: lật nếp cho lõm hoặc nhô theo mẫu rồi mới đẩy.",
+   "xong_khi": "Con gấp được đế tam giác cân 2 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Ếch nhảy",
+   "muc_tieu": "Con gấp được ếch nhảy từ bìa mỏng.",
+   "khoi_dong": "Gấp một đế tam giác.",
+   "bai_moi": [
+    "Làm đế tam giác ở nửa trên tờ bìa chữ nhật dài gấp rưỡi tới gấp đôi bề ngang.",
+    "Gập hai chóp lên làm chân trước, gập hai mép bên vào giữa.",
+    "Gập đáy lên rồi gập ngược một nửa xuống thành lò xo."
+   ],
+   "luyen": {
+    "ten": "Thi nhảy với chính mình",
+    "lam": [
+     "Bố mẹ làm mẫu bước gập lò xo.",
+     "Con gấp ếch.",
+     "Ấn đuôi rồi trượt tay, đo bước nhảy 3 lần."
+    ]
+   },
+   "xem_lai": "Nếp lò xo rộng hay hẹp thì ếch nhảy xa hơn?",
+   "viec_ve_nha": "Sửa một nếp rồi cho nhảy lại, ghi khoảng cách.",
+   "hay_nham": "Giấy quá dày hoặc quá to. Sửa: dùng bìa mỏng cỡ khoảng 7 x 12 cm.",
+   "xong_khi": "Ếch bật khỏi bàn ít nhất 2 trong 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Đế vuông",
+   "muc_tieu": "Con gấp được đế vuông bốn lớp.",
+   "khoi_dong": "Gấp đế tam giác một lần.",
+   "bai_moi": [
+    "Gấp hai đường chéo ở mặt màu, lật lại gấp hai đường giữa.",
+    "Gom ba góc về góc dưới.",
+    "Ép thành hình vuông nhỏ, đầu hở ở dưới."
+   ],
+   "luyen": {
+    "ten": "Vuông và tam giác",
+    "lam": [
+     "Con gấp đế vuông theo bố mẹ.",
+     "Tự gấp thêm một cái.",
+     "Đặt cạnh đế tam giác, chỉ chỗ giống và khác."
+    ]
+   },
+   "xem_lai": "Đầu hở của đế vuông nằm ở đâu?",
+   "viec_ve_nha": "Gấp đế vuông, mở ra, ngắm các đường gấp.",
+   "hay_nham": "Ép lệch nên bốn lớp không đều. Sửa: gom góc thẳng hàng rồi mới miết.",
+   "xong_khi": "Đế vuông có bốn góc khít nhau, 2 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Đế con chim",
+   "muc_tieu": "Con gấp được đế chim, bước khó nhất trước khi gấp hạc.",
+   "khoi_dong": "Gấp một đế vuông.",
+   "bai_moi": [
+    "Đầu hở quay xuống, gập hai mép lớp trên vào giữa và gập chóp trên xuống, rồi mở ra.",
+    "Nâng một lớp ở góc dưới lên cao, hai mép tự khép vào theo nếp.",
+    "Lật lại làm y hệt mặt sau."
+   ],
+   "luyen": {
+    "ten": "Nâng cánh hoa",
+    "lam": [
+     "Làm kỹ các nếp sẵn.",
+     "Bố mẹ giữ giúp chỗ chóp khi con nâng lớp giấy.",
+     "Con làm mặt sau ít được giúp hơn."
+    ]
+   },
+   "xem_lai": "Nếp sẵn giúp gì cho bước nâng?",
+   "viec_ve_nha": "Gấp lại một đế vuông và các nếp sẵn.",
+   "hay_nham": "Giấy rách ở góc khi nâng. Sửa: dùng giấy mỏng, to khoảng 20 cm và làm chậm.",
+   "xong_khi": "Con có hình thoi dài, hai mặt giống nhau.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Hạc giấy",
+   "muc_tieu": "Con gấp trọn một con hạc từ đầu đến cuối.",
+   "khoi_dong": "Gấp đế vuông.",
+   "bai_moi": [
+    "Từ đế chim, gập hai mép dưới vào giữa ở cả hai mặt cho mảnh.",
+    "Gập ngược hai chân nhọn lên vào trong làm cổ và đuôi.",
+    "Bẻ đầu, kéo nhẹ hai cánh ra."
+   ],
+   "luyen": {
+    "ten": "Con hạc đầu tiên",
+    "lam": [
+     "Con tự làm đến đế chim.",
+     "Bố mẹ làm mẫu bước gập ngược vào trong trên tờ khác.",
+     "Con làm cổ, đuôi, đầu và mở cánh."
+    ]
+   },
+   "xem_lai": "Bước nào con muốn được xem lại?",
+   "viec_ve_nha": "Xâu hoặc bày con hạc, viết một lời chúc lên cánh.",
+   "hay_nham": "Gập cổ ra ngoài thay vì vào giữa hai lớp. Sửa: tách hai lớp trước rồi đẩy chân nhọn vào.",
+   "xong_khi": "Hạc có cổ, đuôi, hai cánh và đứng hoặc treo được.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp: mẫu mới chỉ nhìn hình",
+   "muc_tieu": "Con tự gấp một mẫu chưa học, chỉ nhìn hình hướng dẫn.",
+   "khoi_dong": "Gấp một mẫu con thích.",
+   "bai_moi": [
+    "Mẹo gấp gọn: giấy đúng cỡ, khớp góc, miết kỹ, không vội.",
+    "Gặp bước khó thì nhìn hình của bước kế tiếp để đoán đích."
+   ],
+   "luyen": {
+    "ten": "Tự đọc hình",
+    "lam": [
+     "Con chọn một mẫu truyền thống mới, khoảng 10 bước, như mặt mèo hay con cá.",
+     "Gấp chỉ nhìn hình.",
+     "Kể lại ba mẹo đã dùng."
+    ]
+   },
+   "xem_lai": "Con muốn gấp mẫu nào tiếp theo?",
+   "viec_ve_nha": "Làm một hộp trưng bày các hình đã gấp, có ghi ngày.",
+   "hay_nham": "Bỏ dở khi vướng một bước. Sửa: mở lại một nếp, so với hình rồi thử lại.",
+   "xong_khi": "Con tự gấp xong một mẫu mới chỉ nhìn hình; 5–6 tuổi được hỏi một lần.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Khóa origami cho người mới, Origami.me",
+   "vai_tro": "chinh",
+   "link": "https://origami.me/origami-course/",
+   "lay_gi": "Thứ tự: giấy và chỗ gấp, ký hiệu và kẹp sách, thiên nga, đế và hạc, mẹo gấp gọn."
+  },
+  {
+   "ten": "Origami in the Classroom, youcubed",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.youcubed.org/wp-content/uploads/2024/02/Barbaras-Origami-Lessons.pdf",
+   "lay_gi": "Cách tạo tờ giấy vuông từ tờ chữ nhật."
+  },
+  {
+   "ten": "Bài dạy origami, Origami911",
+   "vai_tro": "doi_chieu",
+   "link": "https://origami911.com/printables/origami-lesson-plan/",
+   "lay_gi": "Lớp 1–3 bắt đầu bằng cốc và thuyền giấy; hạc để lớp 5–8."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Origami, Wikipedia",
+   "link": "https://en.wikipedia.org/wiki/Origami"
+  },
+  {
+   "ten": "Gợi ý mẫu theo tuổi, Origami.me",
+   "link": "https://origami.me/origami-for-kids/"
+  },
+  {
+   "ten": "An toàn thủ công mỹ thuật, Alberta Health Services",
+   "link": "https://www.albertahealthservices.ca/assets/wf/eph/wf-eh-arts-crafts-safety.pdf"
+  }
+ ],
+ "ai_soan": "Các bước gấp tả bằng lời, những mẫu ngoài khóa chính (mặt chó, mũ, cốc, thuyền, bốn mỏ, hộp, ếch), trò chơi, mức đạt, thời gian và nhóm tuổi do AI soạn. Chỉ dùng mẫu gấp truyền thống.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đưa kéo cho người khác thì đưa phần tay cầm. Dùng xong cất vào hộp.",
+   "Mép giấy có thể cứa tay: miết bằng móng, không vuốt nhanh dọc mép.",
+   "Thả thuyền giấy thì người lớn đứng cạnh chậu nước; không ra ao, hồ, cống.",
+   "Giấy vụn, mảnh nhỏ để xa em bé dưới 3 tuổi.",
+   "Gấp giấy báo xong thì rửa tay."
+  ],
+  "dung_khi": [
+   "Đứt tay: dừng, rửa nước sạch, ép chỗ chảy máu. Vết sâu hoặc không cầm được máu thì đi khám.",
+   "Con cáu, mỏi mắt: nghỉ, lần sau gấp tiếp."
+  ],
+  "ghi_chu": "Chỉ cần giấy. Kéo dùng loại đầu tròn, trẻ nhỏ thì người lớn cắt hoặc ngồi cạnh. Chọn mẫu vừa sức, con nản thì lùi một mức."
+ },
+ "kiem_nguon": "Khóa chính có 5 bài video: chuẩn bị, ký hiệu và kẹp sách, nếp thường gặp và thiên nga, các đế và hạc, mẹo tiến bộ; không ghi số phút. Đã chia thành 18 buổi và chèn mẫu truyền thống dễ hơn giữa các bài. Khóa ghi khoảng 5–6 tuổi theo được khi có người lớn giúp. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

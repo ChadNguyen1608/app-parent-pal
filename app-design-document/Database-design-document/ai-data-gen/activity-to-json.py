@@ -121,7 +121,11 @@ def doc_buoi(tieu_de, s, chang):
         b["bai_moi"] = ds_dong(s, r"\*\*Bài mới:\*\*")[1]
         l, lam = ds_dong(s, r"\*\*Luyện tập: (.+)\*\*")
         b["luyen"] = {"ten": l[1], "lam": lam}
-        for k, t in (("xem_lai", "Xem lại"), ("cau_do", "Câu đố về nhà"), ("hay_nham", "Hay nhầm"), ("xong_khi", "Xong khi")): b[k] = truong(s, t)
+        b["xem_lai"] = truong(s, "Xem lại")
+        do, viec = truong(s, "Câu đố về nhà", False), truong(s, "Việc về nhà", False)
+        can(bool(do) != bool(viec), "cần đúng một dòng '**Câu đố về nhà:**' hoặc '**Việc về nhà:**'")
+        b.update({"cau_do": do} if do else {"viec_ve_nha": viec})
+        for k, t in (("hay_nham", "Hay nhầm"), ("xong_khi", "Xong khi")): b[k] = truong(s, t)
         b["the_co"] = []
         if re.search(r"^\|", s, re.M):
             for hoi, fen, dap, o, nuoc, dang in bang(s, *COT_THE)[1]:
@@ -164,6 +168,7 @@ def doc_hoat_dong(s, ma_ten):
         can(ds, f"Chặng {c} chưa có buổi nào")
         g["chang"].append({"so": c, "ten": m[2], "giai_doan": truong(q[0][1], "Giai đoạn trong kho").strip("`"), "muc_tieu": truong(q[0][1], "Mục tiêu"),
                            "buoi": [ds[0]["so"], ds[-1]["so"]], "buoi_choi": truong(q[0][1], "Buổi chơi")})
+        if truong(q[0][1], "Xong chặng khi", False): g["chang"][-1]["xong_khi"] = truong(q[0][1], "Xong chặng khi")
         g["buoi"] += ds
     ng = phan(muc(p, "Nguồn"), 3)
     VAI = {"Khóa chính": "chinh", "Đối chiếu": "doi_chieu"}
@@ -173,7 +178,14 @@ def doc_hoat_dong(s, ma_ten):
         n, u = link(a); g["khoa_hoc"].append({"ten": n, "vai_tro": VAI[v], "link": u, "lay_gi": l})
     g["nguon_khac"] = [dict(zip(("ten", "link"), link(x[2:].strip()))) for x in muc(ng, "Nguồn khác").split("\n") if x.startswith("- ")]
     g.update(ai_soan=truong(muc(p, "Nguồn"), "Phần AI soạn"), nguoi_soan=ai, khung_trang_thai=khung, trang_thai=tt)
-    biet = {"", "Tổng quan", "Thời gian", "Nguồn"}
+    at = [n for t, n in p if t == "An toàn"]
+    can(len(at) <= 1, "chỉ được một mục 'An toàn'")
+    if at:
+        a = phan(at[0], 3)
+        g["an_toan"] = {"luon_nho": ds_muc(muc(a, "Luôn nhớ")), "dung_khi": ds_muc(muc(a, "Dừng lại khi"))}
+        if truong(a[0][1], "Ghi chú", False): g["an_toan"]["ghi_chu"] = truong(a[0][1], "Ghi chú")
+    if truong(muc(p, "Nguồn"), "Kiểm nguồn", False): g["kiem_nguon"] = truong(muc(p, "Nguồn"), "Kiểm nguồn")
+    biet = {"", "Tổng quan", "An toàn", "Thời gian", "Nguồn"}
     la = [t for t, _ in p if t not in biet and not t.startswith("Chặng ")]
     can(not la, f"đề mục lạ: {', '.join(la)}")
     return g
@@ -243,7 +255,7 @@ def bang_md(cot, dong):
 def tu_kho(ma_hd, bien_the, tests):
     h, b = next(x for x in HD if x["code"] == ma_hd), BT[bien_the]
     VT = {"primary": "Rèn chính", "supporting": "Hỗ trợ", "suggested": "Gợi ý thêm"}
-    tu, den = b["tuoi_tu"] or h["tuoi_phu_hop_tu"], b["tuoi_den"] or h["tuoi_phu_hop_den"] or 18
+    tu, den = b.get("tuoi_tu") or h.get("tuoi_phu_hop_tu") or h["age_min"], b.get("tuoi_den") or h.get("tuoi_phu_hop_den") or 18
     o = [DAU, "## Thông tin trong kho", "", bang_md(("Mục", "Nội dung"), [
         ("Hoạt động", f"`{ma_hd}` {h['name']}"), ("Biến thể", f"`{bien_the}` {b['ten']}"), ("Tuổi Phù Hợp", f"{tu}–{den}"),
         ("Dụng cụ", h["equipment"] or ""), ("Bài test", ", ".join(f"[{t['ma']} {t['ten']}]({'../assessment/' + f})" if f else f"{t['ma']} {t['ten']}" for t, f in tests))]), "",

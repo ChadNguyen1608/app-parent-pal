@@ -1,0 +1,557 @@
+{
+ "ma": "GA-HD01-09-mac-dinh-1",
+ "bien_the": "HD01-09:mac_dinh",
+ "ten": "Yoga và giãn cơ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con làm các tư thế chậm, kéo giãn cơ nhẹ, tập thở và vài động tác tay chân bắt chéo nhau.",
+  "lich_su": "Yoga có từ thời cổ, gắn với triết học Ấn Độ, ban đầu là một lối tu tập tinh thần. Ngày nay nhiều người tập để khỏe người và thư thái.",
+  "vi_sao": "Yoga nhìn chung an toàn với người khỏe mạnh khi làm đúng. Có nghiên cứu thấy trẻ bớt lo âu, nhưng bằng chứng còn yếu, đừng kỳ vọng quá.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Thảm hoặc chiếu không trượt, khăn dài, một mảng tường trống.",
+    "choi_voi": "Bố mẹ, anh chị em, hoặc một mình khi đã thuộc."
+   },
+   {
+    "kieu": "Online (bố mẹ mở và xem cùng)",
+    "can": "Video yoga dành cho trẻ em, ví dụ kênh Cosmic Kids (tiếng Anh).",
+    "choi_voi": "Con làm theo, bố mẹ ngồi cạnh."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "5–7": 3,
+    "8–12": 4,
+    "13–18": 4
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "5–7": 4,
+    "8–12": 7,
+    "13–18": 7
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "5–7": 6,
+    "8–12": 10,
+    "13–18": 9
+   }
+  },
+  {
+   "phan": "Nằm nghỉ, xem lại",
+   "phut": {
+    "5–7": 2,
+    "8–12": 4,
+    "13–18": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 5,
+   "den": 7,
+   "phut": 15,
+   "phut_it_nhat": 8,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 2,
+   "ghi_chu": "Gọi tư thế bằng tên con vật, kể thành chuyện. Giữ 3 nhịp thở."
+  },
+  {
+   "tu": 8,
+   "den": 12,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con nhớ thứ tự và tự đếm nhịp thở, giữ 5 nhịp."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 25,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Nói lý do từng bài, để con tự chọn. Con không thích tên con vật thì dùng tên thường."
+  }
+ ],
+ "qua_som": "Con làm chắc và qua bài kiểm tra sớm thì sang chặng sau. Con chưa muốn thì lặp lại buổi con thích.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Làm quen với thảm",
+   "giai_doan": "HD01-09:mac_dinh#1",
+   "muc_tieu": "Con biết khoảng 10 tư thế gốc và ra vào tư thế chậm, có thở.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Bố mẹ gọi tên con vật, con làm tư thế; sau đó đổi vai.",
+   "xong_khi": "Con làm được 6 tư thế khi nghe tên, giữ mỗi tư thế 3 nhịp thở."
+  },
+  {
+   "so": 2,
+   "ten": "Thăng bằng, cơ thể và cảm xúc",
+   "giai_doan": "HD01-09:mac_dinh#2",
+   "muc_tieu": "Con đứng một chân vững hơn, biết dùng hơi thở chậm khi bực hay lo.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Thi giữ \"cái cây\" cùng cả nhà cho vui, ai đổ thì cười rồi làm lại.",
+   "xong_khi": "Con làm cái cây 10 giây mỗi chân và tự thở chậm 5 nhịp khi được nhắc."
+  },
+  {
+   "so": 3,
+   "ten": "Tự làm bài của mình",
+   "giai_doan": "HD01-09:mac_dinh#3",
+   "muc_tieu": "Con tự ghép được một bài 5–8 tư thế và dẫn người khác làm.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Con làm cô giáo hoặc thầy giáo, cả nhà làm theo bài của con.",
+   "xong_khi": "Con tự dẫn một bài có khởi động, tư thế đứng, tư thế ngồi và nằm nghỉ."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Tập đôi cùng bố mẹ",
+   "muc_tieu": "Con làm 3 tư thế đôi mà không kéo, không đẩy mạnh nhau.",
+   "khoi_dong": "Đi tại chỗ, xoay vai, hông, cổ chân. Khuỷu tay chạm gối bên kia 10 lần.",
+   "bai_moi": [
+    "Ngồi tựa lưng nhau, cảm nhận lưng người kia phồng lên khi thở.",
+    "Trăng khuyết: đứng cạnh nhau, cùng nghiêng sang một bên, tay vươn qua đầu.",
+    "Bập bênh: ngồi đối diện, nắm tay nhẹ, người này ngả ra chút thì người kia cúi."
+   ],
+   "luyen": {
+    "ten": "Soi gương",
+    "lam": [
+     "Ngồi tựa lưng, thở cùng nhau 5 nhịp.",
+     "Làm trăng khuyết mỗi bên 3 nhịp.",
+     "Một người làm tư thế, người kia soi gương làm theo, rồi đổi."
+    ]
+   },
+   "xem_lai": "Con thấy lưng bố mẹ thở nhanh hay chậm?",
+   "viec_ve_nha": "Thở tựa lưng 5 nhịp trước giờ ngủ.",
+   "hay_nham": "Kéo tay người kia cho căng hơn. Sửa: nhắc \"cầm tay nhẹ như cầm chim non\".",
+   "xong_khi": "Làm đủ 3 tư thế đôi mà không ai kêu đau.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Chuyến du lịch các con vật",
+   "muc_tieu": "Con làm được tư thế mèo, bò, chó, ngựa và em bé.",
+   "khoi_dong": "Đi như con thú quanh thảm. Khuỷu chạm gối chéo 10 lần.",
+   "bai_moi": [
+    "Mèo và bò: chống tay gối, cong lưng rồi võng lưng nhẹ theo nhịp thở.",
+    "Chó: chống tay, đẩy mông lên cao, gối được chùng.",
+    "Em bé: quỳ, ngồi lên gót, gập người, tay duỗi trước. Đây là tư thế nghỉ."
+   ],
+   "luyen": {
+    "ten": "Vòng quanh thế giới",
+    "lam": [
+     "Bố mẹ kể chuyến đi qua từng nước, mỗi nước một con vật.",
+     "Con làm mỗi tư thế 3 nhịp thở.",
+     "Mệt lúc nào thì về tư thế em bé."
+    ]
+   },
+   "xem_lai": "Tư thế nào làm con thấy dễ chịu nhất?",
+   "viec_ve_nha": "Vẽ một con vật trong chuyến đi.",
+   "hay_nham": "Nhún người khi làm chó. Sửa: đứng yên, đếm 3 nhịp thở.",
+   "xong_khi": "Nghe tên, con làm đúng 4 trong 5 tư thế.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Thế vận hội trên thảm",
+   "muc_tieu": "Con nối được chào mặt trời với 2 tư thế đứng.",
+   "khoi_dong": "Chào mặt trời chậm 2 vòng: đứng vươn tay, gập người, bước lùi, nâng ngực, đẩy mông lên, bước về, đứng dậy. Làm theo bố mẹ.",
+   "bai_moi": [
+    "Chiến binh 1: bước dài, chùng gối trước, hai tay giơ cao.",
+    "Chiến binh 2: hai tay dang ngang, mắt nhìn về tay trước.",
+    "Gối trước không vượt quá mũi chân."
+   ],
+   "luyen": {
+    "ten": "Ba môn thi",
+    "lam": [
+     "Chạy đua: bước chùng mỗi bên 3 nhịp.",
+     "Bắn cung: chiến binh 2 mỗi bên.",
+     "Chèo thuyền: ngồi, hơi ngả, nhấc chân thấp hoặc để gót chạm sàn, 2 lần.",
+     "Kết thúc bằng ngồi nhìn một điểm, thở 5 nhịp."
+    ]
+   },
+   "xem_lai": "Môn nào con thấy mỏi chân nhất?",
+   "viec_ve_nha": "Chào mặt trời 2 vòng buổi sáng.",
+   "hay_nham": "Gối trước đổ vào trong. Sửa: xoay gối theo hướng ngón chân.",
+   "xong_khi": "Chào mặt trời 2 vòng chỉ cần nhắc 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Giãn cơ sau khi chơi",
+   "muc_tieu": "Con giãn được đùi sau, hông, vai, ngực mà không nhún.",
+   "khoi_dong": "Chạy tại chỗ 1 phút, xoay vai, khuỷu chạm gối chéo.",
+   "bai_moi": [
+    "Gập người tới trước, gối chùng, đầu thả lỏng.",
+    "Mở ngực: cầm hai đầu khăn sau lưng, nâng nhẹ.",
+    "Xỏ kim: chống gối, luồn một tay qua dưới ngực, áp vai xuống thảm."
+   ],
+   "luyen": {
+    "ten": "Quét người từ chân lên đầu",
+    "lam": [
+     "Giãn đùi sau, ngực, vai, mỗi chỗ 20 giây.",
+     "Làm tư thế rắn hổ mang thấp: nằm sấp, nâng ngực nhẹ, 3 nhịp.",
+     "Nằm ngửa, bố mẹ đọc chậm từ bàn chân lên trán, con thả lỏng từng chỗ."
+    ]
+   },
+   "xem_lai": "Chỗ nào trên người con đang căng?",
+   "viec_ve_nha": "Giãn một chỗ con thấy mỏi, 20 giây.",
+   "hay_nham": "Với thật xa dù đau. Sửa: lùi lại tới chỗ chỉ căng nhẹ.",
+   "xong_khi": "Con giữ mỗi chỗ 20 giây không nhún.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra: tư thế đầu tiên",
+   "muc_tieu": "Xem con nhớ bao nhiêu tư thế và đo mức với tay hôm nay.",
+   "khoi_dong": "Chào mặt trời chậm 2 vòng: đứng vươn tay, gập người, bước lùi, nâng ngực, đẩy mông lên, bước về, đứng dậy.",
+   "bai_moi": [
+    "Đo với tay: ngồi duỗi thẳng chân, bàn chân chạm mép hộp, với từ từ.",
+    "Đo từ mũi chân: qua mũi chân là số cộng, chưa tới là số trừ.",
+    "Không giật người. Số này chỉ để so với chính con."
+   ],
+   "luyen": {
+    "ten": "Con làm thầy",
+    "lam": [
+     "Bố mẹ đọc 8 tên tư thế, con làm lần lượt.",
+     "Con chọn 1 tư thế dạy lại bố mẹ.",
+     "Đo với tay 1 lần, ghi vào sổ."
+    ]
+   },
+   "xem_lai": "Tư thế nào con muốn tập thêm?",
+   "viec_ve_nha": "Dạy một người trong nhà tư thế em bé.",
+   "hay_nham": "Cố với để được số đẹp. Sửa: thở ra rồi dừng ở chỗ vừa căng.",
+   "xong_khi": "Làm được 6 trong 8 tư thế, đã ghi số với tay.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Chữ cái trên cơ thể",
+   "muc_tieu": "Con gọi tên được chỗ đang căng và làm bài nghỉ mắt.",
+   "khoi_dong": "Viết tên mình bằng hông, bằng khuỷu tay. Khuỷu chạm gối chéo sau vài chữ.",
+   "bai_moi": [
+    "Chữ F bàn chân: xoay cổ chân, duỗi và co ngón.",
+    "Chữ H hông: đứng xoay hông chậm, rồi ngồi mở hông kiểu con bướm.",
+    "Nghỉ mắt: xoa ấm hai tay rồi khum che mắt nhắm."
+   ],
+   "luyen": {
+    "ten": "Ghép chữ bằng người",
+    "lam": [
+     "Bố mẹ đọc một bộ phận, con nghĩ một tư thế cho chỗ đó.",
+     "Làm 4 tư thế, mỗi tư thế 4 nhịp thở.",
+     "Gầm như sư tử một cái cho giãn mặt."
+    ]
+   },
+   "xem_lai": "Giãn xong, chỗ đó khác trước thế nào?",
+   "viec_ve_nha": "Nghỉ mắt 1 phút sau khi học.",
+   "hay_nham": "Ấn tay vào mắt. Sửa: khum bàn tay, không chạm mi mắt.",
+   "xong_khi": "Con nói được tên 2 chỗ vừa giãn.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Giữ thăng bằng như cây",
+   "muc_tieu": "Con đứng một chân ở 3 kiểu, có vịn tường khi cần.",
+   "khoi_dong": "Chào mặt trời chậm 2 vòng: đứng vươn tay, gập người, bước lùi, nâng ngực, đẩy mông lên, bước về, đứng dậy.",
+   "bai_moi": [
+    "Cái cây: đứng một chân, bàn chân kia đặt ở bắp chân, không tì vào gối.",
+    "Chim đứng nước: một chân co ra sau, tay cầm cổ chân.",
+    "Nhìn cố định một điểm, đổ thì đặt chân xuống."
+   ],
+   "luyen": {
+    "ten": "Khu rừng",
+    "lam": [
+     "Làm cái cây mỗi chân, đếm giây.",
+     "Làm chim đứng nước mỗi chân, đứng cạnh tường.",
+     "Làm tam giác mỗi bên 4 nhịp.",
+     "Nói chuyện: khi nào con thấy \"đổ\" trong ngày?"
+    ]
+   },
+   "xem_lai": "Nhìn một điểm và nhìn lung tung, cái nào dễ đứng hơn?",
+   "viec_ve_nha": "Đứng cái cây khi đánh răng.",
+   "hay_nham": "Bàn chân tì vào gối. Sửa: đặt thấp xuống bắp chân hoặc mũi chân chạm sàn.",
+   "xong_khi": "Cái cây 8 giây mỗi chân.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Hơi thở khi trong lòng có chuyện",
+   "muc_tieu": "Con đếm được hơi thở từ 1 tới 5 và nói một từ về cảm xúc.",
+   "khoi_dong": "Lắc người cho thoải mái rồi đứng yên, nghe tim đập. Khuỷu chạm gối chéo 10 lần.",
+   "bai_moi": [
+    "Thở đếm: hít vào, thở ra, đếm một; tới năm rồi đếm lại.",
+    "Đặt tay lên bụng để thấy bụng phồng và xẹp.",
+    "Cảm xúc nào cũng được phép có. Con không muốn kể thì thôi."
+   ],
+   "luyen": {
+    "ten": "Thở rồi vẽ",
+    "lam": [
+     "Chào mặt trời 3 vòng, vòng sau chậm hơn vòng trước.",
+     "Về tư thế em bé, thở đếm tới 5.",
+     "Con vẽ hoặc viết một từ về lòng mình lúc này.",
+     "Xoa lưng cho nhau nhẹ nhàng nếu con muốn."
+    ]
+   },
+   "xem_lai": "Sau khi thở, người con thấy thế nào?",
+   "viec_ve_nha": "Lúc bực, thử thở đếm 5 nhịp.",
+   "hay_nham": "Hỏi dồn \"sao con buồn\". Sửa: chỉ lắng nghe, để con tự nói khi muốn.",
+   "xong_khi": "Con tự đếm đủ 5 nhịp không cười đùa ngắt quãng.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Mạnh, vặn, ngả và gập",
+   "muc_tieu": "Con làm một chuỗi đủ tư thế mạnh, vặn người, ngả sau nhẹ và gập trước.",
+   "khoi_dong": "Chào mặt trời chậm 2 vòng: đứng vươn tay, gập người, bước lùi, nâng ngực, đẩy mông lên, bước về, đứng dậy. Thêm 1 vòng.",
+   "bai_moi": [
+    "Vặn: ngồi thẳng, xoay vai sang bên, cổ theo nhẹ.",
+    "Cây cầu: nằm ngửa gập gối, nâng hông, không xoay đầu.",
+    "Sau mỗi tư thế ngả sau thì làm một tư thế gập trước."
+   ],
+   "luyen": {
+    "ten": "Bốn nhóm tư thế",
+    "lam": [
+     "Chiến binh 2 và tam giác, mỗi bên 4 nhịp.",
+     "Vặn ngồi mỗi bên, cây cầu 3 nhịp, ôm gối vào ngực.",
+     "Gác chân lên tường, nằm nghỉ 1 phút."
+    ]
+   },
+   "xem_lai": "Con thích nhóm mạnh hay nhóm nghỉ? Vì sao?",
+   "viec_ve_nha": "Gác chân lên tường 2 phút trước khi ngủ.",
+   "hay_nham": "Xoay đầu khi đang làm cây cầu. Sửa: mắt nhìn thẳng trần nhà, đầu nằm yên.",
+   "xong_khi": "Làm đủ 4 nhóm tư thế, đầu nằm yên trong cây cầu.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra: thăng bằng",
+   "muc_tieu": "Đo thời gian đứng nối gót và xem con làm cái cây.",
+   "khoi_dong": "Chào mặt trời chậm 2 vòng: đứng vươn tay, gập người, bước lùi, nâng ngực, đẩy mông lên, bước về, đứng dậy.",
+   "bai_moi": [
+    "Đứng nối gót: hai bàn chân thẳng hàng, gót chân trước chạm mũi chân sau, mở mắt.",
+    "Bấm giờ tới khi rời tư thế, tối đa 120 giây, lấy lần tốt trong 2 lần.",
+    "Đứng trên sàn trống, xa đồ cứng."
+   ],
+   "luyen": {
+    "ten": "Đo và ghi",
+    "lam": [
+     "Đứng nối gót 2 lần, ghi lần tốt nhất.",
+     "Cái cây mỗi chân, đếm giây.",
+     "Thở đếm 5 nhịp, không cần nhắc cách đếm."
+    ]
+   },
+   "xem_lai": "Lúc sắp đổ, con làm gì để giữ lại?",
+   "viec_ve_nha": "Tập đứng nối gót lúc chờ cơm.",
+   "hay_nham": "Nhìn xuống chân liên tục. Sửa: nhìn một điểm ngang tầm mắt.",
+   "xong_khi": "Cái cây 10 giây mỗi chân và đã ghi số đứng nối gót.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Thử thách ghép bài",
+   "muc_tieu": "Con chọn mỗi loại một tư thế và nối thành bài.",
+   "khoi_dong": "Chào mặt trời chậm 2 vòng: đứng vươn tay, gập người, bước lùi, nâng ngực, đẩy mông lên, bước về, đứng dậy.",
+   "bai_moi": [
+    "Một bài cân đối có: tư thế chân khỏe, nghiêng hông, thăng bằng, gập trước, ngả sau, vặn.",
+    "Đứng trước, ngồi sau, nằm cuối.",
+    "Ngả sau xong thì gập trước."
+   ],
+   "luyen": {
+    "ten": "Bài của hai người",
+    "lam": [
+     "Vẽ mỗi tư thế lên một tờ giấy nhỏ.",
+     "Hai người cùng xếp thứ tự.",
+     "Làm thử, đổi chỗ tờ nào thấy vướng.",
+     "Đặt tên cho bài."
+    ]
+   },
+   "xem_lai": "Chỗ nào chuyển tư thế khó nhất?",
+   "viec_ve_nha": "Tô màu các tờ giấy tư thế.",
+   "hay_nham": "Xếp đứng, nằm, rồi lại đứng. Sửa: gom tư thế đứng về đầu bài.",
+   "xong_khi": "Có một bài 6 tư thế, làm trọn một lượt.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Cho vai và cổ nghỉ",
+   "muc_tieu": "Con làm được 4 bài mở vai sau khi ngồi học.",
+   "khoi_dong": "Xoay vai tới lui, mèo và bò 5 nhịp, khuỷu chạm gối chéo.",
+   "bai_moi": [
+    "Đại bàng tay: hai tay bắt chéo trước ngực, ôm lấy vai.",
+    "Mặt bò: một tay vòng trên, một tay vòng dưới sau lưng, dùng khăn nối.",
+    "Không với tới thì chỉ làm phần tay."
+   ],
+   "luyen": {
+    "ten": "Bài chống ngồi lâu",
+    "lam": [
+     "Đại bàng tay đổi bên, mặt bò có khăn đổi bên.",
+     "Chiến binh 3: một chân nâng ra sau, tay vịn tường.",
+     "Rắn hổ mang thấp rồi về em bé.",
+     "Nằm thả lỏng, bố mẹ đọc chậm tên từng phần người."
+    ]
+   },
+   "xem_lai": "Vai con nặng hay nhẹ hơn lúc nãy?",
+   "viec_ve_nha": "Xoay vai 10 vòng giữa giờ học.",
+   "hay_nham": "Rụt cổ, nhún vai lên tai. Sửa: thở ra và hạ vai xuống.",
+   "xong_khi": "Con tự làm 4 bài vai theo thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Năm yếu tố đất, nước, lửa, gió, trời",
+   "muc_tieu": "Con kể một câu chuyện bằng 5 tư thế nối nhau.",
+   "khoi_dong": "Đi như gấu, nhảy ếch nhẹ, khuỷu chạm gối chéo.",
+   "bai_moi": [
+    "Đất: cái cây, rắn. Nước: cá heo chống khuỷu, nàng tiên cá ngồi vặn.",
+    "Gió: bướm, đại bàng. Lửa: cái ghế, chào mặt trời.",
+    "Trời: em bé, nằm ngửa dang tay."
+   ],
+   "luyen": {
+    "ten": "Chuyện năm yếu tố",
+    "lam": [
+     "Con bốc thăm thứ tự 5 yếu tố.",
+     "Mỗi yếu tố chọn 1 tư thế, giữ 4 nhịp.",
+     "Nằm nhắm mắt, bố mẹ tả một cánh đồng, dòng sông, đám mây."
+    ]
+   },
+   "xem_lai": "Con thích yếu tố nào nhất?",
+   "viec_ve_nha": "Kể lại câu chuyện cho em hoặc ông bà.",
+   "hay_nham": "Chạy vội sang tư thế sau. Sửa: thở ra trọn một hơi rồi mới đổi.",
+   "xong_khi": "Con nối được 5 tư thế thành một chuyện.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Bài riêng theo lúc trong ngày",
+   "muc_tieu": "Con có một bài buổi sáng và một bài trước ngủ.",
+   "khoi_dong": "Con tự chọn cách khởi động.",
+   "bai_moi": [
+    "Buổi sáng: chào mặt trời, chiến binh, cái cây.",
+    "Trước ngủ: em bé, vặn nằm, gác chân lên tường, thở đếm.",
+    "Bài ngắn 5 phút mà đều còn hơn bài dài rồi bỏ."
+   ],
+   "luyen": {
+    "ten": "Hai tấm thẻ",
+    "lam": [
+     "Con vẽ thẻ \"buổi sáng\" gồm 4 tư thế.",
+     "Vẽ thẻ \"trước ngủ\" gồm 4 tư thế.",
+     "Làm thử cả hai, sửa cho vừa ý."
+    ]
+   },
+   "xem_lai": "Khi nào trong ngày con cần bài này nhất?",
+   "viec_ve_nha": "Dán 2 thẻ ở chỗ dễ thấy và làm một thẻ.",
+   "hay_nham": "Đưa tư thế mạnh vào bài trước ngủ. Sửa: đổi sang tư thế ngồi và nằm.",
+   "xong_khi": "Hai thẻ xong, con làm được từng thẻ không cần nhắc.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Kiểm tra: con dẫn cả nhà",
+   "muc_tieu": "Con dẫn một bài và đo lại hai số đầu tiên.",
+   "khoi_dong": "Con dẫn phần khởi động cho cả nhà.",
+   "bai_moi": [
+    "Con nhắc người tập: không đau, không ép, nhớ thở.",
+    "Đo lại với tay và đứng nối gót đúng cách cũ.",
+    "So với số trong sổ của chính con."
+   ],
+   "luyen": {
+    "ten": "Buổi biểu diễn trên thảm",
+    "lam": [
+     "Con dẫn bài 5–8 tư thế.",
+     "Đo với tay 1 lần, đứng nối gót 2 lần.",
+     "Cả nhà nằm nghỉ, con đếm nhịp thở."
+    ]
+   },
+   "xem_lai": "Con muốn giữ thói quen này vào lúc nào?",
+   "viec_ve_nha": "Chọn 3 ngày trong tuần sau để tập.",
+   "hay_nham": "Chê khi số đo chưa tăng. Sửa: nói về điều con làm được, như tự dẫn cả bài.",
+   "xong_khi": "Con dẫn trọn bài và có số đo mới trong sổ.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Cosmic Kids, 11 giáo án yoga cho 8–12 tuổi",
+   "vai_tro": "chinh",
+   "link": "https://www.cosmickids.com/live.cosmickids.com/wp-content/uploads/2020/10/Yoga-for-8-to-11-year-olds-11-ready-to-go-class-plans-WITH-MAP.pdf",
+   "lay_gi": "Thứ tự 11 chủ đề và các nhóm tư thế."
+  },
+  {
+   "ten": "Hội đồng Telford and Wrekin, bài yoga lớp 1 ở Anh",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.telford.gov.uk/media/wgvfx4ch/yoga___lesson_plan.pdf",
+   "lay_gi": "Cách chia phần cho trẻ nhỏ, chào mặt trời lặp lại, thư giãn cuối buổi."
+  },
+  {
+   "ten": "Đại học Arizona State, yoga cho học sinh trung học",
+   "vai_tro": "doi_chieu",
+   "link": "https://keep.lib.asu.edu/system/files/2024-11/yoga-and-mindfulness-curriculum_final-1.pdf",
+   "lay_gi": "Cho tuổi lớn: chú ý hơi thở, quét người, cảm xúc, tự tập ngắn ở nhà."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Yoga: hiệu quả và an toàn, Trung tâm NCCIH thuộc Viện Y tế Quốc gia Mỹ",
+   "link": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety"
+  }
+ ],
+ "ai_soan": "Cách làm từng tư thế, động tác chéo ở khởi động, trò chơi, thời gian, cách đổi cho 5–7 và 13–18 tuổi, các buổi kiểm tra.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Con có bệnh hoặc đang chấn thương thì hỏi bác sĩ trước. Yoga không thay cho khám bệnh.",
+   "Không trồng chuối, đứng bằng đầu, đứng bằng vai, ngồi kiết già hay uốn cổ sâu.",
+   "Thở chậm, đều. Không thở dồn dập, không nín thở lâu.",
+   "Tập trên sàn phẳng, chân trần, cách xa bàn ghế có góc nhọn.",
+   "Không tập ngay sau bữa no."
+  ],
+  "dung_khi": [
+   "Con đau nhói, tê hoặc chóng mặt: ra khỏi tư thế ngay và ngồi nghỉ. Còn đau thì đi khám.",
+   "Con bất tỉnh, khó thở, đập đầu hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Chỉ kéo tới mức căng nhẹ, không đau. Không ai được ấn hay kéo người con."
+ },
+ "kiem_nguon": "Khóa chính có 11 giáo án cho 8–12 tuổi, không ghi số phút và số buổi mỗi tuần. Giáo án theo thứ tự chủ đề của khóa, thêm 4 buổi; chưa tìm được khóa mở chia buổi cho cả 5–18 tuổi. Đã bỏ các thế đứng bằng tay, đầu, vai và lối thở mạnh có trong khóa. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

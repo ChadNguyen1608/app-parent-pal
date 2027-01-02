@@ -1,0 +1,796 @@
+{
+ "ma": "GA-HD03-01-mac-dinh-1",
+ "bien_the": "HD03-01:mac_dinh",
+ "ten": "Ukulele, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Ukulele là cây đàn nhỏ 4 dây. Con học đệm hát bằng hợp âm, rồi gảy giai điệu theo bảng số.",
+  "lich_su": "Đàn ukulele bắt nguồn từ một cây đàn nhỏ 4 dây của người Bồ Đào Nha ở đảo Madeira. Người lao động Madeira đưa nó sang Hawaii, báo địa phương đã nhắc tới từ năm 1879.",
+  "vi_sao": "Con tập phối hợp tai và hai tay, giữ nhịp, kiên trì với đoạn khó. Có một bài để chơi cho cả nhà nghe là niềm vui rõ ràng.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Một cây ukulele vừa người (mượn được thì mượn trước), sổ ghi bài, giá hoặc chồng sách kê bản nhạc.",
+    "choi_voi": "Tự tập; bố mẹ làm khán giả, gõ nhịp, hát cùng."
+   },
+   {
+    "kieu": "Online (hỗ trợ)",
+    "can": "Ứng dụng hoặc trang lên dây và đếm nhịp; video mẫu của khóa chính (tiếng Anh).",
+    "choi_voi": "Bố mẹ mở cùng, tắt khi con đã nghe xong mẫu."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động, lên dây",
+   "phut": {
+    "6–8": 3,
+    "9–12": 5,
+    "13–18": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–8": 4,
+    "9–12": 7,
+    "13–18": 8
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–8": 6,
+    "9–12": 10,
+    "13–18": 13
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "6–8": 2,
+    "9–12": 3,
+    "13–18": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 8,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 3,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bố mẹ lên dây và mở bài. Tay nhỏ thì tách một bài thành hai buổi, hợp âm ba ngón cứ để chậm."
+  },
+  {
+   "tu": 9,
+   "den": 12,
+   "phut": 25,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 3,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự đánh dấu chỗ khó trong sổ."
+  },
+  {
+   "tu": 13,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 3,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự lên dây, tự chọn bài, thu âm nghe lại."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau. Chưa qua thì học lại buổi có hợp âm còn vướng. Buổi dư trong tuần dùng để ôn, không cần học bài mới.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Đô, Fa và nhịp quạt",
+   "giai_doan": "HD03-01:mac_dinh#1",
+   "muc_tieu": "Con cầm đàn đúng, đổi được Đô và Fa, quạt đều.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Con chơi trò nghe tiếng đoán dây, hoặc đệm bất cứ bài nào thích bằng một hợp âm.",
+   "xong_khi": "Con đổi Đô, Fa đúng ít nhất 6 trong 8 lần và chơi trọn một bài."
+  },
+  {
+   "so": 2,
+   "ten": "La thứ, Son, Rê",
+   "giai_doan": "HD03-01:mac_dinh#2",
+   "muc_tieu": "Con bấm thêm La thứ, Son, Rê và đi vòng bốn hợp âm.",
+   "buoi": [
+    7,
+    12
+   ],
+   "buoi_choi": "Cả nhà chọn một bài, con đệm, người khác hát.",
+   "xong_khi": "Bấm đúng ít nhất 8 trong 10 lần gọi hợp âm và đi trọn 2 vòng."
+  },
+  {
+   "so": 3,
+   "ten": "Vòng hợp âm",
+   "giai_doan": "HD03-01:mac_dinh#3",
+   "muc_tieu": "Con thêm Rê thứ, Mi thứ, La và đi được các vòng hợp âm dài.",
+   "buoi": [
+    13,
+    18
+   ],
+   "buoi_choi": "Con tự đặt lời vui lên một vòng hợp âm.",
+   "xong_khi": "Đi 4 lượt vòng Đô, La thứ, Fa, Son không dừng hẳn."
+  },
+  {
+   "so": 4,
+   "ten": "Gảy giai điệu",
+   "giai_doan": "HD03-01:mac_dinh#4",
+   "muc_tieu": "Con đọc bảng số, gảy thang âm và một giai điệu ngắn.",
+   "buoi": [
+    19,
+    24
+   ],
+   "buoi_choi": "Tự viết một câu nhạc bằng số rồi đố người nhà gảy.",
+   "xong_khi": "Con chơi trọn một bài theo nhịp cho người khác nghe, dừng không quá 2 lần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Làm quen đàn và lên dây",
+   "muc_tieu": "Con gọi tên được các phần của đàn, cầm đàn thoải mái và biết 4 dây.",
+   "khoi_dong": "Xoay vai, xòe nắm bàn tay. Hát một bài con thích.",
+   "bai_moi": [
+    "Đàn có thùng, cần, đầu đàn, các ngăn (khoảng giữa hai thanh kim loại trên cần).",
+    "Dây 4 gần mặt con nhất, dây 1 gần sàn nhất. Tên từ dây 4: Son, Đô, Mi, La (G, C, E, A).",
+    "Lên dây bằng máy hoặc ứng dụng lên dây; bố mẹ giúp vặn từng chút."
+   ],
+   "luyen": {
+    "ten": "Gảy từng dây",
+    "lam": [
+     "Ôm đàn sát ngực bằng cẳng tay phải, vai thả lỏng.",
+     "Gảy dây 4 tới dây 1 bằng ngón cái, mỗi dây 4 lần, đọc tên dây.",
+     "Bố mẹ đọc tên một dây, con gảy đúng dây đó, 8 lần."
+    ]
+   },
+   "xem_lai": "Dây nào cho tiếng trầm nhất?",
+   "viec_ve_nha": "Chỉ và gọi tên 4 phần của đàn cho người nhà.",
+   "hay_nham": "Tay trái phải đỡ cả cây đàn. Sửa: giữ đàn bằng cẳng tay phải, tay trái chỉ đỡ nhẹ cần.",
+   "xong_khi": "Con gảy đúng dây được gọi ít nhất 6 trong 8 lần.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Hợp âm Đô (C) và quạt xuống",
+   "muc_tieu": "Con bấm được hợp âm Đô và quạt xuống đều 4 nhịp.",
+   "khoi_dong": "Lên dây, gảy 4 dây rời.",
+   "bai_moi": [
+    "Hợp âm là nhiều nốt vang cùng lúc.",
+    "Hợp âm Đô: ngón áp út tay trái bấm dây 1, ngăn 3.",
+    "Quạt xuống: đưa ngón cái qua cả 4 dây, cổ tay mềm."
+   ],
+   "luyen": {
+    "ten": "Bài một hợp âm",
+    "lam": [
+     "Quạt 4 cái, đếm to 1, 2, 3, 4, làm 5 lượt.",
+     "Bố mẹ quạt mẫu một nhịp, con quạt lại.",
+     "Vừa quạt vừa hát chậm một bài một hợp âm, ví dụ Row Row Row Your Boat."
+    ]
+   },
+   "xem_lai": "Tiếng nghe có rè không, rè ở dây nào?",
+   "viec_ve_nha": "Bấm rồi thả hợp âm Đô 10 lần.",
+   "hay_nham": "Dây rè vì bấm chưa chặt hoặc xa thanh kim loại. Sửa: bấm bằng đầu ngón, sát thanh phía dưới ngăn.",
+   "xong_khi": "Con quạt được 3 lượt liền, mỗi lượt 4 cái đều, tiếng rõ.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Hợp âm Fa (F)",
+   "muc_tieu": "Con bấm được hợp âm Fa bằng hai ngón.",
+   "khoi_dong": "Quạt hợp âm Đô 3 lượt 4 nhịp.",
+   "bai_moi": [
+    "Hợp âm Fa: ngón trỏ bấm dây 2 ngăn 1, ngón giữa bấm dây 4 ngăn 2.",
+    "Đầu ngón đứng thẳng để không chạm dây bên cạnh.",
+    "Bài đếm 3 nhịp thì mỗi nhóm đếm 1, 2, 3."
+   ],
+   "luyen": {
+    "ten": "Kìa con bướm vàng",
+    "lam": [
+     "Đặt ngón, gảy từng dây để tìm dây rè.",
+     "Quạt 4 cái, nghỉ, làm 5 lượt.",
+     "Hát Kìa con bướm vàng, quạt Fa ở nhịp 1 và 3."
+    ]
+   },
+   "xem_lai": "Ngón nào đặt xuống trước thì dễ hơn?",
+   "viec_ve_nha": "Đặt và nhấc hợp âm Fa 10 lần, không cần quạt.",
+   "hay_nham": "Ngón giữa chạm vào dây 3. Sửa: cong ngón, đưa cổ tay ra trước một chút.",
+   "xong_khi": "Gảy từng dây của hợp âm Fa, ít nhất 3 trong 4 dây kêu rõ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Đổi giữa Đô và Fa",
+   "muc_tieu": "Con đổi được hai hợp âm khi có một nhịp nghỉ.",
+   "khoi_dong": "Đặt Đô 5 lần, Fa 5 lần.",
+   "bai_moi": [
+    "Đổi hợp âm: quạt 3 cái, cái thứ tư nghỉ để chuyển ngón.",
+    "Nhìn trước ngón sẽ đặt ở đâu.",
+    "Tay phải giữ đều dù tay trái chậm."
+   ],
+   "luyen": {
+    "ten": "Ba cái rồi đổi",
+    "lam": [
+     "Đô 3 cái, nghỉ; Fa 3 cái, nghỉ; làm 4 vòng.",
+     "Bố mẹ gọi tên hợp âm, con đổi theo.",
+     "Hát một bài đếm 3 như London's Burning, quạt ở nhịp 1."
+    ]
+   },
+   "xem_lai": "Đổi từ Đô sang Fa hay Fa về Đô khó hơn?",
+   "viec_ve_nha": "Đổi Đô và Fa 10 lần, đếm số lần đúng.",
+   "hay_nham": "Dừng hẳn bài để tìm ngón. Sửa: quạt chậm hơn cho đến khi đổi kịp trong một nhịp.",
+   "xong_khi": "Con đổi đúng 4 vòng liền mà không mất nhịp quá một lần.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Quạt xuống và lên",
+   "muc_tieu": "Con quạt được kiểu xuống, lên đều tay.",
+   "khoi_dong": "Đổi Đô, Fa 4 vòng.",
+   "bai_moi": [
+    "Quạt lên dùng đầu ngón trỏ, nhẹ hơn quạt xuống.",
+    "Đọc “xuống lên xuống lên” trong lúc quạt.",
+    "Cổ tay lắc nhẹ, khuỷu tay gần như đứng yên."
+   ],
+   "luyen": {
+    "ten": "Nói rồi quạt",
+    "lam": [
+     "Chặn dây bằng tay trái, quạt khô xuống lên 8 cái, 3 lượt.",
+     "Giữ hợp âm Đô, quạt 8 cái xuống lên, 5 lượt.",
+     "Thử kiểu xuống, lên, xuống rồi nghỉ, sau đó áp vào một bài đã thuộc."
+    ]
+   },
+   "xem_lai": "Lúc quạt lên, tay con có bị vướng dây không?",
+   "viec_ve_nha": "Quạt khô theo một bài hát đang nghe, 2 phút.",
+   "hay_nham": "Móc sâu vào dây khi quạt lên. Sửa: chỉ chạm dây bằng móng hoặc đầu ngón, lướt nông.",
+   "xong_khi": "Con quạt xuống lên đều 8 cái, 3 lượt liền.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1: một bài hai hợp âm",
+   "muc_tieu": "Biết con đã đổi được Đô, Fa và giữ nhịp chưa.",
+   "khoi_dong": "Lên dây cùng bố mẹ.",
+   "bai_moi": [
+    "Máy đếm nhịp kêu tích tắc đều; đặt 60 tiếng mỗi phút.",
+    "Sai thì đi tiếp, không quay lại đầu."
+   ],
+   "luyen": {
+    "ten": "Biểu diễn nhỏ",
+    "lam": [
+     "Vỗ tay theo máy đếm nhịp 30 giây.",
+     "Quạt Đô và Fa, mỗi hợp âm 4 nhịp, đổi 8 lần theo máy.",
+     "Chơi trọn một bài đã học cho người nhà nghe."
+    ]
+   },
+   "xem_lai": "Đoạn nào con ưng nhất?",
+   "viec_ve_nha": "Thu âm bài vừa chơi, nghe lại một lần.",
+   "hay_nham": "Nhanh dần lúc không hay. Sửa: bật máy đếm nhịp chậm và đếm to.",
+   "xong_khi": "Con đổi đúng ít nhất 6 trong 8 lần và chơi trọn bài không bỏ dở.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "La thứ (Am)",
+   "muc_tieu": "Con bấm được La thứ và đổi với Fa.",
+   "khoi_dong": "Quạt Đô, Fa xen kẽ 4 vòng.",
+   "bai_moi": [
+    "La thứ chỉ cần một ngón: ngón giữa bấm dây 4, ngăn 2.",
+    "Từ La thứ sang Fa: giữ ngón giữa, thêm ngón trỏ.",
+    "La thứ nghe trầm lắng hơn Đô."
+   ],
+   "luyen": {
+    "ten": "Một ngón ở lại",
+    "lam": [
+     "Quạt La thứ 4 cái, 5 lượt.",
+     "Đổi La thứ và Fa, giữ nguyên ngón giữa, 10 lần.",
+     "Hát một bài chậm con thuộc, đệm bằng La thứ."
+    ]
+   },
+   "xem_lai": "La thứ nghe khác Đô thế nào?",
+   "viec_ve_nha": "Đổi La thứ, Fa 10 lần.",
+   "hay_nham": "Nhấc cả hai ngón khi đổi. Sửa: nói “ngón giữa ở lại” trước khi đổi.",
+   "xong_khi": "Con đổi La thứ và Fa đúng 8 trong 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Son (G)",
+   "muc_tieu": "Con bấm được hợp âm Son ba ngón.",
+   "khoi_dong": "Đặt Đô, Fa, La thứ mỗi hợp âm 3 lần.",
+   "bai_moi": [
+    "Son: ngón trỏ dây 3 ngăn 2, ngón giữa dây 1 ngăn 2, ngón áp út dây 2 ngăn 3.",
+    "Ba ngón tạo hình tam giác nhỏ.",
+    "Đặt ngón trỏ và giữa trước, áp út sau."
+   ],
+   "luyen": {
+    "ten": "Tam giác",
+    "lam": [
+     "Đặt và nhấc cả hình Son 10 lần.",
+     "Gảy từng dây, sửa dây rè.",
+     "Đổi Đô và Son, có một nhịp nghỉ, 5 vòng."
+    ]
+   },
+   "xem_lai": "Dây nào của Son hay rè nhất?",
+   "viec_ve_nha": "Đặt hình Son 10 lần, đếm giây cho lần nhanh nhất.",
+   "hay_nham": "Đặt từng ngón quá lâu. Sửa: tập đưa cả ba ngón đến gần dây cùng lúc rồi mới ấn.",
+   "xong_khi": "Con đặt Son đúng trong 3 giây, ít nhất 7 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Vòng bốn hợp âm",
+   "muc_tieu": "Con đi trọn vòng Đô, Son, La thứ, Fa.",
+   "khoi_dong": "Đổi Đô và Son 5 vòng.",
+   "bai_moi": [
+    "Vòng hợp âm là vài hợp âm lặp lại theo thứ tự.",
+    "Mỗi hợp âm quạt 3 cái, nghỉ 1 để đổi.",
+    "Nhiều bài hát quen dùng vòng này hoặc vòng gần giống."
+   ],
+   "luyen": {
+    "ten": "Đi một vòng",
+    "lam": [
+     "Đi vòng Đô, La thứ, Fa, Đô 3 lượt.",
+     "Đi vòng Đô, Son, La thứ, Fa 3 lượt.",
+     "Chia vai: bố mẹ đọc tên hợp âm trước một nhịp."
+    ]
+   },
+   "xem_lai": "Chỗ đổi nào làm con khựng lại?",
+   "viec_ve_nha": "Tập riêng chỗ đổi khó nhất 10 lần.",
+   "hay_nham": "Lần nào sai cũng làm lại từ đầu. Sửa: tập đúng hai hợp âm ở chỗ khựng.",
+   "xong_khi": "Con đi trọn 2 vòng Đô, Son, La thứ, Fa không dừng.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Đệm hát bài ba hợp âm",
+   "muc_tieu": "Con vừa hát vừa đệm một bài dùng Đô, Fa, Son.",
+   "khoi_dong": "Đi một vòng bốn hợp âm.",
+   "bai_moi": [
+    "Viết tên hợp âm trên lời bài, đúng chữ cần đổi.",
+    "Hát chậm trước, thêm đàn sau.",
+    "Giữ một kiểu quạt suốt bài."
+   ],
+   "luyen": {
+    "ten": "Chọn bài của con",
+    "lam": [
+     "Con chọn một bài ba hợp âm, bố mẹ hoặc thầy cô tìm bản hợp âm dễ.",
+     "Đọc lời theo nhịp, chỉ chỗ đổi.",
+     "Đệm và hát từng câu, rồi ghép cả đoạn."
+    ]
+   },
+   "xem_lai": "Hát và đàn, cái nào làm con khó hơn?",
+   "viec_ve_nha": "Hát một câu và đệm 3 lần.",
+   "hay_nham": "Vừa hát là tay dừng. Sửa: quạt xuống mỗi nhịp một cái cho quen rồi mới đổi kiểu.",
+   "xong_khi": "Con đệm trọn một đoạn 4 câu, đổi đúng hợp âm ở ít nhất 3 câu.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Rê (D) và bài đếm ba",
+   "muc_tieu": "Con bấm được Rê và quạt theo nhịp đếm ba.",
+   "khoi_dong": "Đổi Đô và Son 5 lần.",
+   "bai_moi": [
+    "Rê, cùng ngăn 2: ngón giữa dây 4, trỏ dây 3, áp út dây 2.",
+    "Đếm “một, hai, ba”; quạt xuống, xuống lên, xuống.",
+    "Từ Rê sang Son, ngón trỏ có thể giữ trên dây 3."
+   ],
+   "luyen": {
+    "ten": "Điệu ba nhịp",
+    "lam": [
+     "Đặt Rê 10 lần.",
+     "Quạt khô nhịp ba 8 lượt.",
+     "Đổi Rê, Son, Đô theo nhịp ba, mỗi hợp âm 2 lượt."
+    ]
+   },
+   "xem_lai": "Con đếm được nhịp ba khi đang đàn chưa?",
+   "viec_ve_nha": "Vỗ tay đếm “một, hai, ba” theo một bài hát nhẹ.",
+   "hay_nham": "Ba ngón chật chỗ, đè sang dây 1. Sửa: chụm ngón, xoay nhẹ cổ tay; dây 1 phải còn kêu.",
+   "xong_khi": "Con quạt đúng nhịp ba 4 lượt liền trên hợp âm Rê.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2: năm hợp âm",
+   "muc_tieu": "Biết con đã nhớ năm hợp âm và đi được vòng chưa.",
+   "khoi_dong": "Lên dây, đi một vòng chậm.",
+   "bai_moi": [
+    "Năm hợp âm đã học: Đô, Fa, La thứ, Son, Rê.",
+    "Máy đếm nhịp đặt 60 tiếng mỗi phút."
+   ],
+   "luyen": {
+    "ten": "Gọi tên, bấm ngay",
+    "lam": [
+     "Bố mẹ gọi 10 tên hợp âm đã học theo thứ tự bất kỳ, con bấm và quạt.",
+     "Đi vòng Đô, Son, La thứ, Fa 2 lượt theo máy.",
+     "Đệm hát một đoạn con chọn."
+    ]
+   },
+   "xem_lai": "Hợp âm nào con không cần nhìn tay?",
+   "viec_ve_nha": "Đánh dấu hợp âm còn quên lên sổ, tập 5 lần.",
+   "hay_nham": "Nhìn chằm chằm vào tay trái. Sửa: nhìn tay lúc đổi, rồi ngẩng lên khi quạt.",
+   "xong_khi": "Con bấm đúng ít nhất 8 trong 10 lần gọi và đi trọn 2 vòng.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Rê thứ (Dm)",
+   "muc_tieu": "Con bấm được Rê thứ, đi từ Fa sang.",
+   "khoi_dong": "Đổi Fa và La thứ 5 lần.",
+   "bai_moi": [
+    "Rê thứ: giữ hình Fa, thêm ngón áp út vào dây 3 ngăn 2.",
+    "Từ Fa sang Rê thứ chỉ thêm một ngón.",
+    "Hát đuổi là người sau vào muộn hơn một câu."
+   ],
+   "luyen": {
+    "ten": "Thêm một ngón",
+    "lam": [
+     "Đổi Fa và Rê thứ 10 lần.",
+     "Quạt Rê thứ 4 cái, 5 lượt.",
+     "Hát một bài ngắn, đệm chỉ bằng Rê thứ; bố mẹ hát đuổi."
+    ]
+   },
+   "xem_lai": "Rê và Rê thứ nghe khác nhau thế nào?",
+   "viec_ve_nha": "Đổi Fa, Rê thứ 10 lần.",
+   "hay_nham": "Xê dịch ngón của Fa khi thêm ngón mới. Sửa: giữ nguyên hai ngón cũ, chỉ hạ ngón áp út.",
+   "xong_khi": "Con đổi Fa sang Rê thứ đúng 8 trong 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Mi thứ (Em)",
+   "muc_tieu": "Con bấm được Mi thứ, ba ngón xếp chéo.",
+   "khoi_dong": "Đặt Son 5 lần.",
+   "bai_moi": [
+    "Mi thứ: trỏ dây 1 ngăn 2, giữa dây 2 ngăn 3, áp út dây 3 ngăn 4.",
+    "Ba ngón đi thành đường chéo.",
+    "Từ Son sang Mi thứ, các ngón trượt nhẹ trên cần."
+   ],
+   "luyen": {
+    "ten": "Bậc thang",
+    "lam": [
+     "Đặt Mi thứ 10 lần, đọc “hai, ba, bốn”.",
+     "Gảy từng dây để tìm dây rè.",
+     "Đổi Son và Mi thứ 8 lần."
+    ]
+   },
+   "xem_lai": "Ngón nào phải với xa nhất?",
+   "viec_ve_nha": "Đặt Mi thứ 8 lần, giữ mỗi lần 5 giây rồi thả lỏng.",
+   "hay_nham": "Gập cổ tay quá mức để với. Sửa: đưa ngón cái ra sau cần, đẩy cổ tay nhẹ ra trước; mỏi thì nghỉ.",
+   "xong_khi": "Ít nhất 3 trong 4 dây của Mi thứ kêu rõ.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "La (A) và đi cùng Rê",
+   "muc_tieu": "Con bấm được La và đổi qua lại với Rê.",
+   "khoi_dong": "Đặt Rê 5 lần.",
+   "bai_moi": [
+    "La: trỏ dây 3 ngăn 1, giữa dây 4 ngăn 2.",
+    "La và Rê hay đi cặp trong bài.",
+    "Ngón trỏ có thể trượt giữa ngăn 1 và 2."
+   ],
+   "luyen": {
+    "ten": "Trượt ngón trỏ",
+    "lam": [
+     "Đặt La 8 lần.",
+     "Đổi La và Rê, mỗi hợp âm 4 nhịp, 5 vòng.",
+     "Đệm một bài hai hợp âm La, Rê do thầy cô hoặc sách gợi ý."
+    ]
+   },
+   "xem_lai": "Giữ ngón trỏ trên dây có giúp con đổi nhanh hơn không?",
+   "viec_ve_nha": "Đổi La, Rê 10 lần.",
+   "hay_nham": "Nhầm La với La thứ. Sửa: La có thêm ngón trỏ ở ngăn 1.",
+   "xong_khi": "Con đổi La và Rê 5 vòng, dừng không quá một lần.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Vòng Đô, La thứ, Fa, Son",
+   "muc_tieu": "Con đi được hai vòng hợp âm quen và nghe ra chỗ khác nhau.",
+   "khoi_dong": "Gọi tên và bấm 6 hợp âm.",
+   "bai_moi": [
+    "Vòng một: Đô, La thứ, Fa, Son.",
+    "Vòng hai: Đô, Son, La thứ, Fa.",
+    "Cùng hợp âm, đổi thứ tự thì cảm giác bài khác đi."
+   ],
+   "luyen": {
+    "ten": "Nghe vòng nào xong",
+    "lam": [
+     "Đi vòng một 3 lượt, mỗi hợp âm 4 nhịp, không nghỉ.",
+     "Đi vòng hai 3 lượt.",
+     "Bố mẹ đàn thử hoặc con đàn, cả hai nói vòng nào nghe như đã kết thúc."
+    ]
+   },
+   "xem_lai": "Con thích vòng nào hơn? Vì sao?",
+   "viec_ve_nha": "Đặt một câu hát vui của con lên một vòng.",
+   "hay_nham": "Nghỉ dài giữa hai hợp âm. Sửa: giảm tốc độ, giữ tay phải chạy liên tục.",
+   "xong_khi": "Con đi 2 lượt vòng một liền mạch theo tiếng đếm.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Mười hai ô nhịp kiểu blues",
+   "muc_tieu": "Con đệm được một vòng dài 12 ô theo thứ tự.",
+   "khoi_dong": "Đi vòng Son, Rê, Mi thứ, Đô 2 lượt.",
+   "bai_moi": [
+    "Ô nhịp là một khung 4 nhịp trên bản nhạc.",
+    "Bản 12 ô ở giọng Đô: Đô 4 ô, Fa 2, Đô 2, Son 1, Fa 1, Đô 2.",
+    "Đếm số ô bằng cách đọc “một hai ba bốn, hai hai ba bốn”."
+   ],
+   "luyen": {
+    "ten": "Vẽ 12 ô",
+    "lam": [
+     "Con vẽ 12 ô trên giấy, ghi tên hợp âm.",
+     "Quạt mỗi ô 4 cái, đi chậm hết 12 ô.",
+     "Đi lần hai không nhìn tay bố mẹ chỉ."
+    ]
+   },
+   "xem_lai": "Con bị lạc ở ô thứ mấy?",
+   "viec_ve_nha": "Chép lại 12 ô vào sổ, tô màu mỗi hợp âm.",
+   "hay_nham": "Quên đang ở ô nào. Sửa: bố mẹ chỉ tay theo từng ô trong lần đầu.",
+   "xong_khi": "Con đi hết 12 ô, lạc không quá một lần.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3: vòng hợp âm",
+   "muc_tieu": "Biết con đã đi được vòng hợp âm liền mạch chưa.",
+   "khoi_dong": "Lên dây tự làm, bố mẹ kiểm lại.",
+   "bai_moi": [
+    "Ôn: Rê thứ, Mi thứ, La.",
+    "Chọn trước một bài để chơi cho cả nhà."
+   ],
+   "luyen": {
+    "ten": "Ba phần",
+    "lam": [
+     "Bố mẹ gọi 8 hợp âm đã học, mỗi tên một lần.",
+     "Đi vòng Đô, La thứ, Fa, Son 4 lượt theo máy đếm nhịp.",
+     "Chơi trọn bài đã chọn."
+    ]
+   },
+   "xem_lai": "Bài hôm nay khác bài ở chặng 1 thế nào?",
+   "viec_ve_nha": "Thu âm, ghi ngày, cất cùng bản thu cũ.",
+   "hay_nham": "Chọn bài quá khó để khoe. Sửa: chọn bài đã chơi đúng ít nhất 2 lần.",
+   "xong_khi": "Con bấm đúng 6 trên 8 hợp âm và đi 4 lượt vòng không dừng hẳn.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 19,
+   "chang": 4,
+   "ten": "Đọc bảng số trên dây 1",
+   "muc_tieu": "Con đọc được bảng số (TAB) và gảy nốt trên dây 1.",
+   "khoi_dong": "Đi một vòng hợp âm.",
+   "bai_moi": [
+    "Bảng số có 4 đường là 4 dây; đường trên cùng là dây 1 (La).",
+    "Số là ngăn cần bấm; số 0 là gảy dây buông.",
+    "Mỗi ngăn dùng một ngón riêng, “đi bộ” ngón, không trượt."
+   ],
+   "luyen": {
+    "ten": "0, 2, 3",
+    "lam": [
+     "Gảy 0 0 0, rồi 2 2 2, rồi 3 3 3 trên dây 1.",
+     "Bố mẹ viết 6 số bất kỳ trong 0, 2, 3; con đọc và gảy.",
+     "Con viết một câu nhạc 4 số để đố bố mẹ."
+    ]
+   },
+   "xem_lai": "Số 0 nghĩa là gì?",
+   "viec_ve_nha": "Gảy câu nhạc con tự viết 5 lần.",
+   "hay_nham": "Đọc đường trên cùng thành dây 4. Sửa: dán chữ “dây 1” cạnh đường trên cùng.",
+   "xong_khi": "Con gảy đúng ít nhất 5 trong 6 số bố mẹ viết.",
+   "the_co": []
+  },
+  {
+   "so": 20,
+   "chang": 4,
+   "ten": "Thêm dây 2 và dây 3",
+   "muc_tieu": "Con đọc được số trên ba dây.",
+   "khoi_dong": "Gảy 0, 2, 3 trên dây 1.",
+   "bai_moi": [
+    "Đường thứ hai là dây 2 (Mi): tập ngăn 0, 1, 3.",
+    "Đường thứ ba là dây 3 (Đô): tập ngăn 0, 2.",
+    "Nhìn dây trước, nhìn số sau."
+   ],
+   "luyen": {
+    "ten": "Ba tầng",
+    "lam": [
+     "Gảy 0, 1, 3 trên dây 2, mỗi số 3 lần.",
+     "Gảy 0, 2 trên dây 3.",
+     "Đọc và gảy một dòng 8 nốt trộn cả ba dây."
+    ]
+   },
+   "xem_lai": "Dây nào con hay nhầm nhất?",
+   "viec_ve_nha": "Gảy chậm dòng 8 nốt 3 lần.",
+   "hay_nham": "Gảy nhầm sang dây bên. Sửa: ngón cái dừng tựa lên dây kế tiếp sau khi gảy.",
+   "xong_khi": "Con gảy đúng ít nhất 6 trong 8 nốt.",
+   "the_co": []
+  },
+  {
+   "so": 21,
+   "chang": 4,
+   "ten": "Thang âm Đô",
+   "muc_tieu": "Con gảy được 8 nốt đi lên và đi xuống.",
+   "khoi_dong": "Gảy dây buông 1, 2, 3.",
+   "bai_moi": [
+    "Thang âm là các nốt xếp từ thấp lên cao.",
+    "Dây 3: 0, 2. Dây 2: 0, 1, 3. Dây 1: 0, 2, 3.",
+    "Đọc tên nốt: Đô Rê Mi Fa Son La Si Đô."
+   ],
+   "luyen": {
+    "ten": "Leo lên, leo xuống",
+    "lam": [
+     "Gảy đi lên, đọc tên nốt.",
+     "Gảy đi xuống.",
+     "Gảy theo máy đếm nhịp 60, mỗi tiếng một nốt."
+    ]
+   },
+   "xem_lai": "Nốt nào cần bấm, nốt nào gảy buông?",
+   "viec_ve_nha": "Hát rồi gảy thang âm 3 lần.",
+   "hay_nham": "Đi xuống thì lạc chỗ. Sửa: tập riêng 4 nốt trên dây 1 và 2 trước.",
+   "xong_khi": "Con gảy đi lên và xuống, sai không quá 2 nốt.",
+   "the_co": []
+  },
+  {
+   "so": 22,
+   "chang": 4,
+   "ten": "Giai điệu Mary Had a Little Lamb",
+   "muc_tieu": "Con gảy được một giai điệu ngắn theo bảng số.",
+   "khoi_dong": "Gảy thang âm một lượt lên xuống.",
+   "bai_moi": [
+    "Bài chỉ dùng ba chỗ trên dây 3 và 2, thêm một nốt Son.",
+    "Mi là dây 2 ngăn 0, Rê là dây 3 ngăn 2, Đô là dây 3 ngăn 0, Son là dây 2 ngăn 3.",
+    "Tập từng câu, nối hai câu sau."
+   ],
+   "luyen": {
+    "ten": "Từng câu một",
+    "lam": [
+     "Câu 1: Mi Rê Đô Rê Mi Mi Mi.",
+     "Câu 2: Rê Rê Rê, Mi Son Son.",
+     "Câu 3: Mi Rê Đô Rê Mi Mi Mi Mi, Rê Rê Mi Rê Đô."
+    ]
+   },
+   "xem_lai": "Câu nào có nốt Son?",
+   "viec_ve_nha": "Chơi câu con thích 5 lần.",
+   "hay_nham": "Gảy vội ở nốt lặp. Sửa: đếm to mỗi nốt một tiếng.",
+   "xong_khi": "Con chơi trọn ba câu, dừng không quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 23,
+   "chang": 4,
+   "ten": "Hai vai: giai điệu và đệm",
+   "muc_tieu": "Con giữ được phần của mình khi người khác chơi phần kia.",
+   "khoi_dong": "Đổi Đô và Son 5 lần.",
+   "bai_moi": [
+    "Một người gảy giai điệu, một người quạt hợp âm.",
+    "Đếm “một hai ba bốn” trước khi cùng vào.",
+    "Lạc thì nghe người kia, vào lại ở câu sau."
+   ],
+   "luyen": {
+    "ten": "Đổi vai",
+    "lam": [
+     "Bố mẹ đệm bằng tay gõ nhịp hoặc đàn, con chơi giai điệu.",
+     "Con quạt Đô và Son, bố mẹ hát giai điệu Mary.",
+     "Đổi vai thêm một lần, hoặc thu âm phần đệm rồi chơi giai điệu chồng lên."
+    ]
+   },
+   "xem_lai": "Nghe người kia có làm con lạc không?",
+   "viec_ve_nha": "Đọc bảng số một giai điệu dễ con muốn học, gảy câu đầu.",
+   "hay_nham": "Chơi nhanh để đuổi theo. Sửa: người đệm đếm to và giữ chậm.",
+   "xong_khi": "Hai phần cùng bắt đầu và cùng kết thúc ít nhất 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 24,
+   "chang": 4,
+   "ten": "Kiểm tra cuối cấp: buổi diễn nhỏ",
+   "muc_tieu": "Con chơi trọn một bài có máy đếm nhịp cho người khác nghe.",
+   "khoi_dong": "Lên dây, khởi động bằng thang âm.",
+   "bai_moi": [
+    "Con chọn một bài đúng sức: đệm hát hoặc giai điệu.",
+    "Sai thì đi tiếp, kết bài rồi mới dừng."
+   ],
+   "luyen": {
+    "ten": "Lên sân khấu",
+    "lam": [
+     "Chơi thử một lượt với máy đếm nhịp.",
+     "Chào, giới thiệu tên bài, chơi cho người nhà.",
+     "Cả nhà vỗ tay, rồi con kể đoạn nào thấy hay nhất."
+    ]
+   },
+   "xem_lai": "Con muốn học gì tiếp theo?",
+   "viec_ve_nha": "Ghi tên 3 bài muốn học vào sổ.",
+   "hay_nham": "Đứng hoặc ngồi gồng người vì hồi hộp. Sửa: thở ra chậm, thả vai trước khi bắt đầu.",
+   "xong_khi": "Con chơi trọn bài theo nhịp, dừng không quá 2 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "10 bài ukulele, The School Ukulele Orchestra (Russell Baker, 2019)",
+   "vai_tro": "chinh",
+   "link": "https://school-ukulele-orchestra.net/lessons-for-your-class/",
+   "lay_gi": "Thứ tự 10 bài: đàn và Đô, Fa, nhịp quạt, La thứ và Son, ôn, Rê, Rê thứ, Mi thứ, La, vòng hợp âm, bảng số."
+  },
+  {
+   "ten": "A Common Approach: Ukulele, Music Mark (Anh)",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.musicmark.org.uk/a-common-approach/wp-content/uploads/2023/03/A-Common-Approach-Ukulele.pdf",
+   "lay_gi": "Tư thế, tránh ghế có tay vịn, kiểm tư thế trước khi chơi."
+  },
+  {
+   "ten": "Khóa ukulele cho người mới, U3A",
+   "vai_tro": "doi_chieu",
+   "link": "https://oldhamanddistrict.u3asite.uk/wp-content/uploads/2024/07/ukulelebeginnerscoursev4.pdf",
+   "lay_gi": "Cũng đi hợp âm từ Đô, Fa rồi mở rộng, mỗi tuần một phần, được học chậm hơn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Chấn thương tay ở người chơi nhạc cụ, Bệnh viện Nhi Boston",
+   "link": "https://answers.childrenshospital.org/musicians-upper-extremity-injuries/"
+  },
+  {
+   "ten": "Bảo vệ thính giác cho con, NIDCD (Mỹ)",
+   "link": "https://www.nidcd.nih.gov/health/protect-your-childs-hearing"
+  },
+  {
+   "ten": "Nguồn gốc ukulele, History.com",
+   "link": "https://www.history.com/articles/ukulele-origins-history"
+  }
+ ],
+ "ai_soan": "Việc chia mỗi bài thành các buổi, thế bấm mô tả bằng lời, số lần tập, mức đạt, thời gian theo tuổi, bài 12 ô nhịp cụ thể và bảng số bài Mary do AI soạn. Bài Kìa con bướm vàng là lời Việt thay cho bài Frère Jacques trong khóa.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đàn vừa cỡ người: vai thả lỏng, tay không phải với. Không ngồi ghế có tay vịn.",
+   "Giữa buổi đặt đàn xuống, thả lỏng tay. Không tăng giờ tập đột ngột trước ngày biểu diễn.",
+   "Đầu ngón tay mới tập dễ rát. Rát thì dừng, mai tập tiếp, không cố.",
+   "Âm lượng loa, tai nghe để nhỏ vừa đủ. Lên dây thì vặn từng chút, không ghé mặt sát dây.",
+   "Không ép luyện thi dồn dập."
+  ],
+  "dung_khi": [
+   "Con đau tay, cổ tay, vai hay lưng: ngừng tập ngay và cho nghỉ.",
+   "Đau còn đến hôm sau, làm con thức giấc, hoặc nghỉ không đỡ: đưa con đi khám.",
+   "Ngón hay bàn tay tê, châm chích, yếu đi: ngừng tập và đi khám.",
+   "Con đổi cách cầm đàn để tránh đau: báo thầy cô và cho con đi khám."
+  ],
+  "ghi_chu": "Nên có người dạy: buổi chính học với thầy cô hoặc ở lớp, các buổi dưới đây để theo dõi và tập ở nhà. Giáo án này chỉ cho ukulele; học đàn phím, guitar hay sáo thì theo lớp và giáo trình riêng."
+ },
+ "kiem_nguon": "Khóa chính có 10 bài đủ giáo án tải được, gợi ý 10–30 phút chơi đàn, dành cho học sinh Stages Two and Three của bang New South Wales (khoảng lớp 3–6), do một giáo viên phát hành. Khóa không ghi số buổi mỗi tuần và không dành riêng cho 6 hay 18 tuổi; 24 buổi và nhóm tuổi là do AI chia. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

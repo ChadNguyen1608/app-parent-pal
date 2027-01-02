@@ -1,0 +1,595 @@
+{
+ "ma": "GA-HD01-19-nhom-1",
+ "bien_the": "HD01-19:nhom",
+ "ten": "Đá cầu vòng tròn, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Nhóm bạn đứng thành vòng, dùng đùi và bàn chân chuyền quả cầu cho nhau, cùng giữ cầu không rơi.",
+  "lich_su": "Đá cầu vốn là trò chơi dân gian ở Việt Nam. Luật thi đấu đầu tiên ban hành năm 1985, giải quốc gia đầu tiên tổ chức năm 1986.",
+  "vi_sao": "Con vận động, tập thăng bằng trên một chân và phối hợp với bạn. Chỉ cần một quả cầu và khoảng sân nhỏ.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Quả cầu đá đế mềm, giày thể thao hoặc dép có quai chắc, khoảng sân trống.",
+    "choi_voi": "Bạn, anh chị em, bố mẹ; 2–6 người một vòng."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 4,
+    "11–18": 6
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 4,
+    "11–18": 6
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 9,
+    "11–18": 14
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "8–10": 3,
+    "11–18": 4
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Được bắt cầu bằng tay rồi đá tiếp. Đứng gần nhau."
+  },
+  {
+   "tu": 11,
+   "den": 18,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 4,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Giữ đúng kỹ thuật rồi mới đá xa hơn."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau, không cần đợi đủ tuần. Chưa qua thì ở lại thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Chạm cầu và di chuyển ngang",
+   "giai_doan": "HD01-19:nhom#1",
+   "muc_tieu": "Con tâng cầu bằng đùi và lòng bàn chân, bước ngang để đón cầu.",
+   "buoi": [
+    1,
+    6
+   ],
+   "buoi_choi": "Đứng vòng tròn, ai cũng được bắt cầu bằng tay rồi tâng một cái chuyền đi.",
+   "xong_khi": "Con tâng đùi được 3 cái liền và cả vòng chuyền tay rồi đá được 5 lượt liền."
+  },
+  {
+   "so": 2,
+   "ten": "Mu bàn chân và di chuyển tiến lùi",
+   "giai_doan": "HD01-19:nhom#2",
+   "muc_tieu": "Con tâng bằng mu bàn chân và bước tới, lùi để đón cầu.",
+   "buoi": [
+    7,
+    11
+   ],
+   "buoi_choi": "Vòng tròn tự do: tâng đùi hoặc mu một cái rồi chuyền.",
+   "xong_khi": "Con tâng mu được 3 cái liền và đón được cầu tung trước, sau."
+  },
+  {
+   "so": 3,
+   "ten": "Phát cầu và chuyền vòng tròn",
+   "giai_doan": "HD01-19:nhom#3",
+   "muc_tieu": "Con phát cầu thấp chân tới bạn và cùng cả vòng chuyền liên tiếp bằng chân.",
+   "buoi": [
+    12,
+    18
+   ],
+   "buoi_choi": "Đá qua một sợi dây căng thấp hoặc chơi vòng tròn tính kỷ lục.",
+   "xong_khi": "Cả vòng chuyền bằng chân được 6 lần liền và con phát trúng vùng 5 trên 10 quả."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Làm quen quả cầu",
+   "muc_tieu": "Con tung cầu trúng đích và nhìn theo cầu tới lúc cầu rơi.",
+   "khoi_dong": "Xoay cổ chân, đầu gối, hông mỗi bên 10 vòng. Chạy nhẹ tại chỗ.",
+   "bai_moi": [
+    "Cầm đế cầu, thả cho đế rơi xuống trước.",
+    "Mắt nhìn đế cầu suốt đường bay.",
+    "Đứng hai chân rộng bằng vai, gối hơi chùng."
+   ],
+   "luyen": {
+    "ten": "Tung trúng đích",
+    "lam": [
+     "Đặt một cái rổ cách 2 bước.",
+     "Mỗi người tung 10 lần, đếm số quả vào.",
+     "Đứng vòng tròn, tung tay cho nhau và bắt."
+    ]
+   },
+   "xem_lai": "Tung thế nào thì cầu rơi đúng chỗ?",
+   "viec_ve_nha": "Tung cầu cao ngang đầu rồi bắt 20 lần.",
+   "hay_nham": "Tung xoáy làm cầu bay lệch. Sửa: đưa tay thẳng lên và thả nhẹ.",
+   "xong_khi": "Con bắt được ít nhất 8 trên 10 quả bạn tung.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bước ngang đón cầu",
+   "muc_tieu": "Con bước trượt ngang tới chỗ cầu rơi.",
+   "khoi_dong": "Bước ngang qua lại giữa hai vạch cách 3 m, 4 lượt.",
+   "bai_moi": [
+    "Chân phía muốn đi bước trước, chân kia theo sau.",
+    "Không bắt chéo chân, người hơi thấp."
+   ],
+   "luyen": {
+    "ten": "Đón cầu lệch",
+    "lam": [
+     "Bạn tung cầu lệch sang trái một bước, con trượt tới bắt.",
+     "Đổi sang phải.",
+     "Làm 10 lần mỗi bên, rồi đổi người tung."
+    ]
+   },
+   "xem_lai": "Con tới kịp nhờ nhìn cái gì trước?",
+   "viec_ve_nha": "Bước ngang 3 lượt, mỗi lượt 20 giây.",
+   "hay_nham": "Đứng yên chỉ vươn tay. Sửa: hô \"chân\" để con bước trước khi đưa tay.",
+   "xong_khi": "Con bắt được ít nhất 6 trên 10 quả tung lệch.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Tâng bằng đùi",
+   "muc_tieu": "Con hất cầu lên bằng đùi rồi bắt lại.",
+   "khoi_dong": "Nâng gối luân phiên 20 lần. Xoay hông.",
+   "bai_moi": [
+    "Nâng đùi lên gần ngang hông.",
+    "Chạm cầu bằng giữa mặt trên đùi, phía trên đầu gối.",
+    "Chân trụ hơi chùng, hai tay dang nhẹ."
+   ],
+   "luyen": {
+    "ten": "Thả, tâng, bắt",
+    "lam": [
+     "Thả cầu, tâng một cái bằng đùi rồi bắt, 10 lần mỗi chân.",
+     "Thử hai cái rồi bắt.",
+     "Đứng vòng tròn, tâng một cái rồi bắt, tung cho bạn kế bên."
+    ]
+   },
+   "xem_lai": "Chân nào tâng dễ hơn?",
+   "viec_ve_nha": "Tâng đùi rồi bắt, 10 lần mỗi chân.",
+   "hay_nham": "Nâng đùi quá muộn, cầu trúng đầu gối. Sửa: nhấc đùi khi cầu xuống tới ngang bụng.",
+   "xong_khi": "Con tâng rồi bắt được ít nhất 6 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Chạm bằng lòng bàn chân",
+   "muc_tieu": "Con dùng mặt trong bàn chân đưa cầu lên cho mình bắt.",
+   "khoi_dong": "Đứng một chân xoay cổ chân kia, đổi bên.",
+   "bai_moi": [
+    "Xoay đầu gối ra ngoài cho mặt trong bàn chân ngửa lên.",
+    "Giữ cổ chân chắc, đá ngay dưới quả cầu.",
+    "Đợi cầu xuống thấp dưới đầu gối mới đá."
+   ],
+   "luyen": {
+    "ten": "Một chạm vào tay",
+    "lam": [
+     "Thả cầu, đá một cái cho cầu lên ngang ngực, bắt lại, 10 lần mỗi chân.",
+     "Vòng tròn: nhận bằng tay, thả và đá cho bạn bắt."
+    ]
+   },
+   "xem_lai": "Cầu bay thẳng lên khi bàn chân nghiêng thế nào?",
+   "viec_ve_nha": "Tập đưa mặt trong bàn chân lên ngang gối không cầu 10 lần mỗi bên.",
+   "hay_nham": "Đá bằng mũi chân, cầu bay xa. Sửa: xoay gối ra trước rồi mới nhấc chân.",
+   "xong_khi": "Con đá rồi bắt được ít nhất 5 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Tâng liền và chuyền tiếp sức",
+   "muc_tieu": "Con nối nhiều chạm và đưa cầu cho bạn.",
+   "khoi_dong": "Trò rồng rắn: cả nhóm nối nhau đi vòng, đổi hướng theo người đầu.",
+   "bai_moi": [
+    "Tâng thấp, đều, không đá mạnh.",
+    "Gọi tên người nhận trước khi đưa cầu."
+   ],
+   "luyen": {
+    "ten": "Tâng tiếp sức",
+    "lam": [
+     "Chia hai hàng hoặc đứng vòng tròn.",
+     "Mỗi người tâng đùi 2 cái rồi tung cho người sau.",
+     "Đếm số lượt đi hết vòng mà không rơi."
+    ]
+   },
+   "xem_lai": "Cả nhóm làm gì để ít rơi hơn?",
+   "viec_ve_nha": "Tâng đùi liên tiếp, ghi số nhiều nhất.",
+   "hay_nham": "Vội đưa cầu khi bạn chưa sẵn sàng. Sửa: chờ bạn giơ tay mới đưa.",
+   "xong_khi": "Cầu đi hết một vòng không rơi ít nhất 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Đếm số lần tâng của con để lần sau so lại.",
+   "khoi_dong": "Con chọn hai động tác khởi động và làm trước.",
+   "bai_moi": [
+    "Tâng cầu 30 giây bằng lòng bàn chân, rơi thì nhặt lên tâng tiếp.",
+    "Đếm tổng số lần chạm."
+   ],
+   "luyen": {
+    "ten": "Ba phép đếm",
+    "lam": [
+     "Đếm tâng 30 giây.",
+     "Đếm số lần tâng đùi liền nhiều nhất trong 3 lượt.",
+     "Cả vòng: nhận tay rồi đá, đếm số lượt liền."
+    ]
+   },
+   "xem_lai": "Con muốn số nào tăng lên?",
+   "viec_ve_nha": "Ghi ba số vào sổ.",
+   "hay_nham": "Đá quá cao để câu giờ. Sửa: nhắc cầu chỉ lên ngang ngực.",
+   "xong_khi": "Con tâng đùi được 3 cái liền và vòng đạt 5 lượt.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Bước tiến và lùi",
+   "muc_tieu": "Con bước tới, bước lùi mà không mất thăng bằng.",
+   "khoi_dong": "Chạy dích dắc qua 4 chai, tiếp sức nhau.",
+   "bai_moi": [
+    "Bước ngắn, trọng tâm thấp.",
+    "Lùi bằng nửa trước bàn chân, mắt vẫn nhìn phía trước."
+   ],
+   "luyen": {
+    "ten": "Trước và sau",
+    "lam": [
+     "Bạn tung cầu ngắn, con bước lên bắt.",
+     "Bạn tung dài qua đầu một chút, con lùi lại bắt.",
+     "Mỗi kiểu 8 lần."
+    ]
+   },
+   "xem_lai": "Lùi hay tiến khó hơn với con?",
+   "viec_ve_nha": "Tiến 3 bước, lùi 3 bước, làm 5 lượt.",
+   "hay_nham": "Quay lưng chạy lùi rồi vấp. Sửa: dọn sân sạch và bước lùi chậm.",
+   "xong_khi": "Con bắt được ít nhất 10 trên 16 quả.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Tâng bằng mu bàn chân",
+   "muc_tieu": "Con hất cầu lên bằng mu bàn chân.",
+   "khoi_dong": "Xoay cổ chân, duỗi và gập mũi chân 10 lần.",
+   "bai_moi": [
+    "Duỗi nhẹ cổ chân, chạm bằng phần dây giày.",
+    "Chạm khi cầu xuống thấp ngang ống chân.",
+    "Lực vừa, cầu lên ngang hông."
+   ],
+   "luyen": {
+    "ten": "Mu một chạm",
+    "lam": [
+     "Thả cầu, tâng mu một cái rồi bắt, 10 lần mỗi chân.",
+     "Thử hai cái liền.",
+     "Vòng tròn: tâng mu đưa cầu cho bạn bắt."
+    ]
+   },
+   "xem_lai": "Chạm sát mũi hay giữa mu thì dễ hơn?",
+   "viec_ve_nha": "Tâng mu rồi bắt 20 lần.",
+   "hay_nham": "Chân vung cao như sút bóng. Sửa: chỉ nhấc nhẹ cổ chân và gối.",
+   "xong_khi": "Con tâng rồi bắt được ít nhất 5 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Ghép đùi với mu",
+   "muc_tieu": "Con chuyển từ đùi sang mu trong cùng một lượt.",
+   "khoi_dong": "Bật nhảy lò cò qua các ô vẽ trên sân, mỗi chân 2 lượt, nhẹ nhàng.",
+   "bai_moi": [
+    "Cầu cao ngang bụng dùng đùi, thấp dưới gối dùng mu.",
+    "Sau mỗi chạm, đưa chân về đứng vững."
+   ],
+   "luyen": {
+    "ten": "Đùi rồi mu",
+    "lam": [
+     "Thả cầu, tâng đùi, tâng mu, bắt.",
+     "Bạn đọc \"đùi\" hoặc \"mu\", con làm theo.",
+     "Làm 10 lượt."
+    ]
+   },
+   "xem_lai": "Con quyết định dùng đùi hay mu nhờ đâu?",
+   "viec_ve_nha": "Đùi rồi mu 10 lượt.",
+   "hay_nham": "Giữ nguyên chân trên không chờ cầu. Sửa: đặt chân xuống rồi mới nhấc lại.",
+   "xong_khi": "Con làm trọn chuỗi ít nhất 4 trên 10 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Thi tâng theo nhóm",
+   "muc_tieu": "Con giữ nhịp tâng khi có bạn xem và đếm.",
+   "khoi_dong": "Vòng tròn tung bắt nhanh dần.",
+   "bai_moi": [
+    "Tìm nhịp: chạm, đặt chân, chạm.",
+    "Thở đều, thả lỏng vai."
+   ],
+   "luyen": {
+    "ten": "Kỷ lục cả vòng",
+    "lam": [
+     "Từng người tâng tự do, cả nhóm đếm to.",
+     "Cộng số của mọi người thành điểm chung.",
+     "Chơi 3 vòng, cố hơn điểm chung vòng trước."
+    ]
+   },
+   "xem_lai": "Khi cả nhóm đếm, con thấy thế nào?",
+   "viec_ve_nha": "Tâng 5 phút với chân ít dùng.",
+   "hay_nham": "Trêu bạn làm rơi cầu. Sửa: ra luật chỉ được đếm và cổ vũ.",
+   "xong_khi": "Điểm chung của vòng 3 bằng hoặc cao hơn vòng 1.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "So số lần tâng và khả năng đón cầu với chặng trước.",
+   "khoi_dong": "Bước ngang, tiến, lùi theo hiệu lệnh 2 phút.",
+   "bai_moi": [
+    "Đo lại tâng 30 giây.",
+    "Đo số lần tâng mu liền nhiều nhất."
+   ],
+   "luyen": {
+    "ten": "Đo lại",
+    "lam": [
+     "Tâng 30 giây, đếm tổng.",
+     "Tâng mu 3 lượt, lấy lượt tốt nhất.",
+     "Đón 8 quả tung trước sau."
+    ]
+   },
+   "xem_lai": "So với sổ, con khác ở đâu?",
+   "viec_ve_nha": "Chỉ cho một người cách tâng đùi.",
+   "hay_nham": "Buồn vì số thấp. Sửa: khen một động tác con làm đúng hơn trước.",
+   "xong_khi": "Con tâng mu được 3 cái liền và đón được ít nhất 5 trên 8 quả.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Phát cầu thấp chân",
+   "muc_tieu": "Con tự thả cầu và đá phát bằng mu bàn chân.",
+   "khoi_dong": "Đá lăng chân nhẹ trước sau 10 lần mỗi bên.",
+   "bai_moi": [
+    "Đứng chân trước chân sau, cầm cầu ở tay phía chân đá.",
+    "Thả cầu phía trước chân đá, không tung cao.",
+    "Đá cầu bằng mu khi còn thấp, vung chân theo hướng muốn tới."
+   ],
+   "luyen": {
+    "ten": "Phát cho bạn",
+    "lam": [
+     "Hai người cách nhau 3 m.",
+     "Phát cho bạn bắt, mỗi người 10 quả.",
+     "Bắt được 7 quả thì lùi 1 bước."
+    ]
+   },
+   "xem_lai": "Cầu tới đúng bạn khi con thả ở đâu?",
+   "viec_ve_nha": "Thả cầu và phát vào tường 20 lần.",
+   "hay_nham": "Tung cầu lên cao rồi mới đá. Sửa: chỉ buông tay cho cầu rơi.",
+   "xong_khi": "Con phát tới tầm tay bạn ít nhất 4 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Phát trúng vùng",
+   "muc_tieu": "Con chỉnh lực để cầu rơi vào vùng đã vẽ.",
+   "khoi_dong": "Tâng nhẹ 1 phút, đi ngang, đi lùi.",
+   "bai_moi": [
+    "Gần thì vung chân ngắn, xa thì vung dài hơn.",
+    "Khi chơi qua dây: đối phương chờ cầu phát sang mới đỡ; cầu chạm vạch vẫn tính trong sân."
+   ],
+   "luyen": {
+    "ten": "Ba vùng",
+    "lam": [
+     "Vẽ 3 ô cách 3, 4 và 5 m.",
+     "Phát 10 quả, hô trước ô muốn tới.",
+     "Đếm số quả trúng ô đã hô."
+    ]
+   },
+   "xem_lai": "Con đổi gì khi muốn cầu đi xa hơn?",
+   "viec_ve_nha": "Phát vào một ô trong sân 15 quả.",
+   "hay_nham": "Dùng hết sức cho mọi quả. Sửa: nhắm ô gần trước, quen tay rồi tăng.",
+   "xong_khi": "Con phát trúng ô gần ít nhất 5 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Chuyền cầu theo cặp",
+   "muc_tieu": "Con đỡ và đưa cầu trả lại bạn bằng mu bàn chân.",
+   "khoi_dong": "Chạy 3 đoạn ngắn 15 m, đi bộ quay về.",
+   "bai_moi": [
+    "Di chuyển tới trước cầu rồi mới đá.",
+    "Đá cầu lên cao vừa, cho bạn có thời gian.",
+    "Hướng bàn chân về phía bạn."
+   ],
+   "luyen": {
+    "ten": "Qua lại",
+    "lam": [
+     "Đứng cách 2 bước, bạn tung tay, con đá trả.",
+     "Sau đó đá qua lại bằng chân.",
+     "Đếm số lần liền, làm 5 lượt."
+    ]
+   },
+   "xem_lai": "Đá cao hay thấp thì bạn đỡ dễ?",
+   "viec_ve_nha": "Đá vào tường và đón lại bằng tay 20 lần.",
+   "hay_nham": "Đá thẳng, mạnh vào người bạn. Sửa: nhắc đá vòng lên cao ngang đầu gối bạn trở lên, không quá mạnh.",
+   "xong_khi": "Hai người chuyền chân được 3 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Ba người chuyền tam giác",
+   "muc_tieu": "Con chuyền cầu sang hướng khác hướng cầu tới.",
+   "khoi_dong": "Đổi chỗ theo tiếng gọi tên trong hình tam giác.",
+   "bai_moi": [
+    "Xoay chân trụ về phía người muốn chuyền.",
+    "Gọi tên trước khi đá."
+   ],
+   "luyen": {
+    "ten": "Tam giác",
+    "lam": [
+     "Ba người đứng cách nhau 2–3 bước.",
+     "Chuyền theo một chiều, được đỡ thêm một chạm.",
+     "Đổi chiều sau mỗi 2 phút."
+    ]
+   },
+   "xem_lai": "Chiều nào con chuyền khó hơn?",
+   "viec_ve_nha": "Nhận bằng đùi rồi đá sang bên, bắt lại, 10 lần.",
+   "hay_nham": "Người quay hướng này, chân đá hướng kia. Sửa: đặt mũi chân trụ hướng về bạn.",
+   "xong_khi": "Tam giác đi hết một vòng bằng chân ít nhất 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 16,
+   "chang": 3,
+   "ten": "Đỡ thêm một chạm",
+   "muc_tieu": "Con hãm cầu bằng đùi rồi mới chuyền bằng mu.",
+   "khoi_dong": "Bật đổi chân trên vạch 20 lần, nhẹ.",
+   "bai_moi": [
+    "Cầu tới cao thì đỡ bằng đùi cho rơi trước mặt.",
+    "Chạm thứ hai mới chuyền."
+   ],
+   "luyen": {
+    "ten": "Đỡ rồi chuyền",
+    "lam": [
+     "Bạn tung, con đỡ đùi, chuyền mu, bạn bắt.",
+     "Đứng vòng tròn làm liên tiếp.",
+     "Đếm số lần chuyền đúng."
+    ]
+   },
+   "xem_lai": "Đỡ trước giúp con chuyền thế nào?",
+   "viec_ve_nha": "Đỡ đùi rồi đá lên bắt 10 lần.",
+   "hay_nham": "Đỡ cầu bật xa khỏi tầm chân. Sửa: hạ đùi nhẹ lúc chạm.",
+   "xong_khi": "Con đỡ rồi chuyền đúng ít nhất 5 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 17,
+   "chang": 3,
+   "ten": "Vòng tròn có luật riêng",
+   "muc_tieu": "Cả nhóm tự đặt luật và giữ cầu cùng nhau.",
+   "khoi_dong": "Mỗi người dẫn một động tác khởi động.",
+   "bai_moi": [
+    "Mỗi người được chạm tối đa 3 cái rồi phải chuyền.",
+    "Người nhỏ tuổi được bắt tay rồi đá lại."
+   ],
+   "luyen": {
+    "ten": "Vòng lớn dần",
+    "lam": [
+     "Chơi vòng nhỏ tới khi được 5 lần liền.",
+     "Lùi mỗi người một bước.",
+     "Đổi cầu rơi thành \"làm lại\", không loại ai."
+    ]
+   },
+   "xem_lai": "Luật nào làm trò chơi vui hơn?",
+   "viec_ve_nha": "Rủ một người trong nhà chơi 5 phút.",
+   "hay_nham": "Chỉ chuyền cho người đá giỏi. Sửa: chuyền theo thứ tự cho ai cũng được chạm.",
+   "xong_khi": "Ai trong vòng cũng được chạm cầu và có một lượt 4 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 18,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "Đo phát cầu, tâng cầu và chuyền cả vòng.",
+   "khoi_dong": "Khởi động đủ cổ chân, gối, hông như mọi buổi.",
+   "bai_moi": [
+    "Phát 10 quả vào vùng cách 3 m.",
+    "Đo tâng 30 giây lần cuối của cấp này."
+   ],
+   "luyen": {
+    "ten": "Ngày hội đá cầu",
+    "lam": [
+     "Từng người phát 10 quả, đếm số trúng.",
+     "Đếm tâng 30 giây.",
+     "Cả vòng chơi 3 lượt, ghi lượt dài nhất."
+    ]
+   },
+   "xem_lai": "Con thích nhất lúc nào trong cả khóa?",
+   "viec_ve_nha": "Hẹn bạn một buổi đá cầu tuần sau.",
+   "hay_nham": "Chỉ nhìn số của người khác. Sửa: mở sổ, so với buổi 6 của chính con.",
+   "xong_khi": "Con phát trúng ít nhất 5 trên 10 và cả vòng chuyền 6 lần liền.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Kế hoạch Giáo dục thể chất lớp 6, chủ đề Đá cầu, THCS Mạo Khê 2",
+   "vai_tro": "chinh",
+   "link": "https://thcsmaokhe2.dongtrieu.edu.vn/documents/47971/11984193/Ph%E1%BB%A5%20l%E1%BB%A5c+1+GDTC+6.pdf/315c1d66-301a-4455-be58-27e5c5d1bd4c",
+   "lay_gi": "Thứ tự chủ đề, trò chơi theo tiết, hai lần kiểm tra."
+  },
+  {
+   "ten": "Giáo trình Đá cầu, Dự án Phát triển giáo viên tiểu học",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.thuvienlamdong.org.vn/Files/Books/66142.pdf",
+   "lay_gi": "Tâng bằng đùi, mu bàn chân; lịch sử môn đá cầu."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Kỹ thuật đá má trong, Đại học Duy Tân",
+   "link": "https://files01.duytan.edu.vn/svruploads/gdtcqp-duytan/638092888295598571K%E1%BB%B8%20THU%E1%BA%ACT%20%C4%90%C3%81%20M%C3%81%20TRONG.pdf"
+  },
+  {
+   "ten": "An toàn cho vận động viên nhỏ tuổi, OrthoInfo",
+   "link": "https://www.orthoinfo.org/staying-healthy/sports-injury-prevention/a-guide-to-safety-for-young-athletes"
+  }
+ ],
+ "ai_soan": "Lời hướng dẫn, trò vòng tròn, số đo, mức đạt, thời gian mỗi buổi ở nhà và lứa 8–10 tuổi do AI soạn. Kỹ thuật má trong lấy từ tài liệu bóng đá.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Sân phẳng, khô, không có hố, đá hay vật nhọn.",
+   "Không chơi sát lòng đường. Cầu rơi ra đường thì gọi người lớn, không chạy theo.",
+   "Mỗi người cách nhau đủ xa để vung chân không chạm ai.",
+   "Không đá cầu thẳng vào mặt người khác.",
+   "Khởi động cổ chân, đầu gối, hông trước khi chơi. Trời nóng thì chơi chỗ mát và uống nước.",
+   "Con đang đau chân hoặc quá mệt thì nghỉ."
+  ],
+  "dung_khi": [
+   "Con đau cổ chân, đau gối hoặc trẹo chân: dừng và nghỉ. Không đi được hoặc sưng nhiều thì đi khám.",
+   "Con chóng mặt, đau ngực hoặc khó thở: ngồi nghỉ ngay, không đỡ thì gọi 115.",
+   "Con bất tỉnh, khó thở, đập đầu mạnh hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Chơi ở sân phẳng, xa đường xe. Bố mẹ chơi cùng vài buổi đầu để làm mẫu, sau đó luôn biết con chơi ở đâu."
+ },
+ "kiem_nguon": "Khóa chính là kế hoạch lớp 6, tiết 44–68: đùi, mu bàn chân, phát cầu, chuyền, không ghi số phút mỗi tiết. Giáo án giữ thứ tự này, gộp các tiết ôn thành 18 buổi. Chưa thấy khóa theo buổi cho 8–10 tuổi hay cho chơi vòng tròn. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

@@ -1,0 +1,456 @@
+{
+ "ma": "GA-HD01-22-mac-dinh-1",
+ "bien_the": "HD01-22:mac_dinh",
+ "ten": "Bước bục theo nhạc, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con bước lên, bước xuống một bục thấp theo nhịp bài hát, rồi ghép các kiểu bước thành bài.",
+  "lich_su": "Gin Miller ở Mỹ nghĩ ra lối tập này khoảng năm 1986, khi tập phục hồi đầu gối bằng cách bước lên một bậc.",
+  "vi_sao": "Con vận động làm thở nhanh, tập giữ nhịp và nhớ thứ tự bước ngay trong nhà.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Bục chắc cao 10–15 cm hoặc bậc thang thấp nhất, giày đế bám, nhạc nhịp đều.",
+    "choi_voi": "Một mình khi đã quen, hoặc cả nhà, mỗi người một bục."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–9": 3,
+    "10–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–9": 3,
+    "10–18": 4
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–9": 6,
+    "10–18": 10
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "6–9": 3,
+    "10–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 10,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Bục 10 cm, nhạc chậm; chỉ một hai kiểu bước mỗi buổi."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Thêm tay khi chân đã thuộc."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì ở lại thêm một tuần với nhạc chậm hơn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Lên xuống đúng và chữ V",
+   "giai_doan": "HD01-22:mac_dinh#1",
+   "muc_tieu": "Con lên, xuống bục đúng cách và bước được hai kiểu theo nhạc chậm.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Trò đứng hình: nhạc dừng thì đứng yên, nhạc chạy thì bước tiếp.",
+   "xong_khi": "Con bước cơ bản và bước chữ V theo nhạc trong 1 phút, không hụt bục."
+  },
+  {
+   "so": 2,
+   "ten": "Di chuyển, xoay và nâng gối",
+   "giai_doan": "HD01-22:mac_dinh#2",
+   "muc_tieu": "Con bước xoay, bước qua bục, nâng gối và đá nhẹ mà vẫn giữ nhịp.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Một người ra hiệu bằng tay, người kia đổi kiểu bước theo hiệu.",
+   "xong_khi": "Con đổi được giữa 4 kiểu bước theo lời hô trong 2 phút."
+  },
+  {
+   "so": 3,
+   "ten": "Ghép thành bài của con",
+   "giai_doan": "HD01-22:mac_dinh#3",
+   "muc_tieu": "Con ghép 4 kiểu bước thành bài, làm được cả hai chân đi trước.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Biểu diễn bài của con cho cả nhà, mỗi người thêm một động tác tay.",
+   "xong_khi": "Con trình bày bài 2 đoạn, mỗi đoạn 32 nhịp, không cần nhắc."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Lên và xuống an toàn",
+   "muc_tieu": "Con thuộc bước cơ bản 4 nhịp mà không cần nhạc.",
+   "khoi_dong": "Xoay hông, gối, cổ chân rồi bước tại chỗ.",
+   "bai_moi": [
+    "Bước cơ bản: lên phải, lên trái, xuống phải, xuống trái.",
+    "Đặt cả bàn chân lên bục, người hơi đổ trước từ cổ chân, không gập lưng."
+   ],
+   "luyen": {
+    "ten": "Vạch trước, bục sau",
+    "lam": [
+     "Dán vạch băng dính, tập 4 nhịp như có bục, 8 lần.",
+     "Chuyển sang bục, đi thật chậm, đếm to 1, 2, 3, 4.",
+     "Đổi chân đi trước, làm lại."
+    ]
+   },
+   "xem_lai": "Gót con có nằm hết trên bục không?",
+   "viec_ve_nha": "Đi 4 nhịp trên vạch 2 phút.",
+   "hay_nham": "Nhìn thẳng rồi bước hụt mép. Sửa: liếc mắt xuống bục, đầu vẫn ngẩng.",
+   "xong_khi": "Con làm đúng 8 lần liền mỗi chân đi trước.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Bước theo nhạc và đổi chân",
+   "muc_tieu": "Con khớp bước cơ bản với nhạc và đổi chân bằng một cái chạm mũi.",
+   "khoi_dong": "Vỗ tay theo bài hát, rồi dậm chân theo.",
+   "bai_moi": [
+    "Mỗi tiếng vỗ là một bước chân.",
+    "Đổi chân: ở nhịp cuối chỉ chạm mũi chân xuống, rồi bước lại bằng chân đó."
+   ],
+   "luyen": {
+    "ten": "Một bài, hai chân",
+    "lam": [
+     "Bước không nhạc, tập đổi chân 4 lần.",
+     "Bật bài chậm, bước 1 phút, nghỉ 30 giây.",
+     "Bố mẹ vỗ tay hai cái thì con đổi chân."
+    ]
+   },
+   "xem_lai": "Con đổi chân bằng cách nào?",
+   "viec_ve_nha": "Nghe một bài và đếm 1 đến 8 theo.",
+   "hay_nham": "Vội đi trước nhạc. Sửa: đứng chờ, nghe đủ 8 tiếng rồi mới vào.",
+   "xong_khi": "Con bước theo nhạc 1 phút và đổi chân được 3 lần.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Bước chữ V",
+   "muc_tieu": "Con bước rộng lên hai góc bục rồi khép lại dưới sàn.",
+   "khoi_dong": "Bước ngang, bước chéo tại chỗ, rồi xoay cổ chân.",
+   "bai_moi": [
+    "Chữ V: lên chân phải ra góc phải, lên chân trái ra góc trái.",
+    "Xuống lần lượt, hai chân khép lại giữa."
+   ],
+   "luyen": {
+    "ten": "Cơ bản nối chữ V",
+    "lam": [
+     "Tập chữ V không nhạc 8 lần.",
+     "Làm 4 lần cơ bản, 4 lần chữ V.",
+     "Ghép nhạc, đi 2 đoạn."
+    ]
+   },
+   "xem_lai": "Chữ V khác bước cơ bản ở đâu?",
+   "viec_ve_nha": "Vẽ hai dấu chân hai góc và tập trên sàn.",
+   "hay_nham": "Dang chân quá rộng, trượt mép. Sửa: dán hai chấm trong mặt bục làm đích.",
+   "xong_khi": "Con chuyển từ cơ bản sang chữ V mà không dừng.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Biết con đã lên xuống an toàn và giữ nhịp chưa.",
+   "khoi_dong": "Con tự chọn bài và dẫn khởi động.",
+   "bai_moi": [
+    "Con nói 2 quy tắc an toàn của bục.",
+    "Nhắc thử nói một câu khi đang bước."
+   ],
+   "luyen": {
+    "ten": "Bài 1 phút",
+    "lam": [
+     "Bước cơ bản 30 giây, đổi chân một lần.",
+     "Bước chữ V 30 giây.",
+     "Bố mẹ đếm số lần hụt nhịp và ghi lại."
+    ]
+   },
+   "xem_lai": "Kiểu nào con thấy dễ giữ nhịp hơn?",
+   "viec_ve_nha": "Bước cùng một người trong nhà một bài.",
+   "hay_nham": "Căng thẳng vì bị đếm. Sửa: cho con thử một lượt nháp trước.",
+   "xong_khi": "Cả phút không hụt bục, hụt nhịp không quá 3 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Bước xoay và bước qua bục",
+   "muc_tieu": "Con đổi hướng người trên bục mà không mất thăng bằng.",
+   "khoi_dong": "Bước tại chỗ, xoay một phần tư vòng sang hai bên.",
+   "bai_moi": [
+    "Bước xoay: bước lên, xoay người sang ngang khi chân kia lên, rồi xuống.",
+    "Bước qua bục: đứng cạnh bục, lên hai chân, xuống bên kia.",
+    "Xoay cả bàn chân, không vặn đầu gối."
+   ],
+   "luyen": {
+    "ten": "Đi sang bên kia",
+    "lam": [
+     "Tập bước qua bục không nhạc, 6 lần mỗi chiều.",
+     "Tập bước xoay chậm, 6 lần mỗi chiều.",
+     "Ghép: 4 cơ bản, 2 xoay, 2 qua bục."
+    ]
+   },
+   "xem_lai": "Chân nào đi trước khi con sang bên trái?",
+   "viec_ve_nha": "Đi bước xoay trên vạch sàn 2 phút.",
+   "hay_nham": "Gối vặn khi bàn chân còn dính. Sửa: nhấc chân lên rồi đặt theo hướng mới.",
+   "xong_khi": "Con làm mỗi kiểu 4 lần liền không hụt.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Nâng gối",
+   "muc_tieu": "Con bước lên và nâng gối, đứng vững một chân trong một nhịp.",
+   "khoi_dong": "Đứng một chân 10 giây mỗi bên, rồi bước cơ bản.",
+   "bai_moi": [
+    "Nâng gối: một chân lên bục, gối chân kia đưa lên trước, rồi xuống.",
+    "Giữ thân thẳng, bụng gồng nhẹ."
+   ],
+   "luyen": {
+    "ten": "Gối chào tay",
+    "lam": [
+     "Vịn tường, tập nâng gối 5 lần mỗi bên.",
+     "Bỏ vịn, đi theo nhạc chậm.",
+     "Thêm hai tay chạm gối khi con đã vững."
+    ]
+   },
+   "xem_lai": "Con nhìn đâu thì đứng vững hơn?",
+   "viec_ve_nha": "Đứng một chân khi đánh răng, mỗi bên 10 giây.",
+   "hay_nham": "Ngả người ra sau khi nâng gối. Sửa: nâng thấp hơn và nhìn một điểm phía trước.",
+   "xong_khi": "Con nâng gối 5 lần liền mỗi bên không chạm chân xuống sớm.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Gót về mông và đá nhẹ",
+   "muc_tieu": "Con thay được nâng gối bằng co gót hoặc đá thấp.",
+   "khoi_dong": "Đi bộ tại chỗ nhanh dần trong 2 phút.",
+   "bai_moi": [
+    "Co gót: chân tự do gập về phía mông.",
+    "Đá thấp: đá ra trước ngang gối, không duỗi khóa gối.",
+    "Cùng một chân không lặp quá 5 lần liền."
+   ],
+   "luyen": {
+    "ten": "Chọn món cho chân",
+    "lam": [
+     "Tập co gót 5 lần mỗi bên.",
+     "Tập đá thấp 5 lần mỗi bên.",
+     "Bố mẹ hô “gối”, “gót” hoặc “đá”, con làm trong 2 bài."
+    ]
+   },
+   "xem_lai": "Kiểu nào làm con thở nhanh nhất?",
+   "viec_ve_nha": "Tập co gót và đá thấp trên sàn, mỗi kiểu 1 phút.",
+   "hay_nham": "Đá cao rồi mất thăng bằng. Sửa: đá thấp, chậm, mắt nhìn trước.",
+   "xong_khi": "Con làm đúng kiểu được hô 8 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Biết con đã đổi kiểu bước theo lời hô được chưa.",
+   "khoi_dong": "Con dẫn bố mẹ khởi động.",
+   "bai_moi": [
+    "Con gọi tên các kiểu bước đã học.",
+    "Nhắc đổi chân đi trước mỗi phút."
+   ],
+   "luyen": {
+    "ten": "Hô đâu bước đó",
+    "lam": [
+     "Bước 2 phút, bố mẹ hô đổi kiểu mỗi 15 giây.",
+     "Ghi số lần con đổi đúng.",
+     "Sau khi xong, con nói một câu dài để xem đã quá mệt chưa."
+    ]
+   },
+   "xem_lai": "Kiểu nào con còn phải nghĩ lâu?",
+   "viec_ve_nha": "Dạy người nhà một kiểu bước.",
+   "hay_nham": "Dừng hẳn khi quên bước. Sửa: quay về bước cơ bản rồi đi tiếp.",
+   "xong_khi": "Con bước đủ 2 phút và đổi đúng ít nhất 6 trên 8 lần hô.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Một đoạn 32 nhịp",
+   "muc_tieu": "Con ghép 4 kiểu, mỗi kiểu 8 nhịp, thành một đoạn.",
+   "khoi_dong": "Nghe nhạc và đếm 4 lần số 8.",
+   "bai_moi": [
+    "Đoạn 32 nhịp là 4 phần, mỗi phần đếm đến 8.",
+    "Chọn kiểu dễ nối với nhau, ví dụ cơ bản, chữ V, nâng gối, xoay."
+   ],
+   "luyen": {
+    "ten": "Xếp thẻ bước",
+    "lam": [
+     "Viết mỗi kiểu lên một tấm thẻ, con chọn 4 tấm và xếp.",
+     "Tập từng phần, rồi nối phần 1 với 2, phần 3 với 4.",
+     "Đi cả đoạn với nhạc chậm."
+    ]
+   },
+   "xem_lai": "Chỗ nối nào khó nhất?",
+   "viec_ve_nha": "Đọc lại thứ tự 4 kiểu trước khi ngủ.",
+   "hay_nham": "Chọn 4 kiểu đều khó. Sửa: giữ ít nhất 2 kiểu đã chắc.",
+   "xong_khi": "Con đi hết một đoạn 2 lần liền.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Đổi chân cho đoạn của con",
+   "muc_tieu": "Con làm lại đoạn đó với chân kia đi trước.",
+   "khoi_dong": "Bước cơ bản, đổi chân sau mỗi 8 nhịp.",
+   "bai_moi": [
+    "Bài cân hai bên thì hai chân đều làm việc.",
+    "Một cái chạm mũi ở cuối đoạn giúp đổi chân."
+   ],
+   "luyen": {
+    "ten": "Gương hai chiều",
+    "lam": [
+     "Đi đoạn bằng chân quen một lần.",
+     "Tập riêng phần khó bằng chân kia.",
+     "Bố mẹ đứng đối diện làm ngược chân để con soi theo."
+    ]
+   },
+   "xem_lai": "Bên nào con thấy lạ hơn?",
+   "viec_ve_nha": "Đi đoạn trên sàn, mỗi bên 2 lần.",
+   "hay_nham": "Tự quay về chân quen giữa bài. Sửa: dán chấm màu lên mũi giày chân đi trước.",
+   "xong_khi": "Con đi đoạn liền cả hai bên, dừng không quá 1 lần.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Hai đoạn 64 nhịp",
+   "muc_tieu": "Con thêm đoạn thứ hai, đi từ nhẹ tới mạnh.",
+   "khoi_dong": "Đi đoạn cũ với nhạc chậm.",
+   "bai_moi": [
+    "Đoạn đầu dùng bước nhẹ, đoạn sau thêm gối, gót, tay.",
+    "Tự chấm độ mệt: dễ, vừa hay rất mệt. Rất mệt thì bỏ tay."
+   ],
+   "luyen": {
+    "ten": "Bài của con",
+    "lam": [
+     "Con nghĩ đoạn 2 gồm 4 phần.",
+     "Nối hai đoạn, tập chỗ chuyển 4 lần.",
+     "Đi cả bài 3 lần, nghỉ 30 giây giữa các lần."
+    ]
+   },
+   "xem_lai": "Vì sao con đặt kiểu mạnh ở đoạn sau?",
+   "viec_ve_nha": "Ghi tên bài và thứ tự bước ra giấy.",
+   "hay_nham": "Thêm tay quá sớm làm chân rối. Sửa: chân thuộc rồi mới thêm tay, tay thấp hơn vai.",
+   "xong_khi": "Con đi hết 2 đoạn có nhìn giấy không quá 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con trình bày bài của mình và kể được cách tập an toàn.",
+   "khoi_dong": "Con tự dẫn khởi động trọn vẹn.",
+   "bai_moi": [
+    "Con nói 3 dấu hiệu phải dừng.",
+    "Đọc lại số đo buổi 4 và buổi 8."
+   ],
+   "luyen": {
+    "ten": "Buổi diễn nhỏ",
+    "lam": [
+     "Đặt bục, kiểm bục không xê dịch.",
+     "Trình bày bài 2 đoạn, rồi lặp bằng chân kia.",
+     "Có sân an toàn thì thêm một hôm thử chạy tùy sức 5 phút, ghi số mét."
+    ]
+   },
+   "xem_lai": "Con thích nhất đoạn nào trong bài của mình?",
+   "viec_ve_nha": "Chọn ngày và bài hát cho tuần tới.",
+   "hay_nham": "Cố làm khó để gây ấn tượng. Sửa: nhắc rằng đúng nhịp và an toàn là đủ.",
+   "xong_khi": "Con đi hết bài ở cả hai chân, không hụt bục, và nói được 3 dấu hiệu dừng.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Bước bục, thể dục lớp 9, Sở học chính Meriden (Mỹ)",
+   "vai_tro": "chinh",
+   "link": "https://instruction.meridenk12.org/courses/912/21/",
+   "lay_gi": "Thứ tự: lên xuống và chữ V, đổi hướng, thêm gối và đá, đoạn 32 nhịp hai chân, bài 64 nhịp."
+  },
+  {
+   "ten": "Bước bục lớp 10, cùng đơn vị",
+   "vai_tro": "doi_chieu",
+   "link": "https://instruction.meridenk12.org/courses/922/21/",
+   "lay_gi": "Cấp sau mới học tổ hợp phức tạp và tập cường độ cao, nên cấp đầu không đưa vào."
+  },
+  {
+   "ten": "Tờ hướng dẫn bước bục, Hội đồng Thể dục Mỹ",
+   "vai_tro": "doi_chieu",
+   "link": "https://contentcdn.eacefitness.com/assets/education-resources/lifestyle/fitfacts/pdfs/fitfacts/itemid_2794.pdf",
+   "lay_gi": "Bục 10–15 cm cho người mới, cách đặt chân, nhịp nhạc, giới hạn lặp một chân."
+  },
+  {
+   "ten": "Tài liệu bước bục cho học sinh trung học",
+   "vai_tro": "doi_chieu",
+   "link": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/3007/SPHS/2133468/Step_Aerobics_StudyGuide.pdf",
+   "lay_gi": "Tên và cách đi các kiểu bước, quy tắc đặt chân."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Lịch sử bước bục",
+   "link": "https://en.wikipedia.org/wiki/Step_aerobics"
+  }
+ ],
+ "ai_soan": "Lời hướng dẫn, trò chơi, mức đạt, ba buổi kiểm tra, tách buổi và số phút do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bục cao khoảng 10 cm cho con 6–9 tuổi, không quá 15 cm khi mới tập. Gối gập sâu quá góc vuông thì hạ bục.",
+   "Không dùng ghế, chồng sách hay thùng giấy làm bục. Xung quanh trống một bước chân mỗi phía.",
+   "Gót không thò ra ngoài mép. Bước xuống sát bục.",
+   "Đổi chân đi trước ít nhất sau mỗi phút.",
+   "Không cầm tạ khi bước.",
+   "Con đang sốt hoặc chấn thương thì không tập; có bệnh tim, hen hoặc đau gối lâu thì hỏi bác sĩ."
+  ],
+  "dung_khi": [
+   "Con đau gối, đau gót, hụt bậc đau cổ chân. Sưng hoặc không đứng được thì đi khám ngay.",
+   "Con đau ngực, khó thở, chóng mặt: dừng, ngồi nghỉ. Vài phút không đỡ thì gọi 115; đỡ rồi vẫn đi khám trước khi tập lại.",
+   "Con ngất, đập đầu mạnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Bục thấp, không xê dịch, đặt cả bàn chân. Không nhảy lên hay xuống bục."
+ },
+ "kiem_nguon": "Khóa chính có 5 bài cho học sinh lớp 9, mỗi bài một ngày, không ghi số phút; chưa tìm được khóa bước bục cho trẻ nhỏ. Giáo án tách thành 12 buổi, bỏ bước bật nhảy, hạ độ cao bục theo nguồn an toàn. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

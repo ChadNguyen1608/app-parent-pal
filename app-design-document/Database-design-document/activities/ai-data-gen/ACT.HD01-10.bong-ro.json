@@ -1,0 +1,544 @@
+{
+ "ma": "GA-HD01-10-mac-dinh-1",
+ "bien_the": "HD01-10:mac_dinh",
+ "ten": "Bóng rổ, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Hai đội đập bóng, chuyền cho nhau và ném bóng vào rổ của đối phương. Cầm bóng chạy mà không đập là phạm luật.",
+  "lich_su": "James Naismith, một thầy giáo, nghĩ ra bóng rổ vào tháng 12 năm 1891 ở Springfield, Mỹ.",
+  "vi_sao": "Con được chạy và bật nhảy, tập phối hợp tay mắt và chơi cùng đội.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Bóng đúng cỡ (cỡ 5 cho 7–11 tuổi; lớn hơn thì hỏi huấn luyện viên), giày đế không trơn, bình nước. Chưa có rổ thì dùng xô hoặc ô dán trên tường.",
+    "choi_voi": "Lớp có huấn luyện viên; ở nhà tập với bố mẹ hoặc bạn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "7–9": 10,
+    "10–18": 10
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "7–9": 10,
+    "10–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "7–9": 20,
+    "10–18": 20
+   }
+  },
+  {
+   "phan": "Chơi trận nhỏ",
+   "phut": {
+    "7–9": 15,
+    "10–18": 15
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "7–9": 5,
+    "10–18": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 7,
+   "den": 9,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 5,
+   "buoi_hoc_tuan": 1,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Một buổi ở lớp mỗi tuần, thêm một buổi ném và chuyền cho vui."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 60,
+   "phut_it_nhat": 45,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Người mới học cùng thứ tự, đứng xa hơn và chơi nhanh hơn."
+  }
+ ],
+ "qua_som": "Con qua bài kiểm tra sớm thì sang chặng sau, không cần đợi đủ tuần. Chưa qua thì ở lại thêm 1–2 tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Quen bóng, đập và chuyền",
+   "giai_doan": "HD01-10:mac_dinh#1",
+   "muc_tieu": "Con đập bóng bằng từng tay, chuyền trước ngực và ném đúng tư thế ở gần.",
+   "buoi": [
+    1,
+    5
+   ],
+   "buoi_choi": "Chuyền và ném vào xô cùng bố mẹ, đếm số quả trúng.",
+   "xong_khi": "Con đập bóng tay thuận 20 lần liền và chuyền bắt được 10 lần liền từ 3 m."
+  },
+  {
+   "so": 2,
+   "ten": "Bước chân và lên rổ",
+   "giai_doan": "HD01-10:mac_dinh#2",
+   "muc_tieu": "Con dừng và xoay chân đúng luật, biết hai bước lên rổ.",
+   "buoi": [
+    6,
+    10
+   ],
+   "buoi_choi": "Ném rổ thi với chính mình: ném 10 quả, ghi số trúng.",
+   "xong_khi": "Con dừng bằng hai chân, xoay chân trụ và lên rổ đúng hai bước ít nhất 3 trên 5 lần."
+  },
+  {
+   "so": 3,
+   "ten": "Chơi cùng đội",
+   "giai_doan": "HD01-10:mac_dinh#3",
+   "muc_tieu": "Con chuyền rồi chạy chỗ, kèm người không xô đẩy và chơi trận 3 đấu 3.",
+   "buoi": [
+    11,
+    15
+   ],
+   "buoi_choi": "Chơi nửa sân với bạn hoặc cả nhà, luật đơn giản.",
+   "xong_khi": "Con chơi trọn trận 3 đấu 3 ngắn, có chuyền cho đồng đội và dẫn bóng luồn chai mất bóng không quá 1 lần."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Làm quen bóng và sân",
+   "muc_tieu": "Con lăn, tung, bắt và đập thử bóng mà không sợ bóng.",
+   "khoi_dong": "Chơi đuổi bắt trong ô nhỏ, mắt nhìn phía trước để không đụng nhau.",
+   "bai_moi": [
+    "Cầm bóng bằng hai bàn tay xòe, ngón tay ôm bóng.",
+    "Đón bóng bằng cách đưa tay ra rồi kéo về.",
+    "Đập bóng bằng đầu ngón tay."
+   ],
+   "luyen": {
+    "ten": "Lăn và tung",
+    "lam": [
+     "Lăn bóng quanh hai chân 5 vòng mỗi chiều.",
+     "Tung bóng cao ngang đầu rồi bắt, 10 lần.",
+     "Đập một cái, bắt lại, 10 lần mỗi tay."
+    ]
+   },
+   "xem_lai": "Con bắt bóng dễ hơn khi tay cứng hay tay mềm?",
+   "viec_ve_nha": "Chuyển bóng vòng quanh bụng và đầu gối, 5 vòng mỗi chỗ.",
+   "hay_nham": "Bắt bóng bằng đầu ngón tay duỗi thẳng. Sửa: xòe tay, đón rồi kéo bóng về ngực.",
+   "xong_khi": "Con bắt được ít nhất 7 trên 10 lần tung.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đập bóng bằng hai tay",
+   "muc_tieu": "Con đập bóng tại chỗ bằng tay trái và tay phải.",
+   "khoi_dong": "Đuổi bắt theo vạch: chỉ được chạy trên vạch sân hoặc dây dán.",
+   "bai_moi": [
+    "Gối chùng, lưng thẳng vừa, bóng nảy thấp hơn hông.",
+    "Đẩy bóng bằng đầu ngón tay, cổ tay mềm.",
+    "Tay còn lại đưa ra che bóng."
+   ],
+   "luyen": {
+    "ten": "Cao, vừa, thấp",
+    "lam": [
+     "Đập tay phải ở độ cao hông, đầu gối, sát đất, mỗi mức 20 giây.",
+     "Làm lại bằng tay trái.",
+     "Bố mẹ làm gì, con bắt chước đúng như vậy."
+    ]
+   },
+   "xem_lai": "Tay nào khó hơn?",
+   "viec_ve_nha": "Đập bóng tay yếu 3 lượt, mỗi lượt 20 giây.",
+   "hay_nham": "Vỗ bóng bằng lòng bàn tay. Sửa: xòe ngón, nghe tiếng bóng êm là đúng.",
+   "xong_khi": "Con đập mỗi tay 10 lần liền không mất bóng.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Chuyền và bắt",
+   "muc_tieu": "Con chuyền hai tay trước ngực và chuyền đập đất tới đúng người.",
+   "khoi_dong": "Chơi \"người đứng yên\": bị chạm thì đứng dạng chân, bạn chui qua để cứu.",
+   "bai_moi": [
+    "Bước một chân về phía người nhận khi chuyền.",
+    "Đẩy bóng thẳng từ ngực, ngón cái chúc xuống.",
+    "Người nhận giơ tay làm đích và gọi tên."
+   ],
+   "luyen": {
+    "ten": "Mười đường chuyền",
+    "lam": [
+     "Hai người cách nhau 3 m, chuyền trước ngực 10 lần.",
+     "Chuyền đập đất 10 lần, bóng nảy gần chân người nhận hơn.",
+     "Thử đạt 10 lần liền không rơi."
+    ]
+   },
+   "xem_lai": "Khi nào nên chuyền đập đất?",
+   "viec_ve_nha": "Chuyền vào một ô trên tường rồi bắt, 20 lần.",
+   "hay_nham": "Chuyền khi người nhận chưa nhìn. Sửa: gọi tên, thấy tay giơ mới chuyền.",
+   "xong_khi": "Con chuyền tới tay bố mẹ ít nhất 8 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Tư thế ném gần",
+   "muc_tieu": "Con ném một tay từ sát rổ, bóng đi vòng cung.",
+   "khoi_dong": "Bố mẹ hô \"gà con\" thì cúi thấp, hô \"đại bàng\" thì bật nhẹ dang tay.",
+   "bai_moi": [
+    "Chân rộng bằng vai, gối chùng.",
+    "Tay ném ở dưới bóng, tay kia đỡ bên cạnh.",
+    "Duỗi chân và tay cùng lúc, gập cổ tay cuối cùng."
+   ],
+   "luyen": {
+    "ten": "Ném theo cặp",
+    "lam": [
+     "Tự tung bóng lên theo đường vòng cung khi nằm ngửa hoặc ngồi, 10 lần.",
+     "Đứng cách rổ hoặc xô 1 m, ném 10 quả.",
+     "Hai người thay nhau ném và nhặt."
+    ]
+   },
+   "xem_lai": "Bóng của con bay vòng cao hay bay thẳng?",
+   "viec_ve_nha": "Tập động tác ném không bóng trước gương 10 lần.",
+   "hay_nham": "Đẩy bóng bằng hai tay từ bụng. Sửa: đứng gần hơn, nâng bóng lên trước trán rồi mới đẩy.",
+   "xong_khi": "Con ném trúng vành hoặc vào xô ít nhất 3 trên 10 quả.",
+   "the_co": []
+  },
+  {
+   "so": 5,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Đo cách con đập, chuyền và bắt, so với chính con.",
+   "khoi_dong": "Con chọn trò đuổi bắt mình thích nhất.",
+   "bai_moi": [
+    "Nói trước đây là lần đo đầu, sai thì ôn lại.",
+    "Ghi số lần vào sổ."
+   ],
+   "luyen": {
+    "ten": "Ba phép đếm",
+    "lam": [
+     "Đập bóng tay thuận, đếm số lần liền.",
+     "Chuyền bắt với bố mẹ từ 3 m, đếm số lần liền.",
+     "Đứng cách tường 1 m, ném bóng quần vợt một tay, bắt tay kia trong 30 giây, 2 lượt."
+    ]
+   },
+   "xem_lai": "Con muốn con số nào tăng lên?",
+   "viec_ve_nha": "Dán tờ ghi kết quả ở chỗ con thấy.",
+   "hay_nham": "Làm vội cho được nhiều. Sửa: bảo con giữ nhịp đều, đếm thành tiếng.",
+   "xong_khi": "Con đập đủ 20 lần liền và chuyền bắt đủ 10 lần liền.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Dừng và xoay chân trụ",
+   "muc_tieu": "Con đang đập thì dừng hẳn và xoay người mà chân trụ không nhấc.",
+   "khoi_dong": "Mạng nhện: vài người nắm tay chặn, những người khác tìm đường qua.",
+   "bai_moi": [
+    "Nhảy dừng: hai chân chạm sàn cùng lúc, gối chùng.",
+    "Chọn một chân làm trụ, xoay trên nửa trước bàn chân.",
+    "Gối không vượt quá xa mũi chân khi đạp dừng."
+   ],
+   "luyen": {
+    "ten": "Kim đồng hồ",
+    "lam": [
+     "Con cầm bóng, chân trụ đứng giữa.",
+     "Bố mẹ hô giờ (3 giờ, 6 giờ), con bước chân kia tới đó.",
+     "Thêm: đập 3 cái, nhảy dừng, rồi xoay."
+    ]
+   },
+   "xem_lai": "Chân nào là chân trụ của con vừa rồi?",
+   "viec_ve_nha": "Tập nhảy dừng rồi xoay 10 lần.",
+   "hay_nham": "Kéo lê chân trụ. Sửa: dán một miếng băng dưới chân trụ, xoay mà không rời miếng đó.",
+   "xong_khi": "Con xoay đúng ít nhất 4 trên 5 lần.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Hai bước lên rổ",
+   "muc_tieu": "Con đi được nhịp phải, trái, ném (tay phải) ở tốc độ chậm.",
+   "khoi_dong": "Ô ba quân: hai đội chạy đặt áo vào ô để thành hàng ba.",
+   "bai_moi": [
+    "Ném tay phải: bước phải, bước trái, bật chân trái.",
+    "Ném tay trái thì làm ngược lại.",
+    "Mắt nhìn ô vuông trên bảng rổ."
+   ],
+   "luyen": {
+    "ten": "Từ đứng đến đi",
+    "lam": [
+     "Làm nhịp hai bước không bóng 10 lần mỗi bên.",
+     "Cầm bóng đi chậm, hai bước rồi ném.",
+     "Khi đúng nhịp thì thêm một cái đập trước khi bước."
+    ]
+   },
+   "xem_lai": "Con đếm nhịp bước thế nào cho khỏi lẫn?",
+   "viec_ve_nha": "Đi nhịp hai bước lên rổ trong sân nhà 10 lần.",
+   "hay_nham": "Bước ba bước. Sửa: đặt hai tờ giấy làm chỗ đặt chân.",
+   "xong_khi": "Con đúng nhịp ít nhất 3 trên 5 lần khi đi bộ.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Dẫn bóng rồi lên rổ",
+   "muc_tieu": "Con vừa chạy đập bóng vừa nối vào hai bước lên rổ.",
+   "khoi_dong": "Bước qua \"khúc gỗ\": nhảy qua bạn nằm giả bằng vài chiếc khăn cuộn.",
+   "bai_moi": [
+    "Đập bóng bằng tay xa người cản.",
+    "Cái đập cuối mạnh hơn rồi mới bắt bóng bằng hai tay.",
+    "Chạy chậm đủ để dừng được."
+   ],
+   "luyen": {
+    "ten": "Chuỗi lên rổ",
+    "lam": [
+     "Đứng cách rổ 4 bước, đập 2 cái, hai bước, ném.",
+     "Làm 5 lượt bên phải.",
+     "Làm 5 lượt bên trái."
+    ]
+   },
+   "xem_lai": "Bên nào con thấy trơn tru hơn?",
+   "viec_ve_nha": "Đập bóng đi tới đi lui 2 phút, đổi tay ở mỗi đầu.",
+   "hay_nham": "Ôm bóng quá sớm rồi chạy thêm. Sửa: bố mẹ hô \"cầm\" đúng lúc đặt bước đầu.",
+   "xong_khi": "Con làm trọn chuỗi ít nhất 3 trên 5 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 9,
+   "chang": 2,
+   "ten": "Đập bóng và ném theo tình huống",
+   "muc_tieu": "Con chọn đập, chuyền hay ném khi có người cản nhẹ.",
+   "khoi_dong": "Chạy theo đèn: xanh chạy, vàng đi, đỏ dừng, cam lùi.",
+   "bai_moi": [
+    "Trống trước mặt thì dẫn lên.",
+    "Bị chặn thì dừng, xoay, chuyền.",
+    "Gần rổ và trống thì ném."
+   ],
+   "luyen": {
+    "ten": "Một kèm một chậm",
+    "lam": [
+     "Bố mẹ giơ tay cản, chỉ đi bộ.",
+     "Con nhận bóng, nói \"dẫn\", \"chuyền\" hoặc \"ném\" rồi làm.",
+     "Chơi 8 lượt, đổi vai một lần."
+    ]
+   },
+   "xem_lai": "Nhìn thấy gì thì con chọn chuyền?",
+   "viec_ve_nha": "Xem một đoạn trận đấu 5 phút, đếm số đường chuyền trước một cú ném.",
+   "hay_nham": "Cúi đầu đập mãi. Sửa: bố mẹ giơ ngón tay, con đọc số trong lúc đập.",
+   "xong_khi": "Con chọn hợp lý ít nhất 5 trên 8 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Đo độ nhanh, bước chân và nhịp lên rổ.",
+   "khoi_dong": "Chạy nhẹ, bước trượt ngang, bật nhẹ tại chỗ.",
+   "bai_moi": [
+    "Chạy con thoi: đi và về 4 lượt giữa hai vạch cách 10 m.",
+    "Bài nhảy ngang: nhảy chụm hai chân qua khăn cuộn trong 15 giây, làm 2 lượt."
+   ],
+   "luyen": {
+    "ten": "Đo và quan sát",
+    "lam": [
+     "Bấm giờ chạy con thoi.",
+     "Đếm số lần nhảy ngang, cộng 2 lượt.",
+     "Xem con nhảy dừng, xoay và lên rổ 5 lần."
+    ]
+   },
+   "xem_lai": "Động tác nào giờ con làm mà không cần nghĩ?",
+   "viec_ve_nha": "Ghi ba kết quả vào sổ.",
+   "hay_nham": "Đo khi con còn mệt sau trận. Sửa: đo ở đầu buổi, sau khởi động.",
+   "xong_khi": "Con lên rổ đúng nhịp ít nhất 3 trên 5 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chuyền rồi chạy chỗ",
+   "muc_tieu": "Con chuyền xong chạy ra chỗ trống để nhận lại.",
+   "khoi_dong": "Đuổi bắt giả chết: bị chạm thì nằm ngửa giơ tay chân, bạn chạm để cứu.",
+   "bai_moi": [
+    "Chuyền xong đừng đứng yên.",
+    "Chạy ra chỗ không ai che giữa mình và bóng.",
+    "Giơ tay gọi bóng."
+   ],
+   "luyen": {
+    "ten": "Giữ bóng ba người",
+    "lam": [
+     "Hai người chuyền, một người giành nhẹ.",
+     "Đủ 10 đường chuyền được một điểm.",
+     "Đổi người giành sau mỗi điểm."
+    ]
+   },
+   "xem_lai": "Con đứng ở đâu thì bạn chuyền được cho con?",
+   "viec_ve_nha": "Chơi chuyền bóng với người nhà, mỗi lần chuyền xong đổi chỗ, 3 phút.",
+   "hay_nham": "Đứng sát người cầm bóng. Sửa: nhắc cách bạn ít nhất ba bước dài.",
+   "xong_khi": "Nhóm đạt 10 đường chuyền ít nhất 2 lần.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kèm người, không chạm",
+   "muc_tieu": "Con đứng giữa người mình kèm và rổ, trượt chân theo.",
+   "khoi_dong": "Soi gương: con bắt chước bước trượt ngang của bố mẹ.",
+   "bai_moi": [
+    "Gối chùng, tay dang, mặt nhìn người mình kèm.",
+    "Trượt chân, không bắt chéo chân.",
+    "Không giật, không đẩy, không ôm người."
+   ],
+   "luyen": {
+    "ten": "Giữ cổng",
+    "lam": [
+     "Dán một vạch dài 4 bước sau lưng con.",
+     "Bố mẹ đi bộ tìm cách qua vạch, con trượt chân chắn đường.",
+     "Đổi vai, mỗi vai 5 lượt."
+    ]
+   },
+   "xem_lai": "Vì sao không được dùng tay đẩy?",
+   "viec_ve_nha": "Trượt ngang qua lại 3 lượt, mỗi lượt 20 giây.",
+   "hay_nham": "Đứng thẳng, đuổi sau lưng. Sửa: lùi một bước để luôn ở giữa người và rổ.",
+   "xong_khi": "Con chắn đúng vị trí ít nhất 3 trên 5 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 13,
+   "chang": 3,
+   "ten": "Giả động tác",
+   "muc_tieu": "Con dùng giả ném hoặc giả chuyền để có khoảng trống.",
+   "khoi_dong": "Cướp đuôi: mỗi người giắt một khăn sau lưng, giật khăn người khác.",
+   "bai_moi": [
+    "Giả thật một nhịp rồi mới làm thật.",
+    "Chân trụ vẫn đứng yên khi giả.",
+    "Nhìn phản ứng của người cản."
+   ],
+   "luyen": {
+    "ten": "Qua người bằng giả",
+    "lam": [
+     "Con cầm bóng, bố mẹ cản chậm.",
+     "Giả chuyền bên này, dẫn sang bên kia.",
+     "Giả ném, rồi dẫn một bước và ném. Mỗi kiểu 5 lần."
+    ]
+   },
+   "xem_lai": "Kiểu giả nào làm bố mẹ bị lừa?",
+   "viec_ve_nha": "Tập giả ném rồi xoay chân 10 lần.",
+   "hay_nham": "Giả quá nhanh, người cản không kịp phản ứng. Sửa: giữ động tác giả một nhịp.",
+   "xong_khi": "Con tạo được khoảng trống ít nhất 3 trên 10 lần.",
+   "the_co": []
+  },
+  {
+   "so": 14,
+   "chang": 3,
+   "ten": "Đấu 3 đấu 3",
+   "muc_tieu": "Con chơi trận ngắn, dùng chuyền, chạy chỗ và kèm người.",
+   "khoi_dong": "Chuyền vòng tròn, người nhận gọi tên trước khi nhận.",
+   "bai_moi": [
+    "Luật chính: không chạy khi cầm bóng, không đập hai lần, không đẩy người.",
+    "Tự nói một câu nhắc mình, ví dụ \"ngẩng lên\"."
+   ],
+   "luyen": {
+    "ten": "Giải nhỏ trong nhà",
+    "lam": [
+     "Chơi nửa sân, mỗi đội 3 người, ít người thì chơi 2 đấu 2.",
+     "Mỗi hiệp 5 phút, nghỉ uống nước.",
+     "Sau mỗi hiệp, mỗi người khen một người khác một việc cụ thể."
+    ]
+   },
+   "xem_lai": "Câu nhắc mình của con là gì, nó giúp lúc nào?",
+   "viec_ve_nha": "Kể cho bố mẹ một pha con phối hợp được với đồng đội.",
+   "hay_nham": "Một người giữ bóng mãi. Sửa: ra luật chơi vui: chuyền ít nhất 2 lần mới được ném.",
+   "xong_khi": "Con chơi đủ 3 hiệp và có ít nhất 3 đường chuyền tới đồng đội.",
+   "the_co": []
+  },
+  {
+   "so": 15,
+   "chang": 3,
+   "ten": "Kiểm tra chặng 3",
+   "muc_tieu": "So kỹ năng dẫn bóng và ném bắt với lúc mới học.",
+   "khoi_dong": "Con tự dẫn phần khởi động.",
+   "bai_moi": [
+    "Dẫn bóng hình chữ S qua hàng chai cách nhau 3 m, đi rồi về.",
+    "Lấy lần tốt hơn trong 2 lần; lần sau so với chính lần này."
+   ],
+   "luyen": {
+    "ten": "Đo lại",
+    "lam": [
+     "Bấm giờ dẫn bóng luồn chai 2 lần.",
+     "Làm lại ném bắt vào tường 30 giây, 2 lượt.",
+     "Ném gần 10 quả, đếm số trúng."
+    ]
+   },
+   "xem_lai": "Con muốn học tiếp điều gì ở lớp?",
+   "viec_ve_nha": "Chọn một trò để rủ bạn chơi cuối tuần.",
+   "hay_nham": "So với bạn khác trong lớp. Sửa: chỉ mở sổ của con và so các lần.",
+   "xong_khi": "Con luồn chai không mất bóng quá 1 lần và số ném bắt cao hơn buổi 5.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Jr. NBA Youth Basketball Lesson Plans, 7–9 tuổi (NBA Canada và Canada Basketball)",
+   "vai_tro": "chinh",
+   "link": "https://cloud.rampinteractive.com/airdriebasketball/files/Jr%20NBA/2019-MINI%20LESSON%20PLAN%20EXAMPLE.pdf",
+   "lay_gi": "Thứ tự 12 buổi, thời lượng các khối, một buổi mỗi tuần, kiểm tra sân trước khi tập."
+  },
+  {
+   "ten": "FIBA Mini Basketball Coaches Manual",
+   "vai_tro": "doi_chieu",
+   "link": "https://assets.fiba.basketball/image/upload/documents-corporate-mini-basketball-mini-basketball-coaches-manual-eng.pdf",
+   "lay_gi": "Thứ tự dẫn bóng, ném, chuyền rồi phòng thủ; cỡ bóng và rổ thấp cho trẻ nhỏ."
+  },
+  {
+   "ten": "Jr. NBA, Starter Practice Plan 1",
+   "vai_tro": "doi_chieu",
+   "link": "https://jr.nba.com/basketball-practice-plans/starter",
+   "lay_gi": "Phần lớn buổi dành cho kỹ năng, có thi đấu và khen nhau cuối buổi."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Phòng chấn thương bóng rổ, OrthoInfo (Hội Phẫu thuật Chỉnh hình Hoa Kỳ)",
+   "link": "https://www.orthoinfo.org/staying-healthy/basketball-injury-prevention/"
+  },
+  {
+   "ten": "James Naismith và sự ra đời của bóng rổ, Jr. NBA",
+   "link": "https://jr.nba.com/james-naismith-invention-basketball"
+  }
+ ],
+ "ai_soan": "Lời hướng dẫn, số đo, mức đạt, việc về nhà, ba buổi kiểm tra và thời gian cho 10–18 tuổi do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Khởi động trước mỗi buổi: chạy nhẹ 3–5 phút, rồi giãn nhẹ.",
+   "Sân sạch, khô, không đá, không hố. Cột rổ và tường sau rổ nên có đệm.",
+   "Tháo trang sức, buộc dây giày. Con đeo kính thì nên dùng kính thể thao.",
+   "Cất bóng không dùng ra ngoài sân để không ai giẫm phải.",
+   "Con không đu, không kéo vành rổ hay cột rổ.",
+   "Nghỉ uống nước khoảng 20 phút một lần. Không tập khi quá nóng hoặc thiếu sáng.",
+   "Con đang chấn thương thì chưa tập."
+  ],
+  "dung_khi": [
+   "Con đau, sưng, đi khập khiễng hoặc mệt lả: dừng. Đau không hết thì đưa đi khám.",
+   "Ngón tay sưng, cong lệch hoặc không gập được: dừng và đưa đi khám.",
+   "Con va vào đầu rồi đau đầu, chóng mặt, buồn nôn hoặc lơ mơ: nghỉ hẳn và đi khám ngay.",
+   "Con bất tỉnh, khó thở, đập đầu mạnh hoặc nghi gãy xương: gọi 115 ngay."
+  ],
+  "ghi_chu": "Buổi học chính là ở lớp có huấn luyện viên. Giáo án này giúp bố mẹ biết con đang học gì và cùng con tập thêm phần nhẹ; tranh bóng, cản ném và thi đấu thật tập ở lớp."
+ },
+ "kiem_nguon": "Khóa chính có 12 buổi cho 7–9 tuổi, mỗi tuần một buổi, các khối cộng lại khoảng 60–70 phút. Giáo án giữ thứ tự chủ đề, gộp vài buổi trùng kỹ năng, thêm kèm người và 3 buổi kiểm tra thành 15 buổi. Chưa thấy khóa theo buổi riêng cho 13–18 tuổi mới học. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

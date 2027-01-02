@@ -1,0 +1,457 @@
+{
+ "ma": "GA-HD01-21-mac-dinh-1",
+ "bien_the": "HD01-21:mac_dinh",
+ "ten": "Tập theo trạm trong nhà, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con đi qua vài góc tập trong nhà, gọi là trạm. Mỗi trạm tập một động tác trong ít giây, nghỉ, rồi sang trạm kế.",
+  "lich_su": "Cách tập xoay vòng qua các trạm được hai nhà nghiên cứu ở Đại học Leeds (Anh) xây dựng năm 1953.",
+  "vi_sao": "Trẻ 5–18 tuổi cần có bài làm khỏe cơ và xương mỗi tuần, cùng vận động làm thở nhanh. Tập theo trạm gộp được cả hai trong một góc nhà.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Băng dính đánh dấu 5 trạm, đồng hồ bấm giờ, giày đế bám, một bậc thấp chắc chắn.",
+    "choi_voi": "Một mình khi đã làm đúng, hoặc bố mẹ, anh chị em."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "6–9": 3,
+    "10–18": 3
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "6–9": 3,
+    "10–18": 3
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "6–9": 6,
+    "10–18": 11
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "6–9": 3,
+    "10–18": 3
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 6,
+   "den": 9,
+   "phut": 15,
+   "phut_it_nhat": 12,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đi 1 vòng 5 trạm; đặt tên vui cho từng trạm."
+  },
+  {
+   "tu": 10,
+   "den": 18,
+   "phut": 20,
+   "phut_it_nhat": 15,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Đi 2 vòng 5 trạm; giữa hai vòng uống nước."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau. Chưa qua thì giữ số giây cũ thêm một tuần.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Học trạm, làm cho đúng",
+   "giai_doan": "HD01-21:mac_dinh#1",
+   "muc_tieu": "Con tự dựng được 5 trạm và làm đúng 5 động tác.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Trò bốc thăm: viết tên trạm vào giấy, bốc trúng đâu tập đó 15 giây.",
+   "xong_khi": "Con làm đúng cả 5 động tác mà không cần nhắc quá 1 lần mỗi trạm."
+  },
+  {
+   "so": 2,
+   "ten": "Tăng giờ tập",
+   "giai_doan": "HD01-21:mac_dinh#2",
+   "muc_tieu": "Con tập được 30 giây mỗi trạm, nghỉ 30 giây, tư thế vẫn đúng.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Mỗi người một trạm khác nhau, một người làm quản giờ rồi đổi vai.",
+   "xong_khi": "Con đi hết vòng với nhịp 30 giây tập, 30 giây nghỉ mà không bỏ trạm."
+  },
+  {
+   "so": 3,
+   "ten": "Tự thiết kế vòng tập",
+   "giai_doan": "HD01-21:mac_dinh#3",
+   "muc_tieu": "Con tự chọn động tác, thứ tự và giờ nghỉ cho một vòng an toàn.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Vòng tập theo nhạc do con chọn, cả nhà cùng đi.",
+   "xong_khi": "Con tự dựng một vòng 5 trạm, giải thích được mỗi trạm tập phần nào, rồi đi hết."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Dựng trạm và ba động tác đầu",
+   "muc_tieu": "Con biết cách đi trạm và làm đúng ba động tác.",
+   "khoi_dong": "Xoay cổ, vai, hông, gối, cổ chân rồi bước tại chỗ.",
+   "bai_moi": [
+    "Trạm là một chỗ tập một động tác; hết giờ thì sang trạm kế.",
+    "Bước tại chỗ: nâng gối vừa phải, tay đánh theo.",
+    "Đứng lên ngồi xuống: đẩy mông ra sau như ngồi ghế, cả bàn chân chạm sàn.",
+    "Chống đẩy tựa tường: người thẳng, gập khuỷu cho ngực gần tường rồi đẩy ra."
+   ],
+   "luyen": {
+    "ten": "Ba trạm, tập 20 giây nghỉ 40 giây",
+    "lam": [
+     "Con cùng bố mẹ dán 3 ô trên sàn.",
+     "Bố mẹ làm mẫu, con làm theo không bấm giờ, 5 lần mỗi động tác.",
+     "Bấm giờ: đi lần lượt 3 trạm."
+    ]
+   },
+   "xem_lai": "Trạm nào con thấy khó giữ đúng nhất?",
+   "viec_ve_nha": "Làm 5 lần đứng lên ngồi xuống chậm trước ghế.",
+   "hay_nham": "Gót nhấc lên khi ngồi xuống. Sửa: đẩy mông ra sau, ngồi nông hơn, chạm ghế rồi đứng.",
+   "xong_khi": "Con làm đúng 5 lần liền ở cả ba trạm.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Đủ năm trạm",
+   "muc_tieu": "Con thêm hai động tác và đi hết một vòng 5 trạm.",
+   "khoi_dong": "Bố mẹ hô tên trạm cũ, con làm động tác đó 5 giây.",
+   "bai_moi": [
+    "Bước bục: đặt cả bàn chân lên bậc, bước xuống sát bậc.",
+    "Bước ngang mở tay: bước một chân sang bên, hai tay giơ ngang, thu về."
+   ],
+   "luyen": {
+    "ten": "Vòng đầy đủ đầu tiên",
+    "lam": [
+     "Dán thêm 2 ô, đặt bậc vào một ô.",
+     "Thử chậm từng động tác mới, 6 lần.",
+     "Đi vòng 5 trạm, mỗi trạm 20 giây tập, 40 giây nghỉ."
+    ]
+   },
+   "xem_lai": "Con kể đúng thứ tự 5 trạm được không?",
+   "viec_ve_nha": "Vẽ sơ đồ 5 trạm và đặt tên cho mỗi trạm.",
+   "hay_nham": "Chỉ đặt nửa bàn chân lên bậc. Sửa: nhìn bậc, đặt gót vào trong mép rồi mới bước.",
+   "xong_khi": "Con đi hết vòng 5 trạm, không bỏ trạm nào.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Tự nghe thở, tự chỉnh",
+   "muc_tieu": "Con biết lúc nào đang gắng vừa và lúc nào cần chậm lại.",
+   "khoi_dong": "Đi quanh nhà 1 phút, nhanh dần, rồi xoay khớp.",
+   "bai_moi": [
+    "Gắng vừa: thở nhanh hơn nhưng vẫn nói được câu ngắn.",
+    "Mỗi trạm có bản dễ: bậc thay bằng nhón gót, đứng gần tường hơn khi chống đẩy.",
+    "Gồng nhẹ bụng để lưng không võng."
+   ],
+   "luyen": {
+    "ten": "Vòng có thang mệt",
+    "lam": [
+     "Dán 3 mặt: cười, thở gấp, đỏ mặt.",
+     "Đi vòng 20 giây tập, 40 giây nghỉ.",
+     "Sau mỗi trạm con chỉ vào một mặt; chỉ mặt đỏ thì dùng bản dễ."
+    ]
+   },
+   "xem_lai": "Trạm nào làm con thở nhanh nhất?",
+   "viec_ve_nha": "Giữ lưng thẳng chống đẩy tường 5 lần chậm.",
+   "hay_nham": "Làm nhanh cho được nhiều nên sai tư thế. Sửa: chỉ đếm lần làm đúng.",
+   "xong_khi": "Con tự chọn đúng bản dễ hay bản thường ở cả 5 trạm.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Biết con đã làm đúng cả 5 động tác chưa.",
+   "khoi_dong": "Con tự dẫn bài khởi động.",
+   "bai_moi": [
+    "Nhắc mỗi trạm một ý đúng tư thế, con tự nói.",
+    "Đếm lần đúng, không đếm lần sai."
+   ],
+   "luyen": {
+    "ten": "Đếm lần đúng",
+    "lam": [
+     "Đi vòng 5 trạm, mỗi trạm 20 giây, bố mẹ đếm lần đúng.",
+     "Ghi 5 con số vào sổ.",
+     "Nằm ngửa, gối gập, bố mẹ giữ bàn chân: đếm số lần ngồi dậy trong 30 giây."
+    ]
+   },
+   "xem_lai": "Con thấy mình làm chắc nhất ở trạm nào?",
+   "viec_ve_nha": "Dán tờ ghi số lên tủ, để lần sau so.",
+   "hay_nham": "Cố quá ở lần kiểm tra. Sửa: dừng ngay khi tư thế xấu và ghi số tới đó.",
+   "xong_khi": "Cả 5 trạm đúng tư thế, mỗi trạm bố mẹ nhắc không quá 1 lần.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nhanh mà gọn: 25 giây",
+   "muc_tieu": "Con giữ được tư thế khi tập 25 giây, nghỉ 35 giây.",
+   "khoi_dong": "Bước tại chỗ, xen 3 đợt nâng gối nhanh 5 giây.",
+   "bai_moi": [
+    "Đợt gắng ngắn thì làm nhanh hơn bình thường một chút.",
+    "Nghỉ là đi chậm sang trạm kế, không ngồi phịch xuống."
+   ],
+   "luyen": {
+    "ten": "Vòng 25 và 35",
+    "lam": [
+     "Nhắc một ý đúng cho trạm khó nhất hôm trước.",
+     "Đi vòng 25 giây tập, 35 giây nghỉ.",
+     "So cảm giác thở với buổi trước."
+    ]
+   },
+   "xem_lai": "Thêm 5 giây thì trạm nào đổi nhiều nhất?",
+   "viec_ve_nha": "Nâng gối tại chỗ 3 đợt, mỗi đợt 10 giây.",
+   "hay_nham": "Nín thở khi gắng. Sửa: đếm to theo nhịp để con phải thở.",
+   "xong_khi": "Con tập đủ 25 giây ở cả 5 trạm.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Giữ đều: 30 giây",
+   "muc_tieu": "Con làm đều tay từ giây đầu tới giây 30.",
+   "khoi_dong": "Đi nhanh tại chỗ 2 phút theo một bài hát.",
+   "bai_moi": [
+    "Bài giữ đều: chọn nhịp chậm hơn để làm được tới cuối.",
+    "Tập lâu hơn thì nghỉ ít hơn: 30 và 30."
+   ],
+   "luyen": {
+    "ten": "Đều như đồng hồ",
+    "lam": [
+     "Bật nhạc nhịp vừa.",
+     "Đi vòng 30 giây tập, 30 giây nghỉ.",
+     "Bố mẹ đếm 10 giây đầu và 10 giây cuối ở một trạm, xem có đều không."
+    ]
+   },
+   "xem_lai": "Con giữ sức thế nào để không đuối cuối trạm?",
+   "viec_ve_nha": "Đi bộ nhanh 5 phút cùng người nhà.",
+   "hay_nham": "Xuất phát quá nhanh rồi đứng nghỉ giữa chừng. Sửa: đếm chậm theo bố mẹ 10 giây đầu.",
+   "xong_khi": "Con không dừng giữa trạm ở ít nhất 4 trên 5 trạm.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đi đôi",
+   "muc_tieu": "Con tập cùng một người và nhắc tư thế cho nhau.",
+   "khoi_dong": "Soi gương: một người làm động tác khởi động, người kia làm theo.",
+   "bai_moi": [
+    "Người tập làm, người chờ nhìn đúng một điểm: gót, lưng hoặc bàn chân.",
+    "Nhắc bằng lời tử tế: nói việc cần làm."
+   ],
+   "luyen": {
+    "ten": "Đổi vai tập và nhìn",
+    "lam": [
+     "Chọn điểm cần nhìn cho từng trạm.",
+     "Một người tập 30 giây, một người nhìn; đổi vai rồi sang trạm.",
+     "Đi đủ 5 trạm; nhà chỉ một con thì bố mẹ làm bạn đôi."
+    ]
+   },
+   "xem_lai": "Người bạn đôi đã nhắc con điều gì?",
+   "viec_ve_nha": "Dạy một người trong nhà một động tác.",
+   "hay_nham": "Chỉ chê sai. Sửa: nói một điều làm được trước, rồi một điều cần sửa.",
+   "xong_khi": "Con nhắc đúng được 3 điểm tư thế cho bạn đôi.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Biết con đã quen nhịp 30 giây chưa.",
+   "khoi_dong": "Con tự dẫn khởi động và tự dựng trạm.",
+   "bai_moi": [
+    "Ôn thang mệt và các bản dễ.",
+    "Đặt đích của riêng con cho một trạm."
+   ],
+   "luyen": {
+    "ten": "Vòng 30 giây có đếm",
+    "lam": [
+     "Đi vòng 30 giây tập, 30 giây nghỉ.",
+     "Đếm lần đúng từng trạm và ghi lại.",
+     "Hỏi con nói một câu ngắn ngay sau trạm cuối."
+    ]
+   },
+   "xem_lai": "Đích con đặt đã tới chưa?",
+   "viec_ve_nha": "Chép số hôm nay cạnh số buổi 4.",
+   "hay_nham": "So với số của anh chị em. Sửa: chỉ mở sổ của riêng con.",
+   "xong_khi": "Con hoàn thành 5 trạm ở 30 giây, tư thế đúng ít nhất 4 trạm.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Trạm giống môn con thích",
+   "muc_tieu": "Con đổi hai trạm cho gần với môn con thích.",
+   "khoi_dong": "Bắt chước 4 động tác của con vật: gấu, ếch ngồi, hạc một chân, mèo vươn.",
+   "bai_moi": [
+    "Thích đá bóng: thêm trạm chuyền bóng mềm vào tường bằng chân.",
+    "Thích cầu lông, bóng bàn: thêm trạm bước ngang chạm hai mốc.",
+    "Thích múa, võ: thêm trạm đứng một chân giữ thăng bằng."
+   ],
+   "luyen": {
+    "ten": "Vòng của môn con thích",
+    "lam": [
+     "Con chọn môn và 2 trạm mới thay 2 trạm cũ.",
+     "Thử chậm 2 trạm mới, kiểm chỗ trơn và đồ vướng.",
+     "Đi vòng 30 giây tập, 30 giây nghỉ."
+    ]
+   },
+   "xem_lai": "Trạm mới giúp gì cho môn con thích?",
+   "viec_ve_nha": "Đứng một chân mỗi bên 15 giây, 2 lần.",
+   "hay_nham": "Chọn động tác nhảy cao trong nhà chật. Sửa: đổi sang bước hoặc với, không nhảy.",
+   "xong_khi": "Hai trạm mới làm được an toàn hết 30 giây.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Con làm người thiết kế",
+   "muc_tieu": "Con xếp thứ tự trạm để tay và chân được nghỉ xen kẽ.",
+   "khoi_dong": "Con chọn 5 động tác khởi động của mình.",
+   "bai_moi": [
+    "Xếp trạm chân rồi tới trạm tay hoặc giữ người, không để hai trạm chân liền.",
+    "Một vòng nên có trạm làm thở nhanh, trạm khỏe chân, trạm khỏe tay."
+   ],
+   "luyen": {
+    "ten": "Vẽ rồi đi",
+    "lam": [
+     "Con vẽ sơ đồ 5 trạm và ghi số giây.",
+     "Bố mẹ duyệt: chỗ trống, bậc chắc, không nhảy.",
+     "Cả nhà đi thử, con làm người bấm giờ một lượt."
+    ]
+   },
+   "xem_lai": "Nếu đổi một trạm, con đổi trạm nào?",
+   "viec_ve_nha": "Nghĩ tên cho vòng tập của con.",
+   "hay_nham": "Xếp toàn động tác con thích. Sửa: kiểm đủ ba loại thở, chân, tay.",
+   "xong_khi": "Sơ đồ của con có đủ ba loại và không có hai trạm chân liền nhau.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Chỉnh một thứ mỗi lần",
+   "muc_tieu": "Con biết tăng hoặc giảm độ khó bằng một thay đổi nhỏ.",
+   "khoi_dong": "Đi nhanh tại chỗ, đổi nhịp khi bố mẹ vỗ tay.",
+   "bai_moi": [
+    "Khó hơn: đứng xa tường hơn, ngồi sâu thêm một chút, hoặc thêm động tác tay.",
+    "Dễ hơn: bớt giây, thêm nghỉ, dùng ghế.",
+    "Mỗi lần chỉ đổi một thứ."
+   ],
+   "luyen": {
+    "ten": "Nút tăng giảm",
+    "lam": [
+     "Đi vòng của con, ghi trạm quá dễ và trạm quá khó.",
+     "Đổi một thứ ở hai trạm đó.",
+     "Đi lại riêng hai trạm, xem còn đúng tư thế không."
+    ]
+   },
+   "xem_lai": "Con đã đổi gì và thấy khác thế nào?",
+   "viec_ve_nha": "Viết một bản dễ và một bản khó cho trạm chống đẩy.",
+   "hay_nham": "Tăng cả giây lẫn động tác khó một lúc. Sửa: giữ giây cũ khi đổi động tác.",
+   "xong_khi": "Con nêu đúng cách làm dễ và khó cho ít nhất 3 trạm.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con tự điều khiển trọn một buổi tập.",
+   "khoi_dong": "Con tự làm, bố mẹ chỉ quan sát.",
+   "bai_moi": [
+    "Con nói lại ba dấu hiệu phải dừng.",
+    "Con đọc lại số đo cũ trước khi tập."
+   ],
+   "luyen": {
+    "ten": "Buổi của con",
+    "lam": [
+     "Con dựng vòng 5 trạm của mình.",
+     "Đi vòng 30 giây tập, 30 giây nghỉ, đếm lần đúng ở 5 trạm.",
+     "Đo lại số lần ngồi dậy trong 30 giây; có sân an toàn thì thử chạy tùy sức 5 phút."
+    ]
+   },
+   "xem_lai": "Điều gì giờ con tự làm được mà trước đây cần bố mẹ?",
+   "viec_ve_nha": "Chọn 2 ngày trong tuần để tiếp tục tập và ghi lên lịch.",
+   "hay_nham": "Quên thả lỏng vì vội xong. Sửa: coi đi chậm và giãn cơ là trạm cuối.",
+   "xong_khi": "Con tự dựng, bấm giờ, đi hết vòng, thả lỏng và nói được ba dấu hiệu dừng.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Khỏe mạnh qua tập trạm, Học viện Quốc gia Oak, Anh",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/programmes/physical-education-secondary-ks3/units/health-and-wellbeing-long-term-benefits-of-physical-activity-through-circuits/lessons",
+   "lay_gi": "Thứ tự: dựng trạm, đợt gắng ngắn, đợt giữ đều, trạm theo môn, tự thiết kế theo đôi, áp dụng cách tăng giảm."
+  },
+  {
+   "ten": "Gymfit lớp 5, giáo án 6 bài đăng trên trang trường Harrowgate",
+   "vai_tro": "doi_chieu",
+   "link": "https://files.schudio.com/harrowgate-primary-academy/files/documents/Champions_Y5_U3_Gymfit_Circuits.pdf",
+   "lay_gi": "Trẻ tiểu học đi trạm theo đôi, lặp một vòng hai buổi để làm đúng, có bản dễ."
+  },
+  {
+   "ten": "Vòng tập 60 phút, Quỹ Youth Sport Trust",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.youthsporttrust.org/media/n5wjbvfu/conor-benn-destroyer-circuit-v2.pdf",
+   "lay_gi": "Một buổi gồm khởi động, các trạm, thả lỏng và hỏi lại."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Khuyến nghị vận động 5–18 tuổi, Y tế Anh",
+   "link": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/"
+  },
+  {
+   "ten": "Nguồn gốc tập theo trạm",
+   "link": "https://en.wikipedia.org/wiki/Circuit_training"
+  }
+ ],
+ "ai_soan": "Động tác cụ thể, số giây, lời hướng dẫn, mức đạt, các buổi kiểm tra và số phút do AI soạn.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Khoảng 2 mét vuông, sàn khô, không vướng đồ, không đi tất trơn.",
+   "Bậc hoặc bục cao 10–15 cm, không xê dịch; không nhảy từ bục xuống.",
+   "Giữ nhịp còn nói được một câu ngắn.",
+   "Không dùng tạ trong bài này.",
+   "Nhà bí thì mở cửa, bật quạt, cho con uống nước.",
+   "Bố mẹ ở cạnh khi con 6–9 tuổi."
+  ],
+  "dung_khi": [
+   "Con đau khớp, đau lưng hoặc chuột rút: dừng trạm đó. Đau kéo dài thì đi khám.",
+   "Con đau ngực, khó thở, chóng mặt: dừng ngay, ngồi nghỉ. Vài phút không đỡ thì gọi 115; đỡ rồi vẫn đi khám trước khi tập lại.",
+   "Con ngất, đập đầu mạnh hoặc nghi gãy xương: gọi 115."
+  ],
+  "ghi_chu": "Đúng tư thế trước, nhanh sau. Đang sốt hoặc chấn thương thì không tập; con có bệnh tim hoặc hen thì hỏi bác sĩ trước."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài về tập trạm cho 11–14 tuổi, không ghi số phút; chưa có khóa chia buổi đủ phút cho 6–18 tuổi tại nhà. Giáo án tách thành 12 buổi, lấy cách chia khởi động, trạm, thả lỏng từ bài đối chiếu. Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}

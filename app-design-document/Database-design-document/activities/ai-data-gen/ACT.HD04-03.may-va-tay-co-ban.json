@@ -1,0 +1,460 @@
+{
+ "ma": "GA-HD04-03-mac-dinh-1",
+ "bien_the": "HD04-03:mac_dinh",
+ "ten": "May vá tay, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con xâu kim, thắt nút, khâu vài mũi cơ bản và đơm cúc. Cuối đợt con tự làm một chiếc túi nhỏ dùng được.",
+  "lich_su": "Con người biết dùng kim từ rất xa xưa. Ở hang Denisova (Siberia) người ta tìm thấy một chiếc kim xương chim khoảng 50.000 năm tuổi.",
+  "vi_sao": "Con tập dùng ngón tay khéo, làm từng bước đến khi xong và có thể tự vá, đơm cúc cho đồ của mình.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Kim khâu tay lỗ to, chỉ to, vải nỉ hoặc vải dày vừa, kéo đầu tròn, cúc to, gối cắm kim, hộp có nắp. Quần áo cũ dùng làm vải được.",
+    "choi_voi": "Một mình, người lớn ngồi gần."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "8–10": 5,
+    "11–16": 5
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "8–10": 8,
+    "11–16": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "8–10": 17,
+    "11–16": 25
+   }
+  },
+  {
+   "phan": "Xem lại, dọn",
+   "phut": {
+    "8–10": 5,
+    "11–16": 5
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 8,
+   "den": 10,
+   "phut": 35,
+   "phut_it_nhat": 25,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Dùng nỉ, kim lỗ to. Chưa xong việc thì để buổi sau làm tiếp."
+  },
+  {
+   "tu": 11,
+   "den": 16,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Dùng vải dệt thường, tự chọn mẫu, làm thêm phần \"Từ 11 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau luôn. Chưa qua thì ở lại thêm 1–2 tuần trên vải vụn.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Kim chỉ và hai mũi nền",
+   "giai_doan": "HD04-03:mac_dinh#1",
+   "muc_tieu": "Con tự xâu kim, thắt nút, khâu mũi chạy và mũi khâu lùi.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Xâu hạt, luồn dây giày qua bìa đục lỗ, hoặc khâu tự do theo hình vẽ trên nỉ.",
+   "xong_khi": "Con khâu được 10 cm mũi chạy và 10 cm mũi khâu lùi bám theo đường kẻ."
+  },
+  {
+   "so": 2,
+   "ten": "Mũi trang trí, viền mép và đơm cúc",
+   "giai_doan": "HD04-03:mac_dinh#2",
+   "muc_tieu": "Con khâu được mũi chữ thập, mũi viền mép và đơm một cúc chắc.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Thêu tự do một hình nhỏ hoặc chữ cái tên mình lên khăn cũ.",
+   "xong_khi": "Con đơm cúc không lung lay và viền được một cạnh 8 cm."
+  },
+  {
+   "so": 3,
+   "ten": "Thiết kế và làm chiếc túi nhỏ",
+   "giai_doan": "HD04-03:mac_dinh#3",
+   "muc_tieu": "Con vẽ mẫu, may một túi nhỏ có nắp cài cúc và tự nhận xét.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "May đồ cho thú bông: khăn quàng hoặc chăn nhỏ.",
+   "xong_khi": "Túi đựng được đồ nhỏ, đường may không hở, cúc cài được."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Quy tắc kim, xâu kim, thắt nút",
+   "muc_tieu": "Con nói được 3 quy tắc kim và tự xâu kim, thắt nút.",
+   "khoi_dong": "Cùng bày hộp may, gọi tên từng món, đếm số kim.",
+   "bai_moi": [
+    "Kim chỉ ở trên tay, trên vải hoặc trên gối cắm kim.",
+    "Cắt chỉ dài khoảng một cánh tay để đỡ rối.",
+    "Vuốt nhọn đầu chỉ rồi mới luồn qua lỗ kim.",
+    "Thắt nút cuối chỉ để chỉ không tuột khỏi vải."
+   ],
+   "luyen": {
+    "ten": "Xâu và thắt",
+    "lam": [
+     "Xâu kim 3 lần, mỗi lần cắm kim về gối.",
+     "Thắt nút cuối chỉ 3 lần.",
+     "Đâm kim từ dưới lên, kéo đến khi nút chạm vải."
+    ]
+   },
+   "xem_lai": "Không khâu nữa thì kim để đâu?",
+   "viec_ve_nha": "Xâu kim 2 lần khi có người lớn ngồi cạnh.",
+   "hay_nham": "Kéo mạnh làm chỉ tuột khỏi lỗ kim. Sửa: để thừa đuôi chỉ dài khoảng một gang tay.",
+   "xong_khi": "Con tự xâu kim và thắt nút mà không cần giúp.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Mũi chạy",
+   "muc_tieu": "Con khâu một hàng mũi chạy theo đường kẻ.",
+   "khoi_dong": "Thi với chính mình: xâu kim và thắt nút, xem hôm nay cần mấy lần thử.",
+   "bai_moi": [
+    "Mũi chạy: kim lên rồi xuống đều tay, tạo hàng nét đứt.",
+    "Mỗi mũi dài cỡ một hạt gạo đến nửa đốt tay.",
+    "Kéo chỉ vừa đủ căng, vải không dúm."
+   ],
+   "luyen": {
+    "ten": "Đi theo đường kẻ",
+    "lam": [
+     "Kẻ một đường 10 cm lên vải.",
+     "Khâu mũi chạy theo đường đó.",
+     "Từ 11 tuổi: khâu thêm một hàng nhỏ và đều hơn, cách hàng đầu 1 cm."
+    ]
+   },
+   "xem_lai": "Mũi nào dài nhất? Vì sao?",
+   "viec_ve_nha": "Khâu thêm 5 mũi trên miếng vải tập.",
+   "hay_nham": "Quấn chỉ qua mép vải thay vì đâm qua. Sửa: đặt vải lên bàn, nhìn kim đi lên rồi đi xuống.",
+   "xong_khi": "Hàng mũi chạy bám đường kẻ, không đứt quãng.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Mũi khâu lùi và kết chỉ",
+   "muc_tieu": "Con khâu mũi liền nét và tự kết chỉ.",
+   "khoi_dong": "Khâu 5 mũi chạy để làm nóng tay.",
+   "bai_moi": [
+    "Mũi khâu lùi: đi lên trước một bước, rồi đâm lùi về cuối mũi trước.",
+    "Mũi này liền nét và chắc, dùng để nối hai mảnh vải.",
+    "Kết chỉ: khâu chồng 2 mũi tại chỗ, thắt lại rồi cắt."
+   ],
+   "luyen": {
+    "ten": "Đường liền",
+    "lam": [
+     "Bố mẹ khâu mẫu 3 mũi thật chậm.",
+     "Con khâu 10 cm theo đường kẻ.",
+     "Kết chỉ, kéo nhẹ thử xem có tuột."
+    ]
+   },
+   "xem_lai": "Mặt trên và mặt dưới đường khâu khác nhau thế nào?",
+   "viec_ve_nha": "Tập kết chỉ 2 lần.",
+   "hay_nham": "Đâm tiến về trước như mũi chạy. Sửa: nhớ câu \"lên trước, xuống sau\".",
+   "xong_khi": "Đường khâu không hở giữa các mũi và kéo nhẹ không tuột.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con tự làm từ xâu kim đến kết chỉ mà không cần làm mẫu.",
+   "khoi_dong": "Con nhắc lại quy tắc kim cho bố mẹ nghe.",
+   "bai_moi": [
+    "Ghép hai lớp vải: đặt khít mép, cài vài ghim vuông góc với mép.",
+    "Rút ghim khi khâu tới, cắm ngay lên gối."
+   ],
+   "luyen": {
+    "ten": "Miếng mẫu đầu tiên",
+    "lam": [
+     "Con xâu kim, thắt nút.",
+     "Khâu 10 cm mũi chạy trên một lớp vải.",
+     "Ghép hai lớp bằng 10 cm mũi khâu lùi, kết chỉ.",
+     "Ghi ngày lên miếng vải và cất lại."
+    ]
+   },
+   "xem_lai": "Bước nào con làm chắc tay nhất?",
+   "viec_ve_nha": "Khoe miếng mẫu, chỉ cho người nhà hai loại mũi.",
+   "hay_nham": "Quên rút ghim rồi khâu đè lên. Sửa: dừng trước mỗi ghim, rút ra rồi khâu tiếp.",
+   "xong_khi": "Đủ 2 loại mũi, chỉ không tuột, đếm đủ kim và ghim.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Mũi chữ thập",
+   "muc_tieu": "Con khâu một hàng 5 dấu chữ thập.",
+   "khoi_dong": "Khâu một hàng ngắn mũi khâu lùi.",
+   "bai_moi": [
+    "Chữ thập là hai mũi chéo bắt ngang nhau.",
+    "Chấm sẵn 4 góc của từng ô vuông.",
+    "Mũi trên cùng của các dấu nghiêng cùng một chiều."
+   ],
+   "luyen": {
+    "ten": "Hàng chữ X",
+    "lam": [
+     "Chấm 5 ô vuông cạnh 1 cm.",
+     "Khâu từng chữ thập theo chấm.",
+     "Từ 11 tuổi: tự vẽ một hình nhỏ bằng chữ thập trên giấy ô vuông rồi khâu."
+    ]
+   },
+   "xem_lai": "Mặt sau trông thế nào?",
+   "viec_ve_nha": "Vẽ một hình bằng dấu X trên giấy ô.",
+   "hay_nham": "Đâm lệch chấm nên dấu méo. Sửa: chọc thử từ mặt sau, thấy đúng chỗ mới kéo chỉ.",
+   "xong_khi": "5 dấu chữ thập gần bằng nhau.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Mũi viền chăn",
+   "muc_tieu": "Con viền một cạnh nỉ bằng mũi viền chăn.",
+   "khoi_dong": "Xâu kim, thắt nút, khâu 5 mũi chạy gần mép.",
+   "bai_moi": [
+    "Mũi viền chăn là mũi móc chỉ quanh mép vải.",
+    "Đâm từ mặt trước, luồn kim qua vòng chỉ rồi kéo.",
+    "Giữ các mũi cách nhau đều."
+   ],
+   "luyen": {
+    "ten": "Viền mép",
+    "lam": [
+     "Chấm dấu cách mép 5 mm, cách nhau 5 mm.",
+     "Bố mẹ làm mẫu 3 mũi.",
+     "Con viền một cạnh 8 cm."
+    ]
+   },
+   "xem_lai": "Nếu quên luồn qua vòng chỉ thì chuyện gì xảy ra?",
+   "viec_ve_nha": "Viền thêm 3 mũi trên vải vụn.",
+   "hay_nham": "Kéo chỉ quá chặt làm mép cuộn lại. Sửa: kéo đến khi chỉ vừa nằm trên mép.",
+   "xong_khi": "Cạnh 8 cm có đường chỉ chạy liền dọc mép.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Đơm cúc và mũi vắt",
+   "muc_tieu": "Con đơm được cúc hai lỗ, bốn lỗ và biết khâu vắt.",
+   "khoi_dong": "Phân loại cúc theo số lỗ và cỡ.",
+   "bai_moi": [
+    "Đâm từ dưới lên qua một lỗ, xuống qua lỗ kia, lặp 4–6 lần.",
+    "Kết chỉ ở mặt sau vải.",
+    "Mũi vắt: luôn đâm kim từ cùng một mặt, quấn chỉ qua hai mép để khép lại."
+   ],
+   "luyen": {
+    "ten": "Cúc và mép hở",
+    "lam": [
+     "Đơm một cúc hai lỗ.",
+     "Đơm một cúc bốn lỗ.",
+     "Khâu vắt khép một mép hở 5 cm. Từ 11 tuổi: đơm lại cúc lỏng trên áo cũ."
+    ]
+   },
+   "xem_lai": "Áo nào ở nhà đang cần đơm cúc?",
+   "viec_ve_nha": "Tìm một món đồ bị tuột chỉ, đứt cúc để dành.",
+   "hay_nham": "Chỉ lọt ra mép cúc, không qua lỗ. Sửa: giữ cúc bằng ngón tay, dò lỗ bằng mũi kim từ dưới.",
+   "xong_khi": "Cả hai cúc kéo nhẹ không xê dịch.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con làm một thẻ đánh dấu sách có đủ mũi trang trí và viền.",
+   "khoi_dong": "Con xem lại miếng mẫu chặng 1, chỉ ra chỗ muốn làm tốt hơn.",
+   "bai_moi": [
+    "Chọn mũi theo việc: nối vải, trang trí, viền mép hay giữ cúc.",
+    "Để trống mép 5 mm khi trang trí, chừa chỗ viền."
+   ],
+   "luyen": {
+    "ten": "Thẻ đánh dấu sách",
+    "lam": [
+     "Cắt miếng nỉ cỡ 5 x 15 cm.",
+     "Trang trí bằng chữ thập hoặc khâu lùi.",
+     "Đơm một cúc nhỏ ở đầu thẻ.",
+     "Viền một cạnh ngắn bằng mũi viền chăn."
+    ]
+   },
+   "xem_lai": "Mũi nào con cần tập thêm?",
+   "viec_ve_nha": "Dùng thẻ trong cuốn sách đang đọc.",
+   "hay_nham": "Trang trí sát mép nên không còn chỗ viền. Sửa: kẻ khung cách mép trước khi khâu.",
+   "xong_khi": "Thẻ có cúc chắc, cạnh viền liền, ít nhất 2 loại mũi.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Vẽ mẫu và đo",
+   "muc_tieu": "Con có bản vẽ túi ghi số đo và mũi sẽ dùng.",
+   "khoi_dong": "Xem vài chiếc túi ở nhà, chỉ ra đường may và chỗ cài.",
+   "bai_moi": [
+    "Nghĩ trước: túi đựng gì, cho ai dùng, cần to bao nhiêu.",
+    "Chừa thêm 1 cm quanh mép để khâu.",
+    "Làm mẫu giấy trước khi cắt vải."
+   ],
+   "luyen": {
+    "ten": "Bản vẽ của con",
+    "lam": [
+     "Đo món đồ sẽ đựng.",
+     "Vẽ mẫu giấy, đánh dấu đường gấp và chỗ đơm cúc.",
+     "Gấp thử mẫu giấy. Từ 11 tuổi: thêm một hình trang trí tự thiết kế."
+    ]
+   },
+   "xem_lai": "Đồ có vừa trong mẫu giấy không?",
+   "viec_ve_nha": "Chọn vải và màu chỉ.",
+   "hay_nham": "Quên chừa mép nên túi bị chật. Sửa: vẽ đường khâu bên trong đường cắt.",
+   "xong_khi": "Mẫu giấy gấp lại đựng vừa món đồ.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Cắt, ghim và trang trí",
+   "muc_tieu": "Con cắt vải theo mẫu và trang trí nắp túi trước khi ráp.",
+   "khoi_dong": "Tập cắt theo đường kẻ trên vải vụn.",
+   "bai_moi": [
+    "Ghim mẫu giấy lên vải rồi vẽ viền.",
+    "Trang trí khi vải còn phẳng thì dễ hơn."
+   ],
+   "luyen": {
+    "ten": "Chuẩn bị mảnh túi",
+    "lam": [
+     "Ghim mẫu, vẽ, cắt.",
+     "Thêu hình trang trí lên nắp.",
+     "Gấp thân túi, ghim hai bên."
+    ]
+   },
+   "xem_lai": "Nét cắt có theo đường vẽ không?",
+   "viec_ve_nha": "Đếm ghim và cất túi đang làm vào hộp.",
+   "hay_nham": "Cầm vải trên không mà cắt nên lệch. Sửa: đặt vải trên bàn, xoay vải thay vì xoay kéo.",
+   "xong_khi": "Thân túi ghim khít mép, nắp đã có hình.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Ráp túi và đơm cúc",
+   "muc_tieu": "Con khâu hai cạnh túi và làm chỗ cài.",
+   "khoi_dong": "Thử độ chắc: khâu 5 mũi lùi trên vải vụn rồi kéo.",
+   "bai_moi": [
+    "Khâu lùi hoặc viền chăn đều giữ được hai cạnh túi.",
+    "Hết chỉ giữa đường thì kết lại, xâu sợi mới, khâu chồng một mũi.",
+    "Khuyết cúc: rạch khe nhỏ trên nỉ, người lớn làm mẫu."
+   ],
+   "luyen": {
+    "ten": "Hoàn thành túi",
+    "lam": [
+     "Khâu cạnh trái, rồi cạnh phải.",
+     "Đơm cúc đúng chỗ đã đánh dấu.",
+     "Cắt khuyết, cài thử."
+    ]
+   },
+   "xem_lai": "Góc túi có bị hở không?",
+   "viec_ve_nha": "Bỏ đồ vào túi, lắc nhẹ xem có rơi.",
+   "hay_nham": "Khâu dính cả mặt trước với mặt sau ở miệng túi. Sửa: luồn một ngón tay vào trong khi khâu gần miệng.",
+   "xong_khi": "Hai cạnh kín và cúc cài vừa.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con hoàn thiện túi, so với bản vẽ và vá một chỗ tuột chỉ.",
+   "khoi_dong": "Con tự bày đồ, đếm kim, nhắc quy tắc.",
+   "bai_moi": [
+    "Tự xét sản phẩm: có chắc, có dùng được, có giống bản vẽ.",
+    "Vá đường chỉ tuột: lộn mặt trong, khâu lùi đè quá hai đầu chỗ tuột."
+   ],
+   "luyen": {
+    "ten": "Kiểm và vá",
+    "lam": [
+     "Kiểm từng cạnh túi, khâu lại chỗ lỏng.",
+     "Vá một đường tuột trên đồ cũ hoặc miếng vải người lớn cắt sẵn.",
+     "Giới thiệu túi cho cả nhà: đựng gì, dùng mũi nào."
+    ]
+   },
+   "xem_lai": "So với miếng mẫu đầu tiên, đường khâu của con khác thế nào?",
+   "viec_ve_nha": "Dùng túi trong tuần và ghi chỗ cần sửa.",
+   "hay_nham": "Vá chỉ đúng đoạn hở nên tuột tiếp. Sửa: bắt đầu trước chỗ hở 1 cm và kết sau đó 1 cm.",
+   "xong_khi": "Túi dùng được, chỗ vá không hở, con tự cất đủ kim kéo.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "Year 5 Textiles, Thorpe Park Academy (Anh)",
+   "vai_tro": "chinh",
+   "link": "https://thorpeparkacademy.org.uk/wp-content/uploads/2025/02/Year-5-textiles.pdf",
+   "lay_gi": "Thứ tự: học mũi, luyện mũi, thiết kế, làm, hoàn thiện, tự đánh giá."
+  },
+  {
+   "ten": "MAKE a Pouch, giáo án cho giáo viên, Make Manifesto",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.makemanifesto.com/wp-content/uploads/2025/09/MAKE-a-Pouch_Teacher-Lesson-Plans.pdf",
+   "lay_gi": "Làm túi có nắp, đơm cúc, quy tắc kim và kéo."
+  },
+  {
+   "ten": "Mini 4-H Sewing, Purdue Extension",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.extension.purdue.edu/county/elkhart/_docs/sewing-mini-4-h-manual.pdf",
+   "lay_gi": "Mũi chạy, mũi vắt, ngồi đủ sáng, trả ghim về gối."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Denisova Cave yields a 50,000-year-old needle, Archaeology Magazine",
+   "link": "https://www.archaeology.org/news/4784-160823-denisova-cave-needle"
+  }
+ ],
+ "ai_soan": "Bài tập, kích thước, số mũi, đơm cúc và vá trong từng buổi, buổi kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Đếm kim trước và sau mỗi buổi.",
+   "Không ngậm kim, không cài kim lên áo, không để kim trên giường hay ghế.",
+   "Đưa mũi kim ra xa mặt và người bên cạnh. Ngón tay tránh đường kim đi.",
+   "Cắt ra phía xa người. Đưa kéo cho người khác thì đưa tay cầm trước.",
+   "Ngồi bàn đủ sáng, sàn trơn để dễ tìm kim rơi.",
+   "Cúc, hạt, kim để xa em bé."
+  ],
+  "dung_khi": [
+   "Kim đâm chảy máu: rửa sạch, ép lại, dán băng.",
+   "Vết đâm sâu, kim gãy trong da: đưa đi khám, không tự khều.",
+   "Mất kim: dừng, tìm đủ rồi mới làm tiếp.",
+   "Con vội, mỏi mắt hoặc đùa nghịch: cất đồ, nghỉ."
+  ],
+  "ghi_chu": "Kim chỉ được ở ba chỗ: trên tay, trên vải, trên gối cắm kim. Người lớn ngồi cạnh khi con 8–12 tuổi dùng kim."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài cho Year 5 (9–10 tuổi), không ghi số phút; mỗi bài tách thành 2 buổi, sản phẩm đổi từ thẻ sách sang túi nhỏ. Đơm cúc và mũi vắt lấy thêm từ khóa đối chiếu. Chưa tìm được khóa chia buổi phủ đủ 8–16 tuổi. Agent chính đã mở lại khóa chính ngày 02/01/2027."
+}

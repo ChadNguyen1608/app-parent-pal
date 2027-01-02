@@ -1,0 +1,474 @@
+{
+ "ma": "GA-HD03-09-mac-dinh-1",
+ "bien_the": "HD03-09:mac_dinh",
+ "ten": "Múa và chuyển động biểu cảm, cấp 1 (sơ cấp)",
+ "tong_quan": {
+  "la_gi": "Con nghe nhạc rồi dùng cơ thể kể một điều: con vật, cơn gió, một cảm xúc. Không cần nhảy đúng bài của ai.",
+  "lich_su": "Con người đã múa từ rất lâu. Đầu thế kỷ 20, Rudolf Laban nghiên cứu cách cơ thể chuyển động và muốn ai cũng được học múa.",
+  "vi_sao": "Con được vận động, nghe nhịp và nói điều mình nghĩ mà không cần lời. Bài học múa ở trường cũng tập cho con giữ thăng bằng và nhớ thứ tự động tác.",
+  "dung_cu": [
+   {
+    "kieu": "Offline (nên dùng trước)",
+    "can": "Loa hoặc điện thoại phát nhạc, chỗ trống, quần áo thoải mái.",
+    "choi_voi": "Một mình, cùng bố mẹ, anh chị em hoặc bạn."
+   }
+  ]
+ },
+ "khung_buoi": [
+  {
+   "phan": "Khởi động",
+   "phut": {
+    "4–6": 7,
+    "7–11": 8,
+    "12–18": 8
+   }
+  },
+  {
+   "phan": "Bài mới",
+   "phut": {
+    "4–6": 7,
+    "7–11": 10,
+    "12–18": 10
+   }
+  },
+  {
+   "phan": "Luyện tập",
+   "phut": {
+    "4–6": 11,
+    "7–11": 16,
+    "12–18": 20
+   }
+  },
+  {
+   "phan": "Thả lỏng, xem lại",
+   "phut": {
+    "4–6": 5,
+    "7–11": 6,
+    "12–18": 7
+   }
+  }
+ ],
+ "thoi_gian": [
+  {
+   "tu": 4,
+   "den": 6,
+   "phut": 30,
+   "phut_it_nhat": 20,
+   "tuan_moi_chang": 3,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Chơi như trò đóng vai. Con mệt thì dừng ở 20 phút."
+  },
+  {
+   "tu": 7,
+   "den": 11,
+   "phut": 40,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Làm đủ bài, thêm phần tự sắp xếp động tác."
+  },
+  {
+   "tu": 12,
+   "den": 18,
+   "phut": 45,
+   "phut_it_nhat": 30,
+   "tuan_moi_chang": 2,
+   "buoi_hoc_tuan": 2,
+   "buoi_choi_tuan": 1,
+   "ghi_chu": "Con tự chọn nhạc, tự đặt chủ đề, làm phần \"Từ 12 tuổi\"."
+  }
+ ],
+ "qua_som": "Con qua buổi kiểm tra sớm thì sang chặng sau luôn. Chưa qua thì ở lại thêm 1–2 tuần, đổi nhạc cho mới.",
+ "chang": [
+  {
+   "so": 1,
+   "ten": "Hành động và không gian",
+   "giai_doan": "HD03-09:mac_dinh#1",
+   "muc_tieu": "Con làm được nhiều kiểu di chuyển, biết dừng giữ tư thế và đi theo đường mình chọn.",
+   "buoi": [
+    1,
+    4
+   ],
+   "buoi_choi": "Nhảy đứng hình: bật nhạc, con nhảy tự do, nhạc tắt thì đứng yên.",
+   "xong_khi": "Con diễn được chuỗi 3 hành động theo 2 đường đi, dừng giữ tư thế 3 giây."
+  },
+  {
+   "so": 2,
+   "ten": "Tốc độ, sức mạnh và múa đôi",
+   "giai_doan": "HD03-09:mac_dinh#2",
+   "muc_tieu": "Con đổi được nhanh chậm, mạnh nhẹ, và phối hợp với một người khác.",
+   "buoi": [
+    5,
+    8
+   ],
+   "buoi_choi": "Đài thời tiết: bố mẹ nói \"mưa phùn\", \"bão\", \"nắng\", con múa theo.",
+   "xong_khi": "Con làm gương với bạn múa trong 30 giây và đổi tốc độ khi nhạc đổi."
+  },
+  {
+   "so": 3,
+   "ten": "Dựng tiết mục và biểu diễn",
+   "giai_doan": "HD03-09:mac_dinh#3",
+   "muc_tieu": "Con tự dựng một tiết mục 1–2 phút (trẻ nhỏ 30–60 giây) và diễn trọn.",
+   "buoi": [
+    9,
+    12
+   ],
+   "buoi_choi": "Sân khấu gia đình: mỗi người góp một động tác, con sắp xếp.",
+   "xong_khi": "Con diễn trọn tiết mục 2 lần liền mà không cần nhắc."
+  }
+ ],
+ "buoi": [
+  {
+   "so": 1,
+   "chang": 1,
+   "ten": "Từ hành động và đứng hình",
+   "muc_tieu": "Con làm đúng 3 từ hành động và đứng yên khi nhạc tắt.",
+   "khoi_dong": "Đi theo nhạc chậm, xoay vai, hông, gối, cổ chân. Rồi nhún theo nhạc vui.",
+   "bai_moi": [
+    "Từ hành động là việc cơ thể làm: lắc, trườn, vươn, nhún, xoay.",
+    "Đứng hình là giữ nguyên người, mắt nhìn một điểm.",
+    "Một động tác làm được to hoặc nhỏ, cao hoặc thấp."
+   ],
+   "luyen": {
+    "ten": "Nhảy đứng hình theo từ",
+    "lam": [
+     "Bố mẹ nói một từ, ví dụ \"lắc\". Con di chuyển theo từ đó khi có nhạc.",
+     "Tắt nhạc, con đứng hình 3 giây.",
+     "Làm với 5 từ. Từ 12 tuổi: con tự nghĩ từ, mỗi từ làm 2 cách khác nhau."
+    ]
+   },
+   "xem_lai": "Tư thế nào khó giữ nhất? Vì sao?",
+   "viec_ve_nha": "Con nghĩ thêm một từ hành động và làm cho cả nhà đoán.",
+   "hay_nham": "Nhìn bố mẹ rồi bắt chước hết. Sửa: bố mẹ chỉ nói từ, không làm mẫu.",
+   "xong_khi": "Con đứng yên đủ 3 giây ở 3 trong 5 lượt.",
+   "the_co": []
+  },
+  {
+   "so": 2,
+   "chang": 1,
+   "ten": "Nhớ thứ tự ba hành động",
+   "muc_tieu": "Con nối 3 hành động theo đúng thứ tự, làm 2 lần giống nhau.",
+   "khoi_dong": "Soi gương: bố mẹ làm chậm, con làm theo, rồi đổi người dẫn.",
+   "bai_moi": [
+    "Chuỗi động tác là nhiều động tác nối nhau theo thứ tự.",
+    "Mỗi chuỗi có tư thế đầu và tư thế kết.",
+    "Đếm 1 đến 8 giúp nhớ khi nào đổi động tác."
+   ],
+   "luyen": {
+    "ten": "Chuỗi ba bước",
+    "lam": [
+     "Con chọn 3 hành động đã học.",
+     "Mỗi hành động làm trong 8 nhịp, thêm tư thế đầu và tư thế kết.",
+     "Tập 3 lần rồi diễn. Từ 12 tuổi: dùng 5 hành động."
+    ]
+   },
+   "xem_lai": "Con nhớ thứ tự bằng cách nào?",
+   "viec_ve_nha": "Làm lại chuỗi của mình 2 lần trước bữa tối.",
+   "hay_nham": "Làm nhanh dần rồi quên tư thế kết. Sửa: bố mẹ đếm to, chậm và đều.",
+   "xong_khi": "Hai lần diễn liền giống nhau về thứ tự.",
+   "the_co": []
+  },
+  {
+   "so": 3,
+   "chang": 1,
+   "ten": "Đường đi trong phòng",
+   "muc_tieu": "Con di chuyển theo đường thẳng, đường cong và đường gấp khúc.",
+   "khoi_dong": "Đi khắp phòng theo nhạc, bố mẹ hô \"đổi hướng\" thì con quay sang hướng khác.",
+   "bai_moi": [
+    "Đường đi là vết chân tưởng tượng vẽ trên sàn.",
+    "Có đường thẳng, đường cong và đường gấp khúc.",
+    "Có thể đi tiến, đi lùi, đi ngang; đi lùi thì ngoái nhìn phía sau."
+   ],
+   "luyen": {
+    "ten": "Vẽ đường bằng chân",
+    "lam": [
+     "Con vẽ 3 đường lên giấy: thẳng, cong, gấp khúc.",
+     "Đi từng đường, dùng một hành động đã học.",
+     "Đi lại, đổi hành động. Từ 12 tuổi: vẽ chữ cái đầu tên mình thành đường đi."
+    ]
+   },
+   "xem_lai": "Đường cong cho con cảm giác khác đường gấp khúc thế nào?",
+   "viec_ve_nha": "Đi từ phòng ngủ ra bàn ăn bằng một đường cong và một hành động tự chọn.",
+   "hay_nham": "Chạy vòng tròn mãi một chiều. Sửa: giơ tờ giấy vẽ đường để con nhìn lại trước khi đi.",
+   "xong_khi": "Con đi đúng cả 3 đường theo hình đã vẽ.",
+   "the_co": []
+  },
+  {
+   "so": 4,
+   "chang": 1,
+   "ten": "Kiểm tra chặng 1",
+   "muc_tieu": "Con ghép hành động và đường đi thành một đoạn ngắn để diễn.",
+   "khoi_dong": "Con chọn một bài nhạc và tự dẫn cả nhà khởi động.",
+   "bai_moi": [
+    "Thêm độ cao: làm sát sàn, ngang người, vươn cao.",
+    "Một đoạn múa nhỏ có mở đầu, phần giữa và kết."
+   ],
+   "luyen": {
+    "ten": "Đoạn múa khu vườn",
+    "lam": [
+     "Con chọn 3 hành động, 2 đường đi, ít nhất 2 độ cao.",
+     "Tập 3 lần. Trẻ nhỏ đóng vai con vật, trẻ lớn tự đặt tên đoạn.",
+     "Diễn cho cả nhà, bố mẹ quay lại để so về sau."
+    ]
+   },
+   "xem_lai": "Đoạn nào con muốn giữ, đoạn nào muốn đổi?",
+   "viec_ve_nha": "Xem lại video cùng bố mẹ, nói một điều con thích.",
+   "hay_nham": "Bố mẹ sửa ngay khi con đang diễn. Sửa: để diễn xong, hỏi con đang kể gì.",
+   "xong_khi": "Con diễn đủ 3 hành động, 2 đường đi, tư thế kết giữ 3 giây.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 5,
+   "chang": 2,
+   "ten": "Nhanh và chậm",
+   "muc_tieu": "Con làm cùng một động tác ở 3 tốc độ.",
+   "khoi_dong": "Vỗ tay theo nhạc chậm rồi nhạc nhanh, chân bước theo.",
+   "bai_moi": [
+    "Tốc độ có chậm, vừa, nhanh.",
+    "Chậm cần giữ thăng bằng lâu hơn.",
+    "Dừng đột ngột khác với chậm dần rồi dừng."
+   ],
+   "luyen": {
+    "ten": "Một động tác ba tốc độ",
+    "lam": [
+     "Con chọn động tác vươn tay hoặc xoay một vòng.",
+     "Làm chậm trong 8 nhịp, vừa trong 4 nhịp, nhanh trong 2 nhịp.",
+     "Bố mẹ đổi nhạc, con tự đổi tốc độ. Từ 12 tuổi: trộn 3 tốc độ trong một chuỗi."
+    ]
+   },
+   "xem_lai": "Tốc độ nào hợp với một con rùa? Còn với tia chớp?",
+   "viec_ve_nha": "Đứng dậy khỏi ghế thật chậm trong 8 nhịp, 3 lần.",
+   "hay_nham": "Xoay nhanh liên tục rồi ngã. Sửa: xoay tối đa 2 vòng rồi đứng yên.",
+   "xong_khi": "Bố mẹ nhìn ra rõ 3 tốc độ khác nhau.",
+   "the_co": []
+  },
+  {
+   "so": 6,
+   "chang": 2,
+   "ten": "Mạnh và nhẹ theo cảm xúc",
+   "muc_tieu": "Con diễn 3 cảm xúc bằng động tác mạnh, nhẹ khác nhau.",
+   "khoi_dong": "Gồng người như khúc gỗ 3 giây rồi thả mềm như khăn, làm 5 lần.",
+   "bai_moi": [
+    "Mạnh là dùng nhiều sức: giậm, đẩy, chém.",
+    "Nhẹ là ít sức: lướt, phẩy, trôi.",
+    "Cùng một động tác, đổi sức là đổi cảm xúc."
+   ],
+   "luyen": {
+    "ten": "Đoán cảm xúc",
+    "lam": [
+     "Con bốc một thẻ: vui, giận, mệt, sợ.",
+     "Múa 20 giây, không nói, không làm mặt trước.",
+     "Bố mẹ đoán, rồi đổi vai. Từ 12 tuổi: diễn cảm xúc đổi từ từ, ví dụ buồn sang vui."
+    ]
+   },
+   "xem_lai": "Khi giận, người con muốn cử động thế nào?",
+   "viec_ve_nha": "Múa 30 giây về cảm xúc của con hôm nay, muốn kể thì kể.",
+   "hay_nham": "Chỉ làm mặt, thân đứng yên. Sửa: che mặt bằng tay, để vai và chân kể.",
+   "xong_khi": "Người xem đoán đúng 2 trong 3 cảm xúc.",
+   "the_co": []
+  },
+  {
+   "so": 7,
+   "chang": 2,
+   "ten": "Soi gương với bạn múa",
+   "muc_tieu": "Con làm theo bạn múa như hình trong gương, rồi đổi vai.",
+   "khoi_dong": "Hai người đứng đối diện, vỗ tay đối nhau theo nhịp chậm.",
+   "bai_moi": [
+    "Soi gương: người dẫn giơ tay phải, người theo giơ tay trái.",
+    "Người dẫn đi chậm để người kia theo kịp.",
+    "Mắt nhìn vào giữa người bạn để thấy cả tay và chân."
+   ],
+   "luyen": {
+    "ten": "Gương và đạo cụ",
+    "lam": [
+     "Mỗi người cầm một khăn nhỏ.",
+     "Một người dẫn 30 giây, người kia soi theo, rồi đổi.",
+     "Bỏ khăn, làm lại. Từ 12 tuổi: đổi người dẫn mà không nói."
+    ]
+   },
+   "xem_lai": "Làm người dẫn hay người theo khó hơn?",
+   "viec_ve_nha": "Soi gương với một người trong nhà 1 phút.",
+   "hay_nham": "Người dẫn cố làm người kia không theo được. Sửa: nói rõ đây là múa chung, không phải thi.",
+   "xong_khi": "Hai người khớp nhau gần hết 30 giây.",
+   "the_co": []
+  },
+  {
+   "so": 8,
+   "chang": 2,
+   "ten": "Kiểm tra chặng 2",
+   "muc_tieu": "Con múa đôi có đổi tốc độ và độ mạnh.",
+   "khoi_dong": "Con dẫn trò đứng hình, bố mẹ làm theo.",
+   "bai_moi": [
+    "Hỏi đáp: một người làm, người kia trả lời bằng động tác khác.",
+    "Câu trả lời có thể ngược lại: mạnh đáp bằng nhẹ."
+   ],
+   "luyen": {
+    "ten": "Cuộc trò chuyện không lời",
+    "lam": [
+     "Con chọn nhạc và một chủ đề.",
+     "Hai người hỏi đáp 4 lượt, rồi soi gương 16 nhịp để kết.",
+     "Diễn một lần, quay lại."
+    ]
+   },
+   "xem_lai": "Con và bạn múa đã \"nói\" gì với nhau?",
+   "viec_ve_nha": "Xem video, chọn một chỗ hai người khớp đẹp.",
+   "hay_nham": "Lặp lại y câu hỏi thay vì trả lời. Sửa: đổi ít nhất một thứ: tốc độ, độ cao hoặc sức.",
+   "xong_khi": "Đủ 4 lượt hỏi đáp, có ít nhất 2 tốc độ và đoạn soi gương 16 nhịp.",
+   "the_co": [],
+   "kiem_tra": true
+  },
+  {
+   "so": 9,
+   "chang": 3,
+   "ten": "Chọn ý và tạo câu múa",
+   "muc_tieu": "Con tạo 2 câu múa, mỗi câu 8 nhịp, từ một ý của mình.",
+   "khoi_dong": "Bố mẹ đưa một bức tranh hoặc đồ vật, con múa theo hình dáng của nó.",
+   "bai_moi": [
+    "Câu múa là vài động tác đi liền, như một câu nói.",
+    "Một ý có thể lấy từ truyện, tranh, mùa, một ngày của con.",
+    "Lặp lại một động tác giúp người xem nhận ra ý chính."
+   ],
+   "luyen": {
+    "ten": "Hai câu múa",
+    "lam": [
+     "Con chọn ý và nói ra bằng một câu ngắn.",
+     "Làm câu múa thứ nhất 8 nhịp, rồi câu thứ hai.",
+     "Nối hai câu, tập 3 lần. Từ 12 tuổi: làm 4 câu."
+    ]
+   },
+   "xem_lai": "Động tác nào nói rõ ý của con nhất?",
+   "viec_ve_nha": "Vẽ hoặc ghi tên các động tác theo thứ tự.",
+   "hay_nham": "Mỗi lần tập lại đổi hết. Sửa: ghi ra giấy rồi mới tập.",
+   "xong_khi": "Con làm lại đúng 2 câu múa nhờ tờ ghi.",
+   "the_co": []
+  },
+  {
+   "so": 10,
+   "chang": 3,
+   "ten": "Ghép mọi yếu tố",
+   "muc_tieu": "Con đưa đường đi, tốc độ và độ cao vào tiết mục.",
+   "khoi_dong": "Ôn nhanh: mỗi yếu tố đã học làm 20 giây.",
+   "bai_moi": [
+    "Bốn thứ để làm đoạn múa phong phú: hành động, không gian, tốc độ và sức, người múa cùng.",
+    "Chỗ chuyển tiếp là cách đi từ câu này sang câu sau."
+   ],
+   "luyen": {
+    "ten": "Nâng tiết mục",
+    "lam": [
+     "Thêm một đường đi và một chỗ đổi độ cao.",
+     "Thêm một chỗ đổi tốc độ.",
+     "Tập chỗ chuyển tiếp 5 lần, rồi chạy cả bài 2 lần."
+    ]
+   },
+   "xem_lai": "Chỗ nào con hay khựng lại?",
+   "viec_ve_nha": "Tập riêng chỗ khựng 3 lần.",
+   "hay_nham": "Nhét quá nhiều động tác. Sửa: giữ ít động tác, làm cho rõ.",
+   "xong_khi": "Con chạy cả bài không dừng giữa chừng.",
+   "the_co": []
+  },
+  {
+   "so": 11,
+   "chang": 3,
+   "ten": "Tổng duyệt",
+   "muc_tieu": "Con diễn khớp nhạc, giữ tư thế đầu và cuối.",
+   "khoi_dong": "Con tự khởi động đủ cổ, vai, hông, gối, cổ chân.",
+   "bai_moi": [
+    "Mặt và mắt hướng về phía người xem.",
+    "Quên động tác thì cứ đi tiếp theo nhạc.",
+    "Góp ý bằng cách nói điều mình thấy, không chê đẹp xấu."
+   ],
+   "luyen": {
+    "ten": "Diễn thử",
+    "lam": [
+     "Chọn góc làm sân khấu, định chỗ đứng đầu và cuối.",
+     "Chạy cả bài với nhạc, quay lại.",
+     "Con tự xem, chọn một chỗ sửa, rồi chạy lần hai."
+    ]
+   },
+   "xem_lai": "Lần hai khác lần một ở đâu?",
+   "viec_ve_nha": "Nghe lại bài nhạc và nhẩm thứ tự động tác.",
+   "hay_nham": "Dừng lại xin làm từ đầu. Sửa: hẹn trước là sai vẫn múa tiếp đến hết.",
+   "xong_khi": "Con diễn hết bài, có tư thế đầu và tư thế kết rõ.",
+   "the_co": []
+  },
+  {
+   "so": 12,
+   "chang": 3,
+   "ten": "Kiểm tra cuối cấp",
+   "muc_tieu": "Con biểu diễn trọn tiết mục của mình cho người xem.",
+   "khoi_dong": "Con dẫn cả nhà khởi động bằng bài nhạc yêu thích.",
+   "bai_moi": [
+    "Chào trước và sau khi diễn.",
+    "Làm người xem: ngồi yên, vỗ tay khi bạn diễn xong."
+   ],
+   "luyen": {
+    "ten": "Buổi diễn nhỏ",
+    "lam": [
+     "Con nói một câu giới thiệu ý của bài.",
+     "Diễn 30–60 giây với trẻ nhỏ, 1–2 phút với trẻ từ 7 tuổi.",
+     "Mỗi người xem nói một điều họ thấy."
+    ]
+   },
+   "xem_lai": "Từ buổi đầu đến nay, con làm được gì mới?",
+   "viec_ve_nha": "Xem video buổi 4 và hôm nay, kể một điều khác đi.",
+   "hay_nham": "Ép con diễn trước người lạ. Sửa: để con chọn người xem, hoặc chỉ quay video.",
+   "xong_khi": "Con diễn trọn bài, đúng thứ tự đã ghi, không cần nhắc.",
+   "the_co": [],
+   "kiem_tra": true
+  }
+ ],
+ "khoa_hoc": [
+  {
+   "ten": "My moves, my brilliant body, Oak National Academy (Anh)",
+   "vai_tro": "chinh",
+   "link": "https://www.thenational.academy/teachers/programmes/physical-education-primary-ks1/units/dance-my-moves-my-brilliant-body/lessons",
+   "lay_gi": "Thứ tự 6 chủ đề: hành động, không gian, tốc độ, phối hợp đôi, ghép lại, biểu diễn."
+  },
+  {
+   "ten": "Everyday art, đơn vị múa Year 5, Oak National Academy",
+   "vai_tro": "doi_chieu",
+   "link": "https://www.thenational.academy/teachers/curriculum/physical-education-primary/units/dance-your-tag-everyday-art",
+   "lay_gi": "Hướng cho trẻ lớn: tạo câu múa từ tranh, hỏi đáp, sắp cấu trúc bài."
+  },
+  {
+   "ten": "Simply Dance, Year 1 Actions, bài 1, One Dance UK",
+   "vai_tro": "doi_chieu",
+   "link": "https://onedanceuk.org/media/jsln5rg2/year-1-actions-lesson-plan-1.pdf",
+   "lay_gi": "Trò đứng hình, tăng cường độ từ nhẹ, đủ chỗ an toàn."
+  }
+ ],
+ "nguon_khac": [
+  {
+   "ten": "Rudolf Laban, Trinity Laban",
+   "link": "https://trinitylaban.ac.uk/about-us/our-history/rudolf-laban,"
+  },
+  {
+   "ten": "Dance: Stop Sports Injuries, Nicklaus Children's Hospital",
+   "link": "https://www.nicklauschildrens.org/patient-resources/health-and-safety-information/dance-stop-sports-injuries"
+  }
+ ],
+ "ai_soan": "Trò chơi, bài tập cụ thể, số lần, số nhịp, phần cho trẻ trên 7 tuổi, buổi củng cố và kiểm tra, số phút và số tuần.",
+ "nguoi_soan": "AI",
+ "khung_trang_thai": "nhap",
+ "trang_thai": "nhap",
+ "an_toan": {
+  "luon_nho": [
+   "Bắt đầu bằng động tác nhẹ, rồi mới nhảy bật và xoay.",
+   "Dang tay quay một vòng mà không chạm đồ đạc hay người khác.",
+   "Trên sàn gạch không đi tất trơn.",
+   "Không ép xoạc, ép lưng. Đau thì không nhảy cố.",
+   "Múa trên đầu ngón chân bằng giày cứng chỉ học với giáo viên, thường không trước 12 tuổi.",
+   "Uống nước giữa buổi."
+  ],
+  "dung_khi": [
+   "Đau cổ chân hoặc gối: dừng, nghỉ. Sưng hoặc đau mấy ngày thì đi khám.",
+   "Chóng mặt, hụt hơi: ngồi xuống nghỉ.",
+   "Bất tỉnh, khó thở, đập đầu hoặc nghi gãy xương: dừng ngay và gọi 115."
+  ],
+  "ghi_chu": "Dọn chỗ đủ rộng, sàn không trơn. Luôn khởi động trước. Con 4–6 tuổi tập trong tầm mắt người lớn."
+ },
+ "kiem_nguon": "Khóa chính có 6 bài cho trẻ 5–7 tuổi, không ghi số phút; mỗi bài được tách thành 2 buổi. Chưa tìm được khóa chia buổi phủ đủ 4–18 tuổi; phần cho trẻ lớn tham khảo đơn vị múa Year 5 (9–10 tuổi). Khóa chính do agent soạn mở, agent chính chưa mở lại."
+}
