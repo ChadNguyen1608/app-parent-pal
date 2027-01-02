@@ -7,7 +7,7 @@
 
 | Mã | File | Số buổi | Khung, thời gian | Lời hướng dẫn |
 |---|---|---|---|---|
-| HD02-03 | [Cờ vua, cấp 1 (sơ cấp)](ACT.HD02-03.co-vua/ACT.HD02-03.co-vua.md) | 32 | đã duyệt | nháp |
+| HD02-03 | [Cờ vua, cấp 1 (sơ cấp)](ACT.HD02-03.co-vua.md) | 32 | đã duyệt | nháp |
 
 ## Tra theo yếu tố
 
@@ -60,7 +60,7 @@ Chỉ ghi hoạt động **rèn chính** yếu tố đó. Một hoạt động c
 | TD-02 Ngôn ngữ & Đọc hiểu | HD02-01 Đọc sách cùng con<br>HD02-16 Thuyết trình ngắn & podcast gia đình<br>HD02-17 Viết thư, nhắn tin cho người thân<br>HD02-20 Tham quan bảo tàng, di tích & kể lại<br>HD02-22 Tiếng Anh qua truyện tranh, phim, bài hát cùng con<br>HD02-24 Tập đọc âm – vần cùng con (lớp 1)<br>HD02-26 Nói tiếng Anh cùng con qua đóng vai, kể chuyện<br>HD03-07 Sáng tác truyện, thơ & truyện tranh |
 | TD-03 Tư duy phản biện | HD02-06 Thám tử tin tức & quảng cáo<br>HD02-07 Câu lạc bộ tranh biện |
 | TD-04 Tư duy sáng tạo | HD02-18 Trò chơi ý tưởng sáng tạo (mười cách dùng một vật, hộp đồ bí mật)<br>HD04-07 Thiết kế đồ họa 2D/3D & dựng video |
-| TD-05 Tư duy hệ thống & Logic | HD02-03 Cờ chiến thuật (cờ vua, cờ vây, cờ tướng) · [Cờ vua, cấp 1 (sơ cấp)](ACT.HD02-03.co-vua/ACT.HD02-03.co-vua.md)<br>HD02-04 Board game chiến thuật (Catan, Splendor…)<br>HD02-05 Thí nghiệm khoa học & quan sát tự nhiên<br>HD02-08 Giải mật thư & truy tìm kho báu<br>HD02-10 Giải đố logic (Rubik, Sudoku, Tangram)<br>HD02-19 Trò chơi toán cùng con (đếm, đo, ước lượng)<br>HD02-21 Đọc và vẽ bản đồ, tìm đường<br>HD02-25 Luyện tính nhẩm ngắn mỗi ngày (thẻ số, bàn tính)<br>HD04-01 Lắp ráp mô hình & kết cấu cơ học (Lego, gỗ, giấy cứng)<br>HD04-02 Mạch điện & robotics<br>HD04-05 Lập trình không máy tính (unplugged coding)<br>HD04-06 Lập trình trực quan & phần mềm (Scratch, Python, web) |
+| TD-05 Tư duy hệ thống & Logic | HD02-03 Cờ chiến thuật (cờ vua, cờ vây, cờ tướng) · [Cờ vua, cấp 1 (sơ cấp)](ACT.HD02-03.co-vua.md)<br>HD02-04 Board game chiến thuật (Catan, Splendor…)<br>HD02-05 Thí nghiệm khoa học & quan sát tự nhiên<br>HD02-08 Giải mật thư & truy tìm kho báu<br>HD02-10 Giải đố logic (Rubik, Sudoku, Tangram)<br>HD02-19 Trò chơi toán cùng con (đếm, đo, ước lượng)<br>HD02-21 Đọc và vẽ bản đồ, tìm đường<br>HD02-25 Luyện tính nhẩm ngắn mỗi ngày (thẻ số, bàn tính)<br>HD04-01 Lắp ráp mô hình & kết cấu cơ học (Lego, gỗ, giấy cứng)<br>HD04-02 Mạch điện & robotics<br>HD04-05 Lập trình không máy tính (unplugged coding)<br>HD04-06 Lập trình trực quan & phần mềm (Scratch, Python, web) |
 | TD-06 Phân tích & Giải quyết vấn đề | HD02-08 Giải mật thư & truy tìm kho báu<br>HD04-01 Lắp ráp mô hình & kết cấu cơ học (Lego, gỗ, giấy cứng)<br>HD04-02 Mạch điện & robotics<br>HD04-04 Mộc mini & sửa đồ đơn giản (không dùng điện)<br>HD04-06 Lập trình trực quan & phần mềm (Scratch, Python, web)<br>HD06-12 Dự án cải thiện khu phố |
 | TD-07 Kỹ năng tự học | HD02-02 Viết phản tư & nhật ký<br>HD02-09 Dự án tìm hiểu chủ đề tự chọn<br>HD02-14 Tự học & ôn bài tại nhà |
 | TD-08 Cảm thụ thẩm mỹ & Nghệ thuật | HD03-01 Chơi nhạc cụ cá nhân (piano, guitar, ukulele, sáo)<br>HD03-02 Gõ nhịp, trống & hát hợp xướng<br>HD03-03 Vẽ tự do, màu nước & ký họa cảm xúc<br>HD03-04 Nhiếp ảnh nghệ thuật<br>HD03-05 Nặn đất sét, làm gốm & tạo hình 3D<br>HD03-06 Gấp giấy origami, cắt dán & thêu đan<br>HD03-07 Sáng tác truyện, thơ & truyện tranh<br>HD03-08 Đóng kịch & diễn ứng biến (improv)<br>HD03-10 Nhảy đường phố (hip hop, breaking, nhảy cover theo nhóm) |
@@ -119,7 +119,7 @@ Chỉ ghi hoạt động **rèn chính** yếu tố đó. Một hoạt động c
 | HD01-24 | Bước nhanh và phản xạ | T02, T07, T08 |
 | HD02-01 | Đọc sách cùng con | T40, T41 |
 | HD02-02 | Viết phản tư & nhật ký | T65 |
-| HD02-03 | Cờ chiến thuật (cờ vua, cờ vây, cờ tướng) · [Cờ vua, cấp 1 (sơ cấp)](ACT.HD02-03.co-vua/ACT.HD02-03.co-vua.md) | T51 |
+| HD02-03 | Cờ chiến thuật (cờ vua, cờ vây, cờ tướng) · [Cờ vua, cấp 1 (sơ cấp)](ACT.HD02-03.co-vua.md) | T51 |
 | HD02-04 | Board game chiến thuật (Catan, Splendor…) | T52 |
 | HD02-05 | Thí nghiệm khoa học & quan sát tự nhiên | T60 |
 | HD02-06 | Thám tử tin tức & quảng cáo | T61 |

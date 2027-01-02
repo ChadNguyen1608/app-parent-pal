@@ -21,7 +21,7 @@ Sửa nội dung ở file này, giữ nguyên tên đề mục và chữ in đ�
 | Biến thể | `HD02-03:vua` Cờ vua |
 | Tuổi Phù Hợp | 6–18 |
 | Dụng cụ | Bộ cờ thật (ưu tiên hơn ứng dụng trên màn hình). |
-| Bài test | [T51 Cờ vua theo bậc](../../assessment/ASM.T51.co-vua-theo-bac.md) |
+| Bài test | [T51 Cờ vua theo bậc](../assessment/ASM.T51.co-vua-theo-bac.md) |
 
 **Mục Tiêu Phát Triển**
 
