@@ -7,7 +7,7 @@ Cách dùng (chạy từ bất kỳ đâu, sau taxonomy-to-json.py --write):
     python3 taxonomy-to-doc.py            # chỉ kiểm: Excel và spec khớp JSON (kb-audit.py gọi chế độ này)
     python3 taxonomy-to-doc.py --write    # ghi human-review-table/cau-truc-bang-01-con-nguoi.xlsx và spec-bang-01-con-nguoi-tru-cot.md
 
-- Hai file này chỉ để đọc. Sửa nội dung thì sửa Registry ở bang-01-con-nguoi.taxonomy/.
+- Hai file này chỉ để đọc. Sửa nội dung thì sửa Registry ở human-review-table/bang-01-con-nguoi.taxonomy/.
 - Riêng cột "Ý kiến của bạn" trong Excel là chỗ người duyệt ghi: script giữ nguyên khi sinh lại và in ra để xử lý.
 Cần: Python 3.9+, openpyxl.
 """
@@ -24,7 +24,7 @@ except ImportError:
 HERE = os.path.dirname(os.path.abspath(__file__))
 XLSX = os.path.join(HERE, '..', 'human-review-table', 'cau-truc-bang-01-con-nguoi.xlsx')
 SPEC = os.path.join(HERE, '..', 'spec-bang-01-con-nguoi-tru-cot.md')
-GOC = 'bang-01-con-nguoi.taxonomy'
+GOC = 'human-review-table/bang-01-con-nguoi.taxonomy'
 Y_KIEN = 'Ý kiến của bạn'
 
 
@@ -148,7 +148,7 @@ def ghi_excel(yk):
 
 # ---------------------------------------------------------------- spec
 def spec():
-    o = ['<!-- File do ai-data-gen/taxonomy-to-doc.py sinh ra. Không sửa tay: sửa Registry ở bang-01-con-nguoi.taxonomy/. -->',
+    o = ['<!-- File do ai-data-gen/taxonomy-to-doc.py sinh ra. Không sửa tay: sửa Registry ở human-review-table/bang-01-con-nguoi.taxonomy/. -->',
          '# Bảng 01 – Con người: 7 trụ cột, 41 yếu tố', '',
          f'Trang đọc nhanh, sinh tự động từ Registry ở `{GOC}/`. Bản Excel dễ lọc: `human-review-table/cau-truc-bang-01-con-nguoi.xlsx`.', '',
          '## 1. Cấu trúc và hệ mã', '', '```',

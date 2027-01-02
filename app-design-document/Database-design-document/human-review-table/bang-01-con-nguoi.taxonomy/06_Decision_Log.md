@@ -102,3 +102,9 @@ This file is the controlled decision/change authority and historical record of a
 - The separate Batch 5 proposal is not kept in this repository and is not a parallel canonical source.
 - Open points from the cross-taxonomy audit are in `08_Viec_Con_Mo.md`; Taxonomy is not globally frozen.
 - No Git, repository, database or Supabase mutation is included in this package.
+
+## Folder move (2027-01-02, D-134)
+
+| Change | Detail |
+|---|---|
+| Folder | `bang-01-con-nguoi.taxonomy/` moved into `Database-design-document/human-review-table/`, requested by the Product Owner. File content, IDs and names are unchanged |

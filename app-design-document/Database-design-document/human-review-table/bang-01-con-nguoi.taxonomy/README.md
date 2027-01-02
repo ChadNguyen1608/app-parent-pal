@@ -27,8 +27,8 @@ Tầng (2) → Trụ cột (7) → Yếu tố (41) → Target (373)
 ## Bản dễ đọc
 
 Cả hai do script sinh từ các file ở đây, không sửa tay:
-- **Excel:** `../human-review-table/cau-truc-bang-01-con-nguoi.xlsx` (lọc, tra mã; có cột "Ý kiến của bạn", script giữ lại ý kiến khi sinh lại).
-- **Trang đọc nhanh:** `../spec-bang-01-con-nguoi-tru-cot.md`.
+- **Excel:** `../cau-truc-bang-01-con-nguoi.xlsx` (lọc, tra mã; có cột "Ý kiến của bạn", script giữ lại ý kiến khi sinh lại).
+- **Trang đọc nhanh:** `../../spec-bang-01-con-nguoi-tru-cot.md`.
 
 ## Quy tắc
 
