@@ -18,7 +18,8 @@ Thư mục này gom các bảng dữ liệu mà Pal dùng để tư vấn giáo 
 | 8 | Bảng CLB: 14 loại câu lạc bộ, lớp, trung tâm (năm học, hè, bán trú, nội trú) | `human-review-table/cau-truc-bang-clb.xlsx` | (sheet Đọc trước) | `ai-data-gen/knowledge.clb.v1.json` | Nháp; ô đỏ chờ duyệt; nguồn NG-658…662 đã vào kho nguồn (mục 20) |
 | 9 | Biến thể, giai đoạn, cấp tương đồng, nét con thích (thuật toán HO-02, 03, 04, 05, 09, 20): 20 hoạt động thí điểm, 51 biến thể, 52 giai đoạn, 7 cấp, 63 nút DV-A06 | `human-review-table/cau-truc-bang-bien-the-giai-doan.xlsx` | (sheet Đọc trước); handoff thuật toán v2 | `ai-data-gen/knowledge.bien_the_hoat_dong.v1.json`, `knowledge.giai_doan_bien_the.v1.json`, `knowledge.cap_tuong_dong.v1.json`, `knowledge.net_con_thich.v1.json` | Nháp 12/12; toàn bộ ô đỏ chờ duyệt; câu chữ hiển thị chờ chủ sản phẩm (D-62) |
 | 10 | Danh mục Target phát triển (373) và Component (30) | Sheet Component, Target của Excel Bảng 1 (bản sinh). Nguồn chuẩn: Registry ở `human-review-table/bang-01-con-nguoi.taxonomy/` (02, 03, 04; đối chiếu 05) | `spec-bang-03-04-v5.md` mục 8 | `ai-data-gen/knowledge.target.v1.json`, `ai-data-gen/knowledge.component.v1.json` | Bản sinh, không sửa tay |
-| 11 | Giáo án theo buổi của hoạt động (cờ vua cấp 1: 32 buổi) | Chưa có | `guide-cach-len-giao-an.md` | `ai-data-gen/knowledge.giao_an.v1.json` | Khung và thời gian đã duyệt 02/01/2027; lời hướng dẫn từng buổi là nháp |
+| 11 | Giáo án theo buổi của hoạt động (cờ vua cấp 1: 32 buổi) | `activities/ACT.HD02-03.co-vua/` (file `.md`); mục lục `activities/ACT.muc-luc.md` | `guide-cach-len-giao-an.md` | File `.json` cạnh file `.md`, máy sinh | Khung và thời gian đã duyệt 02/01/2027; lời hướng dẫn từng buổi là nháp |
+| 12 | Bài test: 122 bài, phủ 108 hoạt động | `assessment/` (mẫu: T51 cờ vua); mục lục `assessment/ASM.muc-luc.md` | `../agent-design-document/algo.cham-diem-theo-dai.md` | `ai-data-gen/knowledge.bai_test.v1.json` | Chủ sản phẩm duyệt 01/01/2027; 121 bài chưa tách file |
 
 **Kiểm tự động (CI, KD-09):** mỗi PR chạy `ai-data-gen/excel-to-json.py` (Excel và JSON phải khớp) và `ai-data-gen/kb-audit.py`. Bộ kiểm báo lỗi khi có mã tham chiếu không tồn tại, khi một mã NG- chưa có trong `knowledge/ref-kho-nguon.md`, khi mã trùng trong một bảng, hoặc khi mã hoạt động đề xuất của chuyên đề trùng với hoạt động đang có. Từ 24/12/2026 còn báo lỗi khi mã Target, Component không tồn tại, khi dữ liệu Bảng 1 khác Registry hoặc Excel, spec Bảng 1 khác dữ liệu (bộ kiểm tự gọi `taxonomy-to-json.py`, `taxonomy-to-doc.py`), khi một hoạt động chưa có mapping, và khi mapping của một hoạt động không đủ 1–3 Primary, 0–6 Supporting, 0–3 Suggested. `excel-to-json.py` chạy không có `--write` thoát mã 1 nếu Excel và JSON lệch, nên CI đỏ khi quên ghi JSON. Mỗi lần chạy, bộ kiểm in báo cáo độ phủ.
 
@@ -26,7 +27,8 @@ Tên file Excel trên máy chủ sản phẩm: "Cấu Trúc - Bảng 1 - Con Ng�
 
 Bảng 3 và Bảng 4 được tách từ file chung `HD_PP_CC_BL_v5.xlsx` khi đưa lên repo; nội dung giữ nguyên. Hai trang làm việc của vòng phản biện ("Phản biện & xử lý", "So sánh 19 câu v4→v5") không đưa lên.
 
-**Ba loại file**
+**Các loại file**
+- `activities/`: mỗi hoạt động một thư mục, người đọc và sửa file `.md`. `assessment/`: mỗi bài test một file `.md` (D-134).
 - `human-review-table/`: bảng Excel cho người duyệt đọc và sửa, có trang hướng dẫn, tên dễ đọc; và thư mục `bang-01-con-nguoi.taxonomy/`, nguồn chuẩn của Bảng 1.
 - `ai-data-gen/`: dữ liệu JSON cho AI và script nạp dữ liệu đọc, kèm script `excel-to-json.py` chuyển Excel sang JSON, `taxonomy-to-json.py` sinh dữ liệu Bảng 1 từ Registry, `taxonomy-to-doc.py` sinh Excel và spec Bảng 1.
 - Các file `.md`: spec giải thích thiết kế (cột, mã, quy tắc, quyết định, việc còn mở).
@@ -51,6 +53,13 @@ python3 app-design-document/Database-design-document/ai-data-gen/taxonomy-to-doc
 ```
 
 `taxonomy-to-json.py` không cần thư viện ngoài. Nó báo lỗi và không ghi gì khi các Registry lệch nhau (tên, loại, số Target, số Target của mỗi Component). Đường dẫn Registry đặt ở một chỗ đầu file.
+
+File trong `activities/`, `assessment/` đổi, hoặc dữ liệu hoạt động, mục tiêu đổi, thì chạy **sau cùng**:
+
+```
+python3 app-design-document/Database-design-document/ai-data-gen/activity-to-json.py          # kiểm khuôn, xem chỗ lệch
+python3 app-design-document/Database-design-document/ai-data-gen/activity-to-json.py --write  # ghi JSON và mục lục
+```
 
 `excel-to-json.py` làm gì:
 - Khớp bản ghi theo **mã**. Chỉ cập nhật trường tương ứng với cột Excel. Trường chỉ có trong JSON thì giữ nguyên. Trường xếp lịch của Bảng 3 (thời lượng, tần suất, khung giờ, chi phí, địa điểm, an toàn) sửa ở sheet "Xếp lịch" của Excel Bảng 3 (từ 11/12/2026).

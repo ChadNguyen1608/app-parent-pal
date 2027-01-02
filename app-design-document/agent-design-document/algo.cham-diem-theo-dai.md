@@ -3,7 +3,7 @@
 - **Ngày:** 01/01/2027 · **Người soạn:** AI (Claude) · **Trạng thái:** chủ sản phẩm duyệt 01/01/2027 (D-125, QD-88). Bỏ D-90.
 - **Đã có mã:** chấm điểm cho mọi bài (`packages/algo/src/cham-diem.ts`); bộ xếp lịch mới dùng điểm Thân-03, Thân-04 (`theo-diem.ts`).
 - **v1.1 (01/01/2027, QD-90, D-127):** thêm bài test cho mọi hoạt động còn lại và cách chấm từng loại bài. Chủ sản phẩm duyệt bộ câu và mốc 01/01/2027, còn sửa khi cần. Bài sơ cứu (T83) cần người có chuyên môn y tế xem trước khi phát hành.
-- **Dữ liệu bài test:** `Database-design-document/ai-data-gen/knowledge.bai_test.v1.json` (122 bài, phủ 108 hoạt động, người soạn AI, chủ sản phẩm duyệt 01/01/2027).
+- **Dữ liệu bài test:** bài đã có file riêng thì sửa ở `Database-design-document/assessment/` (D-134), script ghi vào kho chung `Database-design-document/ai-data-gen/knowledge.bai_test.v1.json` (122 bài, phủ 108 hoạt động, người soạn AI, chủ sản phẩm duyệt 01/01/2027).
 - Con số ghi [MĐ] là mặc định nội bộ.
 
 ## 1. Nguyên tắc

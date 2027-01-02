@@ -32,6 +32,8 @@ jobs:
         run: python3 app-design-document/Database-design-document/ai-data-gen/kb-audit.py
       - name: Kho dữ liệu - hướng dẫn chi tiết hoạt động (D-130)
         run: python3 app-design-document/Database-design-document/ai-data-gen/kiem-chi-tiet.py && python3 app-design-document/Database-design-document/ai-data-gen/kiem-giao-an.py
+      - name: Kho dữ liệu - file từng hoạt động, bài test khớp JSON và mục lục (D-134)
+        run: python3 app-design-document/Database-design-document/ai-data-gen/activity-to-json.py
 
   edge-functions:
     # Bộ xếp lịch chạy trong Deno cho cùng đầu ra với Node; test profile-save, schedule-preview, schedule-commit với CSDL giả (T0.5, T3.2).
