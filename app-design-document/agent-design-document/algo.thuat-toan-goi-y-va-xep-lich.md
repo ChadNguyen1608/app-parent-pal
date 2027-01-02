@@ -8,6 +8,7 @@
 - **v0.5 (11/12):** bỏ thang 4 cấp, đánh giá bằng mốc mục tiêu (QD-40, D-90); thông tin sức khỏe chỉ nhận từ bố mẹ, không nội suy (QD-39, D-89); bỏ hẳn nhãn tải một giá trị, dữ liệu kho dựng lại theo hỗn hợp (QD-37); J6 giữ nguyên (QD-38); đưa file vào repo và áp các đề xuất ở mục 12 vào spec hiện hành.
 - **v0.6 (15/12):** mốc tìm hiểu thay số buổi tối thiểu (QD-41); người cùng chơi tách khỏi nét, nét chính chỉ nét nội dung (QD-42); cờ nếp hằng ngày (QD-43); màn hình dùng một phần không tính vào C6 (QD-44); dữ liệu cho chạy thử: không dựng bộ hồ sơ trong kho, môi trường kiểm thử tự sinh hồ sơ (QD-45). Đọc tuổi và trường theo biến thể (4.2). Dữ liệu: PR #114–#133. Đổi tên file theo mẫu `algo.<ten>.md`, thêm Phụ lục A (15/12).
 - **v0.13, bổ sung lần 8 (02/01/2027, D-129):** hè bớt việc thử, thêm buổi cho mục tiêu kèm (QD-92; 5.13).
+- **v0.13, bổ sung lần 9 (02/01/2027, D-133):** hoạt động có giáo án thì phút và số tuần theo giáo án (QD-93); cờ vua có 4 giai đoạn.
 - **v0.13, bổ sung lần 7 (01/01/2027, D-128, chờ duyệt):** số mục tiêu theo thời điểm trong năm: năm học 2, hè 3–4 (QD-91; 5.13).
 - **v0.13, bổ sung lần 6 (01/01/2027, D-125):** chấm điểm theo dải từ bài test Thân-03, Thân-04 và dùng điểm khi chọn hoạt động (QD-88; `algo.cham-diem-theo-dai.md`).
 - **v0.13, bổ sung lần 5 (30/12, D-124):** chọn mục tiêu theo từng trẻ (QD-86); lịch năm đầu và mục tiêu tới hết lớp 12, chờ duyệt (QD-87).
@@ -640,7 +641,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-54 | (25/12, D-107) Kế hoạch mặc định 2 tháng, có mốc xem lại (5.14) |
 | QD-55 | (25/12, D-107) Dùng ngân sách tháng; con thích mà chưa có đồ thì đề xuất mua (4.8) |
 | QD-56 | (25/12, D-107) Cuối tuần khoảng 2 giờ tự chơi chia sáng, chiều; còn lại có hoạt động (5.11) |
-| QD-57 | (25/12, D-107) Buổi cần tập trung không dài hơn một phiên học ở nhà của lớp (F4: 30, 40, 45 phút, chưa tính chuẩn bị và dọn). Trẻ nhỏ dùng biến thể ngắn hơn |
+| QD-57 | (25/12, D-107) Buổi cần tập trung không dài hơn một phiên học ở nhà của lớp (trừ hoạt động có giáo án, QD-93) (F4: 30, 40, 45 phút, chưa tính chuẩn bị và dọn). Trẻ nhỏ dùng biến thể ngắn hơn |
 | QD-58 | (25/12, D-107, đóng CH-19) Mỗi trụ cột có ít nhất một việc nhẹ 5–15 phút. [suy ra] Áp từ kế hoạch 8 tuần, vì 2 tháng là độ dài mặc định |
 | QD-59 | (25/12, D-108; **duyệt 26/12, D-117**) **Tuổi Phù Hợp**: khoảng tuổi app tự gợi ý hoạt động, tách khỏi tuổi bắt đầu. Ngoài khoảng vẫn làm được khi con thích hoặc bố mẹ chọn. Đã nhập kho (`tuoi_phu_hop_tu`, `tuoi_phu_hop_den`); biến thể có tuổi riêng thì theo biến thể |
 | QD-60 | (25/12, D-108) Ngân sách tháng còn dư: app gợi ý tối đa một lớp có phí mỗi hai tháng, bố mẹ quyết (4.8). Chưa có trong code |
@@ -675,6 +676,7 @@ Các hướng có thể nối nhau trong hè. Bố mẹ quyết.
 | QD-90 | (01/01/2027, D-127, chủ sản phẩm duyệt) **Bài test cho mọi hoạt động.** Sáu loại bài, mỗi loại một cách tính điểm; điểm ngoài Thân-03, Thân-04 chỉ được chấm và lưu, chưa đổi lịch. Quy tắc: `algo.cham-diem-theo-dai.md` mục 6 |
 | QD-91 | (01/01/2027, D-128, chờ duyệt) **Số mục tiêu theo thời điểm trong năm.** Năm học: 1 mục tiêu chính và 1 mục tiêu kèm chỉ ở cuối tuần, kéo dài cả học kỳ. Hè: 4 mục tiêu, lớp 2 trở xuống 3. Mục tiêu kèm đo bằng bài test của hoạt động và không thêm giờ rèn luyện (5.13). Thay quy định "mặc định một, tối đa hai" của QD-52 |
 | QD-92 | (02/01/2027, D-129, chủ sản phẩm duyệt) **Hè: bớt việc thử, thêm buổi cho mục tiêu.** Mỗi tuần 4 việc thử khác nhau, tối đa 6 khi còn thiếu nhiều; mục tiêu kèm tới 4–5 buổi mỗi tuần (5.13) |
+| QD-93 | (02/01/2027, D-133, chủ sản phẩm duyệt thời gian) **Hoạt động có giáo án** (`knowledge.giao_an.v1.json`): phút một buổi và số tuần mỗi chặng theo giáo án ở tuổi của con, thay cho phút của giai đoạn. Số phút đã gồm bày và dọn. Không cắt theo phiên học của lớp (ngoại lệ của QD-57), vì một buổi chia 5 phần, phần dài nhất 14 phút |
 
 Các câu hỏi đã đóng: CH-01 → QD-09; CH-02, 03, 05, 06 → QD-16; CH-04 → QD-18; CH-07 → QD-12; CH-08 → QD-13; CH-09 → QD-14; CH-10 → QD-15; CH-11 → QD-19; CH-12 → QD-20; CH-13 → QD-21; CH-14 → QD-22; CH-15 → QD-29; CH-16 → QD-23; CH-17 → QD-30; CH-18 → QD-33.
 

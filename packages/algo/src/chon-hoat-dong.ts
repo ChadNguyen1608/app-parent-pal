@@ -1,7 +1,7 @@
 /** Lớp gợi ý: mục cần xếp cho một con trong một chặng 4 tuần. */
 import { tenHienThi } from './ten.ts';
 import { capHoc, phienToiDa } from './chung.ts';
-import { kho, type BienThe, type GiaiDoan } from './du-lieu.ts';
+import { kho, type BienThe, type GiaiDoan, giaoAnTuoi } from './du-lieu.ts';
 import { bacHoSo, bam, tranhManHinh, trongNha, lyDoLoai, ngoaiTroi, phuHop, thuTuBienThe, tuXepDuoc } from './loc-cung.ts';
 import { bacNangLuc, daDatTot } from './theo-diem.ts';
 import { capTuongDong } from './tuong-dong.ts';
@@ -13,15 +13,16 @@ import type { DeSau, GiaDinh, HoSoCon } from './types.ts';
 export interface MucTuan extends Muc { /** Con thích và cũng rèn mục tiêu đang theo (QD-78). */ thichVaRen?: boolean; /** Mục tiêu kèm trong năm học (QD-91). */ chiCuoiTuan?: boolean; nhip: number; nhipMin: number; thay?: MucTuan[] }
 
 /** Giai đoạn đang chạy ở tuần `tuan`: hết giai đoạn thì sang giai đoạn kế của kho (chưa qua mốc tìm hiểu thì giữ). */
-export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number): { ma?: string; nhip?: number } {
+export function giaiDoanO(h: HoSoCon['dangChay'][number], tuan: number, tuoi = 8): { ma?: string; nhip?: number } {
   const ds = kho().giaiDoan.get(h.bienThe) ?? [];
   let i = Math.max(0, ds.findIndex((x) => x.ma === h.giaiDoan || String(x.thu_tu) === h.giaiDoan));
   if (!ds.length) return {};
+  const tuanChang = giaoAnTuoi(h.bienThe, tuoi)?.tuan_moi_chang;
   // [suy ra] soBuoiDaLam đếm trong giai đoạn hiện tại.
   const moc = kho().bienThe.get(h.bienThe)?.moc_tim_hieu ?? 3;
   let lam = h.soBuoiDaLam + tuan * ds[i].nhip_mac_dinh;
   while (i + 1 < ds.length) {
-    const can = Math.max(moc, ds[i].nhip_mac_dinh * (ds[i].thoi_luong_du_kien ?? 4));
+    const can = Math.max(moc, ds[i].nhip_mac_dinh * (tuanChang ?? ds[i].thoi_luong_du_kien ?? 4));
     if (lam < can) break;
     lam -= can;
     i++;
@@ -47,6 +48,9 @@ function phutGiaiDoan(c: HoSoCon, g: GiaiDoan | undefined): number[] | null {
 
 /** Thời lượng một buổi = phần làm + chuẩn bị + dọn dẹp + tắm. */
 export function thoiLuong(c: HoSoCon, bt: BienThe, giaiDoan?: string, cuoiTuan = false): { dai: number; toiThieu: number } {
+  // QD-93: có giáo án thì theo phút của giáo án, đã gồm bày và dọn. Buổi chia 5 phần ngắn nên không cắt theo F4.
+  const ga = giaoAnTuoi(bt.ma, c.tuoi);
+  if (ga) return { dai: ga.phut, toiThieu: ga.phut_it_nhat };
   const ds = kho().giaiDoan.get(bt.ma) ?? [];
   const g = ds.find((x) => x.ma === giaiDoan || String(x.thu_tu) === giaiDoan) ?? ds[0];
   const phu = (g?.thoi_gian_chuan_bi ?? 0) + (g?.thoi_gian_don_dep ?? 0) + (bt.phut_tam_sau ?? 0);
@@ -177,7 +181,7 @@ export function chonMuc(c: HoSoCon, g: GiaDinh, mt: MucTieuTrong, chang: number,
     if (viSao) boQua(goc.ma, goc.tenHd, 4, `Chưa xếp vì ${viSao}; thử thay bằng loại gần giống (${m.ten}).`);
     can.push({ ...m, thay });
   };
-  for (const h of c.dangChay) { const gd = giaiDoanO(h, tuan); nguoiDung(h.bienThe, 'ho_tro', 3, gd.ma, gd.nhip); }
+  for (const h of c.dangChay) { const gd = giaiDoanO(h, tuan, c.tuoi); nguoiDung(h.bienThe, 'ho_tro', 3, gd.ma, gd.nhip); }
   for (const t of c.thich) nguoiDung(t, 'so_thich', 4);
   // Mục tiêu kèm có giờ riêng rồi, không lấy lại làm việc hỗ trợ hay khám phá (QD-91).
   for (const x of mt.raNgoai.kem) daLay.add(x.maHd);

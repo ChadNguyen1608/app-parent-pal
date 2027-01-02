@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { xepLich, type Khoi, type KetQua, type YeuCau } from '../src/index.ts';
 import { con, h, lop, nha, yeuCau } from './ho-so.ts';
 import { sauKhoi } from '../src/thung.ts';
+import { kho } from '../src/du-lieu.ts';
+import { giaiDoanO, thoiLuong } from '../src/chon-hoat-dong.ts';
 
 const tuan = (kq: KetQua, id: string, w = 0): Khoi[][] => kq.phuongAn.find((p) => p.ten === 'can_bang')!.tuan[w].con[id].map((n) => n.khoi);
 const tatCa = (kq: KetQua, id: string, w = 0) => tuan(kq, id, w).flat();
@@ -133,4 +135,12 @@ test('Family bar đặt được cho tuần có cuối tuần ở nhà: không d
     const yc = yeuCau([con(1), con(7)], { soTuan: 2, giaDinh: nha({ familyBar: { ngayHoc: { hocTap: 100 - renLuyen - giaiTri, renLuyen, giaiTri }, cuoiTuan: { hocTap, renLuyen: ren2, giaiTri: 100 - hocTap - ren2 } } }) });
     assert.equal(xepLich(yc).phuongAn[0].tuan.length, 2);
   }
+});
+
+test('QD-93: hoạt động có giáo án thì phút và số tuần mỗi chặng theo giáo án, theo tuổi', () => {
+  const vua = kho().bienThe.get('HD02-03:vua')!, be = con(1, { tuoi: 6 }), lon = con(4, { tuoi: 9 });
+  assert.deepEqual([thoiLuong(be, vua), thoiLuong(lon, vua), thoiLuong(lon, vua, undefined, true)], [{ dai: 30, toiThieu: 30 }, { dai: 45, toiThieu: 30 }, { dai: 45, toiThieu: 30 }]);
+  const h = { bienThe: 'HD02-03:vua', giaiDoan: 'HD02-03:vua#1', soBuoiDaLam: 0 };
+  assert.deepEqual([3, 4, 8, 12].map((w) => giaiDoanO(h, w, 9).ma), [1, 2, 3, 4].map((n) => `HD02-03:vua#${n}`));
+  assert.deepEqual([5, 6, 12, 18].map((w) => giaiDoanO(h, w, 6).ma), [1, 2, 3, 4].map((n) => `HD02-03:vua#${n}`));
 });

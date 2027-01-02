@@ -327,7 +327,7 @@ function xepMotLan(yc: YeuCau, thuNhanh?: string): KetQua {
     const khoaCua = (w: number): KhoaTuan => {
       const l = tuanLoai[w];
       // Tuần đầu tiên có cùng bộ giai đoạn đại diện cho các tuần giống nó trong chặng.
-      const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x).ma ?? '')).join();
+      const gd = (x: number) => yc.cacCon.flatMap((c) => c.dangChay.map((h) => giaiDoanO(h, x, c.tuoi).ma ?? '')).join();
       let tuanGd = Math.floor(w / 4) * 4;
       while (gd(tuanGd) !== gd(w)) tuanGd++;
       return { loai: l === 'thi' ? 'thuong' : l, chang: (yc.tuyChon?.changDau ?? 0) + Math.floor(w / 4), hoiTham: w === 0 && yc.cacCon.some((c) => c.hoiTham), viecNhe, tuanGd, ...(thuNhanh ? { boLuaChon: true, ...(tuanLoai.length === 1 ? { chiCon: thuNhanh } : {}) } : {}) };

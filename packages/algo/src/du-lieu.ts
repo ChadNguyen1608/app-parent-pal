@@ -21,6 +21,9 @@ export interface Ut { ma_UT: string; nhom: string; ten: string; yeu_to: string[]
 
 export interface KyNang { ma: string; ut: string; ten: string; cach_thu: string; neu_chua: string; bat_buoc_hoi: boolean; hoi_tu_tuoi: number }
 
+/** Thời gian theo giáo án ở tuổi của con; không có giáo án thì undefined. */
+export const giaoAnTuoi = (bienThe: string, tuoi: number) => kho().giaoAn.get(bienThe)?.thoi_gian.find((x) => tuoi >= x.tu && tuoi <= x.den);
+
 /** Bài test của hoạt động (QD-88, QD-90). Khóa của `diem_toi_da` là mã Component, hoặc mã yếu tố khi yếu tố chưa chia Component. */
 export interface BaiTest {
   ma: string; ten: string; cach: 'bai_do' | 'danh_sach' | 'thoi_quen' | 'quan_sat' | 'san_pham' | 'mo_ta'; hoat_dong: string[]; diem_toi_da: Record<string, number>; ai_cham: string; do_chac: 'A' | 'B' | 'C';
@@ -34,7 +37,11 @@ export interface BaiTest {
   can_trong_4_tuan?: number; tu?: number; den?: number;
 }
 
+/** Giáo án theo buổi của một biến thể (QD-93): phút và số tuần mỗi chặng theo tuổi, lấy từ khóa học thật. */
+export interface GiaoAn { ma: string; bien_the: string; ten: string; thoi_gian: { tu: number; den: number; phut: number; phut_it_nhat: number; tuan_moi_chang: number; buoi_hoc_tuan: number; buoi_choi_tuan: number }[] }
+
 export interface Kho {
+  giaoAn: Map<string, GiaoAn>;
   kyNang: Record<'TH' | 'THCS' | 'THPT', KyNang[]>;
   bienThe: Map<string, BienThe>;
   dsBienThe: BienThe[];
@@ -98,6 +105,7 @@ export function kho(): Kho {
   const ut = new Map<string, Ut>();
   for (const u of doc(`${KHO}uu_tien_ky_nang.v1.json`).ut) ut.set(u.ma_UT, u);
   luu = {
+    giaoAn: new Map(doc(`${KHO}giao_an.v1.json`).map((g: GiaoAn) => [g.bien_the, g])),
     bienThe: new Map(dsBienThe.map((b) => [b.ma, b])), dsBienThe, theoHd, giaiDoan, primary, supporting, compChinh, baiTest: new Map(doc(`${KHO}bai_test.v1.json`).map((b: BaiTest) => [b.ma, b])),
     truCotCuaYeuTo, truCot: [...new Set(truCotCuaYeuTo.values())].sort(), ut, dot: doc('../data/dot-giao-trinh.v1.json'), kyNang: doc('../data/kiem-ky-nang.v1.json'),
   };
