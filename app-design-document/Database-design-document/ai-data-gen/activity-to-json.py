@@ -179,28 +179,60 @@ def doc_hoat_dong(s, ma_ten):
     return g
 
 
+def thap_phan(x):
+    can(re.fullmatch(r"-?\d+(,\d+)?", x), f"cần số, đang là '{x}'")
+    return float(x.replace(",", ".")) if "," in x else int(x)
+
+
+def tuoi_1(x):
+    return (int(x),) * 2 if re.fullmatch(r"\d+", x) else tuoi(x)
+
+
+def ds_muc(s):
+    return [re.sub(r"^(-|\d+\.) ", "", x).strip() for x in s.split("\n") if re.match(r"(-|\d+\.) ", x)]
+
+
 def doc_bai_test(s, ma_ten):
     d, than = dau_file(s)
     ma, ten, cach, hd, chac, ai, tt = lay(d, "ma", "ten", "loai", "hoat_dong", "do_chac", "nguoi_soan", "trang_thai")
     can(ma == ma_ten, f"mã trong file ({ma}) khác mã ở tên file ({ma_ten})")
-    can(cach in ("danh_sach", "quan_sat"), f"script mới đọc được loại danh_sach, quan_sat; chưa đọc được '{cach}'")
+    can(cach in CACH, f"loai cần là một trong {', '.join(CACH)}; đang là '{cach}'")
     hd = [x.strip() for x in hd.split(",")]
     for h in hd: can(h in TEN_HD, f"hoạt động {h} không có trong kho")
     p = phan(than, 2)
+    dau = p[0][1]
     diem = {}
-    for k, v in bang(muc(p, "Điểm tối đa"), "Kỹ năng", "Điểm")[1]:
-        m = re.match(r"`([A-Z]+-\d+)`", k); can(m and (m[1] in CMP or m[1] in YT), f"không rõ mã kỹ năng: {k}")
-        diem[m[1]] = so(v)
-    viec = []
-    for t, n in phan(muc(p, "Việc theo tuổi"), 3)[1:]:
-        tu, den = tuoi(t); v = [re.sub(r"^\d+\. ", "", x).strip() for x in n.split("\n") if re.match(r"\d+\. ", x)]
-        can(v, f"{t}: chưa có việc nào")
-        BB = " (bắt buộc)"
-        viec.append({"tu": tu, "den": den, "viec": [x.removesuffix(BB) for x in v], "bat_buoc": [i for i, x in enumerate(v) if x.endswith(BB)]})
-    nguon = [x[2:].strip() for x in muc(p, "Nguồn").split("\n") if x.startswith("- ")]
-    return {"ma": ma, "ten": ten, "cach": cach, "hoat_dong": hd, "cach_lam": truong(than, "Cách làm"), "diem_toi_da": diem, "ai_cham": truong(than, "Ai chấm"),
-            "do_chac": chac, "luu_y": truong(than, "Lưu ý", False) or "", "viec": viec,
-            "nguon": [dict(zip(("ten", "link"), link(x))) if x.startswith("[") else {"ten": x} for x in nguon], "nguoi_soan": ai, "trang_thai": tt}
+    if cach != "mo_ta":
+        for k, v in bang(muc(p, "Điểm tối đa"), "Kỹ năng", "Điểm")[1]:
+            m = re.match(r"`([A-Z]+-\d+)`", k); can(m and (m[1] in CMP or m[1] in YT), f"không rõ mã kỹ năng: {k}")
+            diem[m[1]] = so(v)
+    t = {"ma": ma, "ten": ten, "cach": cach, "hoat_dong": hd, "cach_lam": truong(dau, "Cách làm"), "diem_toi_da": diem, "ai_cham": truong(dau, "Ai chấm"),
+         "do_chac": chac, "luu_y": truong(dau, "Lưu ý", False) or ""}
+    if cach == "bai_do":
+        t["don_vi"] = truong(dau, "Đơn vị")
+        tot = truong(dau, "Kết quả tốt hơn khi"); can(tot in ("cao hơn", "thấp hơn"), "dòng 'Kết quả tốt hơn khi' chỉ nhận 'cao hơn' hoặc 'thấp hơn'")
+        t["thap_hon_tot"] = tot == "thấp hơn"
+        NB = " (đề xuất nội bộ)"
+        t["moc_theo_tuoi"] = [dict(zip(("tu", "den"), tuoi_1(r[0].removesuffix(NB))), moc=[thap_phan(x) for x in r[1:]], **({"noi_bo": True} if r[0].endswith(NB) else {}))
+                              for r in bang(muc(p, "Mốc theo tuổi"), "Tuổi", "2 điểm", "3 điểm", "4 điểm", "5 điểm")[1]]
+        for m in t["moc_theo_tuoi"]: can(m["moc"] == sorted(m["moc"], reverse=t["thap_hon_tot"]), f"mốc {m['tu']}–{m['den']} tuổi không theo thứ tự")
+    elif cach in ("danh_sach", "quan_sat"):
+        t["viec"] = []
+        for x, n in phan(muc(p, "Việc theo tuổi"), 3)[1:]:
+            tu, den = tuoi(x); v = ds_muc(n); BB = " (bắt buộc)"
+            can(v, f"{x}: chưa có việc nào")
+            t["viec"].append({"tu": tu, "den": den, "viec": [y.removesuffix(BB) for y in v], "bat_buoc": [i for i, y in enumerate(v) if y.endswith(BB)]})
+    elif cach == "san_pham":
+        t["tieu_chi"] = ds_muc(muc(p, "Tiêu chí chấm")); can(t["tieu_chi"], "chưa có tiêu chí nào")
+        t["yeu_cau_tuoi"] = [dict(zip(("tu", "den"), tuoi_1(a)), muc_3=b) for a, b in bang(muc(p, "Mức 3 theo tuổi"), "Tuổi", "Mức 3 là")[1]]
+    else:
+        t["tu"], t["den"] = tuoi_1(truong(dau, "Tuổi"))
+        if cach == "thoi_quen": t["don_vi"], t["can_trong_4_tuan"] = truong(dau, "Đếm gì"), so(truong(dau, "Cần có trong 4 tuần"))
+        else: t["cau_hoi"] = ds_muc(muc(p, "Câu hỏi")); can(t["cau_hoi"], "chưa có câu hỏi nào")
+    nguon = ds_muc(muc(p, "Nguồn")); can(nguon, "chưa có nguồn")
+    t["nguon"] = [dict(zip(("ten", "link"), link(x))) if x.startswith("[") else {"ten": x} for x in nguon]
+    t.update(nguoi_soan=ai, trang_thai=tt)
+    return t
 
 
 # ---------- sinh ----------
@@ -245,7 +277,7 @@ def muc_luc_act(ga, test_hd):
 def muc_luc_asm(tests, file_test):
     ds = sorted(tests, key=lambda t: int(t["ma"][1:]))
     return "\n".join(["<!-- File do ai-data-gen/activity-to-json.py sinh ra. Không sửa tay. -->", "# Mục lục bài test", "",
-        f"{len(ds)} bài test, {len(file_test)} đã có file riêng. Bài chưa có file riêng: nội dung ở `ai-data-gen/knowledge.bai_test.v1.json`. Cách chấm: `agent-design-document/algo.cham-diem-theo-dai.md`.", "",
+        f"{len(ds)} bài test" + ("" if len(file_test) == len(ds) else f", {len(file_test)} đã có file riêng. Bài chưa có file riêng: nội dung ở `ai-data-gen/knowledge.bai_test.v1.json`") + ". Cách chấm: `agent-design-document/algo.cham-diem-theo-dai.md`.", "",
         bang_md(("Mã", "Bài test", "Loại", "Dùng cho hoạt động"), [(t["ma"], f"[{t['ten']}]({file_test[t['ma']]})" if t["ma"] in file_test else t["ten"], CACH[t["cach"]], "<br>".join(f"{h} {TEN_HD.get(h, '')}".strip() for h in t["hoat_dong"])) for t in ds]), ""])
 
 
@@ -258,9 +290,11 @@ def main():
             m = re.fullmatch(r"ASM\.(T\d+)\.[a-z0-9-]+\.md", f.name); can(m, "tên file cần dạng ASM.T51.ten-khong-dau.md")
             t = doc_bai_test(f.read_text(encoding="utf-8"), m[1]); can(t["ma"] not in file_test, "trùng mã bài test")
             file_test[t["ma"]] = f.name
-            if t["ma"] in vt: tests[vt[t["ma"]]] = t
-            else: tests.append(t)
+            if t["ma"] not in vt: tests.append(t)
+            elif tests[vt[t["ma"]]] != t: tests[vt[t["ma"]]] = t
         except Sai as e: loi.append(f"{f.name}: {e}")
+    for t in tests:
+        if t["ma"] not in file_test: loi.append(f"{t['ma']}: có trong kho chung nhưng thiếu file ở assessment/. Muốn ngừng dùng bài này thì hỏi chủ sản phẩm, xóa cả hai chỗ")
     test_hd = {}
     for t in tests:
         for h in t["hoat_dong"]: test_hd.setdefault(h, []).append(t["ma"])
