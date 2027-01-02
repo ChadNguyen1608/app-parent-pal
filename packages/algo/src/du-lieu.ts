@@ -1,5 +1,5 @@
 /** Nạp dữ liệu kho một lần; mọi nơi đọc qua đây. Giá trị biến thể = biến thể ghép lên hoạt động gốc (Phụ lục A.2). */
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 export interface BienThe {
   ma: string; ma_hd: string; ten: string; tenHd: string; mac_dinh: boolean; group: string;
@@ -62,10 +62,10 @@ export interface Kho {
 
 const doc = (duong: string): any => JSON.parse(readFileSync(new URL(duong, import.meta.url), 'utf8'));
 const KHO = '../../../app-design-document/Database-design-document/ai-data-gen/knowledge.';
-const HOAT_DONG = new URL('../../../app-design-document/Database-design-document/activities/', import.meta.url);
-/** Giáo án nằm trong thư mục riêng của từng hoạt động, file .json sinh từ .md (D-134). */
-const docGiaoAn = (): GiaoAn[] => readdirSync(HOAT_DONG).filter((t) => t.startsWith('ACT.')).sort()
-  .map((t) => new URL(`${t}/${t}.json`, HOAT_DONG)).filter((u) => existsSync(u)).map((u) => JSON.parse(readFileSync(u, 'utf8')));
+const HOAT_DONG = new URL('../../../app-design-document/Database-design-document/activities/ai-data-gen/', import.meta.url);
+/** Mỗi giáo án một file .json, sinh từ file .md ở activities/ (D-134, D-135). */
+const docGiaoAn = (): GiaoAn[] => readdirSync(HOAT_DONG).filter((t) => t.startsWith('ACT.') && t.endsWith('.json')).sort()
+  .map((t) => JSON.parse(readFileSync(new URL(t, HOAT_DONG), 'utf8')));
 let luu: Kho | null = null;
 
 export function kho(): Kho {

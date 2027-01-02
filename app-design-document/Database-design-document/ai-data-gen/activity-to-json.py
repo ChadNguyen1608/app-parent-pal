@@ -4,9 +4,9 @@
     python3 activity-to-json.py           # so, không ghi; mã thoát 1 nếu lệch (CI)
     python3 activity-to-json.py --write   # ghi
 
-Đọc:  ../activities/ACT.<mã>.<tên>/ACT.<mã>.<tên>.md     giáo án, người sửa
+Đọc:  ../activities/ACT.<mã>.<tên>.md                    giáo án, người sửa
       ../assessment/ASM.<mã>.<tên>.md                    bài test, người sửa
-Ghi:  file .json cạnh file .md của hoạt động             app và bộ xếp lịch đọc
+Ghi:  ../activities/ai-data-gen/ACT.<mã>.<tên>.json      app và bộ xếp lịch đọc
       knowledge.bai_test.v1.json                         chỉ các bài đã có file .md; bài khác giữ nguyên
       khối "Từ kho" trong file .md của hoạt động         tuổi, mục tiêu, bài test lấy từ kho
       ACT.muc-luc.md, ASM.muc-luc.md                     mục lục
@@ -214,7 +214,7 @@ def tu_kho(ma_hd, bien_the, tests):
     tu, den = b["tuoi_tu"] or h["tuoi_phu_hop_tu"], b["tuoi_den"] or h["tuoi_phu_hop_den"] or 18
     o = [DAU, "## Thông tin trong kho", "", bang_md(("Mục", "Nội dung"), [
         ("Hoạt động", f"`{ma_hd}` {h['name']}"), ("Biến thể", f"`{bien_the}` {b['ten']}"), ("Tuổi Phù Hợp", f"{tu}–{den}"),
-        ("Dụng cụ", h["equipment"] or ""), ("Bài test", ", ".join(f"[{t['ma']} {t['ten']}]({'../../assessment/' + f})" if f else f"{t['ma']} {t['ten']}" for t, f in tests))]), "",
+        ("Dụng cụ", h["equipment"] or ""), ("Bài test", ", ".join(f"[{t['ma']} {t['ten']}]({'../assessment/' + f})" if f else f"{t['ma']} {t['ten']}" for t, f in tests))]), "",
         "**Mục Tiêu Phát Triển**", "", bang_md(("Vai trò", "Mã", "Mục tiêu", "Yếu tố"), [
             (VT[l["vai_tro"]], f"`{l['ma_target']}`", TARGET[l["ma_target"]]["ten"], f"{TARGET[l['ma_target']]['yeu_to']} {YT[TARGET[l['ma_target']]['yeu_to']]['name']}")
             for v in VT for l in NOI if l["ma_hd"] == ma_hd and l["vai_tro"] == v]), CUOI]
@@ -224,12 +224,12 @@ def tu_kho(ma_hd, bien_the, tests):
 def muc_luc_act(ga, test_hd):
     co = {}
     for f, g in ga.items(): co.setdefault(BT[g["bien_the"]]["ma_hd"], []).append((f, g))
-    ten = lambda m: f"{m} {TEN_HD[m]}" + "".join(f" · [{g['ten']}]({f.parent.name}/{f.name})" for f, g in co.get(m, []))
+    ten = lambda m: f"{m} {TEN_HD[m]}" + "".join(f" · [{g['ten']}]({f.name})" for f, g in co.get(m, []))
     TT = {"nhap": "nháp", "da_duyet": "đã duyệt"}
     o = ["<!-- File do ai-data-gen/activity-to-json.py sinh ra. Không sửa tay. -->", "# Mục lục hoạt động", "",
          f"{len(HD)} hoạt động, {len(ga)} đã có file riêng. Hoạt động chưa có file riêng: thông tin ở `human-review-table/cau-truc-bang-03-hoat-dong.xlsx`.", "",
          "## Hoạt động đã có file", "", bang_md(("Mã", "File", "Số buổi", "Khung, thời gian", "Lời hướng dẫn"), [
-             (BT[g["bien_the"]]["ma_hd"], f"[{g['ten']}]({f.parent.name}/{f.name})", len(g["buoi"]), TT.get(g["khung_trang_thai"], g["khung_trang_thai"]), TT.get(g["trang_thai"], g["trang_thai"])) for f, g in ga.items()]), "",
+             (BT[g["bien_the"]]["ma_hd"], f"[{g['ten']}]({f.name})", len(g["buoi"]), TT.get(g["khung_trang_thai"], g["khung_trang_thai"]), TT.get(g["trang_thai"], g["trang_thai"])) for f, g in ga.items()]), "",
          "## Tra theo yếu tố", "", "Chỉ ghi hoạt động **rèn chính** yếu tố đó. Một hoạt động có thể nằm ở nhiều dòng.", ""]
     chinh = {}
     for l in NOI:
@@ -265,19 +265,20 @@ def main():
     for t in tests:
         for h in t["hoat_dong"]: test_hd.setdefault(h, []).append(t["ma"])
     ga = {}
-    for thu in sorted(x for x in ACT.iterdir() if x.is_dir()):
+    for f in sorted(x for x in ACT.glob("*.md") if x.name != "ACT.muc-luc.md"):
         try:
-            m = re.fullmatch(r"ACT\.(HD\d\d-\d\d)\.[a-z0-9-]+", thu.name); can(m, "tên thư mục cần dạng ACT.HD02-03.ten-khong-dau")
-            f = thu / f"{thu.name}.md"; can(f.exists(), f"thiếu {f.name}")
+            m = re.fullmatch(r"ACT\.(HD\d\d-\d\d)\.[a-z0-9-]+\.md", f.name); can(m, "tên file cần dạng ACT.HD02-03.ten-khong-dau.md")
             s = f.read_text(encoding="utf-8")
             can(s.count(DAU) == 1 and s.count(CUOI) == 1, "thiếu khối 'Từ kho'")
             g = doc_hoat_dong(s[:s.index(DAU)] + s[s.index(CUOI) + len(CUOI):], m[1])
             can(all(g["ma"] != x["ma"] and g["bien_the"] != x["bien_the"] for x in ga.values()), "trùng mã giáo án hoặc biến thể với file khác")
             khoi = tu_kho(m[1], g["bien_the"], [(t, file_test.get(t["ma"])) for t in tests if m[1] in t["hoat_dong"]])
             ra[f] = s[:s.index(DAU)] + khoi + s[s.index(CUOI) + len(CUOI):]
-            ra[thu / f"{thu.name}.json"] = json.dumps(g, ensure_ascii=False, indent=1) + "\n"
+            ra[ACT / "ai-data-gen" / f"{f.stem}.json"] = json.dumps(g, ensure_ascii=False, indent=1) + "\n"
             ga[f] = g
-        except Sai as e: loi.append(f"{thu.name}: {e}")
+        except Sai as e: loi.append(f"{f.name}: {e}")
+    for j in sorted((ACT / "ai-data-gen").glob("*.json")):
+        if not (ACT / f"{j.stem}.md").exists(): loi.append(f"ai-data-gen/{j.name}: không còn file .md cùng tên, xóa file này")
     if loi:
         for x in loi: print("LỖI", x)
         sys.exit(1)

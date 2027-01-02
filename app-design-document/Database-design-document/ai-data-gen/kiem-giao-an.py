@@ -1,10 +1,10 @@
-"""Kiểm giáo án ở ../activities/ACT.*/ACT.*.json (QD-93, D-134). python3 kiem-giao-an.py. Có gói `chess` thì kiểm thêm từng nước cờ."""
+"""Kiểm giáo án ở ../activities/ai-data-gen/ACT.*.json (QD-93, D-134). python3 kiem-giao-an.py. Có gói `chess` thì kiểm thêm từng nước cờ."""
 import json, pathlib, re, sys
 K = pathlib.Path(__file__).parent
 doc = lambda f: json.load(open(K / f"knowledge.{f}.json", encoding="utf-8"))
 BT = {b["ma"] for b in doc("bien_the_hoat_dong.v1")}
 GD = {g["ma"]: g for g in doc("giai_doan_bien_the.v1")}
-GA = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((K.parent / "activities").glob("ACT.*/ACT.*.json"))]
+GA = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((K.parent / "activities" / "ai-data-gen").glob("ACT.*.json"))]
 loi = [] if GA else ["không thấy giáo án nào"]
 for g in GA:
     m = g["ma"]

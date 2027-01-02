@@ -1,6 +1,6 @@
 # Cách lên giáo án cho một hoạt động
 
-Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua, `activities/ACT.HD02-03.co-vua/ACT.HD02-03.co-vua.md`.
+Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua, `activities/ACT.HD02-03.co-vua.md`.
 
 ## Bước 1. Tìm khóa học
 
@@ -22,26 +22,25 @@ Chủ sản phẩm duyệt 02/01/2027 (D-133). Giáo án đầu tiên: cờ vua,
 - Sửa giai đoạn trong Excel biến thể – giai đoạn cho khớp, rồi chạy `excel-to-json.py --write`.
 - Con qua bài kiểm tra sớm thì sang chặng sau luôn.
 
-## Bước 4. Lưu file (D-134)
+## Bước 4. Lưu file (D-134, D-135)
 
 ```
 activities/
   ACT.muc-luc.md                 máy sinh: tra theo yếu tố, theo mã
-  ACT.HD02-03.co-vua/
-    ACT.HD02-03.co-vua.md        người đọc và sửa
+  ACT.HD02-03.co-vua.md          người đọc và sửa
+  ai-data-gen/
     ACT.HD02-03.co-vua.json      máy sinh, app và bộ xếp lịch đọc
-    anh/                         chỉ khi có ảnh thật
 assessment/
   ASM.muc-luc.md                 máy sinh
   ASM.T51.co-vua-theo-bac.md     bài test, người đọc và sửa
 ```
 
-1. Chép thư mục cờ vua làm khuôn, đổi mã và tên. Tên không dấu, chữ thường, nối gạch ngang. Dùng mã hoạt động, không dùng mã yếu tố: một hoạt động rèn nhiều yếu tố và liên kết có thể đổi.
+1. Chép file cờ vua làm khuôn, đổi mã và tên. Tên không dấu, chữ thường, nối gạch ngang. Dùng mã hoạt động, không dùng mã yếu tố: một hoạt động rèn nhiều yếu tố và liên kết có thể đổi.
 2. Giữ nguyên tên đề mục và chữ in đậm trong file `.md`, vì máy đọc theo các tên đó.
 3. Khối "Thông tin trong kho" do máy điền (tuổi, mục tiêu, bài test). Muốn đổi thì sửa ở bảng gốc.
 4. Chạy `python3 ai-data-gen/activity-to-json.py --write`. Sai khuôn thì script báo tên file, số buổi, chỗ thiếu.
 
-Nhiều môn chung một mã (cờ vua, cờ tướng, cờ vây cùng là `HD02-03`) thì mỗi môn một thư mục, khác nhau ở phần tên.
+Nhiều môn chung một mã (cờ vua, cờ tướng, cờ vây cùng là `HD02-03`) thì mỗi môn một file, khác nhau ở phần tên.
 
 Script mới đọc được bài test loại danh sách việc và quan sát. Tách loại khác thì bổ sung phần đọc trước.
 
