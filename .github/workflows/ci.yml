@@ -30,6 +30,8 @@ jobs:
           python3 app-design-document/Database-design-document/ai-data-gen/excel-to-json.py
       - name: Kho dữ liệu - liên kết mã, mã nguồn, độ phủ (KD-09)
         run: python3 app-design-document/Database-design-document/ai-data-gen/kb-audit.py
+      - name: Kho dữ liệu - hướng dẫn chi tiết hoạt động (D-130)
+        run: python3 app-design-document/Database-design-document/ai-data-gen/kiem-chi-tiet.py
 
   edge-functions:
     # Bộ xếp lịch chạy trong Deno cho cùng đầu ra với Node; test profile-save, schedule-preview, schedule-commit với CSDL giả (T0.5, T3.2).
