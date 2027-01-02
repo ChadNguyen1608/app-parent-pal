@@ -1,7 +1,7 @@
-<!-- File do ai-data-gen/taxonomy-to-doc.py sinh ra. Không sửa tay: sửa Registry ở bang-01-con-nguoi.taxonomy/. -->
+<!-- File do ai-data-gen/taxonomy-to-doc.py sinh ra. Không sửa tay: sửa Registry ở human-review-table/bang-01-con-nguoi.taxonomy/. -->
 # Bảng 01 – Con người: 7 trụ cột, 41 yếu tố
 
-Trang đọc nhanh, sinh tự động từ Registry ở `bang-01-con-nguoi.taxonomy/`. Bản Excel dễ lọc: `human-review-table/cau-truc-bang-01-con-nguoi.xlsx`.
+Trang đọc nhanh, sinh tự động từ Registry ở `human-review-table/bang-01-con-nguoi.taxonomy/`. Bản Excel dễ lọc: `human-review-table/cau-truc-bang-01-con-nguoi.xlsx`.
 
 ## 1. Cấu trúc và hệ mã
 

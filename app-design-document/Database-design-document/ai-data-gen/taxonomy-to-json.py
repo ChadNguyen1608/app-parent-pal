@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh dữ liệu Bảng 1 (trụ cột, yếu tố, Component, Target) cho kho từ các Registry .md ở bang-01-con-nguoi.taxonomy/.
+"""Sinh dữ liệu Bảng 1 (trụ cột, yếu tố, Component, Target) cho kho từ các Registry .md ở human-review-table/bang-01-con-nguoi.taxonomy/.
 
 Cách dùng (chạy từ bất kỳ đâu):
     python3 taxonomy-to-json.py            # chỉ kiểm: Registry nhất quán, JSON khớp Registry (kb-audit.py gọi chế độ này)
@@ -21,7 +21,7 @@ from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Chỗ duy nhất ghi đường dẫn Registry: chuyển thư mục hay đổi tên file thì sửa ở đây.
-REGISTRY = os.path.join(HERE, '..', 'bang-01-con-nguoi.taxonomy')
+REGISTRY = os.path.join(HERE, '..', 'human-review-table', 'bang-01-con-nguoi.taxonomy')
 MASTER = '04_Master_Development_Target_Registry.md'
 COMPONENT = '03_Component_Registry.md'
 FACTOR = '02_Factor_Registry.md'

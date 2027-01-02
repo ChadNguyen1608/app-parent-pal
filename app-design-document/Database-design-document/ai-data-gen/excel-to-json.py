@@ -328,7 +328,7 @@ def ten_cu(v, r, row, col):
 
 
 # ================================================================ Bảng 1
-# Bảng 1 không đọc từ Excel nữa (D-101): nguồn là Registry ở bang-01-con-nguoi.taxonomy/, xem taxonomy-to-json.py.
+# Bảng 1 không đọc từ Excel nữa (D-101): nguồn là Registry ở human-review-table/bang-01-con-nguoi.taxonomy/, xem taxonomy-to-json.py.
 E = DATA['knowledge.yeu_to.v5.json']
 
 # ================================================================ Bảng 4: phương pháp, dụng cụ (trước Bảng 3 vì Bảng 3 trỏ tới)
